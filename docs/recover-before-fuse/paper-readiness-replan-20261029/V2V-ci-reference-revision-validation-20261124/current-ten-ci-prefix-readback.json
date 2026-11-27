@@ -1,0 +1,1117 @@
+{
+  "added_formal_units": 0,
+  "final_resume_readback_sha256": "066193122b76f343a3a82a373accd184789e2fd84c7dba2560c0b6a80b7178e8",
+  "intervals": {
+    "final": 579,
+    "intermediate": 18,
+    "original": 2568
+  },
+  "numerical_recomputations": 0,
+  "original_schedule_readback_sha256": "bac0ed719fec99a59a410373dc081d55a9c2d438639a0591dd4b475bfc1e2d87",
+  "scope": "Production event-range and checkpoint provenance. No new whole-unit acceptance or CI numerical result.",
+  "total_events": 3165,
+  "units": [
+    {
+      "bridge": {
+        "event": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000272",
+        "event_receipt": {
+          "bytes": 603,
+          "key": "unit5-terminal.json",
+          "sha256": "586dba672bd0b0c453e39201c19313823233f5712705459e94a4c53f98a5211e",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "first": 272,
+        "last": 272,
+        "original_archive_member_readback": {
+          "bytes": 866,
+          "key": "unit5-source-readback",
+          "sha256": "15e072554f6916383ff582c7cce60bbc24750e054c315bf8b62eecf3835666df",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "original_database": {
+          "bytes": 1223376896,
+          "sha256": "ea9429baf9e8c48f21ff4599d6de141ebd92a4846d3a87a74704b2badf583666"
+        },
+        "output_database": {
+          "bytes": 1231720448,
+          "key": "unit5-diagnostic-copy.sqlite",
+          "sha256": "41bb0e2873cdbbf2d26600081f061d8e8f0db8d856c9790a8be5b8dbdd0afac5",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "resume_package": {
+          "bytes": 1212241,
+          "key": "unit5-combined-resume-inputs",
+          "sha256": "f973ab9e815b6bf0b183aa890018535e0dd55559a7dc8ea8ee9254b3644e94cc",
+          "task": "f52c6ced44f34150b40cbcf46d021a87"
+        },
+        "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+      },
+      "checkpoint_history_readback": {
+        "checkpoint": {
+          "bytes": 1231720448,
+          "key": "unit5-diagnostic-copy.sqlite",
+          "sha256": "41bb0e2873cdbbf2d26600081f061d8e8f0db8d856c9790a8be5b8dbdd0afac5",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "checkpoint_events": 273,
+        "expanded_checkpoint_sha256": "41bb0e2873cdbbf2d26600081f061d8e8f0db8d856c9790a8be5b8dbdd0afac5",
+        "history": {
+          "bytes": 1351,
+          "key": "unit5-structural-checkpoint-history-readback",
+          "sha256": "5ec56b787deb70ac53f383e8e798c0ade67a66a7370db07e40f0fe05a852273a",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "matching_history_sha256": "f2930ae5b5fd41bba24d02b141375e5884051d57e677a6e1a4e6b1aebb269d48",
+        "structure": {
+          "bytes": 2562,
+          "key": "unit5-independent-structure",
+          "sha256": "0bfd83f4f848d90738cb89e25369f2f2fcc2c0d7d06e0e0dd92af2fdf638a72d",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "structure_binding": "checkpoint receipt and matching history digests embedded in structure receipt"
+      },
+      "cold": {
+        "events": 272,
+        "failed_partial_archive": {
+          "bytes": 443426581,
+          "key": "failed-partial-unit",
+          "sha256": "288d6e9a5877c9ef8207f0df56ecdc75d3aff029bc7688e0eeb1ebc85d7dd793",
+          "task": "d730774aadd849879a2f3e8244f87f2b"
+        },
+        "log": {
+          "bytes": 250334,
+          "key": "complete-unit-log",
+          "sha256": "67aa11e9b8b51975257efa9d91113ebecc8d75418426ae59146707b267c4e2b7",
+          "task": "d730774aadd849879a2f3e8244f87f2b"
+        },
+        "ordinals": [
+          0,
+          271
+        ],
+        "progress_records": 270,
+        "runtime_manifest": {
+          "bytes": 42112,
+          "key": "actual-production-runtime-manifest",
+          "sha256": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57",
+          "task": "d730774aadd849879a2f3e8244f87f2b"
+        },
+        "schedule_sha256": "8b4290872e7e42a54ef1939379cac7ed770fa2feeb61ad7ddc5fb084c2736115"
+      },
+      "events": 310,
+      "final_interval": {
+        "events": 37,
+        "first": 273,
+        "last": 309,
+        "log": {
+          "bytes": 5965,
+          "key": "unit5-event272-log",
+          "sha256": "ab2468cf71e0cce86e84731fa2934bdc160a4ee3956d050e1b17081d17dba71b",
+          "task": "f52c6ced44f34150b40cbcf46d021a87"
+        },
+        "maximum_charged_state_updates": 689
+      },
+      "unit": 5
+    },
+    {
+      "bridge": {
+        "archive_member_verifying_worker_sha256": "927e72c61c51c345b7c006923b0fe66ab59baf544723e02b6914fdd611c1e22c",
+        "contract_sha256": "3cae412156f506f818390e47f797d5eeabf2701915f576ce63c6845e8c063db2",
+        "converted_checkpoint": {
+          "bytes": 1703,
+          "key": "verified-checkpoint-binding",
+          "sha256": "22167d8713e1377e07d82076a0651e839f8d15e76935eb01a88ade1b3d0a58bc",
+          "task": "0d74740431ce46728efa5157cce9a08d"
+        },
+        "event": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000272",
+        "first": 272,
+        "input_package": {
+          "bytes": 2496033,
+          "key": "single-event-candidate",
+          "sha256": "8f03395bbb8c5e66c0fb182880ed1f640f72b7436e9a9d35199ea3c34f5b4bd4",
+          "task": "ab46153cee724a2596572f0c574f7dd9"
+        },
+        "last": 272,
+        "loader_terminal": {
+          "bytes": 300,
+          "key": "single-event-loader-terminal",
+          "sha256": "1e94685af94d96169183d8c662fe7698c6106e1a021e0f45712044b8a465b51c",
+          "task": "f4b6209084384641bfa29216a8c63b2e"
+        },
+        "original_database": {
+          "bytes": 1218482176,
+          "sha256": "80a648fc8b1e09d54e2f6eeb9919db827dd0e046b886981139ef0c0b9b6486eb"
+        },
+        "output_archive": {
+          "bytes": 334410355,
+          "key": "single-transaction-diagnostic",
+          "sha256": "3200410fc9f4cbdda04fab4c97565f30db430d451856ca7e49b7eb57d8ccb276",
+          "task": "f4b6209084384641bfa29216a8c63b2e"
+        },
+        "resume_package": {
+          "bytes": 3383545,
+          "key": "unit14-2080ti-repair-package",
+          "sha256": "1ecdc277648d3769316a35baf9b08749cb1909dae863daa4469ff8a771a04d2e",
+          "task": "0d74740431ce46728efa5157cce9a08d"
+        },
+        "task": "f4b6209084384641bfa29216a8c63b2e"
+      },
+      "checkpoint_history_readback": {
+        "checkpoint": {
+          "bytes": 285717296,
+          "key": "unit14-verified-gpu272.sqlite.gz",
+          "sha256": "c964fdc39c1b5b329439fcd238a0200784673b4503f563ca1ed9f16ab0e64599",
+          "task": "0d74740431ce46728efa5157cce9a08d"
+        },
+        "checkpoint_events": 273,
+        "expanded_checkpoint_sha256": "f0d4cff4a1ada40bcc9c998064d7ca93aec9f63443929d185bd184a06682b83d",
+        "history": {
+          "bytes": 1354,
+          "key": "unit14-structural-checkpoint-history-readback",
+          "sha256": "6751d22ba7a6f45a0958aff36de9f3029ddef13bb9aeb3eed2c207e09f31fafc",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "matching_history_sha256": "2be940ee8f6e96e7d9f5147527f52edcaab836ea8eaf7f6d8713744140951f9c",
+        "structure": {
+          "bytes": 2567,
+          "key": "unit14-independent-structure",
+          "sha256": "1f5b4a9b31658f80494889f6961665fbad2dae5a4e7a5a44fceac176fa1387cb",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "structure_binding": "checkpoint receipt and matching history digests embedded in structure receipt"
+      },
+      "cold": {
+        "events": 272,
+        "failed_partial_archive": {
+          "bytes": 440450508,
+          "key": "failed-partial-unit",
+          "sha256": "74ae626a5dd68360be08b2a3527bb7f6fe654d46b9afa0e8d832ea0684c54828",
+          "task": "7252c38f91b240858e9fec44393c8b87"
+        },
+        "log": {
+          "bytes": 253650,
+          "key": "complete-unit-log",
+          "sha256": "43cb9877f60cb160955e2aaa431f4ef1eaedd8608e97ca3c9929fb917778f7fc",
+          "task": "7252c38f91b240858e9fec44393c8b87"
+        },
+        "ordinals": [
+          0,
+          271
+        ],
+        "progress_records": 270,
+        "runtime_manifest": {
+          "bytes": 42112,
+          "key": "actual-production-runtime-manifest",
+          "sha256": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57",
+          "task": "7252c38f91b240858e9fec44393c8b87"
+        },
+        "schedule_sha256": "ddc38e68f99b2f2faf8e89e7f16af31fda9d167bd8189bb53275f7a06b2c4ff6"
+      },
+      "events": 310,
+      "final_interval": {
+        "events": 37,
+        "first": 273,
+        "last": 309,
+        "log": {
+          "bytes": 8419,
+          "key": "unit14-production-log",
+          "sha256": "8a4567a5a8eb4ae6d1945fa4051f670037170862b07a7761031ec0ec75e65e35",
+          "task": "7ae279c63b1f40439795dc143c65db74"
+        },
+        "maximum_charged_state_updates": 675
+      },
+      "unit": 14
+    },
+    {
+      "bridge": {
+        "event": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000273",
+        "event_receipt": {
+          "bytes": 603,
+          "key": "unit23-terminal.json",
+          "sha256": "3b82137e36f52dacf6145b1ea6e33ac0c6372747d1d1dc703da6f6a5656487ef",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "first": 273,
+        "last": 273,
+        "original_archive_member_readback": {
+          "bytes": 965,
+          "key": "unit23-source-readback",
+          "sha256": "6ce5bd8cb8d26c074ae27701ee9ff3918c83352ad756dd009586536781210a33",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "original_database": {
+          "bytes": 1221865472,
+          "sha256": "9ff2637d7088461d46d96e9de7cd749a6ffcc7c02a7153088ccdb517a2790384"
+        },
+        "output_database": {
+          "bytes": 1230045184,
+          "key": "unit23-diagnostic-copy.sqlite",
+          "sha256": "c7f119bc2bcbfbe759c019435e1362a6726806ea0ce0e0e35145e96c7cc09ea2",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "resume_package": {
+          "bytes": 1212404,
+          "key": "unit23-combined-resume-inputs",
+          "sha256": "916fcf0945b8f942b2ff5b751f9ea66c2d626ca7f7bd8b18b753ae07c92a6bc6",
+          "task": "f52c6ced44f34150b40cbcf46d021a87"
+        },
+        "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+      },
+      "checkpoint_history_readback": {
+        "checkpoint": {
+          "bytes": 1230045184,
+          "key": "unit23-diagnostic-copy.sqlite",
+          "sha256": "c7f119bc2bcbfbe759c019435e1362a6726806ea0ce0e0e35145e96c7cc09ea2",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "checkpoint_events": 274,
+        "expanded_checkpoint_sha256": "c7f119bc2bcbfbe759c019435e1362a6726806ea0ce0e0e35145e96c7cc09ea2",
+        "history": {
+          "bytes": 1353,
+          "key": "unit23-structural-checkpoint-history-readback",
+          "sha256": "632a1da57f5116f79dc9f6bde6861a19dfd0934926c1f6d49664180015cfa4e1",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "matching_history_sha256": "34b4f438733788aaa76baf97d1fbdb9f8f12fdd16802f10b0e7940b712f14da8",
+        "structure": {
+          "bytes": 2565,
+          "key": "unit23-independent-structure",
+          "sha256": "c504728aec31c0e4a0a2e5ff3be598f281651c2b989e5b9c13868c9e781b98d2",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "structure_binding": "checkpoint receipt and matching history digests embedded in structure receipt"
+      },
+      "cold": {
+        "events": 273,
+        "failed_partial_archive": {
+          "bytes": 440251538,
+          "key": "unit23-failed-partial",
+          "sha256": "077bd24a3e4b2547a6b05f95914e6b74f59a2e4e30087eb1ec57720f9f666fce",
+          "task": "7a073642b98c4e66936f90300c6de343"
+        },
+        "log": {
+          "bytes": 253374,
+          "key": "unit23-replay-log",
+          "sha256": "beb7fa9fca6e6a081584a4d204c230041589334084907f2124af94c0967a5623",
+          "task": "7a073642b98c4e66936f90300c6de343"
+        },
+        "ordinals": [
+          0,
+          272
+        ],
+        "progress_records": 270,
+        "runtime_manifest": {
+          "bytes": 42112,
+          "key": "actual-production-runtime-manifest",
+          "sha256": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57",
+          "task": "7a073642b98c4e66936f90300c6de343"
+        },
+        "schedule_sha256": "54c308871c5e05a7ed1c461fd781d2ec6eb1fcbe4eaac89ef4faf33b41f411c9",
+        "slot_receipt": {
+          "bytes": 3220,
+          "key": "parallel-replay-registered-results",
+          "sha256": "6f19362c8a76ca054f121f8cfdc84461ca871f180d983b48666c1740d5a7ef99",
+          "task": "7a073642b98c4e66936f90300c6de343"
+        }
+      },
+      "events": 310,
+      "final_interval": {
+        "events": 36,
+        "first": 274,
+        "last": 309,
+        "log": {
+          "bytes": 5814,
+          "key": "unit23-event273-log",
+          "sha256": "81528bd3dc5da33d78f749078ef8a0991cf2e269d7cf230c78e1f5f724ab03f1",
+          "task": "f52c6ced44f34150b40cbcf46d021a87"
+        },
+        "maximum_charged_state_updates": 668
+      },
+      "unit": 23
+    },
+    {
+      "bridge": {
+        "event": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000275",
+        "event_receipt": {
+          "bytes": 603,
+          "key": "unit32-terminal.json",
+          "sha256": "a399b0e83e2a189cf42c040d26b8ec2e36f70fc72dd0e87e0830c17e5451102b",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "first": 275,
+        "last": 275,
+        "original_archive_member_readback": {
+          "bytes": 868,
+          "key": "unit32-source-readback",
+          "sha256": "15e23654ea41861c556f2fec31b0c63b01d7a2bedbfd4e8a7f4da309ef6f3aa9",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "original_database": {
+          "bytes": 1258774528,
+          "sha256": "c6b01c18f67f6cc70a505457d92e2cd5bd37e3419c8bcc87e3a78705ce4448ad"
+        },
+        "output_database": {
+          "bytes": 1266679808,
+          "key": "unit32-diagnostic-copy.sqlite",
+          "sha256": "3f2120e46e932e1f8706a8f8170ac26cbe711306e24e246b0f1bd8a128c30282",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "resume_package": {
+          "bytes": 1212822,
+          "key": "unit32-combined-resume-inputs",
+          "sha256": "369bee0e15d27a758988a8eb4d69b6b3d3e53f01d5241c58ada8938695c80ee5",
+          "task": "f52c6ced44f34150b40cbcf46d021a87"
+        },
+        "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+      },
+      "checkpoint_history_readback": {
+        "checkpoint": {
+          "bytes": 1266679808,
+          "key": "unit32-diagnostic-copy.sqlite",
+          "sha256": "3f2120e46e932e1f8706a8f8170ac26cbe711306e24e246b0f1bd8a128c30282",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "checkpoint_events": 276,
+        "expanded_checkpoint_sha256": "3f2120e46e932e1f8706a8f8170ac26cbe711306e24e246b0f1bd8a128c30282",
+        "history": {
+          "bytes": 1353,
+          "key": "unit32-structural-checkpoint-history-readback",
+          "sha256": "9ce024dfc9903e4344bb96d47bf06fbb34f1cab10448e2a902e746dfc190e5ff",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "matching_history_sha256": "458477aecdc605d090ce62833872d4d1784287379e8aa1c37404363ebba440be",
+        "structure": {
+          "bytes": 2565,
+          "key": "unit32-independent-structure",
+          "sha256": "084d3fdd17844bd345a7a5dca67732e43facd277f36adcdd691e6ab07e4aec9a",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "structure_binding": "checkpoint receipt and matching history digests embedded in structure receipt"
+      },
+      "cold": {
+        "events": 275,
+        "failed_partial_archive": {
+          "bytes": 462247415,
+          "key": "unit32-failed-partial",
+          "sha256": "246b9e3f07f52d351bdca53ac1a770ebd047664eb8fc57a8e4f3d85999ece949",
+          "task": "6989d3b83d9549ceb7b0f25ed4971a8b"
+        },
+        "log": {
+          "bytes": 256178,
+          "key": "unit32-replay-log",
+          "sha256": "c74c3642d66811a8b768c5890234db692813ff89d874529efa25503246b902f1",
+          "task": "6989d3b83d9549ceb7b0f25ed4971a8b"
+        },
+        "ordinals": [
+          0,
+          274
+        ],
+        "progress_records": 273,
+        "runtime_manifest": {
+          "bytes": 42112,
+          "key": "actual-production-runtime-manifest",
+          "sha256": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57",
+          "task": "6989d3b83d9549ceb7b0f25ed4971a8b"
+        },
+        "schedule_sha256": "40753739645c9acf8e0902ac9c90d1603a940cd6af360d5c7201bb7f148d7ddb",
+        "slot_receipt": {
+          "bytes": 3220,
+          "key": "parallel-replay-registered-results",
+          "sha256": "873b2405b1075d38aac8cf717656fa2f7f0b0f994634e8d1671184c24f218038",
+          "task": "6989d3b83d9549ceb7b0f25ed4971a8b"
+        }
+      },
+      "events": 310,
+      "final_interval": {
+        "events": 34,
+        "first": 276,
+        "last": 309,
+        "log": {
+          "bytes": 5512,
+          "key": "unit32-event275-log",
+          "sha256": "042164b809e9db513f4946a40475e0c30f89a3d6dbb56ea09f78723051c0fdd8",
+          "task": "f52c6ced44f34150b40cbcf46d021a87"
+        },
+        "maximum_charged_state_updates": 656
+      },
+      "unit": 32
+    },
+    {
+      "bridge": {
+        "converted_checkpoint": {
+          "bytes": 1529,
+          "key": "unit41-corrected-275-conversion",
+          "sha256": "9a5af6ca3dc656b0e88558aa44aaf51225d4321df8c605f40c86f07c62120528",
+          "task": "ddca99cf430f41809f79b65fcb761f11"
+        },
+        "event": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000275",
+        "event_receipt": {
+          "bytes": 1487,
+          "key": "unit41-independent275-registered-readback",
+          "sha256": "5f5198075ca4acbf22ecaa8664e2af8b75f280a626ce5841e737b4a55cc96fed",
+          "task": "d141c5726ebb40a0938fc40f4c324294"
+        },
+        "first": 275,
+        "last": 275,
+        "original_archive_member_readback": {
+          "bytes": 868,
+          "key": "unit41-source-readback",
+          "sha256": "bd6a78cd6d2c3f7395531c5ceb6ccbfb3c40c36bdce8e7ef1327d488875498b7",
+          "task": "d141c5726ebb40a0938fc40f4c324294"
+        },
+        "original_database": {
+          "bytes": 1236402176,
+          "sha256": "0c0bbe92b04a6b180f9de82cd7f365382f01b2a37d4719c47c59ba25b43da560"
+        },
+        "pose_gate": {
+          "bytes": 379,
+          "key": "unit41-production-pose-gate",
+          "sha256": "8f28cb537ee6232c080b84e01f567a056f711d65c8e8e877da8d3df288e25205",
+          "task": "d141c5726ebb40a0938fc40f4c324294"
+        },
+        "resume_dispatch": {
+          "bytes": 1953,
+          "key": "unit41-resume-from275-dispatch",
+          "sha256": "6aa35ef8a1fa6a06c452a8685948a346d002a4a2807640b9981daae080861e21",
+          "task": "ddca99cf430f41809f79b65fcb761f11"
+        },
+        "resume_package": {
+          "bytes": 1409360,
+          "key": "unit41-event275-inputs",
+          "sha256": "1c2dd48dc3a0c7eb651b0a87a4927b9add53e0bb8782ba4abb9707199af8711e",
+          "task": "57b83e6bb06941cba029b1398dc0a98b"
+        },
+        "task": "d141c5726ebb40a0938fc40f4c324294"
+      },
+      "checkpoint_history_readback": {
+        "checkpoint": {
+          "bytes": 380378822,
+          "key": "unit41-checkpoint-through-000275",
+          "sha256": "1e05b47e9caf22d58c0bd1c676a303721d1a19281f663241e00c6773899d4b57",
+          "task": "d141c5726ebb40a0938fc40f4c324294"
+        },
+        "checkpoint_events": 276,
+        "expanded_checkpoint_sha256": "ebc309a3ac38be34a736304452ca860698733291d6d6bb957aa2a0d12e81b8c8",
+        "history": {
+          "bytes": 1514,
+          "key": "unit41-structural-checkpoint-history-readback",
+          "sha256": "5cd6fe6027bb4670cca5b8b9a9e5dfe11ffb0130725d5fb69b59d67a4228341b",
+          "task": "24a2b26557584da0a9a8d1b00018be29"
+        },
+        "matching_history_sha256": "58729c2ad147fb9c45f893042c4b53e6a32993d78963d683a50a560956a5c6ef",
+        "structure": {
+          "bytes": 2564,
+          "key": "unit41-independent-structure",
+          "sha256": "f951c744c638d64a5618e6d03cd0e62a93214337b641bcf0a6f43ac11e66989a",
+          "task": "24a2b26557584da0a9a8d1b00018be29"
+        },
+        "structure_binding": "checkpoint receipt and matching history digests embedded in structure receipt"
+      },
+      "cold": {
+        "events": 275,
+        "failed_partial_archive": {
+          "bytes": 453198340,
+          "key": "unit41-failed-partial",
+          "sha256": "31e6f81964903e101e998824444e86606cf11dbff8107ba8ae0ff3c1222392da",
+          "task": "227e1d92b95840deb2790783da402f77"
+        },
+        "log": {
+          "bytes": 256141,
+          "key": "unit41-replay-log",
+          "sha256": "1979afd75b55bb04eb269690469953ce691a447f10c1a73f43775940eafc1cca",
+          "task": "227e1d92b95840deb2790783da402f77"
+        },
+        "ordinals": [
+          0,
+          274
+        ],
+        "progress_records": 273,
+        "runtime_manifest": {
+          "bytes": 42112,
+          "key": "actual-production-runtime-manifest",
+          "sha256": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57",
+          "task": "227e1d92b95840deb2790783da402f77"
+        },
+        "schedule_sha256": "ab0a7203a0d10d76853d3db7e7a971b454c22f25a45c051220695e763fa92cc9",
+        "slot_receipt": {
+          "bytes": 2784,
+          "key": "parallel-replay-registered-results",
+          "sha256": "496a7faea5e4356537c38a4889eea9895e7e21327be49608a7dd526bbebdbee3",
+          "task": "227e1d92b95840deb2790783da402f77"
+        }
+      },
+      "events": 310,
+      "final_interval": {
+        "events": 34,
+        "first": 276,
+        "last": 309,
+        "log": {
+          "bytes": 5512,
+          "key": "unit41-resume-log",
+          "sha256": "760f63fcd2f1387ab165a4c785a71351f8661af3a82a608896d438f81effe5c8",
+          "task": "ddca99cf430f41809f79b65fcb761f11"
+        },
+        "maximum_charged_state_updates": 652
+      },
+      "unit": 41
+    },
+    {
+      "bridge": {
+        "archive_member_verifying_worker_sha256": "c27d8395f45683db1fc009e7e4ed6dc86cc6af6c75e6d242737c26be10f12fab",
+        "event": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000276",
+        "event_receipt": {
+          "bytes": 279,
+          "key": "unit50-terminal.json",
+          "sha256": "4caeb358be527da88cbfc3b8a9928e47eb05131cea0fba0b329240558dcd3cb1",
+          "task": "a13901d7508e4f9ba3511070d90afa0c"
+        },
+        "first": 276,
+        "last": 276,
+        "original_database": {
+          "bytes": 1276178432,
+          "sha256": "fdcd1810a5e70c28e6c721ba752d28d3254b5e6e435f46d4825659bfb66c6113"
+        },
+        "output_database": {
+          "bytes": 1307516928,
+          "key": "unit50-diagnostic-copy.sqlite",
+          "sha256": "d075cd02eb751012f30d869b543a96b768ac5fed9f357c5538d1d7fc34622b50",
+          "task": "a13901d7508e4f9ba3511070d90afa0c"
+        },
+        "resume_package": {
+          "bytes": 511107,
+          "key": "unit50-resume-inputs",
+          "sha256": "3d860d756fb3ac42a8c979e1df1a48c6421f404156597588f7ee8afeec93ad34",
+          "task": "f1030b9bf0874e98ad14ce3f82ae5315"
+        },
+        "slot_receipt": {
+          "bytes": 1173,
+          "key": "unit50-slot-terminal",
+          "sha256": "7a0b3116662ca42217d764fe139a00adbe4362580a78afa2aae4a1f234a4d7e7",
+          "task": "a13901d7508e4f9ba3511070d90afa0c"
+        },
+        "task": "a13901d7508e4f9ba3511070d90afa0c"
+      },
+      "checkpoint_history_readback": {
+        "checkpoint": {
+          "bytes": 1307516928,
+          "key": "unit50-diagnostic-copy.sqlite",
+          "sha256": "d075cd02eb751012f30d869b543a96b768ac5fed9f357c5538d1d7fc34622b50",
+          "task": "a13901d7508e4f9ba3511070d90afa0c"
+        },
+        "checkpoint_events": 277,
+        "expanded_checkpoint_sha256": "d075cd02eb751012f30d869b543a96b768ac5fed9f357c5538d1d7fc34622b50",
+        "history": {
+          "bytes": 1354,
+          "key": "unit50-structural-checkpoint-history-readback",
+          "sha256": "8bae91911376c0923302c11bd54a7e8cfded59ef457f0c1d44e447f1d875e709",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "matching_history_sha256": "2edcc7b3ca7cf3126c9218d522ade31f8f4562634f496750e84d3c490c3701ec",
+        "structure": {
+          "bytes": 2027,
+          "key": "unit50-independent-structure",
+          "sha256": "d39f645c36236d689a6c27319ba79140e1d626417f8162b0636a395c7da97389",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "structure_binding": "checkpoint receipt and matching history digests embedded in structure receipt"
+      },
+      "cold": {
+        "events": 276,
+        "failed_partial_archive": {
+          "bytes": 466636301,
+          "key": "unit50-failed-partial",
+          "sha256": "e1daa7def074d823fa7e4334b1557cab74db692e696742d0259913c89baf6dcc",
+          "task": "3fa9e9b6ec6743cdacad4c72ee4b057a"
+        },
+        "log": {
+          "bytes": 256174,
+          "key": "unit50-replay-log",
+          "sha256": "162cd02d93ffed6e47f4ed2a780024f2c6b7af949fcc7f71f7414cea52d6254e",
+          "task": "3fa9e9b6ec6743cdacad4c72ee4b057a"
+        },
+        "ordinals": [
+          0,
+          275
+        ],
+        "progress_records": 273,
+        "runtime_manifest": {
+          "bytes": 42112,
+          "key": "actual-production-runtime-manifest",
+          "sha256": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57",
+          "task": "3fa9e9b6ec6743cdacad4c72ee4b057a"
+        },
+        "schedule_sha256": "b6c3bc9829aa7d582e008540f4d93c11fa3d4cf6029f2feb4d7289170cb93637",
+        "slot_receipt": {
+          "bytes": 3220,
+          "key": "parallel-replay-registered-results",
+          "sha256": "d0ee9f344041f67e941e495dc42e57d9a758477685afa659a16bb2f8352a5d8e",
+          "task": "3fa9e9b6ec6743cdacad4c72ee4b057a"
+        }
+      },
+      "events": 310,
+      "final_interval": {
+        "events": 33,
+        "first": 277,
+        "last": 309,
+        "log": {
+          "bytes": 6052,
+          "key": "unit50-slot-log",
+          "sha256": "9a5f79c45731eb1bfe9ad12e9bb67ec028ccd8e8a3226521206529d209433ed4",
+          "task": "f1030b9bf0874e98ad14ce3f82ae5315"
+        },
+        "maximum_charged_state_updates": 647
+      },
+      "unit": 50
+    },
+    {
+      "bridge": {
+        "event": "nominal-10hz:testoutput_CAV_data_2022-03-21-09-35-07_7:000068",
+        "event_receipt": {
+          "bytes": 245,
+          "key": "unit53-terminal.json",
+          "sha256": "349e05a1a887ed81277e39780d2efeb27ca252175945c5efeee65e10e517f45c",
+          "task": "54ed086dc150464687dae59f9973d601"
+        },
+        "first": 68,
+        "last": 68,
+        "original_database": {
+          "bytes": 292392960,
+          "sha256": "0d09ea49c7020ee9e5974757ae8086188b4ec1a398a9d11cb3469c424e272e09"
+        },
+        "output_database": {
+          "bytes": 312160256,
+          "key": "unit53-diagnostic-copy.sqlite",
+          "sha256": "750e0f3229392b536adc90e07c30f9b2d69ecb4f2533a0363269808c711aac36",
+          "task": "54ed086dc150464687dae59f9973d601"
+        },
+        "resume_package": {
+          "bytes": 8345,
+          "key": "unit53-resume-from68",
+          "sha256": "43723abb81c0caae539ff5f3986a961b92a75d969b1ae3f45427a7dba61ede0c",
+          "task": "2efb084ba12644a49c5e10c710f244d3"
+        },
+        "slot_receipt": {
+          "bytes": 1102,
+          "key": "unit53-slot-terminal",
+          "sha256": "d63f4e2edeaf1e691517be89933103813fc57338932d70a1f74afc72007ea382",
+          "task": "54ed086dc150464687dae59f9973d601"
+        },
+        "staged_input": {
+          "bytes": 74336063,
+          "key": "unit53-event68-inputs",
+          "sha256": "cb290fff151a68a702beb1ee60f35ed3f2b1b3ac6670a8853391b92b3bc862ea",
+          "task": "d56232d463424c0bbaba8f9c3038c641"
+        },
+        "task": "54ed086dc150464687dae59f9973d601",
+        "upstream_archive_member_readback_pending": true
+      },
+      "checkpoint_history_readback": {
+        "checkpoint": {
+          "bytes": 312160256,
+          "key": "unit53-diagnostic-copy.sqlite",
+          "sha256": "750e0f3229392b536adc90e07c30f9b2d69ecb4f2533a0363269808c711aac36",
+          "task": "54ed086dc150464687dae59f9973d601"
+        },
+        "checkpoint_events": 69,
+        "expanded_checkpoint_sha256": "750e0f3229392b536adc90e07c30f9b2d69ecb4f2533a0363269808c711aac36",
+        "history": {
+          "bytes": 1349,
+          "key": "unit53-structural-checkpoint-history-readback",
+          "sha256": "c4a4cb8b19e9e6ab07ef3d880625e1764826350df1fbe3d53f4f1344321cf6a3",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "matching_history_sha256": "b125182d9ceb41c74cf9f3178ec1b2335ef8d1515dee635b0f423eca42d43632",
+        "structure": {
+          "bytes": 1788,
+          "key": "unit53-independent-structure",
+          "sha256": "5848a5a60636f32ed64732eebfd4f567fe7f5539f0e37f016265b5dd8c006853",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "structure_binding": "same registered database, sequence and event count on the same verifier task"
+      },
+      "cold": {
+        "events": 68,
+        "failed_partial_archive": {
+          "bytes": 102359753,
+          "key": "unit53-failed-partial",
+          "sha256": "9fc777f3324e54e4db2c0615e7dc9b1b80cf9138722525cad1b2699cb9351740",
+          "task": "73ef4c7dfdf9478ab3c6e52a28661273"
+        },
+        "log": {
+          "bytes": 63093,
+          "key": "unit53-replay-log",
+          "sha256": "b198c9dc41cce34af18aaf3cba6a954a1077a5eb9e1a5851cdc27076c0745129",
+          "task": "73ef4c7dfdf9478ab3c6e52a28661273"
+        },
+        "ordinals": [
+          0,
+          67
+        ],
+        "progress_records": 65,
+        "runtime_manifest": {
+          "bytes": 42112,
+          "key": "actual-production-runtime-manifest",
+          "sha256": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57",
+          "task": "73ef4c7dfdf9478ab3c6e52a28661273"
+        },
+        "schedule_sha256": "9243c2e89140adf02da814780180d4ffb11852cf7152734b9bfdd7962c260aa9",
+        "slot_receipt": {
+          "bytes": 3218,
+          "key": "parallel-replay-registered-results",
+          "sha256": "1760280730cc56cb253322db132d10915ce847a56140b91d352dd06b250b2c3c",
+          "task": "73ef4c7dfdf9478ab3c6e52a28661273"
+        }
+      },
+      "events": 375,
+      "final_interval": {
+        "events": 306,
+        "first": 69,
+        "last": 374,
+        "log": {
+          "bytes": 36236,
+          "key": "unit53-resume-log",
+          "sha256": "7923caedaf1fd2df4970d60869fa9ce479e79ce0ea5c360483a8f2ebf8136e69",
+          "task": "f1030b9bf0874e98ad14ce3f82ae5315"
+        },
+        "maximum_charged_state_updates": 16886
+      },
+      "unit": 53
+    },
+    {
+      "bridge": {
+        "archive_member_verifying_worker_sha256": "e8b8ae65c2a6c18b479ba3417e4a31d111200b364ca3f6a9ecb969662774acd4",
+        "event": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000285",
+        "event_receipt": {
+          "bytes": 279,
+          "key": "unit59-terminal.json",
+          "sha256": "538acc2a9acc0911853fcec40655b88eda1dc718aace891f28dbbf177152c2ff",
+          "task": "a13901d7508e4f9ba3511070d90afa0c"
+        },
+        "first": 285,
+        "last": 285,
+        "original_database": {
+          "bytes": 1238245376,
+          "sha256": "c75afc366da498fad4747c5eade8e9afa59a9afc23d0587ed07556e874f74209"
+        },
+        "output_database": {
+          "bytes": 1267269632,
+          "key": "unit59-diagnostic-copy.sqlite",
+          "sha256": "eed7df5fee01e0b2bf7df87720d49b440e69db0e9dea08a0d18b9092be07107e",
+          "task": "a13901d7508e4f9ba3511070d90afa0c"
+        },
+        "resume_package": {
+          "bytes": 511077,
+          "key": "unit59-resume-inputs",
+          "sha256": "96cbc46db6e8762a3479cc27a9190747f7ed7179bbb7de5449b915d55144305a",
+          "task": "f1030b9bf0874e98ad14ce3f82ae5315"
+        },
+        "slot_receipt": {
+          "bytes": 1173,
+          "key": "unit59-slot-terminal",
+          "sha256": "802e958cbc8b9ad5749627d1279b13f2c74574e839b2796891b12fcdfe92d242",
+          "task": "a13901d7508e4f9ba3511070d90afa0c"
+        },
+        "task": "a13901d7508e4f9ba3511070d90afa0c"
+      },
+      "checkpoint_history_readback": {
+        "checkpoint": {
+          "bytes": 1267269632,
+          "key": "unit59-diagnostic-copy.sqlite",
+          "sha256": "eed7df5fee01e0b2bf7df87720d49b440e69db0e9dea08a0d18b9092be07107e",
+          "task": "a13901d7508e4f9ba3511070d90afa0c"
+        },
+        "checkpoint_events": 286,
+        "expanded_checkpoint_sha256": "eed7df5fee01e0b2bf7df87720d49b440e69db0e9dea08a0d18b9092be07107e",
+        "history": {
+          "bytes": 1354,
+          "key": "unit59-structural-checkpoint-history-readback",
+          "sha256": "c290f120972c3b7c09973e6a6cfc934f0fc62f961910ea5958318f09ed109ddf",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "matching_history_sha256": "7513b3f3fbc97971502d416a3485542c700987bc1cba05668606770cbf6df29e",
+        "structure": {
+          "bytes": 2566,
+          "key": "unit59-independent-structure",
+          "sha256": "804b2f945ec6c3dce2cdbe9affc59d959411bab1aa09ff20d5b5172effb431f2",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "structure_binding": "checkpoint receipt and matching history digests embedded in structure receipt"
+      },
+      "cold": {
+        "events": 285,
+        "failed_partial_archive": {
+          "bytes": 446141653,
+          "key": "unit59-failed-partial",
+          "sha256": "09fff7c814181517771ddf78ae9d179f1bd6163c90a992d297616f78f8bfdf91",
+          "task": "10a937b0a54e4781946c0c1676b259ea"
+        },
+        "log": {
+          "bytes": 265429,
+          "key": "unit59-replay-log",
+          "sha256": "9a71448cab2b959c002dfb34bf82bb3adeb888fdf6b193ee606db339cf9f8a9e",
+          "task": "10a937b0a54e4781946c0c1676b259ea"
+        },
+        "ordinals": [
+          0,
+          284
+        ],
+        "progress_records": 283,
+        "runtime_manifest": {
+          "bytes": 42112,
+          "key": "actual-production-runtime-manifest",
+          "sha256": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57",
+          "task": "10a937b0a54e4781946c0c1676b259ea"
+        },
+        "schedule_sha256": "fc7bc96004152a64bf96f58fd9913dac6dd0530945ea8f3c4b509ba98c90595a",
+        "slot_receipt": {
+          "bytes": 3220,
+          "key": "parallel-replay-registered-results",
+          "sha256": "a29e7ba72ff6d3b8ce0f482a4e97d169b256b501cba11763d9d8a5c0738c2122",
+          "task": "10a937b0a54e4781946c0c1676b259ea"
+        }
+      },
+      "events": 310,
+      "final_interval": {
+        "events": 24,
+        "first": 286,
+        "last": 309,
+        "log": {
+          "bytes": 4693,
+          "key": "unit59-slot-log",
+          "sha256": "4dce6122cfa7214d378c59bc812d4d5dd95f37533d6b82eaeeb34f6e090f4111",
+          "task": "f1030b9bf0874e98ad14ce3f82ae5315"
+        },
+        "maximum_charged_state_updates": 690
+      },
+      "unit": 59
+    },
+    {
+      "bridge": {
+        "archive_member_verifying_worker_sha256": "402cd2094dd07762b93ebbd1a68324d972467fa531d244e8e1e83c3e74edc6fc",
+        "event": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000285",
+        "event_receipt": {
+          "bytes": 279,
+          "key": "unit68-terminal.json",
+          "sha256": "2104327d1c84712da09352332b3c32f7453078e005bf82fa9312cf1b806c4b5c",
+          "task": "a13901d7508e4f9ba3511070d90afa0c"
+        },
+        "first": 285,
+        "last": 285,
+        "original_database": {
+          "bytes": 1251975168,
+          "sha256": "2a867dcab245c1b083e2bfe5c091de5d022376f8ce4622e46a71a86fe18bff1c"
+        },
+        "output_database": {
+          "bytes": 1281597440,
+          "key": "unit68-diagnostic-copy.sqlite",
+          "sha256": "297f260c26022032a6158ac87cf7061bcbb69e3ce937364d5561f8b782ef3e8f",
+          "task": "a13901d7508e4f9ba3511070d90afa0c"
+        },
+        "resume_package": {
+          "bytes": 511124,
+          "key": "unit68-resume-inputs",
+          "sha256": "f58702d9ac54e9b9bdc163af8fcbe3b40e219398a558b97c8f72bcdbcc5ba211",
+          "task": "f1030b9bf0874e98ad14ce3f82ae5315"
+        },
+        "slot_receipt": {
+          "bytes": 1173,
+          "key": "unit68-slot-terminal",
+          "sha256": "a16aa8a2f004da8179a433b3e58aa213ce1c07577235382808cf8aac2af0f412",
+          "task": "a13901d7508e4f9ba3511070d90afa0c"
+        },
+        "task": "a13901d7508e4f9ba3511070d90afa0c"
+      },
+      "checkpoint_history_readback": {
+        "checkpoint": {
+          "bytes": 1281597440,
+          "key": "unit68-diagnostic-copy.sqlite",
+          "sha256": "297f260c26022032a6158ac87cf7061bcbb69e3ce937364d5561f8b782ef3e8f",
+          "task": "a13901d7508e4f9ba3511070d90afa0c"
+        },
+        "checkpoint_events": 286,
+        "expanded_checkpoint_sha256": "297f260c26022032a6158ac87cf7061bcbb69e3ce937364d5561f8b782ef3e8f",
+        "history": {
+          "bytes": 1354,
+          "key": "unit68-structural-checkpoint-history-readback",
+          "sha256": "0233d5db8d9e1144295bfd6775481d0a44ca3430198dc2d617a16aa9268d678a",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "matching_history_sha256": "4dd1def5ef500519953af0dc49ae2acf2ca6c0f956768e6ee78219a9dc3f1f39",
+        "structure": {
+          "bytes": 2565,
+          "key": "unit68-independent-structure",
+          "sha256": "8117e33a327763964b90144c3273d69693baf10b71d366e207de057328c3836a",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "structure_binding": "checkpoint receipt and matching history digests embedded in structure receipt"
+      },
+      "cold": {
+        "events": 285,
+        "failed_partial_archive": {
+          "bytes": 451867855,
+          "key": "unit68-failed-partial",
+          "sha256": "df4fe1e7c3344c17a9d31b5660e2f234f14da228558d870be25e36e3b69e9c51",
+          "task": "4c619ddc324d4106965fbe123a97c050"
+        },
+        "log": {
+          "bytes": 265407,
+          "key": "unit68-replay-log",
+          "sha256": "c615135b5852651ca90199ac871558d5f596967907515a755d25e0488498264e",
+          "task": "4c619ddc324d4106965fbe123a97c050"
+        },
+        "ordinals": [
+          0,
+          284
+        ],
+        "progress_records": 283,
+        "runtime_manifest": {
+          "bytes": 42112,
+          "key": "actual-production-runtime-manifest",
+          "sha256": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57",
+          "task": "4c619ddc324d4106965fbe123a97c050"
+        },
+        "schedule_sha256": "93a3ee2c89410737b99970e741b97dc26a39f88a1ab8addfa22ab35b153fe322",
+        "slot_receipt": {
+          "bytes": 3219,
+          "key": "parallel-replay-registered-results",
+          "sha256": "d717c15cd9e56830085608f2859b4bdb14bd47b3eb98ea805f3175548a83c694",
+          "task": "4c619ddc324d4106965fbe123a97c050"
+        }
+      },
+      "events": 310,
+      "final_interval": {
+        "events": 24,
+        "first": 286,
+        "last": 309,
+        "log": {
+          "bytes": 4693,
+          "key": "unit68-slot-log",
+          "sha256": "3f23632260d624611c0cfec51291cbb1c25e3cd155c38f99e4337dae9eed32e5",
+          "task": "f1030b9bf0874e98ad14ce3f82ae5315"
+        },
+        "maximum_charged_state_updates": 683
+      },
+      "unit": 68
+    },
+    {
+      "bridge": {
+        "additional_events": {
+          "first": 288,
+          "journal": {
+            "bytes": 3795,
+            "key": "unit77-event287-log",
+            "sha256": "8da84764881f06b08377ff97e7fc0d0e05d8b9f08930d287994f372f851b076f",
+            "task": "1b0a4e8285454207880860569fde33ed"
+          },
+          "last": 295,
+          "task": "1b0a4e8285454207880860569fde33ed"
+        },
+        "event": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000287",
+        "event_receipt": {
+          "bytes": 555,
+          "key": "unit77-terminal.json",
+          "sha256": "132fcba1f9a6b665df1545f8faa82307001b76369ddbf539e70fb60199262d67",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "first": 287,
+        "last": 295,
+        "original_archive_member_readback": {
+          "bytes": 868,
+          "key": "unit77-source-readback",
+          "sha256": "8ca474209bcba9fef4082069b911db2c3e2692e6c13eddb5129a2b7e6b98f100",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "original_database": {
+          "bytes": 1253441536,
+          "sha256": "015e8f311756ea13ce310e91ea8dd881f478ddcaa5fbf3ed719b3ee1a56ee55c"
+        },
+        "output_database": {
+          "bytes": 1283219456,
+          "key": "unit77-diagnostic-copy.sqlite",
+          "sha256": "4b941b0e594dec54693a8771f791459aa68b1f27c66d6c0f29c97f9ea3184c0a",
+          "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+        },
+        "resume_package": {
+          "bytes": 612092,
+          "key": "unit77-from295-candidate",
+          "sha256": "b72499364a87d7101bcf9bb85b6174b23971997e595e6a06f1ede67fab79ff1f",
+          "task": "56a4a9aa6a9a4eaaad6030f823b577b3"
+        },
+        "task": "fe03fffd66d84eaf9914e7e3b348eeb9"
+      },
+      "checkpoint_history_readback": {
+        "checkpoint": {
+          "bytes": 388709730,
+          "key": "unit77-resume-partial",
+          "sha256": "603aea23b1310dcf68a81bd0f4d2420cf7113b4dd825b8a64aa34dc66e676418",
+          "task": "1b0a4e8285454207880860569fde33ed"
+        },
+        "checkpoint_events": 296,
+        "expanded_checkpoint_sha256": "063bda5a9ed052e833f327febbd9a01712171afba13cc4cf598bf6e1bab51a0b",
+        "history": {
+          "bytes": 1345,
+          "key": "unit77-structural-checkpoint-history-readback",
+          "sha256": "5e75dbc80fbed878dc0bc1ab22e20a116cb481daab58bdb80ea7d14fdc7a71c2",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "matching_history_sha256": "e3908faf92997fcf479ec7495aa32988fb12e2588ea8786b17c6093949a15c7f",
+        "structure": {
+          "bytes": 2564,
+          "key": "unit77-independent-structure",
+          "sha256": "5e4a3fff5435a128b4f0a364f09637e41f46b0f474b3f54799ee81ffa723c1d3",
+          "task": "e1a36665840a4ef58a544bdb144cb91b"
+        },
+        "structure_binding": "checkpoint receipt and matching history digests embedded in structure receipt"
+      },
+      "cold": {
+        "events": 287,
+        "failed_partial_archive": {
+          "bytes": 454909558,
+          "key": "unit77-failed-partial",
+          "sha256": "c0f0588eb4a656abc02dc311547b7cc2a2b3602e3bc917159d5bd0e0f9c4e8ca",
+          "task": "65ca3f2c212748feb036b2bccb3ecf26"
+        },
+        "log": {
+          "bytes": 265377,
+          "key": "unit77-replay-log",
+          "sha256": "00ab4c96280f9ba8ec6932058e2ecdba49160903461c9d60f36d0276ccfd117a",
+          "task": "65ca3f2c212748feb036b2bccb3ecf26"
+        },
+        "ordinals": [
+          0,
+          286
+        ],
+        "progress_records": 283,
+        "runtime_manifest": {
+          "bytes": 42112,
+          "key": "actual-production-runtime-manifest",
+          "sha256": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57",
+          "task": "65ca3f2c212748feb036b2bccb3ecf26"
+        },
+        "schedule_sha256": "b8966edb42ae7136edbc6e203a839a6872af4fb6a7be5d5bf62b95a3b9524a64",
+        "slot_receipt": {
+          "bytes": 2786,
+          "key": "parallel-replay-registered-results",
+          "sha256": "3d71937ca08b62b8ba299b7d4a5dc9e890fca685d6815cc2a7a8dc555cf14325",
+          "task": "65ca3f2c212748feb036b2bccb3ecf26"
+        }
+      },
+      "events": 310,
+      "final_interval": {
+        "events": 14,
+        "first": 296,
+        "last": 309,
+        "log": {
+          "bytes": 2492,
+          "key": "unit77-event296-log",
+          "sha256": "71371117fbf1c69b3a96eee3c1e61b733807084d8668674ec83dcd5eb051b912",
+          "task": "f52c6ced44f34150b40cbcf46d021a87"
+        },
+        "maximum_charged_state_updates": 673
+      },
+      "unit": 77
+    }
+  ],
+  "upstream_archive_member_readback_pending": [
+    53
+  ]
+}
