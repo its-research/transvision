@@ -1,0 +1,68 @@
+{
+  "kind": "bounded_goal_verified_wait_v1",
+  "at": "2026-10-30T02:47:31.346049+08:00",
+  "classification": "verified_wait",
+  "goal_complete": false,
+  "new_scientific_acceptance": false,
+  "live_handles_confirmed": {
+    "clearml_task": "18abed2123c14d63ac411ec7ea6ba611",
+    "clearml_status": "in_progress",
+    "local_fresh_PID": 98880,
+    "local_source_reader_PID": 87409,
+    "source_SSH_PID": 87451
+  },
+  "new_task_start_stop_restart_calls": 0,
+  "latest_0010_phase_coverage": {
+    "numeric": {
+      "completed": 74974,
+      "expected": 74974,
+      "started": 74974,
+      "phase_only_not_whole_sequence_acceptance": true
+    },
+    "trajectory": {
+      "completed": 23102,
+      "expected": 74974,
+      "started": 23102,
+      "phase_only_not_whole_sequence_acceptance": true
+    }
+  },
+  "numeric_wall_seconds": 15480.353246251121,
+  "CPU_seconds": 15475.140000000001,
+  "local0066_latest_completed_component": {
+    "at": "2026-10-30T02:39:24.744971+08:00",
+    "sequence_id": "0066",
+    "stage": "fresh_state",
+    "wall_seconds": 2504.7752396659926,
+    "CPU_seconds": 13729.249434,
+    "progress": {
+      "sequence": "0066",
+      "component": 132,
+      "states": 64383,
+      "events": 0,
+      "predictions": 0,
+      "max_abs_error": 9.419715008007756e-12
+    }
+  },
+  "source_transfer_latest": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 17817927707,
+    "expected_archive_bytes": 67082228644,
+    "verified_file_members": 5,
+    "wall_seconds": 5070.560468095995,
+    "numeric_use_admitted": false,
+    "observed_at": 1793299634.2130756
+  },
+  "evidence": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/attempt-observation-20261030T024650455525.summary.json",
+      "bytes": 25781,
+      "sha256": "592c11ab3d99f36d6106b5c6d8a91118e2edaf70c31751588b24f68361acc385"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/five-scope-progress-20261030T024639111307.json",
+      "bytes": 162828,
+      "sha256": "88bdb4c84ef5052913e26cb24948a42ed3bc6f019cba0ff87b406bc2743e60a4"
+    }
+  ],
+  "next_action": "Collect original final reports only when produced; keep source transfer, serial audit and3090 eight-process run; pending new-control grants are not inferred from goal continuations."
+}

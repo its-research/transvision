@@ -1,0 +1,45 @@
+{
+  "task_id": "dd343428c89e4f80acf68b3c501043ff",
+  "status": "queued",
+  "old_task": "36eaa02cf66240819b4d9c85a605be73",
+  "preservation_task": "abc0dfb339b84754a8cbe8fe216ccc67",
+  "teacher_untouched": true,
+  "production_untouched": true,
+  "plan": {
+    "free_filesystem_reserve_bytes": 8589934592,
+    "input_admission_artifact": {
+      "bytes": 27867,
+      "sha256": "b8930c4b74866f69e8f419b2994a1768a4b302440c5e687a8999946aee19b29d"
+    },
+    "input_admission_task": "dd9cbfd2406542beab010b77533856b1",
+    "job_artifact": {
+      "bytes": 170355,
+      "sha256": "822b4515897d5b3e8e9a678d1a94c852c5f7169162bbf8123348f6e13aaabae2"
+    },
+    "minimum_available_memory_bytes": 17179869184,
+    "runner_sha256": "2a70cf24c3cbec08062000436807d816a208e0af63aeb13dd1447b7368dbf3f0",
+    "optimized_bundle": {
+      "bytes": 5955,
+      "sha256": "b75e200cafc0a9eca78890732292ecd0e6aac2cb37bdc060545a5968bcf709ca"
+    },
+    "optimized_sources": {
+      "original_oracle.py": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58",
+      "optimized_fresh.py": "c1c332bc7a7c0d9b1e136a9c57a4045eff7de9048a5c4915c5b16251bb30e9f4",
+      "integration.py": "84394cb496b4dd7d49c53cb829bafaa1e449a686bbc5ce727bde81ea15f59779"
+    },
+    "preservation_task": "abc0dfb339b84754a8cbe8fe216ccc67",
+    "preserved_reports": {
+      "bytes": 32931,
+      "sha256": "9f6d208ace9712854232de151019956b223dbafe60fa9c78df18b39b274c89aa"
+    }
+  },
+  "created_at": "2026-10-21T05:54:36.360820+00:00",
+  "prepared_and_read_back": true,
+  "stop_requested_at": "2026-10-21T05:55:45.635007+00:00",
+  "old_status": "stopped",
+  "overlap_workers_clear": [
+    "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+    "10.100.34.18-A100:gpu4,5,6,7"
+  ],
+  "enqueue_requested_at": "2026-10-21T05:56:13.809061+00:00"
+}

@@ -1,0 +1,107 @@
+{
+  "local_dependencies": {
+    "Python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+    "NumPy": "2.3.5",
+    "Pillow": "12.3.0",
+    "native_Linux_versions_not_claimed": true
+  },
+  "scope": "local synthetic frozen-method software controls only",
+  "controls": [
+    {
+      "name": "aug_channels3_views1",
+      "all_fields_bytes_layout_equal": true,
+      "RNG_equal": true,
+      "reader_call_order_equal": true,
+      "original_loader_setting_preserved": true
+    },
+    {
+      "name": "aug_channels3_views2",
+      "all_fields_bytes_layout_equal": true,
+      "RNG_equal": true,
+      "reader_call_order_equal": true,
+      "original_loader_setting_preserved": true
+    },
+    {
+      "name": "aug_channels4_views1",
+      "all_fields_bytes_layout_equal": true,
+      "RNG_equal": true,
+      "reader_call_order_equal": true,
+      "original_loader_setting_preserved": true
+    },
+    {
+      "name": "aug_channels4_views2",
+      "all_fields_bytes_layout_equal": true,
+      "RNG_equal": true,
+      "reader_call_order_equal": true,
+      "original_loader_setting_preserved": true
+    },
+    {
+      "name": "no_augmentation_original_float32_retained",
+      "all_fields_bytes_layout_equal": true,
+      "RNG_equal": true,
+      "reader_call_order_equal": true,
+      "original_loader_setting_preserved": true
+    },
+    {
+      "name": "original_to_float_false_route_retained",
+      "all_fields_bytes_layout_equal": true,
+      "RNG_equal": true,
+      "reader_call_order_equal": true,
+      "original_loader_setting_preserved": true
+    },
+    {
+      "name": "identity_augmentation_uint8_full_value_range",
+      "all_fields_bytes_layout_equal": true,
+      "RNG_equal": true,
+      "reader_call_order_equal": true,
+      "original_loader_setting_preserved": true
+    },
+    {
+      "name": "full_resolution_1080x1920_to544x960",
+      "all_fields_bytes_layout_equal": true,
+      "RNG_equal": true,
+      "reader_call_order_equal": true,
+      "original_loader_setting_preserved": true
+    },
+    {
+      "name": "reject_non_uint8_decoder_output",
+      "passed": true
+    },
+    {
+      "name": "reject_changed_frozen_source_SHA",
+      "passed": true
+    },
+    {
+      "name": "all256_uint8_values_exact_float32_roundtrip",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "synthetic_single_image_peak_diagnostic": {
+    "original": {
+      "Python_tracemalloc_peak_bytes": 43686612,
+      "shared_wall_seconds": 0.014451042050495744
+    },
+    "candidate": {
+      "Python_tracemalloc_peak_bytes": 25024324,
+      "shared_wall_seconds": 0.011484874994494021
+    }
+  },
+  "original_to_candidate_source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/fused-image-prefix-candidate-20261030/fused_prefix.py",
+    "sha256": "fddf67c9e401e658da0c91dfeb54802b82aa484856f10c45f03c9777b99f53ec"
+  },
+  "frozen_sources": {
+    "loading.py": "4881cda9912b866865649b60dade35f233f7f2a339d8718eed8e597109dd93f9",
+    "augment.py": "ba7d980380e459fe9074d9edc5ba721e5fb6a14d7f61c9237bd335ca780b1a2e"
+  },
+  "original_numeric_methods_reused": true,
+  "real_dataset_decoded": false,
+  "Linux_pipeline_or_original192workers_qualified": false,
+  "native_model_or_optimizer_run": false,
+  "OOM_fixed": false,
+  "formal_same_resource_comparison": false,
+  "remote_calls": 0,
+  "teacher_modified": false,
+  "original_model_budget_tolerances_unchanged": true
+}

@@ -1,0 +1,76 @@
+{
+  "status": "metadata_admitted_original_payload_transfer_in_progress",
+  "authorization_date": "2026-11-26",
+  "authorization": "批准按条件传输及完整核验一次",
+  "attempt_started": true,
+  "payload_started_at_utc": "2026-11-26T08:33:52.583700+00:00",
+  "active_exec_session": 27213,
+  "remote_progress": "/run/media/lbin/data/recover-before-fuse/DMSTrack-warmup-memory-20261126/original-inputs-stage-v1/payload-progress.json",
+  "remote_terminal": "/run/media/lbin/data/recover-before-fuse/DMSTrack-warmup-memory-20261126/original-inputs-stage-v1/payload-result.json",
+  "do_not_resubmit_or_restart": true,
+  "destination": "lbin@10.100.11.216:/run/media/lbin/data/recover-before-fuse/DMSTrack-warmup-memory-20261126/original-inputs-stage-v1",
+  "Mac_role": "read and stream unchanged file bytes; record source stat before and after; no hashing or computation",
+  "receiver_role": "new exclusive data directory; exact lengths and EOF; SHA256 before acceptance; preserve all failures",
+  "automatic_retry": false,
+  "teacher2027_remains_stopped": true,
+  "metadata_protocol": "receive each selected metadata file twice, require identical bytes and record SHA on 216; newly computed metadata SHA is not misrepresented as a historical registered SHA",
+  "metadata_bytes": 10866389,
+  "payload_bytes": 7754416961,
+  "logical_file_bytes": 7765283350,
+  "metadata": [
+    {
+      "name": "restore-input-binding.json",
+      "source": "/Volumes/Data/transvision/docs/recover-before-fuse/DMSTrack-cost-112-20261008T044758160000Z/restore-input-binding.json",
+      "bytes": 8514991
+    },
+    {
+      "name": "source-restoration-byte-binding.json",
+      "source": "/Volumes/Data/transvision/docs/recover-before-fuse/DMSTrack-cost-112-20261008T044758160000Z/source-restoration-byte-binding.json",
+      "bytes": 250
+    },
+    {
+      "name": "complete-original-GPU-output-archive-manifest.json",
+      "source": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-public-author-native-asset-acquisition-20261006T214405929601Z/original-full-native-GPU-complete-owned-path-bindings-20261007T083754739520Z/complete-original-GPU-output-archive-manifest.json",
+      "bytes": 2350518
+    },
+    {
+      "name": "complete-original-GPU-full-output-byte-readback.json",
+      "source": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-public-author-native-asset-acquisition-20261006T214405929601Z/original-full-native-GPU-complete-owned-path-bindings-20261007T083754739520Z/complete-original-GPU-full-output-byte-readback.json",
+      "bytes": 630
+    }
+  ],
+  "payloads": [
+    {
+      "name": "original-author-source.tar.gz",
+      "source": "/Volumes/Data/transvision/docs/recover-before-fuse/DMSTrack-cost-112-20261008T044758160000Z/original-author-source.tar.gz",
+      "bytes": 541238214,
+      "sha256": "7d5e029a37419ffa41eb6b658e890cbfa96980a4d15ecd32a111f6fceecb154b"
+    },
+    {
+      "name": "model_1_epoch_3.pth",
+      "source": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-public-author-native-asset-acquisition-20261006T214405929601Z/checkpoints/model_1_epoch_3.pth",
+      "bytes": 444524735,
+      "sha256": "24719a50a40fef25e235adfc01e1a5a73b1a55ff61130a96f77b31827bdc1363"
+    },
+    {
+      "name": "model_ego_epoch_3.pth",
+      "source": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-public-author-native-asset-acquisition-20261006T214405929601Z/checkpoints/model_ego_epoch_3.pth",
+      "bytes": 444524735,
+      "sha256": "abbe9ea5d8b48823a8237d660a7737da56f2f1d04e3ad1da870d050697f8cbc8"
+    },
+    {
+      "name": "no_fusion_keep_all.zip",
+      "source": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-public-author-native-asset-acquisition-20261006T214405929601Z/native-feature-archives/no_fusion_keep_all.zip",
+      "bytes": 6324129277,
+      "sha256": "c71996a1f9c36dd3a78eed38664b6530ded82255cd4754a93379ea27eedb8196"
+    }
+  ],
+  "gates": [
+    "original Python and frozen dependency environment first qualified",
+    "data mount and available bytes freshly checked; minimum 64 GiB reserve in addition to staged inputs and declared expanded inputs/outputs",
+    "metadata author commit, archive binding and all three model/feature asset size/SHA fields match frozen constants",
+    "original reference retains 1993 frames and nine sequences; transfer is not numerical qualification",
+    "original four payloads full SHA256 and exact byte lengths, full archive/member qualification before model execution",
+    "no source deletion, no replacement of existing files, no task stop/restart"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "at": "2026-10-29T13:07:50.737671+08:00",
+  "kind": "preserved_failure_full_small_artifact_readback",
+  "source_attempt": "teacher1337-sequence0010-payload-cache-retry",
+  "container_ID": "d53431ffb8229e7fbbb9c5c7daf8b4ef26b59ccd8e97a580285bfbf80ffc0791",
+  "state": {
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 1,
+    "Error": "",
+    "StartedAt": "2026-10-28T23:33:41.065061069Z",
+    "FinishedAt": "2026-10-29T03:33:41.458398878Z"
+  },
+  "observed_at": 1793244875.280644,
+  "observed_timezone": "UTC epoch in SSH record; docker timestamps UTC",
+  "StartedAt_BJT": "2026-10-29T07:33:41.065061+08:00",
+  "FinishedAt_BJT": "2026-10-29T11:33:41.458398+08:00",
+  "wall_seconds": 14400.393337,
+  "numeric_elapsed_seconds": 14400.002931997005,
+  "original_wall_limit_seconds": 14400,
+  "latest_production": {
+    "stage": "independent_teacher_full_search_trajectory",
+    "completed_events": 100,
+    "total_events": 124,
+    "ETA_seconds": null,
+    "ETA_reason": "prefix sizes and label counts vary",
+    "observed_at": 1793243593.1988735
+  },
+  "final_CPU_seconds": null,
+  "last_observed_CPU_seconds": 14944.389451,
+  "last_CPU_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T113057.json",
+    "bytes": 325674,
+    "sha256": "05ae3fb547091d3b1e7331c9839d250e00c9abe736b1cf8d0c4e9c5fb5a09412"
+  },
+  "failure": {
+    "contract_sha256": "82894d642f9e10a935488b298c99478075789262b1fb93236873f54e35ba90de",
+    "sequence_id": "0010",
+    "seed": 1337,
+    "task_id": "da292c8e4a084b689f8b1daedbc42cbd",
+    "resources": {
+      "CPU_affinity_observed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "MemAvailable_observed": 31175909376,
+      "RLIMIT_AS_observed": [
+        -1,
+        -1
+      ],
+      "CPU_cgroup_observed": "max 100000",
+      "RAM_cgroup_observed": "max",
+      "BLAS_environment_observed": {
+        "OMP_NUM_THREADS": null,
+        "OPENBLAS_NUM_THREADS": null,
+        "MKL_NUM_THREADS": null
+      },
+      "output_free_bytes": 14849798144,
+      "new_CPU_RAM_affinity_BLAS_or_CUDA_limits_added": false
+    },
+    "full_teacher_target_acceptance": false,
+    "full_cohort_provenance_accepted": false,
+    "paper_performance_complete": false,
+    "scientific_acceptance": false,
+    "status": "failed",
+    "error_type": "TimeoutError",
+    "error": "original 14400-second admission bound reached",
+    "elapsed_seconds": 14400.002931997005
+  },
+  "small_files": {
+    "preflight_retry0010.py": {
+      "bytes": 4599,
+      "sha256": "34986ddaea6782046d49b8a1d5db0699b74e101e8470f3d1e3d599259bb1a153"
+    },
+    "Mac_transport.json": {
+      "bytes": 3140,
+      "sha256": "a1895e874aa9b41092e20c5e76afbce7282a2ecec22a4dca9e1cc8af77da428e"
+    },
+    "Linux_transport.json": {
+      "bytes": 1391,
+      "sha256": "f0c569d46bea98ebd398bc14e34bc4913d6005c70aa42d3be98ea01674c9e7d8"
+    },
+    "source-readback-20261028T202237.json": {
+      "bytes": 3184,
+      "sha256": "655e905f80ff6f2d6c431f895637542d6f703c5c5d712d7f32095f3ba53b6c68"
+    },
+    "source-stage-manifest.json": {
+      "bytes": 6284,
+      "sha256": "2f3298948175aabf021f090a768071b2ac74e16aa3b3ee421544959e3eab236e"
+    },
+    "stage-admission.json": {
+      "bytes": 470,
+      "sha256": "5e42724d518fd83827d34d270d7357c51369f389e5bb75972de89a259e6b86b8"
+    },
+    "numeric-request.json": {
+      "bytes": 237,
+      "sha256": "ed2e9141ccc388061f3c7c73e09089c7261f29a2ad86ad3153524406f007a07f"
+    },
+    "seed1337-cache-admission-constructor-inputs.json": {
+      "bytes": 6623,
+      "sha256": "85d9b2fcb8e02fc841dea9984d90fe23b9e2914a168eb25df383f08d88825b1f"
+    },
+    "sequence0010-payload-cache-retry-contract.json": {
+      "bytes": 6787,
+      "sha256": "82894d642f9e10a935488b298c99478075789262b1fb93236873f54e35ba90de"
+    },
+    "preflight-request.json": {
+      "bytes": 237,
+      "sha256": "c9b939f94750e1caa8249f82af4a7d445973a110256c1abcfd7bd021b7fcad87"
+    },
+    "real-source-byte-receipt.json": {
+      "bytes": 28256,
+      "sha256": "023cfbbef804b03965c572ec52e939789a9645a52247ce6da049cfc44647875d"
+    },
+    "stage-complete.json": {
+      "bytes": 270,
+      "sha256": "6f3d8fcd309fe0c73f0dfd5718814e235dd7cdf251acbc579c8693a093682ea2"
+    },
+    "numeric-launch.json": {
+      "bytes": 2813,
+      "sha256": "6325a5678c8986cac97329292272e741374a97dfc49f01c455dde9ffcea08beb"
+    },
+    "original-oracle-container-probe-files.json": {
+      "bytes": 12509,
+      "sha256": "b0f8a69a11f9a677f55470af50834f59dc3d0f8f632aa488893cd6d864e19a47"
+    },
+    "preflight-complete.json": {
+      "bytes": 3611,
+      "sha256": "0eab092c683effcfded57741704878de94f81d5401b88060489e618486674e5b"
+    },
+    "preflight-launch.json": {
+      "bytes": 2654,
+      "sha256": "78c59b218754dd0a0c51a6c086dfd63aa6966b62021d9f6b1be7d9a6ed9ed63b"
+    },
+    "real-database-storage-readback.json": {
+      "bytes": 49037,
+      "sha256": "e681a5760edc23e0801b01b711f0d17ab69533ac4d15fba05844e651313c5888"
+    },
+    "run_sequence0010_payload_cache_retry.py": {
+      "bytes": 15460,
+      "sha256": "02e401daf5fd5aa01432efe13e0563cb1d6d2cf3d68aae1524f172885b70aef9"
+    },
+    "real-sealed-storage.json": {
+      "bytes": 336,
+      "sha256": "ba4572ade88e892bac5bbf1352f28285f78db149f83e22854f92651aafb3a3e2"
+    },
+    "runtime/verify_compact_teacher_collection.py": {
+      "bytes": 9685,
+      "sha256": "ed4df7fc528e46406cbcb3f25a1fe744de336a6a21bcfbfd75240071acdc7aa4"
+    },
+    "runtime/compact_teacher_oracle_adapter.py": {
+      "bytes": 3548,
+      "sha256": "8fe811b32ba8a1e41813184a90f5eebb58335f06799affc7b485fb65ed24cdcb"
+    },
+    "runtime/verify0010_source_binding.py": {
+      "bytes": 2231,
+      "sha256": "067d73cd3badc080fd3cb924a2476e08bf785b0a1b9f40f5c39dbf05a15d12ce"
+    },
+    "runtime/compact_teacher_reader.py": {
+      "bytes": 8030,
+      "sha256": "99e985781b8b3edaafe45ac2d310684ba5a28d057ac3d89496912796b07b23cd"
+    },
+    "output/verification/independent-storage.json": {
+      "bytes": 1234,
+      "sha256": "2c96c1a82484dfa68fe623c6a4064633fbd1d56c6302025d666bbe3ea86c9608"
+    },
+    "output/verification/failure.json": {
+      "bytes": 1113,
+      "sha256": "38975ffb286229fd3c78d2d562bbf6b100dc1dbab692f9a549e101e1cd83ad76"
+    },
+    "output/verification/binding.json": {
+      "bytes": 958,
+      "sha256": "3177472cae796a7e5d7faf74f518c7f792d35ea26b2264f917a8a124237ac53a"
+    },
+    "numeric.stdout.log": {
+      "bytes": 21841,
+      "sha256": "61d776a76346b34827b4d8f21377c2d83a38f84fa651d6376d639c2a5164bce6"
+    },
+    "numeric.stderr.log": {
+      "bytes": 2761,
+      "sha256": "cfab8f71f7e459220a0e9830760d7bfddedbfd154fe0f1f58eed6bd43b4c6dc6"
+    }
+  },
+  "small_files_count": 28,
+  "small_files_bytes": 199299,
+  "all_small_artifacts_local_SHA_and_remote_bytes_equal": true,
+  "raw_SSH_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-retry0010-terminal-collection-20261029T1134/SSH-observation.json",
+    "bytes": 270823,
+    "sha256": "23c577af7b9b0b1c91b4faf3fc50acbc0a736fcd07b5f2b99caf108e25dbe3f3"
+  },
+  "small_receipt": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-retry0010-terminal-collection-20261029T1134/all-small-files-SHA-readback.json",
+    "bytes": 3993,
+    "sha256": "dd5fdd95d6a6020d35554d634b2a9829d7b48c273aaeb344af003f0c48cc9235"
+  },
+  "stack": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-retry0010-terminal-collection-20261029T1134/readback/numeric.stderr.log",
+    "bytes": 2761,
+    "sha256": "cfab8f71f7e459220a0e9830760d7bfddedbfd154fe0f1f58eed6bd43b4c6dc6"
+  },
+  "storage": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-retry0010-terminal-collection-20261029T1134/readback/output/verification/independent-storage.json",
+    "bytes": 1234,
+    "sha256": "2c96c1a82484dfa68fe623c6a4064633fbd1d56c6302025d666bbe3ea86c9608"
+  },
+  "large_files_remote_SHA_only": [
+    {
+      "name": "output/verification/rbf-one-database-qpdsiiew/state.sqlite",
+      "bytes": 1039708160,
+      "sha256": "36a488223666ccdce415a3ff59e02a37d6a283d61b0871aaba80cf57ed6521d9"
+    }
+  ],
+  "large_database_local_readback_complete": false,
+  "large_files_preserved_remote_root": "/home/lbin/rbf-original1337-retry0010-cache-numeric-20261028",
+  "existing_compressed_input_remote_SHA": {
+    "bytes": 264551381,
+    "sha256": "04a301ad7e4d173cc98fb6e9009c29ebe160e7180c8bf858740598734c0b7b96"
+  },
+  "timeout_observed_location": "frozen trajectory -> verify_candidate -> snapshot -> IndependentRootTree._verify -> json.loads(jumps)",
+  "location_is_not_a_complete_profile_or_single_bottleneck_proof": true,
+  "storage_qualification_does_not_complete_six_oracles": true,
+  "complete_six_oracles": false,
+  "factor_2003_rows_run": false,
+  "numerical_mismatch_recorded": false,
+  "OOM_killed": false,
+  "new_qualified_sequences": 0,
+  "qualified_teacher1337_sequences": 10,
+  "total_teacher_sequences": 46,
+  "current_once_retry_consumed": true,
+  "new_retry_authorized": false,
+  "failed_data_deleted": false
+}

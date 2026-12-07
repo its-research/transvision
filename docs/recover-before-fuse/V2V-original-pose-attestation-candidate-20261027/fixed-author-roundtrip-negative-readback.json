@@ -1,0 +1,35 @@
+{
+  "at": "2026-10-27T05:46:40.741238+08:00",
+  "report": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/fixed-author-GT-geometry-roundtrip-once.json",
+    "bytes": 903525,
+    "sha256": "ebdafa53e3596d2287e16929bc4b2f16c8675495f4821b5f5899aa7041c21a99"
+  },
+  "control_source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/check_fixed_author_geometry_roundtrip_once.py",
+    "sha256": "13bcfdc0c5386f87cd5c72128ecb17e987216a82e1fe7ff091009cce2d7e893a"
+  },
+  "fixed_author_source": {
+    "commit": "d3b9949499c8e68ea33060873bd1cb95b6d4d323",
+    "files": {
+      "V2V4Real/opencood/utils/box_utils.py": "961914a1291f57e86d9a7416e7318a3e911f0de8fb98a0c4492e2a9d5785de86",
+      "V2V4Real/opencood/utils/common_utils.py": "12d89510b0e8f2c29def3b2cf1963ae790e226fa056d8d7cc0b0f70cd9d5be21",
+      "V2V4Real/opencood/tools/inference.py": "1a3c3b6c9afda4d66edcda9a9df790114376e39933fd960abb0551703cf623e5"
+    }
+  },
+  "full1993_frame_GT_corner_roundtrip_observed": true,
+  "objects": 31419,
+  "corner_max_abs_error_m": 0.00115203857421875,
+  "objects_exceed_original1e_minus4_corner_reference": 22627,
+  "ROI_classification_changes": 0,
+  "native_hwlxyz_max_abs_error": 0.0008716583251953125,
+  "native_yaw_raw_max_abs_error_rad": 1.5707956870370587,
+  "native_yaw_wrapped_diagnostic_max_abs_error_rad": 1.5707956870370587,
+  "interpretation": "Negative finite-precision sensitivity result for an extra ego->world->ego roundtrip. It neither invalidates the previously qualified one-way GT generation nor proves an error of a future one-way RBF conversion. Source attestation alone does not establish geometry/box equivalence. Do not change original author float32, angle equations, matrices or tolerances to erase this result.",
+  "native_conversion_admitted": false,
+  "original_native_wrapper_modified": false,
+  "native_metric_engine_executed": false,
+  "test_used_for_model_or_budget_selection": false,
+  "full_G_K_A_K_accepted": false,
+  "next": "Qualify the actual one-way source-bound author conversion and its box-angle conventions against the frozen reference, with original dtype and source gates; keep original strict-pose rejection and complete9sequence requirement until explicitly resolved."
+}

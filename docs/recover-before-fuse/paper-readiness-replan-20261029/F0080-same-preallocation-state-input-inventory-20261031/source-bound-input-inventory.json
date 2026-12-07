@@ -1,0 +1,95 @@
+{
+  "at": "2026-10-31T09:44:50.030138+08:00",
+  "kind": "qualified0080_source_bound_same_preallocation_input_inventory_v1",
+  "sequence": "0080",
+  "event_ordinal": 10,
+  "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+  "selected_case": {
+    "event_ordinal": 10,
+    "decision_us": 1626240187104518,
+    "previous_component": 41,
+    "current_component": 41,
+    "output_handle": 667,
+    "predecessor_handle": 654,
+    "prior_residual_region_sha256": "f2b6fa6f2adf69ac3cb8477a6af831d951db5997e80339ed5b835ff865b2ec33",
+    "previously_discovered": false,
+    "merge_projection": false,
+    "expired_output_only": false,
+    "scope": "actual model output class; physical correctness and emitted state checked separately"
+  },
+  "source_lineage": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-qualified0080-first-nonmerge-source-lineage-20261031/typed-rescore-list-v4-preparation/source-lineage-readback.json",
+    "bytes": 297122,
+    "sha256": "f782d36e604db63c0505a12a5dcbe3e3d1ee920cbc98cef032e9852e3d2bdabd"
+  },
+  "source_collected_readback": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-qualified0080-first-nonmerge-source-lineage-20261031/typed-rescore-list-v4-preparation/collected-source-lineage-and-integer-readback.json",
+    "bytes": 2716,
+    "sha256": "f239dd795f16e6697940f06adb53b3e8cc82e7776535fb75311be4836a01a8f7"
+  },
+  "source_full_database_SHA_rebind": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-qualified0080-first-nonmerge-source-lineage-20261031/typed-rescore-list-v4-preparation/full-byte-source-rebind.json",
+    "bytes": 553,
+    "sha256": "40cbe084886579bd36e3bca15484b8e4461e4aec9497d9861c85f0a8b2eed639"
+  },
+  "raw_committed_event_payloads": {
+    "9/audit": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/event9.audit.json",
+      "bytes": 1045752,
+      "sha256": "777925d4ab23df40c492f01c10488eb45c049c9c7d036b8e338b86bd7e48e60f"
+    },
+    "9/prediction": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/event9.prediction.json",
+      "bytes": 42346,
+      "sha256": "c2bce0722503e8d884134ec171fff3d8a322db614c616d8ddb2252f04ffa2543"
+    },
+    "10/audit": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/event10.audit.json",
+      "bytes": 1198377,
+      "sha256": "6122a04b6ef58e8bb9c53418ef26c80143fedeaf0a889f8664a87e399aaa0f12"
+    },
+    "10/prediction": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/event10.prediction.json",
+      "bytes": 48262,
+      "sha256": "9b8574be6041d799230926002cadc80efa2beeec0f4462c7c9e66edae5e93fe6"
+    }
+  },
+  "database_stat_before_after": [
+    16777244,
+    7483082,
+    1087537152,
+    1793323605674425934,
+    1793323605674425934
+  ],
+  "exact_original_event_bytes_SHA_match_previous_qualified_source": true,
+  "all_live_context": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/original-event10-initial-all-live-context.json",
+    "bytes": 18987,
+    "sha256": "1b6ac78f77e44200eb1729533058495bc5bb489834dea3a115b37b5c8a3f8875"
+  },
+  "initial_snapshot_count": 7,
+  "initial_snapshot_total_canonical_bytes": 244326,
+  "original_caps": {
+    "search_budget": 256,
+    "paper_action_budget": 4096,
+    "max_total_prefix_nodes": 1000000,
+    "max_total_frontier": 65536,
+    "max_prefix_nodes": 500000,
+    "max_replay_operations": 65536
+  },
+  "initial_catalog_prefix_count": 5806,
+  "initial_frontier_count": 976,
+  "all_live_component_sets_equal": true,
+  "all_initial_proposal_and_completion_sets_match_first_allocation_context": true,
+  "all_snapshot_keys_present": true,
+  "all_initial_snapshots_decoded_or_reconstructed": false,
+  "no_whole_database_rescan_performed": true,
+  "no_posterior_state_factor_or_model_recomputed": true,
+  "no_counterfactual_executed": true,
+  "no_GT_or_test_reads": true,
+  "not_full_event9_prestate_checkpoint": true,
+  "full_event_replay_or_online_state_resume_not_proven": true,
+  "scope": "preallocation after append/partition/activation and initial proposals, before first budget charge;not previous event full online checkpoint",
+  "new_scientific_qualification": false,
+  "full_F_K_A_K_complete": false
+}

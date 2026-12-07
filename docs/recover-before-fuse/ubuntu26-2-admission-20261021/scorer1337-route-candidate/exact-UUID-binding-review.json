@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-10-21T15:26:44.031590+00:00",
+  "previous_bootstrap_sha256": "f5576341ba0f406a8b8af14fc0c714f83916cf99c2000c54c5f4e47c9b284c4d",
+  "bootstrap_sha256": "9e1846015b98ea6ecdc89d7feea33a06f36a91bcf5eb771ae4b416db51a2b09b",
+  "binding": "Reserve whole eight-card ubuntu26-2 worker; require all eight GPUs without compute processes; select four exact UUIDs using CUDA_VISIBLE_DEVICES before importing Torch",
+  "evidence": "Capacity task 8ec590b6ed54416887d64dd06ac3c0eb used this UUID selection and independently reported four distinct CUDA UUIDs",
+  "runtime_guards": [
+    "8 unique nvidia-smi UUIDs",
+    "4 exact selected UUIDs",
+    "all8 no compute processes at entry",
+    "fresh Torch reports4 devices",
+    "each scoring rank verifies its actual UUID and native sm75"
+  ],
+  "independent_reference_review": {
+    "batch_rows": 64,
+    "maximum_nodes": 9,
+    "hidden": 128,
+    "heads": 4,
+    "largest_pair_feature_array_bytes": 2359296,
+    "qkv_array_bytes": 1769472,
+    "no_persistent_reference_cache": true,
+    "two_case_array_transition_bytes": 236544000
+  },
+  "dispatch_ready": false,
+  "remaining": [
+    "Adopt reviewed RAM and disk headroom in frozen plan",
+    "Full prepared recipe and bootstrap SHA binding",
+    "Fresh overlapping worker and queue admission and full uploaded byte readback"
+  ]
+}

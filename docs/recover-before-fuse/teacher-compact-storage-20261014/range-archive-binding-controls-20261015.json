@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-10-15T04:05:00.976469+00:00",
+  "status": "software_controls_passed_not_deployed",
+  "controls_run": 5,
+  "failures": 0,
+  "errors": 0,
+  "test_command": "/private/tmp/rbf-sqlite-vfs-prototype-symlink-20261015/bin/python docs/recover-before-fuse/teacher-compact-storage-20261014/check_range_archive_binding_candidate.py",
+  "source_sha256": {
+    "scan_range_archive_binding_candidate.py": "c3258ee227fbea50879152d49b404533d80d1055ac55307340e4aa85ffc5fb50",
+    "check_range_archive_binding_candidate.py": "f1a845d7452e82cb6c96ac21d2d4094d9a67c824acfb5a3cd3436f7b153a3cb4",
+    "range_sqlite_candidate.py": "8dcf37caad2dfe600e33f255f16a6a9ccb425286a1b2fdad1413fd7fb44c7096"
+  },
+  "covered": [
+    "full registered compressed SHA and independently recomputed block manifest",
+    "full member size/SHA and exact decoded tar offset including PAX long names",
+    "tail after tar end marker still bounded",
+    "wrong inventory pin, compressed identity, member identity and member count rejected",
+    "oversize PAX/GNU metadata rejected before tarfile buffers extended headers"
+  ],
+  "real_archive_scanned": false,
+  "scientific_acceptance": false
+}

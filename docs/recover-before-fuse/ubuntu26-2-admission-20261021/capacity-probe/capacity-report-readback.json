@@ -1,0 +1,72 @@
+{
+  "task_id": "c473e573939545f091352f957c440e9b",
+  "started_at": "2026-10-21T14:51:05.992380+00:00",
+  "scientific_acceptance": false,
+  "formal_scorer_started": false,
+  "complete_workload_resource_admitted": false,
+  "initial_resources": {
+    "memory": {
+      "MemTotal": 66045968384,
+      "MemAvailable": 57849597952
+    },
+    "planned_diagnostic_headroom_bytes": 26617053184,
+    "GPU_rows": [
+      [
+        "GPU-cb25f779-7739-80fd-839f-518b96d9fdce",
+        "NVIDIA GeForce RTX 2080 Ti",
+        "11264",
+        "1"
+      ],
+      [
+        "GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de",
+        "NVIDIA GeForce RTX 2080 Ti",
+        "11264",
+        "1"
+      ],
+      [
+        "GPU-1642eeac-6fb2-2254-4570-96e99452c91c",
+        "NVIDIA GeForce RTX 2080 Ti",
+        "11264",
+        "1"
+      ],
+      [
+        "GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550",
+        "NVIDIA GeForce RTX 2080 Ti",
+        "11264",
+        "1"
+      ],
+      [
+        "GPU-74c7ba00-1d65-9039-988c-45116d2bdf68",
+        "NVIDIA GeForce RTX 2080 Ti",
+        "11264",
+        "1"
+      ],
+      [
+        "GPU-fe2b9c44-2d5b-7767-9f4a-fbcf430e20bb",
+        "NVIDIA GeForce RTX 2080 Ti",
+        "11264",
+        "1"
+      ],
+      [
+        "GPU-af7d1583-f687-75c5-b5de-b63f1a114a75",
+        "NVIDIA GeForce RTX 2080 Ti",
+        "11264",
+        "1"
+      ],
+      [
+        "GPU-aa47bd10-e273-6056-6ce0-b49771e204fc",
+        "NVIDIA GeForce RTX 2080 Ti",
+        "11264",
+        "1"
+      ]
+    ],
+    "compute_processes": "",
+    "disk_free_bytes": 5625343111168
+  },
+  "completed": false,
+  "failed_stage": "original-inputs-and-dependencies",
+  "error_type": "ConnectTimeout",
+  "error": "HTTPConnectionPool(host='10.100.35.118', port=8081): Max retries exceeded with url: /Thesis/Recover-Before-Fuse/Inference/ubuntu26-2%20seed1337%20four-process%20maximum-shape%20capacity%20envelope%2020261021.c473e573939545f091352f957c440e9b/artifacts/qualification-plan/plan.json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x70163be63050>, 'Connection to 10.100.35.118 timed out. (connect timeout=15)'))",
+  "automatic_retry": false,
+  "checked_at": "2026-10-21T14:51:21.655739+00:00"
+}

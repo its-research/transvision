@@ -49,6 +49,12 @@ def resumed(c):
 
 
 def dispatch(group):
+    if group=='historical' and (RECORDS/'historical-optimized.json').is_file():
+        from dispatch_optimized_quartet import verify_active
+        return verify_active()
+    if group=='mixed' and (RECORDS/'mixed-without-68-62.json').is_file():
+        from move_unit62_to_216 import move
+        return move()
     if group=='mixed' and (RECORDS/'mixed-without-68.json').is_file():
         from move_charge68_to_216 import move
         return move()
@@ -69,6 +75,9 @@ def dispatch(group):
     require_batch(dict(name=name,script=dict(diff=src)))
     with (ROOT/'sample-task-registration.json').open('rb') as lock:
         fcntl.flock(lock,fcntl.LOCK_EX)
+        if group=='historical' and (RECORDS/'historical-optimized.json').is_file():
+            from dispatch_optimized_quartet import verify_active
+            return verify_active()
         q=placement(c)
         job=register_derived_task(c,parent,name,'a100_pending_'+group+'.py',src)
         reg=dict(units=list(units),queue=q['name'],queue_id=q['id'],eligible_workers=list(WORKERS),

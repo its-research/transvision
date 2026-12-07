@@ -1,0 +1,461 @@
+{
+  "kind": "teacher3090_existing_resource_artifact_and_bounded_log_supplement_v1",
+  "observed_at": "2026-10-29T21:23:37.535979+08:00",
+  "task_id": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+  "status": "in_progress",
+  "registered_resource_artifact_metadata": [
+    {
+      "key": "resource-admission",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/teacher3407%20repaired%20observable%20payload-cache%20remaining45%20on3090%20whole%20host.8c007e2ab4a84fc0985ddbf0cfedf94b/artifacts/resource-admission/resource-admission.json",
+      "content_size": 1775,
+      "hash": "b573a595b41acd3b7847ecdcea60f856883f401cd7c7f4cafb850d5d45fe6c94",
+      "timestamp": 1793196632,
+      "type_data": {
+        "preview": "resource-admission.json - 1.77 KB\n",
+        "content_type": "application/json"
+      },
+      "display_data": []
+    }
+  ],
+  "local_artifact": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/heartbeat-20261028T2304/teacher3407-resource-admission-readback.json",
+    "bytes": 1775,
+    "sha256": "b573a595b41acd3b7847ecdcea60f856883f401cd7c7f4cafb850d5d45fe6c94"
+  },
+  "current_registered_SHA_matches_local": true,
+  "resource_report": {
+    "purpose": "independent_teacher_numeric",
+    "resource_admission_passed": true,
+    "input_manifest_sha256": "af44a7f8ac5488153b0e6894ba0bba682c6b5a250c608c0006bf69507858a6f4",
+    "CUDA_disabled": true,
+    "CPU_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111
+    ],
+    "reserved_shared_disk_bytes": 454501766510,
+    "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+    "physical_GPU_UUIDs": [
+      "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2",
+      "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+      "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+      "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6",
+      "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+      "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+      "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda",
+      "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157"
+    ],
+    "work_free_bytes": 3453589991424,
+    "available_RAM": 263725490176,
+    "parallel_sequences": 4,
+    "numpy": "1.26.4",
+    "cleanup": false
+  },
+  "recent_log_window": {
+    "returned": 1000,
+    "first_timestamp": 1793262068859,
+    "last_timestamp": 1793280280708
+  },
+  "early_log_window": {
+    "returned": 250,
+    "first_timestamp": 1793275718597,
+    "last_timestamp": 1793280280708
+  },
+  "selected_resource_transfer_terminal_records": [
+    {
+      "window": "early",
+      "timestamp": 1793276020052,
+      "record": {
+        "phase": "sequence_internal_progress",
+        "sequence": "0002",
+        "observed_at": 1793276018.0546875,
+        "child_record": {
+          "phase": "frozen_target_progress",
+          "sequence": "0002",
+          "progress": {
+            "stage": "independent_exclusive_teacher_raw_labels",
+            "completed_events": 225,
+            "total_events": 452,
+            "ETA_seconds": null,
+            "ETA_reason": "label count and prefix sizes vary per event"
+          }
+        },
+        "child_text": null,
+        "partial_line": false
+      }
+    },
+    {
+      "window": "recent",
+      "timestamp": 1793276020052,
+      "record": {
+        "phase": "sequence_internal_progress",
+        "sequence": "0002",
+        "observed_at": 1793276018.0546875,
+        "child_record": {
+          "phase": "frozen_target_progress",
+          "sequence": "0002",
+          "progress": {
+            "stage": "independent_exclusive_teacher_raw_labels",
+            "completed_events": 225,
+            "total_events": 452,
+            "ETA_seconds": null,
+            "ETA_reason": "label count and prefix sizes vary per event"
+          }
+        },
+        "child_text": null,
+        "partial_line": false
+      }
+    },
+    {
+      "window": "recent",
+      "timestamp": 1793275085234,
+      "record": {
+        "phase": "sequence_internal_progress",
+        "sequence": "0001",
+        "observed_at": 1793275080.3953104,
+        "child_record": {
+          "phase": "frozen_target_progress",
+          "sequence": "0001",
+          "progress": {
+            "stage": "independent_exclusive_teacher_raw_labels",
+            "completed_events": 150,
+            "total_events": 183,
+            "ETA_seconds": null,
+            "ETA_reason": "label count and prefix sizes vary per event"
+          }
+        },
+        "child_text": null,
+        "partial_line": false
+      }
+    },
+    {
+      "window": "recent",
+      "timestamp": 1793273165497,
+      "record": {
+        "phase": "sequence_internal_progress",
+        "sequence": "0004",
+        "observed_at": 1793273165.3433833,
+        "child_record": {
+          "phase": "frozen_target_progress",
+          "sequence": "0004",
+          "progress": {
+            "stage": "independent_teacher_full_search_trajectory",
+            "completed_events": 25,
+            "total_events": 201,
+            "ETA_seconds": null,
+            "ETA_reason": "prefix sizes and label counts vary"
+          }
+        },
+        "child_text": null,
+        "partial_line": false
+      }
+    },
+    {
+      "window": "recent",
+      "timestamp": 1793267828129,
+      "record": {
+        "phase": "sequence_internal_progress",
+        "sequence": "0000",
+        "observed_at": 1793267826.9838812,
+        "child_record": {
+          "phase": "frozen_target_progress",
+          "sequence": "0000",
+          "progress": {
+            "stage": "independent_exclusive_teacher_raw_labels",
+            "completed_events": 150,
+            "total_events": 195,
+            "ETA_seconds": null,
+            "ETA_reason": "label count and prefix sizes vary per event"
+          }
+        },
+        "child_text": null,
+        "partial_line": false
+      }
+    },
+    {
+      "window": "recent",
+      "timestamp": 1793267586845,
+      "record": {
+        "phase": "sequence_internal_progress",
+        "sequence": "0004",
+        "observed_at": 1793267585.272951,
+        "child_record": {
+          "phase": "frozen_target_progress",
+          "sequence": "0004",
+          "progress": {
+            "stage": "independent_exclusive_teacher_raw_labels",
+            "completed_events": 200,
+            "total_events": 201,
+            "ETA_seconds": null,
+            "ETA_reason": "label count and prefix sizes vary per event"
+          }
+        },
+        "child_text": null,
+        "partial_line": false
+      }
+    }
+  ],
+  "recent_phase_names": [
+    "sequence_independent_running",
+    "sequence_internal_progress"
+  ],
+  "latest_structured": [
+    {
+      "timestamp": 1793280280708,
+      "record": {
+        "phase": "sequence_independent_running",
+        "sequence": "0002",
+        "wall_seconds": 83581.03450198099,
+        "CPU_seconds": 83555.77,
+        "RSS_bytes": 784797696,
+        "log_bytes": 2256,
+        "last_log_write_epoch": 1793276002.6382117
+      }
+    },
+    {
+      "timestamp": 1793280250611,
+      "record": {
+        "phase": "sequence_independent_running",
+        "sequence": "0000",
+        "wall_seconds": 83581.01725509949,
+        "CPU_seconds": 83562.75,
+        "RSS_bytes": 733687808,
+        "log_bytes": 1503,
+        "last_log_write_epoch": 1793267771.618629
+      }
+    },
+    {
+      "timestamp": 1793280245519,
+      "record": {
+        "phase": "sequence_independent_running",
+        "sequence": "0004",
+        "wall_seconds": 83581.02015613206,
+        "CPU_seconds": 83560.09,
+        "RSS_bytes": 716390400,
+        "log_bytes": 2248,
+        "last_log_write_epoch": 1793273109.2383585
+      }
+    },
+    {
+      "timestamp": 1793280240470,
+      "record": {
+        "phase": "sequence_independent_running",
+        "sequence": "0001",
+        "wall_seconds": 83581.0300090313,
+        "CPU_seconds": 83559.62,
+        "RSS_bytes": 666456064,
+        "log_bytes": 1503,
+        "last_log_write_epoch": 1793275072.806259
+      }
+    },
+    {
+      "timestamp": 1793280220380,
+      "record": {
+        "phase": "sequence_independent_running",
+        "sequence": "0002",
+        "wall_seconds": 83521.03378581256,
+        "CPU_seconds": 83495.79000000001,
+        "RSS_bytes": 784797696,
+        "log_bytes": 2256,
+        "last_log_write_epoch": 1793276002.6382117
+      }
+    },
+    {
+      "timestamp": 1793280190283,
+      "record": {
+        "phase": "sequence_independent_running",
+        "sequence": "0004",
+        "wall_seconds": 83521.01951135322,
+        "CPU_seconds": 83500.1,
+        "RSS_bytes": 716390400,
+        "log_bytes": 2248,
+        "last_log_write_epoch": 1793273109.2383585
+      }
+    },
+    {
+      "timestamp": 1793280190283,
+      "record": {
+        "phase": "sequence_independent_running",
+        "sequence": "0000",
+        "wall_seconds": 83521.01656937227,
+        "CPU_seconds": 83502.76,
+        "RSS_bytes": 733712384,
+        "log_bytes": 1503,
+        "last_log_write_epoch": 1793267771.618629
+      }
+    },
+    {
+      "timestamp": 1793280185166,
+      "record": {
+        "phase": "sequence_independent_running",
+        "sequence": "0001",
+        "wall_seconds": 83521.02923559956,
+        "CPU_seconds": 83499.63,
+        "RSS_bytes": 666456064,
+        "log_bytes": 1503,
+        "last_log_write_epoch": 1793275072.806259
+      }
+    },
+    {
+      "timestamp": 1793280160075,
+      "record": {
+        "phase": "sequence_independent_running",
+        "sequence": "0002",
+        "wall_seconds": 83461.03308684751,
+        "CPU_seconds": 83435.8,
+        "RSS_bytes": 784797696,
+        "log_bytes": 2256,
+        "last_log_write_epoch": 1793276002.6382117
+      }
+    },
+    {
+      "timestamp": 1793280129974,
+      "record": {
+        "phase": "sequence_independent_running",
+        "sequence": "0004",
+        "wall_seconds": 83461.01903609559,
+        "CPU_seconds": 83440.12,
+        "RSS_bytes": 716390400,
+        "log_bytes": 2248,
+        "last_log_write_epoch": 1793273109.2383585
+      }
+    },
+    {
+      "timestamp": 1793280129974,
+      "record": {
+        "phase": "sequence_independent_running",
+        "sequence": "0000",
+        "wall_seconds": 83461.01582916453,
+        "CPU_seconds": 83442.77,
+        "RSS_bytes": 733679616,
+        "log_bytes": 1503,
+        "last_log_write_epoch": 1793267771.618629
+      }
+    },
+    {
+      "timestamp": 1793280124915,
+      "record": {
+        "phase": "sequence_independent_running",
+        "sequence": "0001",
+        "wall_seconds": 83461.0285008084,
+        "CPU_seconds": 83439.65,
+        "RSS_bytes": 666456064,
+        "log_bytes": 1503,
+        "last_log_write_epoch": 1793275072.806259
+      }
+    }
+  ],
+  "read_only": true,
+  "no_remote_mutations": true
+}

@@ -1,0 +1,48 @@
+{
+  "observed_at": "2026-11-02T05:33:51.035618+08:00",
+  "task": "49b7ee412456475d9514b7f78ccbada6",
+  "logs": {
+    "events": [
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "49b7ee412456475d9514b7f78ccbada6",
+        "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"stage\": \"command_begin\", \"command\": [\"tar\", \"-xzf\", \"/tmp/rbf-sparse-eight-tsgh2jzv/frozen-runtime.tar.gz\", \"-C\", \"/\"], \"at\": \"2026-11-01T21:33:13.165373\"}\n",
+        "timestamp": 1793568797014,
+        "model_event": false,
+        "@timestamp": "2026-11-01T21:33:19.891Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "49b7ee412456475d9514b7f78ccbada6",
+        "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"stage\": \"asset_SHA_passed\", \"name\": \"native-model-inputs-20261024.tar\", \"bytes\": 1312972800}\n{\"stage\": \"asset_SHA_passed\", \"name\": \"native-model-inputs-20261024-manifest.json\", \"bytes\": 777519}\n{\"stage\": \"asset_SHA_passed\", \"name\": \"qualify_eight_rank.py\", \"bytes\": 3742}\n",
+        "timestamp": 1793568771884,
+        "model_event": false,
+        "@timestamp": "2026-11-01T21:32:54.762Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "49b7ee412456475d9514b7f78ccbada6",
+        "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"stage\": \"asset_SHA_passed\", \"name\": \"frozen-runtime.tar.gz\", \"bytes\": 2392552132}\n{\"stage\": \"asset_SHA_passed\", \"name\": \"python-base-libraries.tar.gz\", \"bytes\": 53072125}\n{\"stage\": \"asset_SHA_passed\", \"name\": \"frozen-gcc11.tar.gz\", \"bytes\": 57566913}\n",
+        "timestamp": 1793568751753,
+        "model_event": false,
+        "@timestamp": "2026-11-01T21:32:34.634Z",
+        "metric": "",
+        "variant": ""
+      }
+    ],
+    "returned": 3,
+    "total": 80
+  },
+  "sequence0035_wait_session": 30055,
+  "sequence0035_wait_poll": "still live, no exit output"
+}

@@ -45,7 +45,11 @@ RUNS = [{'run_id': f'M4-seed-{seed}', 'mode': 'M4', 'seed': seed, 'deterministic
         for seed in CHECKPOINTS]
 MODES = {'M4': 'road residual birth threshold and initial score use original score; temporal node score unchanged'}
 FROZEN_MECHANISM_TRACKER_SHA = 'd9063684f54aa3f6bd083a13a05a4c18bdbf23f49855b387930cc89acb1adcf6'
-INDEPENDENT_AUDITOR_SHA = '9147acd04d2ffd4e194fb2484f741ebee42e110eee58502df071522b5c2ee258'
+INDEPENDENT_AUDITOR_SHA = (
+    '9147acd04d2ffd4e194fb2484f741ebee42e110eee58502df071522b5c2ee258',
+    # The native audit's opt-in underflow handling preserves the strict default.
+    'a748ca4a15189301c98905c8be7e57818098332175b3b865d359384d5e4c00a8',
+)
 FRAME_COUNT, SEQUENCE_COUNT = 3316, 21
 
 
@@ -281,7 +285,7 @@ def run(args):
 
 def load_independent_auditor():
     path = ROOT/'tools/event_track_v2x/audit_mechanism_replay_v2.py'
-    if path.is_symlink() or sha_file(path) != INDEPENDENT_AUDITOR_SHA:
+    if path.is_symlink() or sha_file(path) not in INDEPENDENT_AUDITOR_SHA:
         raise ValueError('independent mechanism audit helper changed')
     spec = importlib.util.spec_from_file_location('independent_birth_replay_helpers', path)
     audit = importlib.util.module_from_spec(spec)

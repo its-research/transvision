@@ -1,6 +1,7 @@
 """Read back 216 strict joins, validate their registered sources, and publish coverage."""
 from concurrent.futures import ThreadPoolExecutor
 import fcntl
+from itertools import chain
 import json
 import os
 import subprocess
@@ -12,6 +13,7 @@ from prepare_control_census import digest, encoded, metadata_for, save_once
 
 RESULTS = ROOT / 'ssh216-join-readbacks'
 HOST = 'lbin-LEGION-REN7000K-26IOB'
+QUARTET_PAIRS = ((75, 78), (44, 71))
 
 
 def names(n):
@@ -31,7 +33,12 @@ def load_evidence(n, folder):
     assert execution['unit'] == n and execution['host'] == HOST
     assert execution['input_manifest_sha256'] == digest(manifest_body)
     assert execution['registered_join_task'] == reg['task'] and execution['registered_source_sha256'] == reg['source_sha256']
-    assert execution['runner_sha256'] == digest((ROOT / 'join_216_run.py').read_bytes())
+    runner = (ROOT/'join_216_run.py').read_bytes()
+    pair = next((units for units in QUARTET_PAIRS if n in units), None)
+    if pair:
+        from join_quartet_pair_216 import adapter
+        runner = adapter('join_216_run.py', pair)
+    assert execution['runner_sha256'] == digest(runner)
     assert execution['python'].startswith('3.12.') and (execution['numpy'], execution['scipy']) == ('1.26.4', '1.14.1')
     assert execution['mount'][1] in {'ext4', 'xfs', 'btrfs', 'zfs'}
     assert set(execution['files']) == set(names(n))
@@ -59,38 +66,66 @@ def make_entry(n, folder, revision):
 
 def existing_readbacks(revision):
     result = {}
-    for n in UNITS:
+    for n in chain(UNITS, *QUARTET_PAIRS):
         folder = RESULTS / f'unit{n}'
         seal = folder / 'verified-entry.json'
         if seal.is_file():
             result[n] = make_entry(n, folder, revision)
             assert json.loads(seal.read_bytes()) == result[n]
+    folder = RESULTS / 'unit26'
+    if (folder / 'verified-entry.json').is_file():
+        from unit26_collect_216 import make_entry as unit26_entry
+        result[26] = unit26_entry(folder, revision)
+        assert json.loads((folder / 'verified-entry.json').read_bytes()) == result[26]
+    folder = RESULTS / 'unit8'
+    if (folder / 'verified-entry.json').is_file():
+        from unit8_collect_216 import make_entry as unit8_entry
+        result[8] = unit8_entry(folder, revision)
+        assert json.loads((folder / 'verified-entry.json').read_bytes()) == result[8]
     folder = RESULTS / 'unit77'
     if (folder / 'verified-entry.json').is_file():
         from unit77_collect_216 import make_entry as unit77_entry
         result[77] = unit77_entry(folder, revision)
         assert json.loads((folder / 'verified-entry.json').read_bytes()) == result[77]
+    folder = RESULTS / 'unit35'
+    if (folder / 'verified-entry.json').is_file():
+        from unit35_collect_216 import make_entry as unit35_entry
+        result[35] = unit35_entry(folder, revision)
+        assert json.loads((folder / 'verified-entry.json').read_bytes()) == result[35]
     folder = RESULTS / 'unit80'
     if (folder / 'verified-entry.json').is_file():
         from unit80_collect_216 import make_entry as unit80_entry
         result[80] = unit80_entry(folder, revision)
         assert json.loads((folder / 'verified-entry.json').read_bytes()) == result[80]
+    folder = RESULTS / 'unit62'
+    if (folder / 'verified-entry.json').is_file():
+        from unit62_collect_216 import make_entry as unit62_entry
+        result[62] = unit62_entry(folder, revision)
+        assert json.loads((folder / 'verified-entry.json').read_bytes()) == result[62]
     folder = RESULTS / 'unit68'
     if (folder / 'verified-entry.json').is_file():
         from unit68_revised_216 import make_entry as unit68_entry
         result[68] = unit68_entry(folder, revision)
         assert json.loads((folder / 'verified-entry.json').read_bytes()) == result[68]
+    for n in (17, 51):
+        folder = RESULTS / f'unit{n}'
+        seal = folder / 'verified-entry.json'
+        if seal.is_file():
+            from unit17_51_join_216 import make_entry as joined_pair_entry
+            result[n] = joined_pair_entry(folder, revision)
+            assert json.loads(seal.read_bytes()) == result[n]
     return result
 
 
-def verified_readback(n, revision):
+def verified_readback(n, revision, *, remote_root=REMOTE):
+    from prepare_historical_join import source_ready
     folder = RESULTS / f'unit{n}'
     folder.mkdir(mode=0o700, parents=True, exist_ok=True)
-    remote = f'{REMOTE}/unit{n}/result'
+    remote = f'{remote_root}/unit{n}/result'
     for name in (*names(n), 'execution.json'):
         data = subprocess.check_output([*SSH, f'cat {remote}/{name}'])
         save_once(folder / name, data)
-    data = subprocess.check_output([*SSH, f'cat {REMOTE}/inputs/unit{n}-inputs.json'])
+    data = subprocess.check_output([*SSH, f'cat {remote_root}/inputs/unit{n}-inputs.json'])
     save_once(folder / 'inputs.json', data)
 
     reg, manifest, _, read = load_evidence(n, folder)
@@ -107,13 +142,13 @@ def verified_readback(n, revision):
         a = metadata_for(c.get_task(ref['task']), ref['key'])
         assert a['hash'] == ref['sha256'] and a['content_size'] == ref['bytes']
     assert c.get_task(reg['readback']['task'])['status'] == 'completed'
-    assert all(c.get_task(ref['task'])['status'] == 'completed' for ref in proof['sources'].values())
+    assert all(source_ready(c.get_task(ref['task']),n) for ref in proof['sources'].values())
     entry = make_entry(n, folder, revision)
     assert entry['sha256'] == digest(raw)
     return entry
 
 
-def publish(additions, revision):
+def publish(additions, revision, *, receipt_dir=RESULTS):
     reference = ROOT / 'project-acceptance-reference.json'
     assert digest(reference.read_bytes()) == revision
     units = set(json.loads(reference.read_bytes())['units'])
@@ -132,7 +167,9 @@ def publish(additions, revision):
             if n in entries:
                 assert all(row[k] == entries[n][k] for k in ('database_sha256', 'events', 'factor_rows'))
                 continue
-            save_once(RESULTS / f'unit{n}' / 'verified-entry.json', encoded(row))
+            assert digest((ROOT / row['proof']).read_bytes()) == row['sha256']
+            if receipt_dir is not None:
+                save_once(receipt_dir / f'unit{n}' / 'verified-entry.json', encoded(row))
             entries[n] = row
         assert len({r['database_sha256'] for r in entries.values()}) == len(entries)
         new = dict(old, confirmed_units=len(entries), joined=[entries[n] for n in sorted(entries)],

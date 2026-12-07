@@ -1,0 +1,49 @@
+{
+  "controls": [
+    {
+      "case": "success",
+      "coverage_verified": true,
+      "full_forest_accepted": false
+    },
+    {
+      "case": "missing_oracle",
+      "rejected": true
+    },
+    {
+      "case": "wrong_events",
+      "rejected": true
+    },
+    {
+      "case": "wrong_database",
+      "rejected": true
+    },
+    {
+      "case": "wrong_source",
+      "rejected": true
+    },
+    {
+      "case": "false_context",
+      "rejected": true
+    },
+    {
+      "case": "wrong_factor_rows",
+      "rejected": true
+    },
+    {
+      "case": "wrong_model",
+      "rejected": true
+    }
+  ],
+  "synthetic": true,
+  "scientific_acceptance": false,
+  "checked_at": "2026-10-19T09:07:40.082779+00:00",
+  "source_sha256": {
+    "aggregate_semantic_rank_receipts_candidate.py": "305074391c8a5403f8134d7fe4f385fd4af862ea1ccdcbd3ac6f0c384189a3b3",
+    "test_semantic_rank_aggregation_candidate.py": "7a7f9f96cd158f19583c06f8767217a7f31d2207fd176d3e5452431dae572d2c",
+    "aggregate_rank_receipts_candidate.py": "cc3db5c912c3471e8efde2fbd7e2b6a9af44013133bb6362de84156080a0b536",
+    "semantic_sequence_adapter_candidate.py": "1a49975ee0ae4aa864298c9900b20cd7688299a4603ed00dc49d40999dccabee"
+  },
+  "scope": "Local synthetic eight-rank 46-sequence 7445-event receipt-shape controls; no real semantic result admitted",
+  "deployed": false,
+  "export_review_unchanged": true
+}

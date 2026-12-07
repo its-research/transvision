@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-10-20T17:09:31.648933+00:00",
+  "runner": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-a100-restart-20261020/full-replay-candidate/run_streamed_CPU_entry.py",
+    "sha256": "a53aff4873f7607d860c1844476f42984e4a6c031d7566eac06230a8d514fad9"
+  },
+  "admission_controls": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-a100-restart-20261020/full-replay-candidate/full-CPU-entry-admission-controls-20261021.json",
+    "sha256": "22db4b89fbc81bb54da1bbe6f1d9ac158cb853beb5da4987c391babf8b7e42cd"
+  },
+  "job": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-a100-restart-20261020/full-replay-candidate/full-streamed-CPU-job-20261021.json",
+    "sha256": "822b4515897d5b3e8e9a678d1a94c852c5f7169162bbf8123348f6e13aaabae2"
+  },
+  "source_bundle_manifest": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-a100-restart-20261020/full-replay-candidate/cpu-reader-source-package-v3-20261021/manifest.json",
+    "sha256": "f25e2e4d251589b0eb1dfe27388cd9b71c7b79b7bac06bdb5015e6157b182339"
+  },
+  "requires_successful_registered_four_process_input_admission": true,
+  "requires_original_model_cache_events_source_binding": true,
+  "factors_before_any_semantics": true,
+  "resource_floors_are_not_hard_caps": true,
+  "teacher_preserved": true,
+  "real_full_runner_tested": false,
+  "real_model_or_output_checks": 0,
+  "task_submitted": false,
+  "retry_authorization_pending": true,
+  "scientific_acceptance": false,
+  "remaining": [
+    "Explicit authority for prepared CPU input admission retry.",
+    "Successful Linux input admission and fresh shared-resource floors with real measured input RSS.",
+    "Register exact full-output job and runner, execute actual all46 factor and semantic checks, then independent result readback."
+  ]
+}

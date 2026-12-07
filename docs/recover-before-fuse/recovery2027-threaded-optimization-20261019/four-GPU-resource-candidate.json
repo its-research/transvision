@@ -1,0 +1,35 @@
+{
+  "authority": "A100四卡执行; 先验证多线程版，通过后重启",
+  "world_size": 4,
+  "queue": "GPU4-A100",
+  "threads_per_rank_candidate": null,
+  "native_threads_total_candidate": null,
+  "thread_budget_admitted": false,
+  "GPU_runtime_memory_admitted": false,
+  "schedule_rule": "sorted(origin_us_by_sequence)[rank::world_size]",
+  "original_bootstrap_accepts_four": true,
+  "frozen_scientific_budgets_unchanged": true,
+  "new_task_required": true,
+  "old_stopped_task_preserved": "11359cd1a18c4083bb144ca3f6a6f352",
+  "submit_allowed": false,
+  "latest_worker_snapshot": "four-GPU-worker-live.json",
+  "occupied_physical_indices": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "occupied_task": "4bc3d58ae3774776932fdd6a6b1b84e8",
+  "candidate_physical_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "physical_admission_note": "Worker-only candidate; verify UUID/process/memory and CPU contract before submitting. GPU8 worker intersects occupied GPUs.",
+  "thread_selection": "Choose explicitly from observed resources and measured scaling; four threads per rank is a historical candidate, not an admission floor or ceiling.",
+  "fixed_CPU_RAM_limits_added": false,
+  "CPU_quota_policy": "Observe and report existing quota and potential oversubscription; do not change quota or reject solely below sixteen cores.",
+  "affinity_policy": "Optional explicit disjoint CPU assignment only; not automatically applied to any running task.",
+  "updated_at": "2026-10-19T07:26:35.736352+00:00"
+}

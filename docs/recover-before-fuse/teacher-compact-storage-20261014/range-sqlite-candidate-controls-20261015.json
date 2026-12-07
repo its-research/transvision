@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-10-15T04:21:31.352050+00:00",
+  "tests_run": 13,
+  "failures": 0,
+  "errors": 0,
+  "measurements": [
+    {
+      "decoded_archive_bytes": 201326592,
+      "index_points": 13,
+      "index_spacing_bytes": 16777216,
+      "decoder_buffer_bytes": 67108864,
+      "compressed_read_buffer_bytes": 1048576,
+      "whole_process_memory_qualified": false,
+      "synthetic_extent_only": true,
+      "compressed_file_bytes": 781324,
+      "full_decoded_file_created": false
+    },
+    {
+      "original_SQLite_bytes": 222208,
+      "compressed_archive_bytes": 215602,
+      "verified_compressed_cache_peak_bytes": 8192,
+      "decoded_member_cache_peak_bytes": 32768,
+      "range_fetches": 159,
+      "typed_rows": 128,
+      "index": {
+        "decoded_archive_bytes": 225280,
+        "index_points": 0,
+        "index_spacing_bytes": 16777216,
+        "decoder_buffer_bytes": 67108864,
+        "compressed_read_buffer_bytes": 1048576,
+        "whole_process_memory_qualified": false
+      },
+      "WITHOUT_ROWID_rows": 128,
+      "uncompressed_SQLite_files_remaining": 0
+    }
+  ],
+  "dependencies": {
+    "apsw": "3.50.4.0",
+    "indexed-gzip": "1.10.3"
+  },
+  "APSW_SQLite_version": "3.50.4",
+  "stdlib_SQLite_version": "3.50.4",
+  "source_sha256": {
+    "check_range_sqlite_candidate.py": "ccfbb2fd65d894ec19b3101a8226645b0694fcdb7d95ef5b4fa093a3f108e34b",
+    "range_sqlite_candidate.py": "1080fc234313354f35b18f9e2491818ce69bbd167deaf258a10fc55373c618f0"
+  },
+  "scope": "small local synthetic software controls including HTTP response rejection and existing typed-table digest parity; no real teacher SQLite, Linux resource or frozen numeric qualification",
+  "typed_digest_verifier_sha256": "ed4df7fc528e46406cbcb3f25a1fe744de336a6a21bcfbfd75240071acdc7aa4",
+  "real_large_database_qualified": false,
+  "old_16GiB_materialized_source_cap_changed": false,
+  "deployed": false,
+  "scientific_acceptance": false
+}

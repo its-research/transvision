@@ -1,0 +1,112 @@
+{
+  "at": "2026-10-31T13:58:19.025298+08:00",
+  "kind": "F0080_fixed_output_joint_GT_geometry_full_SHA_readback_v1",
+  "all6_output_files_full_SHA": {
+    "actual-start.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-fixed-output-GT-geometry-preparation-20261031/GT-geometry-once/actual-start.json",
+      "bytes": 1106,
+      "sha256": "869e763ef1c7e0d8b20fc694e30495ec4283b35cae1f6c68d7043e8516abc16f"
+    },
+    "actual-exit.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-fixed-output-GT-geometry-preparation-20261031/GT-geometry-once/actual-exit.json",
+      "bytes": 157,
+      "sha256": "3dc64eef4c2075eabb9edb8dca6cee9eed67129cdbb4106c8be99b834e3f329a"
+    },
+    "legacy-baseline-parity.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-fixed-output-GT-geometry-preparation-20261031/GT-geometry-once/legacy-baseline-parity.json",
+      "bytes": 869,
+      "sha256": "147c7dbf0e88ae1a2f2c3d971edf6b44df89a1bc46c483c41af7f3e057652036"
+    },
+    "baseline-GT-diagnostic.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-fixed-output-GT-geometry-preparation-20261031/GT-geometry-once/baseline-GT-diagnostic.json",
+      "bytes": 4954,
+      "sha256": "f0dd2d334d237dc437bf773aa9e267a230b4dabd3e62ebc073872406ceae46e4"
+    },
+    "control-GT-diagnostic.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-fixed-output-GT-geometry-preparation-20261031/GT-geometry-once/control-GT-diagnostic.json",
+      "bytes": 4954,
+      "sha256": "0228fccbf916d4ac9f44dc8814c7cbf5b6bbc7a7958235590aef6f83411fd8b0"
+    },
+    "result.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-fixed-output-GT-geometry-preparation-20261031/GT-geometry-once/result.json",
+      "bytes": 3337,
+      "sha256": "3838a3120b8e39ac3654dd27141dcb592fa2e8a867be90bc937effd19f890c4e"
+    }
+  },
+  "contract": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-fixed-output-GT-geometry-preparation-20261031/execution-contract.json",
+    "bytes": 2951,
+    "sha256": "7b96bc0d62a8f8751d8a401eb153fbb2af3a0b203c503280d4ae10faf35d46d0"
+  },
+  "authorization": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-fixed-output-GT-geometry-preparation-20261031/direct-human-fixed-output-GT-geometry-once-approval.json",
+    "bytes": 1321,
+    "sha256": "5f9a20a188c16f5f7ce43602ac57390f37ddcf62598058e40570f9d4412e7694"
+  },
+  "original_legacy_baseline_1e8_reproduced": true,
+  "independent_transform_and_exact_assignment_checks": true,
+  "changed_output_tracks_ROI": {
+    "0080:cb07ed9ee0ab59a1a889c570": {
+      "baseline": {
+        "track_id": "0080:cb07ed9ee0ab59a1a889c570",
+        "class_label": "car",
+        "ego_XY_distance_m": 61.083964830345906,
+        "in_legacy_car50m_ROI": false
+      },
+      "control": {
+        "track_id": "0080:cb07ed9ee0ab59a1a889c570",
+        "class_label": "car",
+        "ego_XY_distance_m": 61.083711386459214,
+        "in_legacy_car50m_ROI": false
+      }
+    }
+  },
+  "baseline_summary": {
+    "ROI_prediction_count": 8,
+    "ROI_GT_count": 3,
+    "distance_sum_m": 0.6535874381345048,
+    "unmatched_predictions": [
+      "0080:01412dbbbd106b37a817c099",
+      "0080:4f946e1517a89950805f75dc",
+      "0080:604c36cbdc085bae024565ac",
+      "0080:605f6932deb0904d5fb120ec",
+      "0080:a6718764144e295612bed0fa",
+      "0080:a8f555d857f496e8c2eec6ec",
+      "0080:d5c7a5d0f581f785de19eba9"
+    ],
+    "unmatched_GT": [
+      "006250",
+      "006251"
+    ]
+  },
+  "control_summary": {
+    "ROI_prediction_count": 8,
+    "ROI_GT_count": 3,
+    "distance_sum_m": 0.6535874381345048,
+    "unmatched_predictions": [
+      "0080:01412dbbbd106b37a817c099",
+      "0080:4f946e1517a89950805f75dc",
+      "0080:604c36cbdc085bae024565ac",
+      "0080:605f6932deb0904d5fb120ec",
+      "0080:a6718764144e295612bed0fa",
+      "0080:a8f555d857f496e8c2eec6ec",
+      "0080:d5c7a5d0f581f785de19eba9"
+    ],
+    "unmatched_GT": [
+      "006250",
+      "006251"
+    ]
+  },
+  "baseline_match_count": 1,
+  "control_match_count": 1,
+  "same_match_identity_pairs": true,
+  "wall_seconds": 2.114497416001541,
+  "CPU_seconds": 0.965633,
+  "collector": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-fixed-output-GT-geometry-preparation-20261031/collect_GT_geometry_once.py",
+    "bytes": 3254,
+    "sha256": "337b0b5883f40986072ea83a8d917835acbcd5e65e58c8579680b4bef4628627"
+  },
+  "native_metrics_velocity_truth_or_identity_recovery_gain": false,
+  "full_F_H_I_K_A_K_accepted": false
+}

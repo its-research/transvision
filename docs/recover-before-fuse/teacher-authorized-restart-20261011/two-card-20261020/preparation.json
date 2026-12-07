@@ -1,0 +1,62 @@
+{
+  "checked_at": "2026-10-20T14:34:17.075542+00:00",
+  "user_authority": "teacher3407 \u6539\u4e3a\u4e24\u5361\u8fd0\u884c",
+  "physical_gpu_count": 2,
+  "logical_world_size": 4,
+  "waves": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  ],
+  "reason": "Preserve original stride-four sequence ownership and per-rank state; execute two ranks per wave",
+  "CUDA_enabled": true,
+  "source_sha256": "b6ff5545c7f5d5dc835d0718b9a44aaa2040ddf9791058abb92da3d09e459cc8",
+  "syntax_passed": true,
+  "original_teacher_admission_function_unchanged": true,
+  "sequence_coverage_layout_check_passed": true,
+  "real_GPU_validation": false,
+  "remote_task_modified": false,
+  "dispatched": false,
+  "remaining_gates": [
+    "two-device worker binding and physical UUID occupancy",
+    "native CUDA architecture and original-tolerance numerical validation",
+    "input availability and raw plus cumulative archive peak disk capacity"
+  ],
+  "scope": "prepared execution candidate, not scientific acceptance",
+  "device_binding_mock_checks": [
+    {
+      "case": "valid",
+      "expected_result_confirmed": true
+    },
+    {
+      "case": "missing",
+      "expected_result_confirmed": true
+    },
+    {
+      "case": "occupied",
+      "expected_result_confirmed": true
+    },
+    {
+      "case": "duplicate",
+      "expected_result_confirmed": true
+    }
+  ],
+  "resource_probe_task_id": "217cfecdacb8451b9dd3d4f8861a461d"
+}

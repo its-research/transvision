@@ -1,0 +1,111 @@
+{
+  "kind": "teacher3407_optimized_collector_contract_independent_review_v1",
+  "at": "2026-10-29T20:39:48.694114+08:00",
+  "result": "no_blocking_contract_mismatch_found",
+  "sources": {
+    "collect_optimized_remaining45.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/collect_optimized_remaining45.py",
+      "bytes": 10418,
+      "sha256": "8776382c61364d71d55ce2691f43ef7ae07bc3120c0882edc54d8f22a7fc124a"
+    },
+    "join_optimized_source_bound_reports.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/join_optimized_source_bound_reports.py",
+      "bytes": 10104,
+      "sha256": "d839a0f92abda91c036008c2fb32247f5feea1474b5eb1f10cc7f7656a092220"
+    },
+    "check_source_family_reports.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/check_source_family_reports.py",
+      "bytes": 5985,
+      "sha256": "2136b194def7c3d370b87fcea933bd349888ff7e443d8002ed2202674cd08e26"
+    },
+    "bootstrap/teacher3090_optimized_bootstrap.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/bootstrap/teacher3090_optimized_bootstrap.py",
+      "bytes": 32133,
+      "sha256": "8dd2cd24be162714dc300287af70f2c43c68892ab07ca0d5aa61f6c72c76b43b"
+    },
+    "dispatch/dispatch_once.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/dispatch_once.py",
+      "bytes": 20884,
+      "sha256": "9acb924c88883308b92aff24bce882708140ee64f5e8ea26144e3e87d2c18b9f"
+    },
+    "dispatch/release.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/release.json",
+      "bytes": 12307,
+      "sha256": "c472300d2a7abcba929992f544fb9c955c007f002de7299e739133af045c15b7"
+    }
+  },
+  "frozen_owned_files_verified": true,
+  "release_bootstrap_manifest_overlay_pins_match": true,
+  "software_checks_passed": [
+    "matching_completed_task_source_container_input_overlay",
+    "reject_task_in_progress",
+    "reject_task_failed",
+    "reject_task_stopped",
+    "reject_changed_platform_script",
+    "reject_changed_image",
+    "reject_changed_input",
+    "reject_changed_overlay",
+    "bootstrap_emitted_complete45_schema_matches_collector",
+    "collector_terminal_receipt_matches_source_aware_join",
+    "join_rejects_task_status_snapshot",
+    "join_rejects_all_downloaded_SHA_read_back",
+    "join_rejects_task_source_sha256",
+    "join_rejects_source_overlay_sha256",
+    "join_rejects_submission_sha256",
+    "join_rejects_available_registered_sequences"
+  ],
+  "software_check_count": 16,
+  "static_contract_checks": [
+    {
+      "topic": "all_registered_bytes",
+      "collector_lines": [
+        108,
+        125,
+        149,
+        155
+      ],
+      "finding": "All registered artifacts streamed as identity bytes, original registered size and SHA checked, entire set/hash/size reloaded and local SHA reread."
+    },
+    {
+      "topic": "per_sequence_terminal",
+      "collector_lines": [
+        129,
+        148
+      ],
+      "bootstrap_lines": [
+        368,
+        387,
+        437,
+        452
+      ],
+      "finding": "45 exact sequence IDs; exit_code0, failureNone, report-index SHA, no orchestration errors/failures/unlaunched; script and container exact."
+    },
+    {
+      "topic": "source_provenance",
+      "collector_lines": [
+        156,
+        185
+      ],
+      "join_lines": [
+        35,
+        89,
+        119,
+        155
+      ],
+      "finding": "Execution/submission source and overlay pins included; unchanged0087 separately validated under original family;45 reports under optimized source and original30 checks plus optimization proof."
+    },
+    {
+      "topic": "completion_boundary",
+      "finding": "Target numeric46 join remains separate from other5scopes/fullteacher/priority/fullA-K; no acceptance overclaim."
+    }
+  ],
+  "limitations": [
+    "Software and source-contract review only; actual Linux qualification and remote full45 collection not performed.",
+    "Current release remains unsealed; publication/readback, exact UUID maps and Linux qualification remain required.",
+    "No new45 terminal reports exist for real end-to-end source join; report shape reviewed against pinned bootstrap/driver and source-family controls."
+  ],
+  "entry_modified": false,
+  "numeric_executed": false,
+  "network_contacted": false,
+  "remote_task_mutated": false
+}

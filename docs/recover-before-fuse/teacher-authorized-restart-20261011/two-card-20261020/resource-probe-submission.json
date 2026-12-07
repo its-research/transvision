@@ -1,0 +1,26 @@
+{
+  "authority": "Human: teacher3407 改为两卡运行; necessary CUDA-visible resource admission for two-L40 execution",
+  "created_at": "2026-10-20T14:35:54.796923+00:00",
+  "probe_source_sha256": "54c7c0e77b9fe032e819af67c5d2bb0c2edbc1face66b038379c0d58737eec1b",
+  "parent_teacher_task": "7d91e6f76fbe42afaf9f5b940ec20eac",
+  "expected_worker": "10.100.35.121-L40S:gpu0,1,2",
+  "queue_id": "8d0f8b54037249eeb0f1cc70cbfe73ab",
+  "capacity": {
+    "checked_at": "2026-10-20T14:35:55.317832+00:00",
+    "overlapping_workers": [
+      {
+        "worker": "10.100.35.121-L40S:gpu0,1,2",
+        "age_seconds": 21.99002
+      },
+      {
+        "worker": "10.100.35.121-L40S:gpu3,4,5",
+        "age_seconds": 14.798771
+      }
+    ]
+  },
+  "status": "queued",
+  "task_id": "217cfecdacb8451b9dd3d4f8861a461d",
+  "teacher_dispatched": false,
+  "automatic_retry_allowed": false,
+  "scientific_acceptance": false
+}

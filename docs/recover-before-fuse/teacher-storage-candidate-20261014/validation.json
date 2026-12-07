@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-10-14T14:09:26.861479+00:00",
+  "status": "local_transport_candidate_tested_not_deployed",
+  "source_sha256": {
+    "stream_archive.py": "baba19b7695588f12ea6ab6c6cf8a66c923fd2228ccbf0481e9e3ba39f0feff9",
+    "verified_clone.py": "08516be0cbcdc624c6a647f65a4f8d535b1662142c1ee51e8ac01ea86d3a2f43"
+  },
+  "passed_checks": [
+    "exact extracted bytes",
+    "clone independent inode and independent mutation",
+    "existing destination protected",
+    "path traversal rejected",
+    "symlink member rejected",
+    "wrong full archive SHA rejected",
+    "unpacked limit enforced",
+    "truncated gzip rejected",
+    "registered compressed size enforced"
+  ],
+  "actual_experiment_bytes_deleted": 0,
+  "actual_storage_reclaimed_bytes": 0,
+  "linux_reflink_tested": false,
+  "full_teacher_archive_readback": false,
+  "frozen_collector_modified": false,
+  "scientific_acceptance": false,
+  "remaining": [
+    "qualify transport candidate on permitted route with explicit writable filesystem and capacity limits",
+    "integrate into separately qualified collector preserving frozen numeric checks",
+    "full registered archive byte readback and complete independent teacher acceptance"
+  ],
+  "potential_saved_compressed_cache_bytes": 467094525944,
+  "note": "Potential compressed cache avoidance only, not measured disk reclamation; extracted files and acceptance outputs still require capacity. Cloud originals and all existing evidence remain preserved."
+}

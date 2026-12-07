@@ -1,0 +1,44 @@
+{
+  "runner_sha256": "36f2c215bb4c0d6a360ab8411b3d33c3409659b054177e411a310b51c0944e07",
+  "syntax_passed": true,
+  "remote_or_formal_execution": false,
+  "formal_draws": 10000,
+  "trained_models_require_seeds": [
+    1337,
+    2027,
+    3407
+  ],
+  "deterministic_models_require_one_run": true,
+  "execution_admission_separate_from_manifest_to_avoid_circular_digest": true,
+  "per_draw_native_recompute": true,
+  "all_failures_stop_without_retry": true,
+  "complete_prediction_admissions_required": true,
+  "full_K_acceptance": false,
+  "remaining": [
+    "qualified complete real predictions",
+    "explicit CPU/RAM/disk and runtime admission",
+    "independent all-draw result audit",
+    "complete requested metrics beyond native AMOTA family"
+  ],
+  "original_seed_descriptive_candidate_qualified": true,
+  "explicit_positive_resource_fields_required": [
+    "CPU_quota",
+    "RAM_bytes",
+    "disk_budget_bytes",
+    "per_draw_timeout_seconds"
+  ],
+  "external_limits_must_be_enforced_and_verified": true,
+  "CUDA_disabled_in_subprocess_environment": true,
+  "current_route_enforced": [
+    "qualified_A100_CPU_worker",
+    "SSH112_CPU"
+  ],
+  "resource_limits_chosen_by_candidate": false,
+  "post_native_call_staged_bytes_rechecked": true,
+  "pre_summary_original_sources_draws_and_admissions_rechecked": true,
+  "staging_helper_source_bound_before_and_after": true,
+  "runtime_numpy_version_recorded": true,
+  "exact_staged_object_byte_floor_checked_before_output": true,
+  "storage_floor_excludes_logs_maps_filesystem_overhead": true,
+  "formal_execution": false
+}

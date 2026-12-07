@@ -183,14 +183,17 @@ def transform_state_covariance(state, covariance, source_meta, reference_meta):
     return out, cov, r, t
 
 
-def encode_features(state, covariance, arrays, selected, meta, reference_meta, pair_delta_s, origin_us, calibration):
+def encode_features(state, covariance, arrays, selected, meta, reference_meta, pair_delta_s, origin_us, calibration, *, calibrated_scores=None):
     """Only predicted arrays + public poses/times + frozen fitted parameters."""
     selected = np.asarray(selected, dtype=np.int64)
     s, cov, r, t = transform_state_covariance(state[selected], covariance[selected], meta, reference_meta)
     n = len(s)
     geometry = np.concatenate([s[:, :6] / [100, 100, 20, 20, 20, 10], np.sin(s[:, 6:7]), np.cos(s[:, 6:7])], 1)
     cls = arrays["class_indices"][selected]
-    calibrated = np.asarray([apply_score(np.asarray([arrays["scores"][i]], dtype=np.float64), calibration[CLASSES[int(arrays["class_indices"][i])]]["score"])[0] for i in selected])
+    if calibrated_scores is None:
+        calibrated = np.asarray([apply_score(np.asarray([arrays["scores"][i]], dtype=np.float64), calibration[CLASSES[int(arrays["class_indices"][i])]]["score"])[0] for i in selected])
+    else:
+        calibrated = np.asarray(calibrated_scores, dtype=np.float64)[selected]
     time = [(meta["box_reference_timestamp_us"] - origin_us) / 1e8,
             (meta["source_image_timestamp_us"] - meta["box_reference_timestamp_us"]) / 1e6,
             pair_delta_s, float(meta["side"] == "infrastructure-side")]

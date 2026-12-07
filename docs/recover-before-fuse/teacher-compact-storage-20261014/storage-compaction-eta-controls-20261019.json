@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-10-19T01:18:52.164638+00:00",
+  "kind": "compaction_row_and_witness_ETA_local_parity",
+  "controls_passed": 18,
+  "files": {
+    "compact_verified_pages_eta_candidate.py": "dcae1fe83922059e7813be66151de0ba6b5732d97006d543a69b2e672e7aec56",
+    "test_compaction_eta_candidate.py": "2a04bd5f856684d8f772fdf9d81ddfd3af20a316f666680ca058a60657644a91"
+  },
+  "evidence_scope": "Real SQLite and original codec synthetic fixture; transport and disk admission mocked, not production or Linux resource qualification",
+  "parity": [
+    "exact output SHA and byte size",
+    "all non-witness row digests",
+    "witness count",
+    "all witness raw byte equality"
+  ],
+  "new_stage_counters": [
+    "compact_witnesses",
+    "copy_table",
+    "final_witness_readback"
+  ],
+  "cost_note": "New count(*) queries provide actual totals and add source reads; counting itself has unknown ETA and periodic reporting",
+  "remaining": [
+    "SQLite integrity estimator",
+    "Sealing ETA",
+    "Conditional wall guard",
+    "Full Linux entry controls"
+  ],
+  "deployment_ready": false,
+  "remote_mutation": false,
+  "scientific_acceptance": false
+}

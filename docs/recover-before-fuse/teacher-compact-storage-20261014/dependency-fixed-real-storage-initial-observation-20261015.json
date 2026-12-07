@@ -1,0 +1,63 @@
+{
+  "checked_at": "2026-10-15T10:21:22.069550+00:00",
+  "supervisor_PID": 976102,
+  "supervisor_alive": true,
+  "existing_numeric_supervisor_alive": true,
+  "container_id": "e2d228ee2476fbc0992969e37c82de52afc47f2becd4ef7b63b88975622d357f",
+  "container_state": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 976195,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-10-15T10:20:32.357815813Z",
+    "FinishedAt": "0001-01-01T00:00:00Z"
+  },
+  "guard_PID": 976215,
+  "guard_alive": true,
+  "guard_ready_before_request": true,
+  "deadline_unix": 1792074032.357815,
+  "resources": {
+    "CpusetCpus": "0",
+    "NanoCpus": 1000000000,
+    "Memory": 2147483648,
+    "MemorySwap": 2147483648,
+    "PidsLimit": 64,
+    "ReadonlyRootfs": true,
+    "NetworkMode": "host"
+  },
+  "free_bytes": 56435503104,
+  "progress": [
+    {
+      "stage": "original_gzip_index_begin",
+      "observed_at": 1792059632.6259582
+    },
+    {
+      "stage": "range_transport_activity",
+      "bytes_received": 1073741824,
+      "observed_at": 1792059649.8693202
+    },
+    {
+      "stage": "range_transport_activity",
+      "bytes_received": 2147483648,
+      "observed_at": 1792059663.2661586
+    },
+    {
+      "stage": "range_transport_activity",
+      "bytes_received": 3221225472,
+      "observed_at": 1792059675.1545603
+    }
+  ],
+  "cgroup": {
+    "memory.current": "188485632\n",
+    "memory.peak": "190476288\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+    "memory.swap.current": "0\n",
+    "cpu.stat": "usage_usec 14075025\nuser_usec 13316716\nsystem_usec 758308\nnice_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 494\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0\n"
+  },
+  "output_files": []
+}

@@ -1,0 +1,49 @@
+--- original/run_mixed_teacher_numeric.py
++++ candidate/run_mixed_teacher_numeric.py
+@@ -8,9 +8,11 @@
+ from validate_mixed_native_provenance import validate as validate_native
+ PACKAGE_SHA='c2f672f4ffcbf1ea5705a1049695e50162e0e4501e3d7dc4f7db415d8e08e619'
+ ORIGINAL_ENTRY_SHA='09fe0ce2964b578cc502161ad6e06ed1a12a1295e69ebd9c6e953cec4bf7c362'
+-ENTRY_SHA='65b287225b98fa0b9f6442d8359778630669a444a631315b9c015e028c6e8d75'
++ENTRY_SHA='12edb7eaa408f6f3a0a3a031367e3700bddefc4399aface9a40d4aa2f40ff2cf'
+ ORIGINAL_MANIFEST_SHA='28e28d2570d07f5fa2127120f82989870fe046f8d9c808ca645cf3338b918a04'
+ READER_SHA='42353d158b1a2f50c6023c93dfa0961ed519a0ac7cdb375d2ea57bc12dacb720'
++JUMPS_SHA='ea4c0b597f5ce49b36c9d331f12338f8049236acdb6f621f0e85f85fd41a8956'
++JUMPS_SCOPE_SHA='b03d8ba0b4beb8861d4043322eb86337ce2b6339e8b1838e70cdf094e0e7608b'
+ P=Path(__file__).resolve().parent
+ 
+ def sha(path):
+@@ -24,15 +26,20 @@
+  assert sha(P/'original-input-manifest.json')==ORIGINAL_MANIFEST_SHA
+  original=json.loads((P/'original-input-manifest.json').read_bytes())
+  assert {k:v for k,v in data.items() if k not in ('verification_source_chain','driver_pins')}=={k:v for k,v in original.items() if k!='driver_pins'}
+- chain=data['verification_source_chain'];assert chain['kind']=='explicit_payload_cache_verification_overlay_v1'
++ chain=data['verification_source_chain'];assert chain['kind']=='explicit_payload_cache_and_jumps_once_verification_overlay_v1'
+  assert chain['original_manifest_sha256']==ORIGINAL_MANIFEST_SHA
+  assert chain['original_entry_sha256']==ORIGINAL_ENTRY_SHA and chain['candidate_entry_sha256']==ENTRY_SHA
+  assert chain['original_reader_sha256']=='5926f1bcd4a2b493040cf0cbc2054be15a77efce560c7f10e67360f4c09616b7' and chain['candidate_reader_sha256']==READER_SHA
+- assert set(chain['source_files'])=={'verification-entry.py','verification-reader.py','run_mixed_teacher_numeric.py','join_mixed_teacher_numeric.py'}
++ assert set(chain['source_files'])=={'verification-entry.py','verification-reader.py','run_mixed_teacher_numeric.py','join_mixed_teacher_numeric.py','jumps_once.py','teacher_jumps_scope.py'}
++ assert chain['predecessor_manifest_sha256']=='af44a7f8ac5488153b0e6894ba0bba682c6b5a250c608c0006bf69507858a6f4'
++ assert chain['predecessor_entry_sha256']=='65b287225b98fa0b9f6442d8359778630669a444a631315b9c015e028c6e8d75'
++ assert chain['source_files']['jumps_once.py']==JUMPS_SHA and chain['source_files']['teacher_jumps_scope.py']==JUMPS_SCOPE_SHA
+  for name,pin in chain['source_files'].items():assert sha(P/name)==pin
+  effective=dict(original['source_bindings']['frozen_runtime_files'])
+  effective['runtime/verify_portable_sequence_targets_candidate.py']=ENTRY_SHA
+  effective['runtime/independent-storage-v2/compact_teacher_live_reader.py']=READER_SHA
++ effective['runtime/jumps_once.py']=JUMPS_SHA
++ effective['runtime/teacher_jumps_scope.py']=JUMPS_SCOPE_SHA
+  assert chain['effective_runtime_files']==effective
+  assert chain['source_files']['verification-entry.py']==ENTRY_SHA and chain['source_files']['verification-reader.py']==READER_SHA
+  assert {k:v for k,v in data['driver_pins'].items() if k!='run_mixed_teacher_numeric.py'}=={k:v for k,v in original['driver_pins'].items() if k!='run_mixed_teacher_numeric.py'}
+@@ -73,6 +80,10 @@
+  (root/'verify_portable_sequence_targets_candidate.py').write_bytes((P/'verification-entry.py').read_bytes())
+  (root/'independent-storage-v2/compact_teacher_live_reader.py').write_bytes((P/'verification-reader.py').read_bytes())
+  assert sha(root/'verify_portable_sequence_targets_candidate.py')==ENTRY_SHA and sha(root/'independent-storage-v2/compact_teacher_live_reader.py')==READER_SHA
++ for name,digest in [('jumps_once.py',JUMPS_SHA),('teacher_jumps_scope.py',JUMPS_SCOPE_SHA)]:
++  assert sha(P/name)==digest
++  with (root/name).open('xb') as f:f.write((P/name).read_bytes())
++  assert sha(root/name)==digest
+  path=root/'runtime-source-expectation.json';old=json.loads(path.read_bytes())
+  assert old['expected_runtime_sources']==bindings['expected_runtime_sources_by_producer'][OLD]
+  modified=dict(old,expected_runtime_sources=bindings['expected_runtime_sources_by_producer'][source_task])

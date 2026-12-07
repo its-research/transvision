@@ -1,0 +1,124 @@
+{
+  "reader_id": "c76ed6d8104a43959f7c5c2e028f260a",
+  "producer_id": "d05b6bfdb6774452bb979dd1afface9b",
+  "producer_entry_sha256": "cf965f8a26f6effed0359f6d7959a83f0e3ebfe78303c8cc991e9bd824f2d209",
+  "key": "admission",
+  "bytes": 7988,
+  "sha256": "9c4de088335d18ae0f67f795799bc0812403302d6a78ba6a600ac3fb33268260",
+  "full_registered_readback": true,
+  "actual_exit": 0,
+  "negative_exit": 37,
+  "descendant_ok": true,
+  "read_only_paths": [
+    "/teacher2027-original",
+    "/clearml_agent_cache/rbf-teacher2027-production-ee2b5167a542488e91292b7c68c47b8c"
+  ],
+  "approved_devices": {
+    "/dev/null": [
+      1,
+      3
+    ]
+  },
+  "prep_gpu_results": [
+    {
+      "ordinal": 0,
+      "uuid": "GPU-4c2f5864-985f-a768-63f4-8e018a8722fb",
+      "name": "NVIDIA A100-PCIE-40GB",
+      "result": 4.0
+    },
+    {
+      "ordinal": 1,
+      "uuid": "GPU-decfb0b5-3433-6a46-d51f-e3e295928133",
+      "name": "NVIDIA A100-PCIE-40GB",
+      "result": 9.0
+    },
+    {
+      "ordinal": 2,
+      "uuid": "GPU-fb345e2e-e231-9037-fbd3-ba0218db9997",
+      "name": "NVIDIA A100-PCIE-40GB",
+      "result": 16.0
+    },
+    {
+      "ordinal": 3,
+      "uuid": "GPU-fca4bf43-c561-4454-5a83-74680cf58784",
+      "name": "NVIDIA A100-PCIE-40GB",
+      "result": 25.0
+    }
+  ],
+  "prep_exit": 0,
+  "prep_physical_uuids": [
+    "GPU-4c2f5864-985f-a768-63f4-8e018a8722fb",
+    "GPU-decfb0b5-3433-6a46-d51f-e3e295928133",
+    "GPU-fb345e2e-e231-9037-fbd3-ba0218db9997",
+    "GPU-fca4bf43-c561-4454-5a83-74680cf58784"
+  ],
+  "prep_assigned_compute_processes": [],
+  "sealed_child_uses_cuda": false,
+  "sealed_child_numeric": {
+    "sqlite_rows": 3,
+    "sqlite_sum": 6,
+    "dot": 11.0
+  },
+  "gpu_access_denied": {
+    "/dev/nvidia4:read": 13,
+    "/dev/nvidia4:read_write": 13,
+    "/dev/nvidia5:read": 13,
+    "/dev/nvidia5:read_write": 13,
+    "/dev/nvidia6:read": 13,
+    "/dev/nvidia6:read_write": 13,
+    "/dev/nvidia7:read": 13,
+    "/dev/nvidia7:read_write": 13,
+    "/dev/nvidiactl:read": 13,
+    "/dev/nvidiactl:read_write": 13,
+    "/dev/nvidia-uvm:read": 13,
+    "/dev/nvidia-uvm:read_write": 13
+  },
+  "independent_sqlite_sha256": "f4fbc7c4e6518b6b5d6e6d42d84d00528f8323485310243673dee0b8a0768695",
+  "denied": {
+    "tcp4": 1,
+    "tcp6": 1,
+    "udp": 1,
+    "unix": 1,
+    "netlink": 1
+  },
+  "write_denied": {
+    "/clearml_agent_cache/teacher2027-process-gate-d05b6bfdb6774452bb979dd1afface9b/external-canary/sentinel": 13,
+    "/clearml_agent_cache/teacher2027-process-gate-d05b6bfdb6774452bb979dd1afface9b/external-canary/new": 13,
+    "/dev/zero": 13
+  },
+  "descendant_checks": {
+    "denied": {
+      "tcp4": 1,
+      "tcp6": 1,
+      "udp": 1,
+      "unix": 1,
+      "netlink": 1
+    },
+    "write_denied": {
+      "/clearml_agent_cache/teacher2027-process-gate-d05b6bfdb6774452bb979dd1afface9b/external-canary/sentinel": 13,
+      "/clearml_agent_cache/teacher2027-process-gate-d05b6bfdb6774452bb979dd1afface9b/external-canary/new": 13,
+      "/dev/zero": 13
+    },
+    "gpu_access_denied": {
+      "/dev/nvidia4:read": 13,
+      "/dev/nvidia4:read_write": 13,
+      "/dev/nvidia5:read": 13,
+      "/dev/nvidia5:read_write": 13,
+      "/dev/nvidia6:read": 13,
+      "/dev/nvidia6:read_write": 13,
+      "/dev/nvidia7:read": 13,
+      "/dev/nvidia7:read_write": 13,
+      "/dev/nvidiactl:read": 13,
+      "/dev/nvidiactl:read_write": 13,
+      "/dev/nvidia-uvm:read": 13,
+      "/dev/nvidia-uvm:read_write": 13
+    }
+  },
+  "independently_read_external_sentinel": true,
+  "witness_mount_read_only_xfs": true,
+  "witness_bytes": 1024,
+  "witness_sha256": "d4a2b3d62aa8ff6c711ca569691373d90878630aecdc21e5bb11f664c2563e5a",
+  "synthetic_only": true,
+  "numeric_acceptance": false,
+  "producer_status": "completed"
+}

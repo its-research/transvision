@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-10-21T01:21:42.287298+00:00",
+  "host": "lbin@10.100.35.112",
+  "observation_method": "SSH read-only lsblk, df -B1 -T, free -b",
+  "external_disk_present_in_lsblk": false,
+  "external_filesystem_present_in_df": false,
+  "root_device": "/dev/nvme0n1p2",
+  "root_available_bytes": 57223348224,
+  "shared_memory_used_bytes": 13759172608,
+  "shared_memory_available_bytes": 2996174848,
+  "memory_available_bytes": 13501964288,
+  "swap_free_bytes": 4218880,
+  "new_full_cohort_storage_admitted": false,
+  "files_deleted": false,
+  "experiments_started": false,
+  "conclusion": "112 has no external mount in this observation. Historical records distinguish local Mac external archival storage from remote compute storage; remote access to the Mac external disk has not been proven. This does not require a new physical disk on112. Full-cohort execution needs a qualified mount or bounded staging route; local external archival remains valid.",
+  "historical_route_records": [
+    "docs/recover-before-fuse/teacher-storage-candidate-20261014/storage-route-decision.json",
+    "docs/recover-before-fuse/teacher-authorized-restart-20261011/metadata-readback-20261014/collection-route-gap.json"
+  ]
+}

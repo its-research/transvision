@@ -1,0 +1,29 @@
+{
+  "status": "passed_23_synthetic_controls_original_Python37_full_evidence_readback_passed",
+  "authorization": "批准七文件暂存及合成检查一次",
+  "attempt_started": true,
+  "started_at_utc": "2026-11-26T07:09:29.212809+00:00",
+  "finished_at_utc": "2026-11-26T07:09:29.703148+00:00",
+  "full_evidence_readback": "warmup-integration-controls-v1-Mac-readback.json",
+  "automatic_retry": false,
+  "destination": "lbin@10.100.11.216:/run/media/lbin/data/recover-before-fuse/DMSTrack-warmup-memory-20261126/warmup-integration-controls-v1",
+  "scope": "seven source files; two streams compared and SHA computed only on 216; Python3.7 syntax and 23 synthetic integration controls; no model, GPU, database or real native execution",
+  "Mac_role": "edit and stream bytes only",
+  "logical_bytes": 49399,
+  "files": [
+    {"name": "warmup_memory_entry.py", "bytes": 8695, "source": "/Volumes/Data/transvision/docs/recover-before-fuse/DMSTrack-single-GPU-warmup-20261126/warmup_memory_entry.py"},
+    {"name": "check_warmup_memory_entry.py", "bytes": 5642, "source": "/Volumes/Data/transvision/docs/recover-before-fuse/DMSTrack-single-GPU-warmup-20261126/check_warmup_memory_entry.py"},
+    {"name": "collect_warmup_memory.py", "bytes": 8138, "source": "/Volumes/Data/transvision/docs/recover-before-fuse/DMSTrack-single-GPU-warmup-20261126/collect_warmup_memory.py"},
+    {"name": "check_collect_warmup_memory.py", "bytes": 4582, "source": "/Volumes/Data/transvision/docs/recover-before-fuse/DMSTrack-single-GPU-warmup-20261126/check_collect_warmup_memory.py"},
+    {"name": "native_cost_timing.py", "bytes": 6504, "source": "/Volumes/Data/transvision/docs/recover-before-fuse/DMSTrack-cost-112-20261008T044758160000Z/qualified-cost-launch-bundle/source/native_cost_timing.py"},
+    {"name": "original-qualified-GPU-entry.py", "bytes": 4109, "source": "/Volumes/Data/transvision/docs/recover-before-fuse/DMSTrack-cost-112-20261008T044758160000Z/qualified-cost-launch-bundle/source/original-qualified-GPU-entry.py"},
+    {"name": "verify_DMSTrack_native_cost_phase.py", "bytes": 11729, "source": "/Volumes/Data/transvision/tools/event_track_v2x/verify_DMSTrack_native_cost_phase.py"}
+  ],
+  "reuse_existing_approved_source": {"name": "memory_observer.py", "bytes": 7177, "sha256": "c3ec2720d3fc17caf6324767018d6a53fea9a2df46a74fe7df625dec67767670"},
+  "acceptance_limits": [
+    "synthetic success is not native runtime or scientific parity qualification",
+    "the existing independent reader must still be tied to its historical source before accepting real output",
+    "the full host launcher, original resource guard and input admission remain separate prerequisites",
+    "teacher2027 remains stopped; no existing task is stopped or restarted"
+  ]
+}

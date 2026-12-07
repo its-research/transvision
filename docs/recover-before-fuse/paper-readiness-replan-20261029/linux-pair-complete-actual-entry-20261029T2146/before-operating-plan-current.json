@@ -1,0 +1,452 @@
+{
+  "kind": "recover_before_fuse_publication_operating_plan_v1",
+  "at": "2026-10-29T21:30:55.544362+08:00",
+  "scope_packages": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K"
+  ],
+  "goal_complete": false,
+  "publication_evidence_ready": false,
+  "purpose": "压缩运营队列与重复准备，将新增数值覆盖、当前阻碍、完整论文依赖区分；不缩减原A–K。",
+  "goal_levels": [
+    {
+      "id": "L1",
+      "title": "完整方法",
+      "packages": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "exit_gates": [
+        "每条数据集/种子/支持域链的原输入、模型、完整回放、teacher与学习式优先级独立合格",
+        "机制诊断、精确恢复及合法状态/动作成立；准备、来源或局部序列不替代整链验收"
+      ]
+    },
+    {
+      "id": "L2",
+      "title": "公平全集证据",
+      "packages": [
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "exit_gates": [
+        "I0仅在train完成资源选择并冻结，随后执行两个数据集全部主表和消融",
+        "同势Top-K、强单端、同资源MHT与完整恢复方法公平比较；公开方法遵循各自原生协议",
+        "I1冻结后至少3次隔离重复，成本包含全部相关cache、因子、frontier、状态、模型与重算"
+      ]
+    },
+    {
+      "id": "L3",
+      "title": "可复现论文",
+      "packages": [
+        "K"
+      ],
+      "exit_gates": [
+        "全指标、逐序列与三种子统计、配对bootstrap、正负案例、来源/执行/产物一体追溯齐备",
+        "明确探索性与已知重叠；不掩盖失败、不承诺实验完成必定发表；原A–K全部完成条件逐项闭合"
+      ]
+    }
+  ],
+  "release_unit": [
+    "dataset",
+    "seed",
+    "support_domain"
+  ],
+  "dependency_stages": [
+    {
+      "id": "I0",
+      "package": "I",
+      "name": "train资源选择与配置冻结",
+      "depends_on": [
+        "qualified_cohort_D",
+        "applicable_B_C_E_F"
+      ],
+      "before": [
+        "G",
+        "H"
+      ],
+      "selection_split": "train_only",
+      "gate": "原宽度/展开/动作支持组合与全部正式配置、预算、模型冻结"
+    },
+    {
+      "id": "I1",
+      "package": "I",
+      "name": "冻结后的正式隔离成本",
+      "depends_on": [
+        "I0",
+        "G_H_frozen_configurations"
+      ],
+      "before": [
+        "K_final"
+      ],
+      "minimum_repeats": 3,
+      "gate": "同硬件、线程和预热规则；全成本、均值与样本标准差，不将共享机器观察时间作为正式成本"
+    }
+  ],
+  "shortest_dependency_path": "A及适用B/C → D按数据集/种子/支持域完整链 → I0 train选择冻结 → G/H全集 → I1正式隔离成本及K统计/论文；E/F与J按各自依赖并行。",
+  "current_snapshot": {
+    "observed_at": "2026-10-29T20:17:23.468596+08:00",
+    "teacher1337": {
+      "full_sequences": 10,
+      "total_sequences": 46,
+      "remaining": 36
+    },
+    "teacher3407": {
+      "five_scope_sequences": 26,
+      "five_scope_events": 3344,
+      "complete_six_scope_sequences": 1,
+      "total_sequences": 46,
+      "new_five_scope_sequences_this_step": 0,
+      "new_complete_six_scope_sequences_this_step": 0
+    },
+    "mainforest2027": {
+      "full_sequences": 6,
+      "total_sequences": 46,
+      "remaining": 40
+    },
+    "V2V": {
+      "qualified_units": 5,
+      "total_units": 81
+    },
+    "source_batches": {
+      "complete_SHA_groups": 2,
+      "total_groups": 5,
+      "rank7": "failed_source_readback_preserved",
+      "unused_ranks": [
+        4,
+        2
+      ]
+    },
+    "ETA": "未知；不得将局部耗时外推为整篇论文时间",
+    "teacher3407_local_optimization": {
+      "qualified": true,
+      "events": 20,
+      "labels": 17307,
+      "baseline_wall_seconds": 546.6347175000119,
+      "candidate_wall_seconds": 383.92760366701987,
+      "wall_reduction_fraction": 0.29765236020339025,
+      "Linux_qualification_complete": false,
+      "full45_replacement_started": false,
+      "package_published_and_full_SHA_readback": true,
+      "Linux_qualification_task_id": "7e68c2d8dffe44dea5e14537a0c9f391",
+      "Linux_progress": {
+        "task_id": "7e68c2d8dffe44dea5e14537a0c9f391",
+        "observed_at": "2026-10-29T21:14:07.199905+08:00",
+        "worker": "ubuntu26-2:gpu0,1,2,3",
+        "status": "in_progress",
+        "platform_started": "2026-10-29 12:57:20.618000+00:00",
+        "platform_elapsed_seconds": 1006.581905,
+        "actual_pair_start": "2026-10-29T21:03:39.604750+08:00",
+        "actual_pair_elapsed_seconds": 627.595155,
+        "baseline_numeric": {
+          "started_at": "2026-10-29T21:03:41.634603+08:00",
+          "completed_at": "2026-10-29T21:13:18.147021+08:00",
+          "labels": 17307,
+          "wall_seconds": 576.510019145906,
+          "CPU_seconds": 576.321478697
+        },
+        "baseline_trajectory": {
+          "latest_at": "2026-10-29T21:13:39.553451+08:00",
+          "labels": 4000,
+          "total_labels": 17307,
+          "wall_seconds": 21.406376495957375,
+          "CPU_seconds": 21.399449149999896
+        },
+        "candidate_started": false,
+        "actual_entry_and_factors_qualified": false,
+        "full_independent_readback": false,
+        "ETA": null,
+        "full45_started": false,
+        "old_task_stop_requested": false,
+        "scientific_acceptance_added": 0
+      }
+    },
+    "observations_updated_at": "2026-10-29T21:14:07.199905+08:00",
+    "priority_actual_consumer": {
+      "state": "software_implemented_and_independently_reviewed_waiting_complete_inputs_and_Linux",
+      "implementation_at": "2026-10-29T21:11:41.941000+08:00",
+      "review_at": "2026-10-29T21:12:54.362614+08:00",
+      "offline_controls_passed": 49,
+      "original_condition_count": 48,
+      "fit_priority_changed_admission_calls": 1,
+      "remaining_fit_training_selection_and_export_AST_unchanged": true,
+      "producer_assignments": [
+        11,
+        35
+      ],
+      "producer_and_consumer_source_namespaces_separate": true,
+      "complete_real46_positive_consumption": false,
+      "Linux_runtime_admitted": false,
+      "training_manifest_created": false,
+      "priority_training_admitted": false,
+      "model_executed": false,
+      "new_scientific_acceptance": 0,
+      "remaining_inputs": [
+        "Complete real46 target/trajectory/factor and original five-scope per-database evidence",
+        "Mapped original46 production plan and serialization/transport metadata plus cache manifest in immutable catalog",
+        "Real optimized task submission/terminal collection if using3090_jumps_once",
+        "Qualified exact Linux consumer runtime and actual one-execution authority"
+      ]
+    }
+  },
+  "evidence_refs": {
+    "live": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T200944.json",
+      "bytes": 322739,
+      "sha256": "b14fd90d8a58667bf0499ab255bd7c94a8876e70520c0c72076ac3eafef243b8"
+    },
+    "five_scope": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/five-scope-progress-20261029T200948.json",
+      "bytes": 127692,
+      "sha256": "afd4ed475c64a136545cfa0def7a3cd957f6a1c455442ef02bb27c8e609f3e74"
+    },
+    "local_interruption": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/progress-optimization-20261029T2014/local-process-interruption-observation.json",
+      "bytes": 9713,
+      "sha256": "d7198740ff256aaead4ca1f743eb1e1f3d54bd44aa194d5a211d758c42405849"
+    },
+    "rank7_remote_terminal": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/progress-optimization-20261029T2014/rank7-remote-reader-readonly-supplement.json",
+      "bytes": 3632,
+      "sha256": "f232a6b0fe774714e6419d208236f5d3a47cb11389c474ba18a48a06e57e81e8"
+    },
+    "teacher3407_local_optimization_qualified": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/local-optimization-qualified-and-publication-pending.json",
+      "bytes": 800,
+      "sha256": "3e70987465b4c667bb0b846aa74fa1742a47d09d0a5099268d17c7f93188e48a"
+    },
+    "teacher3407_optimized_package": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/optimized-package-readback.json",
+      "bytes": 3310,
+      "sha256": "b69831dd6ce3c95880e559702fbf718922a37e72fc2b21008da2ecc26b546c28"
+    },
+    "teacher3407_0056_interruption_resolution": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/interruption-resolution.json",
+      "bytes": 5287,
+      "sha256": "b2cce2dc2acc5c5e672fac8105d562a7f5d0fc2131e81a839174d5c8f68f5ecc"
+    },
+    "teacher1337_rank7_cause_review": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/rank7-cause-review.json",
+      "bytes": 6403,
+      "sha256": "e517f22caf3b569dc868c97c9bdf378c64648c880863efcb8e5a23f4370f642d"
+    },
+    "teacher3090_current_internal_progress": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/teacher3090-live/teacher3090-internal-progress-assessment.json",
+      "bytes": 12727,
+      "sha256": "ccb5848b964a6f42aae03b01db805b779be87d2ad84d17f0fdfe303b578abc2e"
+    },
+    "teacher3407_optimized_linux_dispatch": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/linux-current-summary-20261029T211407.json",
+      "bytes": 2608,
+      "sha256": "dbd9259c2b2cd8fb9958f3cdddcc84dd5ecef74bab50746dbbc9bd140021be0d"
+    },
+    "current_resource_observation": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/live-resource-observation.json",
+      "bytes": 7727,
+      "sha256": "706c14e85eb01779d35ffe19bd7be092397733a26d394ba59ebaa6cae87008ff"
+    },
+    "teacher3407_optimized_linux_dispatch_registration": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/current-replacement-execution.json",
+      "bytes": 2126,
+      "sha256": "54982a8701798de009d3320740fbeb78b5609c0d863d5ea3a6283c8742a0bb01"
+    },
+    "priority_actual_source_aware_consumer": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer-implementation-20261029T211141.json",
+      "bytes": 5086,
+      "sha256": "a021b03725440ab2cc4f4be696f1668ee48ae29afdb84e014768a58682aa72e9"
+    },
+    "priority_actual_consumer_controls": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer-offline-controls-20261029T211141.json",
+      "bytes": 6482,
+      "sha256": "82133eea4d46e683309325f31ee3df964b9ba32a627a1fd0c566c7b7ed7e579a"
+    },
+    "priority_actual_consumer_independent_review": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/actual-consumer-independent-review.json",
+      "bytes": 8796,
+      "sha256": "8f2af8548bf0c8abb8ec756a8132ff82c6280b0c10048f351669e6c974187c9c"
+    }
+  },
+  "dynamic_observation_paths": {
+    "teacher3407_0087_report_control": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/launch-observation-current.json"
+  },
+  "operating_queue": [
+    {
+      "id": "teacher3407_optimized_replacement",
+      "category": "in_progress",
+      "state": "same_image_Linux_baseline_complete_candidate_numeric_in_progress",
+      "authority": "direct user optimize then rerun, 2026-10-29",
+      "next": "21:29:49核验同一Linux任务存活：原版目标576.510秒、轨迹896.478秒，两阶段共1472.988秒；候选目标8000/17307，65.481秒墙钟/65.459秒CPU。候选轨迹、正式入口及442原因子、完整SHA读回仍待；旧3090继续运行，8进程替换未启动，ETA未知。",
+      "depends_on": [
+        "teacher3407_structure_control",
+        "Linux_runtime_admission",
+        "existing_results_preserved"
+      ],
+      "automatic_retry_after_new_failure": false,
+      "parallel_sequences": 8,
+      "current_progress_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/attempt-observation-20261029T212949043211.summary.json",
+        "bytes": 4708,
+        "sha256": "6c17e27b253bc6aba81f4a3edadb392e13d30ddfa079121558caa968297c92c8"
+      }
+    },
+    {
+      "id": "teacher3407_optimized_overlay_publication",
+      "category": "authorized_ready",
+      "state": "completed_full_SHA_readback",
+      "next": "已完成一次发布和19成员完整SHA读回；不重复发布，不作为数值验收。",
+      "authority": "direct human specific publication approval received and consumed"
+    },
+    {
+      "id": "keep_teacher3407",
+      "category": "in_progress",
+      "state": "in_progress",
+      "next": "保留3090四路；等待新的完整目标/轨迹与原因子报告，再完整读回并与五项按序列汇合。",
+      "authority": "replacement authorized and consumed",
+      "eta": "未知；各序列工作量不均且暂无新的目标完整序列"
+    },
+    {
+      "id": "teacher3407_structure_control",
+      "category": "in_progress",
+      "state": "qualified_local_complete0087_optimization",
+      "next": "已完成；不重复本地0087对照，仅作为下一Linux准入的来源及结果证据。",
+      "authority": "direct human report-repair once approved and consumed; no new approval required",
+      "attempt_observation": "launch-observation-current.json"
+    },
+    {
+      "id": "readonly_interruption_reconciliation",
+      "category": "resource_or_dependency_wait",
+      "state": "read_only_evidence_complete_causes_unresolved",
+      "next": "0056三份已完成报告及数据库SHA保留，缺终态原因未知；rank7 exit1原因未知，仅补终态异常留存本地候选通过5组控制，未重试。",
+      "authority": "read-only investigation within current task; no experiment retry authorized"
+    },
+    {
+      "id": "teacher3407_five_scope_supplement",
+      "category": "resource_or_dependency_wait",
+      "state": "interrupted_unknown",
+      "next": "0056原数值进程与wrapper均缺失；raw/structure/causal原SHA完整，fresh_state31440不是checkpoint，action未开始；本次未重试。26份五项覆盖保留。",
+      "authority": "first missing-scope execution existed; interrupted attempt not automatically retried"
+    },
+    {
+      "id": "source_remaining23",
+      "category": "resource_or_dependency_wait",
+      "state": "failed_source_readback_preserved",
+      "next": "rank7远端exit1，整归档SHA未完成，具体异常未留存。仅准备异常优先保存的本地候选，5原模块字节不变；不重试rank7或自动前进rank4/2。",
+      "authority": "rank7 source-only once consumed; rank4/2 unused conditional grants retained"
+    },
+    {
+      "id": "mainforest2027",
+      "category": "resource_or_dependency_wait",
+      "state": "waiting_physical_A100",
+      "next": "物理不重叠A100四卡空闲且输入/磁盘/CPU/GPU准入通过后，执行已批准的一次40序列重跑；保留6份完整结果。",
+      "authority": "split-storage full retry once unused"
+    },
+    {
+      "id": "teacher1337_remaining36",
+      "category": "resource_or_dependency_wait",
+      "state": "source_and_numeric_gates",
+      "next": "复用10份完整数值证据；其余36按来源与具体一次授权逐序列推进。来源通过不增加数值合格数。"
+    },
+    {
+      "id": "priority_linux",
+      "category": "resource_or_dependency_wait",
+      "state": "actual_consumer_49_controls_reviewed_waiting_complete_teacher_and_exact_Linux",
+      "next": "原48条件显式来源映射与冻结训练入口已实现，49项离线控制和独立代码审查完成；不再新建同义准备层。仍需真实46序列六项/因子/来源及主森林完整证据、真实任务提交/终态、精确Linux环境和一次执行授权，缺一拒绝。按数据集/种子/支持域完整链放行。",
+      "implementation_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer-implementation-20261029T211141.json",
+        "bytes": 5086,
+        "sha256": "a021b03725440ab2cc4f4be696f1668ee48ae29afdb84e014768a58682aa72e9"
+      },
+      "independent_review_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/actual-consumer-independent-review.json",
+        "bytes": 8796,
+        "sha256": "8f2af8548bf0c8abb8ec756a8132ff82c6280b0c10048f351669e6c974187c9c"
+      }
+    },
+    {
+      "id": "teacher3407_complete_six_scope_join",
+      "category": "resource_or_dependency_wait",
+      "state": "waiting_target_and_five_scope_same_sequence",
+      "next": "逐序列连接目标/轨迹、五项、原因子和来源；完整46及混合来源消费准入均通过后才放行该训练链。"
+    },
+    {
+      "id": "SparseCoop_native_integration",
+      "category": "needs_authorization",
+      "state": "new_package_publication_pending",
+      "next": "保留已有CPU流水线对照；等待新的完整集成包具体发布授权，再执行原Linux准入及未使用的一次八卡资格。",
+      "authority": "new package publication pending; original eight-rank once unused"
+    },
+    {
+      "id": "V2V_unit5",
+      "category": "needs_authorization",
+      "state": "transaction272_diagnostic_pending",
+      "next": "等待既有具体发布及事件272单事务诊断批准；保留原逻辑预算和失败结果，不跳过失败事务。"
+    },
+    {
+      "id": "M3_2027",
+      "category": "needs_authorization",
+      "state": "single_BLAS_retry_pending",
+      "next": "等待单线程BLAS候选专项一次批准，保持原21序列3316帧逐字节标准。"
+    },
+    {
+      "id": "0010_source_bound_parser_retry",
+      "category": "needs_authorization",
+      "state": "parser_retry_pending",
+      "next": "等待已提出的0010解析缓存修正版暂存及一次完整重跑批准；保留原4小时上限和失败证据。"
+    },
+    {
+      "id": "V2V_pose",
+      "category": "resource_or_dependency_wait",
+      "state": "native_pose_contract_unresolved",
+      "next": "厘清作者单向变换、来源姿态及原生协议的适用性，保持原矩阵/容差；未合格前不运行原生指标。"
+    },
+    {
+      "id": "MHT_and_DMSTrack_cost",
+      "category": "resource_or_dependency_wait",
+      "state": "contract_and_formal_isolation_gate",
+      "next": "保留原MHT合同决策和失败预热重跑门槛；I0冻结后才做I1至少3次隔离成本测量。"
+    },
+    {
+      "id": "Long_SCOPE",
+      "category": "resource_or_dependency_wait",
+      "state": "external_asset_missing",
+      "next": "保持作者实现/checkpoint缺口明确；仅有文献不填原生结果，补可核验原资产后再准入。"
+    }
+  ],
+  "execution_history_ids": [
+    "keep_0010",
+    "prefix_JSON_control",
+    "per_tree_jumps_control",
+    "F_fixed0002_support"
+  ],
+  "immutable_constraints": [
+    "原语义ATOL/RTOL=1e-8、因子1e-4、专项逐字节门槛、原输入和预算不变",
+    "保留活进程、脏工作树、历史失败及原数据；不自动commit/push",
+    "新失败不自动重试，具体发布/跨主机传输/一次执行授权分别保留；既有明确授权不重复询问",
+    "A100只走ClearML，112不新增CPU/RAM/线程/affinity限制；按4卡/8卡物理交集准入",
+    "平台completed、CPU增长、来源SHA或准备成功均不替代独立数值验收",
+    "正式资源/成本先选择冻结后测量；单序列、单schedule和探针不外推全A–K"
+  ],
+  "management_rules": [
+    "当前执行队列只有四类；历史成功控制和已失败尝试单列保存，不反复列作活项",
+    "每次优先完整收集当前尝试的数值与终态，再新增优化；没有证据不标通过或运行",
+    "同一不变来源和已合格报告复用；合同要求的发布、传输、执行及收集SHA仍完整核验，日常状态巡检不重复读取多GB旧文件",
+    "既有控制通过且未改动时不重跑；优化需完整结果一致和端到端改善，观察提速不当正式隔离成本",
+    "原48条件实际consumer已完成49项软件控制及独立审查；只在真实完整teacher与来源齐备后验证正向消费和Linux，不再增建同义readiness层；软件准备计0个新科学验收",
+    "每条已合格数据集/种子/支持域链独立放行下一依赖，不等待其他无依赖链；不改变该链的全集门槛",
+    "每轮报告真实开始时间、墙钟、当前阶段、生产证据时间、CPU累计/增量和未知ETA；队列/创建时间不冒充计算时间"
+  ]
+}

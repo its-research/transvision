@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-10-21T02:32:26.740576+00:00",
+  "lines_compared": 3316,
+  "all_fields_compared": true,
+  "differences_by_field": {
+    "/predictions/*/mean/*": {
+      "count": 873673,
+      "max_abs_difference": 2.659028552898235e-11,
+      "old_at_max": 7.580894129753112,
+      "new_at_max": 7.580894129726522,
+      "line_at_max": 1569
+    },
+    "/predictions/*/covariance/*/*": {
+      "count": 6330160,
+      "max_abs_difference": 1.3415046851150692e-11,
+      "old_at_max": 26.667767816010304,
+      "new_at_max": 26.66776781602372,
+      "line_at_max": 1529
+    },
+    "/commit_sha256": {
+      "count": 3299,
+      "first_example": {
+        "line": 2,
+        "old": "54289c46274c81cd9f2e7a3a53d8d98ed18a73fbaeedd1d59d594feec1787ccf",
+        "new": "40fd6ca798ec5794e7d542910ad3b3ab8345618aa0f55d78b2696cfac49836a9"
+      }
+    },
+    "/previous_commit_sha256": {
+      "count": 3278,
+      "first_example": {
+        "line": 3,
+        "old": "54289c46274c81cd9f2e7a3a53d8d98ed18a73fbaeedd1d59d594feec1787ccf",
+        "new": "40fd6ca798ec5794e7d542910ad3b3ab8345618aa0f55d78b2696cfac49836a9"
+      }
+    },
+    "/predictions/*/other_identity_probability": {
+      "count": 101852,
+      "max_abs_difference": 1.5631940186722204e-12,
+      "old_at_max": 0.1691790931792763,
+      "new_at_max": 0.16917909318083948,
+      "line_at_max": 1615
+    },
+    "/predictions/*/identity_hypotheses/*/probability": {
+      "count": 172104,
+      "max_abs_difference": 4.0396574974010946e-12,
+      "old_at_max": 0.6152837333068037,
+      "new_at_max": 0.6152837333027641,
+      "line_at_max": 1531
+    }
+  },
+  "strict_byte_acceptance": false,
+  "tolerance_changed": false,
+  "historical_root_cause_proven": false
+}

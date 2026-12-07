@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-10-19T03:32:28.838098+00:00",
+  "task_id": "41697450c2b342eeb58f8eff216ecb85",
+  "interval": 5.002772569656372,
+  "deltas": [
+    {
+      "pid": 1,
+      "state": "S",
+      "user_ticks": 0,
+      "system_ticks": 0,
+      "wchan": "poll_schedule_timeout.constprop.0",
+      "io_delta": {
+        "rchar": 0,
+        "read_bytes": 0,
+        "wchar": 0,
+        "write_bytes": 0
+      }
+    },
+    {
+      "pid": 638,
+      "state": "S",
+      "user_ticks": 18,
+      "system_ticks": 18,
+      "wchan": "futex_do_wait",
+      "io_delta": {
+        "rchar": 163639,
+        "read_bytes": 0,
+        "wchar": 0,
+        "write_bytes": 0
+      }
+    },
+    {
+      "pid": 656,
+      "state": "S",
+      "user_ticks": 0,
+      "system_ticks": 0,
+      "wchan": "anon_pipe_read",
+      "io_delta": {
+        "rchar": 0,
+        "read_bytes": 0,
+        "wchar": 0,
+        "write_bytes": 0
+      }
+    },
+    {
+      "pid": 659,
+      "state": "R",
+      "user_ticks": 500,
+      "system_ticks": 1,
+      "wchan": "0",
+      "io_delta": {
+        "rchar": 0,
+        "read_bytes": 0,
+        "wchar": 0,
+        "write_bytes": 0
+      }
+    }
+  ],
+  "artifact_sha256": "29dd131147d79391a484d585a2250d7c548e9fed1d315abab09960a8e97c5372",
+  "live_python_stack_proven": false
+}

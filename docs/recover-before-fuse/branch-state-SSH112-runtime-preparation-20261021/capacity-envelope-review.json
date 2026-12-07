@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-10-21T15:06:19.959596+00:00",
+  "scope": "Historical195 event branch-state workload resource preparation; no scientific recomputation",
+  "events": 195,
+  "observations": 7573,
+  "input_decoded_event_heap_bytes": 937462904,
+  "projection_cache_33_components_heap_bytes": 482376152,
+  "maximum_single_event_witness_JSON_bytes": 130383926,
+  "conservative_complete_witness_JSON_bytes": 12438590398,
+  "uncompressed_witness_and_archive_coexistence_allowance_bytes": 24877180796,
+  "allowance_note": "Two witness-size allocations before archive overhead; not total job disk requirement",
+  "source_database_sha256": "c6fd79ebe28ba06050c68b2fc1694b55b516e59dfe4926e47468820496f22b80",
+  "remaining_RAM_items": [
+    "Candidate serialized commits and decoded comparison transient",
+    "Cache keys containers allocator and non-cache tracker state",
+    "CUDA context and allocator footprint",
+    "JSON serialization transients"
+  ],
+  "remaining_disk_items": [
+    "Candidate SQLite rollback journal and temporary sort peak",
+    "Output archive coexistence headers logs and safety margin",
+    "Refresh free space after successful runtime installation"
+  ],
+  "workload_resource_admitted": false,
+  "GPU_started": false,
+  "first_metadata_sizing_invalid": "Ignored SQLite observation views; zero-component result excluded from resource decisions",
+  "source_sha256": "848013d239efc420156d4e5ab8df1287e37e4d36736dcf6130c4573d5e4be549",
+  "recorded_commit_bytes_object_heap": 424395866,
+  "known_input_and_recorded_commit_heap_bytes": 1361858770,
+  "candidate_commits_not_bounded_by_reference_without_actual_evidence": true,
+  "updated_at": "2026-10-21T23:57:11.728680+00:00",
+  "runtime_installation": "offline-install-readback.json",
+  "raw_cache_value_sum_bytes": 48332800,
+  "reference_prefix_row_cache_value_sum_bytes": 11067392,
+  "reference_cache_measurement": {
+    "path": "prefix-cache-heap-readback.json",
+    "sha256": "8082d0413c7013923df752f17d80805fbc202fd420df8b162fd497744fd7411e",
+    "candidate_peak_proven": false
+  },
+  "known_input_commit_projection_raw_prefix_value_sum_bytes": 1903635114,
+  "known_sum_warning": "Partial sum of separately scoped measurements, not peak RSS or candidate upper bound",
+  "runtime_import_memory": {
+    "record": "runtime-import-memory-readback.json",
+    "checked_at": "2026-10-22T00:06:16.406334+00:00",
+    "VmRSS_kib": 398660,
+    "threads": 1,
+    "CUDA_allocated": false,
+    "scope": "Import baseline only; not additive proof of full peak"
+  },
+  "latest_memory_PSI_avg10": 0.0
+}

@@ -1,0 +1,31 @@
+{
+  "checks": [
+    "pure synthetic matching authority; not a real grant",
+    "authority rejects approved:False",
+    "authority rejects scope:wrong",
+    "authority rejects target_task:wrong",
+    "authority rejects source_SHA256:0000000000000000000000000000000000000000000000000000000000000000",
+    "authority rejects source_bytes:1",
+    "authority rejects maximum_attempts:True",
+    "authority rejects maximum_attempts:2",
+    "authority rejects automatic_retry:True",
+    "authority rejects publish_script_API:other",
+    "authority rejects result_destination:other",
+    "authority rejects CPU_only_physical_overlap_exception:False",
+    "authority rejects GPU_calls_allowed:True",
+    "authority rejects host_PID_or_process_memory_read_allowed:True",
+    "authority rejects database_or_model_body_read_allowed:True",
+    "specific synthetic CPU-only overlap accepted under separate authority",
+    "reject missing/busy/stale/future/queued/foreign 0",
+    "reject missing/busy/stale/future/queued/foreign 1",
+    "reject missing/busy/stale/future/queued/foreign 2",
+    "reject missing/busy/stale/future/queued/foreign 3",
+    "reject missing/busy/stale/future/queued/foreign 4",
+    "reject missing/busy/stale/future/queued/foreign 5"
+  ],
+  "count": 22,
+  "dispatcher_SHA256": "244f2e264978421d946121d88d7768bacf8a8e51ee0c598b7730bf037b6da7e2",
+  "actual_API_calls": 0,
+  "actual_task_creations": 0,
+  "actual_target_reads": 0
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "bounded_owned0050_storage_CPU_and_production_observation_v1",
+  "observed_at": "2026-10-31T14:48:30.074057+08:00",
+  "sequence": "0050",
+  "supervisor_PID": 53786,
+  "child_PID": 53925,
+  "actual_started": "2026-10-31T14:38:38.688670+08:00",
+  "actual_wall_seconds": 591.385387,
+  "stage": "lossless_compaction",
+  "stage_started": "2026-10-31T14:39:09.612711+08:00",
+  "stage_wall_seconds": 560.461346,
+  "original7_full_SHA_passed": true,
+  "last_actual_callback": {
+    "stage": "compact_witnesses",
+    "rows": 12900,
+    "output_bytes": 1244688384
+  },
+  "production_log_mtime": "2026-10-31T14:48:27.718583+08:00",
+  "CPU_samples": [
+    {
+      "at": "2026-10-31T14:48:25.042740+08:00",
+      "PID": 53925,
+      "PPID": 53786,
+      "elapsed_text": "09:16",
+      "CPU_cumulative_seconds": 322.92,
+      "state": "R",
+      "raw": "53925 53786 09:16   5:22.92 R"
+    },
+    {
+      "at": "2026-10-31T14:48:30.056379+08:00",
+      "PID": 53925,
+      "PPID": 53786,
+      "elapsed_text": "09:21",
+      "CPU_cumulative_seconds": 325.75,
+      "state": "R",
+      "raw": "53925 53786 09:21   5:25.75 R"
+    }
+  ],
+  "CPU_delta_seconds": 2.829999999999984,
+  "sample_wall_seconds": 5.013616457999888,
+  "exit_wait_session": 80095,
+  "numeric_qualification": false,
+  "new_task_or_signal_or_limits": false
+}

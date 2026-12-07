@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-10-16T00:40:31.471988+00:00",
+  "status": "local_compute_improvement_with_network_tradeoff_not_real_retry_ready",
+  "evidence_path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/cache-rebalance-profile-readback-20261016/readback-summary.json",
+  "evidence_sha256": "9fa51f3226d6b372c8def5d7f8ad1daf7b401eb4f9878e8c207955ed6a6b8f0d",
+  "aggregate_cache_payload_bytes": 134217728,
+  "baseline_split_MiB": {
+    "decoded": 64,
+    "compressed": 64
+  },
+  "candidate_split_MiB": {
+    "decoded": 96,
+    "compressed": 32
+  },
+  "comparisons": {
+    "indexed": {
+      "baseline_seconds": 3.4541887966915965,
+      "candidate_seconds": 2.613175941631198,
+      "local_seconds_saved": 0.8410128550603986,
+      "local_time_reduction_fraction": 0.24347622685416506,
+      "extra_verified_range_bytes": 201326592,
+      "range_byte_increase_fraction": 0.2839724857782005,
+      "simple_extra_network_break_even_bytes_per_second": 239385867.6340226,
+      "interpretation": "Arithmetic what-if only: extra network transfer at a lower throughput than this threshold can outweigh measured local-time savings; request latency and original-layout effects remain unmeasured."
+    },
+    "manytable": {
+      "baseline_seconds": 10.148400866426528,
+      "candidate_seconds": 8.555223027709872,
+      "local_seconds_saved": 1.593177838716656,
+      "local_time_reduction_fraction": 0.15698806735032417,
+      "extra_verified_range_bytes": 226525932,
+      "range_byte_increase_fraction": 0.06919435470140124,
+      "simple_extra_network_break_even_bytes_per_second": 142184962.96839795,
+      "interpretation": "Arithmetic what-if only: extra network transfer at a lower throughput than this threshold can outweigh measured local-time savings; request latency and original-layout effects remain unmeasured."
+    }
+  },
+  "scope": "two synthetic layouts,2+2 cold ABBA trials each; unchanged full integrity/two row passes and1CPU2GiB0swapCUDA-off limit",
+  "scientific_acceptance": false,
+  "real_input_retried": false,
+  "production_sources_changed": false,
+  "real_retry_candidate_ready": false,
+  "next_safe_action": "Test controlled range-fetch bandwidth/request-delay sensitivity with synthetic fixtures before selecting cache split; do not infer the original network throughput from end-to-end index wall time.",
+  "ETA_seconds": null
+}

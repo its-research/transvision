@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-10-26T20:52:12.221654+08:00",
+  "runner": "/Volumes/Data/test/recover-before-fuse/teacher3407-hotpath-gpu4-7-20261023/report-name-fix/reuse-report-fix/run_mixed_teacher_numeric_112.py",
+  "runner_sha256": "2120f2121507339c5525933902c3e7d4b1eb04a61040aaa3273bd534e0011f9f",
+  "observed": {
+    "archive_verified_before_and_after": true,
+    "output_exclusive_per_sequence": true,
+    "runtime_copied_per_sequence": true,
+    "all_sequence_members_materialized": true,
+    "input_archive_retained": true,
+    "expanded_sequence_retained": true,
+    "automatic_cleanup_implemented": false,
+    "disk_guard_includes_expanded_members_and_caller_reserve": true,
+    "disk_guard_explicitly_accounts_runtime_reference_oracle_temporary_peak": false
+  },
+  "conclusion": "Serial execution alone does not reduce cumulative retained disk usage. Single-sequence staging reduction requires a separate verified-return and disposable-copy lifecycle; current runner does not implement it.",
+  "next_required_evidence": [
+    "Inspect frozen materialize_sequence, verify_targets, factor oracle and RelocatedReferences for temporary writes and SQLite mode",
+    "Budget archive transfer overlap, runtime/reference staging, oracle temporary peak and reports per filesystem",
+    "Verify complete returned evidence and canonical source hashes before any disposable staging release",
+    "Fresh 112 resource admission before execution"
+  ],
+  "unchanged_frozen_oracles": true,
+  "source_deleted": false,
+  "remote_tasks_modified": false,
+  "execution_admission_proven": false
+}

@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-26T20:54:00.653224+08:00",
+  "source_root": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-combined-storage-candidate-20261021/authorized-replacement/full-independent-runtime",
+  "verified_frozen_source_SHA": {
+    "verify_portable_sequence_targets_candidate.py": "09fe0ce2964b578cc502161ad6e06ed1a12a1295e69ebd9c6e953cec4bf7c362",
+    "portable_sequence_factors_candidate.py": "4d404714c00911f8c9e230562d32073d4a4b9dc9d44aec5fff2f1e6cbb3d4892",
+    "relocated_references.py": "be782da4da0f1325f612a0f4056e0c6ae038324dcc4478e72333e92e01b3a038"
+  },
+  "findings": [
+    "Sequence materialization streams tar bytes directly into exclusive files; no intermediate uncompressed tar in inspected function",
+    "Target and factor database bindings use mode=ro and reject existing journal/WAL/SHM",
+    "RelocatedReferences validates and resolves existing files without creating a per-sequence reference copy",
+    "SQLite temporary query storage and delegated oracle readers remain to be fully bounded; read-only databases do not establish zero temporary disk use"
+  ],
+  "optimization_decisions": [
+    "Stage one shared verified reference directory outside per-sequence outputs",
+    "Retain original runtime per-sequence staging until any sharing change passes provenance checks",
+    "Do not admit using input-only lower bound",
+    "Do not delete canonical archives, failed outputs or existing sequence data"
+  ],
+  "execution_admission_proven": false,
+  "remote_execution": false,
+  "source_deleted": false
+}

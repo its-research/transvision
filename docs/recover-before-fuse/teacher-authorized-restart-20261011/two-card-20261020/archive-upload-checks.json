@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "case": "success",
+      "expected_result_confirmed": true
+    },
+    {
+      "case": "remote_corrupt",
+      "expected_result_confirmed": true
+    },
+    {
+      "case": "remote_short",
+      "expected_result_confirmed": true
+    },
+    {
+      "case": "upload_failed",
+      "expected_result_confirmed": true
+    },
+    {
+      "case": "receipt_failed",
+      "expected_result_confirmed": true
+    },
+    {
+      "case": "local_changed",
+      "expected_result_confirmed": true
+    }
+  ],
+  "transport_mocked": true,
+  "real_remote_readback": false
+}

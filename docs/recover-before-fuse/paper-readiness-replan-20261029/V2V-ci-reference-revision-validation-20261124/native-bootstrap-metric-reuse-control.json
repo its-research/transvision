@@ -1,0 +1,60 @@
+{
+  "observed_at": "2026-11-30T00:56:30.922156+08:00",
+  "qualification_source_sha256": "ac3e20be0fcc6de5bee755044d1623585f34b5a26aa3e5c1bc44cba2a449f909",
+  "conversion_sha256": "f3f3b379fd34ad81350f95e070d5af19e1a4de90ee66475319a08615dea32333",
+  "source": {
+    "repository": "https://github.com/eddyhkchiu/DMSTrack",
+    "commit": "d3b9949499c8e68ea33060873bd1cb95b6d4d323",
+    "files": {
+      "AB3DMOT/scripts/KITTI/evaluate.py": "a009b926cffbc396c9a131392b47623e32aacc268acc3d4c3c99b3b9e64d39de",
+      "AB3DMOT/scripts/KITTI/munkres.py": "9662d22a7e9d148af696c0e26a4b0f349f236c16fd533243d579f0dd3dde8cbc",
+      "AB3DMOT/scripts/KITTI/mailpy.py": "f268398d772297175df09defb73e863c4f15977983c2337385b7c838c8cb5520",
+      "AB3DMOT/AB3DMOT_libs/dist_metrics.py": "049adbe586811d7b158b0f8d4548178e8d52aafed7013a0917f3f2615e0786c5",
+      "AB3DMOT/AB3DMOT_libs/box.py": "0c7a9d2f16743b912d7024e3756c7b847a21bcae4f7ac086afa0a09bc2ac7268",
+      "AB3DMOT/AB3DMOT_libs/kitti_oxts.py": "1165ec524c593f20d916dd3a46096db0d58bfd5e333249bd602d51635a1f0867",
+      "AB3DMOT/scripts/KITTI/v2v4real_val_evaluate_tracking.seqmap.val": "840783eed9ab01cdd359015b03ef9b9ba0f867a1ab78882e7dd2d8323f8d1c5f"
+    }
+  },
+  "fixture_frames": 18,
+  "fixture_sequences": 9,
+  "draw_comparisons": [
+    {
+      "draw_index": 0,
+      "thresholds": 36,
+      "metrics": {
+        "AMOTA": "0x1.22379a5ad397dp-2",
+        "AMOTP": "0x1.1de32d6631d9dp-1",
+        "sAMOTA": "0x1.67a96c5fc26c6p-1"
+      }
+    },
+    {
+      "draw_index": 1,
+      "thresholds": 33,
+      "metrics": {
+        "AMOTA": "0x1.28f5c28f5c291p-2",
+        "AMOTP": "0x1.0b80083d1f4f1p-1",
+        "sAMOTA": "0x1.70b464ec18ed6p-1"
+      }
+    },
+    {
+      "draw_index": 1000,
+      "thresholds": 35,
+      "metrics": {
+        "AMOTA": "0x1.76f6f6f6f6f70p-3",
+        "AMOTP": "0x1.0c9e401c58457p-1",
+        "sAMOTA": "0x1.10acec2ee128dp-1"
+      }
+    }
+  ],
+  "candidate_sequence_filter_states_computed": 482,
+  "original_sequence_passes": 990,
+  "original_draw_wall_seconds": [
+    20.62555433390662,
+    7.5473841251805425,
+    16.63974020909518
+  ],
+  "candidate_wall_seconds": 18.96994079183787,
+  "candidate_wall_excludes_runtime_load": true,
+  "exact_counts_and_binary64_metrics": true,
+  "formal_draws_executed": 0
+}

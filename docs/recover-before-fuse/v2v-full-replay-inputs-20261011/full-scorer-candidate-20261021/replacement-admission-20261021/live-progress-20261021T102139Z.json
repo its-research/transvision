@@ -1,0 +1,493 @@
+{
+  "checked_at": "2026-10-21T10:21:39.532297+00:00",
+  "tasks": {
+    "scorer": {
+      "id": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+      "status": "in_progress",
+      "last_update": "2026-10-21 10:21:22.044000+00:00",
+      "last_worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "artifacts": {
+        "cache-archive": {
+          "bytes": 96379528,
+          "sha256": "4cb6b7e3a8b2efbe7c954e7fe5d6b0526fd464bc1a4eedcf9968ddc844aeb95d"
+        },
+        "dependency-admission": {
+          "bytes": 3737,
+          "sha256": "2c95850e9f3662955a373b9bbf7131500893a1a95401c006c3654be878a34507"
+        },
+        "qualification-plan": {
+          "bytes": 1289551,
+          "sha256": "a226bc3aad6693b22e77feb138e34511ab3937209dafdc05c159e5210957006d"
+        },
+        "resource-admission": {
+          "bytes": 2119,
+          "sha256": "ade563c84a96daf7efe7e8172c04463a65679287a575b7f8831f90e7b6ac1dda"
+        },
+        "runtime-dependencies": {
+          "bytes": 62639311,
+          "sha256": "070fb618b8bc09a711a1b5d54ad4da920651fcdfbe4e3a186e3b9801949ada89"
+        },
+        "sealed-source-import-admission": {
+          "bytes": 5037,
+          "sha256": "e4b10c0399de5d295bd478a9022c10132ea39b24df42e967bb78934220170ef0"
+        },
+        "source-metadata": {
+          "bytes": 1421011,
+          "sha256": "7d18749eca46995af9caf7d39965a2943218392b978d21e91230103441cb1183"
+        }
+      },
+      "log": {
+        "events": [
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "{\"stage\": \"native_cache_CUDA_scorer_qualification\", \"rank\": 0, \"sequence_id\": \"testoutput_CAV_data_2022-03-17-10-50-46_1\", \"delay_us\": 0, \"events\": 180, \"rows\": 23040}",
+            "timestamp": 1792577509573,
+            "model_event": false,
+            "@timestamp": "2026-10-21T10:11:49.505Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "{\"stage\": \"native_cache_CUDA_scorer_qualification\", \"rank\": 3, \"sequence_id\": \"testoutput_CAV_data_2022-03-17-10-50-46_0\", \"delay_us\": 0, \"events\": 198, \"rows\": 25276}",
+            "timestamp": 1792577133623,
+            "model_event": false,
+            "@timestamp": "2026-10-21T10:05:33.563Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "{\"stage\": \"native_cache_CUDA_scorer_qualification\", \"rank\": 0, \"sequence_id\": \"testoutput_CAV_data_2022-03-15-09-54-40_0\", \"delay_us\": 0, \"events\": 147, \"rows\": 10202}",
+            "timestamp": 1792575379361,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:36:19.369Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "{\"stage\": \"native_cache_CUDA_scorer_qualification\", \"rank\": 2, \"sequence_id\": \"testoutput_CAV_data_2022-03-15-10-29-43_4\", \"delay_us\": 0, \"events\": 144, \"rows\": 8589}",
+            "timestamp": 1792575253940,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:34:13.946Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "{\"stage\": \"native_cache_CUDA_scorer_qualification\", \"rank\": 1, \"sequence_id\": \"testoutput_CAV_data_2022-03-15-10-29-43_3\", \"delay_us\": 0, \"events\": 114, \"rows\": 7901}",
+            "timestamp": 1792575233859,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:33:53.863Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "ClearML Monitor: Could not detect iteration reporting, falling back to iterations as seconds-from-start",
+            "timestamp": 1792574958165,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:29:18.166Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "{\"stage\": \"actual_runtime_dependencies_verified\", \"versions\": {\"numpy\": \"1.26.4\", \"scipy\": \"1.14.1\", \"cryptography\": \"46.0.3\", \"cffi\": \"2.1.1\", \"pycparser\": \"3.0\"}, \"torch\": \"2.6.0+cu124\", \"CUDA_available\": true}",
+            "timestamp": 1792574792700,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:26:32.696Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "Using custom configuration file from env var: /tmp/clearml.conf\nEnvironment variables set from configuration: ['CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL']\nCurrent configuration (clearml_agent v3.0.3, location: /tmp/clearml.conf):\n----------------------\nagent.worker_id = 10.100.34.18-A100:gpu4,5,6,7\nagent.worker_name = 10.100.34.18-A100\nagent.force_git_ssh_protocol = false\nagent.git_fetch_args.0 = --all\nagent.git_fetch_args.1 = --tags\nagent.git_fetch_args.2 = --recurse-submodules\nagent.python_binary = \nagent.package_manager.type = pip\nagent.package_manager.pip_version.0 = <20.2 ; python_version < '3.10'\nagent.package_manager.pip_version.1 = <22.3 ; python_version >\\= '3.10' and python_version <\\= '3.11'\nagent.package_manager.pip_version.2 = >\\=23,<26 ; python_version >\\= '3.12'\nagent.package_manager.uv_sync_locked_if_lock_file = true\nagent.package_manager.system_site_packages = true\nagent.package_manager.force_upgrade = false\nagent.package_manager.pip_legacy_resolver.0 = >\\=20.3,<24.3\nagent.package_manager.conda_channels.0 = pytorch\nagent.package_manager.conda_channels.1 = conda-forge\nagent.package_manager.conda_channels.2 = nvidia\nagent.package_manager.conda_channels.3 = defaults\nagent.package_manager.priority_optional_packages.0 = pygobject\nagent.package_manager.torch_nightly = false\nagent.package_manager.poetry_files_from_repo_working_dir = false\nagent.package_manager.uv_files_from_repo_working_dir = false\nagent.package_manager.conda_env_as_base_docker = false\nagent.venvs_dir = /root/.clearml/venvs-builds\nagent.venvs_cache.max_entries = 10\nagent.venvs_cache.free_space_threshold_gb = 2.0\nagent.venvs_cache.path = /root/.clearml/venvs-cache\nagent.vcs_cache.enabled = true\nagent.vcs_cache.path = /root/.clearml/vcs-cache\nagent.pip_download_cache.enabled = true\nagent.pip_download_cache.path = /root/.clearml/pip-download-cache\nagent.translate_ssh = true\nagent.translate_ssl_replacement_scheme = https\nagent.reload_config = false\nagent.docker_pip_cache = /home/ai-admin/.clearml/pip-cache\nagent.docker_apt_cache = /home/ai-admin/.clearml/apt-cache.2\nagent.forbidden_docker_args.0 = entrypoint\nagent.bootstrap.use_bootstrap = true\nagent.bootstrap.check_for_latest = false\nagent.bootstrap.check_for_latest_timeout = 5\nagent.bootstrap.host_bootstrap_dir = ~/.clearml.bootstrap\nagent.bootstrap.host_bootstrap_cache_dir = ~/.clearml.bootstrap.cache\nagent.bootstrap.skip_git_installation = true\nagent.bootstrap.always_use_static_git = false\nagent.bootstrap.always_install_ca_cert = true\nagent.docker_force_pull = false\nagent.default_docker.image = nvidia/cuda:12.6.3-cudnn-runtime-ubuntu20.04\nagent.default_docker.update_back_task = true\nagent.default_docker.match_rules.0.image = python:3.6-bullseye\nagent.default_docker.match_rules.0.arguments = --ipc\\=host\nagent.default_docker.match_rules.0.update_back_task = true\nagent.default_docker.match_rules.0.match.script.binary = python3.6$\nagent.default_docker.match_rules.1.image = python:3.7-bullseye\nagent.default_docker.match_rules.1.arguments = --ipc\\=host\nagent.default_docker.match_rules.1.update_back_task = true\nagent.default_docker.match_rules.1.match.script.binary = python3.7$\nagent.default_docker.match_rules.2.image = python:3.8-bullseye\nagent.default_docker.match_rules.2.arguments = --ipc\\=host\nagent.default_docker.match_rules.2.match.script.binary = python3.8$\nagent.default_docker.match_rules.3.image = python:3.9-bullseye\nagent.default_docker.match_rules.3.arguments = --ipc\\=host\nagent.default_docker.match_rules.3.match.script.binary = python3.9$\nagent.default_docker.match_rules.4.image = python:3.10-bullseye\nagent.default_docker.match_rules.4.arguments = --ipc\\=host\nagent.default_docker.match_rules.4.match.script.binary = python3.10$\nagent.default_docker.match_rules.5.image = python:3.11-bullseye\nagent.default_docker.match_rules.5.arguments = --ipc\\=host\nagent.default_docker.match_rules.5.match.script.binary = python3.11$\nagent.default_docker.match_rules.6.image = python:3.12-bullseye\nagent.default_docker.match_rules.6.arguments = --ipc\\=host\nagent.default_docker.match_rules.6.match.script.binary = python3.12$\nagent.default_docker.match_rules.7.image = python:3.13-bullseye\nagent.default_docker.match_rules.7.arguments = --ipc\\=host\nagent.default_docker.match_rules.7.match.script.binary = python3.13$\nagent.enable_task_env = false\nagent.sanitize_config_printout = ****\nagent.hide_docker_command_env_vars.enabled = true\nagent.hide_docker_command_env_vars.parse_embedded_urls = true\nagent.abort_callback_max_timeout = 1800\nagent.docker_internal_mounts.bootstrap_folder = /.clearml.bootstrap\nagent.docker_internal_mounts.bootstrap_cache = /.clearml.bootstrap.cache\nagent.docker_internal_mounts.sdk_cache = /clearml_agent_cache\nagent.docker_internal_mounts.apt_cache = /var/cache/apt/archives\nagent.docker_internal_mounts.ssh_folder = ~/.ssh\nagent.docker_internal_mounts.ssh_ro_folder = /.ssh\nagent.docker_internal_mounts.pip_cache = /root/.cache/pip\nagent.docker_internal_mounts.poetry_cache = /root/.cache/pypoetry\nagent.docker_internal_mounts.vcs_cache = /root/.clearml/vcs-cache\nagent.docker_internal_mounts.venvs_cache = /root/.clearml/venvs-cache\nagent.docker_internal_mounts.venv_build = ~/.clearml/venvs-builds\nagent.docker_internal_mounts.pip_download = /root/.clearml/pip-download-cache\nagent.apply_environment = true\nagent.docker_apply_environment_from_vault = true\nagent.apply_files = true\nagent.custom_build_script = \nagent.disable_task_docker_override = false\nagent.git_user = \nagent.git_pass = ****\nagent.extra_docker_arguments.0 = --shm-size\nagent.extra_docker_arguments.1 = 16g\nagent.extra_docker_arguments.2 = -v\nagent.extra_docker_arguments.3 = /opt/clearml_ssh:/root/.ssh:ro\nagent.extra_docker_arguments.4 = --add-host\nagent.extra_docker_arguments.5 = minio.zhht.ai.com:10.100.34.118\nagent.default_python = 3.12\nagent.cuda_version = 126\nagent.cudnn_version = 96\napi.version = 1.5\napi.verify_certificate = true\napi.default_version = 1.5\napi.http.max_req_size = 15728640\napi.http.retries.total = 240\napi.http.retries.connect = 240\napi.http.retries.read = 240\napi.http.retries.redirect = 240\napi.http.retries.status = 240\napi.http.retries.backoff_factor = 1.0\napi.http.retries.backoff_max = 120.0\napi.http.wait_on_maintenance_forever = true\napi.http.pool_maxsize = 512\napi.http.pool_connections = 512\napi.auth.token_expiration_threshold_sec = ****\napi.api_server = http://10.100.34.118:8008\napi.web_server = http://10.100.34.118:8080\napi.files_server = http://10.100.34.118:8081\napi.credentials.access_key = 8JSJOHGU9VSVKI2NSSE22M9KZBNIOA\n[credential configuration line redacted]\napi.host = http://10.100.34.118:8008\nsdk.storage.cache.default_base_dir = /clearml_agent_cache\nsdk.storage.cache.size.min_free_bytes = 10GB\nsdk.storage.cache.default_cache_manager_size = 1000\nsdk.storage.direct_access.0.url = file://*\nsdk.metrics.file_history_size = 100\nsdk.metrics.matplotlib_untitled_history_size = 100\nsdk.metrics.images.format = JPEG\nsdk.metrics.images.quality = 87\nsdk.metrics.images.subsampling = 0\nsdk.metrics.tensorboard_single_series_per_graph = false\nsdk.network.metrics.file_upload_threads = 4\nsdk.network.metrics.file_upload_starvation_warning_sec = 120\nsdk.network.iteration.max_retries_on_server_error = 5\nsdk.network.iteration.retry_backoff_factor_sec = 10\nsdk.aws.s3.key = \nsdk.aws.s3.secret = ****\nsdk.aws.s3.region = us-east-1\nsdk.aws.s3.credentials.0.host = minio.zhht.ai.com:9000\n[credential configuration line redacted]\n[credential configuration line redacted]\nsdk.aws.s3.credentials.0.bucket = clearml\nsdk.aws.s3.credentials.0.multipart = false\nsdk.aws.s3.credentials.0.secure = false\nsdk.aws.s3.credentials.0.verify = false\nsdk.aws.s3.credentials.1.host = 10.100.34.118:9000\n[credential configuration line redacted]\n[credential configuration line redacted]\nsdk.aws.s3.credentials.1.bucket = clearml\nsdk.aws.s3.credentials.1.multipart = false\nsdk.aws.s3.credentials.1.secure = false\nsdk.aws.s3.credentials.1.verify = false\nsdk.aws.boto3.pool_connections = 512\nsdk.aws.boto3.max_multipart_concurrency = 16\nsdk.log.null_log_propagate = false\nsdk.log.task_log_buffer_capacity = 66\nsdk.log.disable_urllib3_info = true\nsdk.development.task_reuse_time_window_in_hours = 72.0\nsdk.development.vcs_repo_detect_async = true\nsdk.development.store_uncommitted_code_diff = true\nsdk.development.support_stopping = true\nsdk.development.default_output_uri = \nsdk.development.force_analyze_entire_repo = false\nsdk.development.suppress_update_message = false\nsdk.development.detect_with_pip_freeze = false\nsdk.development.worker.report_period_sec = 2\nsdk.development.worker.ping_period_sec = 30\nsdk.development.worker.log_stdout = true\nsdk.development.worker.report_global_mem_used = false\nenvironment.CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL = ****\n\nExecuting task id [7d4d3d5a5b3d4c24a8d45a10345a5a5d]:\nrepository = \nbranch = \nversion_num = \ntag = \ndocker_cmd = gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb --shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1\nentry_point = bootstrap_complete_scorer.py\nworking_dir = .\n\n\n\nRunning task id [7d4d3d5a5b3d4c24a8d45a10345a5a5d]:\n[.]$ /usr/bin/python3.12 -u bootstrap_complete_scorer.py\nNo freeze information available\nEnvironment setup completed successfully\n\nStarting Task Execution:\n\nClearML results page: http://10.100.34.118:8080/projects/8b764cc64f514cf3bafabc4db763c038/experiments/7d4d3d5a5b3d4c24a8d45a10345a5a5d/output/log",
+            "timestamp": 1792574777766,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:26:17.561Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "Installing collected packages: pip\n  Attempting uninstall: pip\n    Found existing installation: pip 24.3.1\n    Uninstalling pip-24.3.1:\n      Successfully uninstalled pip-24.3.1\nSuccessfully installed pip-25.3\n\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.3\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.1\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m\nLooking in indexes: http://10.100.34.109:3141/root/pypi/+simple/\nCollecting clearml-agent\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/0f0/f071f516c26df/clearml_agent-3.0.3-py3-none-any.whl (1.4 MB)\nRequirement already satisfied: psutil<7.3,>=3.4.2 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (6.1.0)\nRequirement already satisfied: urllib3<3,>=1.21.1 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (2.0.7)\nCollecting virtualenv<21,>=16 (from clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/a00/332e0b089ba64/virtualenv-20.39.1-py3-none-any.whl (5.8 MB)\nRequirement already satisfied: requests<2.33,>=2.20.0 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (2.32.3)\nRequirement already satisfied: setuptools<82.0.0 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (70.3.0)\nRequirement already satisfied: charset-normalizer<4,>=2 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (3.4.0)\nRequirement already satisfied: idna<4,>=2.5 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (3.7)\nRequirement already satisfied: certifi>=2017.4.17 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (2024.8.30)\nCollecting distlib<1,>=0.3.7 (from virtualenv<21,>=16->clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/cf0/9d55b1e85a895/distlib-0.4.4-py2.py3-none-any.whl (472 kB)\nCollecting filelock<4,>=3.24.2 (from virtualenv<21,>=16->clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/65f/f0d0190ea4203/filelock-3.32.7-py3-none-any.whl (100 kB)\nRequirement already satisfied: platformdirs<5,>=3.9.1 in /usr/local/lib/python3.12/dist-packages (from virtualenv<21,>=16->clearml-agent) (4.3.6)\nInstalling collected packages: distlib, filelock, virtualenv, clearml-agent\n\u001b[2K  Attempting uninstall: filelock\n\u001b[2K    Found existing installation: filelock 3.16.1\n\u001b[2K    Uninstalling filelock-3.16.1:\n\u001b[2K      Successfully uninstalled filelock-3.16.1\n\u001b[2K   \u001b[90m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m \u001b[32m4/4\u001b[0m [clearml-agent]\n\u001b[1A\u001b[2KSuccessfully installed clearml-agent-3.0.3 distlib-0.4.4 filelock-3.32.7 virtualenv-20.39.1\n\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.3\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.1\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m",
+            "timestamp": 1792574772527,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:26:12.487Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "Get:19 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [55.6 kB]\nFetched 33.6 MB in 15s (2282 kB/s)\n\n\n\n\nNote, selecting 'libglib2.0-0t64' instead of 'libglib2.0-0'\nThe following additional packages will be installed:\n  libice6 libpthread-stubs0-dev libx11-6 libx11-data libx11-dev libxau-dev\n  libxau6 libxcb1 libxcb1-dev libxdmcp-dev libxdmcp6 libxrender1 x11-common\n  x11proto-dev xorg-sgml-doctools xtrans-dev\nSuggested packages:\n  low-memory-monitor libx11-doc libxcb-doc\nRecommended packages:\n  libglib2.0-data shared-mime-info xdg-user-dirs\nThe following NEW packages will be installed:\n  libice6 libpthread-stubs0-dev libsm6 libx11-6 libx11-data libx11-dev\n  libxau-dev libxau6 libxcb1 libxcb1-dev libxdmcp-dev libxdmcp6 libxext6\n  libxrender-dev libxrender1 x11-common x11proto-dev xorg-sgml-doctools\n  xtrans-dev\nThe following packages will be upgraded:\n  libglib2.0-0t64\n1 upgraded, 19 newly installed, 0 to remove and 188 not upgraded.\nNeed to get 0 B/4077 kB of archives.\nAfter this operation, 9252 kB of additional disk space will be used.\n(Reading database ... 24732 files and directories currently installed.)\nPreparing to unpack .../00-libglib2.0-0t64_2.80.0-6ubuntu3.10_amd64.deb ...\nUnpacking libglib2.0-0t64:amd64 (2.80.0-6ubuntu3.10) over (2.80.0-6ubuntu3.2) ...\nSelecting previously unselected package libxau6:amd64.\nPreparing to unpack .../01-libxau6_1%3a1.0.9-1build6_amd64.deb ...\nUnpacking libxau6:amd64 (1:1.0.9-1build6) ...\nSelecting previously unselected package libxdmcp6:amd64.\nPreparing to unpack .../02-libxdmcp6_1%3a1.1.3-0ubuntu6_amd64.deb ...\nUnpacking libxdmcp6:amd64 (1:1.1.3-0ubuntu6) ...\nSelecting previously unselected package libxcb1:amd64.\nPreparing to unpack .../03-libxcb1_1.15-1ubuntu2_amd64.deb ...\nUnpacking libxcb1:amd64 (1.15-1ubuntu2) ...\nSelecting previously unselected package libx11-data.\nPreparing to unpack .../04-libx11-data_2%3a1.8.7-1ubuntu0.1_all.deb ...\nUnpacking libx11-data (2:1.8.7-1ubuntu0.1) ...\nSelecting previously unselected package libx11-6:amd64.\nPreparing to unpack .../05-libx11-6_2%3a1.8.7-1ubuntu0.1_amd64.deb ...\nUnpacking libx11-6:amd64 (2:1.8.7-1ubuntu0.1) ...\nSelecting previously unselected package libxext6:amd64.\nPreparing to unpack .../06-libxext6_2%3a1.3.4-1build2_amd64.deb ...\nUnpacking libxext6:amd64 (2:1.3.4-1build2) ...\nSelecting previously unselected package x11-common.\nPreparing to unpack .../07-x11-common_1%3a7.7+23ubuntu3_all.deb ...\nUnpacking x11-common (1:7.7+23ubuntu3) ...\nSelecting previously unselected package libice6:amd64.\nPreparing to unpack .../08-libice6_2%3a1.0.10-1build3_amd64.deb ...\nUnpacking libice6:amd64 (2:1.0.10-1build3) ...\nSelecting previously unselected package libpthread-stubs0-dev:amd64.\nPreparing to unpack .../09-libpthread-stubs0-dev_0.4-1build3_amd64.deb ...\nUnpacking libpthread-stubs0-dev:amd64 (0.4-1build3) ...\nSelecting previously unselected package libsm6:amd64.\nPreparing to unpack .../10-libsm6_2%3a1.2.3-1build3_amd64.deb ...\nUnpacking libsm6:amd64 (2:1.2.3-1build3) ...\nSelecting previously unselected package xorg-sgml-doctools.\nPreparing to unpack .../11-xorg-sgml-doctools_1%3a1.11-1.1_all.deb ...\nUnpacking xorg-sgml-doctools (1:1.11-1.1) ...\nSelecting previously unselected package x11proto-dev.\nPreparing to unpack .../12-x11proto-dev_2023.2-1_all.deb ...\nUnpacking x11proto-dev (2023.2-1) ...\nSelecting previously unselected package libxau-dev:amd64.\nPreparing to unpack .../13-libxau-dev_1%3a1.0.9-1build6_amd64.deb ...\nUnpacking libxau-dev:amd64 (1:1.0.9-1build6) ...\nSelecting previously unselected package libxdmcp-dev:amd64.\nPreparing to unpack .../14-libxdmcp-dev_1%3a1.1.3-0ubuntu6_amd64.deb ...\nUnpacking libxdmcp-dev:amd64 (1:1.1.3-0ubuntu6) ...\nSelecting previously unselected package xtrans-dev.\nPreparing to unpack .../15-xtrans-dev_1.4.0-1_all.deb ...\nUnpacking xtrans-dev (1.4.0-1) ...\nSelecting previously unselected package libxcb1-dev:amd64.\nPreparing to unpack .../16-libxcb1-dev_1.15-1ubuntu2_amd64.deb ...\nUnpacking libxcb1-dev:amd64 (1.15-1ubuntu2) ...\nSelecting previously unselected package libx11-dev:amd64.\nPreparing to unpack .../17-libx11-dev_2%3a1.8.7-1ubuntu0.1_amd64.deb ...\nUnpacking libx11-dev:amd64 (2:1.8.7-1ubuntu0.1) ...\nSelecting previously unselected package libxrender1:amd64.\nPreparing to unpack .../18-libxrender1_1%3a0.9.10-1.1build1_amd64.deb ...\nUnpacking libxrender1:amd64 (1:0.9.10-1.1build1) ...\nSelecting previously unselected package libxrender-dev:amd64.\nPreparing to unpack .../19-libxrender-dev_1%3a0.9.10-1.1build1_amd64.deb ...\nUnpacking libxrender-dev:amd64 (1:0.9.10-1.1build1) ...\nSetting up libxau6:amd64 (1:1.0.9-1build6) ...\nSetting up libxdmcp6:amd64 (1:1.1.3-0ubuntu6) ...\nSetting up libxcb1:amd64 (1.15-1ubuntu2) ...\nSetting up x11-common (1:7.7+23ubuntu3) ...\ninvoke-rc.d: could not determine current runlevel\ninvoke-rc.d: policy-rc.d denied execution of start.\nSetting up libpthread-stubs0-dev:amd64 (0.4-1build3) ...\nSetting up xtrans-dev (1.4.0-1) ...\nSetting up libglib2.0-0t64:amd64 (2.80.0-6ubuntu3.10) ...\nNo schema files found: doing nothing.\nSetting up libx11-data (2:1.8.7-1ubuntu0.1) ...\nSetting up libx11-6:amd64 (2:1.8.7-1ubuntu0.1) ...\nSetting up xorg-sgml-doctools (1:1.11-1.1) ...\nSetting up x11proto-dev (2023.2-1) ...\nSetting up libice6:amd64 (2:1.0.10-1build3) ...\nSetting up libxau-dev:amd64 (1:1.0.9-1build6) ...\nSetting up libxrender1:amd64 (1:0.9.10-1.1build1) ...\nSetting up libxext6:amd64 (2:1.3.4-1build2) ...\nSetting up libxdmcp-dev:amd64 (1:1.1.3-0ubuntu6) ...\nSetting up libsm6:amd64 (2:1.2.3-1build3) ...\nSetting up libxcb1-dev:amd64 (1.15-1ubuntu2) ...\nSetting up libx11-dev:amd64 (2:1.8.7-1ubuntu0.1) ...\nSetting up libxrender-dev:amd64 (1:0.9.10-1.1build1) ...\nProcessing triggers for libc-bin (2.39-0ubuntu8.3) ...\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ml.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ptxjitcompiler.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-opticalflow.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-gpucomp.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvcuvid.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-pkcs11-openssl3.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-nvvm.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcuda.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-cfg.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-opencl.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-allocator.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libvdpau_nvidia.so.1 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-pkcs11.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcudadebugger.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-encode.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libvdpau_nvidia.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libdxcore.so is empty, not checked.\n\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/dill-0.3.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/nvfuser-0.2.13a0+0d33366-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/igraph-0.11.8-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_thunder-0.2.0.dev0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/texttable-1.7.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/looseversion-1.3.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_utilities-0.11.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/opt_einsum-3.4.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0mLooking in indexes: http://10.100.34.109:3141/root/pypi/+simple/\nIgnoring pip: markers 'python_version < \"3.10\"' don't match your environment\nIgnoring pip: markers 'python_version >= \"3.10\" and python_version <= \"3.11\"' don't match your environment\nRequirement already satisfied: pip<26,>=23 in /usr/local/lib/python3.12/dist-packages (24.3.1)\nCollecting pip<26,>=23\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/965/5943313a94722/pip-25.3-py3-none-any.whl (1.8 MB)",
+            "timestamp": 1792574767535,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:26:07.391Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "Get:10 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1732 kB]\nGet:11 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2170 kB]\nGet:12 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2231 kB]\nGet:13 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [61.7 kB]\nGet:14 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [669 B]\nGet:15 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]\nGet:16 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.0 kB]\nGet:17 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1549 kB]\nGet:18 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1410 kB]\n95% [18 Packages 12.3 kB/1410 kB 1%]                               3273 kB/s 0s",
+            "timestamp": 1792574762344,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:26:02.330Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "Get:6 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2122 kB]\nGet:7 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]\nGet:8 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]\nGet:9 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]\n62% [5 Packages store 0 B] [9 Packages 106 kB/1808 kB 6%] [6 Packages 443 kB/21",
+            "timestamp": 1792574757293,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:25:57.284Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "\n=============\n== PyTorch ==\n=============\n\nNVIDIA Release 24.12 (build 126674149)\nPyTorch Version 2.6.0a0+df5bbc0\nContainer image Copyright (c) 2024, NVIDIA CORPORATION & AFFILIATES. All rights reserved.\nCopyright (c) 2014-2024 Facebook Inc.\nCopyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)\nCopyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)\nCopyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)\nCopyright (c) 2011-2013 NYU                      (Clement Farabet)\nCopyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)\nCopyright (c) 2006      Idiap Research Institute (Samy Bengio)\nCopyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)\nCopyright (c) 2015      Google Inc.\nCopyright (c) 2015      Yangqing Jia\nCopyright (c) 2013-2016 The Caffe contributors\nAll rights reserved.\n\nVarious files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.\n\nThis container image and its contents are governed by the NVIDIA Deep Learning Container License.\nBy pulling and using the container, you accept the terms and conditions of this license:\nhttps://developer.nvidia.com/ngc/nvidia-deep-learning-container-license\n\n/usr/bin/python3.12\npip 24.3.1 from /usr/local/lib/python3.12/dist-packages/pip (python 3.12)\nGet:1 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]\nGet:2 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]\nGet:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]\nGet:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]\nGet:5 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]\n15% [5 Packages 573 kB/19.3 MB 3%]",
+            "timestamp": 1792574752277,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:25:52.238Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "INFO",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "Executing: ['docker', 'run', '-t', '--gpus', '\"device=4,5,6,7\"', '--shm-size', '16g', '-v', '/opt/clearml_ssh:/root/.ssh:ro', '--add-host', 'minio.zhht.ai.com:10.100.34.118', '--shm-size', '16g', '-e', 'CLEARML_AGENT_FORCE_TASK_INIT=0', '-e', 'CLEARML_FILES_HOST=http://10.100.34.118:8081', '-e', 'NCCL_P2P_DISABLE=1', '-e', 'NVIDIA_DRIVER_CAPABILITIES=compute,utility', '-e', 'NVIDIA_TF32_OVERRIDE=0', '-e', 'TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0', '-e', 'OMP_NUM_THREADS=1', '-e', 'OPENBLAS_NUM_THREADS=1', '-l', 'clearml-worker-id=10.100.34.18-A100:gpu4,5,6,7', '-l', 'clearml-parent-worker-id=10.100.34.18-A100:gpu4,5,6,7', '-e', 'CLEARML_WORKER_ID=10.100.34.18-A100:gpu4,5,6,7', '-e', 'CLEARML_DOCKER_IMAGE=gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb', '-e', 'CLEARML_TASK_ID=7d4d3d5a5b3d4c24a8d45a10345a5a5d', '-v', '/tmp/.clearml_agent.f9o__6om.cfg:/tmp/clearml.conf', '-e', 'CLEARML_CONFIG_FILE=/tmp/clearml.conf', '-v', '/home/ai-admin/.clearml/apt-cache.2:/var/cache/apt/archives', '-v', '/home/ai-admin/.clearml/pip-cache:/root/.cache/pip', '-v', '/home/ai-admin/.clearml/pip-download-cache:/root/.clearml/pip-download-cache', '-v', '/home/ai-admin/.clearml/cache:/clearml_agent_cache', '-v', '/home/ai-admin/.clearml/vcs-cache:/root/.clearml/vcs-cache', '-v', '/home/ai-admin/.clearml/venvs-cache:/root/.clearml/venvs-cache', '--rm', 'gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb', 'bash', '-c', 'echo \\'Binary::apt::APT::Keep-Downloaded-Packages \"true\";\\' > /etc/apt/apt.conf.d/docker-clean ; chown -R $(whoami) $HOME/.cache/pip ; export DEBIAN_FRONTEND=noninteractive ; export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL libsm6 libxext6 libxrender-dev libglib2.0-0\" ; [ ! -z $(which git 2> /dev/null || command -v git) ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL git\" ; declare LOCAL_PYTHON ; [ ! -z $LOCAL_PYTHON ] || for i in {20..5}; do (which python3.$i 2> /dev/null || command -v python3.$i) && python3.$i -m pip --version && export LOCAL_PYTHON=$(which python3.$i 2> /dev/null || command -v python3.$i) && break ; done ; [ ! -z $LOCAL_PYTHON ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL python3-pip\" ; [ -z \"$CLEARML_APT_INSTALL\" ] || (apt-get update -y ; apt-get install -y $CLEARML_APT_INSTALL) || (dnf install -y $CLEARML_APT_INSTALL) ; rm -f /usr/lib/python3.*/EXTERNALLY-MANAGED ; [ ! -z $LOCAL_PYTHON ] || export LOCAL_PYTHON=python3 ; $LOCAL_PYTHON -m pip --version > /dev/null || export LOCAL_PYTHON=$(PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin command -v python3) ; $LOCAL_PYTHON -m pip install -U \"pip<20.2 ; python_version < \\'3.10\\'\" \"pip<22.3 ; python_version >= \\'3.10\\' and python_version <= \\'3.11\\'\" \"pip>=23,<26 ; python_version >= \\'3.12\\'\" ; $LOCAL_PYTHON -m pip install -U clearml-agent ; cp /tmp/clearml.conf ~/default_clearml.conf ; NVIDIA_VISIBLE_DEVICES=all $LOCAL_PYTHON -u -m clearml_agent execute --disable-monitoring  --id 7d4d3d5a5b3d4c24a8d45a10345a5a5d']",
+            "timestamp": 1792574747143,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:25:47.138Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "INFO",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "Running Task 7d4d3d5a5b3d4c24a8d45a10345a5a5d inside docker: gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb arguments: ['--shm-size', '16g', '-e', 'CLEARML_AGENT_FORCE_TASK_INIT=0', '-e', 'CLEARML_FILES_HOST=http://10.100.34.118:8081', '-e', 'NCCL_P2P_DISABLE=1', '-e', 'NVIDIA_DRIVER_CAPABILITIES=compute,utility', '-e', 'NVIDIA_TF32_OVERRIDE=0', '-e', 'TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0', '-e', 'OMP_NUM_THREADS=1', '-e', 'OPENBLAS_NUM_THREADS=1']",
+            "timestamp": 1792574747096,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:25:47.090Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "INFO",
+            "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "task 7d4d3d5a5b3d4c24a8d45a10345a5a5d pulled from 9350f33af13a448da8339eb7bea52fdf by worker 10.100.34.18-A100:gpu4,5,6,7",
+            "timestamp": 1792574746999,
+            "model_event": false,
+            "@timestamp": "2026-10-21T09:25:46.994Z",
+            "metric": "",
+            "variant": ""
+          }
+        ],
+        "returned": 16,
+        "total": 16
+      },
+      "scalar_tails": {
+        ":monitor:gpu": {
+          "gpu_0_utilization": {
+            "x": [
+              3150,
+              3180,
+              3210,
+              3240,
+              3270
+            ],
+            "y": [
+              1.9819999933242798,
+              1.1610000133514404,
+              1.5,
+              1.4459999799728394,
+              1.2860000133514404
+            ]
+          },
+          "gpu_1_utilization": {
+            "x": [
+              3150,
+              3180,
+              3210,
+              3240,
+              3270
+            ],
+            "y": [
+              1.3389999866485596,
+              1.9459999799728394,
+              1.4110000133514404,
+              1.5180000066757202,
+              1.125
+            ]
+          },
+          "gpu_2_utilization": {
+            "x": [
+              3150,
+              3180,
+              3210,
+              3240,
+              3270
+            ],
+            "y": [
+              1.2319999933242798,
+              1.8209999799728394,
+              1.1790000200271606,
+              1.6959999799728394,
+              1.3209999799728394
+            ]
+          },
+          "gpu_3_utilization": {
+            "x": [
+              3150,
+              3180,
+              3210,
+              3240,
+              3270
+            ],
+            "y": [
+              1.3040000200271606,
+              1.4639999866485596,
+              1.1610000133514404,
+              1.5889999866485596,
+              1.1430000066757202
+            ]
+          }
+        },
+        ":monitor:machine": {
+          "cpu_usage": {
+            "x": [
+              3150,
+              3180,
+              3210,
+              3240,
+              3270
+            ],
+            "y": [
+              8.392000198364258,
+              8.041999816894531,
+              8.053999900817871,
+              8.041999816894531,
+              8.435999870300293
+            ]
+          },
+          "disk_free_percent": {
+            "x": [
+              3150,
+              3180,
+              3210,
+              3240,
+              3270
+            ],
+            "y": [
+              73.0,
+              73.0,
+              73.0,
+              73.0,
+              73.0
+            ]
+          },
+          "memory_used_gb": {
+            "x": [
+              3150,
+              3180,
+              3210,
+              3240,
+              3270
+            ],
+            "y": [
+              4.004000186920166,
+              4.011000156402588,
+              4.020999908447266,
+              4.0279998779296875,
+              4.038000106811523
+            ]
+          }
+        }
+      }
+    },
+    "independent_audit": {
+      "id": "dd343428c89e4f80acf68b3c501043ff",
+      "status": "completed",
+      "last_update": "2026-10-21 08:45:28.991000+00:00",
+      "last_worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "artifacts": {
+        "full-factor-report": {
+          "bytes": 33448,
+          "sha256": "b6cd34d68ab0106df7218c147a3a7f618360163646815f4fde34eaca2b32518f"
+        },
+        "full-output-entry-report": {
+          "bytes": 20893,
+          "sha256": "99554c78fe33329c87576343ea7fbd4fc28c67c347805f1c9b2cc61112905d72"
+        },
+        "full-output-input-admission": {
+          "bytes": 5127,
+          "sha256": "14fa982977f43574bbaef1843dedefd220d03ef26d1a041fc0cc60f5d43ec49d"
+        },
+        "full-output-job": {
+          "bytes": 170355,
+          "sha256": "822b4515897d5b3e8e9a678d1a94c852c5f7169162bbf8123348f6e13aaabae2"
+        },
+        "full-semantic-coverage": {
+          "bytes": 28065,
+          "sha256": "99b2a1f7a1271f55d36a6caff960e8f5d0cd936dedeb7be6279d1840f56eed91"
+        },
+        "optimized-bundle": {
+          "bytes": 5955,
+          "sha256": "b75e200cafc0a9eca78890732292ecd0e6aac2cb37bdc060545a5968bcf709ca"
+        },
+        "verification-reports": {
+          "bytes": 236113,
+          "sha256": "9fbdf98a1a640ddab5c67ec617f4a4d5eb3a8a55a2a2cb3cf2adebf03c93b2ca"
+        }
+      },
+      "log": {
+        "events": [
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "dd343428c89e4f80acf68b3c501043ff",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "Process completed successfully",
+            "timestamp": 1792572329010,
+            "model_event": false,
+            "@timestamp": "2026-10-21T08:45:28.953Z",
+            "metric": "",
+            "variant": ""
+          },
+          {
+            "type": "log",
+            "level": "DEBUG",
+            "task": "dd343428c89e4f80acf68b3c501043ff",
+            "worker": "10.100.34.18-A100:gpu4,5,6,7",
+            "msg": "{\"stage\": \"conditional_action_search:0087:events\", \"completed\": 20, \"unit\": \"verified_events\", \"rank\": 3}\n{\"stage\": \"conditional_action_search:0087:events\", \"completed\": 20, \"unit\": \"verified_events\", \"outcome\": \"completed\", \"rank\": 3}",
+            "timestamp": 1792572318917,
+            "model_event": false,
+            "@timestamp": "2026-10-21T08:45:18.860Z",
+            "metric": "",
+            "variant": ""
+          }
+        ],
+        "returned": 2,
+        "total": 1116
+      },
+      "registered_artifacts_still_match_terminal_readback": true
+    },
+    "teacher": {
+      "id": "2642a57055da45d19d817b131d84fac1",
+      "status": "in_progress",
+      "last_update": "2026-10-21 10:21:33.386000+00:00",
+      "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "artifacts": {
+        "replay-rank0-sequence0000": {
+          "bytes": 1099442751,
+          "sha256": "672764ca647d929246108571e582dd424e1ca6ac3f602c742b2b027007cd4507"
+        },
+        "replay-rank0-sequence0000-byte-readback": {
+          "bytes": 280,
+          "sha256": "9146d0b64d9e03dd54a4301a17eddfa10322a62ec44490331858fcec4f08899a"
+        },
+        "replay-rank0-sequence0000-storage": {
+          "bytes": 1264,
+          "sha256": "b32b45ee626cfd18c03458c865791660f5a5301555f56bcf778a3a12dc9c1f04"
+        },
+        "replay-rank3-sequence0004": {
+          "bytes": 982769525,
+          "sha256": "8bb8b0fdcc657e24e03a3cbb5d42377048abdf691f69e9d661227e33d68a3c49"
+        },
+        "replay-rank3-sequence0004-byte-readback": {
+          "bytes": 279,
+          "sha256": "bd3601769c540e70024200a2568346e8315bb32e85d75a1ace58cc4a1e58ecbb"
+        },
+        "replay-rank3-sequence0004-storage": {
+          "bytes": 1263,
+          "sha256": "7057d66a5ab8ba082b18a82defbff0252f61fc84a2d0a936ab31ea7b83cf54b1"
+        },
+        "resource-before-inputs": {
+          "bytes": 2029,
+          "sha256": "0214f0c7f77bd5be8cf02ee5cd9e5d0f5b12a0a353936483919861cd00470bd6"
+        },
+        "resource-inputs-verified": {
+          "bytes": 2031,
+          "sha256": "c6cf0d1b768fa61f54838ac4ed4e720927c54b87592a0ab9f7be4990d2e31d00"
+        }
+      }
+    }
+  },
+  "teacher_modified": false,
+  "production_modified": false,
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-21T10:21:28.968555+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "2642a57055da45d19d817b131d84fac1",
+        "last_iteration": 0,
+        "name": "teacher3407 four-A100 compact witnesses sequence-verified storage 20261020",
+        "running_time": 68584000
+      },
+      "last_activity_time": "2026-10-21T10:21:33.386997+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+        "last_iteration": 0,
+        "name": "V2V2027 full5979 official-test CUDA scorer four-A100 20261021",
+        "running_time": 3335000
+      },
+      "last_activity_time": "2026-10-21T10:21:39.949387+00:00"
+    }
+  ]
+}

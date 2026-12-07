@@ -1,0 +1,96 @@
+{
+  "at": "2026-10-30T08:09:02.109966+08:00",
+  "classification": "verified_wait",
+  "entry": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/observe_current_local_critical_once.py",
+    "bytes": 6023,
+    "sha256": "0e653cd48e893236b6f08b1c33b71c86b16e45c43041634397bc3b9e38a1c4b6"
+  },
+  "original_local_observer": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/observe_remaining19_once.py",
+    "bytes": 15091,
+    "sha256": "5155add2c217bc0c9d8688443a224af8f1401122afc449e019ae9da1ea9c70f0"
+  },
+  "progress_snapshot": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/five-scope-progress-20261030T080816799445.json",
+    "bytes": 201162,
+    "sha256": "4d5b86057e688227fcdd89ef1e5ac6ffe3b8a6b8b6c213a8d15f43974c1a473e"
+  },
+  "handles": [
+    {
+      "scope": "teacher3407_five_scopes",
+      "sequence": "0005",
+      "before": {
+        "pid": 23108,
+        "command_matches": true,
+        "live_confirmed": true,
+        "command_sha256": "fd1853f64960119750a342d84281d0325bddff375598615656773e91d012e434",
+        "CPU_and_wall_snapshot": "23108 00:30   0:09.61 Us   Fri Oct 30 08:07:47 2026",
+        "state_read_returncode": 0
+      },
+      "after": {
+        "pid": 23108,
+        "command_matches": true,
+        "live_confirmed": true,
+        "command_sha256": "fd1853f64960119750a342d84281d0325bddff375598615656773e91d012e434",
+        "CPU_and_wall_snapshot": "23108 01:15   0:51.26 Rs   Fri Oct 30 08:07:47 2026",
+        "state_read_returncode": 0
+      }
+    },
+    {
+      "scope": "teacher1337_rank2_original_source",
+      "before": {
+        "pid": 81387,
+        "command_matches": true,
+        "live_confirmed": true,
+        "command_sha256": "123cb0ecde5ec935ace688ccdd4d68782b3b36ef4766a33458797725d31fcece",
+        "CPU_and_wall_snapshot": "81387 02:10:33   5:09.52 S    Fri Oct 30 05:57:44 2026",
+        "state_read_returncode": 0
+      },
+      "after": {
+        "pid": 81387,
+        "command_matches": true,
+        "live_confirmed": true,
+        "command_sha256": "123cb0ecde5ec935ace688ccdd4d68782b3b36ef4766a33458797725d31fcece",
+        "CPU_and_wall_snapshot": "81387 02:11:18   5:11.25 S    Fri Oct 30 05:57:44 2026",
+        "state_read_returncode": 0
+      }
+    }
+  ],
+  "bounded_wait_seconds": 45.02427345793694,
+  "latest_actual_numerical_progress": [
+    {
+      "sequence": "0005",
+      "progress": null
+    }
+  ],
+  "source_before": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 24739708955,
+    "expected_archive_bytes": 99845707167,
+    "verified_file_members": 5,
+    "wall_seconds": 7819.975135532004,
+    "numeric_use_admitted": false,
+    "observed_at": 1793318888.688512
+  },
+  "source_after": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 24828182555,
+    "expected_archive_bytes": 99845707167,
+    "verified_file_members": 5,
+    "wall_seconds": 7850.878925347002,
+    "numeric_use_admitted": false,
+    "observed_at": 1793318919.592302
+  },
+  "source_byte_increment": 88473600,
+  "completed_five_scope_sequences": 42,
+  "completed_sequence_receipts": {
+    "0005": false
+  },
+  "rank2_complete_receipt": false,
+  "missing_handle_is_not_a_terminal_acceptance": true,
+  "new_experiment_or_transfer": false,
+  "task_stop_restart_mutations": 0,
+  "new_scientific_acceptance": false,
+  "goal_complete": false
+}

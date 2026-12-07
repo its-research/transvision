@@ -1,0 +1,456 @@
+{
+  "checked_at": "2026-10-21T14:51:53.373470+00:00",
+  "task_id": "c473e573939545f091352f957c440e9b",
+  "status": "failed",
+  "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+  "artifacts": [
+    "cache-archive",
+    "capacity-program",
+    "capacity-report",
+    "qualification-plan",
+    "runtime-dependencies",
+    "source-metadata"
+  ],
+  "logs": [
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Process failed, exit code 1",
+      "timestamp": 1792594298050,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:51:40.766Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "{\"task_id\": \"c473e573939545f091352f957c440e9b\", \"started_at\": \"2026-10-21T14:51:05.992380+00:00\", \"scientific_acceptance\": false, \"formal_scorer_started\": false, \"complete_workload_resource_admitted\": false, \"initial_resources\": {\"memory\": {\"MemTotal\": 66045968384, \"MemAvailable\": 57849597952}, \"planned_diagnostic_headroom_bytes\": 26617053184, \"GPU_rows\": [[\"GPU-cb25f779-7739-80fd-839f-518b96d9fdce\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-1642eeac-6fb2-2254-4570-96e99452c91c\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-74c7ba00-1d65-9039-988c-45116d2bdf68\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-fe2b9c44-2d5b-7767-9f4a-fbcf430e20bb\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-af7d1583-f687-75c5-b5de-b63f1a114a75\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-aa47bd10-e273-6056-6ce0-b49771e204fc\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"]], \"compute_processes\": \"\", \"disk_free_bytes\": 5625343111168}, \"completed\": false, \"failed_stage\": \"original-inputs-and-dependencies\", \"error_type\": \"ConnectTimeout\", \"error\": \"HTTPConnectionPool(host='10.100.35.118', port=8081): Max retries exceeded with url: /Thesis/Recover-Before-Fuse/Inference/ubuntu26-2%20seed1337%20four-process%20maximum-shape%20capacity%20envelope%2020261021.c473e573939545f091352f957c440e9b/artifacts/qualification-plan/plan.json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x70163be63050>, 'Connection to 10.100.35.118 timed out. (connect timeout=15)'))\", \"automatic_retry\": false, \"checked_at\": \"2026-10-21T14:51:21.655739+00:00\"}\nTraceback (most recent call last):\n  File \"/usr/local/lib/python3.12/dist-packages/urllib3/connection.py\", line 203, in _new_conn\n    sock = connection.create_connection(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/urllib3/util/connection.py\", line 85, in create_connection\n    raise err\n  File \"/usr/local/lib/python3.12/dist-packages/urllib3/util/connection.py\", line 73, in create_connection\n    sock.connect(sa)\nTimeoutError: timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/usr/local/lib/python3.12/dist-packages/urllib3/connectionpool.py\", line 791, in urlopen\n    response = self._make_request(\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/urllib3/connectionpool.py\", line 497, in _make_request\n    conn.request(\n  File \"/usr/local/lib/python3.12/dist-packages/urllib3/connection.py\", line 395, in request\n    self.endheaders()\n  File \"/usr/lib/python3.12/http/client.py\", line 1331, in endheaders\n    self._send_output(message_body, encode_chunked=encode_chunked)\n  File \"/usr/lib/python3.12/http/client.py\", line 1091, in _send_output\n    self.send(msg)\n  File \"/usr/lib/python3.12/http/client.py\", line 1035, in send\n    self.connect()\n  File \"/usr/local/lib/python3.12/dist-packages/urllib3/connection.py\", line 243, in connect\n    self.sock = self._new_conn()\n                ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/urllib3/connection.py\", line 212, in _new_conn\n    raise ConnectTimeoutError(\nurllib3.exceptions.ConnectTimeoutError: (<urllib3.connection.HTTPConnection object at 0x70163be63050>, 'Connection to 10.100.35.118 timed out. (connect timeout=15)')\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/usr/local/lib/python3.12/dist-packages/requests/adapters.py\", line 667, in send\n    resp = conn.urlopen(\n           ^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/urllib3/connectionpool.py\", line 845, in urlopen\n    retries = retries.increment(\n              ^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/urllib3/util/retry.py\", line 515, in increment\n    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nurllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='10.100.35.118', port=8081): Max retries exceeded with url: /Thesis/Recover-Before-Fuse/Inference/ubuntu26-2%20seed1337%20four-process%20maximum-shape%20capacity%20envelope%2020261021.c473e573939545f091352f957c440e9b/artifacts/qualification-plan/plan.json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x70163be63050>, 'Connection to 10.100.35.118 timed out. (connect timeout=15)'))\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/capacity_bootstrap.py\", line 253, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/root/.clearml/venvs-builds/code/capacity_bootstrap.py\", line 221, in main\n    fetch(task.id,'qualification-plan',recipe['qualification_plan'],base/'plan.json')\n  File \"/root/.clearml/venvs-builds/code/capacity_bootstrap.py\", line 44, in fetch\n    with http.get(artifact.url,headers={'Accept-Encoding':'identity'},stream=True,\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/requests/sessions.py\", line 602, in get\n    return self.request(\"GET\", url, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/requests/sessions.py\", line 589, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/requests/sessions.py\", line 703, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/requests/adapters.py\", line 688, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPConnectionPool(host='10.100.35.118', port=8081): Max retries exceeded with url: /Thesis/Recover-Before-Fuse/Inference/ubuntu26-2%20seed1337%20four-process%20maximum-shape%20capacity%20envelope%2020261021.c473e573939545f091352f957c440e9b/artifacts/qualification-plan/plan.json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x70163be63050>, 'Connection to 10.100.35.118 timed out. (connect timeout=15)'))\n",
+      "timestamp": 1792594283001,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:51:25.647Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Successfully installed clearml-agent-3.0.3 distlib-0.4.4 filelock-3.32.7 virtualenv-20.39.1\n\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.0.1\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.1\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m\nUsing custom configuration file from env var: /tmp/clearml.conf\nEnvironment variables set from configuration: ['CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL']\nCurrent configuration (clearml_agent v3.0.3, location: /tmp/clearml.conf):\n----------------------\nagent.worker_id = ubuntu26-2:gpu0,1,2,3,4,5,6,7\nagent.worker_name = ubuntu26-2\nagent.force_git_ssh_protocol = false\nagent.git_fetch_args.0 = --all\nagent.git_fetch_args.1 = --tags\nagent.git_fetch_args.2 = --recurse-submodules\nagent.python_binary = \nagent.package_manager.type = pip\nagent.package_manager.pip_version.0 = \\=\\=25.0.1 ; python_version >\\= '3.12'\nagent.package_manager.uv_sync_locked_if_lock_file = true\nagent.package_manager.system_site_packages = true\nagent.package_manager.force_upgrade = false\nagent.package_manager.pip_legacy_resolver.0 = >\\=20.3,<24.3\nagent.package_manager.conda_channels.0 = pytorch\nagent.package_manager.conda_channels.1 = conda-forge\nagent.package_manager.conda_channels.2 = nvidia\nagent.package_manager.conda_channels.3 = defaults\nagent.package_manager.priority_optional_packages.0 = pygobject\nagent.package_manager.torch_nightly = false\nagent.package_manager.poetry_files_from_repo_working_dir = false\nagent.package_manager.uv_files_from_repo_working_dir = false\nagent.package_manager.conda_env_as_base_docker = false\nagent.venvs_dir = /root/.clearml/venvs-builds\nagent.venvs_cache.max_entries = 10\nagent.venvs_cache.free_space_threshold_gb = 2.0\nagent.venvs_cache.path = /root/.clearml/venvs-cache\nagent.vcs_cache.enabled = true\nagent.vcs_cache.path = /root/.clearml/vcs-cache\nagent.pip_download_cache.enabled = true\nagent.pip_download_cache.path = /root/.clearml/pip-download-cache\nagent.translate_ssh = true\nagent.translate_ssl_replacement_scheme = https\nagent.reload_config = false\nagent.docker_pip_cache = /root/.clearml/pip-cache\nagent.docker_apt_cache = /root/.clearml/apt-cache.1\nagent.forbidden_docker_args.0 = entrypoint\nagent.bootstrap.use_bootstrap = true\nagent.bootstrap.check_for_latest = false\nagent.bootstrap.check_for_latest_timeout = 5\nagent.bootstrap.host_bootstrap_dir = ~/.clearml.bootstrap\nagent.bootstrap.host_bootstrap_cache_dir = ~/.clearml.bootstrap.cache\nagent.bootstrap.skip_git_installation = true\nagent.bootstrap.always_use_static_git = false\nagent.bootstrap.always_install_ca_cert = true\nagent.docker_force_pull = false\nagent.default_docker.image = nvidia/cuda:12.6.3-cudnn-runtime-ubuntu20.04\nagent.default_docker.update_back_task = true\nagent.default_docker.match_rules.0.image = python:3.6-bullseye\nagent.default_docker.match_rules.0.arguments = --ipc\\=host\nagent.default_docker.match_rules.0.update_back_task = true\nagent.default_docker.match_rules.0.match.script.binary = python3.6$\nagent.default_docker.match_rules.1.image = python:3.7-bullseye\nagent.default_docker.match_rules.1.arguments = --ipc\\=host\nagent.default_docker.match_rules.1.update_back_task = true\nagent.default_docker.match_rules.1.match.script.binary = python3.7$\nagent.default_docker.match_rules.2.image = python:3.8-bullseye\nagent.default_docker.match_rules.2.arguments = --ipc\\=host\nagent.default_docker.match_rules.2.match.script.binary = python3.8$\nagent.default_docker.match_rules.3.image = python:3.9-bullseye\nagent.default_docker.match_rules.3.arguments = --ipc\\=host\nagent.default_docker.match_rules.3.match.script.binary = python3.9$\nagent.default_docker.match_rules.4.image = python:3.10-bullseye\nagent.default_docker.match_rules.4.arguments = --ipc\\=host\nagent.default_docker.match_rules.4.match.script.binary = python3.10$\nagent.default_docker.match_rules.5.image = python:3.11-bullseye\nagent.default_docker.match_rules.5.arguments = --ipc\\=host\nagent.default_docker.match_rules.5.match.script.binary = python3.11$\nagent.default_docker.match_rules.6.image = python:3.12-bullseye\nagent.default_docker.match_rules.6.arguments = --ipc\\=host\nagent.default_docker.match_rules.6.match.script.binary = python3.12$\nagent.default_docker.match_rules.7.image = python:3.13-bullseye\nagent.default_docker.match_rules.7.arguments = --ipc\\=host\nagent.default_docker.match_rules.7.match.script.binary = python3.13$\nagent.enable_task_env = false\nagent.sanitize_config_printout = ****\nagent.hide_docker_command_env_vars.enabled = true\nagent.hide_docker_command_env_vars.parse_embedded_urls = true\nagent.abort_callback_max_timeout = 1800\nagent.docker_internal_mounts.bootstrap_folder = /.clearml.bootstrap\nagent.docker_internal_mounts.bootstrap_cache = /.clearml.bootstrap.cache\nagent.docker_internal_mounts.sdk_cache = /clearml_agent_cache\nagent.docker_internal_mounts.apt_cache = /var/cache/apt/archives\nagent.docker_internal_mounts.ssh_folder = ~/.ssh\nagent.docker_internal_mounts.ssh_ro_folder = /.ssh\nagent.docker_internal_mounts.pip_cache = /root/.cache/pip\nagent.docker_internal_mounts.poetry_cache = /root/.cache/pypoetry\nagent.docker_internal_mounts.vcs_cache = /root/.clearml/vcs-cache\nagent.docker_internal_mounts.venvs_cache = /root/.clearml/venvs-cache\nagent.docker_internal_mounts.venv_build = ~/.clearml/venvs-builds\nagent.docker_internal_mounts.pip_download = /root/.clearml/pip-download-cache\nagent.apply_environment = true\nagent.docker_apply_environment_from_vault = true\nagent.apply_files = true\nagent.custom_build_script = \nagent.disable_task_docker_override = false\nagent.git_user = \nagent.git_pass = ****\nagent.extra_docker_arguments.0 = --shm-size\nagent.extra_docker_arguments.1 = 96g\nagent.extra_docker_arguments.2 = -v\nagent.extra_docker_arguments.3 = /opt/clearml_ssh:/root/.ssh:ro\nagent.extra_docker_arguments.4 = --add-host\nagent.extra_docker_arguments.5 = gitcenter.aipark.com:10.100.34.111\nagent.extra_docker_arguments.6 = --add-host\nagent.extra_docker_arguments.7 = gitlab.zhht.ai.com:10.100.34.109\nagent.extra_docker_arguments.8 = --add-host\nagent.extra_docker_arguments.9 = minio.zhht.ai.com:10.100.34.118\nagent.default_python = 3.12\nagent.cuda_version = 126\nagent.cudnn_version = 96\napi.version = 1.5\napi.verify_certificate = true\napi.default_version = 1.5\napi.http.max_req_size = 15728640\napi.http.retries.total = 240\napi.http.retries.connect = 240\napi.http.retries.read = 240\napi.http.retries.redirect = 240\napi.http.retries.status = 240\napi.http.retries.backoff_factor = 1.0\napi.http.retries.backoff_max = 120.0\napi.http.wait_on_maintenance_forever = true\napi.http.pool_maxsize = 512\napi.http.pool_connections = 512\napi.auth.token_expiration_threshold_sec = ****\napi.api_server = http://10.100.34.118:8008\napi.web_server = http://10.100.34.118:8080\napi.files_server = http://10.100.34.118:8081\napi.credentials.access_key = MJHRO6CECHVUP3Z81SMGBNV2LW6XEH\napi.credentials.secret_key = ****\napi.host = http://10.100.34.118:8008\nsdk.storage.cache.default_base_dir = /clearml_agent_cache\nsdk.storage.cache.size.min_free_bytes = 10GB\nsdk.storage.direct_access.0.url = file://*\nsdk.metrics.file_history_size = 100\nsdk.metrics.matplotlib_untitled_history_size = 100\nsdk.metrics.images.format = JPEG\nsdk.metrics.images.quality = 87\nsdk.metrics.images.subsampling = 0\nsdk.metrics.tensorboard_single_series_per_graph = false\nsdk.network.metrics.file_upload_threads = 4\nsdk.network.metrics.file_upload_starvation_warning_sec = 120\nsdk.network.iteration.max_retries_on_server_error = 5\nsdk.network.iteration.retry_backoff_factor_sec = 10\nsdk.aws.s3.key = \nsdk.aws.s3.secret = ****\nsdk.aws.s3.region = \nsdk.aws.s3.credentials.0.host = minio.zhht.ai.com:9000\nsdk.aws.s3.credentials.0.key = YXvAuvSTYJ6CRX8SQDZu\nsdk.aws.s3.credentials.0.secret = ****\nsdk.aws.s3.credentials.0.multipart = false\nsdk.aws.s3.credentials.0.secure = false\nsdk.aws.s3.credentials.0.verify = false\nsdk.aws.s3.credentials.1.host = 10.100.34.118:9000\nsdk.aws.s3.credentials.1.key = YXvAuvSTYJ6CRX8SQDZu\nsdk.aws.s3.credentials.1.secret = ****\nsdk.aws.s3.credentials.1.multipart = false\nsdk.aws.s3.credentials.1.secure = false\nsdk.aws.s3.credentials.1.verify = false\nsdk.aws.boto3.pool_connections = 512\nsdk.aws.boto3.max_multipart_concurrency = 16\nsdk.log.null_log_propagate = false\nsdk.log.task_log_buffer_capacity = 66\nsdk.log.disable_urllib3_info = true\nsdk.development.task_reuse_time_window_in_hours = 72.0\nsdk.development.vcs_repo_detect_async = true\nsdk.development.store_uncommitted_code_diff = true\nsdk.development.support_stopping = true\nsdk.development.default_output_uri = \nsdk.development.force_analyze_entire_repo = false\nsdk.development.suppress_update_message = false\nsdk.development.detect_with_pip_freeze = false\nsdk.development.worker.report_period_sec = 2\nsdk.development.worker.ping_period_sec = 30\nsdk.development.worker.log_stdout = true\nsdk.development.worker.report_global_mem_used = false\nenvironment.CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL = ****\n\nExecuting task id [c473e573939545f091352f957c440e9b]:\nrepository = \nbranch = \nversion_num = \ntag = \ndocker_cmd = gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb --shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1\nentry_point = capacity_bootstrap.py\nworking_dir = .\n\n\n\nRunning task id [c473e573939545f091352f957c440e9b]:\n[.]$ /usr/bin/python3.12 -u capacity_bootstrap.py\nNo freeze information available\nEnvironment setup completed successfully\n\nStarting Task Execution:\n\nClearML results page: http://10.100.34.118:8080/projects/8b764cc64f514cf3bafabc4db763c038/experiments/c473e573939545f091352f957c440e9b/output/log\n",
+      "timestamp": 1792594268044,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:51:10.555Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Collecting filelock<4,>=3.24.2 (from virtualenv<21,>=16->clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/65f/f0d0190ea4203/filelock-3.32.7-py3-none-any.whl (100 kB)\nRequirement already satisfied: platformdirs<5,>=3.9.1 in /usr/local/lib/python3.12/dist-packages (from virtualenv<21,>=16->clearml-agent) (4.3.6)\nInstalling collected packages: distlib, filelock, virtualenv, clearml-agent\n  Attempting uninstall: filelock\n    Found existing installation: filelock 3.16.1\n    Uninstalling filelock-3.16.1:\n      Successfully uninstalled filelock-3.16.1\n",
+      "timestamp": 1792594262784,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:51:05.492Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Collecting virtualenv<21,>=16 (from clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/a00/332e0b089ba64/virtualenv-20.39.1-py3-none-any.whl (5.8 MB)\nRequirement already satisfied: requests<2.33,>=2.20.0 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (2.32.3)\nRequirement already satisfied: setuptools<82.0.0 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (70.3.0)\nRequirement already satisfied: charset-normalizer<4,>=2 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (3.4.0)\nRequirement already satisfied: idna<4,>=2.5 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (3.7)\nRequirement already satisfied: certifi>=2017.4.17 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (2024.8.30)\nCollecting distlib<1,>=0.3.7 (from virtualenv<21,>=16->clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/cf0/9d55b1e85a895/distlib-0.4.4-py2.py3-none-any.whl (472 kB)\n",
+      "timestamp": 1792594257684,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:51:00.390Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Err:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease\n  Temporary failure resolving 'archive.ubuntu.com'\n\nW: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble/InRelease  Temporary failure resolving 'archive.ubuntu.com'\nW: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble-updates/InRelease  Temporary failure resolving 'archive.ubuntu.com'\nW: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble-backports/InRelease  Temporary failure resolving 'archive.ubuntu.com'\nW: Failed to fetch http://security.ubuntu.com/ubuntu/dists/noble-security/InRelease  Temporary failure resolving 'security.ubuntu.com'\nW: Some index files failed to download. They have been ignored, or old ones used instead.\n\n\n\nNote, selecting 'libglib2.0-0t64' instead of 'libglib2.0-0'\nE: Unable to locate package libsm6\nE: Unable to locate package libxext6\nE: Unable to locate package libxrender-dev\nbash: line 1: dnf: command not found\n\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/dill-0.3.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/opt_einsum-3.4.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/texttable-1.7.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_utilities-0.11.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/igraph-0.11.8-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_thunder-0.2.0.dev0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/nvfuser-0.2.13a0+0d33366-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/looseversion-1.3.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0mLooking in indexes: http://10.100.34.109:3141/root/pypi/+simple/\nCollecting pip==25.0.1\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/c46/efd13b6aa8279/pip-25.0.1-py3-none-any.whl (1.8 MB)\nInstalling collected packages: pip\n  Attempting uninstall: pip\n    Found existing installation: pip 24.3.1\n    Uninstalling pip-24.3.1:\n      Successfully uninstalled pip-24.3.1\nSuccessfully installed pip-25.0.1\n\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.0.1\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.1\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m\n\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/dill-0.3.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/opt_einsum-3.4.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/texttable-1.7.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_utilities-0.11.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/igraph-0.11.8-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_thunder-0.2.0.dev0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/nvfuser-0.2.13a0+0d33366-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/looseversion-1.3.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0mLooking in indexes: http://10.100.34.109:3141/root/pypi/+simple/\nCollecting clearml-agent\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/0f0/f071f516c26df/clearml_agent-3.0.3-py3-none-any.whl (1.4 MB)\nRequirement already satisfied: psutil<7.3,>=3.4.2 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (6.1.0)\nRequirement already satisfied: urllib3<3,>=1.21.1 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (2.0.7)\n",
+      "timestamp": 1792594252652,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:50:55.317Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594247520,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:50:50.235Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594242453,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:50:45.169Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594237402,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:50:40.118Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594232354,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:50:35.070Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Working]\n",
+      "timestamp": 1792594227275,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:50:29.993Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Err:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease\n  Temporary failure resolving 'archive.ubuntu.com'\n0% [Working]\n",
+      "timestamp": 1792594222211,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:50:24.926Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594217144,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:50:19.863Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594212099,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:50:14.813Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594207049,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:50:09.765Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594202004,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:50:04.719Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Working]\n",
+      "timestamp": 1792594196961,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:49:59.675Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Err:1 http://archive.ubuntu.com/ubuntu noble InRelease\n  Temporary failure resolving 'archive.ubuntu.com'\n0% [Working]\n",
+      "timestamp": 1792594191918,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:49:54.631Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594186845,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:49:49.559Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594181794,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:49:44.509Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594176748,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:49:39.463Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594171679,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:49:34.394Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Working]\n",
+      "timestamp": 1792594166634,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:49:29.350Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Ign:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease\n0% [Working]\n",
+      "timestamp": 1792594161589,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:49:24.303Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594156502,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:49:19.216Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594151425,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:49:14.144Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594146369,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:49:09.093Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792594141322,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:49:04.037Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Working]\n",
+      "timestamp": 1792594136271,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:48:58.991Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c473e573939545f091352f957c440e9b",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Ign:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease\n0% [Working]\n",
+      "timestamp": 1792594131186,
+      "model_event": false,
+      "@timestamp": "2026-10-21T14:48:53.903Z",
+      "metric": "",
+      "variant": ""
+    }
+  ],
+  "full_scorer_resource_admitted": false,
+  "scientific_acceptance": false,
+  "report_readback": {
+    "bytes": 2211,
+    "sha256": "742ed10236fa0a4c4817f83a3c6070f5269ca27573604546801bc33780ad6e4c",
+    "report_path": "/Users/lbin/transvision/docs/recover-before-fuse/ubuntu26-2-admission-20261021/capacity-probe/capacity-report-readback.json",
+    "registered_bytes_verified": true,
+    "result": {
+      "task_id": "c473e573939545f091352f957c440e9b",
+      "started_at": "2026-10-21T14:51:05.992380+00:00",
+      "scientific_acceptance": false,
+      "formal_scorer_started": false,
+      "complete_workload_resource_admitted": false,
+      "initial_resources": {
+        "memory": {
+          "MemTotal": 66045968384,
+          "MemAvailable": 57849597952
+        },
+        "planned_diagnostic_headroom_bytes": 26617053184,
+        "GPU_rows": [
+          [
+            "GPU-cb25f779-7739-80fd-839f-518b96d9fdce",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-1642eeac-6fb2-2254-4570-96e99452c91c",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-74c7ba00-1d65-9039-988c-45116d2bdf68",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-fe2b9c44-2d5b-7767-9f4a-fbcf430e20bb",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-af7d1583-f687-75c5-b5de-b63f1a114a75",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-aa47bd10-e273-6056-6ce0-b49771e204fc",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ]
+        ],
+        "compute_processes": "",
+        "disk_free_bytes": 5625343111168
+      },
+      "completed": false,
+      "failed_stage": "original-inputs-and-dependencies",
+      "error_type": "ConnectTimeout",
+      "error": "HTTPConnectionPool(host='10.100.35.118', port=8081): Max retries exceeded with url: /Thesis/Recover-Before-Fuse/Inference/ubuntu26-2%20seed1337%20four-process%20maximum-shape%20capacity%20envelope%2020261021.c473e573939545f091352f957c440e9b/artifacts/qualification-plan/plan.json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x70163be63050>, 'Connection to 10.100.35.118 timed out. (connect timeout=15)'))",
+      "automatic_retry": false,
+      "checked_at": "2026-10-21T14:51:21.655739+00:00"
+    }
+  }
+}

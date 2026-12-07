@@ -1,0 +1,69 @@
+{
+  "binding": {
+    "kind": "structure",
+    "manifest_sha256": "c7b1bcb9d9a7b4ad12992efb3a608c9fe9545ee43630df3cdd978518930bbc0b",
+    "database": "/clearml_agent_cache/v2v-independent-raw-factor-144s9xrr/unit70-kh5o_7g6/sequence.sqlite",
+    "database_sha256": "86741adc3a5105f28ff202daf93003e579054ea34c507a9246f21e8ce33ff831",
+    "entry_sha256": "1098ffb148e906b8b26269b51e2622fcb891d2a1eed92fb25cfdf76246fd345f",
+    "pid": 632,
+    "started_at": "2026-11-26T00:33:03.377913+00:00",
+    "resource_policy": "inherit_host_limits",
+    "automatic_retry": false
+  },
+  "result": {
+    "kind": "rbf_independent_exclusive_forest_structure_mass_recovery_scope_v1",
+    "database_sha256": "86741adc3a5105f28ff202daf93003e579054ea34c507a9246f21e8ce33ff831",
+    "sequence_id": "testoutput_CAV_data_2022-03-17-11-51-42_0",
+    "events": 221,
+    "components": 157,
+    "prefixes": 216378,
+    "component_event_snapshots": 4582,
+    "strict_explicit_residual_partition_pass": true,
+    "declared_fixed_support_coverage_pass": true,
+    "all_padded_mass_arithmetic_independently_verified": true,
+    "retained_exclusion_references": 5038,
+    "output_class_recoveries_verified": 2,
+    "recoveries": [
+      {
+        "event_ordinal": 1,
+        "decision_us": 200000,
+        "previous_component": 2,
+        "current_component": 70,
+        "output_handle": 147,
+        "predecessor_handle": null,
+        "prior_residual_region_sha256": "8cc6a148a66363cbab8a055e08bf11f5cde9d9609457b53109445d8e7f68843e",
+        "previously_discovered": false,
+        "merge_projection": true,
+        "expired_output_only": false,
+        "scope": "actual model output class; physical correctness and emitted state checked separately"
+      },
+      {
+        "event_ordinal": 2,
+        "decision_us": 300000,
+        "previous_component": 79,
+        "current_component": 85,
+        "output_handle": 217,
+        "predecessor_handle": null,
+        "prior_residual_region_sha256": "09d99cda63b4a3702212b29c9737ba95df202554c2792fd2a69f1ebf31974e4f",
+        "previously_discovered": false,
+        "merge_projection": true,
+        "expired_output_only": false,
+        "scope": "actual model output class; physical correctness and emitted state checked separately"
+      }
+    ],
+    "max_abs_arithmetic_error": 1.4210854715202004e-14,
+    "atol": 1e-08,
+    "rtol": 1e-08,
+    "formal_interval_certificate": false,
+    "true_posterior_guarantee": false,
+    "fresh_branch_state_numeric_replay_admitted": false,
+    "all_203_features_independently_accepted": false,
+    "physical_recovery_correctness_or_metrics_admitted": false,
+    "complete_online_method_accepted": false,
+    "paper_performance_complete": false,
+    "elapsed_seconds": 502.49491207674146
+  },
+  "wall_seconds": 509.56589642353356,
+  "CPU_seconds": 509.557832292,
+  "full_tracker_accepted": false
+}

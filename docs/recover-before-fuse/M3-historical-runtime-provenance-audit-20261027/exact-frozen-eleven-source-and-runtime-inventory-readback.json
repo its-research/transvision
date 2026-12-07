@@ -1,0 +1,129 @@
+{
+  "at": "2026-10-27T06:23:45.660302+08:00",
+  "all_eleven_exact_original_source_files_read_back": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-M3-original-exact-sealed-source-recovery-20261007T203737461418Z/original-source/tools/event_track_v2x/run_mechanism_diagnostics_v2.py",
+      "sha256": "348d1e26eb810120fceafa6df8292b0de444ff86a1f1ec12d67adaf13c03c283",
+      "bytes": 16369
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-M3-original-exact-sealed-source-recovery-20261007T203737461418Z/original-source/tools/event_track_v2x/run_tracking_v2.py",
+      "sha256": "bbd463953d122b84f36448573e9fc4cced9086cfa839230425dec45745e5bcfa",
+      "bytes": 10138
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-M3-original-exact-sealed-source-recovery-20261007T203737461418Z/original-source/transvision/models/event_track_v2x/__init__.py",
+      "sha256": "f3e331da0cb447770581f3a7d8e8d35390195bc49b4b7c502ab62ebe10b54914",
+      "bytes": 26390
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-M3-original-exact-sealed-source-recovery-20261007T203737461418Z/original-source/transvision/models/event_track_v2x/arrays.py",
+      "sha256": "c28bd7c17e81d8d8189417daad8d119d634e441079f499addc215c5d54c1954f",
+      "bytes": 746
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-M3-original-exact-sealed-source-recovery-20261007T203737461418Z/original-source/transvision/models/event_track_v2x/association.py",
+      "sha256": "5aba581c0944290023cf8b235f9f3f6b558e282d5cada037935c516efa6fe488",
+      "bytes": 15029
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-M3-original-exact-sealed-source-recovery-20261007T203737461418Z/original-source/transvision/models/event_track_v2x/detection_cache_v2.py",
+      "sha256": "227b909430eabbb2b35870b4b9f97e357a07d74389da471c535bee68394988ed",
+      "bytes": 12342
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-M3-original-exact-sealed-source-recovery-20261007T203737461418Z/original-source/transvision/models/event_track_v2x/fusion.py",
+      "sha256": "71b3dede3b0cddb376c31960e17d26559f6708ada96ddf848d24bafd69cb9a02",
+      "bytes": 4034
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-M3-original-exact-sealed-source-recovery-20261007T203737461418Z/original-source/transvision/models/event_track_v2x/predicted_association_v2.py",
+      "sha256": "6667b5d5cac6079a578c97437d7043dbeee331f65ef0c25605d06e83851f3cb4",
+      "bytes": 7327
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-M3-original-exact-sealed-source-recovery-20261007T203737461418Z/original-source/transvision/models/event_track_v2x/prediction_features.py",
+      "sha256": "770b35f013d8c0d0c0bf1be4a2d814240b64a5f853970709281899c2445cd278",
+      "bytes": 9982
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-M3-original-exact-sealed-source-recovery-20261007T203737461418Z/original-source/transvision/models/event_track_v2x/tracking_mechanisms_v2.py",
+      "sha256": "d9063684f54aa3f6bd083a13a05a4c18bdbf23f49855b387930cc89acb1adcf6",
+      "bytes": 17012
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-M3-original-exact-sealed-source-recovery-20261007T203737461418Z/original-source/transvision/models/event_track_v2x/tracking_v2.py",
+      "sha256": "c89214cf9071b8e1e3de1c2a0bdd50c9f9b857b36034b52c9c1ba8fde837d189",
+      "bytes": 12296
+    }
+  ],
+  "original_plan_sha256": "8b8874d43e5a6901c2288bbee780f96862b35412b9573225a0f89adf1e01ef4a",
+  "reused_original_source_freeze": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-M3-original-exact-sealed-source-recovery-20261007T203737461418Z",
+  "current_worktree_original_source_match_count": 10,
+  "current_worktree_restored_or_modified": false,
+  "thread_control_calls_in_exact_original_sources": [
+    {
+      "source": "tools/event_track_v2x/run_mechanism_diagnostics_v2.py",
+      "line": 125,
+      "call": "torch.set_num_threads(1)"
+    },
+    {
+      "source": "tools/event_track_v2x/run_tracking_v2.py",
+      "line": 97,
+      "call": "torch.set_num_threads(args.cpu_threads)"
+    }
+  ],
+  "environment_writes_in_exact_original_sources": [],
+  "source_plan_cpu_threads": 1,
+  "cpu_threads_field_meaning": "torch.set_num_threads(1); this field is not a measured OpenBLAS pool count",
+  "original_plan_Torch_version": "2.9.1+cu128",
+  "archived_metadata_member_count": 34,
+  "archived_output_member_count": 78,
+  "metadata_basename_counts": {
+    "receipt.json": 26,
+    "frozen-plan.json": 4,
+    "summary.json": 4
+  },
+  "output_basename_counts": {
+    "association.jsonl": 26,
+    "diagnostics.jsonl.gz": 26,
+    "predictions.jsonl": 26
+  },
+  "runtime_or_shared_library_named_members_in_these_inventories": [],
+  "later_metric_runtime": {
+    "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M3-seed-2027/runtime.json",
+    "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51",
+    "scope": "metric adapter and evaluator source/library inventory, not original producer process BLAS provenance"
+  },
+  "metadata_source_bindings": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/inputs.json",
+      "sha256": "af2723523185e8474a93d9e4d425be2b8bf3c5646a4d2c72431f642073b0eb2e",
+      "bytes": 11364
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-stage1-thirteen-run-preserved-output-archive-v1-20261002/manifest.json",
+      "sha256": "51d328d45fd54f8a649fc9e90a8bf71067712874d4f06a1165ca35054d176398",
+      "bytes": 26589
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-M3-original-exact-sealed-source-recovery-20261007T203737461418Z/source-inventory.json",
+      "sha256": "e45c83f821825c997e64e013ecb1595c0e70f8bb0b1710f8ad286c888493fdab",
+      "bytes": 2429
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/frozen-plan.json",
+      "sha256": "8b8874d43e5a6901c2288bbee780f96862b35412b9573225a0f89adf1e01ef4a",
+      "bytes": 5662
+    }
+  ],
+  "historical_original_BLAS_threads_proven": false,
+  "historical_original_loaded_BLAS_binary_SHA_proven": false,
+  "historical_launch_environment_proven": false,
+  "strict_M3_reproduction_passed": false,
+  "root_cause_proven": false,
+  "models_or_CI_or_replay_executed": false,
+  "112_contacted": false,
+  "full_A_K_complete": false,
+  "scope": "Complete exact source and sealed metadata/output inventory audit only. Missing runtime records in these112 inventory members is not proof they are absent everywhere."
+}

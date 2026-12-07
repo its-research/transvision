@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "scope": "synthetic 320-prefix SQLite chain, not real event313 speedup",
+  "results": [
+    {
+      "arm": "frozen",
+      "wall_seconds": 2.380252397619188,
+      "cpu_seconds": 2.38018975,
+      "selects": 415571,
+      "calls": 960,
+      "answer_sha256": "197606441fcfca37c8d51c0bd383cb757d113760d573c9beb7658ef016a9888a",
+      "database_unchanged": true,
+      "cache_entries": 16
+    },
+    {
+      "arm": "previous_projection",
+      "wall_seconds": 0.7973475242033601,
+      "cpu_seconds": 0.7973422079999999,
+      "selects": 138737,
+      "calls": 960,
+      "answer_sha256": "197606441fcfca37c8d51c0bd383cb757d113760d573c9beb7658ef016a9888a",
+      "database_unchanged": true,
+      "cache_entries": 16
+    },
+    {
+      "arm": "incremental",
+      "wall_seconds": 0.002736172638833523,
+      "cpu_seconds": 0.0027358620000002,
+      "selects": 320,
+      "calls": 960,
+      "answer_sha256": "197606441fcfca37c8d51c0bd383cb757d113760d573c9beb7658ef016a9888a",
+      "database_unchanged": true,
+      "cache_entries": 16
+    }
+  ]
+}

@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Hash-bound clean-link learned+CI and M0--M4 replay; GT is never an input.
 
-The caller supplies a frozen pair-model manifest, not forest-identity weights. Two arrived source frames and the declared 100 ms deadline are required. This entry point does not
-claim support for arbitrary delayed/retransmitted streams.
+Learned methods require a frozen pair-model manifest. Native vehicle controls admit a vehicle-only opening event. All methods retain the declared 100 ms decision deadline.
 """
 import argparse
 import hashlib
@@ -51,7 +50,11 @@ def run(cache, events, output, *, protocol, configuration, model, calibration, b
         previous[seq] = reference
         origins.setdefault(seq, reference)
         deliveries = [CacheDelivery(**d) for d in event['deliveries']]
-        if len(deliveries) != 2 or {d.side for d in deliveries} != {'vehicle-side', 'infrastructure-side'}:
+        method = configuration['method']
+        single_allowed = method == 'M1' or reference == origins[seq]
+        single_vehicle = (single_allowed and binding.get('native_vehicle_calibration')
+                          and len(deliveries) == 1 and deliveries[0].side == 'vehicle-side')
+        if not single_vehicle and (len(deliveries) != 2 or {d.side for d in deliveries} != {'vehicle-side', 'infrastructure-side'}):
             raise ValueError('paired clean-link control requires exactly two distinct sources')
         key = (seq, event['event_id'])
         if key in pairs:
@@ -85,7 +88,8 @@ def run(cache, events, output, *, protocol, configuration, model, calibration, b
         events_sha256=hashlib.sha256(canonical(events)).hexdigest(),
         expected_events=len(events),
         expected_sequences=sorted(origins),
-        clean_link_paired_only=True,
+        clean_link_paired_only=all(len(ds) == 2 for ds in pairs.values()),
+        single_source_events=sum(len(ds) == 1 for ds in pairs.values()),
         gt_used_online=False)
     write(output / 'plan.json', plan)
     trackers, costs, timings, states = {}, {}, [], {}
@@ -106,6 +110,8 @@ def run(cache, events, output, *, protocol, configuration, model, calibration, b
             if seq not in trackers:
                 trackers[seq] = make_tracker(configuration['method'], model, calibration, seq, origins[seq], protocol=protocol, binding=binding, config=config, counters=costs)
             frames = [cache.load_arrived(d, event['decision_us']) for d in pairs[(seq, event['event_id'])]]
+            if len(frames) == 1:
+                frames.append(None)
             values = trackers[seq].step(*frames)
             prediction, association = values[:2]
             diagnostic = values[2] if len(values) == 3 else None
@@ -125,6 +131,8 @@ def run(cache, events, output, *, protocol, configuration, model, calibration, b
                 method=configuration['method'])
             streams['audit.jsonl'].write(canonical(audit) + b'\n')
             timings.append(dict(event=len(timings), seconds=time.perf_counter() - started))
+            if binding.get('native_vehicle_calibration') and (len(timings) == 1 or len(timings) % 25 == 0 or len(timings) == len(events)):
+                print('PAIR_STEP', configuration['method'], binding.get('cohort'), seq, len(timings), len(events), flush=True)
         for stream in streams.values():
             stream.close()
         for i, (seq, tracker) in enumerate(sorted(trackers.items())):
@@ -145,6 +153,7 @@ def run(cache, events, output, *, protocol, configuration, model, calibration, b
                     pair_logit_elements=costs.get('pair_logit_elements', 0),
                     encoded_detections=costs.get('encoded_detections', 0),
                     cross_assignment_solves=costs.get('cross_assignment_solves', 0),
+                    ci_size_fallbacks=costs.get('ci_size_fallbacks', 0),
                     temporal_assignment_solves=costs.get('temporal_assignment_solves', 0),
                     assignment_solves=costs.get('cross_assignment_solves', 0) + costs.get('temporal_assignment_solves', 0)),
                 state_snapshot_bytes=sum(s['bytes'] for s in states.values()),
@@ -190,9 +199,12 @@ def main():
         parser.add_argument('--' + field, required=True)
     parser.add_argument('--checkpoint')
     parser.add_argument('--checkpoint-sha256')
+    parser.add_argument('--evaluation-class', default='car')
+    parser.add_argument('--calibration-receipt')
+    parser.add_argument('--calibration-receipt-sha256')
     parser.add_argument('--fixture', action='store_true')
     args = parser.parse_args()
-    protocol = PaperProtocol(args.dataset, args.split)
+    protocol = PaperProtocol(args.dataset, args.split, evaluation_class=args.evaluation_class)
     for name in ('schedule', 'configuration'):
         if sha_file(getattr(args, name)) != getattr(args, name + '_sha256'):
             raise ValueError(name + ' changed')
@@ -200,7 +212,8 @@ def main():
     configuration = json.loads(Path(args.configuration).read_bytes())
     events = [json.loads(line) for line in Path(args.schedule).read_bytes().splitlines() if line.strip()]
     model, calibration, binding = load_assets(
-        args.checkpoint, args.checkpoint_sha256, args.calibration, args.calibration_sha256, cache=cache, protocol=protocol, fixture=args.fixture, method=configuration['method'])
+        args.checkpoint, args.checkpoint_sha256, args.calibration, args.calibration_sha256, cache=cache, protocol=protocol, fixture=args.fixture, method=configuration['method'],
+        calibration_receipt=args.calibration_receipt, calibration_receipt_sha256=args.calibration_receipt_sha256)
     print(
         json.dumps(
             run(cache, events, args.output, protocol=protocol, configuration=configuration, model=model, calibration=calibration, binding=binding, fixture=args.fixture),

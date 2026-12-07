@@ -1,0 +1,78 @@
+{
+  "checked_at": "2026-10-21T15:26:14.134334+08:00",
+  "task": "dd343428c89e4f80acf68b3c501043ff",
+  "task_status": "in_progress",
+  "sequence": "0002",
+  "events": 452,
+  "states": 282530,
+  "all_five_oracles_returned_from_live_logs": true,
+  "first_phase_started_at": "2026-10-21T14:00:35.860000+08:00",
+  "last_oracle_returned_at": "2026-10-21T15:25:47.156000+08:00",
+  "five_phase_log_elapsed_seconds": 5111.296,
+  "phases": [
+    {
+      "phase": "runtime_raw_cache203_context",
+      "verified_events": 452,
+      "start_log_ms": 1792562435860,
+      "end_log_ms": 1792562717813,
+      "log_elapsed_seconds": 281.953
+    },
+    {
+      "phase": "structure",
+      "verified_events": 452,
+      "start_log_ms": 1792562717813,
+      "end_log_ms": 1792562934190,
+      "log_elapsed_seconds": 216.377
+    },
+    {
+      "phase": "causal",
+      "verified_events": 452,
+      "start_log_ms": 1792562934190,
+      "end_log_ms": 1792563014411,
+      "log_elapsed_seconds": 80.221
+    },
+    {
+      "phase": "fresh_state",
+      "verified_events": 452,
+      "start_log_ms": 1792563014411,
+      "end_log_ms": 1792567340781,
+      "log_elapsed_seconds": 4326.37
+    },
+    {
+      "phase": "conditional_action_search",
+      "verified_events": 452,
+      "start_log_ms": 1792567340781,
+      "end_log_ms": 1792567547156,
+      "log_elapsed_seconds": 206.375
+    }
+  ],
+  "parallel_state_phase": {
+    "wall_seconds": 3787.7001252477057,
+    "cpu_seconds": 29719.33729882501,
+    "workers": 8,
+    "effective_cores": 7.846275131635834,
+    "eight_core_capacity_percent": 98.07843914544793,
+    "scope": "completed state chunks only; not whole five-oracle CPU usage"
+  },
+  "original_atol": 1e-08,
+  "original_rtol": 1e-08,
+  "full_old_verifier_repeated": false,
+  "complete_old_vs_optimized_verifier_bitwise_comparison": false,
+  "terminal_sequence_report_downloaded": false,
+  "post_oracle_final_binding_observed": true,
+  "max_abs_error_from_final_report": null,
+  "old_reports_runtime_reused": 0,
+  "full46_independent_acceptance": false,
+  "scientific_acceptance": false,
+  "teacher_modified": false,
+  "live_log_sha256": "771978d049f7c21b6341d276ded5dbc5b0deccae487dc56c9191ba8d3116ff0c",
+  "post_oracle_evidence": {
+    "checked_at": "2026-10-21T15:27:25.540930+08:00",
+    "next_completed_sequence": "0010",
+    "next_active_sequence": "0023",
+    "latest_observed_stage": "structure:0023:events",
+    "completed": 125,
+    "inference": "Sequential semantic_rank callback advances only after verify final binding and write_new semantic report return. Live later-sequence logs therefore establish0002 callback completion; terminal report bytes remain unread."
+  },
+  "live_log_path": "/Users/lbin/transvision/docs/recover-before-fuse/independent-fresh-state-optimization-20261021/a100-replacement/0002-five-oracle-log-completion-events.json"
+}

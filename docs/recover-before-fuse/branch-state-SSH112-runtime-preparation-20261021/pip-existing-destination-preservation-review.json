@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-10-21T15:10:55.072325+00:00",
+  "pip_wheel_sha256": "9655943313a94722b7774661c21049070f6bbb0a1516bf02f7c8d5d9201514cd",
+  "module_sha256": "3da8d252fa7b8cc592102eec2cf68174a5afeec8a8615768074244584a2b2ecc",
+  "exact_save_behavior": "    def save_linked_requirement(self, req: InstallRequirement) -> None:\n        assert self.download_dir is not None\n        assert req.link is not None\n        link = req.link\n        if link.is_vcs or (link.is_existing_dir() and req.editable):\n            # Make a .zip of the source_dir we already created.\n            req.archive(self.download_dir)\n            return\n\n        if link.is_existing_dir():\n            logger.debug(\n                \"Not copying link to destination directory \"\n                \"since it is a directory: %s\",\n                link,\n            )\n            return\n        if req.local_file_path is None:\n            # No distribution was downloaded for this requirement.\n            return\n\n        download_location = os.path.join(self.download_dir, link.filename)\n        if not os.path.exists(download_location):\n            shutil.copy(req.local_file_path, download_location)\n            download_path = display_path(download_location)\n            logger.info(\"Saved %s\", download_path)\n\n",
+  "completed_temp_wheels_linked_at": "2026-10-21T15:10:31.641547+00:00",
+  "packages": [
+    "torch",
+    "numpy",
+    "scipy"
+  ],
+  "all_three_locked_SHA_verified_on_112": true,
+  "original_download_pid": 1715917,
+  "original_download_observed_alive": true,
+  "original_temp_files_preserved": true,
+  "runtime_installed": false
+}

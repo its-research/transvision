@@ -1,0 +1,104 @@
+{
+  "scope": "candidate 0000 first8 real teacher events independently recomputed; original bound by paired exact comparison",
+  "sequence": "0000",
+  "events": 8,
+  "source_pins": {
+    "prefix-oracle/verify_portable_sequence_targets_candidate.py": "50a2aea4ab2c433b63067b04d63bb2e6265ddd6fb8ab224aded0e6aeb7c4c3bf",
+    "prefix-oracle/collect_sequences.py": "09818a7cb8a0408a9b1b27bb3b9b1bff464ee66a6f7aa50137d150a463c363be",
+    "prefix-oracle/independent-storage-v2/oracle.py": "686e72bf8180d90405da8070525a1bcb294871fb636fa6165d5fbc7d10ca8f78",
+    "prefix-oracle/independent-storage-v2/trajectory.py": "6586c45b3256852774aa0929c885ead43ee6225904a4a388d356bbb97ba6711b",
+    "prefix-oracle/independent-storage-v2/compact_teacher_live_reader.py": "5926f1bcd4a2b493040cf0cbc2054be15a77efce560c7f10e67360f4c09616b7",
+    "prefix-oracle/independent-storage-v2/compact_teacher_live_oracle_adapter.py": "3e847f20f3951e8ae79f7fc874157788e0909418eed530c60dffa83ab79070d8",
+    "prefix-oracle/independent-storage-v2/native_rows.py": "9be1b2f98ec1fe84b1ae332dfe9d7a192f259e99d868f1263a0301b3e8ddc8c3",
+    "prefix-oracle/independent-storage-v2/factors.py": "e80e39200dc67dbb836cd0ac78a4dfd580b1cea7ded514889f9397a2f465e9cc",
+    "prefix-oracle/independent-storage-v2/frozen_tree.py": "24be6bf660cbecadc3102320e18e5b12ff06063b050e4dfc44307d4defeea8a8",
+    "prefix-oracle/independent-storage-v2/frozen_action.py": "671b4e5f38d28efca254888ab47305a8b81bb2b17cb294902cfc2f0cc8b7487a",
+    "verify_prefix_targets.py": "608a795ea61646de43efeebb41e92894021fbe3603dd5c56c8a67b7c90e6e736"
+  },
+  "original_plan_sha256": "235397f9a2fb3c3cf8f8cd068bc21f65f22d9cd36255a27f96234a379b7c4644",
+  "comparison_sha256": "b0adebd150a0f99ef3651a127f2fc0bd9a6b94c3180c688648acbe39cb2e2abd",
+  "independent_target_recomputation_passed": true,
+  "independent_trajectory_passed": true,
+  "atol": 1e-08,
+  "rtol": 1e-08,
+  "results": {
+    "candidate": {
+      "result": {
+        "database_sha256": "673c6e7d287728d05a80fdcca9a19b9a1924dbff64f41442ec1b0c1b272f667f",
+        "sequence_id": "0000",
+        "events": 8,
+        "numeric": {
+          "kind": "rbf_independent_exclusive_teacher_raw_probe_numeric_checks_v1_compact_storage_v2",
+          "database_sha256": "673c6e7d287728d05a80fdcca9a19b9a1924dbff64f41442ec1b0c1b272f667f",
+          "events": 8,
+          "labels": 26049,
+          "actual_selected_operations": 1265,
+          "actual_selected_charged_steps": 1850,
+          "operation_kinds": {
+            "covered_history_suffix_proposal": 12656,
+            "recoverable_prefix_refinement": 1672,
+            "covered_frontier_completion_proposal": 11721
+          },
+          "unique_raw_witnesses": 1308,
+          "max_abs_error": 2.1163626406917047e-16,
+          "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+          "all_18_features_and_signed_targets_independently_recomputed": true,
+          "all_probe_operations_and_charged_steps_reconstructed": true,
+          "actual_dataset_and_full_causal_trajectory_accepted": false,
+          "full_real_teacher_target_admission": false,
+          "learned_Stage2_complete": false,
+          "paper_performance_complete": false,
+          "formal_interval_certificate": false,
+          "atol": 1e-08,
+          "rtol": 1e-08,
+          "elapsed_seconds": 151.87863143347204
+        },
+        "trajectory": {
+          "kind": "rbf_independent_exclusive_teacher_search_trajectory_checks_v1_compact_storage_v2",
+          "database_sha256": "673c6e7d287728d05a80fdcca9a19b9a1924dbff64f41442ec1b0c1b272f667f",
+          "events": 8,
+          "observations": 286,
+          "labels": 26049,
+          "actual_selected_operations": 1265,
+          "actual_selected_charged_steps": 1850,
+          "merge_events": 9,
+          "maximum_archived_components": 57,
+          "zero_loss_scope_component_events": 0,
+          "max_abs_error": 2.1163626406917047e-16,
+          "all_initial_live_states_and_archived_prefix_counts_reconstructed": true,
+          "all_raw_parent_component_partitions_and_causal_loss_windows_reconstructed": true,
+          "all_candidate_sets_proposal_orders_and_selected_state_transitions_reconstructed": true,
+          "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+          "all_18_features_and_signed_targets_independently_recomputed": true,
+          "all_probe_operations_and_charged_steps_reconstructed": true,
+          "actual_dataset_and_full_causal_trajectory_accepted": false,
+          "full_real_teacher_target_admission": false,
+          "learned_Stage2_complete": false,
+          "paper_performance_complete": false,
+          "formal_interval_certificate": false,
+          "atol": 1e-08,
+          "rtol": 1e-08,
+          "elapsed_seconds": 197.97846518363804
+        },
+        "oracle_sources": {
+          "oracle.py": "686e72bf8180d90405da8070525a1bcb294871fb636fa6165d5fbc7d10ca8f78",
+          "trajectory.py": "6586c45b3256852774aa0929c885ead43ee6225904a4a388d356bbb97ba6711b",
+          "compact_teacher_live_reader.py": "5926f1bcd4a2b493040cf0cbc2054be15a77efce560c7f10e67360f4c09616b7",
+          "compact_teacher_live_oracle_adapter.py": "3e847f20f3951e8ae79f7fc874157788e0909418eed530c60dffa83ab79070d8",
+          "native_rows.py": "9be1b2f98ec1fe84b1ae332dfe9d7a192f259e99d868f1263a0301b3e8ddc8c3",
+          "factors.py": "e80e39200dc67dbb836cd0ac78a4dfd580b1cea7ded514889f9397a2f465e9cc"
+        },
+        "scientific_acceptance": false,
+        "remaining_gates": [
+          "qualified model/cache and independent factor parity",
+          "complete causal dataset/source admission and all 46 sequence join"
+        ]
+      },
+      "wall_seconds": 350.736317361705,
+      "CPU_seconds": 350.674745634
+    }
+  },
+  "full46_teacher_accepted": false,
+  "priority_training_admitted": false,
+  "full_A_K_accepted": false
+}

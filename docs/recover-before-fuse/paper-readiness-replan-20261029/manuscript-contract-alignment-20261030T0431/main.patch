@@ -1,0 +1,20 @@
+--- /Users/lbin/thesis/tracking/recover-before-fuse/cvpr2017/main.tex
++++ /Users/lbin/thesis/tracking/recover-before-fuse/cvpr2017/main.tex
+@@ -92,6 +92,8 @@
+  \mathcal L_{\rm assoc}=-\log w_\theta(H^*)+\log Z_\theta,
+ \end{equation}
+ when $H^*$ is supported and fully labeled. Cross-agent and temporal terms are logged separately. For larger components, pairwise cross-entropy or sampled normalization is explicitly a surrogate, not exact joint NLL. Unlabeled or gated-out identities are masked and counted. Frozen detection features and sequence-isolated training prevent a stronger detector or leakage from being credited to inference. Architecture, surrogate choice, and final hyperparameters remain \pending{} until train-only selection is frozen.
++
++The archived SPD and V2V identity checkpoints use a local partial-label surrogate rather than exact joint NLL. Numerical agreement with their frozen forward passes does not establish probability calibration or complete teacher and priority qualification; these remain separate acceptance requirements.
+ 
+ \subsection{Explicit leaves and reconstructible frontier}
+ The \texttt{HypothesisBank} contains explicit leaves $K$ and frontier nodes $\mathcal U$. Each node stores a prefix, unused row/column constraints, original factor references, and a weight upper bound. Their supports are mutually disjoint and cover the declared space. Expanding a prefix replaces it with exhaustive, disjoint children: choose one remaining row and branch over unmatched and every feasible unused column. A pruned explicit leaf may return to the frontier only if it is removed from the explicit set; duplicate coverage is forbidden.
+@@ -208,7 +210,7 @@
+ 
+ Table~\ref{tab:main} tests whether recoverability improves car identity under shared inputs. Train separate identity modules per dataset using seeds 1337, 2027, and 3407. Use all three checkpoints; deterministic baselines are single controls, not three independent samples. Keep both single-agent baselines, especially the stronger partner-only tracker. Adapted JPDA/PKF and MHT must share potentials where possible and explicitly disclose state-update differences. Do not call a different state-time protocol an inference-only ablation.
+ 
+-Compare Pareto fronts rather than only one arbitrarily small beam: sweep MHT $K\in\{1,2,4,8,16,32\}$ and recoverable budgets on train development data. Freeze chosen operating points before evaluation. Measure p50/p95/p99 end-to-end latency, throughput, peak RSS and GPU allocation on the same otherwise idle hardware, with identical threads, batch size, warm-up, and timing boundaries. Factor retention and reconstruction count toward cost. Paused or contended runs are ineligible for latency comparisons. Parameter training uses recorded A100 resources; compute availability is not evidence of completed training.
++Compare Pareto fronts rather than only one arbitrarily small beam. The frozen train-development candidates are Top-$K$/MHT widths $K\in\{1,4,16,64\}$, expansion budgets $\{64,256,1024\}$, and action budgets $\{1024,4096\}$; only combinations actually supported by a method are eligible. Freeze chosen operating points before evaluation. Measure p50/p95/p99 end-to-end latency, throughput, peak RSS and GPU allocation on the same otherwise idle hardware, with identical threads, batch size, warm-up, and timing boundaries, using at least three independent resource-measurement repetitions per configuration. Report warm-up separately. Costs include original factors, frontier, branch states, caches, model forward passes, and reconstruction. Paused or contended runs are ineligible for latency comparisons. Report the actual admitted training and measurement resources; compute availability is not evidence of completed training.
+ 
+ \subsection{E4: Ablations and recovery mechanism}
+ \begin{table}[t]

@@ -1,0 +1,550 @@
+{
+  "checked_at": "2026-10-15T15:04:49.981505+00:00",
+  "kind": "ClearML_task_monitor_separate_from_production_progress_diagnosis",
+  "task": "11359cd1a18c4083bb144ca3f6a6f352",
+  "sources": {
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/ClearML-task-monitor-evidence-20261015-230142.json": "f747083ff542b55cd056cde72afd0db40b687ce2fc15c821fb100682f8ec6be0",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/ClearML-monitor-console-followup-20261015.json": "76f493b90997928bf060e14c4451eea98f0c451bcea6060fb3b63acef23598d7",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/ClearML-task-runtime-inventory-20261015.json": "ba2e6ee01d9e19d0c6ac485935e6185beebdc36e10d11ca46d9bb64884707a8d"
+  },
+  "reported_runtime_SDK_version": "clearml-2.1.5",
+  "local_inspected_SDK_version": "2.1.5",
+  "local_resource_monitor_source_sha256": "08721f547355cba4d67f082818256b2bdfe4e49466fb5de1652cff262133c10e",
+  "version_string_match_is_not_remote_package_full_byte_readback": true,
+  "newest_timestamped_monitor_scalar": 1792076496778,
+  "latest_console_production_timestamp": 1792029273582,
+  "latest_completed": 358,
+  "schedule_total": 452,
+  "full_experiment_progress_not_inferred_from_monitor": true,
+  "monitoring_channel_continues_to_report": true,
+  "complete_telemetry_transport_loss_not_supported": true,
+  "metric_semantics_from_matching_version_source": {
+    "cpu_usage": "machine-wide per-core mean, not rank CPU",
+    "network_and_disk_io": "machine counters, not rank I/O",
+    "gpu_utilization": "board metric, not PID activity",
+    "memory_used_gb": "process-tree estimate if enabled, otherwise machine fallback; enabled mode not independently byte-qualified for this task",
+    "gpu_mem_used_gb": "process-list estimate when available, otherwise global fallback; no returned PID identities"
+  },
+  "timestamped_metric_groups": [
+    {
+      "metric": ":monitor:machine",
+      "variant": "cpu_usage",
+      "last_timestamp": 1792076496774,
+      "last_value": 4.458,
+      "sample_count": 7,
+      "observed_min": 4.436,
+      "observed_max": 4.906
+    },
+    {
+      "metric": ":monitor:machine",
+      "variant": "memory_used_gb",
+      "last_timestamp": 1792076496775,
+      "last_value": 1.153,
+      "sample_count": 7,
+      "observed_min": 1.153,
+      "observed_max": 1.153
+    },
+    {
+      "metric": ":monitor:machine",
+      "variant": "memory_free_gb",
+      "last_timestamp": 1792076496775,
+      "last_value": 217.681,
+      "sample_count": 7,
+      "observed_min": 217.627,
+      "observed_max": 217.808
+    },
+    {
+      "metric": ":monitor:machine",
+      "variant": "disk_free_percent",
+      "last_timestamp": 1792076496776,
+      "last_value": 72.4,
+      "sample_count": 7,
+      "observed_min": 72.4,
+      "observed_max": 72.4
+    },
+    {
+      "metric": ":monitor:machine",
+      "variant": "cpu_temperature",
+      "last_timestamp": 1792076496776,
+      "last_value": 46.518,
+      "sample_count": 7,
+      "observed_min": 46.518,
+      "observed_max": 48.0
+    },
+    {
+      "metric": ":monitor:machine",
+      "variant": "network_tx_mbs",
+      "last_timestamp": 1792076496776,
+      "last_value": 0.001,
+      "sample_count": 7,
+      "observed_min": 0.0,
+      "observed_max": 0.001
+    },
+    {
+      "metric": ":monitor:machine",
+      "variant": "network_rx_mbs",
+      "last_timestamp": 1792076496777,
+      "last_value": 0.0,
+      "sample_count": 7,
+      "observed_min": 0.0,
+      "observed_max": 0.0
+    },
+    {
+      "metric": ":monitor:machine",
+      "variant": "io_read_mbs",
+      "last_timestamp": 1792076496777,
+      "last_value": 0.0,
+      "sample_count": 7,
+      "observed_min": 0.0,
+      "observed_max": 0.0
+    },
+    {
+      "metric": ":monitor:machine",
+      "variant": "io_write_mbs",
+      "last_timestamp": 1792076496777,
+      "last_value": 0.076,
+      "sample_count": 7,
+      "observed_min": 0.005,
+      "observed_max": 0.322
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_0_temperature",
+      "last_timestamp": 1792076496778,
+      "last_value": 43.071,
+      "sample_count": 7,
+      "observed_min": 42.786,
+      "observed_max": 43.732
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_0_utilization",
+      "last_timestamp": 1792076496778,
+      "last_value": 21.286,
+      "sample_count": 7,
+      "observed_min": 21.286,
+      "observed_max": 27.161
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_0_mem_used_gb",
+      "last_timestamp": 1792076466405,
+      "last_value": 0.0,
+      "sample_count": 6,
+      "observed_min": 0.0,
+      "observed_max": 0.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_0_mem_usage",
+      "last_timestamp": 1792076466405,
+      "last_value": 41.34,
+      "sample_count": 6,
+      "observed_min": 41.34,
+      "observed_max": 41.34
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_0_mem_free_gb",
+      "last_timestamp": 1792076466406,
+      "last_value": 23.464,
+      "sample_count": 6,
+      "observed_min": 23.464,
+      "observed_max": 23.464
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_0_power_draw",
+      "last_timestamp": 1792076466406,
+      "last_value": 91.571,
+      "sample_count": 6,
+      "observed_min": 72.589,
+      "observed_max": 97.25
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_1_temperature",
+      "last_timestamp": 1792076466406,
+      "last_value": 44.625,
+      "sample_count": 6,
+      "observed_min": 44.232,
+      "observed_max": 45.982
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_1_utilization",
+      "last_timestamp": 1792076466407,
+      "last_value": 22.232,
+      "sample_count": 6,
+      "observed_min": 22.232,
+      "observed_max": 26.821
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_1_mem_used_gb",
+      "last_timestamp": 1792076466407,
+      "last_value": 0.0,
+      "sample_count": 6,
+      "observed_min": 0.0,
+      "observed_max": 0.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_1_mem_usage",
+      "last_timestamp": 1792076466408,
+      "last_value": 46.038,
+      "sample_count": 6,
+      "observed_min": 46.038,
+      "observed_max": 46.038
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_1_mem_free_gb",
+      "last_timestamp": 1792076466408,
+      "last_value": 21.585,
+      "sample_count": 6,
+      "observed_min": 21.585,
+      "observed_max": 21.585
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_1_power_draw",
+      "last_timestamp": 1792076466408,
+      "last_value": 85.339,
+      "sample_count": 6,
+      "observed_min": 85.268,
+      "observed_max": 98.268
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_2_temperature",
+      "last_timestamp": 1792076466409,
+      "last_value": 41.607,
+      "sample_count": 6,
+      "observed_min": 41.607,
+      "observed_max": 43.464
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_2_utilization",
+      "last_timestamp": 1792076466409,
+      "last_value": 19.089,
+      "sample_count": 6,
+      "observed_min": 19.089,
+      "observed_max": 30.982
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_2_mem_used_gb",
+      "last_timestamp": 1792076466409,
+      "last_value": 0.512,
+      "sample_count": 6,
+      "observed_min": 0.512,
+      "observed_max": 0.512
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_2_mem_usage",
+      "last_timestamp": 1792076466410,
+      "last_value": 39.48,
+      "sample_count": 6,
+      "observed_min": 39.48,
+      "observed_max": 39.48
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_2_mem_free_gb",
+      "last_timestamp": 1792076466410,
+      "last_value": 24.208,
+      "sample_count": 6,
+      "observed_min": 24.208,
+      "observed_max": 24.208
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_2_power_draw",
+      "last_timestamp": 1792076466410,
+      "last_value": 76.286,
+      "sample_count": 6,
+      "observed_min": 76.286,
+      "observed_max": 116.411
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_3_temperature",
+      "last_timestamp": 1792076466411,
+      "last_value": 43.107,
+      "sample_count": 6,
+      "observed_min": 42.714,
+      "observed_max": 44.5
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_3_utilization",
+      "last_timestamp": 1792076466411,
+      "last_value": 26.321,
+      "sample_count": 6,
+      "observed_min": 23.357,
+      "observed_max": 27.357
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_3_mem_used_gb",
+      "last_timestamp": 1792076466411,
+      "last_value": 0.0,
+      "sample_count": 6,
+      "observed_min": 0.0,
+      "observed_max": 0.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_3_mem_usage",
+      "last_timestamp": 1792076466412,
+      "last_value": 46.526,
+      "sample_count": 6,
+      "observed_min": 46.526,
+      "observed_max": 46.526
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_3_mem_free_gb",
+      "last_timestamp": 1792076466412,
+      "last_value": 21.39,
+      "sample_count": 6,
+      "observed_min": 21.39,
+      "observed_max": 21.39
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_3_power_draw",
+      "last_timestamp": 1792076466412,
+      "last_value": 89.518,
+      "sample_count": 6,
+      "observed_min": 64.411,
+      "observed_max": 99.143
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_4_temperature",
+      "last_timestamp": 1792076466413,
+      "last_value": 36.0,
+      "sample_count": 6,
+      "observed_min": 36.0,
+      "observed_max": 37.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_4_utilization",
+      "last_timestamp": 1792076466413,
+      "last_value": 0.0,
+      "sample_count": 6,
+      "observed_min": 0.0,
+      "observed_max": 0.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_4_mem_used_gb",
+      "last_timestamp": 1792076466414,
+      "last_value": 0.0,
+      "sample_count": 6,
+      "observed_min": 0.0,
+      "observed_max": 0.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_4_mem_usage",
+      "last_timestamp": 1792076466414,
+      "last_value": 1.272,
+      "sample_count": 6,
+      "observed_min": 1.272,
+      "observed_max": 1.272
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_4_mem_free_gb",
+      "last_timestamp": 1792076466414,
+      "last_value": 39.491,
+      "sample_count": 6,
+      "observed_min": 39.491,
+      "observed_max": 39.491
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_4_power_draw",
+      "last_timestamp": 1792076466415,
+      "last_value": 37.107,
+      "sample_count": 6,
+      "observed_min": 37.107,
+      "observed_max": 38.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_5_temperature",
+      "last_timestamp": 1792076466415,
+      "last_value": 34.268,
+      "sample_count": 6,
+      "observed_min": 34.268,
+      "observed_max": 35.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_5_utilization",
+      "last_timestamp": 1792076466415,
+      "last_value": 0.0,
+      "sample_count": 6,
+      "observed_min": 0.0,
+      "observed_max": 0.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_5_mem_used_gb",
+      "last_timestamp": 1792076466416,
+      "last_value": 0.0,
+      "sample_count": 6,
+      "observed_min": 0.0,
+      "observed_max": 0.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_5_mem_usage",
+      "last_timestamp": 1792076466416,
+      "last_value": 1.272,
+      "sample_count": 6,
+      "observed_min": 1.272,
+      "observed_max": 1.272
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_5_mem_free_gb",
+      "last_timestamp": 1792076466416,
+      "last_value": 39.491,
+      "sample_count": 6,
+      "observed_min": 39.491,
+      "observed_max": 39.491
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_5_power_draw",
+      "last_timestamp": 1792076466417,
+      "last_value": 34.607,
+      "sample_count": 6,
+      "observed_min": 34.607,
+      "observed_max": 35.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_6_temperature",
+      "last_timestamp": 1792076466417,
+      "last_value": 35.0,
+      "sample_count": 6,
+      "observed_min": 35.0,
+      "observed_max": 36.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_6_utilization",
+      "last_timestamp": 1792076466417,
+      "last_value": 0.0,
+      "sample_count": 6,
+      "observed_min": 0.0,
+      "observed_max": 0.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_6_mem_used_gb",
+      "last_timestamp": 1792076466418,
+      "last_value": 0.0,
+      "sample_count": 6,
+      "observed_min": 0.0,
+      "observed_max": 0.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_6_mem_usage",
+      "last_timestamp": 1792076466418,
+      "last_value": 1.272,
+      "sample_count": 6,
+      "observed_min": 1.272,
+      "observed_max": 1.272
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_6_mem_free_gb",
+      "last_timestamp": 1792076466418,
+      "last_value": 39.491,
+      "sample_count": 6,
+      "observed_min": 39.491,
+      "observed_max": 39.491
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_6_power_draw",
+      "last_timestamp": 1792076466419,
+      "last_value": 33.982,
+      "sample_count": 6,
+      "observed_min": 33.982,
+      "observed_max": 34.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_7_temperature",
+      "last_timestamp": 1792076466419,
+      "last_value": 35.321,
+      "sample_count": 6,
+      "observed_min": 35.321,
+      "observed_max": 36.625
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_7_utilization",
+      "last_timestamp": 1792076466419,
+      "last_value": 0.0,
+      "sample_count": 6,
+      "observed_min": 0.0,
+      "observed_max": 0.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_7_mem_used_gb",
+      "last_timestamp": 1792076466420,
+      "last_value": 0.0,
+      "sample_count": 6,
+      "observed_min": 0.0,
+      "observed_max": 0.0
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_7_mem_usage",
+      "last_timestamp": 1792076466420,
+      "last_value": 1.272,
+      "sample_count": 6,
+      "observed_min": 1.272,
+      "observed_max": 1.272
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_7_mem_free_gb",
+      "last_timestamp": 1792076466421,
+      "last_value": 39.491,
+      "sample_count": 6,
+      "observed_min": 39.491,
+      "observed_max": 39.491
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_7_power_draw",
+      "last_timestamp": 1792076466421,
+      "last_value": 37.179,
+      "sample_count": 6,
+      "observed_min": 37.179,
+      "observed_max": 38.0
+    }
+  ],
+  "latest_value_endpoint_without_timestamps_not_used_as_current_rank_evidence": true,
+  "runtime_PID_candidates": {},
+  "physical_GPU0_3_intersection_with_other_live_task_still_reserved": true,
+  "GPU4_7_not_released_from_eight_GPU_reservation": true,
+  "new_task_created_or_existing_task_mutated": false,
+  "next_action": "obtain a bounded ClearML-only read-only process diagnostic route or existing diagnostic task; preserve both live tasks",
+  "scientific_acceptance": false
+}

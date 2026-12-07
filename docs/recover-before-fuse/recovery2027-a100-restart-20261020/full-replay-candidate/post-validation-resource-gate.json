@@ -1,0 +1,111 @@
+{
+  "checked_at": "2026-10-20T05:23:35.807592+00:00",
+  "candidate_worker": "10.100.34.18-A100:gpu4,5,6,7",
+  "candidate_worker_task": null,
+  "recent_gpu_usage_percent": [
+    0,
+    0,
+    0
+  ],
+  "other_active_worker": "10.100.34.18-A100:gpu0,1,2,3",
+  "other_active_task": "4bc3d58ae3774776932fdd6a6b1b84e8",
+  "eight_gpu_worker_task": null,
+  "deployment_ready": true,
+  "remaining_gates": [
+    "runtime physical UUID/process/resource checks",
+    "full 46-sequence 7445-event independent acceptance"
+  ],
+  "task_submitted": true,
+  "resource_probe_task": "ad0578c3fb304f52a399040534ab5e8b",
+  "resource_probe_status": "completed",
+  "physical_observation_at": "2026-10-20T05:26:53.791877+00:00",
+  "observed_GPU_UUIDs": [
+    "GPU-4c2f5864-985f-a768-63f4-8e018a8722fb",
+    "GPU-decfb0b5-3433-6a46-d51f-e3e295928133",
+    "GPU-fb345e2e-e231-9037-fbd3-ba0218db9997",
+    "GPU-fca4bf43-c561-4454-5a83-74680cf58784"
+  ],
+  "observed_GPU_compute_processes": [],
+  "physical_observation_requires_refresh_before_enqueue": true,
+  "four_GPU_prefix_integration": {
+    "verified_at": "2026-10-20T05:46:05.883763+00:00",
+    "task_id": "cd4853a74c57448a98ccf72c0a7c4b07",
+    "report_path": "/Volumes/Data/test/recover-before-fuse/four-gpu-integration-20261020-readback/independent-prefix-verification.json",
+    "report_sha256": "34349f76eb533d985d53b402611ac9be2863b2f3a62ffdf66bd6a9907ff9f84f",
+    "result": {
+      "four_GPU_prefix_factor_parity": true,
+      "ranks": [
+        {
+          "rank": 0,
+          "sequence": "0000",
+          "events": 6,
+          "factor_rows": 207,
+          "max_absolute_error": 7.375321033009641e-06
+        },
+        {
+          "rank": 1,
+          "sequence": "0001",
+          "events": 6,
+          "factor_rows": 204,
+          "max_absolute_error": 5.6726838906229204e-06
+        },
+        {
+          "rank": 2,
+          "sequence": "0002",
+          "events": 6,
+          "factor_rows": 148,
+          "max_absolute_error": 7.399716984934912e-06
+        },
+        {
+          "rank": 3,
+          "sequence": "0004",
+          "events": 6,
+          "factor_rows": 294,
+          "max_absolute_error": 6.935244989847433e-06
+        }
+      ],
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "full_replay_accepted": false,
+      "full_scientific_acceptance": false
+    }
+  },
+  "submission_checked_at": "2026-10-20T06:24:11.141378+00:00",
+  "output_gates": {
+    "output_gates_passed": true,
+    "evidence": {
+      "projection": {
+        "task_id": "85a82005271a4faeb2f01a9346736c42",
+        "parity_sha256": "739662f0a861299d833b343af235729b35252be4eb704f56d23c852b74760b7e",
+        "database_sha256": "ad8fb1c88a12c1e2d8b2ba400f37ccea3d71d56b3a5f47669b7b2d5a79b00a1b"
+      },
+      "combined": {
+        "task_id": "d3c4da00634f4d6089fd21d26f779b0a",
+        "parity_sha256": "739662f0a861299d833b343af235729b35252be4eb704f56d23c852b74760b7e",
+        "database_sha256": "ad8fb1c88a12c1e2d8b2ba400f37ccea3d71d56b3a5f47669b7b2d5a79b00a1b"
+      },
+      "four_GPU_integration": {
+        "report_sha256": "34349f76eb533d985d53b402611ac9be2863b2f3a62ffdf66bd6a9907ff9f84f"
+      }
+    },
+    "fresh_resource_admission_required": true,
+    "full_replay_submitted": false,
+    "full_scientific_acceptance": false
+  },
+  "enqueue_capacity": {
+    "checked_at": "2026-10-20T06:22:58.521571+00:00",
+    "overlapping_workers": [
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "age_seconds": 0.106618
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "age_seconds": 3.241527
+      }
+    ],
+    "runtime_physical_UUID_and_process_recheck_required": true
+  },
+  "submitted_task_id": "03225babc6c34e45b56f202190ddfcb0",
+  "full_scientific_acceptance": false
+}

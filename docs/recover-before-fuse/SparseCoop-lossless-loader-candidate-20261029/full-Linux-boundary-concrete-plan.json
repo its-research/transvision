@@ -1,0 +1,110 @@
+{
+  "at": "2026-10-29T08:47:22.514190+08:00",
+  "previous_goal_turn": "progress: local transport control sealed and fresh A100 physical admission observed",
+  "this_goal_turn": "progress: original Linux full-pipeline boundary entry, publication, dispatch and strict collector prepared and tested",
+  "full_A_K_goal_complete": false,
+  "package": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/frozen-pipeline-boundary-candidate.tar",
+    "bytes": 61440,
+    "sha256": "b063733f650a187e03ac379c1b4760c62db723b0994e4416f25069616e72da55",
+    "members": {
+      "lossless_image_loader.py": {
+        "bytes": 7079,
+        "sha256": "00cfb4ab78ac3a63dad186bcdbca15d8760b2bcb5258ef76d9c735389b45b4c4"
+      },
+      "compare_frozen_pipeline_boundary.py": {
+        "bytes": 11372,
+        "sha256": "365c31f2f514505f466f9f888ac28039f3f2f39404cb9ad4e953f6c8db23d953"
+      },
+      "execution-plan.json": {
+        "bytes": 31929,
+        "sha256": "eb1b14fe46aa99e7696e9fbfe1832fc00cb5b0a6ce1edc3ba6a0440000eb2c62"
+      }
+    },
+    "destination": "http://10.100.34.118:8081"
+  },
+  "scope": {
+    "dataset_sides": [
+      "vehicle-side",
+      "infrastructure-side"
+    ],
+    "serial_sampler_ranks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "batches_per_rank_and_side": 4,
+    "samples_per_batch": 6,
+    "total_batches": 64,
+    "total_samples": 384,
+    "original_source_files": 132,
+    "original_input_members": 4402,
+    "raw_full_pipeline": "original load/resize/crop/flip/box rotation/photometry/normalize/filter/adaptor/collate",
+    "criterion": "exact bytes and structure of the complete batch plus unchanged Python/NumPy/Torch RNG during transport",
+    "training_or_optimizer": false,
+    "eight_rank_concurrency": false,
+    "full_cohort_training_or_evaluation": false
+  },
+  "admission": {
+    "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+    "queue": "9f096a047a6c426fae3650186aebd8ff",
+    "other_physical_worker_and_queue_occupancy_must_be_empty": true,
+    "runtime_container_MemAvailable_min_bytes": 53687091200,
+    "disk_free_min_bytes": 107374182400,
+    "original_eight_SM75_UUIDs_and_no_compute_processes_required": true,
+    "actual_container_admitted": false
+  },
+  "checks": {
+    "boundary_integrity_software": 22,
+    "collector_and_worker_routing_software": 24,
+    "assertion_and_authority_guards": 6,
+    "native_Linux_pipeline_executed": false
+  },
+  "pending_specific_authorization": {
+    "new_package_publication_and_full_SHA_readback": true,
+    "once_CPU_boundary_run_after_fresh_resource_admission": true,
+    "question_id": "request_user_input_async_pending_20261029T0845"
+  },
+  "original_eight_rank_retry_authorization_consumed": false,
+  "new_remote_task_created": false,
+  "teacher_or_A100_modified": false,
+  "preserved_local_generator_error": "Initial ad-hoc local assembly assertion failed because original bootstrap uses one-space indentation; no bootstrap or remote task was created then. Same package retained, corrected generator and helpers verified. Not a remote experiment attempt.",
+  "execution_after_grant": [
+    "Run publish_boundary_package_once.py --explicit-package-publication-approved once; inspect same record after any error, no automatic retry",
+    "After full publication readback and fresh physical admission run dispatch_boundary_once.py --explicit-CPU-boundary-once-approved once",
+    "After authoritative terminal status use collect_boundary_outputs.py --task-id ACTUAL_ID --output NEW_EXTERNAL_DIRECTORY; preserve failures",
+    "Use measured native pipeline compression and memory observations to reassess original eight-rank model admission; do not call this CPU control model or OOM qualification"
+  ],
+  "prepared_files": [
+    {
+      "name": "boundary-only-clearml-bootstrap.py",
+      "bytes": 64478,
+      "sha256": "4ab0628d3be758731367d63484ad190f8dacccf24019a66a1d1774acae55d865"
+    },
+    {
+      "name": "dispatch_boundary_once.py",
+      "bytes": 5495,
+      "sha256": "760e3990e2009fcc05c647996a0b3af3bf131e60a401409d434cc5ed4059adb7"
+    },
+    {
+      "name": "publish_boundary_package_once.py",
+      "bytes": 3524,
+      "sha256": "332a1c89870922addf31278dc94da3c84080c503eaa2ca262ddde560b9972570"
+    },
+    {
+      "name": "collect_boundary_outputs.py",
+      "bytes": 7937,
+      "sha256": "222ccdcc7f71a0d80ac6dd45393031c4d2b060a7e121b055ff26baffca39da9c"
+    },
+    {
+      "name": "frozen-pipeline-boundary-candidate.tar",
+      "bytes": 61440,
+      "sha256": "b063733f650a187e03ac379c1b4760c62db723b0994e4416f25069616e72da55"
+    }
+  ]
+}

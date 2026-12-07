@@ -1,0 +1,33 @@
+{
+  "checks": [
+    "uncached_snapshot_matches_original",
+    "append_only_after_snapshot_exact_bytes",
+    "base_not_mutated",
+    "rollback_row_id_reuse_has_no_stale_prefix",
+    "uncached_postrollback_snapshot_matches",
+    "no_new_prefixes_preserves_dynamic_sets",
+    "reject_changed_revision",
+    "reject_changed_n",
+    "reject_changed_sequence_id",
+    "reject_changed_prefix_count",
+    "reject_missing_appended_SQL_row"
+  ],
+  "measured_storage_reads": [
+    {
+      "original_SQL_rows": 5065,
+      "candidate_SQL_rows": 1,
+      "output_sha256": "a9ee86ef90c8b43cdaf83f0e25eeae0659c574c4a48bc8121a1a2f37a7417ab8"
+    },
+    {
+      "original_SQL_rows": 5065,
+      "candidate_SQL_rows": 1,
+      "output_sha256": "5b7ffc2a68ed423853ad07044ac89712d3348fb079f969e3deb115f461b1fde0"
+    }
+  ],
+  "source_binding_sha256": "314603de8678d7ad895fbc716c937e2ab725ae6923e190a7d53f09d6397050d2",
+  "scope": "synthetic SQLite storage controls only; no scientific recomputation or timing claim",
+  "whole_event_witness_target_action_output_parity": false,
+  "append_only_executor_dependency_requires_full_runtime_validation": true,
+  "teacher_modified": false,
+  "deployment_ready": false
+}

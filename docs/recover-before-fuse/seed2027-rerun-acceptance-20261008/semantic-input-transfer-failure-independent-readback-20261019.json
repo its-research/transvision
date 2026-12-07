@@ -1,0 +1,54 @@
+{
+  "container_id": "d4c20848735365842ac4bb8d8d6ef8d3d740383e94b0b76a9a15060760795d0d",
+  "state": {
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 1,
+    "Error": "",
+    "StartedAt": "2026-10-19T02:57:09.646715356Z",
+    "FinishedAt": "2026-10-19T02:57:09.773082511Z"
+  },
+  "files": {
+    "supervision/supervisor-terminal.json": {
+      "text": "{\n  \"scientific_acceptance\": false,\n  \"request_started\": true,\n  \"status\": \"supervision_failed\",\n  \"error_type\": \"ValueError\",\n  \"guard_PID\": 1284326,\n  \"checked_at\": \"2026-10-19T02:57:09.765700+00:00\"\n}",
+      "sha256": "178c660c5448e81e55afc1a1d8490d17a70efdf5a19c5fc8c301b25eff43e64f"
+    },
+    "supervision/input-admission.json": {
+      "text": "{\n  \"container_id\": \"d4c20848735365842ac4bb8d8d6ef8d3d740383e94b0b76a9a15060760795d0d\",\n  \"client_PID\": 1284235,\n  \"guard_PID\": 1284326,\n  \"deadline_unix\": 1792393029.646715,\n  \"guard_ready_before_request\": true,\n  \"scientific_acceptance\": false\n}",
+      "sha256": "b6ec73f2ce7bbad37b3fcbade7f732927b3be281ba8291aed3473a8e66888410"
+    },
+    "shared-resource-admission.json": {
+      "text": "{\n  \"resource_observation\": {\n    \"disk_free_bytes\": 49959673856,\n    \"required_bytes\": 37472858344,\n    \"MemAvailable_bytes\": 13589917696,\n    \"active_container_ids\": [],\n    \"CPU\": 0\n  },\n  \"admission_plan\": {\n    \"concurrent_storage_jobs\": 1,\n    \"scratch_bytes\": 17179869184,\n    \"free_floor_bytes\": 8589934592,\n    \"other_reserved_bytes\": 9555570920,\n    \"numeric_reserved_bytes\": 2147483648,\n    \"minimum_available_memory_bytes\": 8589934592\n  },\n  \"lease_slot\": \"/home/lbin/rbf-shared-forest-teacher-storage-slot\",\n  \"scientific_acceptance\": false\n}",
+      "sha256": "b36780b5665d9c2ba4e0e279debb195f83deae24ecba96167582d91cb9877a2d"
+    },
+    "supervision/container.log": {
+      "text": "Traceback (most recent call last):\n  File \"/job/job.py\", line 54, in <module>\n    main()\n  File \"/job/job.py\", line 33, in main\n    receive_manifest(stream, output/'manifest.json',\n  File \"/job/receive_pinned_manifest_frame_candidate.py\", line 26, in receive_manifest\n    raise ValueError('truncated metadata frame')\nValueError: truncated metadata frame\n",
+      "sha256": "827ffd098c187d2457db8822b47e34248890ad6799e8ef37e27ca20361d57b9e"
+    }
+  },
+  "output_files": [
+    {
+      "path": "manifest.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "bundle_exists": false,
+  "shared_active": {
+    "attempt": "/home/lbin/rbf-forest2027-semantic-inputs-20261019",
+    "container_name": "rbf-forest2027-semantic-inputs-20261019",
+    "supervisor_pid": 1284195,
+    "started_at": 1792378629.5590026
+  },
+  "checked_at": "2026-10-19T02:57:48.389979+00:00",
+  "failure_reason": "guarded_input_stream_candidate.send_stream rejects >128MiB before payload reads; integration qualification used only 2MiB",
+  "scientific_acceptance": false,
+  "automatic_retry": false,
+  "shared_slot_released": false,
+  "approved_single_attempt_executed": true
+}

@@ -1,0 +1,10 @@
+import pathlib,hashlib,sys,json,tarfile,shutil
+base=pathlib.Path('/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004');sys.path.insert(0,str(base));src=base/'final_cache203.py';sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();expected='f1c2c1d5eb2b575b0029740deefb2afb37573da5302c9f1fe5ac67c792375801';assert sha(src)==expected
+import final_cache203 as mod
+checkpoint=pathlib.Path('/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed3407/archive-unpack/training/seed-3407/checkpoint.json');assert sha(checkpoint)=='9b47bf45f5795b6c7b7a0f0f7e58184a4a88745e055e9e8f473129bafcdf2bab';r=pathlib.Path('/Users/lbin/transvision/docs/recover-before-fuse/recovery-off-3407-failed-output-readback-20261011');reg=json.loads((r/'registered-byte-readback.json').read_text());admission=mod.CacheAdmission(3407,checkpoint)
+for rank in range(2,4):
+ item=reg['artifacts'][rank];archive=pathlib.Path(item['path']);assert sha(archive)==item['sha256']
+ with tarfile.open(archive) as t:
+  m=next(m for m in t.getmembers() if m.isfile() and m.name.endswith('.sqlite'));assert shutil.disk_usage(r).free>m.size+512*1024**2;path=r/f'cache203-disposable-rank{rank}.sqlite';assert not path.exists();raw=t.extractfile(m).read();dbsha=hashlib.sha256(raw).hexdigest();path.write_bytes(raw);del raw
+ result=mod.verify_database(path,dbsha,admission,allow_prefix=True);assert sha(src)==expected and sha(path)==dbsha;(r/f'cache203-prefix-rank{rank}.json').write_text(json.dumps({'rank':rank,'status':'passed','result':result,'reader_sha256':expected,'scientific_acceptance':False},indent=2)+'\n');print(rank,result['events'],result['rows'],flush=True);path.unlink()
+results=[json.loads((r/f'cache203-prefix-rank{i}.json').read_text()) for i in range(4)];assert sum(v['result']['events'] for v in results)==392;(r/'cache203-prefix-summary.json').write_text(json.dumps({'ranks':results,'reader_sha256':expected,'full_replay_accepted':False,'scientific_acceptance':False},indent=2)+'\n')

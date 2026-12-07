@@ -1,0 +1,40 @@
+{
+  "at": "2026-11-10T11:44:22.191830+08:00",
+  "container_id": "ccddfc84b33af2c2493ded2fe94967936ea05ae085c49d4331753a2a7c65bfe1",
+  "state": {
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-11-10T03:44:21.934682481Z",
+    "FinishedAt": "2026-11-10T03:44:22.162372641Z"
+  },
+  "actual_client_exit_code": 0,
+  "command": [
+    "docker",
+    "run",
+    "--name",
+    "rbf0008-four-gpu-lifecycle-v3-20261110",
+    "--restart=no",
+    "--pull=never",
+    "--read-only",
+    "--network=none",
+    "--env",
+    "PYTHONDONTWRITEBYTECODE=1",
+    "--mount",
+    "type=bind,source=/home/lbin/rbf-teacher1337-full-acceptance-20261110,target=/controls,readonly",
+    "--mount",
+    "type=bind,source=/home/lbin/rbf-teacher1337-full-acceptance-20261110/0008-four-gpu-lifecycle-v3-once/test,target=/test",
+    "--mount",
+    "type=bind,source=/home/lbin/rbf-teacher1337-full-acceptance-20261110/0008-four-gpu-lifecycle-v3-once/output,target=/output",
+    "--entrypoint",
+    "python3",
+    "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "/controls/check_0008_four_gpu_lifecycle_v3.py"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "cases": [
+    {
+      "case": "missing_shard",
+      "rejected": true,
+      "reason": "exact CUDA input support differs"
+    },
+    {
+      "case": "extra_input",
+      "rejected": true,
+      "reason": "exact CUDA input support differs"
+    },
+    {
+      "case": "changed_model",
+      "rejected": true,
+      "reason": "exact CUDA input support differs"
+    },
+    {
+      "case": "provenance_conflict",
+      "rejected": true,
+      "reason": "CUDA input conflicts with independent provenance"
+    }
+  ],
+  "valid_support_passed": true,
+  "fixture_only": true,
+  "verifier_sha256": "9848c1417e19f295871c1467d36ecb1e656f0df7922f189442f6bada0dd1695c"
+}

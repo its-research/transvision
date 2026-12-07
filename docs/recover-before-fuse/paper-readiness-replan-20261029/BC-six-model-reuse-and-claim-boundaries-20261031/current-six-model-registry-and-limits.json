@@ -1,0 +1,504 @@
+{
+  "at": "2026-10-31T10:55:54.734400+08:00",
+  "kind": "BC_existing_six_models_current_weight_byte_registry_and_paper_claim_limits_v1",
+  "source_bridges": {
+    "SPD_terminal": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/C-SPD-current-model-teacher-applicability-20261027/terminal-SPD-current-model-teacher-readback.json",
+      "bytes": 1642,
+      "sha256": "f7802962600544642766185ded864b35b6a6769cbad8c82f73072a46048dcd64"
+    },
+    "V2V_terminal": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/BC-current-V2V-input-model-applicability-20261027/current-byte-bridge-v1/terminal-current-source-and-byte-readback.json",
+      "bytes": 2041,
+      "sha256": "ff1d6b2939deddc4a21ee48f2086ef7929b4af739adfa22443b6a1336fc4c85d"
+    },
+    "SPD_full_bridge": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/C-SPD-current-model-teacher-applicability-20261027/current-byte-bridge-v2/SPD-current-model-teacher-byte-bridge.json",
+      "bytes": 23217,
+      "sha256": "68d389a41110c7aa8219d1b2a080bc948e799f64e17ec06e7c7b8a8ab3a74ed1"
+    },
+    "V2V_full_bridge": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/BC-current-V2V-input-model-applicability-20261027/current-byte-bridge-v1/current-input-model-applicability-readback.json",
+      "bytes": 31938,
+      "sha256": "7f46ee7f60fc5eadbe856f33d576eca9884688c43bd18eb54832a7294745b8bb"
+    }
+  },
+  "current_models": [
+    {
+      "dataset": "spd",
+      "seed": 1337,
+      "current_checkpoint": {
+        "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed1337/checkpoint",
+        "bytes": 6391,
+        "sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4"
+      },
+      "current_weight_archive": {
+        "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed1337/identity-training",
+        "bytes": 963916,
+        "sha256": "9276c4e3ca75ac28360e86fb1cfebea2b38d3940255d0c07cfbfd081522da18f"
+      },
+      "current_weight_member": {
+        "member": "training/seed-1337/weights.pt",
+        "bytes": 1041977,
+        "sha256": "91096717e8902f328f35d9f24f665329d80d2cc089ae6b8d86e560c0f5bca928"
+      },
+      "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+      "previously_qualified_numeric_rows": 229212,
+      "previous_numeric_scope": "original46 sequence train final-refit factors;not independent physical examples",
+      "selection": "frozen_nested_selected_epoch_full_train_refit",
+      "selected_epoch": 3,
+      "metadata_flags_preserved": {
+        "exact_joint_nll": false,
+        "local_partial_label_objective": true,
+        "paper_eligible": false,
+        "strict_pipeline_isolated_selection": true,
+        "calibration_guarantee": false
+      },
+      "frozen_cache_identity": {
+        "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+        "detector_checkpoint_sha256": {
+          "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+          "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+        },
+        "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+        "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+      },
+      "current_teacher_source_compatibility_previously_bound": true,
+      "new_training_inferred": false,
+      "formal_G_H_runtime_accepted": false
+    },
+    {
+      "dataset": "spd",
+      "seed": 2027,
+      "current_checkpoint": {
+        "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed2027/checkpoint",
+        "bytes": 6391,
+        "sha256": "d8e0232501883401c70e66b3742ea1a1630f1405ed6faa28e800afbdabe84a3c"
+      },
+      "current_weight_archive": {
+        "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed2027/identity-training",
+        "bytes": 965863,
+        "sha256": "6b5b2a0dd7131a9e3ba71b822ac2854530b7a40cf784cf9e333b077db4d40d6b"
+      },
+      "current_weight_member": {
+        "member": "training/seed-2027/weights.pt",
+        "bytes": 1041977,
+        "sha256": "96ecc47e8692bca77789bca62392373a0fbc9b5772ff39e049c59e207fafac0b"
+      },
+      "model_sha256": "026e46047d8c92d2fccbbcc9017ba362f7047cbe40b88ec85b91a9ac15d113b6",
+      "previously_qualified_numeric_rows": 225177,
+      "previous_numeric_scope": "original46 sequence train final-refit factors;not independent physical examples",
+      "selection": "frozen_nested_selected_epoch_full_train_refit",
+      "selected_epoch": 9,
+      "metadata_flags_preserved": {
+        "exact_joint_nll": false,
+        "local_partial_label_objective": true,
+        "paper_eligible": false,
+        "strict_pipeline_isolated_selection": true,
+        "calibration_guarantee": false
+      },
+      "frozen_cache_identity": {
+        "calibration_sha256": "51f2154d81dd37b5bfbaf788847573f12d3bbf2c49a133fa04c6c2c643a596f3",
+        "detector_checkpoint_sha256": {
+          "infrastructure-side": "7c8e759fdcef1fa5807de690b9b0e3357e33158b44704e2b2f12a2540bba564a",
+          "vehicle-side": "57bb75fa4649ba5339f9e8d4a340be235965318775e1630d613595011f55a009"
+        },
+        "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+        "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+      },
+      "current_teacher_source_compatibility_previously_bound": false,
+      "new_training_inferred": false,
+      "formal_G_H_runtime_accepted": false
+    },
+    {
+      "dataset": "spd",
+      "seed": 3407,
+      "current_checkpoint": {
+        "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed3407/checkpoint",
+        "bytes": 6391,
+        "sha256": "9b47bf45f5795b6c7b7a0f0f7e58184a4a88745e055e9e8f473129bafcdf2bab"
+      },
+      "current_weight_archive": {
+        "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed3407/identity-training",
+        "bytes": 963026,
+        "sha256": "3db7d2e9e0a674cb608bc89911175bd71a923462a6864efabbdeadef6022e93c"
+      },
+      "current_weight_member": {
+        "member": "training/seed-3407/weights.pt",
+        "bytes": 1041977,
+        "sha256": "b2ede7ef3786d5975e9504fed814086ca43d074d500d56dc7706dfb295ceb552"
+      },
+      "model_sha256": "e72a2ac4cce3c9fb56cd2f667c99da937b5fb2092a4a063683c58d94eedccf29",
+      "previously_qualified_numeric_rows": 223355,
+      "previous_numeric_scope": "original46 sequence train final-refit factors;not independent physical examples",
+      "selection": "frozen_nested_selected_epoch_full_train_refit",
+      "selected_epoch": 1,
+      "metadata_flags_preserved": {
+        "exact_joint_nll": false,
+        "local_partial_label_objective": true,
+        "paper_eligible": false,
+        "strict_pipeline_isolated_selection": true,
+        "calibration_guarantee": false
+      },
+      "frozen_cache_identity": {
+        "calibration_sha256": "2ec4f0a3f9f7a45c001e6c857d1c8fa41cb1d680d7c47919fdaa268ef70c20ac",
+        "detector_checkpoint_sha256": {
+          "infrastructure-side": "5b48292c0ff4d1276d3f7692c831f1c66ef31b8fadaa524c3864aa10395eb508",
+          "vehicle-side": "920b493880370be9a0ea2233c29c04e1dff84953aa2cf04c599dfc5060772bc4"
+        },
+        "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+        "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+      },
+      "current_teacher_source_compatibility_previously_bound": true,
+      "new_training_inferred": false,
+      "formal_G_H_runtime_accepted": false
+    },
+    {
+      "dataset": "v2v4real",
+      "seed": 1337,
+      "current_checkpoint": {
+        "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed1337/checkpoint/checkpoint.json",
+        "bytes": 9624,
+        "sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b"
+      },
+      "current_weights": {
+        "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed1337/checkpoint/weights.pt",
+        "bytes": 1041977,
+        "sha256": "233f916851879ea62c1236ac63d0087cfa01129ba41f76d2e425e4f64c29d605"
+      },
+      "model_sha256": "6e3524abbf93756a69f3fde6f6deec12fd1dec153be7e5174f36a2c2169339a5",
+      "previously_qualified_numeric_rows": 801957,
+      "previous_numeric_scope": "original32 sequence train checkpoint forward rows;not held-out physical examples",
+      "selection": "original_train_name_group_holdout_then_full_train_refit",
+      "selected_epoch": 9,
+      "metadata_flags_preserved": {
+        "selection": "original_train_name_group_holdout_then_full_train_refit",
+        "selected_epoch": 9,
+        "exact_joint_nll": false,
+        "local_partial_label_objective": true,
+        "paper_eligible": false,
+        "strict_pipeline_isolated_selection": false
+      },
+      "frozen_cache_identity": {
+        "calibration_sha256": "946b4543a39f5edba953863ff854d69bc123c2418947350695533387d7f24697",
+        "detector_checkpoint_sha256": {
+          "infrastructure-side": "c6982b189ff2852f62d583ecbc271b688aeb4d4ada3822ecf02ed6bd01488907",
+          "vehicle-side": "c6982b189ff2852f62d583ecbc271b688aeb4d4ada3822ecf02ed6bd01488907"
+        },
+        "feature_checkpoint_sha256": "c6982b189ff2852f62d583ecbc271b688aeb4d4ada3822ecf02ed6bd01488907",
+        "feature_method": "rbf-pointpillar-bev128-bilinear-l2-v1"
+      },
+      "official_test_cache_manifest_sha256": "901ce50208291bfc3b5753484a775890e65e8fed02ee2d87bd30a5da8e3479ec",
+      "original_execution_units_bound": 27,
+      "official_test_frames_per_seed": 3986,
+      "known_train_test_overlap_disclosed": true,
+      "new_training_inferred": false,
+      "formal_G_H_runtime_accepted": false
+    },
+    {
+      "dataset": "v2v4real",
+      "seed": 2027,
+      "current_checkpoint": {
+        "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed2027/checkpoint/checkpoint.json",
+        "bytes": 9624,
+        "sha256": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645"
+      },
+      "current_weights": {
+        "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed2027/checkpoint/weights.pt",
+        "bytes": 1041977,
+        "sha256": "0edc22ebf5cb1209244432bdd4c6fd6919a0bd6d61f4999f67073e37e9e82fa7"
+      },
+      "model_sha256": "117e33316a775051041687c6b2ccaa9970725a989f05ab6fa4e1e8f006af7923",
+      "previously_qualified_numeric_rows": 789401,
+      "previous_numeric_scope": "original32 sequence train checkpoint forward rows;not held-out physical examples",
+      "selection": "original_train_name_group_holdout_then_full_train_refit",
+      "selected_epoch": 8,
+      "metadata_flags_preserved": {
+        "selection": "original_train_name_group_holdout_then_full_train_refit",
+        "selected_epoch": 8,
+        "exact_joint_nll": false,
+        "local_partial_label_objective": true,
+        "paper_eligible": false,
+        "strict_pipeline_isolated_selection": false
+      },
+      "frozen_cache_identity": {
+        "calibration_sha256": "01fe89d672534aea6a99e6e1ef03ccd1263ba874a440387019d25f8e29166d43",
+        "detector_checkpoint_sha256": {
+          "infrastructure-side": "2b00c50b9759ccefd72dc60fb6b81c0115b49fb5ade9c48678280373eb0d9ed6",
+          "vehicle-side": "2b00c50b9759ccefd72dc60fb6b81c0115b49fb5ade9c48678280373eb0d9ed6"
+        },
+        "feature_checkpoint_sha256": "2b00c50b9759ccefd72dc60fb6b81c0115b49fb5ade9c48678280373eb0d9ed6",
+        "feature_method": "rbf-pointpillar-bev128-bilinear-l2-v1"
+      },
+      "official_test_cache_manifest_sha256": "88c4d428083adf316e62634412a5e7b608b045f3f546f7584a92249e243eefd4",
+      "original_execution_units_bound": 27,
+      "official_test_frames_per_seed": 3986,
+      "known_train_test_overlap_disclosed": true,
+      "new_training_inferred": false,
+      "formal_G_H_runtime_accepted": false
+    },
+    {
+      "dataset": "v2v4real",
+      "seed": 3407,
+      "current_checkpoint": {
+        "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed3407/checkpoint/checkpoint.json",
+        "bytes": 9624,
+        "sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3"
+      },
+      "current_weights": {
+        "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed3407/checkpoint/weights.pt",
+        "bytes": 1041977,
+        "sha256": "19793aad025d4d74e07f616bead8fd3a28b46ceb6f251dc739ab9d7180b3df53"
+      },
+      "model_sha256": "199d75b3cf2be83808dab63fcbef789b5dd322f3258110c90ebc665f76a4d126",
+      "previously_qualified_numeric_rows": 773396,
+      "previous_numeric_scope": "original32 sequence train checkpoint forward rows;not held-out physical examples",
+      "selection": "original_train_name_group_holdout_then_full_train_refit",
+      "selected_epoch": 9,
+      "metadata_flags_preserved": {
+        "selection": "original_train_name_group_holdout_then_full_train_refit",
+        "selected_epoch": 9,
+        "exact_joint_nll": false,
+        "local_partial_label_objective": true,
+        "paper_eligible": false,
+        "strict_pipeline_isolated_selection": false
+      },
+      "frozen_cache_identity": {
+        "calibration_sha256": "4d983bda63c9122f3b221ae8799c15095610bb0b53f4931601df6fa3ccdd0bb4",
+        "detector_checkpoint_sha256": {
+          "infrastructure-side": "0882c4d76db9cca3fd17f833c62b97cba6560b2c7bf75ac01e093ab8404c7e4e",
+          "vehicle-side": "0882c4d76db9cca3fd17f833c62b97cba6560b2c7bf75ac01e093ab8404c7e4e"
+        },
+        "feature_checkpoint_sha256": "0882c4d76db9cca3fd17f833c62b97cba6560b2c7bf75ac01e093ab8404c7e4e",
+        "feature_method": "rbf-pointpillar-bev128-bilinear-l2-v1"
+      },
+      "official_test_cache_manifest_sha256": "32c56e9abdad47a7bd699558ed40a574a73a8d957aa465a0aafa08494a249d80",
+      "original_execution_units_bound": 27,
+      "official_test_frames_per_seed": 3986,
+      "known_train_test_overlap_disclosed": true,
+      "new_training_inferred": false,
+      "formal_G_H_runtime_accepted": false
+    }
+  ],
+  "SPD_archive_member_complete_readbacks": [
+    {
+      "archive": {
+        "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed1337/identity-training",
+        "bytes": 963916,
+        "sha256": "9276c4e3ca75ac28360e86fb1cfebea2b38d3940255d0c07cfbfd081522da18f"
+      },
+      "all_registered_members_rehashed": [
+        {
+          "member": "training/plan.json",
+          "bytes": 7016,
+          "sha256": "648010547326e76cbe16b18dbe1e5bf2ca6dec748f9535b9cb030b372426894c"
+        },
+        {
+          "member": "training/receipt.json",
+          "bytes": 2520,
+          "sha256": "c9020b266b4378f9397f3c7b1334283f9766e48429c24d6a9d3b1ad311f139d9"
+        },
+        {
+          "member": "training/runtime-admission.json",
+          "bytes": 1861,
+          "sha256": "b26653112eb7176057415099f8acd56ebf7e231cd4c17e4c71357d1635d55ecd"
+        },
+        {
+          "member": "training/seed-1337/checkpoint.json",
+          "bytes": 6391,
+          "sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4"
+        },
+        {
+          "member": "training/seed-1337/epochs.json",
+          "bytes": 617,
+          "sha256": "652b36ecd038e27be359c2b24970d3e5bc5643534f51dde2c9b55b045611d80e"
+        },
+        {
+          "member": "training/seed-1337/weights.pt",
+          "bytes": 1041977,
+          "sha256": "91096717e8902f328f35d9f24f665329d80d2cc089ae6b8d86e560c0f5bca928"
+        }
+      ]
+    },
+    {
+      "archive": {
+        "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed2027/identity-training",
+        "bytes": 965863,
+        "sha256": "6b5b2a0dd7131a9e3ba71b822ac2854530b7a40cf784cf9e333b077db4d40d6b"
+      },
+      "all_registered_members_rehashed": [
+        {
+          "member": "training/plan.json",
+          "bytes": 8384,
+          "sha256": "097b314d1fced1bd8c42812f2a4f32ecb44041fd7fa4a53e7f04759367a7a48b"
+        },
+        {
+          "member": "training/receipt.json",
+          "bytes": 3995,
+          "sha256": "7ea0867264e05888aae3224afb550b1966e36a3258b2a688794059d1fbfa9280"
+        },
+        {
+          "member": "training/runtime-admission.json",
+          "bytes": 3230,
+          "sha256": "6ee4034f09ef1526e5fc1f252c760b15d372461f784473100dcf8085d1b06344"
+        },
+        {
+          "member": "training/seed-2027/checkpoint.json",
+          "bytes": 6391,
+          "sha256": "d8e0232501883401c70e66b3742ea1a1630f1405ed6faa28e800afbdabe84a3c"
+        },
+        {
+          "member": "training/seed-2027/epochs.json",
+          "bytes": 1841,
+          "sha256": "cf88797ba2c945eba8232efdbae6585d7f8971b0fa23addab9a181878a043faf"
+        },
+        {
+          "member": "training/seed-2027/weights.pt",
+          "bytes": 1041977,
+          "sha256": "96ecc47e8692bca77789bca62392373a0fbc9b5772ff39e049c59e207fafac0b"
+        }
+      ]
+    },
+    {
+      "archive": {
+        "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed3407/identity-training",
+        "bytes": 963026,
+        "sha256": "3db7d2e9e0a674cb608bc89911175bd71a923462a6864efabbdeadef6022e93c"
+      },
+      "all_registered_members_rehashed": [
+        {
+          "member": "training/plan.json",
+          "bytes": 7036,
+          "sha256": "9e5eaf13b1a4b31216946fb22f1688712b112d6e064876bad8e95c47d84a8b60"
+        },
+        {
+          "member": "training/receipt.json",
+          "bytes": 2542,
+          "sha256": "e122708eec0b2be3beb628613f5486da11e7adfea9a139ceb1edfc8dfc534fd5"
+        },
+        {
+          "member": "training/runtime-admission.json",
+          "bytes": 1882,
+          "sha256": "c8764ac08a8359f35120be98fe02cc2820fabc2c70e38ac0b15d602774a4182a"
+        },
+        {
+          "member": "training/seed-3407/checkpoint.json",
+          "bytes": 6391,
+          "sha256": "9b47bf45f5795b6c7b7a0f0f7e58184a4a88745e055e9e8f473129bafcdf2bab"
+        },
+        {
+          "member": "training/seed-3407/epochs.json",
+          "bytes": 207,
+          "sha256": "032e3fd219412e68ca02c7e22fbdbc9d52053ea2fd428adc129d37ce2f0e63c3"
+        },
+        {
+          "member": "training/seed-3407/weights.pt",
+          "bytes": 1041977,
+          "sha256": "b2ede7ef3786d5975e9504fed814086ca43d074d500d56dc7706dfb295ceb552"
+        }
+      ]
+    }
+  ],
+  "V2V_original_motion_digest_map": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/motion-cache-digest-chain-current.json",
+    "bytes": 3299,
+    "sha256": "960ed515cb585ff49f76995092ca6f07d4f5560ec8943fdd8a4069c89290ec84"
+  },
+  "V2V_original_covariance_numeric_report": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/motion-model-covariance-independent-current.json",
+    "bytes": 3867,
+    "sha256": "0d72412a236a2bb8ff6e8183a9cccdf74edd5a87649b9af76c8bc6eafbffa222"
+  },
+  "V2V_motion_cohorts": [
+    {
+      "split": "train",
+      "seed": 1337,
+      "cache_manifest_sha256": "e2223b7b47efe9e2e26d508cf4f0f8dc2d3a2a9386607d125bf00bfd1ddefa50",
+      "motion_contract_sha256": "741411def3b3bdb670f96ff8194ee9aa41cdecfd2f5eb64f5fb09339f108d1cf",
+      "model_sha256": "5598ebe2da8d45d7f6e70afe38daab0fb6b177d192ffa60d853fa9f9ea0a06b0",
+      "all_motion_payload_digest_entries_equal_independent_oracle": true,
+      "payloads": 14210,
+      "payload_bytes_rehashed_this_turn": false
+    },
+    {
+      "split": "official_test",
+      "seed": 1337,
+      "cache_manifest_sha256": "901ce50208291bfc3b5753484a775890e65e8fed02ee2d87bd30a5da8e3479ec",
+      "motion_contract_sha256": "84afa41c20ee4c5bd6167a859faae6eb3f58b7b8f4c9af144a57b73db81a1971",
+      "model_sha256": "5598ebe2da8d45d7f6e70afe38daab0fb6b177d192ffa60d853fa9f9ea0a06b0",
+      "all_motion_payload_digest_entries_equal_independent_oracle": true,
+      "payloads": 3986,
+      "payload_bytes_rehashed_this_turn": false
+    },
+    {
+      "split": "train",
+      "seed": 2027,
+      "cache_manifest_sha256": "0f2766512168afeade5371684c30b478022f7212d317f926490b016ffa19c7db",
+      "motion_contract_sha256": "f3313aadecb9cfbd62cec7ddf6c9d7db2cc723e02370ba51b171b989cdc5ea87",
+      "model_sha256": "47df699aa47b7632774454b834ffd17852e104eaa4ce2651e31daf6ad0cd3671",
+      "all_motion_payload_digest_entries_equal_independent_oracle": true,
+      "payloads": 14210,
+      "payload_bytes_rehashed_this_turn": false
+    },
+    {
+      "split": "official_test",
+      "seed": 2027,
+      "cache_manifest_sha256": "88c4d428083adf316e62634412a5e7b608b045f3f546f7584a92249e243eefd4",
+      "motion_contract_sha256": "6ff4c493f20f60aaa4f4b5b0794336413474a1f37cc648a91fcb8169fc20f8c6",
+      "model_sha256": "47df699aa47b7632774454b834ffd17852e104eaa4ce2651e31daf6ad0cd3671",
+      "all_motion_payload_digest_entries_equal_independent_oracle": true,
+      "payloads": 3986,
+      "payload_bytes_rehashed_this_turn": false
+    },
+    {
+      "split": "train",
+      "seed": 3407,
+      "cache_manifest_sha256": "deb967373507cf579f6c03c9a98023d7dcfd1ca424d5a37322b65a923721b4d8",
+      "motion_contract_sha256": "ece9cb940209b7d5bc6dc3892f84d8a33f9616e845e2370616a356fa77c2b726",
+      "model_sha256": "a124f40a201a468038bf476e3ef4ec86bf7c1cdcaeae49b1030b56b1ba582b88",
+      "all_motion_payload_digest_entries_equal_independent_oracle": true,
+      "payloads": 14210,
+      "payload_bytes_rehashed_this_turn": false
+    },
+    {
+      "split": "official_test",
+      "seed": 3407,
+      "cache_manifest_sha256": "32c56e9abdad47a7bd699558ed40a574a73a8d957aa465a0aafa08494a249d80",
+      "motion_contract_sha256": "8ad1f5ca377ab6057c56a77986ab366e87019dd367575ee5d9fd43f7e5a968e2",
+      "model_sha256": "a124f40a201a468038bf476e3ef4ec86bf7c1cdcaeae49b1030b56b1ba582b88",
+      "all_motion_payload_digest_entries_equal_independent_oracle": true,
+      "payloads": 3986,
+      "payload_bytes_rehashed_this_turn": false
+    }
+  ],
+  "row_totals_across_seed_instances": {
+    "spd": 677744,
+    "v2v4real": 2364754
+  },
+  "official_test_count_boundary": {
+    "original_sequences_per_seed": 9,
+    "frames_per_seed": 3986,
+    "seed_instances": 3,
+    "sum_frames_across_seed_instances": 11958,
+    "not11958_independent_test_frames": true,
+    "all81_replays_not_accepted": true
+  },
+  "reuse_decisions": [
+    "Retain each dataset/seed original admitted identity weights when input/source/cache bindings match;no duplicate training from paper_eligible metadata flag alone.",
+    "SPD1337/3407 current teacher source joins retain original independent target/factor gates;SPD2027 requires full remaining replay.",
+    "V2V current81 input-unit identities already bridge to original checkpoints;state-work-cap failure is not evidence to retrain identity model.",
+    "Unrestricted weights do not authorize transferring unrestricted priority targets into restricted H support;restricted teacher/priority remain separate."
+  ],
+  "paper_claim_limits": [
+    "Local partial-label identity objective is not exact joint NLL.",
+    "No model probability-calibration or true posterior guarantee inferred from forward parity.",
+    "paper_eligible false and strict_pipeline_isolated_selection flags preserved for every dataset/seed.",
+    "Original train-only selection/split overlap limitations and official_test naming remain explicit."
+  ],
+  "large_cache_or_array_or_covariance_recomputed_this_turn": false,
+  "new_training_forward_or_teacher_execution": false,
+  "old_forward_qualification_not_new_numeric_qualification": true,
+  "all_G_H_methods_and_B_C_complete": false,
+  "full_A_K_complete": false,
+  "existing_jobs_and_sources_preserved": true
+}

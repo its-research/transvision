@@ -1,0 +1,379 @@
+{
+  "producer_sha256": "0c2c6a07b85cbe432473014f0a5424cc96aeeae55fa9fb4f02d49ae690dd697b",
+  "embedded_modules": {
+    "residual_frontier": "2889adf162f8b4ee98d336355fbebc578b9f755aba099418d2919de907c6279d",
+    "exclusive_completion_tracking": "cbecce4fbdf3a17b0d042b60d7c0f64016236be95a6dad467f55816ea5696038",
+    "exclusive_teacher_probe_witness": "6a6972ce97a851e4ae31c44631610ba0dd15e9eb7e2d7e1c45b27866d18ab43e",
+    "compact_witness_storage": "bdd6606ac6fa4030ba9b3766c95c1a5ad336b964e8a38e1b099a02748f6b0194",
+    "compact_teacher_probe_witness": "1e95a0e00ed2a63aa8f985c0e386480c946fa8cd2384188bd779b6e5e2fc4860"
+  },
+  "oracle_modules": {
+    "oracle.py": {
+      "parent_sha256": "2aecc66e8c6667b8cf3dc1b6b70eda596049d9eab5cfc2a63ab29e9d5298eef5",
+      "sha256": "9739a20b52db010187bdf7942664df792942e56484db5ff01db27b47683963c1",
+      "exact_reversible_edits": [
+        [
+          "TEACHER_SCHEMA = 'persistent_exclusive_completion_teacher_raw_probe_witness_v1'",
+          "TEACHER_SCHEMA = 'persistent_exclusive_completion_teacher_shared_probe_witness_v2'"
+        ],
+        [
+          "'rbf_independent_exclusive_teacher_raw_probe_numeric_checks_v1'",
+          "'rbf_independent_exclusive_teacher_raw_probe_numeric_checks_v1_compact_storage_v2'"
+        ]
+      ],
+      "all_other_source_bytes_unchanged": true
+    },
+    "trajectory.py": {
+      "parent_sha256": "37ddf0a7437064d41f6df36a0879eb67b19a430e306c2fb1c8d6e48827c894a9",
+      "sha256": "c6d2e0ece285d7eaf160618bed3979bb9e849db97e337a3cdd30c7687d71de57",
+      "exact_reversible_edits": [
+        [
+          "NUMERIC_PATH = ROOT / 'source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/oracle.py'",
+          "NUMERIC_PATH = Path(__file__).resolve().with_name('oracle.py')"
+        ],
+        [
+          "NUMERIC_SHA = '2aecc66e8c6667b8cf3dc1b6b70eda596049d9eab5cfc2a63ab29e9d5298eef5'",
+          "NUMERIC_SHA = '9739a20b52db010187bdf7942664df792942e56484db5ff01db27b47683963c1'"
+        ],
+        [
+          "'rbf_independent_exclusive_teacher_search_trajectory_checks_v1'",
+          "'rbf_independent_exclusive_teacher_search_trajectory_checks_v1_compact_storage_v2'"
+        ]
+      ],
+      "all_other_source_bytes_unchanged": true
+    }
+  },
+  "cases": [
+    {
+      "regime": "late",
+      "width": 1,
+      "budget": 4,
+      "independent_results_equal": true,
+      "cross_schema_rejected": true,
+      "corruption_rejected": true,
+      "result": {
+        "events": 4,
+        "observations": 5,
+        "labels": 9,
+        "actual_selected_operations": 9,
+        "actual_selected_charged_steps": 16,
+        "merge_events": 0,
+        "maximum_archived_components": 0,
+        "zero_loss_scope_component_events": 0,
+        "max_abs_error": 1.1102230246251565e-16,
+        "all_initial_live_states_and_archived_prefix_counts_reconstructed": true,
+        "all_raw_parent_component_partitions_and_causal_loss_windows_reconstructed": true,
+        "all_candidate_sets_proposal_orders_and_selected_state_transitions_reconstructed": true,
+        "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+        "all_18_features_and_signed_targets_independently_recomputed": true,
+        "all_probe_operations_and_charged_steps_reconstructed": true,
+        "actual_dataset_and_full_causal_trajectory_accepted": false,
+        "full_real_teacher_target_admission": false,
+        "learned_Stage2_complete": false,
+        "paper_performance_complete": false,
+        "formal_interval_certificate": false,
+        "atol": 1e-08,
+        "rtol": 1e-08
+      },
+      "numeric_result": {
+        "events": 4,
+        "labels": 9,
+        "actual_selected_operations": 9,
+        "actual_selected_charged_steps": 16,
+        "operation_kinds": {
+          "covered_history_suffix_proposal": 3,
+          "recoverable_prefix_refinement": 3,
+          "covered_frontier_completion_proposal": 3
+        },
+        "unique_raw_witnesses": 8,
+        "max_abs_error": 1.1102230246251565e-16,
+        "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+        "all_18_features_and_signed_targets_independently_recomputed": true,
+        "all_probe_operations_and_charged_steps_reconstructed": true,
+        "actual_dataset_and_full_causal_trajectory_accepted": false,
+        "full_real_teacher_target_admission": false,
+        "learned_Stage2_complete": false,
+        "paper_performance_complete": false,
+        "formal_interval_certificate": false,
+        "atol": 1e-08,
+        "rtol": 1e-08
+      }
+    },
+    {
+      "regime": "late",
+      "width": 4,
+      "budget": 16,
+      "independent_results_equal": true,
+      "cross_schema_rejected": true,
+      "corruption_rejected": true,
+      "result": {
+        "events": 4,
+        "observations": 5,
+        "labels": 14,
+        "actual_selected_operations": 14,
+        "actual_selected_charged_steps": 16,
+        "merge_events": 0,
+        "maximum_archived_components": 0,
+        "zero_loss_scope_component_events": 0,
+        "max_abs_error": 7.771561172376096e-16,
+        "all_initial_live_states_and_archived_prefix_counts_reconstructed": true,
+        "all_raw_parent_component_partitions_and_causal_loss_windows_reconstructed": true,
+        "all_candidate_sets_proposal_orders_and_selected_state_transitions_reconstructed": true,
+        "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+        "all_18_features_and_signed_targets_independently_recomputed": true,
+        "all_probe_operations_and_charged_steps_reconstructed": true,
+        "actual_dataset_and_full_causal_trajectory_accepted": false,
+        "full_real_teacher_target_admission": false,
+        "learned_Stage2_complete": false,
+        "paper_performance_complete": false,
+        "formal_interval_certificate": false,
+        "atol": 1e-08,
+        "rtol": 1e-08
+      },
+      "numeric_result": {
+        "events": 4,
+        "labels": 14,
+        "actual_selected_operations": 14,
+        "actual_selected_charged_steps": 16,
+        "operation_kinds": {
+          "covered_history_suffix_proposal": 6,
+          "recoverable_prefix_refinement": 6,
+          "covered_frontier_completion_proposal": 2
+        },
+        "unique_raw_witnesses": 10,
+        "max_abs_error": 7.771561172376096e-16,
+        "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+        "all_18_features_and_signed_targets_independently_recomputed": true,
+        "all_probe_operations_and_charged_steps_reconstructed": true,
+        "actual_dataset_and_full_causal_trajectory_accepted": false,
+        "full_real_teacher_target_admission": false,
+        "learned_Stage2_complete": false,
+        "paper_performance_complete": false,
+        "formal_interval_certificate": false,
+        "atol": 1e-08,
+        "rtol": 1e-08
+      }
+    },
+    {
+      "regime": "conflicts",
+      "width": 1,
+      "budget": 1,
+      "independent_results_equal": true,
+      "cross_schema_rejected": true,
+      "corruption_rejected": true,
+      "result": {
+        "events": 4,
+        "observations": 5,
+        "labels": 4,
+        "actual_selected_operations": 4,
+        "actual_selected_charged_steps": 4,
+        "merge_events": 0,
+        "maximum_archived_components": 0,
+        "zero_loss_scope_component_events": 0,
+        "max_abs_error": 1.1102230246251565e-16,
+        "all_initial_live_states_and_archived_prefix_counts_reconstructed": true,
+        "all_raw_parent_component_partitions_and_causal_loss_windows_reconstructed": true,
+        "all_candidate_sets_proposal_orders_and_selected_state_transitions_reconstructed": true,
+        "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+        "all_18_features_and_signed_targets_independently_recomputed": true,
+        "all_probe_operations_and_charged_steps_reconstructed": true,
+        "actual_dataset_and_full_causal_trajectory_accepted": false,
+        "full_real_teacher_target_admission": false,
+        "learned_Stage2_complete": false,
+        "paper_performance_complete": false,
+        "formal_interval_certificate": false,
+        "atol": 1e-08,
+        "rtol": 1e-08
+      },
+      "numeric_result": {
+        "events": 4,
+        "labels": 4,
+        "actual_selected_operations": 4,
+        "actual_selected_charged_steps": 4,
+        "operation_kinds": {
+          "recoverable_prefix_refinement": 3,
+          "covered_history_suffix_proposal": 1
+        },
+        "unique_raw_witnesses": 6,
+        "max_abs_error": 1.1102230246251565e-16,
+        "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+        "all_18_features_and_signed_targets_independently_recomputed": true,
+        "all_probe_operations_and_charged_steps_reconstructed": true,
+        "actual_dataset_and_full_causal_trajectory_accepted": false,
+        "full_real_teacher_target_admission": false,
+        "learned_Stage2_complete": false,
+        "paper_performance_complete": false,
+        "formal_interval_certificate": false,
+        "atol": 1e-08,
+        "rtol": 1e-08
+      }
+    },
+    {
+      "regime": "conflicts",
+      "width": 4,
+      "budget": 4,
+      "independent_results_equal": true,
+      "cross_schema_rejected": true,
+      "corruption_rejected": true,
+      "result": {
+        "events": 4,
+        "observations": 5,
+        "labels": 12,
+        "actual_selected_operations": 12,
+        "actual_selected_charged_steps": 12,
+        "merge_events": 0,
+        "maximum_archived_components": 0,
+        "zero_loss_scope_component_events": 0,
+        "max_abs_error": 4.440892098500626e-16,
+        "all_initial_live_states_and_archived_prefix_counts_reconstructed": true,
+        "all_raw_parent_component_partitions_and_causal_loss_windows_reconstructed": true,
+        "all_candidate_sets_proposal_orders_and_selected_state_transitions_reconstructed": true,
+        "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+        "all_18_features_and_signed_targets_independently_recomputed": true,
+        "all_probe_operations_and_charged_steps_reconstructed": true,
+        "actual_dataset_and_full_causal_trajectory_accepted": false,
+        "full_real_teacher_target_admission": false,
+        "learned_Stage2_complete": false,
+        "paper_performance_complete": false,
+        "formal_interval_certificate": false,
+        "atol": 1e-08,
+        "rtol": 1e-08
+      },
+      "numeric_result": {
+        "events": 4,
+        "labels": 12,
+        "actual_selected_operations": 12,
+        "actual_selected_charged_steps": 12,
+        "operation_kinds": {
+          "covered_history_suffix_proposal": 5,
+          "recoverable_prefix_refinement": 6,
+          "covered_frontier_completion_proposal": 1
+        },
+        "unique_raw_witnesses": 10,
+        "max_abs_error": 4.440892098500626e-16,
+        "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+        "all_18_features_and_signed_targets_independently_recomputed": true,
+        "all_probe_operations_and_charged_steps_reconstructed": true,
+        "actual_dataset_and_full_causal_trajectory_accepted": false,
+        "full_real_teacher_target_admission": false,
+        "learned_Stage2_complete": false,
+        "paper_performance_complete": false,
+        "formal_interval_certificate": false,
+        "atol": 1e-08,
+        "rtol": 1e-08
+      }
+    },
+    {
+      "regime": "extreme",
+      "width": 1,
+      "budget": 16,
+      "independent_results_equal": true,
+      "cross_schema_rejected": true,
+      "corruption_rejected": true,
+      "result": {
+        "events": 4,
+        "observations": 5,
+        "labels": 12,
+        "actual_selected_operations": 12,
+        "actual_selected_charged_steps": 14,
+        "merge_events": 0,
+        "maximum_archived_components": 0,
+        "zero_loss_scope_component_events": 0,
+        "max_abs_error": 2.842170912434718e-14,
+        "all_initial_live_states_and_archived_prefix_counts_reconstructed": true,
+        "all_raw_parent_component_partitions_and_causal_loss_windows_reconstructed": true,
+        "all_candidate_sets_proposal_orders_and_selected_state_transitions_reconstructed": true,
+        "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+        "all_18_features_and_signed_targets_independently_recomputed": true,
+        "all_probe_operations_and_charged_steps_reconstructed": true,
+        "actual_dataset_and_full_causal_trajectory_accepted": false,
+        "full_real_teacher_target_admission": false,
+        "learned_Stage2_complete": false,
+        "paper_performance_complete": false,
+        "formal_interval_certificate": false,
+        "atol": 1e-08,
+        "rtol": 1e-08
+      },
+      "numeric_result": {
+        "events": 4,
+        "labels": 12,
+        "actual_selected_operations": 12,
+        "actual_selected_charged_steps": 14,
+        "operation_kinds": {
+          "covered_history_suffix_proposal": 3,
+          "recoverable_prefix_refinement": 6,
+          "covered_frontier_completion_proposal": 3
+        },
+        "unique_raw_witnesses": 8,
+        "max_abs_error": 2.842170912434718e-14,
+        "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+        "all_18_features_and_signed_targets_independently_recomputed": true,
+        "all_probe_operations_and_charged_steps_reconstructed": true,
+        "actual_dataset_and_full_causal_trajectory_accepted": false,
+        "full_real_teacher_target_admission": false,
+        "learned_Stage2_complete": false,
+        "paper_performance_complete": false,
+        "formal_interval_certificate": false,
+        "atol": 1e-08,
+        "rtol": 1e-08
+      }
+    },
+    {
+      "regime": "disconnected",
+      "width": 4,
+      "budget": 4,
+      "independent_results_equal": true,
+      "cross_schema_rejected": true,
+      "corruption_rejected": true,
+      "result": {
+        "events": 4,
+        "observations": 5,
+        "labels": 16,
+        "actual_selected_operations": 12,
+        "actual_selected_charged_steps": 12,
+        "merge_events": 0,
+        "maximum_archived_components": 0,
+        "zero_loss_scope_component_events": 0,
+        "max_abs_error": 0.0,
+        "all_initial_live_states_and_archived_prefix_counts_reconstructed": true,
+        "all_raw_parent_component_partitions_and_causal_loss_windows_reconstructed": true,
+        "all_candidate_sets_proposal_orders_and_selected_state_transitions_reconstructed": true,
+        "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+        "all_18_features_and_signed_targets_independently_recomputed": true,
+        "all_probe_operations_and_charged_steps_reconstructed": true,
+        "actual_dataset_and_full_causal_trajectory_accepted": false,
+        "full_real_teacher_target_admission": false,
+        "learned_Stage2_complete": false,
+        "paper_performance_complete": false,
+        "formal_interval_certificate": false,
+        "atol": 1e-08,
+        "rtol": 1e-08
+      },
+      "numeric_result": {
+        "events": 4,
+        "labels": 16,
+        "actual_selected_operations": 12,
+        "actual_selected_charged_steps": 12,
+        "operation_kinds": {
+          "covered_history_suffix_proposal": 10,
+          "recoverable_prefix_refinement": 6
+        },
+        "unique_raw_witnesses": 12,
+        "max_abs_error": 0.0,
+        "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+        "all_18_features_and_signed_targets_independently_recomputed": true,
+        "all_probe_operations_and_charged_steps_reconstructed": true,
+        "actual_dataset_and_full_causal_trajectory_accepted": false,
+        "full_real_teacher_target_admission": false,
+        "learned_Stage2_complete": false,
+        "paper_performance_complete": false,
+        "formal_interval_certificate": false,
+        "atol": 1e-08,
+        "rtol": 1e-08
+      }
+    }
+  ],
+  "passed": true,
+  "scope": "Six finite live-writer controls; not complete teacher3407 train targets or CUDA qualification",
+  "scientific_acceptance": false
+}

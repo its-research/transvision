@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-10-19T07:57:07.500161+00:00",
+  "observations": [
+    {
+      "kind": "clearml-projection",
+      "task_id": "7c9beb09c18e48999fd94e0047c81b74",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "latest_actual_event": {
+        "stage": "event_begin",
+        "completed_events": 68,
+        "observation": "actual event entry",
+        "event_index": 68,
+        "event_id": "original-paired-train-v1:0002:000484",
+        "arm": "threaded",
+        "event_seconds": null,
+        "at": "2026-10-19T07:56:38.780698+00:00",
+        "ETA_seconds": null,
+        "ETA_reason": "heterogeneous replay event costs; no reliable remaining time"
+      },
+      "verified_pairs": 68,
+      "artifacts": []
+    },
+    {
+      "kind": "clearml-combined",
+      "task_id": "4623f764376546d7a82794405321e66a",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "latest_actual_event": {
+        "stage": "event_begin",
+        "completed_events": 55,
+        "observation": "actual event entry",
+        "event_index": 55,
+        "event_id": "original-paired-train-v1:0002:000470",
+        "arm": "baseline",
+        "event_seconds": null,
+        "at": "2026-10-19T07:54:40.519542+00:00",
+        "ETA_seconds": null,
+        "ETA_reason": "heterogeneous replay event costs; no reliable remaining time"
+      },
+      "verified_pairs": 55,
+      "artifacts": []
+    }
+  ],
+  "scientific_acceptance": false
+}

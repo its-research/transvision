@@ -1,0 +1,272 @@
+{
+  "source_sha256": {
+    "job.py": "d55cf7b3cb48afe4200bcfb1bf6e3dcbcace7dc07fcdee7031dd9fe40aa093e8",
+    "harness.py": "0dffd3fdb68e018f3867627a667f74311633ae1757c086ba83cb8835888a608a",
+    "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+    "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+    "rank/check_rank_v2_coverage_candidate.py": "8cfd875dda334ffb8b8eaf2cf3510bf8b892d6c2c0f31531b9458d0f4554b535",
+    "rank/check_bounded_rank_pipeline.py": "a5b9d5cef36c86c6fc5cffe5f2e4ea12be850feba039a845fe1896586647099a",
+    "rank/verify_original_forest_rank_candidate.py": "75aaf30214ca8c8f62acf18b041533484dd8162dad4f8dcbaf1c9b424bbac112",
+    "rank/verify_original_forest_rank_v2_candidate.py": "777894c73bb9d33e8cf19ff2f3e333e6230ac6138881c134f7aa16e83dd4a768",
+    "rank/bounded_rank_transport_candidate.py": "6b3f851e1bc81d6fabef5eea4215be4008e270542a718efca4fab8ff56da1245",
+    "teacher-storage-candidate-20261014/stream_archive.py": "baba19b7695588f12ea6ab6c6cf8a66c923fd2228ccbf0481e9e3ba39f0feff9",
+    "qualification-contract.json": "edf9e55068311c3936059db319704d2728460024a155b4629e00bd9504716b23"
+  },
+  "docker": {
+    "Id": "5d147a90eeeeb0d808b9b99dad8933e8b17ac4a017a186b286506c7f7f0f5d2c",
+    "Image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "State": {
+      "Status": "exited",
+      "Running": false,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 0,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-10-19T01:43:49.336520189Z",
+      "FinishedAt": "2026-10-19T01:43:49.536505498Z"
+    },
+    "HostConfig": {
+      "Binds": null,
+      "ContainerIDFile": "/home/lbin/rbf-rank-v2-controls-20261019/supervision/owned-container-id",
+      "LogConfig": {
+        "Type": "json-file",
+        "Config": {}
+      },
+      "NetworkMode": "none",
+      "PortBindings": {},
+      "RestartPolicy": {
+        "Name": "no",
+        "MaximumRetryCount": 0
+      },
+      "AutoRemove": false,
+      "VolumeDriver": "",
+      "VolumesFrom": null,
+      "ConsoleSize": [
+        0,
+        0
+      ],
+      "CapAdd": null,
+      "CapDrop": [
+        "ALL"
+      ],
+      "CgroupnsMode": "private",
+      "Dns": null,
+      "DnsOptions": [],
+      "DnsSearch": [],
+      "ExtraHosts": null,
+      "GroupAdd": null,
+      "IpcMode": "private",
+      "Cgroup": "",
+      "Links": null,
+      "OomScoreAdj": 0,
+      "PidMode": "",
+      "Privileged": false,
+      "PublishAllPorts": false,
+      "ReadonlyRootfs": true,
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "UTSMode": "",
+      "UsernsMode": "",
+      "ShmSize": 67108864,
+      "Runtime": "runc",
+      "Isolation": "",
+      "CpuShares": 0,
+      "Memory": 2147483648,
+      "NanoCpus": 1000000000,
+      "CgroupParent": "",
+      "BlkioWeight": 0,
+      "BlkioWeightDevice": [],
+      "BlkioDeviceReadBps": [],
+      "BlkioDeviceWriteBps": [],
+      "BlkioDeviceReadIOps": [],
+      "BlkioDeviceWriteIOps": [],
+      "CpuPeriod": 0,
+      "CpuQuota": 0,
+      "CpuRealtimePeriod": 0,
+      "CpuRealtimeRuntime": 0,
+      "CpusetCpus": "2",
+      "CpusetMems": "",
+      "Devices": [],
+      "DeviceCgroupRules": null,
+      "DeviceRequests": null,
+      "MemoryReservation": 0,
+      "MemorySwap": 2147483648,
+      "MemorySwappiness": null,
+      "OomKillDisable": null,
+      "PidsLimit": 64,
+      "Ulimits": [],
+      "CpuCount": 0,
+      "CpuPercent": 0,
+      "IOMaximumIOps": 0,
+      "IOMaximumBandwidth": 0,
+      "Mounts": [
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-rank-v2-controls-20261019",
+          "Target": "/job",
+          "ReadOnly": true
+        },
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-rank-v2-controls-20261019/output",
+          "Target": "/output"
+        }
+      ],
+      "MaskedPaths": [
+        "/proc/acpi",
+        "/proc/asound",
+        "/proc/interrupts",
+        "/proc/kcore",
+        "/proc/keys",
+        "/proc/latency_stats",
+        "/proc/sched_debug",
+        "/proc/scsi",
+        "/proc/timer_list",
+        "/proc/timer_stats",
+        "/sys/devices/virtual/powercap",
+        "/sys/firmware",
+        "/sys/devices/system/cpu/cpu0/thermal_throttle",
+        "/sys/devices/system/cpu/cpu1/thermal_throttle",
+        "/sys/devices/system/cpu/cpu2/thermal_throttle",
+        "/sys/devices/system/cpu/cpu3/thermal_throttle",
+        "/sys/devices/system/cpu/cpu4/thermal_throttle",
+        "/sys/devices/system/cpu/cpu5/thermal_throttle",
+        "/sys/devices/system/cpu/cpu6/thermal_throttle",
+        "/sys/devices/system/cpu/cpu7/thermal_throttle",
+        "/sys/devices/system/cpu/cpu8/thermal_throttle",
+        "/sys/devices/system/cpu/cpu9/thermal_throttle",
+        "/sys/devices/system/cpu/cpu10/thermal_throttle",
+        "/sys/devices/system/cpu/cpu11/thermal_throttle",
+        "/sys/devices/system/cpu/cpu12/thermal_throttle",
+        "/sys/devices/system/cpu/cpu13/thermal_throttle",
+        "/sys/devices/system/cpu/cpu14/thermal_throttle",
+        "/sys/devices/system/cpu/cpu15/thermal_throttle"
+      ],
+      "ReadonlyPaths": [
+        "/proc/bus",
+        "/proc/fs",
+        "/proc/irq",
+        "/proc/sys",
+        "/proc/sysrq-trigger"
+      ]
+    },
+    "Mounts": [
+      {
+        "Type": "bind",
+        "Source": "/home/lbin/rbf-rank-v2-controls-20261019",
+        "Destination": "/job",
+        "Mode": "",
+        "RW": false,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "/home/lbin/rbf-rank-v2-controls-20261019/output",
+        "Destination": "/output",
+        "Mode": "",
+        "RW": true,
+        "Propagation": "rprivate"
+      }
+    ]
+  },
+  "checked_at": "2026-10-19T01:44:16.167750+00:00",
+  "files": {
+    "output/result.json": {
+      "controls": [
+        {
+          "case": "valid",
+          "v2_valid_pipeline_passed": true
+        },
+        {
+          "case": "orphan-factor",
+          "old_false_pass_reproduced": true,
+          "v2_rejected_and_scratch_preserved": true
+        },
+        {
+          "case": "null-factor-index",
+          "old_false_pass_reproduced": true,
+          "v2_rejected_and_scratch_preserved": true
+        },
+        {
+          "case": "event-ordinal-gap",
+          "old_false_pass_reproduced": true,
+          "v2_rejected_and_scratch_preserved": true
+        }
+      ],
+      "verifier_sha256": "777894c73bb9d33e8cf19ff2f3e333e6230ac6138881c134f7aa16e83dd4a768",
+      "scientific_acceptance": false,
+      "real_archive_processed": false,
+      "status": "completed",
+      "source_pins": {
+        "job.py": "d55cf7b3cb48afe4200bcfb1bf6e3dcbcace7dc07fcdee7031dd9fe40aa093e8",
+        "harness.py": "0dffd3fdb68e018f3867627a667f74311633ae1757c086ba83cb8835888a608a",
+        "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+        "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+        "rank/check_rank_v2_coverage_candidate.py": "8cfd875dda334ffb8b8eaf2cf3510bf8b892d6c2c0f31531b9458d0f4554b535",
+        "rank/check_bounded_rank_pipeline.py": "a5b9d5cef36c86c6fc5cffe5f2e4ea12be850feba039a845fe1896586647099a",
+        "rank/verify_original_forest_rank_candidate.py": "75aaf30214ca8c8f62acf18b041533484dd8162dad4f8dcbaf1c9b424bbac112",
+        "rank/verify_original_forest_rank_v2_candidate.py": "777894c73bb9d33e8cf19ff2f3e333e6230ac6138881c134f7aa16e83dd4a768",
+        "rank/bounded_rank_transport_candidate.py": "6b3f851e1bc81d6fabef5eea4215be4008e270542a718efca4fab8ff56da1245",
+        "teacher-storage-candidate-20261014/stream_archive.py": "baba19b7695588f12ea6ab6c6cf8a66c923fd2228ccbf0481e9e3ba39f0feff9",
+        "qualification-contract.json": "edf9e55068311c3936059db319704d2728460024a155b4629e00bd9504716b23"
+      },
+      "CPU_affinity": [
+        2
+      ],
+      "RAM_bytes": 2147483648,
+      "swap_bytes": 0,
+      "CUDA_disabled": true,
+      "network_disabled": true,
+      "sqlite_version": "3.45.1",
+      "python_version": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+      "memory_peak_bytes": 13303808,
+      "real_inputs_mounted": false
+    },
+    "output/terminal.json": {
+      "status": "completed",
+      "result_sha256": "5511d758b88521a1eb5106c847636c15e13a1e36b3c759717ac39c1d2a100486"
+    },
+    "supervision/supervisor-terminal.json": {
+      "scientific_acceptance": false,
+      "request_started": true,
+      "status": "container_terminal",
+      "outcome": "container_exited",
+      "container_id": "5d147a90eeeeb0d808b9b99dad8933e8b17ac4a017a186b286506c7f7f0f5d2c",
+      "final_state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-19T01:43:49.336520189Z",
+        "FinishedAt": "2026-10-19T01:43:49.536505498Z"
+      },
+      "guard_PID": 1270299,
+      "checked_at": "2026-10-19T01:43:49.560196+00:00"
+    },
+    "supervision/input-admission.json": {
+      "container_id": "5d147a90eeeeb0d808b9b99dad8933e8b17ac4a017a186b286506c7f7f0f5d2c",
+      "client_PID": 1270209,
+      "guard_PID": 1270299,
+      "deadline_unix": 1792374469.33652,
+      "guard_ready_before_request": true,
+      "scientific_acceptance": false
+    }
+  },
+  "file_sha256": {
+    "output/result.json": "5511d758b88521a1eb5106c847636c15e13a1e36b3c759717ac39c1d2a100486",
+    "output/terminal.json": "f36aa263486985f308bd4e27eb2eb0e3e5d205cddee9906fda4a42f9a0484e83",
+    "supervision/supervisor-terminal.json": "6a8f1a1056384adc1d8b1e1bd7329169ec2cad98b58f0c42076429249523bf81",
+    "supervision/input-admission.json": "16748127fd04e185153f42f5bda63bb4753b698d052983fafe7e348237d2a13f"
+  },
+  "scientific_acceptance": false,
+  "real_archive_processed": false
+}

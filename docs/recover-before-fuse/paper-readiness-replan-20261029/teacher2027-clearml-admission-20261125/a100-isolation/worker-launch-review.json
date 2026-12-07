@@ -1,0 +1,75 @@
+{
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "num_tasks": 0
+        }
+      ],
+      "last_report_time": "2026-11-25T13:18:12.829999+00:00",
+      "tags": [],
+      "name": null
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "b40ecd54ae024640a8c13eb451573ce0",
+        "last_iteration": 0,
+        "name": "V2V CPU4 independent units 5-23-32-77 35cdac91676106",
+        "running_time": 22274000
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "last_report_time": "2026-11-25T13:18:32.587012+00:00",
+      "tags": [],
+      "name": null
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "last_report_time": "2026-11-25T13:18:35.393154+00:00",
+      "tags": [],
+      "name": null
+    }
+  ],
+  "worker_fields": [
+    "company",
+    "id",
+    "ip",
+    "key",
+    "last_activity_time",
+    "last_report_time",
+    "queues",
+    "register_time",
+    "register_timeout",
+    "system_tags",
+    "tags",
+    "user"
+  ],
+  "launch": {
+    "network_options": [],
+    "cache_mounts": [
+      "/home/ai-admin/.clearml/cache:/clearml_agent_cache"
+    ],
+    "gpu_device": "\"device=4,5,6,7\"",
+    "inside_agent_execute": true,
+    "host_collector_option_observed": false
+  },
+  "active": []
+}

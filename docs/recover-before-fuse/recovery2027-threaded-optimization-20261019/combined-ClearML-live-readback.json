@@ -1,0 +1,1014 @@
+{
+  "checked_at": "2026-10-19T07:36:27.322993+00:00",
+  "task_id": "3c5334204f15421597bdb8f75b57ab18",
+  "status": "completed",
+  "worker": "10.100.34.18-A100:gpu4,5,6,7",
+  "source_verified": true,
+  "producer_rows": [
+    {
+      "phase": "outputs_uploaded",
+      "resource_usage": {
+        "elapsed_seconds": 8.232895952649415,
+        "child_maxrss_KiB": 457600
+      }
+    },
+    {
+      "passed": true,
+      "paired_events": 84,
+      "projection_calls": 1708,
+      "per_arm_native_calls": {
+        "0": 0,
+        "1": 112
+      },
+      "per_arm_projection_calls": {
+        "0": 0,
+        "1": 1708
+      },
+      "threads": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "combined_source_manifest": {
+        "base_sha256": "4525e65a2a85a37c19aa5618a8cd5993d271fa4650266fbe3dcc61c1b3d465b2",
+        "native_overlay_sha256": "6588fc9b7482abe863351550223b61e5e2353ba2d500f733f982428318064d80",
+        "files": {
+          "recovery_off_tracking.py": "57ae2c8684c81b145851f41171c2ad9d34967d6520e6fff4a1c919d5c01a3f5e",
+          "threaded_action_adapter.py": "7af2355210d3152a0dd7c787015739a45a26939ef5282a98ebd8f9df4befed1b",
+          "kernel_projection_candidate.py": "903f023f35f6af88d3d667203e17288fb2841e47f318a679191c6ee4a4239c2a",
+          "threaded_factors.py": "1fa3489bf51c591c43367eeb183a27bf9fb2b0ee05404e99d764ebb2b54fb2ed",
+          "restricted_children.cpp": "8ea57274e35c7874a9988830d4adde74ad78575f8c46249149f973dbee94f7e2"
+        },
+        "AST_change_verified": "Only kernel_choice delegation differs from the pinned native overlay",
+        "source_changes": [
+          "Native action-factor adapter",
+          "History projection reuse",
+          "Explicit selectable thread count matching native wrapper"
+        ],
+        "scientific_budgets_and_tolerances_changed": false,
+        "CPU_RAM_limits_added": false,
+        "candidate_only": true,
+        "Linux_combined_parity_verified": false,
+        "real_combined_parity_verified": false,
+        "multicore_performance_verified": false,
+        "production_restart_allowed": false,
+        "live_sources_modified": false
+      },
+      "close_reopen_after_merge": true,
+      "scope": "combined native action and history projection candidate versus pinned original: synthetic merge/rescore/close-reopen/empty-event parity",
+      "real_seed2027_qualified": false,
+      "full_replay_qualified": false
+    },
+    {
+      "phase": "resources",
+      "affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "cgroup": {
+        "cpu.max": "max 100000",
+        "memory.max": "max",
+        "memory.swap.max": "max"
+      }
+    },
+    {
+      "phase": "all_input_bytes_verified",
+      "sha256": "90ad55f4dbdf8881c2f802c8c7d3cf54d0252a6713333d503822781028a25315",
+      "bytes": 548405
+    }
+  ],
+  "artifacts": [
+    {
+      "key": "combined-runtime-validation.json",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/combined-runtime-validation.json/combined-runtime-validation.json",
+      "hash": "11b3843e4bf5308ab279afbe5470138ea461ca652d696dc3b9fd460623b04675",
+      "content_size": 1869,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "combined-runtime-validation.json - 1.87 KB\n",
+        "content_type": "application/json"
+      },
+      "display_data": []
+    },
+    {
+      "key": "native.so",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/native.so/native.so",
+      "hash": "145e76be1440b44c507c46e92fb2aef4547a1632e4d1136afa17bb9a63de171d",
+      "content_size": 17576,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "native.so - 17.58 KB\n",
+        "content_type": "application/octet-stream"
+      },
+      "display_data": []
+    },
+    {
+      "key": "resource-usage.json",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/resource-usage.json/resource-usage.json",
+      "hash": "a3fe94a568b4987b8c70f52f5de6ad44ae6f0edba271440ed0785a6cf82dbf8f",
+      "content_size": 66,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "resource-usage.json - 66 bytes\n",
+        "content_type": "application/json"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t1-w1-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t1-w1-b0-base.sqlite/t1-w1-b0-base.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t1-w1-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t1-w1-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t1-w1-b0-candidate.sqlite/t1-w1-b0-candidate.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t1-w1-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t1-w1-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t1-w1-b100-base.sqlite/t1-w1-b100-base.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t1-w1-b100-base.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t1-w1-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t1-w1-b100-candidate.sqlite/t1-w1-b100-candidate.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t1-w1-b100-candidate.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t1-w4-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t1-w4-b0-base.sqlite/t1-w4-b0-base.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t1-w4-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t1-w4-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t1-w4-b0-candidate.sqlite/t1-w4-b0-candidate.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t1-w4-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t1-w4-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t1-w4-b100-base.sqlite/t1-w4-b100-base.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t1-w4-b100-base.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t1-w4-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t1-w4-b100-candidate.sqlite/t1-w4-b100-candidate.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t1-w4-b100-candidate.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t16-w1-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t16-w1-b0-base.sqlite/t16-w1-b0-base.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t16-w1-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t16-w1-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t16-w1-b0-candidate.sqlite/t16-w1-b0-candidate.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t16-w1-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t16-w1-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t16-w1-b100-base.sqlite/t16-w1-b100-base.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t16-w1-b100-base.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t16-w1-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t16-w1-b100-candidate.sqlite/t16-w1-b100-candidate.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t16-w1-b100-candidate.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t16-w4-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t16-w4-b0-base.sqlite/t16-w4-b0-base.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t16-w4-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t16-w4-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t16-w4-b0-candidate.sqlite/t16-w4-b0-candidate.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t16-w4-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t16-w4-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t16-w4-b100-base.sqlite/t16-w4-b100-base.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t16-w4-b100-base.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t16-w4-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t16-w4-b100-candidate.sqlite/t16-w4-b100-candidate.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395353,
+      "type_data": {
+        "preview": "t16-w4-b100-candidate.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t2-w1-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t2-w1-b0-base.sqlite/t2-w1-b0-base.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395354,
+      "type_data": {
+        "preview": "t2-w1-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t2-w1-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t2-w1-b0-candidate.sqlite/t2-w1-b0-candidate.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395354,
+      "type_data": {
+        "preview": "t2-w1-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t2-w1-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t2-w1-b100-base.sqlite/t2-w1-b100-base.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395354,
+      "type_data": {
+        "preview": "t2-w1-b100-base.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t2-w1-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t2-w1-b100-candidate.sqlite/t2-w1-b100-candidate.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395354,
+      "type_data": {
+        "preview": "t2-w1-b100-candidate.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t2-w4-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t2-w4-b0-base.sqlite/t2-w4-b0-base.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395354,
+      "type_data": {
+        "preview": "t2-w4-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t2-w4-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t2-w4-b0-candidate.sqlite/t2-w4-b0-candidate.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395354,
+      "type_data": {
+        "preview": "t2-w4-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t2-w4-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t2-w4-b100-base.sqlite/t2-w4-b100-base.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395354,
+      "type_data": {
+        "preview": "t2-w4-b100-base.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t2-w4-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t2-w4-b100-candidate.sqlite/t2-w4-b100-candidate.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395354,
+      "type_data": {
+        "preview": "t2-w4-b100-candidate.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t32-w1-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t32-w1-b0-base.sqlite/t32-w1-b0-base.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395354,
+      "type_data": {
+        "preview": "t32-w1-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t32-w1-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t32-w1-b0-candidate.sqlite/t32-w1-b0-candidate.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395354,
+      "type_data": {
+        "preview": "t32-w1-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t32-w1-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t32-w1-b100-base.sqlite/t32-w1-b100-base.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395354,
+      "type_data": {
+        "preview": "t32-w1-b100-base.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t32-w1-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t32-w1-b100-candidate.sqlite/t32-w1-b100-candidate.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395355,
+      "type_data": {
+        "preview": "t32-w1-b100-candidate.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t32-w4-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t32-w4-b0-base.sqlite/t32-w4-b0-base.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395355,
+      "type_data": {
+        "preview": "t32-w4-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t32-w4-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t32-w4-b0-candidate.sqlite/t32-w4-b0-candidate.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395355,
+      "type_data": {
+        "preview": "t32-w4-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t32-w4-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t32-w4-b100-base.sqlite/t32-w4-b100-base.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395355,
+      "type_data": {
+        "preview": "t32-w4-b100-base.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t32-w4-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t32-w4-b100-candidate.sqlite/t32-w4-b100-candidate.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395355,
+      "type_data": {
+        "preview": "t32-w4-b100-candidate.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t4-w1-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t4-w1-b0-base.sqlite/t4-w1-b0-base.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395355,
+      "type_data": {
+        "preview": "t4-w1-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t4-w1-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t4-w1-b0-candidate.sqlite/t4-w1-b0-candidate.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395355,
+      "type_data": {
+        "preview": "t4-w1-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t4-w1-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t4-w1-b100-base.sqlite/t4-w1-b100-base.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395355,
+      "type_data": {
+        "preview": "t4-w1-b100-base.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t4-w1-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t4-w1-b100-candidate.sqlite/t4-w1-b100-candidate.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395355,
+      "type_data": {
+        "preview": "t4-w1-b100-candidate.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t4-w4-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t4-w4-b0-base.sqlite/t4-w4-b0-base.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395356,
+      "type_data": {
+        "preview": "t4-w4-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t4-w4-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t4-w4-b0-candidate.sqlite/t4-w4-b0-candidate.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395356,
+      "type_data": {
+        "preview": "t4-w4-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t4-w4-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t4-w4-b100-base.sqlite/t4-w4-b100-base.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395356,
+      "type_data": {
+        "preview": "t4-w4-b100-base.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t4-w4-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t4-w4-b100-candidate.sqlite/t4-w4-b100-candidate.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395356,
+      "type_data": {
+        "preview": "t4-w4-b100-candidate.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t64-w1-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t64-w1-b0-base.sqlite/t64-w1-b0-base.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395356,
+      "type_data": {
+        "preview": "t64-w1-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t64-w1-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t64-w1-b0-candidate.sqlite/t64-w1-b0-candidate.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395356,
+      "type_data": {
+        "preview": "t64-w1-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t64-w1-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t64-w1-b100-base.sqlite/t64-w1-b100-base.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395356,
+      "type_data": {
+        "preview": "t64-w1-b100-base.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t64-w1-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t64-w1-b100-candidate.sqlite/t64-w1-b100-candidate.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395356,
+      "type_data": {
+        "preview": "t64-w1-b100-candidate.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t64-w4-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t64-w4-b0-base.sqlite/t64-w4-b0-base.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395357,
+      "type_data": {
+        "preview": "t64-w4-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t64-w4-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t64-w4-b0-candidate.sqlite/t64-w4-b0-candidate.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395357,
+      "type_data": {
+        "preview": "t64-w4-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t64-w4-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t64-w4-b100-base.sqlite/t64-w4-b100-base.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395357,
+      "type_data": {
+        "preview": "t64-w4-b100-base.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t64-w4-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t64-w4-b100-candidate.sqlite/t64-w4-b100-candidate.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395357,
+      "type_data": {
+        "preview": "t64-w4-b100-candidate.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t8-w1-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t8-w1-b0-base.sqlite/t8-w1-b0-base.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395357,
+      "type_data": {
+        "preview": "t8-w1-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t8-w1-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t8-w1-b0-candidate.sqlite/t8-w1-b0-candidate.sqlite",
+      "hash": "5eb6a395759842c3066c8b4329c4af0a3c1c66f3f4df458d3b0eeaeb69e30a5f",
+      "content_size": 249856,
+      "timestamp": 1792395357,
+      "type_data": {
+        "preview": "t8-w1-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t8-w1-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t8-w1-b100-base.sqlite/t8-w1-b100-base.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395357,
+      "type_data": {
+        "preview": "t8-w1-b100-base.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t8-w1-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t8-w1-b100-candidate.sqlite/t8-w1-b100-candidate.sqlite",
+      "hash": "d9b928442eea49f7a3028bab1e30f1a35e2ba66f83695884159b9dc4571a0ba9",
+      "content_size": 253952,
+      "timestamp": 1792395358,
+      "type_data": {
+        "preview": "t8-w1-b100-candidate.sqlite - 253.95 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t8-w4-b0-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t8-w4-b0-base.sqlite/t8-w4-b0-base.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395358,
+      "type_data": {
+        "preview": "t8-w4-b0-base.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t8-w4-b0-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t8-w4-b0-candidate.sqlite/t8-w4-b0-candidate.sqlite",
+      "hash": "61d6186ab4716cae8519d0eaacc555d1b91ff5039084623860ab2f5af20974fc",
+      "content_size": 249856,
+      "timestamp": 1792395358,
+      "type_data": {
+        "preview": "t8-w4-b0-candidate.sqlite - 249.86 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t8-w4-b100-base.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t8-w4-b100-base.sqlite/t8-w4-b100-base.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395358,
+      "type_data": {
+        "preview": "t8-w4-b100-base.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    },
+    {
+      "key": "t8-w4-b100-candidate.sqlite",
+      "type": "custom",
+      "mode": "output",
+      "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/recovery2027%20combined%20native%20and%20projection%20Linux%20parity%2020261019.3c5334204f15421597bdb8f75b57ab18/artifacts/t8-w4-b100-candidate.sqlite/t8-w4-b100-candidate.sqlite",
+      "hash": "25f495bbe804798b8abd8fb94a021ba4125b2f68a0fbbe48ff95b73fd0acfb0d",
+      "content_size": 266240,
+      "timestamp": 1792395358,
+      "type_data": {
+        "preview": "t8-w4-b100-candidate.sqlite - 266.24 KB\n",
+        "content_type": "application/vnd.sqlite3"
+      },
+      "display_data": []
+    }
+  ]
+}

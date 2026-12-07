@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-10-15T02:19:44.000083+00:00",
+  "transport_sha256": "6b3f851e1bc81d6fabef5eea4215be4008e270542a718efca4fab8ff56da1245",
+  "verifier_sha256": "75aaf30214ca8c8f62acf18b041533484dd8162dad4f8dcbaf1c9b424bbac112",
+  "test_sha256": "a5b9d5cef36c86c6fc5cffe5f2e4ea12be850feba039a845fe1896586647099a",
+  "end_to_end_synthetic_controls_passed": true,
+  "progress_scope": "current rank only, whole_forest_accepted=false",
+  "real_archive_processed": false,
+  "deployed": false,
+  "input_loader_sha256": "f96f6bfb24152b7930a4f1dbad40ce79043198c9e8b79956beea620b80ebe38b",
+  "aggregator_sha256": "cc3db5c912c3471e8efde2fbd7e2b6a9af44013133bb6362de84156080a0b536",
+  "controls": [
+    "valid archive and factors produce durable verification and scratch release",
+    "bad factor despite valid archive hash rejects and preserves extraction",
+    "escaping receipt rejects and preserves extraction"
+  ],
+  "scientific_acceptance": false,
+  "remaining_gates": [
+    "Bind original live producer recipe/script/container and registered artifacts",
+    "Full original input/reference byte admission on execution host",
+    "Per-rank unpacked bounds and shared CPU/RAM/disk admission",
+    "Process all eight real rank archives and independently verify frozen full state semantics before full forest claim"
+  ]
+}

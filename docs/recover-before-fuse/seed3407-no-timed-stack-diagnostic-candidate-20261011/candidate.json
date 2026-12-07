@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-10-11T04:36:56.224860+00:00",
+  "parent_task": "d362834feba74ed3956dfe22c821f56a",
+  "original_runtime_sha256": "2e02bead170829e667e1b005ba07fdf95b93313fb9502d8dc9f3419fc81a1934",
+  "candidate_runtime_sha256": "abe04bb03567eeabaef8d2c2ffdfca893a1118cd50e5500be7999243ae65381e",
+  "only_change": "Remove timed faulthandler.dump_traceback_later call; keep fatal-signal enable and per-event begin/end logs",
+  "scope": "Same four ranks and first104 events on first sequence per rank; same input model algorithms budgets tolerances",
+  "hypothesis": "Test whether crash persists without timed thread-stack dumping; no causal conclusion from current truncated stack",
+  "source_syntax_passed": true,
+  "submitted": false,
+  "restart_authorization_pending": true,
+  "scientific_acceptance": false
+}

@@ -1,0 +1,134 @@
+{
+  "kind": "teacher3407_remaining19_supervision_synthetic_controls_v1",
+  "at": "2026-10-30T00:03:15.451291+08:00",
+  "entry": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/supervise_first19_once.py",
+    "bytes": 19060,
+    "sha256": "e1b0e20411eabab57e9cd7a0916762407192a656cc549f92bbf5145f55282a7f"
+  },
+  "control_source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/check_supervision_controls.py",
+    "bytes": 10573,
+    "sha256": "d51e9d4d071b60117a40689b93aeda26787a1bd8b18e7663561338d67039a210"
+  },
+  "checks": [
+    {
+      "name": "exclusive_claim_rejects_duplicate",
+      "passed": true
+    },
+    {
+      "name": "global_existing_attempt_rejected",
+      "passed": true
+    },
+    {
+      "name": "different_sequence_not_rejected",
+      "passed": true
+    },
+    {
+      "name": "global_existing_dispatch_rejected",
+      "passed": true
+    },
+    {
+      "name": "global_existing_claim_rejected",
+      "passed": true
+    },
+    {
+      "name": "existing_output_directory_rejected",
+      "passed": true
+    },
+    {
+      "name": "malformed_attempt_record_fails_closed",
+      "passed": true
+    },
+    {
+      "name": "wait4_success_CPU_and_separate_session",
+      "passed": true
+    },
+    {
+      "name": "wait4_nonzero_exit_preserved",
+      "passed": true
+    },
+    {
+      "name": "wait4_signal_preserved",
+      "passed": true
+    },
+    {
+      "name": "numeric_or_admission_failed_preserved_stops_before_next_sequence",
+      "passed": true
+    },
+    {
+      "name": "collection_failed_preserved_stops_before_next_sequence",
+      "passed": true
+    },
+    {
+      "name": "serial_success_advances_once",
+      "passed": true
+    },
+    {
+      "name": "actual_launch_function_rejects_consumed_batch_claim",
+      "passed": true
+    },
+    {
+      "name": "direct_supervise_without_launch_claim_rejected",
+      "passed": true
+    },
+    {
+      "name": "actual_unit_numeric_schema_and_collector_failure_preserved",
+      "passed": true
+    },
+    {
+      "name": "actual_collector_dispatch_PID_command_and_entry_preserved",
+      "passed": true
+    },
+    {
+      "name": "actual_unit_second_execution_rejected",
+      "passed": true
+    },
+    {
+      "name": "runner_byte_drift_rejected",
+      "passed": true
+    },
+    {
+      "name": "collector_byte_drift_rejected",
+      "passed": true
+    },
+    {
+      "name": "original_io_byte_drift_rejected",
+      "passed": true
+    },
+    {
+      "name": "synthetic_collected_receipt_exact_current_sources_and_paths",
+      "passed": true
+    },
+    {
+      "name": "receipt_entry_wrong_binding_rejected",
+      "passed": true
+    },
+    {
+      "name": "receipt_original_IO_entry_wrong_binding_rejected",
+      "passed": true
+    },
+    {
+      "name": "receipt_collector_wrong_binding_rejected",
+      "passed": true
+    },
+    {
+      "name": "receipt_completion_wrong_binding_rejected",
+      "passed": true
+    },
+    {
+      "name": "receipt_process_exit_wrong_binding_rejected",
+      "passed": true
+    },
+    {
+      "name": "post_numeric_source_drift_blocks_collector_launch",
+      "passed": true
+    }
+  ],
+  "passed": 28,
+  "synthetic_temp_children_only": true,
+  "model_or_oracle_loaded": false,
+  "real_sequence_execution": false,
+  "numerical_acceptance": false,
+  "temporary_children_reaped": true
+}

@@ -1,0 +1,455 @@
+{
+  "states": {
+    "valid": {
+      "Id": "a6404d0c10de0f88676b3d6611d8ff1c9ec3440fef431eee96f299f4615b4b0e",
+      "Image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "State": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-19T01:50:44.803705039Z",
+        "FinishedAt": "2026-10-19T01:50:44.932159025Z"
+      },
+      "HostConfig": {
+        "Binds": null,
+        "ContainerIDFile": "/home/lbin/rbf-input-controls-20261019/valid/supervision/owned-container-id",
+        "LogConfig": {
+          "Type": "json-file",
+          "Config": {}
+        },
+        "NetworkMode": "none",
+        "PortBindings": {},
+        "RestartPolicy": {
+          "Name": "no",
+          "MaximumRetryCount": 0
+        },
+        "AutoRemove": false,
+        "VolumeDriver": "",
+        "VolumesFrom": null,
+        "ConsoleSize": [
+          0,
+          0
+        ],
+        "CapAdd": null,
+        "CapDrop": [
+          "ALL"
+        ],
+        "CgroupnsMode": "private",
+        "Dns": null,
+        "DnsOptions": [],
+        "DnsSearch": [],
+        "ExtraHosts": null,
+        "GroupAdd": null,
+        "IpcMode": "private",
+        "Cgroup": "",
+        "Links": null,
+        "OomScoreAdj": 0,
+        "PidMode": "",
+        "Privileged": false,
+        "PublishAllPorts": false,
+        "ReadonlyRootfs": true,
+        "SecurityOpt": [
+          "no-new-privileges"
+        ],
+        "UTSMode": "",
+        "UsernsMode": "",
+        "ShmSize": 67108864,
+        "Runtime": "runc",
+        "Isolation": "",
+        "CpuShares": 0,
+        "Memory": 2147483648,
+        "NanoCpus": 1000000000,
+        "CgroupParent": "",
+        "BlkioWeight": 0,
+        "BlkioWeightDevice": [],
+        "BlkioDeviceReadBps": [],
+        "BlkioDeviceWriteBps": [],
+        "BlkioDeviceReadIOps": [],
+        "BlkioDeviceWriteIOps": [],
+        "CpuPeriod": 0,
+        "CpuQuota": 0,
+        "CpuRealtimePeriod": 0,
+        "CpuRealtimeRuntime": 0,
+        "CpusetCpus": "2",
+        "CpusetMems": "",
+        "Devices": [],
+        "DeviceCgroupRules": null,
+        "DeviceRequests": null,
+        "MemoryReservation": 0,
+        "MemorySwap": 2147483648,
+        "MemorySwappiness": null,
+        "OomKillDisable": null,
+        "PidsLimit": 64,
+        "Ulimits": [],
+        "CpuCount": 0,
+        "CpuPercent": 0,
+        "IOMaximumIOps": 0,
+        "IOMaximumBandwidth": 0,
+        "Mounts": [
+          {
+            "Type": "bind",
+            "Source": "/home/lbin/rbf-input-controls-20261019/valid",
+            "Target": "/job",
+            "ReadOnly": true
+          },
+          {
+            "Type": "bind",
+            "Source": "/home/lbin/rbf-input-controls-20261019/valid/output",
+            "Target": "/output"
+          }
+        ],
+        "MaskedPaths": [
+          "/proc/acpi",
+          "/proc/asound",
+          "/proc/interrupts",
+          "/proc/kcore",
+          "/proc/keys",
+          "/proc/latency_stats",
+          "/proc/sched_debug",
+          "/proc/scsi",
+          "/proc/timer_list",
+          "/proc/timer_stats",
+          "/sys/devices/virtual/powercap",
+          "/sys/firmware",
+          "/sys/devices/system/cpu/cpu0/thermal_throttle",
+          "/sys/devices/system/cpu/cpu1/thermal_throttle",
+          "/sys/devices/system/cpu/cpu2/thermal_throttle",
+          "/sys/devices/system/cpu/cpu3/thermal_throttle",
+          "/sys/devices/system/cpu/cpu4/thermal_throttle",
+          "/sys/devices/system/cpu/cpu5/thermal_throttle",
+          "/sys/devices/system/cpu/cpu6/thermal_throttle",
+          "/sys/devices/system/cpu/cpu7/thermal_throttle",
+          "/sys/devices/system/cpu/cpu8/thermal_throttle",
+          "/sys/devices/system/cpu/cpu9/thermal_throttle",
+          "/sys/devices/system/cpu/cpu10/thermal_throttle",
+          "/sys/devices/system/cpu/cpu11/thermal_throttle",
+          "/sys/devices/system/cpu/cpu12/thermal_throttle",
+          "/sys/devices/system/cpu/cpu13/thermal_throttle",
+          "/sys/devices/system/cpu/cpu14/thermal_throttle",
+          "/sys/devices/system/cpu/cpu15/thermal_throttle"
+        ],
+        "ReadonlyPaths": [
+          "/proc/bus",
+          "/proc/fs",
+          "/proc/irq",
+          "/proc/sys",
+          "/proc/sysrq-trigger"
+        ]
+      },
+      "Mounts": [
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-input-controls-20261019/valid",
+          "Destination": "/job",
+          "Mode": "",
+          "RW": false,
+          "Propagation": "rprivate"
+        },
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-input-controls-20261019/valid/output",
+          "Destination": "/output",
+          "Mode": "",
+          "RW": true,
+          "Propagation": "rprivate"
+        }
+      ]
+    },
+    "bad-sha": {
+      "Id": "6e081aeb88d256daaf26971b4e31186cef296d96b06a883bf1a9f4b57e66aac4",
+      "Image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "State": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 1,
+        "Error": "",
+        "StartedAt": "2026-10-19T01:50:45.050489094Z",
+        "FinishedAt": "2026-10-19T01:50:45.171243286Z"
+      },
+      "HostConfig": {
+        "Binds": null,
+        "ContainerIDFile": "/home/lbin/rbf-input-controls-20261019/bad-sha/supervision/owned-container-id",
+        "LogConfig": {
+          "Type": "json-file",
+          "Config": {}
+        },
+        "NetworkMode": "none",
+        "PortBindings": {},
+        "RestartPolicy": {
+          "Name": "no",
+          "MaximumRetryCount": 0
+        },
+        "AutoRemove": false,
+        "VolumeDriver": "",
+        "VolumesFrom": null,
+        "ConsoleSize": [
+          0,
+          0
+        ],
+        "CapAdd": null,
+        "CapDrop": [
+          "ALL"
+        ],
+        "CgroupnsMode": "private",
+        "Dns": null,
+        "DnsOptions": [],
+        "DnsSearch": [],
+        "ExtraHosts": null,
+        "GroupAdd": null,
+        "IpcMode": "private",
+        "Cgroup": "",
+        "Links": null,
+        "OomScoreAdj": 0,
+        "PidMode": "",
+        "Privileged": false,
+        "PublishAllPorts": false,
+        "ReadonlyRootfs": true,
+        "SecurityOpt": [
+          "no-new-privileges"
+        ],
+        "UTSMode": "",
+        "UsernsMode": "",
+        "ShmSize": 67108864,
+        "Runtime": "runc",
+        "Isolation": "",
+        "CpuShares": 0,
+        "Memory": 2147483648,
+        "NanoCpus": 1000000000,
+        "CgroupParent": "",
+        "BlkioWeight": 0,
+        "BlkioWeightDevice": [],
+        "BlkioDeviceReadBps": [],
+        "BlkioDeviceWriteBps": [],
+        "BlkioDeviceReadIOps": [],
+        "BlkioDeviceWriteIOps": [],
+        "CpuPeriod": 0,
+        "CpuQuota": 0,
+        "CpuRealtimePeriod": 0,
+        "CpuRealtimeRuntime": 0,
+        "CpusetCpus": "2",
+        "CpusetMems": "",
+        "Devices": [],
+        "DeviceCgroupRules": null,
+        "DeviceRequests": null,
+        "MemoryReservation": 0,
+        "MemorySwap": 2147483648,
+        "MemorySwappiness": null,
+        "OomKillDisable": null,
+        "PidsLimit": 64,
+        "Ulimits": [],
+        "CpuCount": 0,
+        "CpuPercent": 0,
+        "IOMaximumIOps": 0,
+        "IOMaximumBandwidth": 0,
+        "Mounts": [
+          {
+            "Type": "bind",
+            "Source": "/home/lbin/rbf-input-controls-20261019/bad-sha",
+            "Target": "/job",
+            "ReadOnly": true
+          },
+          {
+            "Type": "bind",
+            "Source": "/home/lbin/rbf-input-controls-20261019/bad-sha/output",
+            "Target": "/output"
+          }
+        ],
+        "MaskedPaths": [
+          "/proc/acpi",
+          "/proc/asound",
+          "/proc/interrupts",
+          "/proc/kcore",
+          "/proc/keys",
+          "/proc/latency_stats",
+          "/proc/sched_debug",
+          "/proc/scsi",
+          "/proc/timer_list",
+          "/proc/timer_stats",
+          "/sys/devices/virtual/powercap",
+          "/sys/firmware",
+          "/sys/devices/system/cpu/cpu0/thermal_throttle",
+          "/sys/devices/system/cpu/cpu1/thermal_throttle",
+          "/sys/devices/system/cpu/cpu2/thermal_throttle",
+          "/sys/devices/system/cpu/cpu3/thermal_throttle",
+          "/sys/devices/system/cpu/cpu4/thermal_throttle",
+          "/sys/devices/system/cpu/cpu5/thermal_throttle",
+          "/sys/devices/system/cpu/cpu6/thermal_throttle",
+          "/sys/devices/system/cpu/cpu7/thermal_throttle",
+          "/sys/devices/system/cpu/cpu8/thermal_throttle",
+          "/sys/devices/system/cpu/cpu9/thermal_throttle",
+          "/sys/devices/system/cpu/cpu10/thermal_throttle",
+          "/sys/devices/system/cpu/cpu11/thermal_throttle",
+          "/sys/devices/system/cpu/cpu12/thermal_throttle",
+          "/sys/devices/system/cpu/cpu13/thermal_throttle",
+          "/sys/devices/system/cpu/cpu14/thermal_throttle",
+          "/sys/devices/system/cpu/cpu15/thermal_throttle"
+        ],
+        "ReadonlyPaths": [
+          "/proc/bus",
+          "/proc/fs",
+          "/proc/irq",
+          "/proc/sys",
+          "/proc/sysrq-trigger"
+        ]
+      },
+      "Mounts": [
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-input-controls-20261019/bad-sha",
+          "Destination": "/job",
+          "Mode": "",
+          "RW": false,
+          "Propagation": "rprivate"
+        },
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-input-controls-20261019/bad-sha/output",
+          "Destination": "/output",
+          "Mode": "",
+          "RW": true,
+          "Propagation": "rprivate"
+        }
+      ]
+    }
+  },
+  "source_pins": {
+    "valid/job.py": "700d31478e62ccc6bb1b84ea9a62c60fc42650ecea13c9af3896026a55b09f38",
+    "valid/harness.py": "5575c4651c080bf1ec4cb941b0836ddbdcbf8ec7bc1d5fd0a6a4e5caeddd194e",
+    "valid/manifest.json": "c8a72ce98fd1890c164689ee3957fa855818f9ba47074a1da6b820f446cc2c59",
+    "valid/payload.bin": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+    "valid/guard_first_input_supervisor_candidate.py": "e487bd7a9098ef7aa50e168591d20a69167676144821a56c230c8fe13895e3ec",
+    "valid/guarded_input_stream_candidate.py": "90de915f84db50d9e204cd600e259d7b1ce3856134f072029f57830d903349ab",
+    "valid/receive_input_bundle_candidate.py": "2149c573d47a506724a3cd29c1059f1889a240421204130df4bac26162e49879",
+    "valid/exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+    "valid/qualification-contract.json": "98b4ba2cb4eced7aa2128b2adb71c9b1bec9f3eeb25f42ae2051e86f78f74c37",
+    "valid/source-pins.json": "806d2ce8623b8c1979ca153b247497b8b973b90944e5ba48e601bd3eeadd59d9",
+    "bad-sha/job.py": "700d31478e62ccc6bb1b84ea9a62c60fc42650ecea13c9af3896026a55b09f38",
+    "bad-sha/harness.py": "5575c4651c080bf1ec4cb941b0836ddbdcbf8ec7bc1d5fd0a6a4e5caeddd194e",
+    "bad-sha/manifest.json": "c8a72ce98fd1890c164689ee3957fa855818f9ba47074a1da6b820f446cc2c59",
+    "bad-sha/payload.bin": "8a0fe5e48dfe39ae4ca34b375ea03e76b51413f2967034a8bf08d61270bd9462",
+    "bad-sha/guard_first_input_supervisor_candidate.py": "e487bd7a9098ef7aa50e168591d20a69167676144821a56c230c8fe13895e3ec",
+    "bad-sha/guarded_input_stream_candidate.py": "90de915f84db50d9e204cd600e259d7b1ce3856134f072029f57830d903349ab",
+    "bad-sha/receive_input_bundle_candidate.py": "2149c573d47a506724a3cd29c1059f1889a240421204130df4bac26162e49879",
+    "bad-sha/exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+    "bad-sha/qualification-contract.json": "98b4ba2cb4eced7aa2128b2adb71c9b1bec9f3eeb25f42ae2051e86f78f74c37",
+    "bad-sha/source-pins.json": "e5841ea760c9b32a98d1986144258b3e5a7ddb6cd5ba63a02d01c05ac5a2bfc5",
+    "harness.py": "441ee94c3ba99382521cc820e60a9d319172482123ae0abb3f08099f70734009"
+  },
+  "checked_at": "2026-10-19T01:51:10.984760+00:00",
+  "files": {
+    "valid/output/terminal.json": {
+      "status": "completed",
+      "scientific_acceptance": false,
+      "verified_files": 1,
+      "verified_bytes": 3,
+      "files": [
+        {
+          "bundle_relative_path": "data/value",
+          "bytes": 3,
+          "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+        }
+      ],
+      "full_byte_readback": true,
+      "manifest_sha256": "c8a72ce98fd1890c164689ee3957fa855818f9ba47074a1da6b820f446cc2c59",
+      "memory_peak_bytes": 10096640
+    },
+    "valid/output/bundle/data/value": {
+      "bytes": 3,
+      "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+    },
+    "valid/supervision/input-admission.json": {
+      "container_id": "a6404d0c10de0f88676b3d6611d8ff1c9ec3440fef431eee96f299f4615b4b0e",
+      "client_PID": 1271002,
+      "guard_PID": 1271091,
+      "deadline_unix": 1792374884.803705,
+      "guard_ready_before_request": true,
+      "scientific_acceptance": false
+    },
+    "valid/supervision/supervisor-terminal.json": {
+      "scientific_acceptance": false,
+      "request_started": true,
+      "status": "container_terminal",
+      "outcome": "container_exited",
+      "container_id": "a6404d0c10de0f88676b3d6611d8ff1c9ec3440fef431eee96f299f4615b4b0e",
+      "final_state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-19T01:50:44.803705039Z",
+        "FinishedAt": "2026-10-19T01:50:44.932159025Z"
+      },
+      "guard_PID": 1271091,
+      "checked_at": "2026-10-19T01:50:44.952746+00:00"
+    },
+    "bad-sha/output/terminal.json": {
+      "status": "failed",
+      "scientific_acceptance": false,
+      "error_type": "ValueError",
+      "error": "streamed member SHA mismatch"
+    },
+    "bad-sha/output/bundle/data/value": {
+      "bytes": 3,
+      "sha256": "8a0fe5e48dfe39ae4ca34b375ea03e76b51413f2967034a8bf08d61270bd9462"
+    },
+    "bad-sha/supervision/input-admission.json": {
+      "container_id": "6e081aeb88d256daaf26971b4e31186cef296d96b06a883bf1a9f4b57e66aac4",
+      "client_PID": 1271189,
+      "guard_PID": 1271285,
+      "deadline_unix": 1792374885.050489,
+      "guard_ready_before_request": true,
+      "scientific_acceptance": false
+    },
+    "bad-sha/supervision/supervisor-terminal.json": {
+      "scientific_acceptance": false,
+      "request_started": true,
+      "status": "container_terminal",
+      "outcome": "container_exited",
+      "container_id": "6e081aeb88d256daaf26971b4e31186cef296d96b06a883bf1a9f4b57e66aac4",
+      "final_state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 1,
+        "Error": "",
+        "StartedAt": "2026-10-19T01:50:45.050489094Z",
+        "FinishedAt": "2026-10-19T01:50:45.171243286Z"
+      },
+      "guard_PID": 1271285,
+      "checked_at": "2026-10-19T01:50:45.198695+00:00"
+    }
+  },
+  "file_sha256": {
+    "valid/output/terminal.json": "74e8f84825ff7d91782ccda46820013152d630db75cd9e51d2d1722a00f89cc0",
+    "valid/output/bundle/data/value": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+    "valid/supervision/input-admission.json": "526e9b2f163f56f6f5061bcef1f3b4b52d9a962a52649497ebf140459d267666",
+    "valid/supervision/supervisor-terminal.json": "9422c08af88667e75adbec31d9c8fd437f81e7d08192187b6cf5ce7720bde289",
+    "bad-sha/output/terminal.json": "ab3ee7bf5519df8d83490204c1e96bc03fff2ec4910ee9767b3cac308f87a340",
+    "bad-sha/output/bundle/data/value": "8a0fe5e48dfe39ae4ca34b375ea03e76b51413f2967034a8bf08d61270bd9462",
+    "bad-sha/supervision/input-admission.json": "253773806c7dac92d9ada7d5e0884f260998db59ddae0e7df1ff73248e78e9eb",
+    "bad-sha/supervision/supervisor-terminal.json": "1def1dc4a82d2b0f22720f6b578da035cf5b7617b95dd0eb4d11af739828fae6"
+  },
+  "scientific_acceptance": false,
+  "real_input_exported": false,
+  "synthetic_full_entry_qualified": true
+}

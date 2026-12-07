@@ -1,0 +1,55 @@
+{
+  "at": "2026-10-27T03:44:31.852235+08:00",
+  "goal_turn_classification": "progress",
+  "previous_goal_turn_classification": "verified_wait",
+  "existing_session_id": 89666,
+  "started": {
+    "pid": 40623,
+    "at": "2026-10-27T03:43:12.240580+08:00",
+    "database_sha256": "1e7d2e801eea9f68bf5f6edf6f127c765f2a563dc669a81c21e093be14c9f835",
+    "automatic_retry": false
+  },
+  "live_process_observation": "  PID  PPID  ELAPSED      TIME  %CPU    RSS COMMAND\n40623 40337    01:19   1:03.48 100.0 470144 /Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/native-loader-macos-venv/bin/python /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-fresh-state-query-cache-candidate-20261027/qualified_query_cache_entry.py --database /Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/ubuntu26-full-replay-20261025/remaining80-first-wave-20261026/unit3-collected-final-20261027/complete-unit-0003/replay/sequence-0.sqlite --database-sha256 1e7d2e801eea9f68bf5f6edf6f127c765f2a563dc669a81c21e093be14c9f835 --output /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-fresh-state-query-cache-candidate-20261027/unit3-qualified-remaining-once/fresh_state\n66103 63479 02:01:16 541:50.89  99.6 1258784 /Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/native-loader-macos-venv/bin/python /Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/run_frozen_semantic_check.py --kind fresh_state --manifest-sha256 c7b1bcb9d9a7b4ad12992efb3a608c9fe9545ee43630df3cdd978518930bbc0b --database /Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/ubuntu26-full-replay-20261025/remaining80-first-wave-20261026/unit3-collected-final-20261027/complete-unit-0003/replay/sequence-0.sqlite --database-sha256 1e7d2e801eea9f68bf5f6edf6f127c765f2a563dc669a81c21e093be14c9f835 --output /Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/ubuntu26-full-replay-20261025/remaining80-first-wave-20261026/unit3-collected-final-20261027/independent/fresh_state\n",
+  "latest_state_progress": {
+    "kind": "fresh_state",
+    "qualified_query_cache": true,
+    "progress": {
+      "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_0",
+      "component": 206,
+      "states": 31313,
+      "events": 0,
+      "predictions": 0,
+      "max_abs_error": 8.286704655802168e-12
+    }
+  },
+  "resource_admission": {
+    "before": {
+      "at": "2026-10-27T03:42:42.212243+08:00",
+      "memory_free_percentage": 50,
+      "swapouts": 194602,
+      "swap_used_bytes": 929761853,
+      "disk_free_bytes": 2880494874624
+    },
+    "after": {
+      "at": "2026-10-27T03:43:12.232273+08:00",
+      "memory_free_percentage": 52,
+      "swapouts": 194602,
+      "swap_used_bytes": 929761853,
+      "disk_free_bytes": 2880494862336
+    },
+    "single_BLAS_thread_per_new_process": true
+  },
+  "four_original_reports_reuse_bound": true,
+  "semantic_atol_rtol": 1e-08,
+  "factor_atol_rtol": 0.0001,
+  "six_checks_completed": false,
+  "V2V_accepted_units_remains": 3,
+  "full81_accepted": false,
+  "full_A_K_complete": false,
+  "original_checker_signalled_or_replaced": false,
+  "teacher_modified": false,
+  "production_modified": false,
+  "112_excluded": true,
+  "automatic_retry": false,
+  "schedules_created": false
+}

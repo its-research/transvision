@@ -1,0 +1,63 @@
+{
+  "checked_at": "2026-10-21T01:20:41.047567+00:00",
+  "frozen_manifest_sha256": "5704205925c7f8ec6e339d9e15e58091194922ed2ffa83b3c7fb7994020b4c3c",
+  "frozen_files_verified": 139,
+  "current_same": 130,
+  "current_missing": [
+    "software-tests.log"
+  ],
+  "current_changed": [
+    {
+      "path": "docs/recover-before-fuse/forest-search-execution-optimization-20261004.md",
+      "frozen_sha256": "050f9f2b60a6237a5d0f0bfb3b3573da9976aaf6c5bef5a94ef228959da0e9bf",
+      "current_sha256": "fcdabef1f4fbc37da8e4c2118ec7e9a80e8cba40919b06b78ea50c78eb99e6d6"
+    },
+    {
+      "path": "transvision/models/event_track_v2x/allocation_training.py",
+      "frozen_sha256": "7a362f00f26c303be6876b4d6f8d54f221091bf1507b5ecbc2574f06537d7357",
+      "current_sha256": "e5d05460cf4a2998dd22d043667dd9fa500c177e3db2390c6ad1e90325f81a97",
+      "reviewed_difference": "Adds exact backend source identity and recovery-off conditional-support checkpoint binding."
+    },
+    {
+      "path": "transvision/models/event_track_v2x/exclusive_witness_paper_runtime.py",
+      "frozen_sha256": "d3298135aaa56758eb834ccf5f4d564e88fc136a313f72c4dc6748c3845d9f7b",
+      "current_sha256": "a2227e32ba0d48a584ebd6d8834cbbc266e111f61097370e4e232fb8513e6f27",
+      "reviewed_difference": "Selects compact teacher witness storage; default teacher storage changed."
+    },
+    {
+      "path": "transvision/models/event_track_v2x/paper_protocol.py",
+      "frozen_sha256": "72fdc47253e6a41b538f222fb8ee50718338051800994a1cb93937ccd7deeb5c",
+      "current_sha256": "51ce05eb42d556316a0eeaeef9ac93ab0005da674aef191a309329578e326568",
+      "reviewed_difference": "Adds dataset-specific merged-vehicle evaluation contract."
+    },
+    {
+      "path": "transvision/models/event_track_v2x/paper_reports.py",
+      "frozen_sha256": "68257994b5813e38404fe2e44c349bf67801dc8ed5d350e8de5377ec5dc26a5f",
+      "current_sha256": "297ffa273a2d2a794741e0ea7433c08fd32e946e731ab61d49b84082be1ac81c",
+      "reviewed_difference": "Binds merged-vehicle evaluation and AMOTP definition in reports."
+    },
+    {
+      "path": "transvision/models/event_track_v2x/paper_runtime_selection.py",
+      "frozen_sha256": "62bb2f88e36bde2b3de6b25dc135fecd5fb2877040bcc2fdea011e32231b50d7",
+      "current_sha256": "26293085243772db1a88304a407864a1ebbbb7a145f6259baab350f6745f172f",
+      "reviewed_difference": "Adds explicit recovery-off backend selection."
+    },
+    {
+      "path": "transvision/models/event_track_v2x/resource_sweep.py",
+      "frozen_sha256": "4e862956843f2fd1a5e565c058ac76fd56fb49fc517fb394323d353e30d78a6e",
+      "current_sha256": "bb5a20fe8e7bd14bce0c44ff39160c35074aeadf4519f8b009344077dadd938f",
+      "reviewed_difference": "Adds final-refit resource execution path with historical L40 worker restriction; not current dispatch authority."
+    },
+    {
+      "path": "transvision/models/event_track_v2x/v2v4real_ground_truth.py",
+      "frozen_sha256": "5cf32441356298c5f28f7c31285ce4374ccc4f209c2a3af716352dcb3e25f71b",
+      "current_sha256": "3bbdbf7800f3c7c3eb5c68a880504de987f4e713caab057fc7231174932625c1",
+      "reviewed_difference": "Adds native vehicle GT selection and split-specific contract."
+    }
+  ],
+  "full_current_runtime_applicability": false,
+  "publication_authorized": false,
+  "actual_GPU_execution": false,
+  "scope_conclusion": "Frozen single-sequence state-arithmetic candidate remains an immutable historical implementation. Changed modules include real protocol/backend/teacher contracts; do not promote it to current full runtime or recovery-off qualification. No change to frozen inputs or tolerance.",
+  "core_file_hash_comparison": "batched_branch_states.py and qualifier entry files are among unchanged files; this alone is not transitive runtime equivalence."
+}

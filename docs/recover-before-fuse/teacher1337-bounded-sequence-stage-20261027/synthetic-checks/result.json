@@ -1,0 +1,68 @@
+{
+  "at": "2026-10-27T09:07:03.963297+08:00",
+  "cases": [
+    {
+      "case": "valid",
+      "expected_success": true,
+      "actual_success": true,
+      "error_type": null,
+      "source_bytes_preserved": true,
+      "no_unselected_sequence_staged": true
+    },
+    {
+      "case": "derived-member-SHA",
+      "expected_success": true,
+      "actual_success": true,
+      "error_type": null,
+      "source_bytes_preserved": true,
+      "no_unselected_sequence_staged": true
+    },
+    {
+      "case": "bad-archive-SHA",
+      "expected_success": false,
+      "actual_success": false,
+      "error_type": "AssertionError",
+      "source_bytes_preserved": true,
+      "no_unselected_sequence_staged": false
+    },
+    {
+      "case": "bad-member-SHA",
+      "expected_success": false,
+      "actual_success": false,
+      "error_type": "AssertionError",
+      "source_bytes_preserved": true,
+      "no_unselected_sequence_staged": false
+    },
+    {
+      "case": "missing-inventory-member",
+      "expected_success": false,
+      "actual_success": false,
+      "error_type": "AssertionError",
+      "source_bytes_preserved": true,
+      "no_unselected_sequence_staged": false
+    },
+    {
+      "case": "duplicate",
+      "expected_success": false,
+      "actual_success": false,
+      "error_type": "AssertionError",
+      "source_bytes_preserved": true,
+      "no_unselected_sequence_staged": false
+    },
+    {
+      "case": "traversal",
+      "expected_success": false,
+      "actual_success": false,
+      "error_type": "AssertionError",
+      "source_bytes_preserved": true,
+      "no_unselected_sequence_staged": false
+    }
+  ],
+  "all_passed": true,
+  "tool_sha256": "6bd6838fa82d481601c88d5e6a3ee463a2ec774e4ea660184139af910dac031f",
+  "real_large_archive_read": false,
+  "numeric_execution": false,
+  "disk_peak_admitted": false,
+  "scratch_retirement_implemented": false,
+  "all_synthetic_inputs_and_failure_outputs_preserved": true
+}

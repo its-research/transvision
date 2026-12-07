@@ -1,0 +1,68 @@
+{
+  "at": "2026-10-27T04:05:23.577682+08:00",
+  "entry_sha256": "c07a9be02a4ec13a1d18bbcef80e296d08cd4a8cb9bb8de965ff71706f4f8b6d",
+  "synthetic_checks": [
+    {
+      "case": "original_group_projection_equals_stream_projection",
+      "passed": true
+    },
+    {
+      "case": "unknown_storage_format",
+      "mode": "materialized",
+      "rejected": true
+    },
+    {
+      "case": "unknown_storage_format",
+      "mode": "stream",
+      "rejected": true
+    },
+    {
+      "case": "unknown_audit_kind",
+      "mode": "materialized",
+      "rejected": true
+    },
+    {
+      "case": "unknown_audit_kind",
+      "mode": "stream",
+      "rejected": true
+    },
+    {
+      "case": "GT_or_future_input",
+      "mode": "materialized",
+      "rejected": true
+    },
+    {
+      "case": "GT_or_future_input",
+      "mode": "stream",
+      "rejected": true
+    },
+    {
+      "case": "invalid_target_range",
+      "mode": "materialized",
+      "rejected": true
+    },
+    {
+      "case": "invalid_target_range",
+      "mode": "stream",
+      "rejected": true
+    },
+    {
+      "case": "wrong_initial_recipe",
+      "mode": "materialized",
+      "rejected": true
+    },
+    {
+      "case": "wrong_initial_recipe",
+      "mode": "stream",
+      "rejected": true
+    },
+    {
+      "case": "unbound_real_prefix_digest",
+      "rejected_before_projection": true
+    }
+  ],
+  "real_prefix_control_executed": false,
+  "teacher_or_model_rerun": false,
+  "training_started": false,
+  "real_prefix_retry_authorized_by_this_check": false
+}

@@ -1,0 +1,555 @@
+{
+  "status": "completed",
+  "scope": "only first3candidate records from retained ordinal100; profiler overhead included",
+  "database_sha256": "36a488223666ccdce415a3ff59e02a37d6a283d61b0871aaba80cf57ed6521d9",
+  "ordinal": 100,
+  "records": [
+    {
+      "component": 8,
+      "before_sha256": "e9fa7d6586c308f809a291ba659316116b277a00841956ba560f8bd0edac1d84",
+      "after_sha256": "160efc8b4f84d1cc83d9368f1b4da601bcb5a7632fcf57aa81e2edcb48d7af40",
+      "seconds_with_profile": 1.0266192043200135,
+      "max_abs_error": 0.0,
+      "charged_steps": 1,
+      "frozen_result": {
+        "max_abs_error": 0.0,
+        "charged_steps": 1,
+        "operation_kind": "covered_history_suffix_proposal",
+        "signed_model_progress": 1.845374425982802e-07,
+        "raw_witnesses": [
+          "e9fa7d6586c308f809a291ba659316116b277a00841956ba560f8bd0edac1d84",
+          "160efc8b4f84d1cc83d9368f1b4da601bcb5a7632fcf57aa81e2edcb48d7af40"
+        ]
+      }
+    },
+    {
+      "component": 56,
+      "before_sha256": "8e72c332c1d7d22ce1842dcdaa31fd51b277887ede7e1b23d5d107333c7f69f1",
+      "after_sha256": "2045ac4f52e65b1f620e6aea25e60bf9e8601b3df467c440533285cec0d13758",
+      "seconds_with_profile": 3.6776415035128593,
+      "max_abs_error": 0.0,
+      "charged_steps": 6,
+      "frozen_result": {
+        "max_abs_error": 0.0,
+        "charged_steps": 6,
+        "operation_kind": "covered_history_suffix_proposal",
+        "signed_model_progress": 0.0,
+        "raw_witnesses": [
+          "8e72c332c1d7d22ce1842dcdaa31fd51b277887ede7e1b23d5d107333c7f69f1",
+          "2045ac4f52e65b1f620e6aea25e60bf9e8601b3df467c440533285cec0d13758"
+        ]
+      }
+    },
+    {
+      "component": 60,
+      "before_sha256": "772380864544ed7a283f8307676c3b84e21349c64ec816e167a6849a369aef0f",
+      "after_sha256": "709029762324187925b2679c317234438f0de5ec2fcff5e6b39c1a061ea26428",
+      "seconds_with_profile": 0.35623649321496487,
+      "max_abs_error": 0.0,
+      "charged_steps": 1,
+      "frozen_result": {
+        "max_abs_error": 0.0,
+        "charged_steps": 1,
+        "operation_kind": "covered_history_suffix_proposal",
+        "signed_model_progress": 1.1272413382470594e-11,
+        "raw_witnesses": [
+          "772380864544ed7a283f8307676c3b84e21349c64ec816e167a6849a369aef0f",
+          "709029762324187925b2679c317234438f0de5ec2fcff5e6b39c1a061ea26428"
+        ]
+      }
+    }
+  ],
+  "witness_reads": 6,
+  "witness_load_seconds": 0.24080701731145382,
+  "cache_info": {
+    "hits": 0,
+    "misses": 6,
+    "payload_bytes": 2750074,
+    "peak_payload_bytes": 2750074,
+    "entries": 6,
+    "max_cache_bytes": 65011712,
+    "max_cache_entries": 1024
+  },
+  "metadata_cache_info": {
+    "hits": 487518,
+    "misses": 22268,
+    "bypasses": 0,
+    "entries": 1024,
+    "accounted_bytes": 766044,
+    "peak_accounted_bytes": 1049997,
+    "max_bytes": 2097152,
+    "max_entries": 1024
+  },
+  "legacy_payload_cache_cap_bytes": 65011712,
+  "total_transport_cache_cap_bytes": 67108864,
+  "profile_top_cumulative": [
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/oracle.py",
+      "line": 231,
+      "function": "verify_candidate",
+      "primitive_calls": 3,
+      "calls": 3,
+      "self_seconds": 0.001099142,
+      "cumulative_seconds": 5.053231639000001
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/oracle.py",
+      "line": 74,
+      "function": "snapshot",
+      "primitive_calls": 6,
+      "calls": 6,
+      "self_seconds": 0.033761597000000004,
+      "cumulative_seconds": 2.408738171
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/oracle.py",
+      "line": 130,
+      "function": "decision",
+      "primitive_calls": 6,
+      "calls": 6,
+      "self_seconds": 0.00036675200000000003,
+      "cumulative_seconds": 2.356831542
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method math.fsum>",
+      "primitive_calls": 115575,
+      "calls": 115575,
+      "self_seconds": 0.8693989900000001,
+      "cumulative_seconds": 2.342523218
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/oracle.py",
+      "line": 114,
+      "function": "mass",
+      "primitive_calls": 6,
+      "calls": 6,
+      "self_seconds": 0.01657623,
+      "cumulative_seconds": 2.3355122280000002
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-identity-forest-audit-v1-20261001/oracle.py",
+      "line": 48,
+      "function": "__init__",
+      "primitive_calls": 6,
+      "calls": 6,
+      "self_seconds": 0.011356757,
+      "cumulative_seconds": 2.307182243
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-identity-forest-audit-v1-20261001/oracle.py",
+      "line": 161,
+      "function": "upper",
+      "primitive_calls": 15436,
+      "calls": 15436,
+      "self_seconds": 0.038194860000000004,
+      "cumulative_seconds": 2.3069942180000003
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-identity-forest-audit-v1-20261001/oracle.py",
+      "line": 66,
+      "function": "_verify",
+      "primitive_calls": 6,
+      "calls": 6,
+      "self_seconds": 0.6486148730000001,
+      "cumulative_seconds": 2.271129711
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-identity-forest-audit-v1-20261001/oracle.py",
+      "line": 167,
+      "function": "<genexpr>",
+      "primitive_calls": 11516048,
+      "calls": 11516048,
+      "self_seconds": 0.959232548,
+      "cumulative_seconds": 1.429352535
+    },
+    {
+      "file": "/job/frozen_jump_json_cache_candidate.py",
+      "line": 35,
+      "function": "loads",
+      "primitive_calls": 509786,
+      "calls": 509786,
+      "self_seconds": 0.48648582100000004,
+      "cumulative_seconds": 0.937436319
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.abs>",
+      "primitive_calls": 11516216,
+      "calls": 11516216,
+      "self_seconds": 0.470968728,
+      "cumulative_seconds": 0.470968728
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-identity-forest-audit-v1-20261001/oracle.py",
+      "line": 19,
+      "function": "digest",
+      "primitive_calls": 40790,
+      "calls": 40790,
+      "self_seconds": 0.048578713,
+      "cumulative_seconds": 0.282210348
+    },
+    {
+      "file": "/usr/lib/python3.12/json/__init__.py",
+      "line": 183,
+      "function": "dumps",
+      "primitive_calls": 40802,
+      "calls": 40802,
+      "self_seconds": 0.040602436000000006,
+      "cumulative_seconds": 0.245248813
+    },
+    {
+      "file": "/job/job.py",
+      "line": 58,
+      "function": "witness",
+      "primitive_calls": 6,
+      "calls": 6,
+      "self_seconds": 0.00032248700000000004,
+      "cumulative_seconds": 0.24081516100000003
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-identity-forest-audit-v1-20261001/oracle.py",
+      "line": 31,
+      "function": "lse",
+      "primitive_calls": 43889,
+      "calls": 43889,
+      "self_seconds": 0.050763986000000004,
+      "cumulative_seconds": 0.19617795200000002
+    },
+    {
+      "file": "/usr/lib/python3.12/json/encoder.py",
+      "line": 183,
+      "function": "encode",
+      "primitive_calls": 40802,
+      "calls": 40802,
+      "self_seconds": 0.038099562000000003,
+      "cumulative_seconds": 0.196082542
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'execute' of 'sqlite3.Connection' objects>",
+      "primitive_calls": 6,
+      "calls": 1006,
+      "self_seconds": 0.009275635,
+      "cumulative_seconds": 0.16445557500000002
+    },
+    {
+      "file": "/runtime/compact_teacher_cached_reader_candidate.py",
+      "line": 30,
+      "function": "payload",
+      "primitive_calls": 6,
+      "calls": 6,
+      "self_seconds": 0.00241111,
+      "cumulative_seconds": 0.164160989
+    },
+    {
+      "file": "/usr/lib/python3.12/json/__init__.py",
+      "line": 299,
+      "function": "loads",
+      "primitive_calls": 23274,
+      "calls": 23274,
+      "self_seconds": 0.015722148000000002,
+      "cumulative_seconds": 0.15140335900000002
+    },
+    {
+      "file": "/usr/lib/python3.12/json/encoder.py",
+      "line": 205,
+      "function": "iterencode",
+      "primitive_calls": 40802,
+      "calls": 40802,
+      "self_seconds": 0.141938912,
+      "cumulative_seconds": 0.141938912
+    },
+    {
+      "file": "/usr/lib/python3.12/json/decoder.py",
+      "line": 332,
+      "function": "decode",
+      "primitive_calls": 23274,
+      "calls": 23274,
+      "self_seconds": 0.025593806,
+      "cumulative_seconds": 0.127487461
+    },
+    {
+      "file": "/runtime/compact_teacher_reader.py",
+      "line": 18,
+      "function": "decode",
+      "primitive_calls": 6,
+      "calls": 6,
+      "self_seconds": 0.002747676,
+      "cumulative_seconds": 0.116734611
+    },
+    {
+      "file": "/usr/lib/python3.12/json/decoder.py",
+      "line": 343,
+      "function": "raw_decode",
+      "primitive_calls": 23274,
+      "calls": 23274,
+      "self_seconds": 0.08083498,
+      "cumulative_seconds": 0.08083498
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.all>",
+      "primitive_calls": 50085,
+      "calls": 50085,
+      "self_seconds": 0.028866883000000003,
+      "cumulative_seconds": 0.080615555
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.len>",
+      "primitive_calls": 997107,
+      "calls": 997107,
+      "self_seconds": 0.073837225,
+      "cumulative_seconds": 0.073837225
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'startswith' of 'str' objects>",
+      "primitive_calls": 532054,
+      "calls": 532054,
+      "self_seconds": 0.07366199400000001,
+      "cumulative_seconds": 0.07366199400000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.sum>",
+      "primitive_calls": 22271,
+      "calls": 22271,
+      "self_seconds": 0.017586099,
+      "cumulative_seconds": 0.06685028700000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'endswith' of 'str' objects>",
+      "primitive_calls": 509786,
+      "calls": 509786,
+      "self_seconds": 0.066023464,
+      "cumulative_seconds": 0.066023464
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'move_to_end' of 'collections.OrderedDict' objects>",
+      "primitive_calls": 487518,
+      "calls": 487518,
+      "self_seconds": 0.062139679,
+      "cumulative_seconds": 0.062139679
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-identity-forest-audit-v1-20261001/oracle.py",
+      "line": 131,
+      "function": "cut",
+      "primitive_calls": 6,
+      "calls": 6,
+      "self_seconds": 0.041606636,
+      "cumulative_seconds": 0.049848831
+    },
+    {
+      "file": "/job/frozen_jump_json_cache_candidate.py",
+      "line": 50,
+      "function": "<genexpr>",
+      "primitive_calls": 180023,
+      "calls": 180023,
+      "self_seconds": 0.025403981000000003,
+      "cumulative_seconds": 0.049249132
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'append' of 'list' objects>",
+      "primitive_calls": 427570,
+      "calls": 427570,
+      "self_seconds": 0.045822166000000004,
+      "cumulative_seconds": 0.045822166000000004
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method zlib.compress>",
+      "primitive_calls": 6,
+      "calls": 6,
+      "self_seconds": 0.045005268,
+      "cumulative_seconds": 0.045005268
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/oracle.py",
+      "line": 164,
+      "function": "operation_result",
+      "primitive_calls": 3,
+      "calls": 3,
+      "self_seconds": 0.003549744,
+      "cumulative_seconds": 0.044807936
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-identity-forest-audit-v1-20261001/oracle.py",
+      "line": 37,
+      "function": "<genexpr>",
+      "primitive_calls": 208357,
+      "calls": 208357,
+      "self_seconds": 0.028443723,
+      "cumulative_seconds": 0.043373699
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.min>",
+      "primitive_calls": 50,
+      "calls": 50,
+      "self_seconds": 9.0011e-05,
+      "cumulative_seconds": 0.037458500000000006
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.any>",
+      "primitive_calls": 22271,
+      "calls": 22271,
+      "self_seconds": 0.017153563,
+      "cumulative_seconds": 0.037239747000000004
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/oracle.py",
+      "line": 201,
+      "function": "<lambda>",
+      "primitive_calls": 21,
+      "calls": 21,
+      "self_seconds": 9.344400000000001e-05,
+      "cumulative_seconds": 0.037091905
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/oracle.py",
+      "line": 155,
+      "function": "transition_weight",
+      "primitive_calls": 21,
+      "calls": 21,
+      "self_seconds": 0.0017166780000000001,
+      "cumulative_seconds": 0.036998461
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-identity-forest-audit-v1-20261001/oracle.py",
+      "line": 35,
+      "function": "<genexpr>",
+      "primitive_calls": 208357,
+      "calls": 208357,
+      "self_seconds": 0.026505984000000003,
+      "cumulative_seconds": 0.036933778
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/oracle.py",
+      "line": 31,
+      "function": "canonical",
+      "primitive_calls": 6,
+      "calls": 6,
+      "self_seconds": 1.3975000000000001e-05,
+      "cumulative_seconds": 0.034290199
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method sys.getsizeof>",
+      "primitive_calls": 202291,
+      "calls": 202291,
+      "self_seconds": 0.034246353,
+      "cumulative_seconds": 0.034246353
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method math.isfinite>",
+      "primitive_calls": 512916,
+      "calls": 512916,
+      "self_seconds": 0.034193832,
+      "cumulative_seconds": 0.034193832
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'setdefault' of 'dict' objects>",
+      "primitive_calls": 278727,
+      "calls": 278727,
+      "self_seconds": 0.032806867,
+      "cumulative_seconds": 0.032806867
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.sorted>",
+      "primitive_calls": 87761,
+      "calls": 87761,
+      "self_seconds": 0.026967995,
+      "cumulative_seconds": 0.028637352
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'extend' of 'list' objects>",
+      "primitive_calls": 41784,
+      "calls": 41784,
+      "self_seconds": 0.016401147,
+      "cumulative_seconds": 0.02753896
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _hashlib.openssl_sha256>",
+      "primitive_calls": 41796,
+      "calls": 41796,
+      "self_seconds": 0.025678985,
+      "cumulative_seconds": 0.025678985
+    },
+    {
+      "file": "/runtime/compact_teacher_reader.py",
+      "line": 23,
+      "function": "expand",
+      "primitive_calls": 1000,
+      "calls": 1000,
+      "self_seconds": 0.000859247,
+      "cumulative_seconds": 0.022439352000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'decompress' of 'zlib.Decompress' objects>",
+      "primitive_calls": 1000,
+      "calls": 1000,
+      "self_seconds": 0.021192791000000002,
+      "cumulative_seconds": 0.021192791000000002
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/oracle.py",
+      "line": 157,
+      "function": "<genexpr>",
+      "primitive_calls": 17540,
+      "calls": 17540,
+      "self_seconds": 0.012997516,
+      "cumulative_seconds": 0.021087656
+    }
+  ],
+  "CPU_affinity": [
+    1
+  ],
+  "RAM_bytes": 2147483648,
+  "swap_bytes": 0,
+  "memory_peak_bytes": 94027776,
+  "source_pins": {
+    "job.py": "1fe91c3fe54317bae1c636057c9e366810ef66ad2519dce747c9a14d96d0404d",
+    "harness.py": "16932c64c6993eeeb3609e000a788088758d4dfb4f587c52c3690f35e018ffa9",
+    "numeric-contract.json": "104683d555f4093b24186a094cdaa5ad0f07ef9a5216378a1c05b583b5bc1584",
+    "oracle-sources.json": "b0f8a69a11f9a677f55470af50834f59dc3d0f8f632aa488893cd6d864e19a47",
+    "frozen_jump_json_cache_candidate.py": "c28971db3fb01df8aec91fc6c2ef101345e7cf8bf5ed14206af59062b1883709",
+    "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+    "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b"
+  },
+  "full_sequence_replayed": false,
+  "whole_oracle_timing_fraction_established": false,
+  "scientific_acceptance": false
+}

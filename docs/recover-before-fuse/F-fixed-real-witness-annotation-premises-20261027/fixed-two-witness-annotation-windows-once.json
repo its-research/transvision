@@ -1,0 +1,515 @@
+{
+  "at": "2026-10-27T06:27:31.301324+08:00",
+  "entry_sha256": "8f79eb6c66c7abc7af33f138a792068c58f984d4a107c9ef70c9b48530af09dc",
+  "archive": {
+    "path": "/Volumes/Data/test/recover-before-fuse/artifacts/spd-mht-k4-gt-source-recovery-20260929/V2X-Seq-SPD.zip",
+    "bytes": 234358463,
+    "sha256": "10bbf7130114e693cda8c99c6f3e0f88949b2224be9725a268cd5ee3825c97c1"
+  },
+  "source_evidence": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/protocol-eligible-real-train-witness-0001-135-20261025/complete-limited-case-evidence-index.json",
+      "sha256": "aac12d87187fc9f6cc3a243033e293f96194a7dea3a7bba5b434d743652103f1",
+      "bytes": 3089
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/protocol-eligible-real-train-witness-0001-135-20261025/posthoc-fixed-protocol-geometry/single-frame-conditional-geometric-diagnostic.json",
+      "sha256": "da7e5e147a4241f2fe6b375282ca401ef8ccc53791940cd00383d093266b1c42",
+      "bytes": 10641
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SPD-seed1337-full-train-GT-assignment-diagnostic-current.json",
+      "sha256": "c70e6fa7a02486e5bb118baac8a8b94916c21fe28fd241208c421c5c227abb36",
+      "bytes": 36104994
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/seed3407-protocol-eligible-witness-0001-16-20261025/complete-limited-case-evidence-index.json",
+      "sha256": "a9730b6662438ac1b1bf30fbe221a28633306d7c4ecac303a26137a7a8b82102",
+      "bytes": 5425
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/seed3407-protocol-eligible-witness-0001-16-20261025/posthoc-fixed-protocol-geometry/single-frame-conditional-geometric-diagnostic.json",
+      "sha256": "10893e6ac19e4aba0f1507cb4dc418d430a23ca1cad26b881555dbd6c857c6e7",
+      "bytes": 5856
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SPD-seed3407-full-train-GT-assignment-diagnostic-current.json",
+      "sha256": "b8be30dc8be87267d41e0d892a46f527b9fb487fb04ab134fc2932d3330e7752",
+      "bytes": 38139684
+    }
+  ],
+  "cases": [
+    {
+      "seed": 1337,
+      "sequence": "0001",
+      "event": 135,
+      "fixed_case_index_sha256": "aac12d87187fc9f6cc3a243033e293f96194a7dea3a7bba5b434d743652103f1",
+      "existing_recovered_output_to_GT_geometric_links": [
+        {
+          "prediction_id": "0001:57985a044e800cfaa2f88797",
+          "GT_id": "002945",
+          "distance_m": 1.7125013241848006
+        }
+      ],
+      "unmatched_recovered_outputs_not_assigned_a_GT": true,
+      "annotation_window": [
+        {
+          "event": 132,
+          "frame": "000354",
+          "archive_member": "V2X-Seq-SPD/cooperative/label/000354.json",
+          "member_bytes": 11660,
+          "member_sha256": "cbe4b9be4d237363000c67e96b077c9a70d15a5886478d5b8b2f1683f17ec6f4",
+          "targets": [
+            {
+              "GT_track_id": "002945",
+              "present": true,
+              "original_annotation_fields": {
+                "type": "Car",
+                "occluded_state": 0,
+                "truncated_state": 2,
+                "from_side": "inf",
+                "veh_track_id": "-1",
+                "inf_track_id": "001600",
+                "veh_frame_id": "000354",
+                "inf_frame_id": "000356",
+                "veh_pointcloud_timestamp": "1626155301381869",
+                "inf_pointcloud_timestamp": "1626155301351314",
+                "2d_box": {
+                  "xmin": 737.719913,
+                  "ymin": 712.730596,
+                  "xmax": 3227.912989,
+                  "ymax": 2830.803764
+                }
+              },
+              "fields_missing": []
+            }
+          ]
+        },
+        {
+          "event": 133,
+          "frame": "000355",
+          "archive_member": "V2X-Seq-SPD/cooperative/label/000355.json",
+          "member_bytes": 10973,
+          "member_sha256": "5e86e9259d6cec7018653e2fe6a38c276b2ba8b173d0a83d912a0b155d8d83ff",
+          "targets": [
+            {
+              "GT_track_id": "002945",
+              "present": true,
+              "original_annotation_fields": {
+                "type": "Car",
+                "occluded_state": 0,
+                "truncated_state": 0,
+                "from_side": "inf",
+                "veh_track_id": "-1",
+                "inf_track_id": "001600",
+                "veh_frame_id": "000355",
+                "inf_frame_id": "000357",
+                "veh_pointcloud_timestamp": "1626155301481805",
+                "inf_pointcloud_timestamp": "1626155301461355",
+                "2d_box": {
+                  "xmin": 769.77179,
+                  "ymin": 736.365491,
+                  "xmax": 3587.671194,
+                  "ymax": 3083.951305
+                }
+              },
+              "fields_missing": []
+            }
+          ]
+        },
+        {
+          "event": 134,
+          "frame": "000356",
+          "archive_member": "V2X-Seq-SPD/cooperative/label/000356.json",
+          "member_bytes": 10969,
+          "member_sha256": "f8f98bd49466384509bd5bbe0d2a5220c76ebc2f61c2b87df770a8e5fa8b7866",
+          "targets": [
+            {
+              "GT_track_id": "002945",
+              "present": true,
+              "original_annotation_fields": {
+                "type": "Car",
+                "occluded_state": 0,
+                "truncated_state": 0,
+                "from_side": "inf",
+                "veh_track_id": "-1",
+                "inf_track_id": "001600",
+                "veh_frame_id": "000356",
+                "inf_frame_id": "000358",
+                "veh_pointcloud_timestamp": "1626155301581795",
+                "inf_pointcloud_timestamp": "1626155301559938",
+                "2d_box": {
+                  "xmin": 851.353605,
+                  "ymin": 791.409308,
+                  "xmax": 4208.888281,
+                  "ymax": 3433.206467
+                }
+              },
+              "fields_missing": []
+            }
+          ]
+        },
+        {
+          "event": 135,
+          "frame": "000357",
+          "archive_member": "V2X-Seq-SPD/cooperative/label/000357.json",
+          "member_bytes": 10965,
+          "member_sha256": "1b4d700b694aae6a45aa9bfa8939385e2dbe45cb3ffd3fcd69956efbe8967365",
+          "targets": [
+            {
+              "GT_track_id": "002945",
+              "present": true,
+              "original_annotation_fields": {
+                "type": "Car",
+                "occluded_state": 0,
+                "truncated_state": 0,
+                "from_side": "inf",
+                "veh_track_id": "-1",
+                "inf_track_id": "001600",
+                "veh_frame_id": "000357",
+                "inf_frame_id": "000360",
+                "veh_pointcloud_timestamp": "1626155301681822",
+                "inf_pointcloud_timestamp": "1626155301665954",
+                "2d_box": {
+                  "xmin": 963.023273,
+                  "ymin": 856.240394,
+                  "xmax": 5194.929482,
+                  "ymax": 3956.17064
+                }
+              },
+              "fields_missing": []
+            }
+          ]
+        }
+      ],
+      "target_summaries": [
+        {
+          "GT_track_id": "002945",
+          "present_all_four_annotations": true,
+          "raw_occluded_state_sequence": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "raw_truncated_state_sequence": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "source_side_sequence": [
+            "inf",
+            "inf",
+            "inf",
+            "inf"
+          ]
+        }
+      ],
+      "existing_selected_match_count": 13,
+      "existing_control_match_count": 13,
+      "new_matching_or_alternate_trajectory_executed": false
+    },
+    {
+      "seed": 3407,
+      "sequence": "0001",
+      "event": 16,
+      "fixed_case_index_sha256": "a9730b6662438ac1b1bf30fbe221a28633306d7c4ecac303a26137a7a8b82102",
+      "existing_recovered_output_to_GT_geometric_links": [
+        {
+          "prediction_id": "0001:3bf6bd0971dd636c85fa5cd7",
+          "GT_id": "002876",
+          "distance_m": 1.3882081468761378
+        },
+        {
+          "prediction_id": "0001:df397321407c93007253f57b",
+          "GT_id": "002872",
+          "distance_m": 0.6735448551682488
+        }
+      ],
+      "unmatched_recovered_outputs_not_assigned_a_GT": true,
+      "annotation_window": [
+        {
+          "event": 13,
+          "frame": "000224",
+          "archive_member": "V2X-Seq-SPD/cooperative/label/000224.json",
+          "member_bytes": 18622,
+          "member_sha256": "243e8c72c4a9fb78db4f7b4ea04485b7f8d707da80934fc1857c51c0e43705d8",
+          "targets": [
+            {
+              "GT_track_id": "002872",
+              "present": true,
+              "original_annotation_fields": {
+                "type": "Car",
+                "occluded_state": 1,
+                "truncated_state": 0,
+                "from_side": "veh",
+                "veh_track_id": "009961",
+                "inf_track_id": "-1",
+                "veh_frame_id": "000224",
+                "inf_frame_id": "000227",
+                "veh_pointcloud_timestamp": "1626155288382403",
+                "inf_pointcloud_timestamp": "1626155288376021",
+                "2d_box": {
+                  "xmin": 714.1521,
+                  "ymin": 581.426086,
+                  "xmax": 837.27948,
+                  "ymax": 652.91394
+                }
+              },
+              "fields_missing": []
+            },
+            {
+              "GT_track_id": "002876",
+              "present": true,
+              "original_annotation_fields": {
+                "type": "Car",
+                "occluded_state": 1,
+                "truncated_state": 0,
+                "from_side": "veh",
+                "veh_track_id": "009957",
+                "inf_track_id": "-1",
+                "veh_frame_id": "000224",
+                "inf_frame_id": "000227",
+                "veh_pointcloud_timestamp": "1626155288382403",
+                "inf_pointcloud_timestamp": "1626155288376021",
+                "2d_box": {
+                  "xmin": 848.032166,
+                  "ymin": 572.852966,
+                  "xmax": 906.56952,
+                  "ymax": 611.853943
+                }
+              },
+              "fields_missing": []
+            }
+          ]
+        },
+        {
+          "event": 14,
+          "frame": "000225",
+          "archive_member": "V2X-Seq-SPD/cooperative/label/000225.json",
+          "member_bytes": 21347,
+          "member_sha256": "94636715b226c5e5448d1591d4208e66f1d724d2375f706201b5a90ebc76833e",
+          "targets": [
+            {
+              "GT_track_id": "002872",
+              "present": true,
+              "original_annotation_fields": {
+                "type": "Car",
+                "occluded_state": 1,
+                "truncated_state": 0,
+                "from_side": "veh",
+                "veh_track_id": "009961",
+                "inf_track_id": "-1",
+                "veh_frame_id": "000225",
+                "inf_frame_id": "000228",
+                "veh_pointcloud_timestamp": "1626155288481932",
+                "inf_pointcloud_timestamp": "1626155288458901",
+                "2d_box": {
+                  "xmin": 651.024475,
+                  "ymin": 583.453125,
+                  "xmax": 807.960998,
+                  "ymax": 675.49054
+                }
+              },
+              "fields_missing": []
+            },
+            {
+              "GT_track_id": "002876",
+              "present": true,
+              "original_annotation_fields": {
+                "type": "Car",
+                "occluded_state": 1,
+                "truncated_state": 0,
+                "from_side": "veh",
+                "veh_track_id": "009957",
+                "inf_track_id": "-1",
+                "veh_frame_id": "000225",
+                "inf_frame_id": "000228",
+                "veh_pointcloud_timestamp": "1626155288481932",
+                "inf_pointcloud_timestamp": "1626155288458901",
+                "2d_box": {
+                  "xmin": 831.308472,
+                  "ymin": 572.971252,
+                  "xmax": 898.47638,
+                  "ymax": 619.721557
+                }
+              },
+              "fields_missing": []
+            }
+          ]
+        },
+        {
+          "event": 15,
+          "frame": "000226",
+          "archive_member": "V2X-Seq-SPD/cooperative/label/000226.json",
+          "member_bytes": 21319,
+          "member_sha256": "44605980d10a4581cd2b202fe85144f45a7bee34579990974a6ed7cfcde48e5d",
+          "targets": [
+            {
+              "GT_track_id": "002872",
+              "present": true,
+              "original_annotation_fields": {
+                "type": "Car",
+                "occluded_state": 1,
+                "truncated_state": 0,
+                "from_side": "veh",
+                "veh_track_id": "009961",
+                "inf_track_id": "-1",
+                "veh_frame_id": "000226",
+                "inf_frame_id": "000229",
+                "veh_pointcloud_timestamp": "1626155288581861",
+                "inf_pointcloud_timestamp": "1626155288551118",
+                "2d_box": {
+                  "xmin": 608.42157,
+                  "ymin": 584.89447,
+                  "xmax": 792.000549,
+                  "ymax": 690.413269
+                }
+              },
+              "fields_missing": []
+            },
+            {
+              "GT_track_id": "002876",
+              "present": true,
+              "original_annotation_fields": {
+                "type": "Car",
+                "occluded_state": 1,
+                "truncated_state": 0,
+                "from_side": "veh",
+                "veh_track_id": "009957",
+                "inf_track_id": "-1",
+                "veh_frame_id": "000226",
+                "inf_frame_id": "000229",
+                "veh_pointcloud_timestamp": "1626155288581861",
+                "inf_pointcloud_timestamp": "1626155288551118",
+                "2d_box": {
+                  "xmin": 823.669678,
+                  "ymin": 573.102966,
+                  "xmax": 893.772339,
+                  "ymax": 621.747619
+                }
+              },
+              "fields_missing": []
+            }
+          ]
+        },
+        {
+          "event": 16,
+          "frame": "000227",
+          "archive_member": "V2X-Seq-SPD/cooperative/label/000227.json",
+          "member_bytes": 20648,
+          "member_sha256": "c2113b5a3d3c418dfc8272771cee78e9523fb5ff4e574fe3686155bb1e6faf85",
+          "targets": [
+            {
+              "GT_track_id": "002872",
+              "present": true,
+              "original_annotation_fields": {
+                "type": "Car",
+                "occluded_state": 1,
+                "truncated_state": 0,
+                "from_side": "veh",
+                "veh_track_id": "009961",
+                "inf_track_id": "-1",
+                "veh_frame_id": "000227",
+                "inf_frame_id": "000230",
+                "veh_pointcloud_timestamp": "1626155288681846",
+                "inf_pointcloud_timestamp": "1626155288663438",
+                "2d_box": {
+                  "xmin": 493.632324,
+                  "ymin": 591.235535,
+                  "xmax": 746.444519,
+                  "ymax": 716.721924
+                }
+              },
+              "fields_missing": []
+            },
+            {
+              "GT_track_id": "002876",
+              "present": true,
+              "original_annotation_fields": {
+                "type": "Car",
+                "occluded_state": 1,
+                "truncated_state": 0,
+                "from_side": "veh",
+                "veh_track_id": "009957",
+                "inf_track_id": "-1",
+                "veh_frame_id": "000227",
+                "inf_frame_id": "000230",
+                "veh_pointcloud_timestamp": "1626155288681846",
+                "inf_pointcloud_timestamp": "1626155288663438",
+                "2d_box": {
+                  "xmin": 798.382813,
+                  "ymin": 575.100281,
+                  "xmax": 882.827637,
+                  "ymax": 633.060547
+                }
+              },
+              "fields_missing": []
+            }
+          ]
+        }
+      ],
+      "target_summaries": [
+        {
+          "GT_track_id": "002872",
+          "present_all_four_annotations": true,
+          "raw_occluded_state_sequence": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "raw_truncated_state_sequence": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_side_sequence": [
+            "veh",
+            "veh",
+            "veh",
+            "veh"
+          ]
+        },
+        {
+          "GT_track_id": "002876",
+          "present_all_four_annotations": true,
+          "raw_occluded_state_sequence": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "raw_truncated_state_sequence": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_side_sequence": [
+            "veh",
+            "veh",
+            "veh",
+            "veh"
+          ]
+        }
+      ],
+      "existing_selected_match_count": 3,
+      "existing_control_match_count": 3,
+      "new_matching_or_alternate_trajectory_executed": false
+    }
+  ],
+  "selection": "Reuse the two previously frozen first protocol-eligible train witnesses; no effect-based rescreening",
+  "raw_occlusion_code_semantics_newly_asserted": false,
+  "camera_annotation_codes_equated_to_LiDAR_invisibility": false,
+  "occlusion_caused_recovery_proven": false,
+  "physical_crossing_proven": false,
+  "causal_recovery_advantage_proven": false,
+  "GT_fed_to_model_or_tracker": false,
+  "new_model_matching_or_replay_executed": false,
+  "full_F_accepted": false,
+  "full_A_K_complete": false,
+  "scope": "Original annotation field presence/history under source SHA, not proof of physical visibility mechanism or recovery benefit."
+}

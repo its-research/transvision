@@ -1,0 +1,52 @@
+{
+  "observed_at": "2026-11-30T00:20:32.942121+08:00",
+  "group": 6,
+  "source_files": {
+    "repository": "https://github.com/eddyhkchiu/DMSTrack",
+    "commit": "d3b9949499c8e68ea33060873bd1cb95b6d4d323",
+    "files": {
+      "AB3DMOT/scripts/KITTI/evaluate.py": "a009b926cffbc396c9a131392b47623e32aacc268acc3d4c3c99b3b9e64d39de",
+      "AB3DMOT/scripts/KITTI/munkres.py": "9662d22a7e9d148af696c0e26a4b0f349f236c16fd533243d579f0dd3dde8cbc",
+      "AB3DMOT/scripts/KITTI/mailpy.py": "f268398d772297175df09defb73e863c4f15977983c2337385b7c838c8cb5520",
+      "AB3DMOT/AB3DMOT_libs/dist_metrics.py": "049adbe586811d7b158b0f8d4548178e8d52aafed7013a0917f3f2615e0786c5",
+      "AB3DMOT/AB3DMOT_libs/box.py": "0c7a9d2f16743b912d7024e3756c7b847a21bcae4f7ac086afa0a09bc2ac7268",
+      "AB3DMOT/AB3DMOT_libs/kitti_oxts.py": "1165ec524c593f20d916dd3a46096db0d58bfd5e333249bd602d51635a1f0867",
+      "AB3DMOT/scripts/KITTI/v2v4real_val_evaluate_tracking.seqmap.val": "840783eed9ab01cdd359015b03ef9b9ba0f867a1ab78882e7dd2d8323f8d1c5f"
+    }
+  },
+  "qualification_source_sha256": "a813c6416b6bada3d5186dee8bba2f7e2ca577c6f2de09ce12f9d86940335f29",
+  "full_cohort": false,
+  "retained_input_frames": 18,
+  "source_predictions_sha256": "92eac6aa8fe785939602db240fba83ffd695459ee578b53a582e24ad680192e5",
+  "source_ground_truth_sha256": "101f41ef28773aa88046288140a035aacd423bb55eb0eb5c146824ab37857833",
+  "results": {
+    "original": {
+      "metrics": {
+        "sAMOTA": 0.5380685204513049,
+        "AMOTA": 0.17849999999999996,
+        "AMOTP": 0.5492465499628929
+      },
+      "seconds": 14.085843875072896,
+      "overlap_counts": null,
+      "summary_sha256": {
+        "AB3DMOT/results/v2v4real/rbf_vehicle/summary_car_average_eval3D.txt": "6bbc8749bc21d7e44744b49244c9901cb60cc6b2939d4fb2bc58145980123264"
+      }
+    },
+    "reuse": {
+      "metrics": {
+        "sAMOTA": 0.5380685204513049,
+        "AMOTA": 0.17849999999999996,
+        "AMOTP": 0.5492465499628929
+      },
+      "seconds": 3.7612329171970487,
+      "overlap_counts": {
+        "matrix_bytes": 768330,
+        "original_calls": 85370,
+        "hits": 988463
+      },
+      "summary_sha256": {
+        "AB3DMOT/results/v2v4real/rbf_vehicle/summary_car_average_eval3D.txt": "6bbc8749bc21d7e44744b49244c9901cb60cc6b2939d4fb2bc58145980123264"
+      }
+    }
+  }
+}

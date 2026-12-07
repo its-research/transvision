@@ -1,0 +1,380 @@
+{
+  "checked_at": "2026-10-20T17:52:22.935561+00:00",
+  "sources": {
+    "SparseCoop-issues": {
+      "url": "https://api.github.com/repos/wang-jh18-SVM/SparseCoop/issues?state=all&per_page=100",
+      "status": 200,
+      "bytes": 10981,
+      "sha256": "a80ec01f30419504d7d38ccb429d9ab55e1d0327555b68ae9f2f7d5650d48694",
+      "issues": [
+        {
+          "number": 3,
+          "title": "单端智能体的效果要好很多的问题",
+          "state": "open",
+          "url": "https://github.com/wang-jh18-SVM/SparseCoop/issues/3",
+          "updated_at": "2026-09-15T09:57:14Z",
+          "body": "作者您好，我们在进行协同训练之前对UAV和UGV端分别进行训练得到的追踪和检测指标大幅高于论文指标，并且单端的指标好于协同效果。请问作者在训练中有无遇到类似问题，是否正常。",
+          "comments": []
+        },
+        {
+          "number": 2,
+          "title": "AMOTA结果跑出来比论文报告的要高",
+          "state": "open",
+          "url": "https://github.com/wang-jh18-SVM/SparseCoop/issues/2",
+          "updated_at": "2026-10-10T07:55:27Z",
+          "body": "您好，我复现了您的代码，跑出来的AP是0.521，AMOTA是0.489。AMOTA比您在论文中报告的0.421高不少，请问这是正常的吗？\n\n<img width=\"1248\" height=\"569\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/810b1257-dc75-45e1-9abb-c8a1da213814\" />\n\n<img width=\"1247\" height=\"669\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/d54cda8f-6350-441d-a799-c5a2b69319b6\" />\n\n我没有修改您的代码，运行命令分别是：\n### train single side models\nbash local_train.sh projects/configs/V2X-Seq-SPD-2hz/vehicle-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py\nbash local_train.sh projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py\n### test infrastructure side model and save queries\nbash local_test.sh projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e_no_aug_eval_train_dn.py work_dirs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e/latest.pth\nbash local_test.sh projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e_no_aug_eval.py work_dirs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e/latest.pth\n### train cooperative model (remember to update the load_from param in config file)\nbash local_train.sh projects/configs/V2X-Seq-SPD-2hz/cooperative/sparsecoop_v1-4_r50_544x960_bs4x8_48e_no_aug_co153CT.py\n### test cooperative model \nbash local_test.sh projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e_no_aug_eval.py \nwork_dirs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e/latest.pth\n\n提前感谢您的回答！",
+          "comments": [
+            {
+              "author": "xifen523",
+              "created_at": "2026-06-14T12:16:23Z",
+              "body": "> 您好，我复现了您的代码，跑出来的AP是0.521，AMOTA是0.489。AMOTA比您在论文中报告的0.421高明显，请问这是正常的吗？\n> \n> <img alt=\"图像\" width=\"1248\" height=\"569\" src=\"https://private-user-images.githubusercontent.com/73625705/604812897-810b1257-dc75-45e1-9abb-c8a1da213814.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODE0Mzk1ODEsIm5iZiI6MTc4MTQzOTI4MSwicGF0aCI6Ii83MzYyNTcwNS82MDQ4MTI4OTctODEwYjEyNTctZGM3NS00NWUxLTlhYmItYzhhMWRhMjEzODE0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA2MTQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNjE0VDEyMTQ0MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTgwNmM3MTcwZmQzYmExZTVlMWRmOTVmMDg0ZDM1ODA5YzJjOWI3ODI1YjU2ZjM0OTMyZmQ1NTE0MjQyNWY0NWImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.xr-fQTagN7Y2e0rmh24GBpfbi63Rd5ppIs8PEyZV6O0\"> <img alt=\"图像\" width=\"1247\" height=\"669\" src=\"https://private-user-images.githubusercontent.com/73625705/604813096-d54cda8f-6350-441d-a799-c5a2b69319b6.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODE0Mzk1ODEsIm5iZiI6MTc4MTQzOTI4MSwicGF0aCI6Ii83MzYyNTcwNS82MDQ4MTMwOTYtZDU0Y2RhOGYtNjM1MC00NDFkLWE3OTktYzVhMmI2OTMxOWI2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA2MTQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNjE0VDEyMTQ0MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWQ0MTVmZTY2NGMzYzBhNzVmZjE0NjgzZDNhZmRjNmZmMzU1YzUyMjA3YWRiYmNmYzgxZGYwNzk2MjUzZjYwYTAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.V9eV6F8D5hHxSudhJqMin28266u7dbzVN--XK1UvjUs\">\n> 我没有修改您的代码，运行命令分别是：\n> \n> ### 单侧模型列车\n> bash local_train.sh projects/configs/V2X-Seq-SPD-2hz/vehicle-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py bash local_train.sh projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py\n> \n> ### 测试基础设施侧模型并保存查询\n> bash local_test.sh projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e_no_aug_eval_train_dn.py work_dirs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e/latest.pth bash local_test.sh projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e_no_aug_eval.py work_dirs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e/latest.pth\n> \n> ### 训练协同模型（请记住更新配置文件中的 load_from 参数）\n> bash local_train.sh projects/configs/V2X-Seq-SPD-2hz/cooperative/sparsecoop_v1-4_r50_544x960_bs4x8_48e_no_aug_co153CT.py\n> \n> ### 测试合作模式\n> bash local_test.sh projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e_no_aug_eval.py work_dirs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e/latest.pth\n> \n> 提前感谢您的答复！\n\n我感觉这个可能是配置不一样导致的，你现在用的是什么设备跑的？我现在用一张4090复现，发现有一些问题，车端好像结果非常差，wechat:18873492052  有机会可以交流一下",
+              "url": "https://github.com/wang-jh18-SVM/SparseCoop/issues/2#issuecomment-4701714136"
+            },
+            {
+              "author": "Nicole1233m",
+              "created_at": "2026-07-01T11:22:17Z",
+              "body": "> 您好，我复现了您的代码，跑出来的AP是0.521，AMOTA是0.489。AMOTA比您在论文中报告的0.421高不少，请问这是正常的吗？\n> \n> <img alt=\"Image\" width=\"1248\" height=\"569\" src=\"https://private-user-images.githubusercontent.com/73625705/604812897-810b1257-dc75-45e1-9abb-c8a1da213814.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODI5MDUxNDMsIm5iZiI6MTc4MjkwNDg0MywicGF0aCI6Ii83MzYyNTcwNS82MDQ4MTI4OTctODEwYjEyNTctZGM3NS00NWUxLTlhYmItYzhhMWRhMjEzODE0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA3MDElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNzAxVDExMjA0M1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTJlYzkwYWYwZmIxOTUxNGRmNzc0MDNkMzhkOTQ1N2YxMmQ4YjJlN2U2MDMzM2IyMjU4Njk3YzdjNGUwYmI0YzQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.W2q9QwJXTBRllwAwM3RL-ZD8zpkNJmVbLrSBhIoH2OU\"> <img alt=\"Image\" width=\"1247\" height=\"669\" src=\"https://private-user-images.githubusercontent.com/73625705/604813096-d54cda8f-6350-441d-a799-c5a2b69319b6.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODI5MDUxNDMsIm5iZiI6MTc4MjkwNDg0MywicGF0aCI6Ii83MzYyNTcwNS82MDQ4MTMwOTYtZDU0Y2RhOGYtNjM1MC00NDFkLWE3OTktYzVhMmI2OTMxOWI2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA3MDElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNzAxVDExMjA0M1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPThkODJkMzQyYzM3NmIwYjY2Y2ZiNmE0YWJkMjE0MWJkOTI0ZDIzZjdiNWZjZTdmMTg4YmFiMmIzODkwODVkMzcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.E9QZu7Nc0NMwnWkNW1NBNOthDtWxr1jsYuWjBvZi6w4\">\n> 我没有修改您的代码，运行命令分别是：\n> \n> ### train single side models\n> bash local_train.sh projects/configs/V2X-Seq-SPD-2hz/vehicle-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py bash local_train.sh projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py\n> \n> ### test infrastructure side model and save queries\n> bash local_test.sh projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e_no_aug_eval_train_dn.py work_dirs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e/latest.pth bash local_test.sh projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e_no_aug_eval.py work_dirs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e/latest.pth\n> \n> ### train cooperative model (remember to update the load_from param in config file)\n> bash local_train.sh projects/configs/V2X-Seq-SPD-2hz/cooperative/sparsecoop_v1-4_r50_544x960_bs4x8_48e_no_aug_co153CT.py\n> \n> ### test cooperative model\n> bash local_test.sh projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e_no_aug_eval.py work_dirs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e/latest.pth\n> \n> 提前感谢您的回答！\n\n你好，我也没有修改代码，按照作者的步骤，在4090上复现，结果和你的相差很大哎，car AP=0.500，AMOTA=0.369\n",
+              "url": "https://github.com/wang-jh18-SVM/SparseCoop/issues/2#issuecomment-4853864114"
+            },
+            {
+              "author": "zzyadad",
+              "created_at": "2026-09-15T09:58:27Z",
+              "body": "您在训练单端模型验证时是否会出现指标很高的情况呢？",
+              "url": "https://github.com/wang-jh18-SVM/SparseCoop/issues/2#issuecomment-5678260275"
+            },
+            {
+              "author": "xifen523",
+              "created_at": "2026-10-10T07:29:21Z",
+              "body": "> 3\\. 您在训练单端模型验证时是否会出现指标很高的情况呢？您在训练单端模型验证时是否会出现指标很高的情况？\n\n好像car端的效果很差\n",
+              "url": "https://github.com/wang-jh18-SVM/SparseCoop/issues/2#issuecomment-6095128088"
+            },
+            {
+              "author": "zzyadad",
+              "created_at": "2026-10-10T07:45:03Z",
+              "body": "我在单端训练时，出现过指标高于协同的结果\n 张正阳\n***@***.***\n\n\n\n\n---- 回复的原邮件 ----\n发件人 xifen ***@***.***> 发送日期 2026年10月10日 15:29 收件人 wang-jh18-SVM/SparseCoop ***@***.***> 抄送人 ZhangZhengyang ***@***.***>,\nComment ***@***.***> 主题 Re: [wang-jh18-SVM/SparseCoop] AMOTA结果跑出来比论文报告的要高 (Issue #2)  \nxifen523 left a comment (wang-jh18-SVM/SparseCoop#2)\n3. 您在训练单端模型验证时是否会出现指标很高的情况呢？您在训练单端模型验证时是否会出现指标很高的情况？\n好像car端的效果很差\n—\nReply to this email directly, view it on GitHub, or unsubscribe.\nTriage notifications, keep track of coding agent tasks and review pull requests on the go with GitHub Mobile for iOS and Android. Download it today!\n You are receiving this because you commented.Message ID: ***@***.***>\n\n\n\n",
+              "url": "https://github.com/wang-jh18-SVM/SparseCoop/issues/2#issuecomment-6095251058"
+            },
+            {
+              "author": "xifen523",
+              "created_at": "2026-10-10T07:51:52Z",
+              "body": "> 5\\. 我在单端训练时，出现过指标高于协同的结果\n>      张正阳\n>     ***@***.***\n>     […](#)\n>     ---- 回复的原邮件 ----\n>     发件人 xifen ***@***.***> 发送日期 2026年10月10日 15:29 收件人 wang-jh18-SVM/SparseCoop ***@***.***> 抄送人 ZhangZhengyang ***@***.***>,\n>     Comment ***@***.***> 主题 Re: [wang-jh18-SVM/SparseCoop] AMOTA结果跑出来比论文报告的要高 (Issue [#2](https://github.com/wang-jh18-SVM/SparseCoop/issues/2))\n>     xifen523 left a comment ([wang-jh18-SVM/SparseCoop#2](https://github.com/wang-jh18-SVM/SparseCoop/issues/2))\n>     3. 您在训练单端模型验证时是否会出现指标很高的情况呢？您在训练单端模型验证时是否会出现指标很高的情况？\n>     好像car端的效果很差\n>     —\n>     Reply to this email directly, view it on GitHub, or unsubscribe.\n>     Triage notifications, keep track of coding agent tasks and review pull requests on the go with GitHub Mobile for iOS and Android. Download it today!\n>      You are receiving this because you commented.Message ID: ***@***.***>\n\n好像是这样的  感觉代码有一些问题",
+              "url": "https://github.com/wang-jh18-SVM/SparseCoop/issues/2#issuecomment-6095307490"
+            },
+            {
+              "author": "zzyadad",
+              "created_at": "2026-10-10T07:55:26Z",
+              "body": "难道是实际意义大于指标？\n 张正阳\n***@***.***\n\n\n\n\n---- 回复的原邮件 ----\n发件人 xifen ***@***.***> 发送日期 2026年10月10日 15:52 收件人 wang-jh18-SVM/SparseCoop ***@***.***> 抄送人 ZhangZhengyang ***@***.***>,\nComment ***@***.***> 主题 Re: [wang-jh18-SVM/SparseCoop] AMOTA结果跑出来比论文报告的要高 (Issue #2)  \nxifen523 left a comment (wang-jh18-SVM/SparseCoop#2)\n5. 我在单端训练时，出现过指标高于协同的结果\n 张正阳\n @.***\n …\n ---- 回复的原邮件 ----\n 发件人 xifen @.> 发送日期 2026年10月10日 15:29 收件人 wang-jh18-SVM/SparseCoop @.> 抄送人 ZhangZhengyang @.>,\n Comment @.> 主题 Re: [wang-jh18-SVM/SparseCoop] AMOTA结果跑出来比论文报告的要高 (Issue #2)\n xifen523 left a comment (wang-jh18-SVM/SparseCoop#2)\n 3. 您在训练单端模型验证时是否会出现指标很高的情况呢？您在训练单端模型验证时是否会出现指标很高的情况？\n 好像car端的效果很差\n —\n Reply to this email directly, view it on GitHub, or unsubscribe.\n Triage notifications, keep track of coding agent tasks and review pull requests on the go with GitHub Mobile for iOS and Android. Download it today!\n You are receiving this because you commented.Message ID: @.***>\n好像是这样的 感觉代码有一些问题\n—\nReply to this email directly, view it on GitHub, or unsubscribe.\nTriage notifications, keep track of coding agent tasks and review pull requests on the go with GitHub Mobile for iOS and Android. Download it today!\n You are receiving this because you commented.Message ID: ***@***.***>\n\n\n\n",
+              "url": "https://github.com/wang-jh18-SVM/SparseCoop/issues/2#issuecomment-6095342774"
+            }
+          ],
+          "comments_read_status": 200
+        },
+        {
+          "number": 1,
+          "title": "Inquire about SparseCoop code release and Hugging Face hosting",
+          "state": "open",
+          "url": "https://github.com/wang-jh18-SVM/SparseCoop/issues/1",
+          "updated_at": "2025-12-13T05:54:38Z",
+          "body": "Hi @wang-jh18-SVM 🤗\n\nI'm Niels and work as part of the open-source team at Hugging Face. I discovered your work \"SparseCoop: Cooperative Perception with Kinematic-Grounded Queries\" through Hugging Face's daily papers: https://huggingface.co/papers/2512.06838.\n\nThe paper mentions in its abstract that \"Code is available at this https URL\" (`https://github.com/wang-jh18-SVM/SparseCoop`), but it appears the GitHub repository currently returns a 404 error for its README content, suggesting the code might not yet be publicly accessible. Could you please let us know if there's an updated link or if the code release for SparseCoop is planned for a later date?\n\nOnce your code and the associated SparseCoop model checkpoints (for 3D detection and tracking) are publicly available, we would be delighted to help you host them on https://huggingface.co/models. Hosting on Hugging Face will give your work more visibility and enable better discoverability. We can add relevant tags (such as `object-detection`) to the model cards, link them directly to your paper page, and more.\n\nIf you're interested in hosting your model, here's a guide: https://huggingface.co/docs/hub/models-uploading. For custom PyTorch models, the [PyTorchModelHubMixin](https://huggingface.co/docs/huggingface_hub/package_reference/mixins#huggingface_hub.PyTorchModelHubMixin) class makes it easy to integrate `from_pretrained` and `push_to_hub` functionalities.\n\nAfter uploaded, we can also link the models to your paper page (read [here](https://huggingface.co/docs/hub/en/model-cards#linking-a-paper)) so people can easily discover them. Additionally, you could consider building a demo for your model on [Spaces](https://huggingface.co/spaces), and we can provide a ZeroGPU [grant](https://huggingface.co/docs/hub/en/spaces-gpus#community-gpu-grants) for free A100 GPUs.\n\nLet me know if you're interested or need any guidance!\n\nKind regards,\n\nNiels",
+          "comments": []
+        }
+      ]
+    },
+    "SparseCoop-releases": {
+      "url": "https://api.github.com/repos/wang-jh18-SVM/SparseCoop/releases?per_page=100",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "releases": []
+    },
+    "author-repositories": {
+      "url": "https://api.github.com/users/wang-jh18-SVM/repos?per_page=100",
+      "status": 200,
+      "bytes": 307959,
+      "sha256": "9e23bb5079e9f30a45e8f943cf8cb9c92e955db11ae3a4dbf4f290e7d33e7967",
+      "repositories": [
+        {
+          "name": "actioncodec",
+          "url": "https://github.com/wang-jh18-SVM/actioncodec",
+          "updated_at": "2026-05-11T12:01:31Z"
+        },
+        {
+          "name": "Bench2Drive",
+          "url": "https://github.com/wang-jh18-SVM/Bench2Drive",
+          "updated_at": "2025-09-26T12:44:37Z"
+        },
+        {
+          "name": "Bench2DriveZoo",
+          "url": "https://github.com/wang-jh18-SVM/Bench2DriveZoo",
+          "updated_at": "2024-09-19T07:59:37Z"
+        },
+        {
+          "name": "BEVDet",
+          "url": "https://github.com/wang-jh18-SVM/BEVDet",
+          "updated_at": "2024-08-23T09:28:58Z"
+        },
+        {
+          "name": "BEVFormer",
+          "url": "https://github.com/wang-jh18-SVM/BEVFormer",
+          "updated_at": "2023-10-08T08:15:04Z"
+        },
+        {
+          "name": "BEVFusion",
+          "url": "https://github.com/wang-jh18-SVM/BEVFusion",
+          "updated_at": "2023-06-13T18:01:47Z"
+        },
+        {
+          "name": "bidireaction-trajectory-prediction",
+          "url": "https://github.com/wang-jh18-SVM/bidireaction-trajectory-prediction",
+          "updated_at": "2022-05-29T17:47:44Z"
+        },
+        {
+          "name": "claude-code",
+          "url": "https://github.com/wang-jh18-SVM/claude-code",
+          "updated_at": "2026-04-02T00:20:50Z"
+        },
+        {
+          "name": "cross_view_transformers",
+          "url": "https://github.com/wang-jh18-SVM/cross_view_transformers",
+          "updated_at": "2023-06-19T06:32:44Z"
+        },
+        {
+          "name": "DAIR-V2X",
+          "url": "https://github.com/wang-jh18-SVM/DAIR-V2X",
+          "updated_at": "2024-07-19T09:30:48Z"
+        },
+        {
+          "name": "Depth-Anything-V2",
+          "url": "https://github.com/wang-jh18-SVM/Depth-Anything-V2",
+          "updated_at": "2024-10-04T06:44:31Z"
+        },
+        {
+          "name": "detectron2",
+          "url": "https://github.com/wang-jh18-SVM/detectron2",
+          "updated_at": "2023-10-15T08:06:01Z"
+        },
+        {
+          "name": "Dual-Radar",
+          "url": "https://github.com/wang-jh18-SVM/Dual-Radar",
+          "updated_at": "2023-11-08T08:25:53Z"
+        },
+        {
+          "name": "EchoFusion",
+          "url": "https://github.com/wang-jh18-SVM/EchoFusion",
+          "updated_at": "2024-01-02T13:17:51Z"
+        },
+        {
+          "name": "EMIFF",
+          "url": "https://github.com/wang-jh18-SVM/EMIFF",
+          "updated_at": "2024-09-13T14:24:48Z"
+        },
+        {
+          "name": "Far3D",
+          "url": "https://github.com/wang-jh18-SVM/Far3D",
+          "updated_at": "2025-04-13T08:24:32Z"
+        },
+        {
+          "name": "FFNet-VIC3D",
+          "url": "https://github.com/wang-jh18-SVM/FFNet-VIC3D",
+          "updated_at": "2024-07-09T09:07:20Z"
+        },
+        {
+          "name": "FlashOCC",
+          "url": "https://github.com/wang-jh18-SVM/FlashOCC",
+          "updated_at": "2024-03-27T14:46:08Z"
+        },
+        {
+          "name": "GenAD",
+          "url": "https://github.com/wang-jh18-SVM/GenAD",
+          "updated_at": "2024-06-24T06:26:37Z"
+        },
+        {
+          "name": "GLM-4",
+          "url": "https://github.com/wang-jh18-SVM/GLM-4",
+          "updated_at": "2025-07-28T04:43:32Z"
+        },
+        {
+          "name": "GPAsorter-THU",
+          "url": "https://github.com/wang-jh18-SVM/GPAsorter-THU",
+          "updated_at": "2023-01-25T08:03:25Z"
+        },
+        {
+          "name": "Griffin",
+          "url": "https://github.com/wang-jh18-SVM/Griffin",
+          "updated_at": "2026-10-14T02:34:26Z"
+        },
+        {
+          "name": "HelloWorld",
+          "url": "https://github.com/wang-jh18-SVM/HelloWorld",
+          "updated_at": "2020-01-19T09:16:55Z"
+        },
+        {
+          "name": "HoP",
+          "url": "https://github.com/wang-jh18-SVM/HoP",
+          "updated_at": "2023-10-01T16:06:49Z"
+        },
+        {
+          "name": "HVDetFusion",
+          "url": "https://github.com/wang-jh18-SVM/HVDetFusion",
+          "updated_at": "2023-09-13T10:08:58Z"
+        },
+        {
+          "name": "leaderboard",
+          "url": "https://github.com/wang-jh18-SVM/leaderboard",
+          "updated_at": "2024-03-15T06:22:41Z"
+        },
+        {
+          "name": "Link_Game",
+          "url": "https://github.com/wang-jh18-SVM/Link_Game",
+          "updated_at": "2021-11-04T23:34:39Z"
+        },
+        {
+          "name": "lora-scripts",
+          "url": "https://github.com/wang-jh18-SVM/lora-scripts",
+          "updated_at": "2025-01-24T02:55:06Z"
+        },
+        {
+          "name": "LT3D",
+          "url": "https://github.com/wang-jh18-SVM/LT3D",
+          "updated_at": "2024-03-25T15:04:18Z"
+        },
+        {
+          "name": "ml-autofocusformer",
+          "url": "https://github.com/wang-jh18-SVM/ml-autofocusformer",
+          "updated_at": "2026-09-11T15:37:19Z"
+        },
+        {
+          "name": "ml-autofocusformer-segmentation",
+          "url": "https://github.com/wang-jh18-SVM/ml-autofocusformer-segmentation",
+          "updated_at": "2026-09-11T15:37:21Z"
+        },
+        {
+          "name": "mmdetection3d",
+          "url": "https://github.com/wang-jh18-SVM/mmdetection3d",
+          "updated_at": "2024-02-04T11:35:37Z"
+        },
+        {
+          "name": "Occ3D",
+          "url": "https://github.com/wang-jh18-SVM/Occ3D",
+          "updated_at": "2023-10-10T12:34:21Z"
+        },
+        {
+          "name": "OpenOccupancy",
+          "url": "https://github.com/wang-jh18-SVM/OpenOccupancy",
+          "updated_at": "2023-12-18T06:58:10Z"
+        },
+        {
+          "name": "OpenPCDet",
+          "url": "https://github.com/wang-jh18-SVM/OpenPCDet",
+          "updated_at": "2024-08-01T06:52:06Z"
+        },
+        {
+          "name": "PF-Track",
+          "url": "https://github.com/wang-jh18-SVM/PF-Track",
+          "updated_at": "2024-12-11T08:50:53Z"
+        },
+        {
+          "name": "pillarnext",
+          "url": "https://github.com/wang-jh18-SVM/pillarnext",
+          "updated_at": "2024-06-12T10:32:19Z"
+        },
+        {
+          "name": "POP3D",
+          "url": "https://github.com/wang-jh18-SVM/POP3D",
+          "updated_at": "2024-07-04T09:58:04Z"
+        },
+        {
+          "name": "pytorch-cnn-visualizations",
+          "url": "https://github.com/wang-jh18-SVM/pytorch-cnn-visualizations",
+          "updated_at": "2023-10-30T08:43:58Z"
+        },
+        {
+          "name": "pytorch-fundamentals",
+          "url": "https://github.com/wang-jh18-SVM/pytorch-fundamentals",
+          "updated_at": "2023-06-22T14:05:34Z"
+        },
+        {
+          "name": "RADIal",
+          "url": "https://github.com/wang-jh18-SVM/RADIal",
+          "updated_at": "2024-02-04T12:15:22Z"
+        },
+        {
+          "name": "resume-ng",
+          "url": "https://github.com/wang-jh18-SVM/resume-ng",
+          "updated_at": "2025-09-08T09:50:26Z"
+        },
+        {
+          "name": "robodrive-24-ICRA-toolkit",
+          "url": "https://github.com/wang-jh18-SVM/robodrive-24-ICRA-toolkit",
+          "updated_at": "2024-01-23T07:04:27Z"
+        },
+        {
+          "name": "scikit-opt",
+          "url": "https://github.com/wang-jh18-SVM/scikit-opt",
+          "updated_at": "2023-06-23T19:01:04Z"
+        },
+        {
+          "name": "SensorsCalibration",
+          "url": "https://github.com/wang-jh18-SVM/SensorsCalibration",
+          "updated_at": "2024-11-12T10:11:03Z"
+        },
+        {
+          "name": "Sparse4D",
+          "url": "https://github.com/wang-jh18-SVM/Sparse4D",
+          "updated_at": "2023-07-11T08:45:54Z"
+        },
+        {
+          "name": "Sparse4D-Horizon",
+          "url": "https://github.com/wang-jh18-SVM/Sparse4D-Horizon",
+          "updated_at": "2024-10-09T00:27:35Z"
+        },
+        {
+          "name": "SparseCoop",
+          "url": "https://github.com/wang-jh18-SVM/SparseCoop",
+          "updated_at": "2026-09-24T13:09:53Z"
+        },
+        {
+          "name": "SparseDrive",
+          "url": "https://github.com/wang-jh18-SVM/SparseDrive",
+          "updated_at": "2024-06-27T08:52:56Z"
+        },
+        {
+          "name": "stable-diffusion-webui",
+          "url": "https://github.com/wang-jh18-SVM/stable-diffusion-webui",
+          "updated_at": "2025-01-08T08:44:16Z"
+        },
+        {
+          "name": "SurroundOcc",
+          "url": "https://github.com/wang-jh18-SVM/SurroundOcc",
+          "updated_at": "2023-11-27T16:35:50Z"
+        },
+        {
+          "name": "SUSTechPOINTS",
+          "url": "https://github.com/wang-jh18-SVM/SUSTechPOINTS",
+          "updated_at": "2024-08-06T14:07:49Z"
+        },
+        {
+          "name": "UAV3D",
+          "url": "https://github.com/wang-jh18-SVM/UAV3D",
+          "updated_at": "2026-10-12T13:07:47Z"
+        },
+        {
+          "name": "UniAD",
+          "url": "https://github.com/wang-jh18-SVM/UniAD",
+          "updated_at": "2023-07-17T10:25:15Z"
+        },
+        {
+          "name": "VMamba",
+          "url": "https://github.com/wang-jh18-SVM/VMamba",
+          "updated_at": "2024-03-24T09:51:54Z"
+        },
+        {
+          "name": "YOLO-World",
+          "url": "https://github.com/wang-jh18-SVM/YOLO-World",
+          "updated_at": "2024-08-23T07:12:31Z"
+        }
+      ]
+    }
+  },
+  "scientific_acceptance": false
+}

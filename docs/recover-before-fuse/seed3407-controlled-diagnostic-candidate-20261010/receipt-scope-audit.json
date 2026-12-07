@@ -1,0 +1,13 @@
+{
+  "task_id": "4b153c2d129e4ea1bf2fd78f8e528623",
+  "finding": "Prefix diagnostic retains full sequence factor-row parity assertion after replay; 104-event execution may subsequently fail reporting assertion.",
+  "evidence": [
+    "selected events limited to104",
+    "comparison full_original_factor_row_numeric_parity requires n==len(expected[sequence])",
+    "receipt returned triggers assert comparison full parity"
+  ],
+  "SIGSEGV_root_cause_proven": false,
+  "running_task_modified": false,
+  "next_action": "Inspect target event and crash logs; independently read prefix SQLite and committed factor rows, distinguish replay crash from post-replay assertion.",
+  "scientific_acceptance": false
+}

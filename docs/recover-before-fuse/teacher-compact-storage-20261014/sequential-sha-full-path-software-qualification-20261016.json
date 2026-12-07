@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-10-16T00:47:29.296459+00:00",
+  "status": "software_storage_path_qualified_real_four_hour_feasibility_unproven",
+  "exact_candidate_entry_sha256": "5d786fdaf047c4218618c5a5395a0c4b4b7cc77c77075d4ee3164497ff5c81a3",
+  "phase_SHA_pages_sha256": "f88a40b50b7bdc15259266582c11a29eef6abbfa54c1c48524d3b30b6559bdb9",
+  "entry_delta": "only import substitution to separately qualified sequential-SHA pages class; original qualified entry preserved",
+  "software_controls": {
+    "failure_and_cache_controls": 13,
+    "full_entry_controls": 14,
+    "production_prefix_controls": 14,
+    "all_passed": true,
+    "CPU2_and_original_CPU0_routes_checked": true
+  },
+  "preserved_invariants": [
+    "Full original member SHA is mandatory before SQLite qualification.",
+    "Only sequential SHA uses16MiB window; all cache keys are cleared and original4MiB window restored on success and exception.",
+    "Compressed and decoded payload cache caps remain64MiB each.",
+    "Original full SQLite integrity, typed-row and witness byte oracles remain unchanged.",
+    "Selected source-page cache is released before first compact creation.",
+    "Sealing failures preserve partial output and omit success receipt.",
+    "Original source files, old failures, real experiments and resource caps unchanged."
+  ],
+  "evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/sequential-sha-controls-readback-20261016/readback-summary.json",
+      "sha256": "96a1dfe9a35b324e62092f6a38be1849dcff74ae899e77278feb67b406c3d413"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/sequential-sha-full-entry-controls-readback-20261016/readback-summary.json",
+      "sha256": "0ea8ea62d48c4df2d69c249c2f880dbaaf5a3be2ad15e57303dec80539062d34"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/sequential-sha-production-prefix-controls-readback-20261016/readback-summary.json",
+      "sha256": "4bb32946bb47006afc1da00fcb40ae4bfd2bc1f486c974fcff778ca41270fcd0"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/sequential-sha-window-profile-readback-20261016/readback-summary.json",
+      "sha256": "ea21bf88d946fc315d3060cb56b7739116b8a762f0d463d0f9beb96584f5ef74"
+    }
+  ],
+  "scientific_acceptance": false,
+  "real_input_retried": false,
+  "full_cohort_qualified": false,
+  "real_retry_candidate_ready": false,
+  "why_not_real_retry_ready": "Only synthetic sequential-SHA improvement demonstrated; original142-minute integrity/schema/cache interval and full compaction wall remain unaddressed. No reliable proof that full original work fits4hours.",
+  "next_safe_action": "Assess original integrity/cache operation costs using bounded synthetic full-entry instrumentation; preserve complete checking semantics and request separate approval only after a concrete worthwhile real retry proposal is available.",
+  "ETA_seconds": null
+}

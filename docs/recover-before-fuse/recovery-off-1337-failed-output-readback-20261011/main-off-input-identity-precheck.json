@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-10-11T12:28:40.146399+00:00",
+  "main_task_id": "4d76fa64a7e440a8a7396eda70cfc5e8",
+  "failed_off_task_id": "1b7f24ea882d4534b573e281f4631281",
+  "local_receipt_sha256": "4d79d5d6a3f3e24050663cd73ec5ac078d73d4406bb26957ed1a06a16542211d",
+  "main_journal_sha256": "82aaebf996a6d9809158a6cd4257cabadf904e255ace5a5c6e43158e32383efa",
+  "registered_input_and_model_roles_equal": {
+    "cache_archive": true,
+    "cache_manifest": true,
+    "checkpoint": true,
+    "events": true,
+    "forward_outputs": true,
+    "weights_archive": true,
+    "final_refit_model_sha256": true,
+    "scoring_atol": true,
+    "scoring_rtol": true
+  },
+  "configuration_differences": {
+    "backend": {
+      "main": "exclusive_root_partition_regions_v1",
+      "off": "exclusive_event_boundary_recovery_off_v1"
+    },
+    "limits": {
+      "main": {
+        "coverage_admission_version": 1,
+        "frontier_completions_per_component": 1,
+        "max_components": 4096,
+        "max_decision_nodes": 4096,
+        "max_events": 100000,
+        "max_member_rows": 1000000,
+        "max_new_observations": 256,
+        "max_observations": 100000,
+        "max_prefix_nodes": 500000,
+        "max_total_cache_entries": 8192,
+        "max_total_frontier": 65536,
+        "max_total_prefix_nodes": 1000000,
+        "prefix_cache_entries": 4096,
+        "residual_partition_version": 1,
+        "sqlite_cache_kib": 8192
+      },
+      "off": {
+        "coverage_admission_version": 1,
+        "frontier_completions_per_component": 1,
+        "max_components": 4096,
+        "max_decision_nodes": 4096,
+        "max_events": 100000,
+        "max_member_rows": 1000000,
+        "max_new_observations": 256,
+        "max_observations": 100000,
+        "max_prefix_nodes": 500000,
+        "max_total_cache_entries": 8192,
+        "max_total_frontier": 65536,
+        "max_total_prefix_nodes": 1000000,
+        "prefix_cache_entries": 4096,
+        "recovery_off_version": 1,
+        "residual_partition_version": 1,
+        "sqlite_cache_kib": 8192
+      }
+    }
+  },
+  "world_size_main": 4,
+  "world_size_off": 4,
+  "same_resource_comparison_proven": false,
+  "failed_off_complete_accepted": false,
+  "scope": "input identity precheck for committed-prefix diagnostic only; remote plan and output bytes still require verification",
+  "limit_key_differences": {
+    "recovery_off_version": {
+      "main": null,
+      "off": 1
+    }
+  },
+  "state_configuration_unchanged": true,
+  "only_limit_difference_recovery_off_version": true
+}

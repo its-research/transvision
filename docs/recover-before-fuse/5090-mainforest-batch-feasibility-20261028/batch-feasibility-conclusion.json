@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-10-28T22:33:00.067268+08:00",
+  "task_id": "8d0f21e0f2e04ecea5f45aa0f42022ae",
+  "platform_status": "completed",
+  "numerical_GPU_qualification_passed": false,
+  "diagnostic_terminal_success_is_not_numerical_acceptance": true,
+  "platform_attempt_wall_seconds": 304.693,
+  "diagnostic_code_wall_seconds": 2.9151304718106985,
+  "time_caveat": "Worker wall clock is ahead of client/server timestamps; do not derive initialization time by mixing worker UTC with platform UTC. Platform elapsed includes preparation and reporting; monotonic diagnostic time is separately measured.",
+  "memory_gate_GiB": 39,
+  "batch_can_reduce_tensor_memory": true,
+  "batch_alone_can_enable_current_5090_runtime": false,
+  "batch_memory_or_speed_measurement_performed": false,
+  "reason": {
+    "actual_device_capability": [
+      12,
+      0
+    ],
+    "frozen_torch": "2.6.0+cu124",
+    "frozen_CUDA_build": "12.4",
+    "compiled_arch_flags": "sm_50 sm_60 sm_70 sm_75 sm_80 sm_86 sm_90",
+    "first_FP64_arange_elements": 16,
+    "error": "no kernel image is available for execution on the device"
+  },
+  "artifact": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/5090-mainforest-batch-feasibility-20261028/batch-feasibility-readback.json",
+    "bytes": 3883,
+    "sha256": "a9203f33ae239f50f6c6fe05876e5bd099078faf52fff1b24b616839516cef65",
+    "complete_SHA_readback": true
+  },
+  "next_gates": [
+    "Separate candidate runtime with actual sm_120 support; preserve frozen NumPy independent reference and source SHA",
+    "Repeat hardware qualification only with appropriate once authorization after this negative result",
+    "Compare history microbatches128,64,32,16 at unchanged ATOL/RTOL1e-8",
+    "Real complete-sequence paired comparison and end-to-end time before any full46 GPU acceptance"
+  ],
+  "full46_attempt_not_started": true,
+  "no_existing_tasks_modified_by_this_feasibility": true,
+  "automatic_retry": false
+}

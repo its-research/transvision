@@ -1,0 +1,77 @@
+{
+  "status": "synthetic_profile_completed_byte_readback_verified",
+  "variant_key": "sha_window_mib",
+  "groups": {
+    "4": {
+      "runs": 2,
+      "mean_seconds": 3.451708195731044,
+      "range_bytes": [
+        708965136,
+        708965136
+      ],
+      "integrity_range_bytes": [
+        606861152,
+        606861152
+      ],
+      "mean_miss_time_fraction": 0.9080039522752761,
+      "window_misses": [
+        78,
+        78
+      ],
+      "mean_SHA_seconds": 1.1069396273232996,
+      "SHA_range_bytes": [
+        102103984,
+        102103984
+      ],
+      "SQLite_phase_window_MiB": 4
+    },
+    "16": {
+      "runs": 2,
+      "mean_seconds": 3.445843999274075,
+      "range_bytes": [
+        708965136,
+        708965136
+      ],
+      "integrity_range_bytes": [
+        606861152,
+        606861152
+      ],
+      "mean_miss_time_fraction": 0.9083095290752969,
+      "window_misses": [
+        78,
+        78
+      ],
+      "mean_SHA_seconds": 0.7114125741645694,
+      "SHA_range_bytes": [
+        102103984,
+        102103984
+      ],
+      "SQLite_phase_window_MiB": 4
+    }
+  },
+  "source_profile_sha256": "a9949e8511e190b1db25a1c1a96ffc898c7d014d32b42ee11a4cd3835ad034b3",
+  "memory_peak_bytes": 895750144,
+  "CPU_affinity": [
+    2
+  ],
+  "RAM_bytes": 2147483648,
+  "swap_bytes": 0,
+  "CUDA_disabled": true,
+  "network_disabled": true,
+  "all_full_integrity_and_two_row_passes_equal": true,
+  "real_input_retried": false,
+  "scientific_acceptance": false,
+  "real_retry_ready": false,
+  "limitations": [
+    "Synthetic fixture lacks original witness payloads and 70GB page layout.",
+    "In-memory ranges do not measure actual network latency.",
+    "Does not establish original-run root cause or ETA."
+  ],
+  "evidence_files": {
+    "output/profile.json": "a9949e8511e190b1db25a1c1a96ffc898c7d014d32b42ee11a4cd3835ad034b3",
+    "output/terminal.json": "33f7289c791b79598b686969ae7773e1fd21cb24483a90803b387047e62b29e5",
+    "supervision/supervisor-terminal.json": "3e10f5a7c29fa83ad0047fd7986eb3bf8dcb7c9695db54deb75ec0e722930ee6",
+    "supervision/guard/terminal.json": "e8f6f76fae20a874786c238fdae0b0e44ef09b83a73f4f07c8f95eca2ccb5a12",
+    "supervision/input-admission.json": "222bd3d824c2873fc987515a6e017a547cba923aaa54d4cc48f9574a1aa2ed23"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "at": "2026-10-29T10:19:38.318901+08:00",
+  "controls": [
+    {
+      "name": "unmodified frozen guard accepts exact prefix and frontier limits",
+      "passed": true
+    },
+    {
+      "name": "guard return and random state preserved",
+      "passed": true
+    },
+    {
+      "name": "nested observer rejected before writing trace",
+      "passed": true
+    },
+    {
+      "name": "all six instance bindings restored on exit",
+      "passed": true
+    },
+    {
+      "name": "observer and frozen guard issue SELECT only",
+      "passed": true
+    },
+    {
+      "name": "archived namespace remains counted and original return recorded",
+      "passed": true
+    },
+    {
+      "name": "prefix guard exception propagated without commit or rollback",
+      "passed": true
+    },
+    {
+      "name": "uncommitted overflow counts survive caller rollback in separate trace",
+      "passed": true
+    },
+    {
+      "name": "frontier overflow distinguished from prefix overflow",
+      "passed": true
+    },
+    {
+      "name": "unloaded live kernel reported unknown rather than zero",
+      "passed": true
+    },
+    {
+      "name": "not-yet-created namespace reported incomplete rather than zero",
+      "passed": true
+    },
+    {
+      "name": "trace write failure cannot change numeric return and invalidates diagnostic",
+      "passed": true
+    },
+    {
+      "name": "argument and original exception object preserved with event correlation",
+      "passed": true
+    },
+    {
+      "name": "existing trace cannot be overwritten and rejection leaves methods intact",
+      "passed": true
+    },
+    {
+      "name": "changed frozen source rejected before installation",
+      "passed": true
+    },
+    {
+      "name": "three original source files unchanged after controls",
+      "passed": true
+    },
+    {
+      "name": "prepatched runtime instance rejected",
+      "passed": true
+    },
+    {
+      "name": "other tracker instances and class methods untouched",
+      "passed": true
+    }
+  ],
+  "checks": 18,
+  "passed": true,
+  "candidate_sha256": "50e2cbc7b6b81f256fbe4041bd0e80137e076a77cae913159d7d8c1a776c512c",
+  "frozen_sources": {
+    "persistent_component_tracking.py": "8365c6b35fffba9d1989cb1b840d48003d79ef310393ed53a262a4736fb2e219",
+    "persistent_component_store.py": "72a5a0cbd46eabddd07be4b8187f79ec21a96aecfb0065bfc3bd1b5062ea9745",
+    "exclusive_completion_tracking.py": "ec115aab5a8bdb7f85b25ab6f4d34f726c9f1c41839a9634fdcdd2421dd75db3"
+  },
+  "test_scope": "AST-identical frozen guard on tiny synthetic SQLite fixtures; no sequence, scorer or model executed",
+  "actual_failed_event_replayed": false,
+  "diagnostic_runtime_qualified": false,
+  "complete_unit_accepted": false,
+  "frozen_budget_unchanged": true
+}

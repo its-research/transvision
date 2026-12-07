@@ -1,0 +1,155 @@
+{
+  "status": "synthetic_profile_completed_byte_readback_verified",
+  "variant_key": "interior_priority",
+  "groups": {
+    "false": {
+      "runs": 2,
+      "mean_seconds": 3.7631442937999964,
+      "range_bytes": [
+        708965136,
+        708965136
+      ],
+      "integrity_range_bytes": [
+        606861152,
+        606861152
+      ],
+      "mean_miss_time_fraction": 0.8339111171219789,
+      "window_misses": [
+        78,
+        78
+      ],
+      "mean_integrity_seconds": 2.630288826767355,
+      "selected_cache_info": [
+        {
+          "hits": 0,
+          "misses": 28041,
+          "evictions": 2959,
+          "pages": 506,
+          "file_bytes": 2096912,
+          "max_file_bytes": 2097152,
+          "max_slots": 506,
+          "source_sha256": "4de4f2487a99f4a8f326e16d51715168fad669d52afd727bcc69ca5e69ba29cd",
+          "source_bytes": 107753472
+        },
+        {
+          "hits": 0,
+          "misses": 28041,
+          "evictions": 2959,
+          "pages": 506,
+          "file_bytes": 2096912,
+          "max_file_bytes": 2097152,
+          "max_slots": 506,
+          "source_sha256": "4de4f2487a99f4a8f326e16d51715168fad669d52afd727bcc69ca5e69ba29cd",
+          "source_bytes": 107753472
+        }
+      ],
+      "selected_cache_inclusive_timings": [
+        {
+          "check_calls": 31507,
+          "check_seconds": 0.16882047895342112,
+          "get_calls": 28041,
+          "get_seconds": 0.16924433782696724,
+          "put_calls": 3465,
+          "put_seconds": 0.06628752127289772
+        },
+        {
+          "check_calls": 31507,
+          "check_seconds": 0.1686074072495103,
+          "get_calls": 28041,
+          "get_seconds": 0.1692285370081663,
+          "put_calls": 3465,
+          "put_seconds": 0.06609827186912298
+        }
+      ]
+    },
+    "true": {
+      "runs": 2,
+      "mean_seconds": 3.7670962875708938,
+      "range_bytes": [
+        708965136,
+        708965136
+      ],
+      "integrity_range_bytes": [
+        606861152,
+        606861152
+      ],
+      "mean_miss_time_fraction": 0.8314874780710969,
+      "window_misses": [
+        78,
+        78
+      ],
+      "mean_integrity_seconds": 2.64134030835703,
+      "selected_cache_info": [
+        {
+          "hits": 64,
+          "misses": 27977,
+          "evictions": 2895,
+          "pages": 506,
+          "file_bytes": 2096912,
+          "max_file_bytes": 2097152,
+          "max_slots": 506,
+          "source_sha256": "4de4f2487a99f4a8f326e16d51715168fad669d52afd727bcc69ca5e69ba29cd",
+          "source_bytes": 107753472,
+          "protected_interior_pages": 63,
+          "protected_interior_limit": 63
+        },
+        {
+          "hits": 64,
+          "misses": 27977,
+          "evictions": 2895,
+          "pages": 506,
+          "file_bytes": 2096912,
+          "max_file_bytes": 2097152,
+          "max_slots": 506,
+          "source_sha256": "4de4f2487a99f4a8f326e16d51715168fad669d52afd727bcc69ca5e69ba29cd",
+          "source_bytes": 107753472,
+          "protected_interior_pages": 63,
+          "protected_interior_limit": 63
+        }
+      ],
+      "selected_cache_inclusive_timings": [
+        {
+          "check_calls": 31443,
+          "check_seconds": 0.17182737961411476,
+          "get_calls": 28041,
+          "get_seconds": 0.18001577723771334,
+          "put_calls": 3401,
+          "put_seconds": 0.07098018191754818
+        },
+        {
+          "check_calls": 31443,
+          "check_seconds": 0.17040658090263605,
+          "get_calls": 28041,
+          "get_seconds": 0.17917492985725403,
+          "put_calls": 3401,
+          "put_seconds": 0.0702612278982997
+        }
+      ]
+    }
+  },
+  "source_profile_sha256": "29c2de38da5631824e0c74d61d57ed50068ac2d6e4f597795dba070bc382d4a3",
+  "memory_peak_bytes": 891916288,
+  "CPU_affinity": [
+    2
+  ],
+  "RAM_bytes": 2147483648,
+  "swap_bytes": 0,
+  "CUDA_disabled": true,
+  "network_disabled": true,
+  "all_full_integrity_and_two_row_passes_equal": true,
+  "real_input_retried": false,
+  "scientific_acceptance": false,
+  "real_retry_ready": false,
+  "limitations": [
+    "Synthetic fixture lacks original witness payloads and 70GB page layout.",
+    "In-memory ranges do not measure actual network latency.",
+    "Does not establish original-run root cause or ETA."
+  ],
+  "evidence_files": {
+    "output/profile.json": "29c2de38da5631824e0c74d61d57ed50068ac2d6e4f597795dba070bc382d4a3",
+    "output/terminal.json": "bfd6303dce70d70130d7c76103010094fea2a08470870018d707baf48e44b3e2",
+    "supervision/supervisor-terminal.json": "e536c2db2a7830faa73297befc0b95767f7967cdabd847f0ada1268d173b9732",
+    "supervision/guard/terminal.json": "7e7073038f413f0db72c3329199d29aef23c25a45e623e9e0468dafda99cc950",
+    "supervision/input-admission.json": "5f62a0a4e55bb0f01bfea374d8a5484897e7ccdd5d50caa705797cb161b38e25"
+  }
+}

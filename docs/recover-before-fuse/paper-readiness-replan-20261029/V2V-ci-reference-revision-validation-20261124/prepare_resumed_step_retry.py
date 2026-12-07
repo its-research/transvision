@@ -69,9 +69,25 @@ def build(original):
 
 def resolve(c, old, registration, *, latest=True):
     from prepare_a100_5_23_32_35 import ORIGINAL, RECORD as MIXED_RECORD, registered_job
+    from prepare_quartet_resumed_ci import BASE as quartet_base, RECORD as quartet_record, resolve as quartet_resolve
+    if latest and registration['task']==quartet_base and quartet_record.exists():
+        return quartet_resolve(c,old,registration)
     if latest and registration['task']==ORIGINAL and MIXED_RECORD.exists():
         job,reg=registered_job(c)
         assert old['id']==reg['parent'] and registration['units']==[35]
+        from queue_pending_a100_quartets import RECORDS, resumed
+        quartet = RECORDS / 'resumed.json'
+        if quartet.is_file():
+            placement = json.loads(quartet.read_bytes())
+            parent, source = resumed(c)
+            current = c.get_task(placement['task'])
+            assert parent['id'] == job['id'] == placement['parent'] == current['parent']
+            assert placement['units'] == reg['units'] == [5,23,32,35]
+            assert current['script']['diff'] == source and digest(source.encode()) == placement['source_sha256']
+            assert current['container']['image'] == job['container']['image']
+            assert current['script']['requirements'] == job['script']['requirements']
+            return current, dict(registration,task=current['id'],parent=job['id'],
+                                 source_sha256=placement['source_sha256'],processes_per_unit=16)
         return job,dict(registration,task=job['id'],parent=old['id'],source_sha256=reg['source_sha256'],processes_per_unit=16)
     if registration['task'] != OLD or not RECORD.exists():
         return old, registration

@@ -1,0 +1,51 @@
+{
+  "at": "2026-10-27T23:51:53.086532+08:00",
+  "workers": [
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "task": null,
+      "last_activity_time": "2026-10-27T15:51:24.169294+00:00",
+      "queues": [
+        "fba9d89ec29e485a9f35df12dd7639ad"
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "task": {
+        "id": "e87098a147084998a4095605a1d14113",
+        "last_iteration": 0,
+        "name": "sam3_infer_roadnet_zjk_fisheye3_20261027",
+        "running_time": 29044000
+      },
+      "last_activity_time": "2026-10-27T15:51:39.595803+00:00",
+      "queues": [
+        "fba9d89ec29e485a9f35df12dd7639ad"
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-27T15:51:37.035796+00:00",
+      "queues": [
+        "9f096a047a6c426fae3650186aebd8ff"
+      ]
+    }
+  ],
+  "queues": [
+    {
+      "id": "9f096a047a6c426fae3650186aebd8ff",
+      "name": "GPU8-2080ti",
+      "entries": []
+    },
+    {
+      "id": "fba9d89ec29e485a9f35df12dd7639ad",
+      "name": "GPU4-2080ti",
+      "entries": []
+    }
+  ],
+  "probe_source_sha256": "014b5bda619df60b9448f3a640680b384f5d47fdcc84ca14e3a196473b67a968",
+  "template_container_image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+  "template_GPU_option_present": false,
+  "new_task_submitted": false,
+  "numerical_checks_reduced": false
+}

@@ -1,0 +1,84 @@
+{
+  "checked_at": "2026-10-11T10:56:41.652750+00:00",
+  "original_source_audit_sha256": "313165a5faf8c38fab3ca50d3daf25aa36f0af640eb564a7f7c72ae07dd3e782",
+  "original_source_files_rehashed": [
+    {
+      "name": "projects/configs/V2X-Seq-SPD-2hz/vehicle-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-SparseCoop-complete-native-source-20261006T230625589928Z/SparseCoop/author-source/projects/configs/V2X-Seq-SPD-2hz/vehicle-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py",
+      "sha256": "78b087a67297cb2ecffdfc95f21082d476a44a7250af150f49f34a798903ccc5"
+    },
+    {
+      "name": "projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-SparseCoop-complete-native-source-20261006T230625589928Z/SparseCoop/author-source/projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py",
+      "sha256": "b3809e14ba4e51c18157e1ee582d4c4737c790f6c3ebd6547616f03481dc5301"
+    },
+    {
+      "name": "projects/configs/V2X-Seq-SPD-2hz/cooperative/sparsecoop_v1-4_r50_544x960_bs4x8_48e_no_aug_co153CT.py",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-SparseCoop-complete-native-source-20261006T230625589928Z/SparseCoop/author-source/projects/configs/V2X-Seq-SPD-2hz/cooperative/sparsecoop_v1-4_r50_544x960_bs4x8_48e_no_aug_co153CT.py",
+      "sha256": "9bc74b1187541a9aedc0888e84de2e33943b3f9bea44e50c308d7bb8562191ab"
+    },
+    {
+      "name": "README.md",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-SparseCoop-complete-native-source-20261006T230625589928Z/SparseCoop/author-source/README.md",
+      "sha256": "06f9979e8da9d3d8ac8dcb825d3fa97b93c28933edbb235e3288e9c2afa4250c"
+    },
+    {
+      "name": "local_train.sh",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-SparseCoop-complete-native-source-20261006T230625589928Z/SparseCoop/author-source/local_train.sh",
+      "sha256": "6797f78ac97b523e2378d67f00d14cbc7e8cfe7dd04d1a3392d3309a373523b9"
+    },
+    {
+      "name": "local_test.sh",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-SparseCoop-complete-native-source-20261006T230625589928Z/SparseCoop/author-source/local_test.sh",
+      "sha256": "9d932b79dd1cd4ee1c31f6c41ffb32f1aef76ca5c9d586956eb96269f4a2c4f1"
+    }
+  ],
+  "author_README_page_checked": "https://github.com/wang-jh18-SVM/SparseCoop",
+  "observed_download_link_scope": "ResNet50 backbone only; training and checkpoint path instructions shown",
+  "new_qualified_trained_checkpoint_acquired": false,
+  "required_dependency_order": [
+    "vehicle-side original8GPU 800epochs trained checkpoint",
+    "infrastructure-side original8GPU 800epochs trained checkpoint",
+    "native train denoising and val query export",
+    "cooperative original8GPU 48epochs training initialized with qualified vehicle checkpoint and infrastructure queries",
+    "complete native forward and independent metrics"
+  ],
+  "label_cleaned_2Hz_protocol_must_be_separate": true,
+  "missing_required_assets": [
+    {
+      "asset": "trained_vehicle_checkpoint",
+      "required_author_cooperative_initializer": "work_dirs/V2X-Seq-SPD-2hz/vehicle-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e/iter_23200.pth",
+      "qualified": false
+    },
+    {
+      "asset": "trained_infrastructure_checkpoint_and_full_native_exported_queries",
+      "required_splits": [
+        "train_denoising",
+        "val"
+      ],
+      "required_native_query_keys": [
+        "coop_instance_feature",
+        "coop_instance_ids",
+        "coop_anchor",
+        "coop_label",
+        "coop_score",
+        "coop_cls_score",
+        "coop_timestamp"
+      ],
+      "required_train_denoising_keys": [
+        "coop_dn_instance_feature",
+        "coop_dn_anchor",
+        "coop_dn_id_target",
+        "coop_dn_cls_target"
+      ],
+      "qualified": false
+    },
+    {
+      "asset": "trained_cooperative_checkpoint_and_complete_native_forward",
+      "qualified": false
+    }
+  ],
+  "global_checkpoint_absence_proven": false,
+  "training_started": false,
+  "full_native_reproduction_accepted": false
+}

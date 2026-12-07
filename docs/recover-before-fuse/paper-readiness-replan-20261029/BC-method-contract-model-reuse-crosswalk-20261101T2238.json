@@ -1,0 +1,78 @@
+{
+  "kind": "method_requirement_to_existing_model_evidence_crosswalk",
+  "at": "2026-11-01T22:38:00+08:00",
+  "method_source": "/Users/lbin/thesis/tracking/recover-before-fuse/method.md",
+  "method_section": "3 learning modules and deterministic inference",
+  "method_lines_inspected": [61, 67],
+  "requirements": {
+    "cross_source_and_temporal_supervision": "Required",
+    "continuous_training_sequence_history": "Required; random frame-pair shuffling alone is insufficient",
+    "separately_named_cross_source_and_temporal_losses": "Required",
+    "exact_joint_NLL_for_every_component": "Not required; the method permits explicitly named approximate normalization or pairwise surrogate on large components",
+    "surrogate_may_be_claimed_as_exact_joint_NLL": false,
+    "probability_calibration_from_forward_parity": false
+  },
+  "existing_registry": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/BC-six-model-reuse-and-claim-boundaries-20261031/current-six-model-registry-and-limits.json",
+    "previously_recorded_SHA256_not_recomputed_this_turn": "44ee9ccaa7afdd2703e4bc5a458b4c51903e419cdb40c3cb486b38757fc69200",
+    "model_count": 6,
+    "datasets": ["spd", "v2v4real"],
+    "seeds": [1337, 2027, 3407],
+    "original_paper_eligible_flags_not_modified": true,
+    "original_partial_label_objective_flags_not_modified": true
+  },
+  "SPD_original_epoch_metadata_inspected": [
+    {
+      "seed": 1337,
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed1337/archive-unpack/training/seed-1337/epochs.json",
+      "previously_registered_bytes": 617,
+      "previously_registered_SHA256": "652b36ecd038e27be359c2b24970d3e5bc5643534f51dde2c9b55b045611d80e",
+      "epochs_recorded": 3,
+      "cross_source_supervised_row_count_per_epoch": 13603,
+      "temporal_supervised_row_count_per_epoch": 103498,
+      "last_recorded_cross_source_loss": 0.14773541092934267,
+      "last_recorded_temporal_loss": 0.1302207988728449
+    },
+    {
+      "seed": 2027,
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed2027/archive-unpack/training/seed-2027/epochs.json",
+      "previously_registered_bytes": 1841,
+      "previously_registered_SHA256": "cf88797ba2c945eba8232efdbae6585d7f8971b0fa23addab9a181878a043faf",
+      "epochs_recorded": 9,
+      "cross_source_supervised_row_count_per_epoch": 13313,
+      "temporal_supervised_row_count_per_epoch": 103506,
+      "last_recorded_cross_source_loss": 0.1251789882691147,
+      "last_recorded_temporal_loss": 0.11844267933615096
+    },
+    {
+      "seed": 3407,
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed3407/archive-unpack/training/seed-3407/epochs.json",
+      "previously_registered_bytes": 207,
+      "previously_registered_SHA256": "032e3fd219412e68ca02c7e22fbdbc9d52053ea2fd428adc129d37ce2f0e63c3",
+      "epochs_recorded": 1,
+      "cross_source_supervised_row_count_per_epoch": 13372,
+      "temporal_supervised_row_count_per_epoch": 103894,
+      "last_recorded_cross_source_loss": 0.15485373761349014,
+      "last_recorded_temporal_loss": 0.1389921699653096
+    }
+  ],
+  "evidence_boundaries": {
+    "epoch_metadata_is_not_unique_independent_example_count": true,
+    "new_numeric_forward_or_training_executed": false,
+    "all_six_models_newly_full_qualified": false,
+    "current_dirty_worktree_training_code_is_not_substituted_for_frozen_producer_source": true,
+    "all_C_requirements_closed": false,
+    "whole_A_K_complete": false
+  },
+  "next_C_checks_before_any_retraining_decision": [
+    "Map the original frozen source and actual input manifests to continuous train sequence histories, causal decision deadlines and target construction",
+    "Bind all six final checkpoints to their actual training and selection receipts; preserve V2V strict_pipeline_isolated_selection=false disclosure",
+    "Join existing original numerical parity and source applicability evidence at the exact dataset,seed and support domain",
+    "Keep unrestricted identity model applicability separate from restricted H teacher and priority applicability",
+    "Only an actual unmet data,supervision,input or model contract warrants a new training proposal; exact_joint_nll=false alone does not"
+  ],
+  "Mac_computation_or_SHA_performed": false,
+  "documents_not_new_SHA_sealed_numeric_results": true,
+  "current_jobs_changed_or_data_deleted": false,
+  "new_training_submitted": false
+}

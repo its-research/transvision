@@ -1,0 +1,316 @@
+{
+  "binding": {
+    "kind": "fresh_state",
+    "entry_sha256": "1b1caec8b961eeed7c2ba837060ee5d8f6828a9a19717b3cdcd8388cd3c27b5d",
+    "manifest_sha256": "c7b1bcb9d9a7b4ad12992efb3a608c9fe9545ee43630df3cdd978518930bbc0b",
+    "original_source_sha256": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58",
+    "qualified_candidate_sha256": "323d158666c892b70e469ab3d897539e6a4638efa991373b39924349b3910865",
+    "qualification_readback_sha256": "a5de6c5a062f2692ea17642107add9bdfa9678e48496436bab5087a8de9d57a7",
+    "reference_qualified_entry_sha256": "278edc0b7ffa1bee29f8417260bcaa39921ea12040b3de184db384acc8014912",
+    "runtime_adapter": "Linux_qualified_CPU4_production_wrapper_v1",
+    "runtime_route_sha256": "16ea1c006a76bc58583966434ffb1d480e1b460ca34d54d1e1e5785e31305090",
+    "database": "/clearml_agent_cache/v2v-cpu4-qualified-batch-8l97i_kd/unit14-trd907s4/sequence.sqlite",
+    "database_sha256": "04ac7e958de2e1abf9e5fc14c2d5231c40812d295796119a7189fbd022079b5c",
+    "NumPy": "1.26.4",
+    "BLAS": [
+      {
+        "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+        "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+        "interfaces": [
+          {
+            "symbol": "openblas_get_num_threads64_",
+            "threads": 1
+          },
+          {
+            "symbol": "openblas_get_num_threads_64_",
+            "threads": 1
+          }
+        ],
+        "RTLD_NOLOAD": true
+      }
+    ],
+    "original_checker_replaced": false,
+    "automatic_retry": false,
+    "resource_settings_changed": true,
+    "selected_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "CUDA_VISIBLE_DEVICES": "",
+      "NVIDIA_VISIBLE_DEVICES": "all"
+    },
+    "started_at": "2026-11-25T07:18:31.543203+00:00",
+    "parallel_engine_sha256": "66125a0d2aca959101433349f3059e3b08cbc85b2179283cd7568479d243e17c",
+    "requested_cpu_processes": 4,
+    "original_qualified_linux_entry_sha256": "fc96356c48c38e551ae2d9ee65ebef304e74a07947e911faf0369dd1255bb6e3",
+    "unit": 14,
+    "qualified_parallel_entry_sha256": "367d1cfc34cd56871a5decb385dfc13681e4c36be18756dc8654b0c5fabc20e5",
+    "parallel_qualification_required": true,
+    "parallel_qualification": {
+      "task": "f7a17ab3dc4847189c1829f815079da3",
+      "key": "cpu4-full-unit0-qualification",
+      "bytes": 12350,
+      "sha256": "559df318a1feb747c86483e3d1bff970ce11c4ce40e0004e188b3bf5d71dbb98",
+      "worker_source_sha256": "3f436fb0d5d634ca71dd2169753ee3b2d47dfd8029d0d77d215899bcfc18f2ff"
+    }
+  },
+  "result": {
+    "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+    "database_sha256": "04ac7e958de2e1abf9e5fc14c2d5231c40812d295796119a7189fbd022079b5c",
+    "states": 88467,
+    "events": 310,
+    "predictions": 168494,
+    "max_abs_error": 3.815614491031738e-11,
+    "atol": 1e-08,
+    "rtol": 1e-08,
+    "stored_states_and_chosen_outputs_checked": true,
+    "identity_search_and_partition_bound_acceptance": false,
+    "paper_performance_complete": false
+  },
+  "parallel_execution": {
+    "kind": "V2V_fresh_state_multicore_execution_candidate_v1",
+    "workers": 4,
+    "start_method": "spawn",
+    "selector": "state_handle_mod_and_event_ordinal_mod",
+    "source_sha256": "66125a0d2aca959101433349f3059e3b08cbc85b2179283cd7568479d243e17c",
+    "oracle_sha256": "323d158666c892b70e469ab3d897539e6a4638efa991373b39924349b3910865",
+    "database_sha256": "04ac7e958de2e1abf9e5fc14c2d5231c40812d295796119a7189fbd022079b5c",
+    "independent_row_coverage": {
+      "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+      "states": 88467,
+      "events": 310,
+      "predictions": 168494,
+      "states_by_rank": [
+        22098,
+        22172,
+        22069,
+        22128
+      ],
+      "events_by_rank": [
+        78,
+        78,
+        77,
+        77
+      ],
+      "predictions_by_rank": [
+        42193,
+        42345,
+        41891,
+        42065
+      ],
+      "component_count": 297
+    },
+    "rank_coverage_complete": true,
+    "shards": [
+      {
+        "rank": 0,
+        "workers": 4,
+        "shard_only": true,
+        "pid": 280,
+        "result": {
+          "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+          "database_sha256": "04ac7e958de2e1abf9e5fc14c2d5231c40812d295796119a7189fbd022079b5c",
+          "states": 22098,
+          "events": 78,
+          "predictions": 42193,
+          "max_abs_error": 3.2580160791439994e-11,
+          "atol": 1e-08,
+          "rtol": 1e-08,
+          "stored_states_and_chosen_outputs_checked": true,
+          "identity_search_and_partition_bound_acceptance": false,
+          "paper_performance_complete": false
+        },
+        "cpu_seconds": 57816.569670098,
+        "wall_seconds": 57817.27074491978,
+        "thread_environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1"
+        },
+        "numpy_version": "1.26.4",
+        "oracle_sha256": "323d158666c892b70e469ab3d897539e6a4638efa991373b39924349b3910865",
+        "BLAS": [
+          {
+            "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+            "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+            "interfaces": [
+              {
+                "symbol": "openblas_get_num_threads64_",
+                "threads": 1
+              },
+              {
+                "symbol": "openblas_get_num_threads_64_",
+                "threads": 1
+              }
+            ],
+            "RTLD_NOLOAD": true
+          }
+        ],
+        "blas_inspector_module": "runtime_readonly",
+        "blas_inspector_sha256": "ae6c868b916acdee0c64ce2a41bbc8323bad1214cff182c267790914f4c3492a"
+      },
+      {
+        "rank": 1,
+        "workers": 4,
+        "shard_only": true,
+        "pid": 284,
+        "result": {
+          "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+          "database_sha256": "04ac7e958de2e1abf9e5fc14c2d5231c40812d295796119a7189fbd022079b5c",
+          "states": 22172,
+          "events": 78,
+          "predictions": 42345,
+          "max_abs_error": 3.799538461635166e-11,
+          "atol": 1e-08,
+          "rtol": 1e-08,
+          "stored_states_and_chosen_outputs_checked": true,
+          "identity_search_and_partition_bound_acceptance": false,
+          "paper_performance_complete": false
+        },
+        "cpu_seconds": 57764.960054207004,
+        "wall_seconds": 57765.79039542377,
+        "thread_environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1"
+        },
+        "numpy_version": "1.26.4",
+        "oracle_sha256": "323d158666c892b70e469ab3d897539e6a4638efa991373b39924349b3910865",
+        "BLAS": [
+          {
+            "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+            "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+            "interfaces": [
+              {
+                "symbol": "openblas_get_num_threads64_",
+                "threads": 1
+              },
+              {
+                "symbol": "openblas_get_num_threads_64_",
+                "threads": 1
+              }
+            ],
+            "RTLD_NOLOAD": true
+          }
+        ],
+        "blas_inspector_module": "runtime_readonly",
+        "blas_inspector_sha256": "ae6c868b916acdee0c64ce2a41bbc8323bad1214cff182c267790914f4c3492a"
+      },
+      {
+        "rank": 2,
+        "workers": 4,
+        "shard_only": true,
+        "pid": 283,
+        "result": {
+          "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+          "database_sha256": "04ac7e958de2e1abf9e5fc14c2d5231c40812d295796119a7189fbd022079b5c",
+          "states": 22069,
+          "events": 77,
+          "predictions": 41891,
+          "max_abs_error": 3.815614491031738e-11,
+          "atol": 1e-08,
+          "rtol": 1e-08,
+          "stored_states_and_chosen_outputs_checked": true,
+          "identity_search_and_partition_bound_acceptance": false,
+          "paper_performance_complete": false
+        },
+        "cpu_seconds": 58052.557494943,
+        "wall_seconds": 58053.757078275084,
+        "thread_environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1"
+        },
+        "numpy_version": "1.26.4",
+        "oracle_sha256": "323d158666c892b70e469ab3d897539e6a4638efa991373b39924349b3910865",
+        "BLAS": [
+          {
+            "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+            "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+            "interfaces": [
+              {
+                "symbol": "openblas_get_num_threads64_",
+                "threads": 1
+              },
+              {
+                "symbol": "openblas_get_num_threads_64_",
+                "threads": 1
+              }
+            ],
+            "RTLD_NOLOAD": true
+          }
+        ],
+        "blas_inspector_module": "runtime_readonly",
+        "blas_inspector_sha256": "ae6c868b916acdee0c64ce2a41bbc8323bad1214cff182c267790914f4c3492a"
+      },
+      {
+        "rank": 3,
+        "workers": 4,
+        "shard_only": true,
+        "pid": 285,
+        "result": {
+          "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+          "database_sha256": "04ac7e958de2e1abf9e5fc14c2d5231c40812d295796119a7189fbd022079b5c",
+          "states": 22128,
+          "events": 77,
+          "predictions": 42065,
+          "max_abs_error": 3.3788083442232164e-11,
+          "atol": 1e-08,
+          "rtol": 1e-08,
+          "stored_states_and_chosen_outputs_checked": true,
+          "identity_search_and_partition_bound_acceptance": false,
+          "paper_performance_complete": false
+        },
+        "cpu_seconds": 58829.032264492,
+        "wall_seconds": 58830.32530578971,
+        "thread_environment": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1"
+        },
+        "numpy_version": "1.26.4",
+        "oracle_sha256": "323d158666c892b70e469ab3d897539e6a4638efa991373b39924349b3910865",
+        "BLAS": [
+          {
+            "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+            "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+            "interfaces": [
+              {
+                "symbol": "openblas_get_num_threads64_",
+                "threads": 1
+              },
+              {
+                "symbol": "openblas_get_num_threads_64_",
+                "threads": 1
+              }
+            ],
+            "RTLD_NOLOAD": true
+          }
+        ],
+        "blas_inspector_module": "runtime_readonly",
+        "blas_inspector_sha256": "ae6c868b916acdee0c64ce2a41bbc8323bad1214cff182c267790914f4c3492a"
+      }
+    ],
+    "wall_seconds": 58834.32637847029,
+    "CPU_seconds": 232463.11948374,
+    "process_ids": [
+      280,
+      283,
+      284,
+      285
+    ],
+    "workers_used": 4,
+    "per_process_blas_threads": 1,
+    "original_oracle_file_modified": false,
+    "per_process_blas_threads_verified": true,
+    "blas_inspector_module": "runtime_readonly",
+    "formal_same_resource_measurement": false,
+    "full_tracker_accepted": false
+  },
+  "wall_seconds": 58837.113016575575,
+  "coordinator_CPU_seconds": 76.67300315199999,
+  "thread_settings_unchanged": true,
+  "full_tracker_accepted": false,
+  "formal_same_resource_measurement": false,
+  "CPU4_production_qualification_gate_passed": true
+}

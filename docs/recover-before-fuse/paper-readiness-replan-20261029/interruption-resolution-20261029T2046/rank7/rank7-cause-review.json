@@ -1,0 +1,116 @@
+{
+  "kind": "rank7_source_failure_readonly_cause_review_v1",
+  "at": "2026-10-29T20:52:00.831252+08:00",
+  "confirmed_remote_terminal": {
+    "name": "source-terminal.json",
+    "bytes": 168,
+    "mtime_utc": "2026-10-29T12:07:53.343478+00:00",
+    "is_file": true,
+    "is_symlink": false,
+    "sha256": "7185fc2a12bdc709a29e81c28ea9d4ae38cd86470f756dd57b21d12382674450",
+    "value": {
+      "at": 1793275673.3433907,
+      "exit_code": 1,
+      "credentials_persisted": false,
+      "sender_payload_files_created": false,
+      "numeric_execution": false,
+      "automatic_retry": false
+    }
+  },
+  "no_matching_source_reader_processes": true,
+  "same_remote_clock_wall_seconds": 8112.534435749054,
+  "latest_retained_transport_progress": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 38259392539,
+    "expected_archive_bytes": 50562495004,
+    "verified_file_members": 26,
+    "wall_seconds": 8083.776161619986,
+    "numeric_use_admitted": false,
+    "observed_at": 1793275645.2782776
+  },
+  "whole_archive_SHA_complete": false,
+  "numeric_use_admitted": false,
+  "exact_exception_type": null,
+  "exact_exception_message": null,
+  "exact_exception_traceback": null,
+  "root_cause_known": false,
+  "receiver_pipe_disappearance_proven_as_only_cause": false,
+  "evidence": {
+    "same_attempt_local_stderr": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/preserved-original-small-records/progress-and-SSH-stderr.log",
+      "bytes": 63445,
+      "sha256": "7c1f1b870d752da443037ba16eff038c9983939768d3259dae2b7342c749cc74"
+    },
+    "stderr_lines": 266,
+    "stderr_error_records": [],
+    "source_ROOT_has_no_stdout_stderr_or_failure_stack_files": true,
+    "remote_query": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/rank7-remote-failure-evidence.json",
+      "bytes": 7670,
+      "sha256": "032f3dc4b24bca2b40b24e95b28f533a35217b171a9af963b1594809ae8e7594"
+    },
+    "session_start_journal": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/rank7-startup-journal-readback.json",
+      "bytes": 2521,
+      "sha256": "3c61c90a7be0fdffffe38a4e0fd5100cce2a8cbc669f816f171ebaa6bc88b567"
+    },
+    "identified_session_journal": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/rank7-session-journal-readback.json",
+      "bytes": 1239,
+      "sha256": "a26d4941951e369725984f1172e3ff3fd48cd5ec543e3742b8881c82cab28b77"
+    },
+    "identified_session_scope_journal": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/rank7-session-scope-journal-readback.json",
+      "bytes": 551,
+      "sha256": "68edfe0a21be046533484495916335a306678e66f8ab36e4ab75c6fc692ba8d8"
+    },
+    "original_sender_wrapper": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/read_batch_once.py",
+      "bytes": 12708,
+      "sha256": "7019c4f9bd9ddb6a7bb0d1b14762777d1005f8e8dbacfc44f5fe3dc8e9c591fc"
+    }
+  },
+  "journal_interpretation": {
+    "session_PID_280456_association": "inferred from unique SSH session open matching rank7 source admission; no retained direct process ancestry",
+    "session_closed_epoch_seconds": 1793275673.343581,
+    "source_terminal_epoch_seconds": 1793275673.3433907,
+    "session_close_minus_source_terminal_seconds": 0.00019025802612304688,
+    "session_closed_message_records_no_exception_or_disconnect_reason": true,
+    "kernel_window_has_no_records": true,
+    "absence_of_kernel_records_does_not_exclude_unlogged_failure": true
+  },
+  "observability_gap": [
+    "Original source-terminal stores only exit_code and flags; exception type/message/traceback are not persisted remotely.",
+    "Both engine and REMOTE wrapper report exceptions solely through the same SSH stderr channel.",
+    "If stderr writing fails while reporting an original exception, the secondary diagnostic exception can hide that original exception.",
+    "The preserved local stderr stops before source terminal and contains no original or secondary exception record.",
+    "Therefore HTTP read failure, integrity/assertion failure, receiver/SSH closure and their causal order cannot be distinguished retrospectively from retained evidence."
+  ],
+  "candidate": {
+    "source_proof": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/candidate-source-proof.json",
+      "bytes": 1581,
+      "sha256": "f1ab50cc5d38e1802d725eff2c110950d8d87d96c82bce1ac6f27ade38d40395"
+    },
+    "synthetic_controls": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/synthetic-observability-controls.json",
+      "bytes": 6885,
+      "sha256": "5bbadb5bf01a563d72faac6a020957274adcef1f61dcbed2568e16ca39216af1"
+    },
+    "remote_wrapper": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/prepared_remote_terminal_candidate.py",
+      "bytes": 6248,
+      "sha256": "adfe59bb33e376e366601afac8a6f65cbf606c3b90c6fd4025ba656738a06d5b"
+    },
+    "scope": "terminal exception/counters only; five transport modules unchanged",
+    "original_failure_root_cause_fixed": false,
+    "retry_authorized": false,
+    "launchable_replacement": false
+  },
+  "source_attempt_restarted": false,
+  "subsequent_rank_started": false,
+  "source_data_deleted": false,
+  "process_signals_sent": 0,
+  "resource_limits_changed": false,
+  "large_partial_files_read_or_hashed": false
+}

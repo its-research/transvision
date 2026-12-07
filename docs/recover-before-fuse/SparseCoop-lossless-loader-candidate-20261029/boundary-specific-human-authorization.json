@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-29T08:50:26.881539+08:00",
+  "direct_human_answer": "批准发布、读回及准入后对照一次",
+  "question_item_id": "call_a39b3f574b584c1295ae9ea0c4ac3c74",
+  "package_bytes": 61440,
+  "package_members": 3,
+  "package_sha256": "b063733f650a187e03ac379c1b4760c62db723b0994e4416f25069616e72da55",
+  "destination": "http://10.100.34.118:8081",
+  "publication_and_complete_SHA_readback_authorized": true,
+  "one_CPU_pipeline_boundary_attempt_after_idle_physical_and_runtime_resource_admission_authorized": true,
+  "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+  "scope": {
+    "sides": 2,
+    "serial_sampler_ranks": 8,
+    "batches": 64,
+    "samples": 384,
+    "batch_size": 6,
+    "criterion": "entire batch bytes/layout and unchanged RNG"
+  },
+  "model_or_optimizer_run_authorized_by_this_grant": false,
+  "teacher_or_A100_mutation_authorized": false,
+  "new_failure_automatic_retry_authorized": false,
+  "original_eight_rank_model_grant_consumed": false
+}

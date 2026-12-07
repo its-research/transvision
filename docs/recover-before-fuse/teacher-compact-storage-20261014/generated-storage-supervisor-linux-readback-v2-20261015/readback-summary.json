@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-10-15T09:31:42.393688+00:00",
+  "status": "passed",
+  "scope": "exact generated supervisor synthetic integration only",
+  "result_sha256": "95b3be5af0d58f02c3066d87945d6fb5cd169431225ef6e30beea8a01481edcc",
+  "source_pins": {
+    "generated-supervisor.py": "18e89c5e56687ba34af6ac63d07f8c1f42cdd17eb839bbed08beaf0705df786c",
+    "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+    "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b"
+  },
+  "cases": [
+    {
+      "name": "natural",
+      "exit_code": 0,
+      "actual_seconds": 0.219995,
+      "guard_before_input": true
+    },
+    {
+      "name": "timeout",
+      "exit_code": 137,
+      "actual_seconds": 2.036063,
+      "guard_before_input": true
+    }
+  ],
+  "CPU_affinity": [
+    0
+  ],
+  "RAM_bytes": 2147483648,
+  "swap_bytes": 0,
+  "original_generated_Docker_command_preserved": true,
+  "real_inputs_mounted": false,
+  "real_retry_started": false,
+  "scientific_acceptance": false,
+  "v1_harness_layout_failure_preserved": true
+}

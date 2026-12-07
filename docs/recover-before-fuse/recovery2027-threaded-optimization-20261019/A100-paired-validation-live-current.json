@@ -1,0 +1,78 @@
+[
+  {
+    "checked_at": "2026-10-19T07:51:55.321990+00:00",
+    "task_id": "7c9beb09c18e48999fd94e0047c81b74",
+    "kind": "clearml-projection",
+    "status": "in_progress",
+    "worker": "10.100.34.18-A100:gpu0,1,2,3",
+    "latest_actual": {
+      "stage": "event_begin",
+      "completed_events": 65,
+      "observation": "actual event entry",
+      "event_index": 65,
+      "event_id": "original-paired-train-v1:0002:000480",
+      "arm": "baseline",
+      "event_seconds": null,
+      "at": "2026-10-19T07:51:47.015564+00:00",
+      "ETA_seconds": null,
+      "ETA_reason": "heterogeneous replay event costs; no reliable remaining time"
+    },
+    "pairs": 65,
+    "artifact_keys": [],
+    "slow_event_timings": [
+      {
+        "event_index": 45,
+        "event_id": "original-paired-train-v1:0002:000459",
+        "baseline_seconds": 53.69279924686998,
+        "projection_seconds": 16.711593202780932,
+        "observed_ratio": 3.212907267150035
+      },
+      {
+        "event_index": 53,
+        "event_id": "original-paired-train-v1:0002:000467",
+        "baseline_seconds": 127.3289650902152,
+        "projection_seconds": 39.15248006535694,
+        "observed_ratio": 3.252130257844865
+      },
+      {
+        "event_index": 64,
+        "event_id": "original-paired-train-v1:0002:000479",
+        "baseline_seconds": 276.9416245757602,
+        "projection_seconds": 83.47948808223009,
+        "observed_ratio": 3.317481107490303
+      }
+    ],
+    "scope": "bounded log window; not full replay or isolated performance qualification"
+  },
+  {
+    "checked_at": "2026-10-19T07:51:55.435884+00:00",
+    "task_id": "4623f764376546d7a82794405321e66a",
+    "kind": "clearml-combined",
+    "status": "in_progress",
+    "worker": "10.100.34.18-A100:gpu4,5,6,7",
+    "latest_actual": {
+      "stage": "event_begin",
+      "completed_events": 53,
+      "observation": "actual event entry",
+      "event_index": 53,
+      "event_id": "original-paired-train-v1:0002:000467",
+      "arm": "baseline",
+      "event_seconds": null,
+      "at": "2026-10-19T07:50:58.434007+00:00",
+      "ETA_seconds": null,
+      "ETA_reason": "heterogeneous replay event costs; no reliable remaining time"
+    },
+    "pairs": 53,
+    "artifact_keys": [],
+    "slow_event_timings": [
+      {
+        "event_index": 45,
+        "event_id": "original-paired-train-v1:0002:000459",
+        "baseline_seconds": 53.12495210999623,
+        "projection_seconds": 16.794808520004153,
+        "observed_ratio": 3.163177004770227
+      }
+    ],
+    "scope": "bounded log window; not full replay or isolated performance qualification"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-10-20T12:31:49.071382+00:00",
+  "task_id": "7d91e6f76fbe42afaf9f5b940ec20eac",
+  "observed_status": "created",
+  "existing_restart_authority": "User approved original configuration teacher restart; original dispatch gate after teacher1337 completed and disjoint qualified four-card admission",
+  "teacher1337_platform_completed": true,
+  "candidate_worker": "10.100.34.18-A100:gpu0,1,2,3",
+  "candidate_queue": "GPU4-A100",
+  "worker_task_binding_observed_empty": true,
+  "producer_sha256": "c847e3bef79402d7f8cf755530091f3a25601e07e7295c910f8aaefab8c01359",
+  "original_container_and_parameters_modified": false,
+  "static_architecture_gate": "producer requires selected sm architecture in torch native architectures and physical GPU UUID; TF32 disabled",
+  "missing_fresh_admission": [
+    "teacher3407 original input availability/byte proof in selected runtime",
+    "teacher3407 full original producer raw databases plus cumulative archives storage peak qualification, with active RBF usage accounted for"
+  ],
+  "new_arbitrary_caps_added": false,
+  "dispatch_ready": false,
+  "submitted_or_enqueued": false,
+  "scientific_acceptance": false,
+  "resource_probe": {
+    "source": "A100-four-card-readonly-probe-20261020.py",
+    "source_sha256": "67118c825ac95485aaf217a4675e103fc69b2fe0f04720a9dc3b1a984c4ecdcf",
+    "syntax_checked": true,
+    "submission_executed": true,
+    "approval_review_rejected": true,
+    "review_reason": "Creating, editing and enqueueing a ClearML probe has remote scheduling/computation side effects; existing monitoring instructions prohibit new task submissions.",
+    "explicit_user_approval_requested": true,
+    "explicit_user_approval_received": true,
+    "automatic_retry_allowed": false,
+    "new_task_id": "6ecca29be17d452da651f0d97e933c8b",
+    "explicit_user_approval_text": "批准一次资源探针",
+    "explicit_user_approval_recorded_at": "2026-10-20T14:19:40.626998+00:00",
+    "approval_scope": "one prepared ClearML resource probe only; no teacher execution or failure retry",
+    "observed_status": "queued",
+    "previous_approval_rejection_resolved_by_explicit_human_approval": true,
+    "original_completed_task_id": "6ecca29be17d452da651f0d97e933c8b",
+    "original_completed_result_preserved": true
+  },
+  "updated_at": "2026-10-20T14:29:07.334413+00:00",
+  "CUDA_visible_corrected_probe": {
+    "authority": "User: 不禁用cuda",
+    "task_id": "d4ea8252d5214891abd7ab0311ff735f",
+    "status": "completed",
+    "source_sha256": "3674e109076cdb26b966585b52adfe12dc683cdaff2430f5bee5ed4e97ebe833",
+    "expected_worker": "10.100.34.18-A100:gpu0,1,2,3",
+    "teacher_dispatched": false,
+    "actual_CUDA_runtime_report_pending": false,
+    "CUDA_available": true,
+    "native_sm80_supported": true,
+    "disjoint_GPU_UUIDs_verified": true
+  }
+}

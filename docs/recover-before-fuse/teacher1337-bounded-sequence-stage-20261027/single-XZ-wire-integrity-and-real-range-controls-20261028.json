@@ -1,0 +1,72 @@
+{
+  "at": "2026-10-28T07:21:49.824006+08:00",
+  "checks": [
+    {
+      "case": "positive",
+      "expected_accept": true,
+      "passed": true
+    },
+    {
+      "case": "fragmented_encoded_reads",
+      "expected_accept": true,
+      "passed": true
+    },
+    {
+      "case": "truncated_footer",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "trailing_encoded_bytes",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "concatenated_empty_frame",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "concatenated_nonempty_frame",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "CRC32_refused",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "unchecked_frame_refused",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "decoded_wire_bound_exceeded",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "wrong_encoded_format",
+      "expected_accept": false,
+      "passed": true
+    }
+  ],
+  "outer_checks_passed": 10,
+  "unchanged_archive_fixture_checks": 13,
+  "unchanged_inner_wire_checks": 15,
+  "real32MiB_original_SHA": "3c69244e187ffa539e061c07dde09dc039b570e6f37c80cdcbcf36d8fe95124a",
+  "original7_payload_bytes": 33554543,
+  "encoded_XZ_wire_bytes": 9105268,
+  "encoded_wire_proof": {
+    "encoded_bytes": 9105268,
+    "encoded_sha256": "a23ad10f906c7a406670b72ce18e648d55be485c334b654c4df3eb5e5e46b8f9",
+    "decoded_wire_bytes": 33557584,
+    "single_XZ_CRC64_exact_EOF": true
+  },
+  "all7_original_raw_bytes_equal": true,
+  "new_wrapper_sha256": "ca8e1e28efd22ee0a0e8d4e82c89fb2be700611a1bc8bc7b6df48ac67ddb7207",
+  "real_Linux_network_qualification_pending": true,
+  "full_real_archive_or_numeric_acceptance": false,
+  "existing0037_source_not_modified": true
+}

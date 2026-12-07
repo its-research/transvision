@@ -1,0 +1,34 @@
+{
+  "at": "2026-10-31T19:19:55.178496+08:00",
+  "previous_goal_turn": "progress: remote byte-capacity helper and9 controls completed",
+  "this_goal_turn": "progress: concrete one-shot dispatcher and remote SHA collector prepared;29 controls on112 passed",
+  "source_bytes": 3712,
+  "source_SHA256": "b44e334875acda2d77a92fec289692fc5533e09ef7c49c354a0a987a18c4efbb",
+  "dispatcher_SHA256": "3307f05862b51e02f4bc752deffb0167f35475c440e312653a9ee7e2bde0d94d",
+  "collector_SHA256": "8adc35240d9d4c900546266c079bf89ef209fcc5492e46ff90d34416e28f59fe",
+  "eligible_workers": [
+    "ubuntu26-2:gpu0,1,2,3",
+    "ubuntu26-2:gpu4,5,6,7"
+  ],
+  "queue_id": "fba9d89ec29e485a9f35df12dd7639ad",
+  "api_host": "http://10.100.35.118:8008",
+  "files_host": "http://10.100.34.118:8081",
+  "scope": "ubuntu26-2_readonly_storage_capacity_once",
+  "human_approval_received": false,
+  "source_published": false,
+  "task_created": false,
+  "probe_execution_count": 0,
+  "requirements": [
+    "all ubuntu26-2 task slots empty and fresh, queue empty; no preemption",
+    "publish exactly bound3712byte script once after specific human grant",
+    "same frozen e5b249 image; no host PID/cgroup or elevated capabilities",
+    "read byte-valued statvfs, package metadata, /proc/meminfo, nvidia-smi metadata only",
+    "result uploaded once and complete registered SHA readback on admitted remote Linux",
+    "no model, oracle, source database read or transfer, teacher migration or V2V route replacement",
+    "fixed attempt directory prohibits second dispatch after failure",
+    "Mac metadata and storage only"
+  ],
+  "separate_authority_reason": "Existing new-source publication gate and ubuntu26-2 assigned V2V route; original teacher series authority does not specifically publish this new ClearML script or authorize this route exception.",
+  "new_numerical_acceptance": false,
+  "goal_complete": false
+}

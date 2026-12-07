@@ -1,0 +1,23 @@
+{
+  "error_type": "ConnectTimeout",
+  "error": "HTTPConnectionPool(host='10.100.35.118', port=8081): Max retries exceeded with url: /Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed2027%20bcee857b8592b37c.5f8286da9de648e3a2441d0933288362/artifacts/input-bundle/input-bundle.tar.gz (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7f0c30ea74d0>, 'Connection to 10.100.35.118 timed out. (connect timeout=10)'))",
+  "recipe": {
+    "bundle_plan_sha256": "ab355c2d872f8e522272ef8008416422ce0a889fdbc4d8af87242c763747c6b2",
+    "cloud_input_admission_sha256": "72e1fd7e70c65792e80315354516c3bdd498a5f54c844abbb4811d1ff23b085b",
+    "cloud_input_bytes_independently_read": true,
+    "consumer_sha256": "651f37191fa81e133351e836060d02d0dbfe84c3bf48b702aecf2046aa102c6c",
+    "disjoint_physical_worker_admitted": true,
+    "input_bundle": {
+      "bytes": 548318254,
+      "key": "input-bundle",
+      "sha256": "b640186f0dec635a175348c96eaaac2acbc3d56e27f2b6f4c5864290071718cf",
+      "task": "5f8286da9de648e3a2441d0933288362"
+    },
+    "native_target_contract": "author_native_mapped_id_one_explicit_association_v2",
+    "seed": 2027,
+    "semantic_training_identity": "bcee857b8592b37c12801824765c176b0a690e3e90cb025781a510dfba6b4d0a",
+    "world_size": 8
+  },
+  "independent_checkpoint_accepted": false,
+  "partials_and_failures_preserved": true
+}

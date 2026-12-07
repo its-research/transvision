@@ -1,0 +1,19 @@
+
+from pathlib import Path
+import os,json,subprocess,shutil,time,datetime
+CID='2a49135a9a5efcc5076844fb79af48774b80207fb8026561dd38dfa9ffa08403';PID=422191;START='2026-10-31T01:31:03.618388814Z';IMAGE='sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb'
+a=json.loads(subprocess.check_output(['docker','inspect',CID],text=True))[0];assert a['Id']==CID and a['Image']==IMAGE and a['State']['StartedAt']==START
+out=dict(at=datetime.datetime.now().astimezone().isoformat(),PID=PID,container_ID=CID,state=a['State'],read_only=True,signals_sent=0,task_changes=0)
+def read(f):
+ try:return dict(value=Path(f).read_text())
+ except OSError as e:return dict(error_type=type(e).__name__,errno=e.errno)
+def sample():
+ t=time.monotonic();base=Path('/proc')/str(PID);rows=[];hz=os.sysconf('SC_CLK_TCK')
+ for f in sorted((base/'task').iterdir(),key=lambda x:int(x.name)):
+  v=(f/'stat').read_text();v=v[v.rfind(')')+2:].split();rows.append(dict(TID=int(f.name),state=v[0],start_ticks=int(v[19]),CPU_seconds=(int(v[11])+int(v[12]))/hz,wchan=read(f/'wchan'),kernel_stack=read(f/'stack'),syscall=read(f/'syscall')))
+ return dict(monotonic=t,at=datetime.datetime.now().astimezone().isoformat(),threads=rows,io=read(base/'io'))
+if a['State']['Running']:
+ assert a['State']['Pid']==PID;out['before']=sample();time.sleep(5);out['after']=sample();before={r['TID']:r for r in out['before']['threads']};out['thread_CPU_delta']=[dict(TID=r['TID'],CPU_delta=r['CPU_seconds']-before[r['TID']]['CPU_seconds'],state=r['state']) for r in out['after']['threads'] if r['TID'] in before and r['start_ticks']==before[r['TID']]['start_ticks']];out['sample_wall_seconds']=out['after']['monotonic']-out['before']['monotonic']
+out['py_spy_installed_path']=shutil.which('py-spy');out['no_debugger_attach_or_install_or_permission_change']=True
+logs=subprocess.run(['docker','logs','--tail','6',CID],capture_output=True,text=True);out['last_logs']=dict(exit_code=logs.returncode,stdout=logs.stdout,stderr=logs.stderr)
+print(json.dumps(out))

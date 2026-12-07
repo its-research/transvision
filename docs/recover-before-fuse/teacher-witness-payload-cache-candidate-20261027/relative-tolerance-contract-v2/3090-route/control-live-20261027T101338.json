@@ -1,0 +1,46 @@
+{
+  "at": "2026-10-27T10:13:35.397035+08:00",
+  "task_id": "47a9824bebf44f5bb23223af188a4764",
+  "status": "in_progress",
+  "artifact_names": [
+    "resource-admission"
+  ],
+  "events": [
+    {
+      "timestamp": 1793067276254,
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "message": "ClearML Monitor: Could not detect iteration reporting, falling back to iterations as seconds-from-start\n{\"phase\": \"paired_prefix_numeric_running\", \"variant\": \"original\", \"PID\": 262}",
+      "original_message_sha256": "0c55e79f17168e559807f9021c92baa48615f83a46369ae08e20bce59b093ab8"
+    },
+    {
+      "timestamp": 1793067216014,
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "message": "{\"phase\": \"paired_prefix_numeric_running\", \"variant\": \"original\", \"PID\": 262}",
+      "original_message_sha256": "e4d077cc4483da447cae5de0005a1c4d36ff7e812c4bfdba6f06809b97e1755c"
+    },
+    {
+      "timestamp": 1793067155750,
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "message": "{\"phase\": \"paired_prefix_numeric_running\", \"variant\": \"original\", \"PID\": 262}",
+      "original_message_sha256": "e4d077cc4483da447cae5de0005a1c4d36ff7e812c4bfdba6f06809b97e1755c"
+    },
+    {
+      "timestamp": 1793067095563,
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "message": "ClearML results page: http://10.100.34.118:8080/projects/554cc570cfe54f82acbc0577e4f74212/experiments/47a9824bebf44f5bb23223af188a4764/output/log",
+      "original_message_sha256": "f138a3af5e9be9010ac0a185e7e1e9f5a162f536959d466bec3f6ce0f8d0517b"
+    },
+    {
+      "timestamp": 1793067085620,
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "message": "Successfully installed clearml-agent-3.0.3 distlib-0.4.4 filelock-3.32.7 virtualenv-20.39.1\n\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.0.1\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.1\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m\nUsing custom configuration file from env var: /tmp/clearml.conf\nEnvironment variables set from configuration: ['CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL']\nCurrent configuration (clearml_agent v3.0.3, location: /tmp/clearml.conf):\n----------------------\nsdk.stora",
+      "original_message_sha256": "4a60e91cb77aadb6041ece60d7d34c0dc86d757e509516b18e9b45f54f8be410"
+    }
+  ],
+  "teacher_modified": false,
+  "runtime_resource_admission_passed": true,
+  "worker": "10.100.34.27-3090:gpu4,5,6,7",
+  "numpy": "1.26.4",
+  "available_RAM_bytes": 148179034112,
+  "current_output_free_bytes": 3477028900864
+}

@@ -67,6 +67,43 @@ def ci(mean, cov, other, other_cov, weight=.5):
     return mean, result.covariance.copy()
 
 
+def v2v_positive_size_ci(mean, cov, other, other_cov, weight=.5):
+    """Apply the V2V project reference, retaining the original CI when sizes are positive."""
+    if weight != .5:
+        raise ValueError('native V2V CI uses the fixed weight 0.5')
+    fused, uncertainty = ci(mean, cov, other, other_cov, weight)
+    if np.all(fused[3:6] > 0):
+        return fused, uncertainty, False
+    size = slice(3, 6)
+    left = np.asarray(mean, dtype=float).copy()
+    right = np.asarray(other, dtype=float).copy()
+    if not np.all(left[size] > 0) or not np.all(right[size] > 0):
+        raise ValueError('positive source dimensions required for the V2V CI fallback')
+    right[6] = left[6] + float(wrap_angle(right[6] - left[6]))
+
+    def transform(state, covariance):
+        jacobian = np.ones(9)
+        jacobian[size] = 1 / state[size]
+        state[size] = np.log(state[size])
+        return covariance * np.outer(jacobian, jacobian)
+
+    a = transform(left, np.asarray(cov, dtype=float))
+    b = transform(right, np.asarray(other_cov, dtype=float))
+    identity = np.eye(9)
+    information = weight * np.linalg.solve(a, identity) + (1 - weight) * np.linalg.solve(b, identity)
+    uncertainty = np.linalg.solve(information, identity)
+    fused = np.linalg.solve(information, weight * np.linalg.solve(a, left) + (1 - weight) * np.linalg.solve(b, right))
+    jacobian = np.ones(9)
+    jacobian[size] = np.exp(fused[size])
+    fused[size] = jacobian[size]
+    fused[6] = wrap_angle(fused[6])
+    uncertainty = (uncertainty + uncertainty.T) / 2 * np.outer(jacobian, jacobian)
+    if not np.isfinite(fused).all() or not np.isfinite(uncertainty).all() or np.any(fused[size] <= 0):
+        raise FloatingPointError('V2V CI fallback did not produce finite positive dimensions')
+    np.linalg.cholesky(uncertainty)
+    return fused, uncertainty, True
+
+
 def moment_match(means, covariances, weights):
     weights = np.asarray(weights, float)
     if not len(weights) or not np.isclose(weights.sum(), 1) or np.any(weights < 0):
@@ -83,9 +120,10 @@ def moment_match(means, covariances, weights):
 
 class LearnedPairTrackerV2:
     """Single-sequence, append-only frame lifecycle consuming V2 directly."""
-    def __init__(self, model, calibration, sequence_id, origin_us, config=None):
+    def __init__(self, model, calibration, sequence_id, origin_us, config=None, *, allow_vehicle_only_start=False):
         if model.training or any(p.requires_grad for p in model.parameters()):
             raise ValueError('association model must be frozen and in eval mode')
+        self.allow_vehicle_only_start = allow_vehicle_only_start
         self.model, self.calibration = model, calibration
         self.sequence_id, self.origin_us = sequence_id, origin_us
         self.config = config or TrackingConfigV2()
@@ -95,22 +133,24 @@ class LearnedPairTrackerV2:
         self.seen = set()
 
     def step(self, vehicle, infrastructure):
-        if not all(isinstance(f, DetectionCacheV2) for f in [vehicle, infrastructure]):
+        absent = infrastructure is None and self.allow_vehicle_only_start and self.last_reference_us is None
+        if not isinstance(vehicle, DetectionCacheV2) or (not absent and not isinstance(infrastructure, DetectionCacheV2)):
             raise TypeError('V2 tracker cannot silently consume V1/raw-cache inputs')
-        vm, im = vehicle.metadata, infrastructure.metadata
-        if (vm['side'] != 'vehicle-side' or im['side'] != 'infrastructure-side'
-                or vm['sequence_id'] != self.sequence_id or im['sequence_id'] != self.sequence_id
-                or vm['dataset_sha256'] != im['dataset_sha256'] or vm['dataset_split'] != im['dataset_split']):
+        vm = vehicle.metadata
+        im = None if absent else infrastructure.metadata
+        if (vm['side'] != 'vehicle-side' or vm['sequence_id'] != self.sequence_id
+                or (im is not None and (im['side'] != 'infrastructure-side' or im['sequence_id'] != self.sequence_id
+                    or vm['dataset_sha256'] != im['dataset_sha256'] or vm['dataset_split'] != im['dataset_split']))):
             raise ValueError('cooperative source/sequence/cohort mismatch')
         target = vm['box_reference_timestamp_us']
         if self.last_reference_us is not None and target <= self.last_reference_us:
             raise ValueError('reference frames must be strictly increasing; commits cannot be rewritten')
-        identity = (vm['frame_id'], im['frame_id'])
+        identity = (vm['frame_id'], im['frame_id'] if im is not None else None)
         if identity in self.seen:
             raise ValueError('duplicate pair')
         deadline = target + self.config.deadline_us
-        available = [f.available_at(deadline) for f in [vehicle, infrastructure]]
-        pair_delta = (im['box_reference_timestamp_us'] - target)/1e6
+        available = [f is not None and f.available_at(deadline) for f in (vehicle, infrastructure)]
+        pair_delta = (im['box_reference_timestamp_us'] - target)/1e6 if im is not None else 0.
         selections, features = [], []
         for f, allowed in zip([vehicle, infrastructure], available):
             if allowed:
@@ -120,13 +160,18 @@ class LearnedPairTrackerV2:
                 indices, values = np.zeros(0, dtype=np.int64), np.zeros((0, 203), np.float32)
             selections.append(indices); features.append(values)
         vi, ii = selections
-        device = next(self.model.parameters()).device
-        with torch.inference_mode():
-            logits = self.model(*[torch.from_numpy(x[None]).to(device) for x in features])
-        hypotheses = association_hypotheses(*[x[0].cpu().numpy() for x in logits],
-            vehicle.class_indices[vi], infrastructure.class_indices[ii], self.config.top_h)
+        if absent:
+            hypotheses = [{'pairs': [], 'unmatched_left': list(range(len(vi))), 'unmatched_right': [],
+                           'weight': 1., 'energy': 0.}]
+            ins, inc = np.empty((0, 9)), np.empty((0, 9, 9))
+        else:
+            device = next(self.model.parameters()).device
+            with torch.inference_mode():
+                logits = self.model(*[torch.from_numpy(x[None]).to(device) for x in features])
+            hypotheses = association_hypotheses(*[x[0].cpu().numpy() for x in logits],
+                vehicle.class_indices[vi], infrastructure.class_indices[ii], self.config.top_h)
+            ins, inc = physical_world(infrastructure, ii, target)
         vs, vc = physical_world(vehicle, vi, target)
-        ins, inc = physical_world(infrastructure, ii, target)
         nodes = []
         # Marginalize the retained GLOBAL one-to-one alternatives; unmatched is
         # an explicit component, and between-hypothesis variance is retained.
@@ -211,9 +256,9 @@ class LearnedPairTrackerV2:
         result = {'sequence_id': self.sequence_id, 'frame_id': vm['frame_id'],
             'box_reference_timestamp_us': target, 'decision_timestamp_us': deadline,
             'coordinate_frame': 'world', 'state_layout': 'gravity_xyz_length_width_height_yaw_vxy',
-            'source_cache_sha256': [vehicle.digest(), infrastructure.digest()],
+            'source_cache_sha256': [vehicle.digest(), None if absent else infrastructure.digest()],
             'source_available': available,
-            'source_information_timestamp_us': [vehicle.information_timestamp_us, infrastructure.information_timestamp_us],
+            'source_information_timestamp_us': [vehicle.information_timestamp_us, None if absent else infrastructure.information_timestamp_us],
             'selected_detections': [len(vi), len(ii)], 'predictions': predictions,
             'previous_commit_sha256': self.commit_hash}
         result['commit_sha256'] = hashlib.sha256(canonical(result)).hexdigest()

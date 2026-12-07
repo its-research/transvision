@@ -1,0 +1,477 @@
+{
+  "scope": "synthetic 32 indexed tables 12288 rows of 8KiB random blobs, numeric creation and lexical read order; 2MiB pressure-limited selected disk-cache; lifetime matches source integrity/schema phase only; inclusive filesystem timers; no network inference",
+  "database_bytes": 107753472,
+  "database_sha256": "4de4f2487a99f4a8f326e16d51715168fad669d52afd727bcc69ca5e69ba29cd",
+  "archive_bytes": 102103984,
+  "results": [
+    {
+      "selected_disk_cache": false,
+      "selected_cache_info": null,
+      "selected_cache_inclusive_timings": null,
+      "cache_released_before_row_passes": true,
+      "cache_kib": 128,
+      "integrity_seconds": 2.3558276798576117,
+      "integrity_range_bytes": 606861152,
+      "complete_seconds": 3.454112338833511,
+      "complete_range_bytes": 708965136,
+      "range_fetches": 45,
+      "complete_row_digest": "d158b2c31d25d6b2f64a5149b9e8675c1d8c701bb27797306816b816fc1c05b6",
+      "tables": 32,
+      "rows": 12288,
+      "integrity_trace": {
+        "read_calls": 28040,
+        "requested_bytes": 114847844,
+        "window_hits": 27984,
+        "window_misses": 56,
+        "window_miss_seconds": 2.313898328691721,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            23,
+            2
+          ]
+        ]
+      },
+      "complete_trace": {
+        "read_calls": 80298,
+        "requested_bytes": 328896612,
+        "window_hits": 80220,
+        "window_misses": 78,
+        "window_miss_seconds": 3.137126771733165,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            5
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            13,
+            3
+          ]
+        ]
+      },
+      "source_write_rejected": true,
+      "decoded_cache_peak_bytes": 67108864,
+      "compressed_cache_peak_bytes": 67108864
+    },
+    {
+      "selected_disk_cache": true,
+      "selected_cache_info": {
+        "hits": 0,
+        "misses": 28041,
+        "evictions": 2959,
+        "pages": 506,
+        "file_bytes": 2096912,
+        "max_file_bytes": 2097152,
+        "max_slots": 506,
+        "source_sha256": "4de4f2487a99f4a8f326e16d51715168fad669d52afd727bcc69ca5e69ba29cd",
+        "source_bytes": 107753472
+      },
+      "selected_cache_inclusive_timings": {
+        "check_calls": 31507,
+        "check_seconds": 0.1696903007104993,
+        "get_calls": 28041,
+        "get_seconds": 0.16984253283590078,
+        "put_calls": 3465,
+        "put_seconds": 0.06651730742305517
+      },
+      "cache_released_before_row_passes": true,
+      "cache_kib": 128,
+      "integrity_seconds": 2.6211446318775415,
+      "integrity_range_bytes": 606861152,
+      "complete_seconds": 3.7377076763659716,
+      "complete_range_bytes": 708965136,
+      "range_fetches": 45,
+      "complete_row_digest": "d158b2c31d25d6b2f64a5149b9e8675c1d8c701bb27797306816b816fc1c05b6",
+      "tables": 32,
+      "rows": 12288,
+      "integrity_trace": {
+        "read_calls": 28040,
+        "requested_bytes": 114847844,
+        "window_hits": 27984,
+        "window_misses": 56,
+        "window_miss_seconds": 2.3083559283986688,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            23,
+            2
+          ]
+        ]
+      },
+      "complete_trace": {
+        "read_calls": 80298,
+        "requested_bytes": 328896612,
+        "window_hits": 80220,
+        "window_misses": 78,
+        "window_miss_seconds": 3.131343638524413,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            5
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            13,
+            3
+          ]
+        ]
+      },
+      "source_write_rejected": true,
+      "decoded_cache_peak_bytes": 67108864,
+      "compressed_cache_peak_bytes": 67108864
+    },
+    {
+      "selected_disk_cache": true,
+      "selected_cache_info": {
+        "hits": 0,
+        "misses": 28041,
+        "evictions": 2959,
+        "pages": 506,
+        "file_bytes": 2096912,
+        "max_file_bytes": 2097152,
+        "max_slots": 506,
+        "source_sha256": "4de4f2487a99f4a8f326e16d51715168fad669d52afd727bcc69ca5e69ba29cd",
+        "source_bytes": 107753472
+      },
+      "selected_cache_inclusive_timings": {
+        "check_calls": 31507,
+        "check_seconds": 0.16874021664261818,
+        "get_calls": 28041,
+        "get_seconds": 0.16894702892750502,
+        "put_calls": 3465,
+        "put_seconds": 0.06624652538448572
+      },
+      "cache_released_before_row_passes": true,
+      "cache_kib": 128,
+      "integrity_seconds": 2.6209244057536125,
+      "integrity_range_bytes": 606861152,
+      "complete_seconds": 3.739922002889216,
+      "complete_range_bytes": 708965136,
+      "range_fetches": 45,
+      "complete_row_digest": "d158b2c31d25d6b2f64a5149b9e8675c1d8c701bb27797306816b816fc1c05b6",
+      "tables": 32,
+      "rows": 12288,
+      "integrity_trace": {
+        "read_calls": 28040,
+        "requested_bytes": 114847844,
+        "window_hits": 27984,
+        "window_misses": 56,
+        "window_miss_seconds": 2.30970495659858,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            23,
+            2
+          ]
+        ]
+      },
+      "complete_trace": {
+        "read_calls": 80298,
+        "requested_bytes": 328896612,
+        "window_hits": 80220,
+        "window_misses": 78,
+        "window_miss_seconds": 3.134055740199983,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            5
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            13,
+            3
+          ]
+        ]
+      },
+      "source_write_rejected": true,
+      "decoded_cache_peak_bytes": 67108864,
+      "compressed_cache_peak_bytes": 67108864
+    },
+    {
+      "selected_disk_cache": false,
+      "selected_cache_info": null,
+      "selected_cache_inclusive_timings": null,
+      "cache_released_before_row_passes": true,
+      "cache_kib": 128,
+      "integrity_seconds": 2.344034963287413,
+      "integrity_range_bytes": 606861152,
+      "complete_seconds": 3.442201587371528,
+      "complete_range_bytes": 708965136,
+      "range_fetches": 45,
+      "complete_row_digest": "d158b2c31d25d6b2f64a5149b9e8675c1d8c701bb27797306816b816fc1c05b6",
+      "tables": 32,
+      "rows": 12288,
+      "integrity_trace": {
+        "read_calls": 28040,
+        "requested_bytes": 114847844,
+        "window_hits": 27984,
+        "window_misses": 56,
+        "window_miss_seconds": 2.3030901355668902,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            23,
+            2
+          ]
+        ]
+      },
+      "complete_trace": {
+        "read_calls": 80298,
+        "requested_bytes": 328896612,
+        "window_hits": 80220,
+        "window_misses": 78,
+        "window_miss_seconds": 3.1255545765161514,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            5
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            13,
+            3
+          ]
+        ]
+      },
+      "source_write_rejected": true,
+      "decoded_cache_peak_bytes": 67108864,
+      "compressed_cache_peak_bytes": 67108864
+    }
+  ],
+  "cold_cache_each_run": true,
+  "ABBA_order": true,
+  "all_rows_read_twice_and_match_fixture": true,
+  "full_integrity_retained": true,
+  "original_member_retried": false,
+  "scientific_acceptance": false,
+  "real_large_database_qualified": false,
+  "status": "completed",
+  "CPU_affinity": [
+    2
+  ],
+  "RAM_bytes": 2147483648,
+  "swap_bytes": 0,
+  "CUDA_disabled": true,
+  "network_disabled": true,
+  "memory_peak_bytes": 895668224,
+  "source_pins": {
+    "job.py": "693be15cfe37752cb3bfb50645998002419c1b9b14fb29e4cf35f6e2fe605fe1",
+    "harness.py": "57326ffea6d91d84805c6b121b8fe9714f80205a210922a6ffe724746a15a67a",
+    "profile_selected_cache_pressure_candidate.py": "13ba348c13d146e1e9b1ea82ec9efcf38558262fc9f389d5b5003bd76eb3f68b",
+    "selective_sqlite_page_cache_candidate.py": "1027cc42cd204b902f4f8e61aa60a00451349a2502cefe828168cfed82939d37",
+    "unbuffered_indexed_archive_candidate.py": "9b5c87f7627f6efa3d41c4cb3da2362fdc238df076b333a249c9678fcb2c06f8",
+    "indexed_archive_from_binding_candidate.py": "3e6bd386c7bd38cbe7e0412339187b3aa9331dc6e8c26a4ecfaca5a95df66763",
+    "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+    "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+    "qualification-contract.json": "051f0805379056ee7844ec572f867a3a2c62b61419b7a26d4e3584b5ce9b1929"
+  }
+}

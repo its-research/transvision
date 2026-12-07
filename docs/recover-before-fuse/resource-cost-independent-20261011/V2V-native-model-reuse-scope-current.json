@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-10-11T07:22:13.951135+00:00",
+  "qualification_matrix_sha256": "da3c2a02dc8d8ca259a0d226e4d770e8845b7cc9fc3ddbbba7b7922828ab76f6",
+  "models": [
+    {
+      "seed": 1337,
+      "identity_checkpoint_sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b",
+      "CPU_online_load_evidence": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native1337-online-load-CPU312-SSH112.json",
+        "sha256": "6958bb4bafde6f74e8f9e60f61a3de1eaf115b8aa6fe91cb12c435cf8b1667c4"
+      },
+      "actual_evidence_sha256": "6958bb4bafde6f74e8f9e60f61a3de1eaf115b8aa6fe91cb12c435cf8b1667c4",
+      "rows": 801957,
+      "applicable_scope": "V2V native identity CPU scoring only; complete resource trial not admitted",
+      "CUDA_qualified": false
+    },
+    {
+      "seed": 2027,
+      "identity_checkpoint_sha256": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645",
+      "CPU_online_load_evidence": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native2027-CPU312-online-load.json",
+        "sha256": "3548c996393020f46b1f7a588e34229d652caac33904497cda81ba053f64a0bd"
+      },
+      "actual_evidence_sha256": "3548c996393020f46b1f7a588e34229d652caac33904497cda81ba053f64a0bd",
+      "rows": 789401,
+      "applicable_scope": "V2V native identity CPU scoring only; complete resource trial not admitted",
+      "CUDA_qualified": false
+    },
+    {
+      "seed": 3407,
+      "identity_checkpoint_sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3",
+      "CPU_online_load_evidence": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native3407-CPU312-online-load.json",
+        "sha256": "785cb8cb220b0f56ffeb9126c91c0d9740543bccbc864191a3b4a4682259accd"
+      },
+      "actual_evidence_sha256": "785cb8cb220b0f56ffeb9126c91c0d9740543bccbc864191a3b4a4682259accd",
+      "rows": 773396,
+      "applicable_scope": "V2V native identity CPU scoring only; complete resource trial not admitted",
+      "CUDA_qualified": false
+    }
+  ],
+  "native_identity_retraining_required": false,
+  "resource_scan_execution_admitted": false,
+  "remaining_requirements": [
+    "per-seed absolute checkpoint paths and full checkpoint/weight byte binding",
+    "qualified train cache/schedule/GT tied to native identity features",
+    "frozen positive resource ceilings",
+    "physical isolation and CPU or separately authorized qualified CUDA runtime",
+    "at least three fresh-process repetitions per configuration"
+  ],
+  "learned_priority_reuse_admitted": false,
+  "formal_I_accepted": false
+}

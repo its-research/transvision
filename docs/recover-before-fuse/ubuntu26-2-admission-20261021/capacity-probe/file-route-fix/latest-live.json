@@ -1,0 +1,737 @@
+{
+  "checked_at": "2026-10-21T15:16:10.785537+00:00",
+  "task_id": "8ec590b6ed54416887d64dd06ac3c0eb",
+  "status": "completed",
+  "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+  "artifacts": [
+    "cache-archive",
+    "capacity-program",
+    "capacity-report",
+    "qualification-plan",
+    "runtime-dependencies",
+    "source-metadata"
+  ],
+  "logs": [
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Process completed successfully",
+      "timestamp": 1792595730149,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:15:32.884Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "{\"task_id\": \"8ec590b6ed54416887d64dd06ac3c0eb\", \"started_at\": \"2026-10-21T15:13:57.240995+00:00\", \"scientific_acceptance\": false, \"formal_scorer_started\": false, \"complete_workload_resource_admitted\": false, \"initial_resources\": {\"memory\": {\"MemTotal\": 66045968384, \"MemAvailable\": 57839075328}, \"planned_diagnostic_headroom_bytes\": 26617053184, \"GPU_rows\": [[\"GPU-cb25f779-7739-80fd-839f-518b96d9fdce\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-1642eeac-6fb2-2254-4570-96e99452c91c\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-74c7ba00-1d65-9039-988c-45116d2bdf68\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-fe2b9c44-2d5b-7767-9f4a-fbcf430e20bb\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-af7d1583-f687-75c5-b5de-b63f1a114a75\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"], [\"GPU-aa47bd10-e273-6056-6ce0-b49771e204fc\", \"NVIDIA GeForce RTX 2080 Ti\", \"11264\", \"1\"]], \"compute_processes\": \"\", \"disk_free_bytes\": 5625343111168}, \"dependencies\": {\"sys_executable\": \"/usr/bin/python3.12\", \"sys_prefix\": \"/usr\", \"versions\": {\"numpy\": \"1.26.4\", \"scipy\": \"1.14.1\", \"cryptography\": \"46.0.3\", \"cffi\": \"2.1.1\", \"pycparser\": \"3.0\"}, \"actual_import_files\": {\"numpy\": \"/usr/local/lib/python3.12/dist-packages/numpy/__init__.py\", \"scipy\": \"/usr/local/lib/python3.12/dist-packages/scipy/__init__.py\", \"cryptography\": \"/usr/local/lib/python3.12/dist-packages/cryptography/__init__.py\", \"cffi\": \"/usr/local/lib/python3.12/dist-packages/cffi/__init__.py\", \"pycparser\": \"/usr/local/lib/python3.12/dist-packages/pycparser/__init__.py\"}, \"actual_import_sha256\": {\"numpy\": \"22cd1535fa14d74ef6f457cca149ffdc80875f460be313b8f895273f78bc402e\", \"scipy\": \"099cd64551527a8f4c4dd5488fbf7f441d4dd877bb2632807fd4e1dd0a642eb8\", \"cryptography\": \"9ad86e52b4dde0544e0a9518ad322a863cfab3a4fd763019ad5ee7675a0c9b6a\", \"cffi\": \"c47b2db28c5f197e242d4dd4af95b7ebb0da65763fc76972cafd06f93e942cda\", \"pycparser\": \"a6156247202e52682a13890d99a0aaa66e56544048bf351215aa41bf85d7df1a\"}, \"torch\": \"2.6.0+cu124\", \"torch_file\": \"/usr/local/lib/python3.12/dist-packages/torch/__init__.py\", \"CUDA_runtime\": \"12.4\", \"CUDA_available\": true, \"CUDA_devices\": 4, \"machine\": \"x86_64\", \"system\": \"Linux\", \"libc\": [\"glibc\", \"2.39\"], \"offline_wheel_SHA_verified\": true, \"pip_interpreter_matches_worker\": true, \"install_output_sha256\": \"0c92ec6f48e3854d4b7cb4cfd7b1b74f16fb6ebf77973197117f72725e1f4948\"}, \"sealed_imports\": {\"source/transvision/models/event_track_v2x/paper_native_cache.py\": \"32eeeea76e48ed37e435c89ac8136538c2832863727c9a7dce9f3f1dc062bf8f\", \"source/transvision/models/event_track_v2x/paper_nominal_admission.py\": \"2a970c7005fba79215089c2326c1f3ebb4b057dc5d687c1c955b1c53f3537dad\", \"source/transvision/models/event_track_v2x/paper_evaluation_policy.py\": \"043cabc714c68f63f3ab57acb8b46da6edb7f565b681053c498ba2e728bfcfb8\", \"source/transvision/models/event_track_v2x/forest_cache_stream.py\": \"40cb3dc37f1f69aeda3a19ce9d6438c159abafacec6ef7e6a2dad27bb2393bd7\", \"source/transvision/models/event_track_v2x/forest_tracking.py\": \"2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb\", \"source/transvision/models/event_track_v2x/forest_row_context.py\": \"8090dbe48e631399f39e893c120abf08a1f36d345f7c367ff05e08c218cd5e7f\", \"source/transvision/models/event_track_v2x/forest_training_checkpoint.py\": \"5b94a950c6bdeef7e0ab26a204996827b98de40516bf6c22cc0a588a449d6e1e\", \"source/transvision/models/event_track_v2x/forest_training_data.py\": \"cf1bf2082cedf729da7b1b2f6eaf109a4759c2154dbaa26d2a5b170e0548f904\", \"source/transvision/models/event_track_v2x/forest_training.py\": \"e136f87748f31b31e3afd82f9a8af82b64bb2492cde22ea69531ee7e7329f0fa\"}, \"ranks\": [{\"rank\": 0, \"GPU_UUID\": \"GPU-cb25f779-7739-80fd-839f-518b96d9fdce\", \"rows_per_copy\": 48000, \"retained_copies\": 3, \"cache_frames\": 3986, \"measurements\": [{\"stage\": \"retained-copy-1\", \"MemTotal\": 66045968384, \"MemAvailable\": 53231169536, \"peak_RSS_bytes\": 1298079744, \"CPU_seconds\": 21.697410799}, {\"stage\": \"retained-copy-2\", \"MemTotal\": 66045968384, \"MemAvailable\": 50367889408, \"peak_RSS_bytes\": 1990664192, \"CPU_seconds\": 29.126655657}, {\"stage\": \"retained-copy-3\", \"MemTotal\": 66045968384, \"MemAvailable\": 47648727040, \"peak_RSS_bytes\": 2683772928, \"CPU_seconds\": 36.395807139}, {\"stage\": \"all-ranks-serialization-and-audit-arrays-live\", \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3212984320, \"CPU_seconds\": 41.868226268}], \"wall_seconds\": 28.730797306634486, \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3212984320, \"CPU_seconds\": 41.868320211, \"CUDA_allocated_peak\": 14379008, \"CUDA_reserved_peak\": 27262976, \"CUDA_mem_get_info\": [11117068288, 11347623936], \"synthetic_archive_bytes\": 708445, \"audit_array_bytes\": 118272000, \"numeric_qualification\": false, \"formal_scorer_started\": false, \"complete_workload_resource_admitted\": false, \"limitations\": [\"Synthetic features and maximum parent counts; not actual numerical results\", \"CUDA driver workspace and allocator behavior still require runtime headroom\", \"This does not replace the complete original scorer or its independent audit\"]}, {\"rank\": 1, \"GPU_UUID\": \"GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de\", \"rows_per_copy\": 48000, \"retained_copies\": 3, \"cache_frames\": 3986, \"measurements\": [{\"stage\": \"retained-copy-1\", \"MemTotal\": 66045968384, \"MemAvailable\": 53158522880, \"peak_RSS_bytes\": 1297920000, \"CPU_seconds\": 22.006507967}, {\"stage\": \"retained-copy-2\", \"MemTotal\": 66045968384, \"MemAvailable\": 50359631872, \"peak_RSS_bytes\": 1991028736, \"CPU_seconds\": 29.286880135}, {\"stage\": \"retained-copy-3\", \"MemTotal\": 66045968384, \"MemAvailable\": 47656984576, \"peak_RSS_bytes\": 2683613184, \"CPU_seconds\": 36.442721808}, {\"stage\": \"all-ranks-serialization-and-audit-arrays-live\", \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3213348864, \"CPU_seconds\": 41.969042618}], \"wall_seconds\": 28.42767677269876, \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3213348864, \"CPU_seconds\": 41.969115184, \"CUDA_allocated_peak\": 14379008, \"CUDA_reserved_peak\": 27262976, \"CUDA_mem_get_info\": [11117068288, 11347623936], \"synthetic_archive_bytes\": 708445, \"audit_array_bytes\": 118272000, \"numeric_qualification\": false, \"formal_scorer_started\": false, \"complete_workload_resource_admitted\": false, \"limitations\": [\"Synthetic features and maximum parent counts; not actual numerical results\", \"CUDA driver workspace and allocator behavior still require runtime headroom\", \"This does not replace the complete original scorer or its independent audit\"]}, {\"rank\": 2, \"GPU_UUID\": \"GPU-1642eeac-6fb2-2254-4570-96e99452c91c\", \"rows_per_copy\": 48000, \"retained_copies\": 3, \"cache_frames\": 3986, \"measurements\": [{\"stage\": \"retained-copy-1\", \"MemTotal\": 66045968384, \"MemAvailable\": 53158522880, \"peak_RSS_bytes\": 1297285120, \"CPU_seconds\": 22.103384432}, {\"stage\": \"retained-copy-2\", \"MemTotal\": 66045968384, \"MemAvailable\": 50392662016, \"peak_RSS_bytes\": 1989869568, \"CPU_seconds\": 29.306413674}, {\"stage\": \"retained-copy-3\", \"MemTotal\": 66045968384, \"MemAvailable\": 47698272256, \"peak_RSS_bytes\": 2682454016, \"CPU_seconds\": 36.36811826}, {\"stage\": \"all-ranks-serialization-and-audit-arrays-live\", \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3212181504, \"CPU_seconds\": 41.744009336}], \"wall_seconds\": 28.395701442845166, \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3212181504, \"CPU_seconds\": 41.744096345, \"CUDA_allocated_peak\": 14379008, \"CUDA_reserved_peak\": 27262976, \"CUDA_mem_get_info\": [11117068288, 11347623936], \"synthetic_archive_bytes\": 708445, \"audit_array_bytes\": 118272000, \"numeric_qualification\": false, \"formal_scorer_started\": false, \"complete_workload_resource_admitted\": false, \"limitations\": [\"Synthetic features and maximum parent counts; not actual numerical results\", \"CUDA driver workspace and allocator behavior still require runtime headroom\", \"This does not replace the complete original scorer or its independent audit\"]}, {\"rank\": 3, \"GPU_UUID\": \"GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550\", \"rows_per_copy\": 48000, \"retained_copies\": 3, \"cache_frames\": 3986, \"measurements\": [{\"stage\": \"retained-copy-1\", \"MemTotal\": 66045968384, \"MemAvailable\": 53255942144, \"peak_RSS_bytes\": 1296756736, \"CPU_seconds\": 21.848057814}, {\"stage\": \"retained-copy-2\", \"MemTotal\": 66045968384, \"MemAvailable\": 50546843648, \"peak_RSS_bytes\": 1989865472, \"CPU_seconds\": 28.926476336}, {\"stage\": \"retained-copy-3\", \"MemTotal\": 66045968384, \"MemAvailable\": 47812476928, \"peak_RSS_bytes\": 2682449920, \"CPU_seconds\": 35.964254868}, {\"stage\": \"all-ranks-serialization-and-audit-arrays-live\", \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3212546048, \"CPU_seconds\": 41.334926674}], \"wall_seconds\": 28.646639194339514, \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3212546048, \"CPU_seconds\": 41.335052913, \"CUDA_allocated_peak\": 14379008, \"CUDA_reserved_peak\": 27262976, \"CUDA_mem_get_info\": [11117068288, 11347623936], \"synthetic_archive_bytes\": 708445, \"audit_array_bytes\": 118272000, \"numeric_qualification\": false, \"formal_scorer_started\": false, \"complete_workload_resource_admitted\": false, \"limitations\": [\"Synthetic features and maximum parent counts; not actual numerical results\", \"CUDA driver workspace and allocator behavior still require runtime headroom\", \"This does not replace the complete original scorer or its independent audit\"]}], \"completed\": true, \"source_and_inputs_unchanged\": true, \"checked_at\": \"2026-10-21T15:15:17.836777+00:00\"}\n",
+      "timestamp": 1792595720059,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:15:22.794Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "{\"stage\": \"capacity_rank_complete\", \"rank\": 1, \"GPU_UUID\": \"GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de\", \"rows_per_copy\": 48000, \"retained_copies\": 3, \"cache_frames\": 3986, \"measurements\": [{\"stage\": \"retained-copy-1\", \"MemTotal\": 66045968384, \"MemAvailable\": 53158522880, \"peak_RSS_bytes\": 1297920000, \"CPU_seconds\": 22.006507967}, {\"stage\": \"retained-copy-2\", \"MemTotal\": 66045968384, \"MemAvailable\": 50359631872, \"peak_RSS_bytes\": 1991028736, \"CPU_seconds\": 29.286880135}, {\"stage\": \"retained-copy-3\", \"MemTotal\": 66045968384, \"MemAvailable\": 47656984576, \"peak_RSS_bytes\": 2683613184, \"CPU_seconds\": 36.442721808}, {\"stage\": \"all-ranks-serialization-and-audit-arrays-live\", \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3213348864, \"CPU_seconds\": 41.969042618}], \"wall_seconds\": 28.42767677269876, \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3213348864, \"CPU_seconds\": 41.969115184, \"CUDA_allocated_peak\": 14379008, \"CUDA_reserved_peak\": 27262976, \"CUDA_mem_get_info\": [11117068288, 11347623936], \"synthetic_archive_bytes\": 708445, \"audit_array_bytes\": 118272000, \"numeric_qualification\": false, \"formal_scorer_started\": false, \"complete_workload_resource_admitted\": false, \"limitations\": [\"Synthetic features and maximum parent counts; not actual numerical results\", \"CUDA driver workspace and allocator behavior still require runtime headroom\", \"This does not replace the complete original scorer or its independent audit\"]}\n{\"stage\": \"capacity_rank_complete\", \"rank\": 0, \"GPU_UUID\": \"GPU-cb25f779-7739-80fd-839f-518b96d9fdce\", \"rows_per_copy\": 48000, \"retained_copies\": 3, \"cache_frames\": 3986, \"measurements\": [{\"stage\": \"retained-copy-1\", \"MemTotal\": 66045968384, \"MemAvailable\": 53231169536, \"peak_RSS_bytes\": 1298079744, \"CPU_seconds\": 21.697410799}, {\"stage\": \"retained-copy-2\", \"MemTotal\": 66045968384, \"MemAvailable\": 50367889408, \"peak_RSS_bytes\": 1990664192, \"CPU_seconds\": 29.126655657}, {\"stage\": \"retained-copy-3\", \"MemTotal\": 66045968384, \"MemAvailable\": 47648727040, \"peak_RSS_bytes\": 2683772928, \"CPU_seconds\": 36.395807139}, {\"stage\": \"all-ranks-serialization-and-audit-arrays-live\", \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3212984320, \"CPU_seconds\": 41.868226268}], \"wall_seconds\": 28.730797306634486, \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3212984320, \"CPU_seconds\": 41.868320211, \"CUDA_allocated_peak\": 14379008, \"CUDA_reserved_peak\": 27262976, \"CUDA_mem_get_info\": [11117068288, 11347623936], \"synthetic_archive_bytes\": 708445, \"audit_array_bytes\": 118272000, \"numeric_qualification\": false, \"formal_scorer_started\": false, \"complete_workload_resource_admitted\": false, \"limitations\": [\"Synthetic features and maximum parent counts; not actual numerical results\", \"CUDA driver workspace and allocator behavior still require runtime headroom\", \"This does not replace the complete original scorer or its independent audit\"]}\n{\"stage\": \"capacity_rank_complete\", \"rank\": 2, \"GPU_UUID\": \"GPU-1642eeac-6fb2-2254-4570-96e99452c91c\", \"rows_per_copy\": 48000, \"retained_copies\": 3, \"cache_frames\": 3986, \"measurements\": [{\"stage\": \"retained-copy-1\", \"MemTotal\": 66045968384, \"MemAvailable\": 53158522880, \"peak_RSS_bytes\": 1297285120, \"CPU_seconds\": 22.103384432}, {\"stage\": \"retained-copy-2\", \"MemTotal\": 66045968384, \"MemAvailable\": 50392662016, \"peak_RSS_bytes\": 1989869568, \"CPU_seconds\": 29.306413674}, {\"stage\": \"retained-copy-3\", \"MemTotal\": 66045968384, \"MemAvailable\": 47698272256, \"peak_RSS_bytes\": 2682454016, \"CPU_seconds\": 36.36811826}, {\"stage\": \"all-ranks-serialization-and-audit-arrays-live\", \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3212181504, \"CPU_seconds\": 41.744009336}], \"wall_seconds\": 28.395701442845166, \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3212181504, \"CPU_seconds\": 41.744096345, \"CUDA_allocated_peak\": 14379008, \"CUDA_reserved_peak\": 27262976, \"CUDA_mem_get_info\": [11117068288, 11347623936], \"synthetic_archive_bytes\": 708445, \"audit_array_bytes\": 118272000, \"numeric_qualification\": false, \"formal_scorer_started\": false, \"complete_workload_resource_admitted\": false, \"limitations\": [\"Synthetic features and maximum parent counts; not actual numerical results\", \"CUDA driver workspace and allocator behavior still require runtime headroom\", \"This does not replace the complete original scorer or its independent audit\"]}\n{\"stage\": \"capacity_rank_complete\", \"rank\": 3, \"GPU_UUID\": \"GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550\", \"rows_per_copy\": 48000, \"retained_copies\": 3, \"cache_frames\": 3986, \"measurements\": [{\"stage\": \"retained-copy-1\", \"MemTotal\": 66045968384, \"MemAvailable\": 53255942144, \"peak_RSS_bytes\": 1296756736, \"CPU_seconds\": 21.848057814}, {\"stage\": \"retained-copy-2\", \"MemTotal\": 66045968384, \"MemAvailable\": 50546843648, \"peak_RSS_bytes\": 1989865472, \"CPU_seconds\": 28.926476336}, {\"stage\": \"retained-copy-3\", \"MemTotal\": 66045968384, \"MemAvailable\": 47812476928, \"peak_RSS_bytes\": 2682449920, \"CPU_seconds\": 35.964254868}, {\"stage\": \"all-ranks-serialization-and-audit-arrays-live\", \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3212546048, \"CPU_seconds\": 41.334926674}], \"wall_seconds\": 28.646639194339514, \"MemTotal\": 66045968384, \"MemAvailable\": 45736583168, \"peak_RSS_bytes\": 3212546048, \"CPU_seconds\": 41.335052913, \"CUDA_allocated_peak\": 14379008, \"CUDA_reserved_peak\": 27262976, \"CUDA_mem_get_info\": [11117068288, 11347623936], \"synthetic_archive_bytes\": 708445, \"audit_array_bytes\": 118272000, \"numeric_qualification\": false, \"formal_scorer_started\": false, \"complete_workload_resource_admitted\": false, \"limitations\": [\"Synthetic features and maximum parent counts; not actual numerical results\", \"CUDA driver workspace and allocator behavior still require runtime headroom\", \"This does not replace the complete original scorer or its independent audit\"]}\n",
+      "timestamp": 1792595714998,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:15:17.732Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "{\"stage\": \"capacity_retained_objects\", \"rank\": 3, \"copies\": 3, \"rows\": 48000, \"MemTotal\": 66045968384, \"MemAvailable\": 47812476928, \"peak_RSS_bytes\": 2682449920, \"CPU_seconds\": 35.964323686}\n{\"stage\": \"capacity_retained_objects\", \"rank\": 2, \"copies\": 3, \"rows\": 48000, \"MemTotal\": 66045968384, \"MemAvailable\": 47698272256, \"peak_RSS_bytes\": 2682454016, \"CPU_seconds\": 36.368190599}\n{\"stage\": \"capacity_retained_objects\", \"rank\": 1, \"copies\": 3, \"rows\": 48000, \"MemTotal\": 66045968384, \"MemAvailable\": 47656984576, \"peak_RSS_bytes\": 2683613184, \"CPU_seconds\": 36.442798246}\n{\"stage\": \"capacity_retained_objects\", \"rank\": 0, \"copies\": 3, \"rows\": 48000, \"MemTotal\": 66045968384, \"MemAvailable\": 47648727040, \"peak_RSS_bytes\": 2683772928, \"CPU_seconds\": 36.395874509}\n",
+      "timestamp": 1792595709949,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:15:12.681Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "{\"stage\": \"capacity_retained_objects\", \"rank\": 2, \"copies\": 2, \"rows\": 48000, \"MemTotal\": 66045968384, \"MemAvailable\": 50392662016, \"peak_RSS_bytes\": 1989869568, \"CPU_seconds\": 29.306488077}\n{\"stage\": \"capacity_retained_objects\", \"rank\": 0, \"copies\": 2, \"rows\": 48000, \"MemTotal\": 66045968384, \"MemAvailable\": 50367889408, \"peak_RSS_bytes\": 1990664192, \"CPU_seconds\": 29.126729725}\n{\"stage\": \"capacity_retained_objects\", \"rank\": 1, \"copies\": 2, \"rows\": 48000, \"MemTotal\": 66045968384, \"MemAvailable\": 50359631872, \"peak_RSS_bytes\": 1991028736, \"CPU_seconds\": 29.286951153}\n",
+      "timestamp": 1792595704894,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:15:07.627Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "{\"stage\": \"capacity_retained_objects\", \"rank\": 3, \"copies\": 2, \"rows\": 48000, \"MemTotal\": 66045968384, \"MemAvailable\": 50546843648, \"peak_RSS_bytes\": 1989865472, \"CPU_seconds\": 28.926546331}\n",
+      "timestamp": 1792595699824,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:15:02.558Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "{\"stage\": \"capacity_retained_objects\", \"rank\": 3, \"copies\": 1, \"rows\": 48000, \"MemTotal\": 66045968384, \"MemAvailable\": 53255942144, \"peak_RSS_bytes\": 1296756736, \"CPU_seconds\": 21.848140475}\n{\"stage\": \"capacity_retained_objects\", \"rank\": 0, \"copies\": 1, \"rows\": 48000, \"MemTotal\": 66045968384, \"MemAvailable\": 53231169536, \"peak_RSS_bytes\": 1298079744, \"CPU_seconds\": 21.697496204}\n{\"stage\": \"capacity_retained_objects\", \"rank\": 2, \"copies\": 1, \"rows\": 48000, \"MemTotal\": 66045968384, \"MemAvailable\": 53158522880, \"peak_RSS_bytes\": 1297285120, \"CPU_seconds\": 22.103463233}\n{\"stage\": \"capacity_retained_objects\", \"rank\": 1, \"copies\": 1, \"rows\": 48000, \"MemTotal\": 66045968384, \"MemAvailable\": 53158522880, \"peak_RSS_bytes\": 1297920000, \"CPU_seconds\": 22.00658216}\n",
+      "timestamp": 1792595694779,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:14:57.511Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "{\"stage\": \"four-process-capacity-envelope\", \"task_id\": \"8ec590b6ed54416887d64dd06ac3c0eb\", \"scientific_acceptance\": false}\n",
+      "timestamp": 1792595669669,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:14:32.403Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Successfully installed clearml-agent-3.0.3 distlib-0.4.4 filelock-3.32.7 virtualenv-20.39.1\n\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.0.1\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.1\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m\nUsing custom configuration file from env var: /tmp/clearml.conf\nEnvironment variables set from configuration: ['CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL']\nCurrent configuration (clearml_agent v3.0.3, location: /tmp/clearml.conf):\n----------------------\nagent.worker_id = ubuntu26-2:gpu0,1,2,3,4,5,6,7\nagent.worker_name = ubuntu26-2\nagent.force_git_ssh_protocol = false\nagent.git_fetch_args.0 = --all\nagent.git_fetch_args.1 = --tags\nagent.git_fetch_args.2 = --recurse-submodules\nagent.python_binary = \nagent.package_manager.type = pip\nagent.package_manager.pip_version.0 = \\=\\=25.0.1 ; python_version >\\= '3.12'\nagent.package_manager.uv_sync_locked_if_lock_file = true\nagent.package_manager.system_site_packages = true\nagent.package_manager.force_upgrade = false\nagent.package_manager.pip_legacy_resolver.0 = >\\=20.3,<24.3\nagent.package_manager.conda_channels.0 = pytorch\nagent.package_manager.conda_channels.1 = conda-forge\nagent.package_manager.conda_channels.2 = nvidia\nagent.package_manager.conda_channels.3 = defaults\nagent.package_manager.priority_optional_packages.0 = pygobject\nagent.package_manager.torch_nightly = false\nagent.package_manager.poetry_files_from_repo_working_dir = false\nagent.package_manager.uv_files_from_repo_working_dir = false\nagent.package_manager.conda_env_as_base_docker = false\nagent.venvs_dir = /root/.clearml/venvs-builds\nagent.venvs_cache.max_entries = 10\nagent.venvs_cache.free_space_threshold_gb = 2.0\nagent.venvs_cache.path = /root/.clearml/venvs-cache\nagent.vcs_cache.enabled = true\nagent.vcs_cache.path = /root/.clearml/vcs-cache\nagent.pip_download_cache.enabled = true\nagent.pip_download_cache.path = /root/.clearml/pip-download-cache\nagent.translate_ssh = true\nagent.translate_ssl_replacement_scheme = https\nagent.reload_config = false\nagent.docker_pip_cache = /root/.clearml/pip-cache\nagent.docker_apt_cache = /root/.clearml/apt-cache.1\nagent.forbidden_docker_args.0 = entrypoint\nagent.bootstrap.use_bootstrap = true\nagent.bootstrap.check_for_latest = false\nagent.bootstrap.check_for_latest_timeout = 5\nagent.bootstrap.host_bootstrap_dir = ~/.clearml.bootstrap\nagent.bootstrap.host_bootstrap_cache_dir = ~/.clearml.bootstrap.cache\nagent.bootstrap.skip_git_installation = true\nagent.bootstrap.always_use_static_git = false\nagent.bootstrap.always_install_ca_cert = true\nagent.docker_force_pull = false\nagent.default_docker.image = nvidia/cuda:12.6.3-cudnn-runtime-ubuntu20.04\nagent.default_docker.update_back_task = true\nagent.default_docker.match_rules.0.image = python:3.6-bullseye\nagent.default_docker.match_rules.0.arguments = --ipc\\=host\nagent.default_docker.match_rules.0.update_back_task = true\nagent.default_docker.match_rules.0.match.script.binary = python3.6$\nagent.default_docker.match_rules.1.image = python:3.7-bullseye\nagent.default_docker.match_rules.1.arguments = --ipc\\=host\nagent.default_docker.match_rules.1.update_back_task = true\nagent.default_docker.match_rules.1.match.script.binary = python3.7$\nagent.default_docker.match_rules.2.image = python:3.8-bullseye\nagent.default_docker.match_rules.2.arguments = --ipc\\=host\nagent.default_docker.match_rules.2.match.script.binary = python3.8$\nagent.default_docker.match_rules.3.image = python:3.9-bullseye\nagent.default_docker.match_rules.3.arguments = --ipc\\=host\nagent.default_docker.match_rules.3.match.script.binary = python3.9$\nagent.default_docker.match_rules.4.image = python:3.10-bullseye\nagent.default_docker.match_rules.4.arguments = --ipc\\=host\nagent.default_docker.match_rules.4.match.script.binary = python3.10$\nagent.default_docker.match_rules.5.image = python:3.11-bullseye\nagent.default_docker.match_rules.5.arguments = --ipc\\=host\nagent.default_docker.match_rules.5.match.script.binary = python3.11$\nagent.default_docker.match_rules.6.image = python:3.12-bullseye\nagent.default_docker.match_rules.6.arguments = --ipc\\=host\nagent.default_docker.match_rules.6.match.script.binary = python3.12$\nagent.default_docker.match_rules.7.image = python:3.13-bullseye\nagent.default_docker.match_rules.7.arguments = --ipc\\=host\nagent.default_docker.match_rules.7.match.script.binary = python3.13$\nagent.enable_task_env = false\nagent.sanitize_config_printout = ****\nagent.hide_docker_command_env_vars.enabled = true\nagent.hide_docker_command_env_vars.parse_embedded_urls = true\nagent.abort_callback_max_timeout = 1800\nagent.docker_internal_mounts.bootstrap_folder = /.clearml.bootstrap\nagent.docker_internal_mounts.bootstrap_cache = /.clearml.bootstrap.cache\nagent.docker_internal_mounts.sdk_cache = /clearml_agent_cache\nagent.docker_internal_mounts.apt_cache = /var/cache/apt/archives\nagent.docker_internal_mounts.ssh_folder = ~/.ssh\nagent.docker_internal_mounts.ssh_ro_folder = /.ssh\nagent.docker_internal_mounts.pip_cache = /root/.cache/pip\nagent.docker_internal_mounts.poetry_cache = /root/.cache/pypoetry\nagent.docker_internal_mounts.vcs_cache = /root/.clearml/vcs-cache\nagent.docker_internal_mounts.venvs_cache = /root/.clearml/venvs-cache\nagent.docker_internal_mounts.venv_build = ~/.clearml/venvs-builds\nagent.docker_internal_mounts.pip_download = /root/.clearml/pip-download-cache\nagent.apply_environment = true\nagent.docker_apply_environment_from_vault = true\nagent.apply_files = true\nagent.custom_build_script = \nagent.disable_task_docker_override = false\nagent.git_user = \nagent.git_pass = [redacted]\nagent.extra_docker_arguments.0 = --shm-size\nagent.extra_docker_arguments.1 = 96g\nagent.extra_docker_arguments.2 = -v\nagent.extra_docker_arguments.3 = /opt/clearml_ssh:/root/.ssh:ro\nagent.extra_docker_arguments.4 = --add-host\nagent.extra_docker_arguments.5 = gitcenter.aipark.com:10.100.34.111\nagent.extra_docker_arguments.6 = --add-host\nagent.extra_docker_arguments.7 = gitlab.zhht.ai.com:10.100.34.109\nagent.extra_docker_arguments.8 = --add-host\nagent.extra_docker_arguments.9 = minio.zhht.ai.com:10.100.34.118\nagent.default_python = 3.12\nagent.cuda_version = 126\nagent.cudnn_version = 96\napi.version = 1.5\napi.verify_certificate = true\napi.default_version = 1.5\napi.http.max_req_size = 15728640\napi.http.retries.total = 240\napi.http.retries.connect = 240\napi.http.retries.read = 240\napi.http.retries.redirect = 240\napi.http.retries.status = 240\napi.http.retries.backoff_factor = 1.0\napi.http.retries.backoff_max = 120.0\napi.http.wait_on_maintenance_forever = true\napi.http.pool_maxsize = 512\napi.http.pool_connections = 512\napi.auth.token_expiration_threshold_sec = ****\napi.api_server = http://10.100.34.118:8008\napi.web_server = http://10.100.34.118:8080\napi.files_server = http://10.100.34.118:8081\napi.credentials.access_key = [redacted]\napi.credentials.secret_key = [redacted]\napi.host = http://10.100.34.118:8008\nsdk.storage.cache.default_base_dir = /clearml_agent_cache\nsdk.storage.cache.size.min_free_bytes = 10GB\nsdk.storage.direct_access.0.url = file://*\nsdk.metrics.file_history_size = 100\nsdk.metrics.matplotlib_untitled_history_size = 100\nsdk.metrics.images.format = JPEG\nsdk.metrics.images.quality = 87\nsdk.metrics.images.subsampling = 0\nsdk.metrics.tensorboard_single_series_per_graph = false\nsdk.network.metrics.file_upload_threads = 4\nsdk.network.metrics.file_upload_starvation_warning_sec = 120\nsdk.network.iteration.max_retries_on_server_error = 5\nsdk.network.iteration.retry_backoff_factor_sec = 10\nsdk.aws.s3.key = \nsdk.aws.s3.secret = ****\nsdk.aws.s3.region = \nsdk.aws.s3.credentials.0.host = [redacted]\nsdk.aws.s3.credentials.0.key = [redacted]\nsdk.aws.s3.credentials.0.secret = [redacted]\nsdk.aws.s3.credentials.0.multipart = [redacted]\nsdk.aws.s3.credentials.0.secure = [redacted]\nsdk.aws.s3.credentials.0.verify = [redacted]\nsdk.aws.s3.credentials.1.host = [redacted]\nsdk.aws.s3.credentials.1.key = [redacted]\nsdk.aws.s3.credentials.1.secret = [redacted]\nsdk.aws.s3.credentials.1.multipart = [redacted]\nsdk.aws.s3.credentials.1.secure = [redacted]\nsdk.aws.s3.credentials.1.verify = [redacted]\nsdk.aws.boto3.pool_connections = 512\nsdk.aws.boto3.max_multipart_concurrency = 16\nsdk.log.null_log_propagate = false\nsdk.log.task_log_buffer_capacity = 66\nsdk.log.disable_urllib3_info = true\nsdk.development.task_reuse_time_window_in_hours = 72.0\nsdk.development.vcs_repo_detect_async = true\nsdk.development.store_uncommitted_code_diff = true\nsdk.development.support_stopping = true\nsdk.development.default_output_uri = \nsdk.development.force_analyze_entire_repo = false\nsdk.development.suppress_update_message = false\nsdk.development.detect_with_pip_freeze = false\nsdk.development.worker.report_period_sec = 2\nsdk.development.worker.ping_period_sec = 30\nsdk.development.worker.log_stdout = true\nsdk.development.worker.report_global_mem_used = false\nenvironment.CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL = ****\n\nExecuting task id [8ec590b6ed54416887d64dd06ac3c0eb]:\nrepository = \nbranch = \nversion_num = \ntag = \ndocker_cmd = gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb --shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1\nentry_point = capacity_bootstrap.py\nworking_dir = .\n\n\n\nRunning task id [8ec590b6ed54416887d64dd06ac3c0eb]:\n[.]$ /usr/bin/python3.12 -u capacity_bootstrap.py\nNo freeze information available\nEnvironment setup completed successfully\n\nStarting Task Execution:\n\nClearML results page: http://10.100.34.118:8080/projects/8b764cc64f514cf3bafabc4db763c038/experiments/8ec590b6ed54416887d64dd06ac3c0eb/output/log\n",
+      "timestamp": 1792595639725,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:14:02.255Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Err:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease\n  Temporary failure resolving 'archive.ubuntu.com'\n\nW: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble/InRelease  Temporary failure resolving 'archive.ubuntu.com'\nW: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble-updates/InRelease  Temporary failure resolving 'archive.ubuntu.com'\nW: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble-backports/InRelease  Temporary failure resolving 'archive.ubuntu.com'\nW: Failed to fetch http://security.ubuntu.com/ubuntu/dists/noble-security/InRelease  Temporary failure resolving 'security.ubuntu.com'\nW: Some index files failed to download. They have been ignored, or old ones used instead.\n\n\n\nNote, selecting 'libglib2.0-0t64' instead of 'libglib2.0-0'\nE: Unable to locate package libsm6\nE: Unable to locate package libxext6\nE: Unable to locate package libxrender-dev\nbash: line 1: dnf: command not found\n\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/dill-0.3.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/opt_einsum-3.4.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/texttable-1.7.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_utilities-0.11.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/igraph-0.11.8-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_thunder-0.2.0.dev0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/nvfuser-0.2.13a0+0d33366-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/looseversion-1.3.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0mLooking in indexes: http://10.100.34.109:3141/root/pypi/+simple/\nCollecting pip==25.0.1\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/c46/efd13b6aa8279/pip-25.0.1-py3-none-any.whl (1.8 MB)\nInstalling collected packages: pip\n  Attempting uninstall: pip\n    Found existing installation: pip 24.3.1\n    Uninstalling pip-24.3.1:\n      Successfully uninstalled pip-24.3.1\nSuccessfully installed pip-25.0.1\n\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.0.1\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.1\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m\n\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/dill-0.3.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/opt_einsum-3.4.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/texttable-1.7.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_utilities-0.11.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/igraph-0.11.8-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_thunder-0.2.0.dev0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/nvfuser-0.2.13a0+0d33366-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/looseversion-1.3.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0mLooking in indexes: http://10.100.34.109:3141/root/pypi/+simple/\nCollecting clearml-agent\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/0f0/f071f516c26df/clearml_agent-3.0.3-py3-none-any.whl (1.4 MB)\nRequirement already satisfied: psutil<7.3,>=3.4.2 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (6.1.0)\nRequirement already satisfied: urllib3<3,>=1.21.1 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (2.0.7)\nCollecting virtualenv<21,>=16 (from clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/a00/332e0b089ba64/virtualenv-20.39.1-py3-none-any.whl (5.8 MB)\nRequirement already satisfied: requests<2.33,>=2.20.0 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (2.32.3)\nRequirement already satisfied: setuptools<82.0.0 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (70.3.0)\nRequirement already satisfied: charset-normalizer<4,>=2 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (3.4.0)\nRequirement already satisfied: idna<4,>=2.5 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (3.7)\nRequirement already satisfied: certifi>=2017.4.17 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (2024.8.30)\nCollecting distlib<1,>=0.3.7 (from virtualenv<21,>=16->clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/cf0/9d55b1e85a895/distlib-0.4.4-py2.py3-none-any.whl (472 kB)\nCollecting filelock<4,>=3.24.2 (from virtualenv<21,>=16->clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/65f/f0d0190ea4203/filelock-3.32.7-py3-none-any.whl (100 kB)\nRequirement already satisfied: platformdirs<5,>=3.9.1 in /usr/local/lib/python3.12/dist-packages (from virtualenv<21,>=16->clearml-agent) (4.3.6)\nInstalling collected packages: distlib, filelock, virtualenv, clearml-agent\n  Attempting uninstall: filelock\n    Found existing installation: filelock 3.16.1\n    Uninstalling filelock-3.16.1:\n      Successfully uninstalled filelock-3.16.1\n",
+      "timestamp": 1792595634519,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:13:57.189Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595629350,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:13:52.084Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595624300,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:13:47.033Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595619253,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:13:41.987Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595614208,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:13:36.941Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Working]\n",
+      "timestamp": 1792595609159,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:13:31.895Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Err:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease\n  Temporary failure resolving 'archive.ubuntu.com'\n0% [Working]\n",
+      "timestamp": 1792595604115,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:13:26.847Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595599045,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:13:21.778Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595593928,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:13:16.665Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595588848,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:13:11.584Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595583784,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:13:06.518Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Working]\n",
+      "timestamp": 1792595578727,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:13:01.460Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Err:1 http://archive.ubuntu.com/ubuntu noble InRelease\n  Temporary failure resolving 'archive.ubuntu.com'\n0% [Working]\n",
+      "timestamp": 1792595573665,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:12:56.399Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595568604,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:12:51.339Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595563550,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:12:46.286Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595558461,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:12:41.198Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595553415,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:12:36.150Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Working]\n",
+      "timestamp": 1792595548364,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:12:31.102Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "Ign:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease\n0% [Working]\n",
+      "timestamp": 1792595543320,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:12:26.052Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595538266,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:12:21.001Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "msg": "0% [Connecting to archive.ubuntu.com]\n",
+      "timestamp": 1792595533219,
+      "model_event": false,
+      "@timestamp": "2026-10-21T15:12:15.953Z",
+      "metric": "",
+      "variant": ""
+    }
+  ],
+  "full_scorer_resource_admitted": false,
+  "scientific_acceptance": false,
+  "report_readback": {
+    "bytes": 12263,
+    "sha256": "a9c4af750d8cf90f126bed4e4b43337592cfe8b4dfe6542f093d30c7c812f9e5",
+    "report_path": "/Users/lbin/transvision/docs/recover-before-fuse/ubuntu26-2-admission-20261021/capacity-probe/file-route-fix/capacity-report-readback.json",
+    "registered_bytes_verified": true,
+    "result": {
+      "task_id": "8ec590b6ed54416887d64dd06ac3c0eb",
+      "started_at": "2026-10-21T15:13:57.240995+00:00",
+      "scientific_acceptance": false,
+      "formal_scorer_started": false,
+      "complete_workload_resource_admitted": false,
+      "initial_resources": {
+        "memory": {
+          "MemTotal": 66045968384,
+          "MemAvailable": 57839075328
+        },
+        "planned_diagnostic_headroom_bytes": 26617053184,
+        "GPU_rows": [
+          [
+            "GPU-cb25f779-7739-80fd-839f-518b96d9fdce",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-1642eeac-6fb2-2254-4570-96e99452c91c",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-74c7ba00-1d65-9039-988c-45116d2bdf68",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-fe2b9c44-2d5b-7767-9f4a-fbcf430e20bb",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-af7d1583-f687-75c5-b5de-b63f1a114a75",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ],
+          [
+            "GPU-aa47bd10-e273-6056-6ce0-b49771e204fc",
+            "NVIDIA GeForce RTX 2080 Ti",
+            "11264",
+            "1"
+          ]
+        ],
+        "compute_processes": "",
+        "disk_free_bytes": 5625343111168
+      },
+      "dependencies": {
+        "sys_executable": "/usr/bin/python3.12",
+        "sys_prefix": "/usr",
+        "versions": {
+          "numpy": "1.26.4",
+          "scipy": "1.14.1",
+          "cryptography": "46.0.3",
+          "cffi": "2.1.1",
+          "pycparser": "3.0"
+        },
+        "actual_import_files": {
+          "numpy": "/usr/local/lib/python3.12/dist-packages/numpy/__init__.py",
+          "scipy": "/usr/local/lib/python3.12/dist-packages/scipy/__init__.py",
+          "cryptography": "/usr/local/lib/python3.12/dist-packages/cryptography/__init__.py",
+          "cffi": "/usr/local/lib/python3.12/dist-packages/cffi/__init__.py",
+          "pycparser": "/usr/local/lib/python3.12/dist-packages/pycparser/__init__.py"
+        },
+        "actual_import_sha256": {
+          "numpy": "22cd1535fa14d74ef6f457cca149ffdc80875f460be313b8f895273f78bc402e",
+          "scipy": "099cd64551527a8f4c4dd5488fbf7f441d4dd877bb2632807fd4e1dd0a642eb8",
+          "cryptography": "9ad86e52b4dde0544e0a9518ad322a863cfab3a4fd763019ad5ee7675a0c9b6a",
+          "cffi": "c47b2db28c5f197e242d4dd4af95b7ebb0da65763fc76972cafd06f93e942cda",
+          "pycparser": "a6156247202e52682a13890d99a0aaa66e56544048bf351215aa41bf85d7df1a"
+        },
+        "torch": "2.6.0+cu124",
+        "torch_file": "/usr/local/lib/python3.12/dist-packages/torch/__init__.py",
+        "CUDA_runtime": "12.4",
+        "CUDA_available": true,
+        "CUDA_devices": 4,
+        "machine": "x86_64",
+        "system": "Linux",
+        "libc": [
+          "glibc",
+          "2.39"
+        ],
+        "offline_wheel_SHA_verified": true,
+        "pip_interpreter_matches_worker": true,
+        "install_output_sha256": "0c92ec6f48e3854d4b7cb4cfd7b1b74f16fb6ebf77973197117f72725e1f4948"
+      },
+      "sealed_imports": {
+        "source/transvision/models/event_track_v2x/paper_native_cache.py": "32eeeea76e48ed37e435c89ac8136538c2832863727c9a7dce9f3f1dc062bf8f",
+        "source/transvision/models/event_track_v2x/paper_nominal_admission.py": "2a970c7005fba79215089c2326c1f3ebb4b057dc5d687c1c955b1c53f3537dad",
+        "source/transvision/models/event_track_v2x/paper_evaluation_policy.py": "043cabc714c68f63f3ab57acb8b46da6edb7f565b681053c498ba2e728bfcfb8",
+        "source/transvision/models/event_track_v2x/forest_cache_stream.py": "40cb3dc37f1f69aeda3a19ce9d6438c159abafacec6ef7e6a2dad27bb2393bd7",
+        "source/transvision/models/event_track_v2x/forest_tracking.py": "2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb",
+        "source/transvision/models/event_track_v2x/forest_row_context.py": "8090dbe48e631399f39e893c120abf08a1f36d345f7c367ff05e08c218cd5e7f",
+        "source/transvision/models/event_track_v2x/forest_training_checkpoint.py": "5b94a950c6bdeef7e0ab26a204996827b98de40516bf6c22cc0a588a449d6e1e",
+        "source/transvision/models/event_track_v2x/forest_training_data.py": "cf1bf2082cedf729da7b1b2f6eaf109a4759c2154dbaa26d2a5b170e0548f904",
+        "source/transvision/models/event_track_v2x/forest_training.py": "e136f87748f31b31e3afd82f9a8af82b64bb2492cde22ea69531ee7e7329f0fa"
+      },
+      "ranks": [
+        {
+          "rank": 0,
+          "GPU_UUID": "GPU-cb25f779-7739-80fd-839f-518b96d9fdce",
+          "rows_per_copy": 48000,
+          "retained_copies": 3,
+          "cache_frames": 3986,
+          "measurements": [
+            {
+              "stage": "retained-copy-1",
+              "MemTotal": 66045968384,
+              "MemAvailable": 53231169536,
+              "peak_RSS_bytes": 1298079744,
+              "CPU_seconds": 21.697410799
+            },
+            {
+              "stage": "retained-copy-2",
+              "MemTotal": 66045968384,
+              "MemAvailable": 50367889408,
+              "peak_RSS_bytes": 1990664192,
+              "CPU_seconds": 29.126655657
+            },
+            {
+              "stage": "retained-copy-3",
+              "MemTotal": 66045968384,
+              "MemAvailable": 47648727040,
+              "peak_RSS_bytes": 2683772928,
+              "CPU_seconds": 36.395807139
+            },
+            {
+              "stage": "all-ranks-serialization-and-audit-arrays-live",
+              "MemTotal": 66045968384,
+              "MemAvailable": 45736583168,
+              "peak_RSS_bytes": 3212984320,
+              "CPU_seconds": 41.868226268
+            }
+          ],
+          "wall_seconds": 28.730797306634486,
+          "MemTotal": 66045968384,
+          "MemAvailable": 45736583168,
+          "peak_RSS_bytes": 3212984320,
+          "CPU_seconds": 41.868320211,
+          "CUDA_allocated_peak": 14379008,
+          "CUDA_reserved_peak": 27262976,
+          "CUDA_mem_get_info": [
+            11117068288,
+            11347623936
+          ],
+          "synthetic_archive_bytes": 708445,
+          "audit_array_bytes": 118272000,
+          "numeric_qualification": false,
+          "formal_scorer_started": false,
+          "complete_workload_resource_admitted": false,
+          "limitations": [
+            "Synthetic features and maximum parent counts; not actual numerical results",
+            "CUDA driver workspace and allocator behavior still require runtime headroom",
+            "This does not replace the complete original scorer or its independent audit"
+          ]
+        },
+        {
+          "rank": 1,
+          "GPU_UUID": "GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de",
+          "rows_per_copy": 48000,
+          "retained_copies": 3,
+          "cache_frames": 3986,
+          "measurements": [
+            {
+              "stage": "retained-copy-1",
+              "MemTotal": 66045968384,
+              "MemAvailable": 53158522880,
+              "peak_RSS_bytes": 1297920000,
+              "CPU_seconds": 22.006507967
+            },
+            {
+              "stage": "retained-copy-2",
+              "MemTotal": 66045968384,
+              "MemAvailable": 50359631872,
+              "peak_RSS_bytes": 1991028736,
+              "CPU_seconds": 29.286880135
+            },
+            {
+              "stage": "retained-copy-3",
+              "MemTotal": 66045968384,
+              "MemAvailable": 47656984576,
+              "peak_RSS_bytes": 2683613184,
+              "CPU_seconds": 36.442721808
+            },
+            {
+              "stage": "all-ranks-serialization-and-audit-arrays-live",
+              "MemTotal": 66045968384,
+              "MemAvailable": 45736583168,
+              "peak_RSS_bytes": 3213348864,
+              "CPU_seconds": 41.969042618
+            }
+          ],
+          "wall_seconds": 28.42767677269876,
+          "MemTotal": 66045968384,
+          "MemAvailable": 45736583168,
+          "peak_RSS_bytes": 3213348864,
+          "CPU_seconds": 41.969115184,
+          "CUDA_allocated_peak": 14379008,
+          "CUDA_reserved_peak": 27262976,
+          "CUDA_mem_get_info": [
+            11117068288,
+            11347623936
+          ],
+          "synthetic_archive_bytes": 708445,
+          "audit_array_bytes": 118272000,
+          "numeric_qualification": false,
+          "formal_scorer_started": false,
+          "complete_workload_resource_admitted": false,
+          "limitations": [
+            "Synthetic features and maximum parent counts; not actual numerical results",
+            "CUDA driver workspace and allocator behavior still require runtime headroom",
+            "This does not replace the complete original scorer or its independent audit"
+          ]
+        },
+        {
+          "rank": 2,
+          "GPU_UUID": "GPU-1642eeac-6fb2-2254-4570-96e99452c91c",
+          "rows_per_copy": 48000,
+          "retained_copies": 3,
+          "cache_frames": 3986,
+          "measurements": [
+            {
+              "stage": "retained-copy-1",
+              "MemTotal": 66045968384,
+              "MemAvailable": 53158522880,
+              "peak_RSS_bytes": 1297285120,
+              "CPU_seconds": 22.103384432
+            },
+            {
+              "stage": "retained-copy-2",
+              "MemTotal": 66045968384,
+              "MemAvailable": 50392662016,
+              "peak_RSS_bytes": 1989869568,
+              "CPU_seconds": 29.306413674
+            },
+            {
+              "stage": "retained-copy-3",
+              "MemTotal": 66045968384,
+              "MemAvailable": 47698272256,
+              "peak_RSS_bytes": 2682454016,
+              "CPU_seconds": 36.36811826
+            },
+            {
+              "stage": "all-ranks-serialization-and-audit-arrays-live",
+              "MemTotal": 66045968384,
+              "MemAvailable": 45736583168,
+              "peak_RSS_bytes": 3212181504,
+              "CPU_seconds": 41.744009336
+            }
+          ],
+          "wall_seconds": 28.395701442845166,
+          "MemTotal": 66045968384,
+          "MemAvailable": 45736583168,
+          "peak_RSS_bytes": 3212181504,
+          "CPU_seconds": 41.744096345,
+          "CUDA_allocated_peak": 14379008,
+          "CUDA_reserved_peak": 27262976,
+          "CUDA_mem_get_info": [
+            11117068288,
+            11347623936
+          ],
+          "synthetic_archive_bytes": 708445,
+          "audit_array_bytes": 118272000,
+          "numeric_qualification": false,
+          "formal_scorer_started": false,
+          "complete_workload_resource_admitted": false,
+          "limitations": [
+            "Synthetic features and maximum parent counts; not actual numerical results",
+            "CUDA driver workspace and allocator behavior still require runtime headroom",
+            "This does not replace the complete original scorer or its independent audit"
+          ]
+        },
+        {
+          "rank": 3,
+          "GPU_UUID": "GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550",
+          "rows_per_copy": 48000,
+          "retained_copies": 3,
+          "cache_frames": 3986,
+          "measurements": [
+            {
+              "stage": "retained-copy-1",
+              "MemTotal": 66045968384,
+              "MemAvailable": 53255942144,
+              "peak_RSS_bytes": 1296756736,
+              "CPU_seconds": 21.848057814
+            },
+            {
+              "stage": "retained-copy-2",
+              "MemTotal": 66045968384,
+              "MemAvailable": 50546843648,
+              "peak_RSS_bytes": 1989865472,
+              "CPU_seconds": 28.926476336
+            },
+            {
+              "stage": "retained-copy-3",
+              "MemTotal": 66045968384,
+              "MemAvailable": 47812476928,
+              "peak_RSS_bytes": 2682449920,
+              "CPU_seconds": 35.964254868
+            },
+            {
+              "stage": "all-ranks-serialization-and-audit-arrays-live",
+              "MemTotal": 66045968384,
+              "MemAvailable": 45736583168,
+              "peak_RSS_bytes": 3212546048,
+              "CPU_seconds": 41.334926674
+            }
+          ],
+          "wall_seconds": 28.646639194339514,
+          "MemTotal": 66045968384,
+          "MemAvailable": 45736583168,
+          "peak_RSS_bytes": 3212546048,
+          "CPU_seconds": 41.335052913,
+          "CUDA_allocated_peak": 14379008,
+          "CUDA_reserved_peak": 27262976,
+          "CUDA_mem_get_info": [
+            11117068288,
+            11347623936
+          ],
+          "synthetic_archive_bytes": 708445,
+          "audit_array_bytes": 118272000,
+          "numeric_qualification": false,
+          "formal_scorer_started": false,
+          "complete_workload_resource_admitted": false,
+          "limitations": [
+            "Synthetic features and maximum parent counts; not actual numerical results",
+            "CUDA driver workspace and allocator behavior still require runtime headroom",
+            "This does not replace the complete original scorer or its independent audit"
+          ]
+        }
+      ],
+      "completed": true,
+      "source_and_inputs_unchanged": true,
+      "checked_at": "2026-10-21T15:15:17.836777+00:00"
+    }
+  }
+}

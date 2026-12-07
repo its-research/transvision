@@ -1,0 +1,23 @@
+{
+  "root": "/home/lbin/rbf-forest2027-semantic-inputs-20261019",
+  "source_pins": {
+    "job.py": "236c930677d86e2fc5efeaa642b7a45b7d4a521ba94dab9f36ecdd0a481af038",
+    "harness.py": "d40c8068dc279c17c6eba77c87ba65e79fcc4d3e51b43ae0104e2983adbd5a59",
+    "receive_semantic_input_bundle_candidate.py": "e4229d1c60dfc30e236bb7128b9fe9a1180e07a2ee2afcdb8e2297356fb2846a",
+    "receive_pinned_manifest_frame_candidate.py": "13035a6e6f4a14e3ecdab1fa714cc125bda1a3cb156ec78ec5ff17f536c88293",
+    "shared_input_storage_supervisor_candidate.py": "6a61e3472686d83d357eefb1674d7b1602c6d179aed70e1f59852a49079a7375",
+    "shared_storage_lease_candidate.py": "f1d73b05d8ed569626ba2d4c46a196878cb19f7039ffc813d113c373baa07851",
+    "guard_first_input_supervisor_candidate.py": "e487bd7a9098ef7aa50e168591d20a69167676144821a56c230c8fe13895e3ec",
+    "guarded_input_stream_candidate.py": "90de915f84db50d9e204cd600e259d7b1ce3856134f072029f57830d903349ab",
+    "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+    "qualification-contract.json": "2c17511c9f60f74460ab214db09c288b4a6b6571a581b9cc223683d0fb58e675"
+  },
+  "manifest_sha256": "d5c4e24285366dc0230b79ac4ef3ca9a11aad0e1508b27083a2936b2ba129234",
+  "expected_bytes": 3096849673,
+  "expected_files": 32692,
+  "scientific_acceptance": false,
+  "sender_error": "BrokenPipeError(32, 'Broken pipe')",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/home/lbin/rbf-forest2027-semantic-inputs-20261019/harness.py\", line 22, in <module>\n    result=supervise(lease_slot=slot,admission_plan=q['shared_admission_plan'],root=r,command=cmd,policy_template=policy,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/lbin/rbf-forest2027-semantic-inputs-20261019/shared_input_storage_supervisor_candidate.py\", line 40, in supervise\n    result=inner(**kwargs)\n           ^^^^^^^^^^^^^^^\n  File \"/home/lbin/rbf-forest2027-semantic-inputs-20261019/guard_first_input_supervisor_candidate.py\", line 155, in supervise\n    send_stream(payload_source_fd, client.stdin.fileno(), payload_bytes, deadline)\n  File \"/home/lbin/rbf-forest2027-semantic-inputs-20261019/guarded_input_stream_candidate.py\", line 9, in send_stream\n    raise ValueError('explicit payload bound required')\nValueError: explicit payload bound required\n"
+}

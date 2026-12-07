@@ -1,0 +1,88 @@
+{
+  "at": "2026-10-28T20:37:38.639049+08:00",
+  "source_report_sha256": "4f0448790c952b9321332f9f6d5a4245647b40567d6e5ad9194a64806137fe5a",
+  "analysis_only_no_numeric_retry": true,
+  "sequences": {
+    "testoutput_CAV_data_2022-03-15-09-54-40_0": {
+      "frames": 147,
+      "nonexact": 128,
+      "generic_reject": 32,
+      "nonexact_and_generic_reject": 29,
+      "max_abs_error": 2.2737367544323206e-13,
+      "first_nonexact": "000000"
+    },
+    "testoutput_CAV_data_2022-03-15-10-29-43_3": {
+      "frames": 114,
+      "nonexact": 88,
+      "generic_reject": 14,
+      "nonexact_and_generic_reject": 11,
+      "max_abs_error": 2.2737367544323206e-13,
+      "first_nonexact": "000000"
+    },
+    "testoutput_CAV_data_2022-03-15-10-29-43_4": {
+      "frames": 144,
+      "nonexact": 124,
+      "generic_reject": 29,
+      "nonexact_and_generic_reject": 26,
+      "max_abs_error": 2.2737367544323206e-13,
+      "first_nonexact": "000000"
+    },
+    "testoutput_CAV_data_2022-03-17-10-50-46_0": {
+      "frames": 198,
+      "nonexact": 102,
+      "generic_reject": 31,
+      "nonexact_and_generic_reject": 15,
+      "max_abs_error": 1.1368683772161603e-13,
+      "first_nonexact": "000001"
+    },
+    "testoutput_CAV_data_2022-03-17-10-50-46_1": {
+      "frames": 180,
+      "nonexact": 102,
+      "generic_reject": 47,
+      "nonexact_and_generic_reject": 39,
+      "max_abs_error": 2.2737367544323206e-13,
+      "first_nonexact": "000001"
+    },
+    "testoutput_CAV_data_2022-03-17-11-02-23_1": {
+      "frames": 310,
+      "nonexact": 174,
+      "generic_reject": 46,
+      "nonexact_and_generic_reject": 27,
+      "max_abs_error": 4.547473508864641e-13,
+      "first_nonexact": "000000"
+    },
+    "testoutput_CAV_data_2022-03-17-11-02-23_2": {
+      "frames": 304,
+      "nonexact": 165,
+      "generic_reject": 56,
+      "nonexact_and_generic_reject": 23,
+      "max_abs_error": 5.684341886080802e-14,
+      "first_nonexact": "000000"
+    },
+    "testoutput_CAV_data_2022-03-17-11-51-42_0": {
+      "frames": 221,
+      "nonexact": 171,
+      "generic_reject": 41,
+      "nonexact_and_generic_reject": 29,
+      "max_abs_error": 7.105427357601002e-15,
+      "first_nonexact": "000000"
+    },
+    "testoutput_CAV_data_2022-03-21-09-35-07_7": {
+      "frames": 375,
+      "nonexact": 363,
+      "generic_reject": 58,
+      "nonexact_and_generic_reject": 58,
+      "max_abs_error": 9.094947017729282e-13,
+      "first_nonexact": "000000"
+    }
+  },
+  "strict_gate_failed": true,
+  "generic_gate_unchanged": true,
+  "builder_sha256_to_recover": "64bf0a67de5be2c3ea809491ac6252babf1c35c18cc9e9bc99d9d5ba087487f8",
+  "next_diagnostic_requirements": [
+    "Recover original builder matching registered SHA, or explicitly document unavailable source.",
+    "Bind original and current Python, NumPy and linear algebra runtime before attributing differences.",
+    "Keep existing matrices and both strict and generic negative results; no evaluator integration based only on small absolute error."
+  ],
+  "retry_execution_authorized": false
+}

@@ -1,0 +1,3950 @@
+{
+  "at": "2026-11-01T12:59:15.802881+00:00",
+  "target_task": "18abed2123c14d63ac411ec7ea6ba611",
+  "matched_processes": 8,
+  "processes": [
+    {
+      "PID": 1501926,
+      "sequence": "0000",
+      "before": {
+        "at": 1793537950.791345,
+        "start_ticks": 998331782,
+        "threads": {
+          "1501926": {
+            "state": "R",
+            "CPU_ticks": 25376225,
+            "start_ticks": 998331782
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "route": {
+          "available": false,
+          "reason": "missing_or_ambiguous_CPU_mount",
+          "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+        },
+        "entries": [],
+        "effective_quota_cores": null,
+        "quota_chain_proven": false,
+        "namespace_same": null,
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "target_controller_groups": [
+          {
+            "hierarchy": "12",
+            "controllers": [
+              "rdma"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "11",
+            "controllers": [
+              "blkio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "10",
+            "controllers": [
+              "memory"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "9",
+            "controllers": [
+              "freezer"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "8",
+            "controllers": [
+              "cpuset"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "7",
+            "controllers": [
+              "perf_event"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "6",
+            "controllers": [
+              "pids"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "5",
+            "controllers": [
+              "net_cls",
+              "net_prio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "4",
+            "controllers": [
+              "cpu",
+              "cpuacct"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "3",
+            "controllers": [
+              "hugetlb"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "2",
+            "controllers": [
+              "devices"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "1",
+            "controllers": [
+              "name=systemd"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "0",
+            "controllers": [],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          }
+        ],
+        "filtered_cgroup_mounts": [
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/systemd",
+            "controllers": [
+              "rw",
+              "xattr",
+              "name=systemd"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/devices",
+            "controllers": [
+              "rw",
+              "devices"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/hugetlb",
+            "controllers": [
+              "rw",
+              "hugetlb"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpu,cpuacct",
+            "controllers": [
+              "rw",
+              "cpu",
+              "cpuacct"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/net_cls,net_prio",
+            "controllers": [
+              "rw",
+              "net_cls",
+              "net_prio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/pids",
+            "controllers": [
+              "rw",
+              "pids"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/perf_event",
+            "controllers": [
+              "rw",
+              "perf_event"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpuset",
+            "controllers": [
+              "rw",
+              "cpuset"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/freezer",
+            "controllers": [
+              "rw",
+              "freezer"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/memory",
+            "controllers": [
+              "rw",
+              "memory"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/blkio",
+            "controllers": [
+              "rw",
+              "blkio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/rdma",
+            "controllers": [
+              "rw",
+              "rdma"
+            ]
+          }
+        ],
+        "ancestor_visibility_complete": false
+      },
+      "after": {
+        "at": 1793537955.8009367,
+        "start_ticks": 998331782,
+        "threads": {
+          "1501926": {
+            "state": "R",
+            "CPU_ticks": 25376726,
+            "start_ticks": 998331782
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1501926,
+          "state": "R",
+          "CPU_delta_seconds": 5.01
+        }
+      ],
+      "CPU_delta_seconds": 5.01,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1501932,
+      "sequence": "0002",
+      "before": {
+        "at": 1793537950.7928452,
+        "start_ticks": 998331784,
+        "threads": {
+          "1501932": {
+            "state": "R",
+            "CPU_ticks": 25375199,
+            "start_ticks": 998331784
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "route": {
+          "available": false,
+          "reason": "missing_or_ambiguous_CPU_mount",
+          "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+        },
+        "entries": [],
+        "effective_quota_cores": null,
+        "quota_chain_proven": false,
+        "namespace_same": null,
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "target_controller_groups": [
+          {
+            "hierarchy": "12",
+            "controllers": [
+              "rdma"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "11",
+            "controllers": [
+              "blkio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "10",
+            "controllers": [
+              "memory"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "9",
+            "controllers": [
+              "freezer"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "8",
+            "controllers": [
+              "cpuset"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "7",
+            "controllers": [
+              "perf_event"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "6",
+            "controllers": [
+              "pids"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "5",
+            "controllers": [
+              "net_cls",
+              "net_prio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "4",
+            "controllers": [
+              "cpu",
+              "cpuacct"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "3",
+            "controllers": [
+              "hugetlb"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "2",
+            "controllers": [
+              "devices"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "1",
+            "controllers": [
+              "name=systemd"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "0",
+            "controllers": [],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          }
+        ],
+        "filtered_cgroup_mounts": [
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/systemd",
+            "controllers": [
+              "rw",
+              "xattr",
+              "name=systemd"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/devices",
+            "controllers": [
+              "rw",
+              "devices"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/hugetlb",
+            "controllers": [
+              "rw",
+              "hugetlb"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpu,cpuacct",
+            "controllers": [
+              "rw",
+              "cpu",
+              "cpuacct"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/net_cls,net_prio",
+            "controllers": [
+              "rw",
+              "net_cls",
+              "net_prio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/pids",
+            "controllers": [
+              "rw",
+              "pids"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/perf_event",
+            "controllers": [
+              "rw",
+              "perf_event"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpuset",
+            "controllers": [
+              "rw",
+              "cpuset"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/freezer",
+            "controllers": [
+              "rw",
+              "freezer"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/memory",
+            "controllers": [
+              "rw",
+              "memory"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/blkio",
+            "controllers": [
+              "rw",
+              "blkio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/rdma",
+            "controllers": [
+              "rw",
+              "rdma"
+            ]
+          }
+        ],
+        "ancestor_visibility_complete": false
+      },
+      "after": {
+        "at": 1793537955.801265,
+        "start_ticks": 998331784,
+        "threads": {
+          "1501932": {
+            "state": "R",
+            "CPU_ticks": 25375699,
+            "start_ticks": 998331784
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1501932,
+          "state": "R",
+          "CPU_delta_seconds": 5.0
+        }
+      ],
+      "CPU_delta_seconds": 5.0,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1841715,
+      "sequence": "0033",
+      "before": {
+        "at": 1793537950.7940252,
+        "start_ticks": 1019886176,
+        "threads": {
+          "1841715": {
+            "state": "R",
+            "CPU_ticks": 3826754,
+            "start_ticks": 1019886176
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "route": {
+          "available": false,
+          "reason": "missing_or_ambiguous_CPU_mount",
+          "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+        },
+        "entries": [],
+        "effective_quota_cores": null,
+        "quota_chain_proven": false,
+        "namespace_same": null,
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "target_controller_groups": [
+          {
+            "hierarchy": "12",
+            "controllers": [
+              "rdma"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "11",
+            "controllers": [
+              "blkio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "10",
+            "controllers": [
+              "memory"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "9",
+            "controllers": [
+              "freezer"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "8",
+            "controllers": [
+              "cpuset"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "7",
+            "controllers": [
+              "perf_event"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "6",
+            "controllers": [
+              "pids"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "5",
+            "controllers": [
+              "net_cls",
+              "net_prio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "4",
+            "controllers": [
+              "cpu",
+              "cpuacct"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "3",
+            "controllers": [
+              "hugetlb"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "2",
+            "controllers": [
+              "devices"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "1",
+            "controllers": [
+              "name=systemd"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "0",
+            "controllers": [],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          }
+        ],
+        "filtered_cgroup_mounts": [
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/systemd",
+            "controllers": [
+              "rw",
+              "xattr",
+              "name=systemd"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/devices",
+            "controllers": [
+              "rw",
+              "devices"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/hugetlb",
+            "controllers": [
+              "rw",
+              "hugetlb"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpu,cpuacct",
+            "controllers": [
+              "rw",
+              "cpu",
+              "cpuacct"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/net_cls,net_prio",
+            "controllers": [
+              "rw",
+              "net_cls",
+              "net_prio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/pids",
+            "controllers": [
+              "rw",
+              "pids"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/perf_event",
+            "controllers": [
+              "rw",
+              "perf_event"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpuset",
+            "controllers": [
+              "rw",
+              "cpuset"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/freezer",
+            "controllers": [
+              "rw",
+              "freezer"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/memory",
+            "controllers": [
+              "rw",
+              "memory"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/blkio",
+            "controllers": [
+              "rw",
+              "blkio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/rdma",
+            "controllers": [
+              "rw",
+              "rdma"
+            ]
+          }
+        ],
+        "ancestor_visibility_complete": false
+      },
+      "after": {
+        "at": 1793537955.8015404,
+        "start_ticks": 1019886176,
+        "threads": {
+          "1841715": {
+            "state": "R",
+            "CPU_ticks": 3827254,
+            "start_ticks": 1019886176
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1841715,
+          "state": "R",
+          "CPU_delta_seconds": 5.0
+        }
+      ],
+      "CPU_delta_seconds": 5.0,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1864293,
+      "sequence": "0034",
+      "before": {
+        "at": 1793537950.7951028,
+        "start_ticks": 1021348869,
+        "threads": {
+          "1864293": {
+            "state": "R",
+            "CPU_ticks": 2364565,
+            "start_ticks": 1021348869
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "route": {
+          "available": false,
+          "reason": "missing_or_ambiguous_CPU_mount",
+          "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+        },
+        "entries": [],
+        "effective_quota_cores": null,
+        "quota_chain_proven": false,
+        "namespace_same": null,
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "target_controller_groups": [
+          {
+            "hierarchy": "12",
+            "controllers": [
+              "rdma"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "11",
+            "controllers": [
+              "blkio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "10",
+            "controllers": [
+              "memory"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "9",
+            "controllers": [
+              "freezer"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "8",
+            "controllers": [
+              "cpuset"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "7",
+            "controllers": [
+              "perf_event"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "6",
+            "controllers": [
+              "pids"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "5",
+            "controllers": [
+              "net_cls",
+              "net_prio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "4",
+            "controllers": [
+              "cpu",
+              "cpuacct"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "3",
+            "controllers": [
+              "hugetlb"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "2",
+            "controllers": [
+              "devices"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "1",
+            "controllers": [
+              "name=systemd"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "0",
+            "controllers": [],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          }
+        ],
+        "filtered_cgroup_mounts": [
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/systemd",
+            "controllers": [
+              "rw",
+              "xattr",
+              "name=systemd"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/devices",
+            "controllers": [
+              "rw",
+              "devices"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/hugetlb",
+            "controllers": [
+              "rw",
+              "hugetlb"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpu,cpuacct",
+            "controllers": [
+              "rw",
+              "cpu",
+              "cpuacct"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/net_cls,net_prio",
+            "controllers": [
+              "rw",
+              "net_cls",
+              "net_prio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/pids",
+            "controllers": [
+              "rw",
+              "pids"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/perf_event",
+            "controllers": [
+              "rw",
+              "perf_event"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpuset",
+            "controllers": [
+              "rw",
+              "cpuset"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/freezer",
+            "controllers": [
+              "rw",
+              "freezer"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/memory",
+            "controllers": [
+              "rw",
+              "memory"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/blkio",
+            "controllers": [
+              "rw",
+              "blkio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/rdma",
+            "controllers": [
+              "rw",
+              "rdma"
+            ]
+          }
+        ],
+        "ancestor_visibility_complete": false
+      },
+      "after": {
+        "at": 1793537955.8018017,
+        "start_ticks": 1021348869,
+        "threads": {
+          "1864293": {
+            "state": "R",
+            "CPU_ticks": 2365066,
+            "start_ticks": 1021348869
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1864293,
+          "state": "R",
+          "CPU_delta_seconds": 5.01
+        }
+      ],
+      "CPU_delta_seconds": 5.01,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1872616,
+      "sequence": "0035",
+      "before": {
+        "at": 1793537950.7961397,
+        "start_ticks": 1021879229,
+        "threads": {
+          "1872616": {
+            "state": "R",
+            "CPU_ticks": 1834317,
+            "start_ticks": 1021879229
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "route": {
+          "available": false,
+          "reason": "missing_or_ambiguous_CPU_mount",
+          "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+        },
+        "entries": [],
+        "effective_quota_cores": null,
+        "quota_chain_proven": false,
+        "namespace_same": null,
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "target_controller_groups": [
+          {
+            "hierarchy": "12",
+            "controllers": [
+              "rdma"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "11",
+            "controllers": [
+              "blkio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "10",
+            "controllers": [
+              "memory"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "9",
+            "controllers": [
+              "freezer"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "8",
+            "controllers": [
+              "cpuset"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "7",
+            "controllers": [
+              "perf_event"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "6",
+            "controllers": [
+              "pids"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "5",
+            "controllers": [
+              "net_cls",
+              "net_prio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "4",
+            "controllers": [
+              "cpu",
+              "cpuacct"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "3",
+            "controllers": [
+              "hugetlb"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "2",
+            "controllers": [
+              "devices"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "1",
+            "controllers": [
+              "name=systemd"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "0",
+            "controllers": [],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          }
+        ],
+        "filtered_cgroup_mounts": [
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/systemd",
+            "controllers": [
+              "rw",
+              "xattr",
+              "name=systemd"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/devices",
+            "controllers": [
+              "rw",
+              "devices"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/hugetlb",
+            "controllers": [
+              "rw",
+              "hugetlb"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpu,cpuacct",
+            "controllers": [
+              "rw",
+              "cpu",
+              "cpuacct"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/net_cls,net_prio",
+            "controllers": [
+              "rw",
+              "net_cls",
+              "net_prio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/pids",
+            "controllers": [
+              "rw",
+              "pids"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/perf_event",
+            "controllers": [
+              "rw",
+              "perf_event"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpuset",
+            "controllers": [
+              "rw",
+              "cpuset"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/freezer",
+            "controllers": [
+              "rw",
+              "freezer"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/memory",
+            "controllers": [
+              "rw",
+              "memory"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/blkio",
+            "controllers": [
+              "rw",
+              "blkio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/rdma",
+            "controllers": [
+              "rw",
+              "rdma"
+            ]
+          }
+        ],
+        "ancestor_visibility_complete": false
+      },
+      "after": {
+        "at": 1793537955.8020818,
+        "start_ticks": 1021879229,
+        "threads": {
+          "1872616": {
+            "state": "R",
+            "CPU_ticks": 1834817,
+            "start_ticks": 1021879229
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1872616,
+          "state": "R",
+          "CPU_delta_seconds": 5.0
+        }
+      ],
+      "CPU_delta_seconds": 5.0,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1874030,
+      "sequence": "0036",
+      "before": {
+        "at": 1793537950.7971666,
+        "start_ticks": 1021966252,
+        "threads": {
+          "1874030": {
+            "state": "R",
+            "CPU_ticks": 1747233,
+            "start_ticks": 1021966252
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "route": {
+          "available": false,
+          "reason": "missing_or_ambiguous_CPU_mount",
+          "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+        },
+        "entries": [],
+        "effective_quota_cores": null,
+        "quota_chain_proven": false,
+        "namespace_same": null,
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "target_controller_groups": [
+          {
+            "hierarchy": "12",
+            "controllers": [
+              "rdma"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "11",
+            "controllers": [
+              "blkio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "10",
+            "controllers": [
+              "memory"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "9",
+            "controllers": [
+              "freezer"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "8",
+            "controllers": [
+              "cpuset"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "7",
+            "controllers": [
+              "perf_event"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "6",
+            "controllers": [
+              "pids"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "5",
+            "controllers": [
+              "net_cls",
+              "net_prio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "4",
+            "controllers": [
+              "cpu",
+              "cpuacct"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "3",
+            "controllers": [
+              "hugetlb"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "2",
+            "controllers": [
+              "devices"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "1",
+            "controllers": [
+              "name=systemd"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "0",
+            "controllers": [],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          }
+        ],
+        "filtered_cgroup_mounts": [
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/systemd",
+            "controllers": [
+              "rw",
+              "xattr",
+              "name=systemd"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/devices",
+            "controllers": [
+              "rw",
+              "devices"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/hugetlb",
+            "controllers": [
+              "rw",
+              "hugetlb"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpu,cpuacct",
+            "controllers": [
+              "rw",
+              "cpu",
+              "cpuacct"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/net_cls,net_prio",
+            "controllers": [
+              "rw",
+              "net_cls",
+              "net_prio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/pids",
+            "controllers": [
+              "rw",
+              "pids"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/perf_event",
+            "controllers": [
+              "rw",
+              "perf_event"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpuset",
+            "controllers": [
+              "rw",
+              "cpuset"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/freezer",
+            "controllers": [
+              "rw",
+              "freezer"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/memory",
+            "controllers": [
+              "rw",
+              "memory"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/blkio",
+            "controllers": [
+              "rw",
+              "blkio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/rdma",
+            "controllers": [
+              "rw",
+              "rdma"
+            ]
+          }
+        ],
+        "ancestor_visibility_complete": false
+      },
+      "after": {
+        "at": 1793537955.802336,
+        "start_ticks": 1021966252,
+        "threads": {
+          "1874030": {
+            "state": "R",
+            "CPU_ticks": 1747733,
+            "start_ticks": 1021966252
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1874030,
+          "state": "R",
+          "CPU_delta_seconds": 5.0
+        }
+      ],
+      "CPU_delta_seconds": 5.0,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1878542,
+      "sequence": "0037",
+      "before": {
+        "at": 1793537950.798207,
+        "start_ticks": 1022274160,
+        "threads": {
+          "1878542": {
+            "state": "R",
+            "CPU_ticks": 1439580,
+            "start_ticks": 1022274160
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "route": {
+          "available": false,
+          "reason": "missing_or_ambiguous_CPU_mount",
+          "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+        },
+        "entries": [],
+        "effective_quota_cores": null,
+        "quota_chain_proven": false,
+        "namespace_same": null,
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "target_controller_groups": [
+          {
+            "hierarchy": "12",
+            "controllers": [
+              "rdma"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "11",
+            "controllers": [
+              "blkio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "10",
+            "controllers": [
+              "memory"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "9",
+            "controllers": [
+              "freezer"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "8",
+            "controllers": [
+              "cpuset"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "7",
+            "controllers": [
+              "perf_event"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "6",
+            "controllers": [
+              "pids"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "5",
+            "controllers": [
+              "net_cls",
+              "net_prio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "4",
+            "controllers": [
+              "cpu",
+              "cpuacct"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "3",
+            "controllers": [
+              "hugetlb"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "2",
+            "controllers": [
+              "devices"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "1",
+            "controllers": [
+              "name=systemd"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "0",
+            "controllers": [],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          }
+        ],
+        "filtered_cgroup_mounts": [
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/systemd",
+            "controllers": [
+              "rw",
+              "xattr",
+              "name=systemd"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/devices",
+            "controllers": [
+              "rw",
+              "devices"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/hugetlb",
+            "controllers": [
+              "rw",
+              "hugetlb"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpu,cpuacct",
+            "controllers": [
+              "rw",
+              "cpu",
+              "cpuacct"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/net_cls,net_prio",
+            "controllers": [
+              "rw",
+              "net_cls",
+              "net_prio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/pids",
+            "controllers": [
+              "rw",
+              "pids"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/perf_event",
+            "controllers": [
+              "rw",
+              "perf_event"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpuset",
+            "controllers": [
+              "rw",
+              "cpuset"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/freezer",
+            "controllers": [
+              "rw",
+              "freezer"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/memory",
+            "controllers": [
+              "rw",
+              "memory"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/blkio",
+            "controllers": [
+              "rw",
+              "blkio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/rdma",
+            "controllers": [
+              "rw",
+              "rdma"
+            ]
+          }
+        ],
+        "ancestor_visibility_complete": false
+      },
+      "after": {
+        "at": 1793537955.802588,
+        "start_ticks": 1022274160,
+        "threads": {
+          "1878542": {
+            "state": "R",
+            "CPU_ticks": 1440080,
+            "start_ticks": 1022274160
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1878542,
+          "state": "R",
+          "CPU_delta_seconds": 5.0
+        }
+      ],
+      "CPU_delta_seconds": 5.0,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1898965,
+      "sequence": "0040",
+      "before": {
+        "at": 1793537950.7992527,
+        "start_ticks": 1023589858,
+        "threads": {
+          "1898965": {
+            "state": "R",
+            "CPU_ticks": 124204,
+            "start_ticks": 1023589858
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "route": {
+          "available": false,
+          "reason": "missing_or_ambiguous_CPU_mount",
+          "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+        },
+        "entries": [],
+        "effective_quota_cores": null,
+        "quota_chain_proven": false,
+        "namespace_same": null,
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "target_controller_groups": [
+          {
+            "hierarchy": "12",
+            "controllers": [
+              "rdma"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "11",
+            "controllers": [
+              "blkio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "10",
+            "controllers": [
+              "memory"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "9",
+            "controllers": [
+              "freezer"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "8",
+            "controllers": [
+              "cpuset"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "7",
+            "controllers": [
+              "perf_event"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "6",
+            "controllers": [
+              "pids"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "5",
+            "controllers": [
+              "net_cls",
+              "net_prio"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "4",
+            "controllers": [
+              "cpu",
+              "cpuacct"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "3",
+            "controllers": [
+              "hugetlb"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "2",
+            "controllers": [
+              "devices"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "1",
+            "controllers": [
+              "name=systemd"
+            ],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          },
+          {
+            "hierarchy": "0",
+            "controllers": [],
+            "group": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc"
+          }
+        ],
+        "filtered_cgroup_mounts": [
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/systemd",
+            "controllers": [
+              "rw",
+              "xattr",
+              "name=systemd"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/devices",
+            "controllers": [
+              "rw",
+              "devices"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/hugetlb",
+            "controllers": [
+              "rw",
+              "hugetlb"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpu,cpuacct",
+            "controllers": [
+              "rw",
+              "cpu",
+              "cpuacct"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/net_cls,net_prio",
+            "controllers": [
+              "rw",
+              "net_cls",
+              "net_prio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/pids",
+            "controllers": [
+              "rw",
+              "pids"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/perf_event",
+            "controllers": [
+              "rw",
+              "perf_event"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/cpuset",
+            "controllers": [
+              "rw",
+              "cpuset"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/freezer",
+            "controllers": [
+              "rw",
+              "freezer"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/memory",
+            "controllers": [
+              "rw",
+              "memory"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/blkio",
+            "controllers": [
+              "rw",
+              "blkio"
+            ]
+          },
+          {
+            "fs": "cgroup",
+            "root": "/docker/dbd0ee67ef5d06a4d375aedadae57b2607f7711ee3eb56b3849ce2b5da76124b",
+            "mount": "/sys/fs/cgroup/rdma",
+            "controllers": [
+              "rw",
+              "rdma"
+            ]
+          }
+        ],
+        "ancestor_visibility_complete": false
+      },
+      "after": {
+        "at": 1793537955.802835,
+        "start_ticks": 1023589858,
+        "threads": {
+          "1898965": {
+            "state": "R",
+            "CPU_ticks": 124705,
+            "start_ticks": 1023589858
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1898965,
+          "state": "R",
+          "CPU_delta_seconds": 5.01
+        }
+      ],
+      "CPU_delta_seconds": 5.01,
+      "same_process_identity": true
+    }
+  ],
+  "sample_wall_seconds": 5.002514900639653,
+  "host_MemAvailable": 257633792000,
+  "unrelated_commands_retained": false,
+  "unrelated_environments_read": false,
+  "unrelated_process_read_errors_count": 0,
+  "numeric_work": false,
+  "GPU_calls": false,
+  "signals_sent": false,
+  "resource_limits_set": false,
+  "actual_runtime_speedup_proven": false,
+  "probe_task": "8196b175a2db4218ae29f09da33de935",
+  "worker": "10.100.34.27-3090:gpu4,5,6,7",
+  "probe_SHA": "60f35b456f79a02708aed735353174dc6b2838f9df163269404557f3fda525e2",
+  "authorization_SHA": "9a3ea0f9b0250ce7c0e8f477519141b584056e27fadf1b2427827fceb2e1a470",
+  "automatic_retry": false
+}

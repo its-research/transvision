@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-10-21T12:19:16.257007+00:00",
+  "plan": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-authorized-restart-20261011/four-A100-compact-20261020/plan-candidate.json",
+    "bytes": 9835,
+    "sha256": "235397f9a2fb3c3cf8f8cd068bc21f65f22d9cd36255a27f96234a379b7c4644"
+  },
+  "input_files": {
+    "cache_archive": {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-original-nested-cache-replay-input-readback-v1-20261001/seed3407/cache-v2.tar.gz",
+      "bytes": 3115715919,
+      "sha256": "993d4f7d5bdbd24ac36e7c364cd2ea1eb457bdfa50caddbe6bd1b1c06092d15d"
+    },
+    "cache_manifest": {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-original-nested-cache-replay-input-readback-v1-20261001/seed3407/cache-unpack/cache-v2/manifest.json",
+      "bytes": 6580499,
+      "sha256": "9b0956ec85f7fde3647e49434b1a2919f40362bfb325b129a36af0b280d574d6"
+    },
+    "checkpoint": {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-current-final-refit-CPU-full-input-and-source-gate-20261007T153150173034Z/seed3407/checkpoint.json",
+      "bytes": 6391,
+      "sha256": "9b47bf45f5795b6c7b7a0f0f7e58184a4a88745e055e9e8f473129bafcdf2bab"
+    },
+    "events": {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-original-cache-CPU-metadata-export-v1-20261001/seed3407/events.json",
+      "bytes": 3308460,
+      "sha256": "b878e3679273ecbba772af1ff24e611761bd907b22a1dbc438e462fc35a3c3eb"
+    },
+    "weights": {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-current-final-refit-CPU-full-input-and-source-gate-20261007T153150173034Z/seed3407/weights.pt",
+      "bytes": 1041977,
+      "sha256": "b2ede7ef3786d5975e9504fed814086ca43d074d500d56dc7706dfb295ceb552"
+    }
+  },
+  "cache_root": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-original-nested-cache-replay-input-readback-v1-20261001/seed3407/cache-unpack/cache-v2",
+  "checkpoint_root": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-current-final-refit-CPU-full-input-and-source-gate-20261007T153150173034Z/seed3407",
+  "events_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-original-cache-CPU-metadata-export-v1-20261001/seed3407/events.json",
+  "cache_frames": 16338,
+  "cache_payload_files": 32676,
+  "cache_payload_bytes": 3181250542,
+  "events": 7445,
+  "sequences": 46,
+  "payload_ledger": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-probe-snapshot-candidate-20261021/comparison-cache-file-readback.json",
+    "bytes": 9961493,
+    "sha256": "b090834643e1891a848786626dbf1e0b3f2ff014f5a67b237339badcf5d2d011"
+  },
+  "source_files_only_read": true,
+  "duplicated_dataset_bytes": 0,
+  "remote_GPU_or_CPU_runtime_admitted": false,
+  "actual_inputs_staged_for_remote_comparison": false,
+  "model_loaded": false,
+  "real_event_parity_passed": false,
+  "deployment_ready": false,
+  "scope": "Full local byte readback of frozen teacher3407 inputs for real-event comparison; not execution or scientific acceptance.",
+  "executed_script": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-probe-snapshot-candidate-20261021/check_existing_comparison_inputs.py",
+    "sha256": "db290e416a6bff4fb178fb725733a791de97f3ba76a7b5d8af1729823db21630"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "at": "2026-10-29T14:08:22.630596+08:00",
+  "current_live": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T140822.json",
+    "bytes": 321414,
+    "sha256": "b2fc7bc0411c7279d6ebaea787d406a50b9f7f6630ad5d2c729066e2619af30c"
+  },
+  "previous_complete_event_evidence": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/source-contract-step-20261029T135605/teacher3407-current-production-evidence.json",
+    "bytes": 4145,
+    "sha256": "965c1db3711ddf1409d20fb52e4307c95c2fea5d7ba8a4987a0541aaee532e7a"
+  },
+  "status": "in_progress",
+  "task_id": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+  "platform_started_UTC": "2026-10-28 14:09:03.833000+00:00",
+  "platform_wall_seconds": 57558.797596,
+  "latest_progress_records": [
+    {
+      "timestamp": 1793243941965,
+      "data": {
+        "phase": "sequence_internal_progress",
+        "sequence": "0001",
+        "observed_at": 1793243940.0099807,
+        "child_record": {
+          "phase": "frozen_target_progress",
+          "sequence": "0001",
+          "progress": {
+            "stage": "independent_exclusive_teacher_raw_labels",
+            "completed_events": 125,
+            "total_events": 183,
+            "ETA_seconds": null,
+            "ETA_reason": "label count and prefix sizes vary per event"
+          }
+        },
+        "child_text": null,
+        "partial_line": false
+      }
+    },
+    {
+      "timestamp": 1793244429951,
+      "data": {
+        "phase": "sequence_internal_progress",
+        "sequence": "0004",
+        "observed_at": 1793244424.990459,
+        "child_record": {
+          "phase": "frozen_target_progress",
+          "sequence": "0004",
+          "progress": {
+            "stage": "independent_exclusive_teacher_raw_labels",
+            "completed_events": 150,
+            "total_events": 201,
+            "ETA_seconds": null,
+            "ETA_reason": "label count and prefix sizes vary per event"
+          }
+        },
+        "child_text": null,
+        "partial_line": false
+      }
+    },
+    {
+      "timestamp": 1793246321431,
+      "data": {
+        "phase": "sequence_internal_progress",
+        "sequence": "0002",
+        "observed_at": 1793246317.6924574,
+        "child_record": {
+          "phase": "frozen_target_progress",
+          "sequence": "0002",
+          "progress": {
+            "stage": "independent_exclusive_teacher_raw_labels",
+            "completed_events": 200,
+            "total_events": 452,
+            "ETA_seconds": null,
+            "ETA_reason": "label count and prefix sizes vary per event"
+          }
+        },
+        "child_text": null,
+        "partial_line": false
+      }
+    }
+  ],
+  "per_sequence_CPU": {
+    "0004": {
+      "observed_at_ms": 1793254147279,
+      "CPU_seconds": 57466.34,
+      "CPU_delta_seconds": 59.979999999995925,
+      "delta_wall_seconds": 60.000734861940145,
+      "numeric_wall_seconds": 57480.70150075108,
+      "last_production_epoch": 1793244412.4718134
+    },
+    "0000": {
+      "observed_at_ms": 1793254147279,
+      "CPU_seconds": 57467.58,
+      "CPU_delta_seconds": 60.0,
+      "delta_wall_seconds": 60.00076944939792,
+      "numeric_wall_seconds": 57480.69566255249,
+      "last_production_epoch": 1793231073.5244899
+    },
+    "0002": {
+      "observed_at_ms": 1793254182542,
+      "CPU_seconds": 57461.729999999996,
+      "CPU_delta_seconds": 59.979999999995925,
+      "delta_wall_seconds": 60.00070134922862,
+      "numeric_wall_seconds": 57480.714855330065,
+      "last_production_epoch": 1793246284.4677186
+    },
+    "0001": {
+      "observed_at_ms": 1793254141766,
+      "CPU_seconds": 57465.75,
+      "CPU_delta_seconds": 59.98999999999796,
+      "delta_wall_seconds": 60.000708509236574,
+      "numeric_wall_seconds": 57480.70407226868,
+      "last_production_epoch": 1793243903.6438394
+    }
+  },
+  "completion_counter_progress_since_previous_live": false,
+  "CPU_growth_alone_proves_effective_computation": false,
+  "new_registered_target_reports": false,
+  "new_qualified_sequences": 0,
+  "ETA": null,
+  "all_actual_stack_samples_unavailable": true
+}

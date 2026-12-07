@@ -1,0 +1,36 @@
+{
+  "kind": "rbf_V2V_native_shared_cluster_bootstrap_draws_v1",
+  "created_at_utc": "2026-10-12T01:18:46.238471+00:00",
+  "seed": 1337,
+  "draws": 10000,
+  "bit_generator": "PCG64",
+  "sequence_order": [
+    "0000",
+    "0001",
+    "0002",
+    "0003",
+    "0004",
+    "0005",
+    "0006",
+    "0007",
+    "0008"
+  ],
+  "unit": "whole official-test native sequence with replacement",
+  "same_draws_for_all_models_and_training_seeds": [
+    1337,
+    2027,
+    3407
+  ],
+  "sequence_map": {
+    "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-vehicle-coordinate-evaluator-code-v1-20261005/fixed-native-reference/AB3DMOT/scripts/KITTI/v2v4real_val_evaluate_tracking.seqmap.val",
+    "sha256": "840783eed9ab01cdd359015b03ef9b9ba0f867a1ab78882e7dd2d8323f8d1c5f"
+  },
+  "files": {
+    "shared-sequence-draws.npy": "28e92485e3569700dab728474598d1b0f5790a66125be0b85a49b19df6ed981b",
+    "shared-sequence-multiplicities.npy": "daeec1ed3a9dad2d61447fb4114033d4028a70321efa8c3ddcbd05dd63f5f7bb"
+  },
+  "native_metric_rule": "rebuild matched-score population and GT count, reselect native thresholds, recompute metrics for every draw; never average existing per-sequence AMOTA/AMOTP",
+  "failed_or_incomplete_prediction_cohort_admitted": false,
+  "actual_metric_bootstrap_executed": false,
+  "complete_K_acceptance": false
+}

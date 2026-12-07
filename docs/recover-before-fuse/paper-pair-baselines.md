@@ -19,7 +19,7 @@
 
 M3/M4 使用 `infrastructure.scores`，不是 `raw_scores`；不创建 unmatched mass 为零的 residual。M4 给定同一入帧状态时保持非新生表达式，新增出生仍会影响未来自由运行状态。M3−M4 不是可加性的独立时序效应。
 
-当前入口只接受 100 ms clean-link 配对：每个事件恰有两端源帧，均已到达；event frame_id 和 reference_us 对应车端源帧。超过截止、缺端、重传和任意异步流明确拒绝，不能与完整异步 RBF 入口混称。两种缓存格式分别为 SPD DetectionCacheV2 和 V2V4Real NativePaperCache；只在独立评价时取 car。
+配对入口使用固定 100 ms 决策截止时间，事件的 frame_id 和 reference_us 对应车端源帧。常规配对要求两端源帧均已到达。绑定官方 V2V4Real vehicle 口径的原生回放可处理 0、100、200 ms 通信延迟预排程。200 ms 的九个单端首事件仅使用车端观测，关联模型在这些事件不前向。后续 learned+CI、M0、M2、M3、M4 事件仍要求真实双端源帧。两种缓存格式为 SPD DetectionCacheV2 和 V2V4Real NativePaperCache，独立评价按各自协议选择类别。
 
 ## 资产契约
 
@@ -29,7 +29,7 @@ M3/M4 使用 `infrastructure.scores`，不是 `raw_scores`；不创建 unmatched
 
 校准文件支持 `rbf_pair_calibration_v1` 或兼容缓存构建器的 `eventtrack_train_calibration_v1`，但必须显式记录 dataset、fit_split=train、candidate_protocol、fixture 和双方三类 score 参数。其哈希必须与缓存生产者和检查点一致。V2V4Real 的原生特征/检测器身份必须匹配该数据集的配对权重，不能直接挪用 SPD 生产者绑定。
 
-M1 不接受 checkpoint 参数，不构造虚假的三种子样本标准差；它仍需 train-only 校准和冻结缓存。
+M1 不接受 checkpoint 参数。它仍需 train-only 校准和冻结缓存。官方 V2V4Real 三种子比较中，种子标识对应的冻结输入及校准，M1 本身不训练配对模型。按三份输入计算的标准差衡量输入种子间的变化。
 
 ## 运行
 

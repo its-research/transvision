@@ -1,0 +1,95 @@
+{
+  "checked_at": "2026-10-11T06:47:37.148442+00:00",
+  "work_package": "B",
+  "fit_bindings": [
+    {
+      "seed": 1337,
+      "fit_admission_sha256": "99a38ceb4c04f4d17a42faa6743c3c75979a153165970bb9620ba9d99174d31e",
+      "full_motion_receipt_binds_fit": true,
+      "model_sha256": "5598ebe2da8d45d7f6e70afe38daab0fb6b177d192ffa60d853fa9f9ea0a06b0",
+      "train_only_fit": true,
+      "fit_groups": [
+        "testoutput_CAV_data_2022-03-17-14-44-47",
+        "testoutput_CAV_data_2022-03-21-09-50-20"
+      ],
+      "selected_gate": {
+        "max_gap_ordinals": 1,
+        "max_speed_mps": 40.0,
+        "mean_seed_group_vector_MSE": 93.2268292106739
+      }
+    },
+    {
+      "seed": 2027,
+      "fit_admission_sha256": "99a38ceb4c04f4d17a42faa6743c3c75979a153165970bb9620ba9d99174d31e",
+      "full_motion_receipt_binds_fit": true,
+      "model_sha256": "47df699aa47b7632774454b834ffd17852e104eaa4ce2651e31daf6ad0cd3671",
+      "train_only_fit": true,
+      "fit_groups": [
+        "testoutput_CAV_data_2022-03-17-14-44-47",
+        "testoutput_CAV_data_2022-03-21-09-50-20"
+      ],
+      "selected_gate": {
+        "max_gap_ordinals": 1,
+        "max_speed_mps": 40.0,
+        "mean_seed_group_vector_MSE": 93.2268292106739
+      }
+    },
+    {
+      "seed": 3407,
+      "fit_admission_sha256": "99a38ceb4c04f4d17a42faa6743c3c75979a153165970bb9620ba9d99174d31e",
+      "full_motion_receipt_binds_fit": true,
+      "model_sha256": "a124f40a201a468038bf476e3ef4ec86bf7c1cdcaeae49b1030b56b1ba582b88",
+      "train_only_fit": true,
+      "fit_groups": [
+        "testoutput_CAV_data_2022-03-17-14-44-47",
+        "testoutput_CAV_data_2022-03-21-09-50-20"
+      ],
+      "selected_gate": {
+        "max_gap_ordinals": 1,
+        "max_speed_mps": 40.0,
+        "mean_seed_group_vector_MSE": 93.2268292106739
+      }
+    }
+  ],
+  "current_independent_evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/motion-cache-digest-chain-current.json",
+      "sha256": "960ed515cb585ff49f76995092ca6f07d4f5560ec8943fdd8a4069c89290ec84"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/motion-payload-full-byte-readback-current.json",
+      "sha256": "23ba43e2f283ccf4efe9d3abb42ad78947228bfea219ef3b71ce4bbbc4c99e63"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/motion-cache-full-array-binding-current.json",
+      "sha256": "cf92757289014150a6730a70d516580af37abbc81ffe255dea91dae38edecdb4"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/motion-model-covariance-independent-current.json",
+      "sha256": "0d72412a236a2bb8ff6e8183a9cccdf74edd5a87649b9af76c8bc6eafbffa222"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/motion-full-causal-dependency-readback-current.json",
+      "sha256": "321bc47235fa58922ecc330d83eb35b9fe6ba55584a30fe60ca75b9304bb4677"
+    }
+  ],
+  "requirements": {
+    "train_only_gate_selection": "original independent fit admission hash-bound",
+    "initial_unmatched_velocity_prior": "original numeric admission plus unchanged model and payload bytes",
+    "full_9x9_residual_covariance_and_yaw": "original independent residual admission; current shrinkage/SPD audit",
+    "train_and_official_test_three_seeds": "six full contracts and payload/cache array byte comparisons",
+    "empty_frames_and_causal_dependencies": "all 54588 raw-index frames with complete support",
+    "unknown_velocity_not_measured_zero": "explicit population prior semantics preserved"
+  },
+  "motion_and_covariance_component_evidence_bound": true,
+  "cached_first_seven_state_columns_independently_rechecked_this_turn": false,
+  "raw_motion_estimator_reexecuted_this_turn": false,
+  "formal_tracking_replay_accepted": false,
+  "A_K_complete": false,
+  "remaining_project_gates": [
+    "CUDA runtime qualification and branch-state authorization",
+    "Linux priority authorization",
+    "complete replay and teachers",
+    "independent native metrics and same-resource measurements"
+  ]
+}

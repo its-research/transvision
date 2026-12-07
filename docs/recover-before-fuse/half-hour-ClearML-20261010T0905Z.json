@@ -1,0 +1,1131 @@
+{
+  "time": 1791623144.422373,
+  "tasks": [
+    {
+      "id": "1b7f24ea882d4534b573e281f4631281",
+      "status": "failed",
+      "last_worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_update": "2026-10-10 02:04:42.682000+00:00",
+      "artifact_count": 6,
+      "logs": [
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "Process failed, exit code 1",
+          "timestamp": 1791597882603,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:04:42.586Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "2026-10-10 02:04:24,753 - clearml.storage - INFO - Uploading: 64.26MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank3.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 64.26/64.26 MB [00:00<00:00, 95.40MB/s]: \nTraceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/bootstrap.py\", line 134, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/root/.clearml/venvs-builds/code/bootstrap.py\", line 132, in main\n    if not complete:raise RuntimeError('Coupled replay incomplete; immutable partial outputs and failure receipts preserved; no cap increase or automatic retry')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Coupled replay incomplete; immutable partial outputs and failure receipts preserved; no cap increase or automatic retry\n",
+          "timestamp": 1791597867539,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:04:27.513Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "2026-10-10 02:04:17,572 - clearml.storage - INFO - Uploading: 57.32MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank1.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 57.32/57.32 MB [00:00<00:00, 95.53MB/s]: \n2026-10-10 02:04:21,149 - clearml.storage - INFO - Uploading: 65.31MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank2.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 65.31/65.31 MB [00:00<00:00, 93.86MB/s]: \n",
+          "timestamp": 1791597862472,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:04:22.452Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "2026-10-10 02:04:14,082 - clearml.storage - INFO - Uploading: 72.68MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank0.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 72.68/72.68 MB [00:00<00:00, 82.25MB/s]: \n",
+          "timestamp": 1791597857390,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:04:17.372Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "Timeout (0:10:00)!\nThread 0x00007a92c5e6e300 (most recent call first):\n  File \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/source/transvision/models/event_track_v2x/persistent_component_tracking.py\", line ??? in move_to_end\n  File W1010 02:04:10.167000 1 torch/multiprocessing/spawn.py:169] Terminating process 622 via signal SIGTERM\nW1010 02:04:10.170000 1 torch/multiprocessing/spawn.py:169] Terminating process 623 via signal SIGTERM\nW1010 02:04:10.172000 1 torch/multiprocessing/spawn.py:169] Terminating process 625 via signal SIGTERM\n{\"phase\": \"coupled_failure_before_receipt_upload\", \"exception_type\": \"ProcessExitedException\", \"file_host\": \"http://10.100.34.118:8081\", \"receipt_local_path\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/receipt.json\", \"experiment_accepted\": false}\n",
+          "timestamp": 1791597852332,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:04:12.309Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 35.20670146914199, \"process_cpu_seconds\": 6249.949529649, \"peak_rss_kib\": 1245100, \"pid\": 622, \"sequence_id\": \"0000\", \"event_index\": 114, \"event_id\": \"original-paired-train-v1:0000:000127\", \"frame_id\": \"000127\", \"deliveries\": 2}\n{\"completed\": 115, \"context\": {\"events_sha256\": \"2e7e69dd9e8bb5902b1f62de8e94164e9e8e62a6551a696c308ee45a6e563d0d\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-0/0000\", \"sequence_ids\": [\"0000\"]}, \"elapsed_seconds\": 6073.439524827991, \"estimated_finish_utc\": \"2026-10-10T06:43:05.998378+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 16750.52534737438, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"622:1791591762033480792\", \"progress_percent\": 58.97435897435897, \"recent_units_per_second\": 0.004775969609367499, \"stage\": \"paper_replay_events\", \"total\": 195, \"units_per_second\": 0.01893490492988106, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 622, \"sequence_id\": \"0000\", \"event_index\": 115, \"event_id\": \"original-paired-train-v1:0000:000128\", \"frame_id\": \"000128\", \"deliveries\": 1}\n",
+          "timestamp": 1791597837260,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:03:57.241Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 20.328676239587367, \"process_cpu_seconds\": 6214.752744195, \"peak_rss_kib\": 1245100, \"pid\": 622, \"sequence_id\": \"0000\", \"event_index\": 113, \"event_id\": \"original-paired-train-v1:0000:000126\", \"frame_id\": \"000126\", \"deliveries\": 1}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 622, \"sequence_id\": \"0000\", \"event_index\": 114, \"event_id\": \"original-paired-train-v1:0000:000127\", \"frame_id\": \"000127\", \"deliveries\": 2}\n",
+          "timestamp": 1791597802111,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:03:22.094Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 32.27041397988796, \"process_cpu_seconds\": 6194.437821655, \"peak_rss_kib\": 1245100, \"pid\": 622, \"sequence_id\": \"0000\", \"event_index\": 112, \"event_id\": \"original-paired-train-v1:0000:000125\", \"frame_id\": \"000125\", \"deliveries\": 2}\n{\"completed\": 113, \"context\": {\"events_sha256\": \"2e7e69dd9e8bb5902b1f62de8e94164e9e8e62a6551a696c308ee45a6e563d0d\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-0/0000\", \"sequence_ids\": [\"0000\"]}, \"elapsed_seconds\": 6017.902724913787, \"estimated_finish_utc\": \"2026-10-10T06:47:38.942721+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 17079.00649270676, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"622:1791591762033480792\", \"progress_percent\": 57.94871794871795, \"recent_units_per_second\": 0.004801216044681312, \"stage\": \"paper_replay_events\", \"total\": 195, \"units_per_second\": 0.01877730584314469, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 622, \"sequence_id\": \"0000\", \"event_index\": 113, \"event_id\": \"original-paired-train-v1:0000:000126\", \"frame_id\": \"000126\", \"deliveries\": 1}\n",
+          "timestamp": 1791597782027,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:03:02.009Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 94.29664059262723, \"process_cpu_seconds\": 6187.61215073, \"peak_rss_kib\": 1225272, \"pid\": 623, \"sequence_id\": \"0001\", \"event_index\": 128, \"event_id\": \"original-paired-train-v1:0001:000349\", \"frame_id\": \"000349\", \"deliveries\": 1}\n{\"completed\": 129, \"context\": {\"events_sha256\": \"536223bf6aad3448818c5039b5657a8daa25667204f5ddac87b77e0a898e3016\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-1/0001\", \"sequence_ids\": [\"0001\"]}, \"elapsed_seconds\": 6012.209272237029, \"estimated_finish_utc\": \"2026-10-10T03:28:41.116339+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 5148.689172735438, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"623:1791591760217861821\", \"progress_percent\": 70.49180327868852, \"recent_units_per_second\": 0.010488106426380064, \"stage\": \"paper_replay_events\", \"total\": 183, \"units_per_second\": 0.021456338952752646, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 623, \"sequence_id\": \"0001\", \"event_index\": 129, \"event_id\": \"original-paired-train-v1:0001:000350\", \"frame_id\": \"000350\", \"deliveries\": 2}\n",
+          "timestamp": 1791597776975,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:02:56.957Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 940.0673933168873, \"process_cpu_seconds\": 6162.176386249, \"peak_rss_kib\": 1245100, \"pid\": 622, \"sequence_id\": \"0000\", \"event_index\": 111, \"event_id\": \"original-paired-train-v1:0000:000124\", \"frame_id\": \"000124\", \"deliveries\": 2}\n{\"completed\": 112, \"context\": {\"events_sha256\": \"2e7e69dd9e8bb5902b1f62de8e94164e9e8e62a6551a696c308ee45a6e563d0d\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-0/0000\", \"sequence_ids\": [\"0000\"]}, \"elapsed_seconds\": 5985.631474209018, \"estimated_finish_utc\": \"2026-10-10T06:06:31.750917+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 14644.085939510182, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"622:1791591762033480792\", \"progress_percent\": 57.43589743589744, \"recent_units_per_second\": 0.005667817052074484, \"stage\": \"paper_replay_events\", \"total\": 195, \"units_per_second\": 0.018711476054379114, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 622, \"sequence_id\": \"0000\", \"event_index\": 112, \"event_id\": \"original-paired-train-v1:0000:000125\", \"frame_id\": \"000125\", \"deliveries\": 2}\n",
+          "timestamp": 1791597751847,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:02:31.830Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 29.854508243035525, \"process_cpu_seconds\": 6155.373698477, \"peak_rss_kib\": 1211548, \"pid\": 625, \"sequence_id\": \"0004\", \"event_index\": 84, \"event_id\": \"original-paired-train-v1:0004:001170\", \"frame_id\": \"001170\", \"deliveries\": 1}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 625, \"sequence_id\": \"0004\", \"event_index\": 85, \"event_id\": \"original-paired-train-v1:0004:001171\", \"frame_id\": \"001171\", \"deliveries\": 1}\n",
+          "timestamp": 1791597741758,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:02:21.741Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 446.72781840572134, \"process_cpu_seconds\": 6125.526331143, \"peak_rss_kib\": 1211548, \"pid\": 625, \"sequence_id\": \"0004\", \"event_index\": 83, \"event_id\": \"original-paired-train-v1:0004:001169\", \"frame_id\": \"001169\", \"deliveries\": 2}\n{\"completed\": 84, \"context\": {\"events_sha256\": \"8684c86c9587dbacb70dab33d1dc030bddfc586128462cf820845393dda8c441\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-3/0004\", \"sequence_ids\": [\"0004\"]}, \"elapsed_seconds\": 5949.869644036051, \"estimated_finish_utc\": \"2026-10-10T09:28:30.549649+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 26799.797329123132, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"625:1791591760882621176\", \"progress_percent\": 41.791044776119406, \"recent_units_per_second\": 0.0043657046567608555, \"stage\": \"paper_replay_events\", \"total\": 201, \"units_per_second\": 0.014117956362993393, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 625, \"sequence_id\": \"0004\", \"event_index\": 84, \"event_id\": \"original-paired-train-v1:0004:001170\", \"frame_id\": \"001170\", \"deliveries\": 1}\n",
+          "timestamp": 1791597711652,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:01:51.634Z",
+          "metric": "",
+          "variant": ""
+        }
+      ]
+    },
+    {
+      "id": "7cd0fdee614e4c92965438a159280d61",
+      "status": "failed",
+      "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_update": "2026-10-10 01:50:13.828000+00:00",
+      "artifact_count": 6,
+      "logs": [
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "Process failed, exit code 1",
+          "timestamp": 1791597013795,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:50:13.783Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "2026-10-10 01:49:56,510 - clearml.storage - INFO - Uploading: 64.35MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank3.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 64.35/64.35 MB [00:00<00:00, 94.59MB/s]: \nTraceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/bootstrap.py\", line 134, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/root/.clearml/venvs-builds/code/bootstrap.py\", line 132, in main\n    if not complete:raise RuntimeError('Coupled replay incomplete; immutable partial outputs and failure receipts preserved; no cap increase or automatic retry')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Coupled replay incomplete; immutable partial outputs and failure receipts preserved; no cap increase or automatic retry\n",
+          "timestamp": 1791596998684,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:49:58.662Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "2026-10-10 01:49:49,967 - clearml.storage - INFO - Uploading: 59.44MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank1.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 59.44/59.44 MB [00:00<00:00, 82.44MB/s]: \n2026-10-10 01:49:52,968 - clearml.storage - INFO - Uploading: 49.53MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank2.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 49.53/49.53 MB [00:00<00:00, 80.32MB/s]: \n",
+          "timestamp": 1791596993628,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:49:53.613Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "{\"phase\": \"coupled_failure_before_receipt_upload\", \"exception_type\": \"ProcessExitedException\", \"file_host\": \"http://10.100.34.118:8081\", \"receipt_local_path\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/receipt.json\", \"experiment_accepted\": false}\n2026-10-10 01:49:46,607 - clearml.storage - INFO - Uploading: 57.25MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank0.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 57.25/57.25 MB [00:00<00:00, 85.81MB/s]: \n",
+          "timestamp": 1791596988579,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:49:48.565Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 83.19014045689255, \"process_cpu_seconds\": 5358.467868221, \"peak_rss_kib\": 1224360, \"pid\": 623, \"sequence_id\": \"0001\", \"event_index\": 113, \"event_id\": \"original-paired-train-v1:0001:000331\", \"frame_id\": \"000331\", \"deliveries\": 1}\n{\"completed\": 114, \"context\": {\"events_sha256\": \"7f393e5410586816f9e43e81a22a77adb5d1500d3f002bd759875e3640383836\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-1/0001\", \"sequence_ids\": [\"0001\"]}, \"elapsed_seconds\": 5183.93426642986, \"estimated_finish_utc\": \"2026-10-10T03:25:04.297962+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 5724.031602334697, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"623:1791591796332061993\", \"progress_percent\": 62.295081967213115, \"recent_units_per_second\": 0.012054440784683393, \"stage\": \"paper_replay_events\", \"total\": 183, \"units_per_second\": 0.021991019588778662, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 623, \"sequence_id\": \"0001\", \"event_index\": 114, \"event_id\": \"original-paired-train-v1:0001:000332\", \"frame_id\": \"000332\", \"deliveries\": 2}\nTimeout (0:10:00)!\nThread 0x00007770b992a300 (most recent call first):\n  File \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/source/transvision/models/event_track_v2x/persistent_component_tracking.py\"W1010 01:49:43.392000 1 torch/multiprocessing/spawn.py:169] Terminating process 623 via signal SIGTERM\nW1010 01:49:43.395000 1 torch/multiprocessing/spawn.py:169] Terminating process 624 via signal SIGTERM\nW1010 01:49:43.396000 1 torch/multiprocessing/spawn.py:169] Terminating process 625 via signal SIGTERM\n",
+          "timestamp": 1791596983517,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:49:43.496Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 84.65326881129295, \"process_cpu_seconds\": 5323.392872058, \"peak_rss_kib\": 1214856, \"pid\": 625, \"sequence_id\": \"0004\", \"event_index\": 84, \"event_id\": \"original-paired-train-v1:0004:001170\", \"frame_id\": \"001170\", \"deliveries\": 1}\n{\"completed\": 85, \"context\": {\"events_sha256\": \"82f493887956d6ad52244d800bca8ba336022cf03c8cea44aa1ce558975e74b0\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-3/0004\", \"sequence_ids\": [\"0004\"]}, \"elapsed_seconds\": 5148.746684658807, \"estimated_finish_utc\": \"2026-10-10T04:47:44.789123+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 10719.776028340682, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"625:1791591796266377388\", \"progress_percent\": 42.288557213930346, \"recent_units_per_second\": 0.010821121606768838, \"stage\": \"paper_replay_events\", \"total\": 201, \"units_per_second\": 0.016508872004378426, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 625, \"sequence_id\": \"0004\", \"event_index\": 85, \"event_id\": \"original-paired-train-v1:0004:001171\", \"frame_id\": \"001171\", \"deliveries\": 1}\n",
+          "timestamp": 1791596948383,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:49:08.368Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 84.4925958099775, \"process_cpu_seconds\": 5275.258280196, \"peak_rss_kib\": 1224360, \"pid\": 623, \"sequence_id\": \"0001\", \"event_index\": 112, \"event_id\": \"original-paired-train-v1:0001:000330\", \"frame_id\": \"000330\", \"deliveries\": 2}\n{\"completed\": 113, \"context\": {\"events_sha256\": \"7f393e5410586816f9e43e81a22a77adb5d1500d3f002bd759875e3640383836\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-1/0001\", \"sequence_ids\": [\"0001\"]}, \"elapsed_seconds\": 5100.743663134985, \"estimated_finish_utc\": \"2026-10-10T03:24:45.438055+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 5788.362298742868, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"623:1791591796332061993\", \"progress_percent\": 61.74863387978142, \"recent_units_per_second\": 0.012093230587035436, \"stage\": \"paper_replay_events\", \"total\": 183, \"units_per_second\": 0.02215363238437054, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 623, \"sequence_id\": \"0001\", \"event_index\": 113, \"event_id\": \"original-paired-train-v1:0001:000331\", \"frame_id\": \"000331\", \"deliveries\": 1}\n",
+          "timestamp": 1791596898188,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:48:18.174Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 98.71993795409799, \"process_cpu_seconds\": 5238.723961097, \"peak_rss_kib\": 1214856, \"pid\": 625, \"sequence_id\": \"0004\", \"event_index\": 83, \"event_id\": \"original-paired-train-v1:0004:001169\", \"frame_id\": \"001169\", \"deliveries\": 2}\n{\"completed\": 84, \"context\": {\"events_sha256\": \"82f493887956d6ad52244d800bca8ba336022cf03c8cea44aa1ce558975e74b0\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-3/0004\", \"sequence_ids\": [\"0004\"]}, \"elapsed_seconds\": 5064.092843215913, \"estimated_finish_utc\": \"2026-10-10T08:04:11.666412+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 22591.307156916708, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"625:1791591796266377388\", \"progress_percent\": 41.791044776119406, \"recent_units_per_second\": 0.005178983189743338, \"stage\": \"paper_replay_events\", \"total\": 201, \"units_per_second\": 0.016587373612735042, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 625, \"sequence_id\": \"0004\", \"event_index\": 84, \"event_id\": \"original-paired-train-v1:0004:001170\", \"frame_id\": \"001170\", \"deliveries\": 1}\n",
+          "timestamp": 1791596863066,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:47:43.053Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 81.18689937284216, \"process_cpu_seconds\": 5190.754360797, \"peak_rss_kib\": 1224360, \"pid\": 623, \"sequence_id\": \"0001\", \"event_index\": 111, \"event_id\": \"original-paired-train-v1:0001:000329\", \"frame_id\": \"000329\", \"deliveries\": 1}\n{\"completed\": 112, \"context\": {\"events_sha256\": \"7f393e5410586816f9e43e81a22a77adb5d1500d3f002bd759875e3640383836\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-1/0001\", \"sequence_ids\": [\"0001\"]}, \"elapsed_seconds\": 5016.250618749764, \"estimated_finish_utc\": \"2026-10-10T03:22:22.734896+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 5730.152184156701, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"623:1791591796332061993\", \"progress_percent\": 61.202185792349724, \"recent_units_per_second\": 0.012390595872184322, \"stage\": \"paper_replay_events\", \"total\": 183, \"units_per_second\": 0.022327433079472925, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 623, \"sequence_id\": \"0001\", \"event_index\": 112, \"event_id\": \"original-paired-train-v1:0001:000330\", \"frame_id\": \"000330\", \"deliveries\": 2}\n",
+          "timestamp": 1791596812881,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:46:52.870Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 93.86064343014732, \"process_cpu_seconds\": 5139.986308469, \"peak_rss_kib\": 1214856, \"pid\": 625, \"sequence_id\": \"0004\", \"event_index\": 82, \"event_id\": \"original-paired-train-v1:0004:001168\", \"frame_id\": \"001168\", \"deliveries\": 2}\n{\"completed\": 83, \"context\": {\"events_sha256\": \"82f493887956d6ad52244d800bca8ba336022cf03c8cea44aa1ce558975e74b0\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-3/0004\", \"sequence_ids\": [\"0004\"]}, \"elapsed_seconds\": 4965.372342986986, \"estimated_finish_utc\": \"2026-10-10T08:04:27.825155+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 22706.18640096113, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"625:1791591796266377388\", \"progress_percent\": 41.29353233830846, \"recent_units_per_second\": 0.005196821602548157, \"stage\": \"paper_replay_events\", \"total\": 201, \"units_per_second\": 0.016715765559299475, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 625, \"sequence_id\": \"0004\", \"event_index\": 83, \"event_id\": \"original-paired-train-v1:0004:001169\", \"frame_id\": \"001169\", \"deliveries\": 2}\n",
+          "timestamp": 1791596762713,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:46:02.702Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 82.3918857909739, \"process_cpu_seconds\": 5109.550696733, \"peak_rss_kib\": 1224360, \"pid\": 623, \"sequence_id\": \"0001\", \"event_index\": 110, \"event_id\": \"original-paired-train-v1:0001:000328\", \"frame_id\": \"000328\", \"deliveries\": 2}\n{\"completed\": 111, \"context\": {\"events_sha256\": \"7f393e5410586816f9e43e81a22a77adb5d1500d3f002bd759875e3640383836\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-1/0001\", \"sequence_ids\": [\"0001\"]}, \"elapsed_seconds\": 4935.063327197917, \"estimated_finish_utc\": \"2026-10-10T03:22:08.427060+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 5797.0316392332315, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"623:1791591796332061993\", \"progress_percent\": 60.65573770491803, \"recent_units_per_second\": 0.012420149566325875, \"stage\": \"paper_replay_events\", \"total\": 183, \"units_per_second\": 0.022492112591192374, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 623, \"sequence_id\": \"0001\", \"event_index\": 111, \"event_id\": \"original-paired-train-v1:0001:000329\", \"frame_id\": \"000329\", \"deliveries\": 1}\n",
+          "timestamp": 1791596732603,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:45:32.592Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 386.68199426401407, \"process_cpu_seconds\": 5046.11265906, \"peak_rss_kib\": 1214856, \"pid\": 625, \"sequence_id\": \"0004\", \"event_index\": 81, \"event_id\": \"original-paired-train-v1:0004:001167\", \"frame_id\": \"001167\", \"deliveries\": 1}\n{\"completed\": 82, \"context\": {\"events_sha256\": \"82f493887956d6ad52244d800bca8ba336022cf03c8cea44aa1ce558975e74b0\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-3/0004\", \"sequence_ids\": [\"0004\"]}, \"elapsed_seconds\": 4871.5110977189615, \"estimated_finish_utc\": \"2026-10-10T07:55:02.730931+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 22234.953423702624, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"625:1791591796266377388\", \"progress_percent\": 40.79601990049751, \"recent_units_per_second\": 0.0053519338553300105, \"stage\": \"paper_replay_events\", \"total\": 201, \"units_per_second\": 0.016832559416398683, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 625, \"sequence_id\": \"0004\", \"event_index\": 82, \"event_id\": \"original-paired-train-v1:0004:001168\", \"frame_id\": \"001168\", \"deliveries\": 2}\n",
+          "timestamp": 1791596672420,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:44:32.410Z",
+          "metric": "",
+          "variant": ""
+        }
+      ]
+    },
+    {
+      "id": "bb9fb313fca94978973795cb3fd327e0",
+      "status": "queued",
+      "last_worker": null,
+      "last_update": "2026-10-08 04:09:36.384000+00:00",
+      "artifact_count": 0,
+      "logs": []
+    },
+    {
+      "id": "dbbd57f63e824689afc9730a5953f09c",
+      "status": "in_progress",
+      "last_worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "last_update": "2026-10-10 09:05:35.243000+00:00",
+      "artifact_count": 0,
+      "logs": [
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 394, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429760.5239407085, \"estimated_finish_utc\": \"2026-10-10T17:56:02.607324+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 63264.23956487587, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 87.16814159292035, \"recent_units_per_second\": 0.015240142826837222, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0009167896492381368, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791591698521,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:22:20.197Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 393, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429695.16055858135, \"estimated_finish_utc\": \"2026-10-10T18:15:41.947087+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 64508.942679278116, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 86.94690265486726, \"recent_units_per_second\": 0.01546059028121254, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0009146018761047261, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791591633250,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:21:14.925Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 392, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429635.5708073443, \"estimated_finish_utc\": \"2026-10-10T18:35:33.961204+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 65760.54655214453, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 86.72566371681415, \"recent_units_per_second\": 0.014810669262520006, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0009124011758695355, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791591577994,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:20:19.670Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 391, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429563.67539184075, \"estimated_finish_utc\": \"2026-10-10T18:55:17.847114+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 67016.3278744304, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 86.50442477876106, \"recent_units_per_second\": 0.01571495870282313, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0009102259394799534, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791591502605,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:19:04.281Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 390, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429501.11880820617, \"estimated_finish_utc\": \"2026-10-10T19:15:18.627709+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 68279.66504130457, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 86.28318584070796, \"recent_units_per_second\": 0.015872576880016188, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0009080302307062316, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791591442375,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:18:04.050Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 389, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429433.0141269658, \"estimated_finish_utc\": \"2026-10-10T19:35:19.135333+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 69548.27735218212, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 86.06194690265487, \"recent_units_per_second\": 0.015865998372165232, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0009058455852325052, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791591372130,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:16:53.805Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 388, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429372.77447655797, \"estimated_finish_utc\": \"2026-10-10T19:55:34.993503+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 70824.375171391, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 85.84070796460178, \"recent_units_per_second\": 0.01523803196786983, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0009036436939277416, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791591311839,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:15:53.514Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 387, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429312.11358097196, \"estimated_finish_utc\": \"2026-10-10T20:15:56.643171+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 72106.6857435741, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 85.61946902654867, \"recent_units_per_second\": 0.01499881578178022, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.000901442069202197, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791591251596,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:14:53.269Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 386, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429243.9305326259, \"estimated_finish_utc\": \"2026-10-10T20:36:15.814301+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 73394.03993563034, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 85.39823008849558, \"recent_units_per_second\": 0.01600361269258163, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0008992555806695582, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791591186303,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:13:47.977Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 385, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429175.8986591082, \"estimated_finish_utc\": \"2026-10-10T20:56:41.496298+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 74687.75379262403, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 85.17699115044248, \"recent_units_per_second\": 0.016295685187917026, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0008970680814157347, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791591115981,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:12:37.655Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 384, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429112.09779014904, \"estimated_finish_utc\": \"2026-10-10T21:17:18.542278+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 75988.60065033889, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 84.95575221238938, \"recent_units_per_second\": 0.01692226227295898, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0008948710651075364, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791591050727,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:11:32.406Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 383, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429056.47285931, \"estimated_finish_utc\": \"2026-10-10T21:38:11.696934+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 77297.38022791746, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 84.73451327433628, \"recent_units_per_second\": 0.016928953481397686, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0008926563849453633, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791590995504,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:10:37.178Z",
+          "metric": "",
+          "variant": ""
+        }
+      ]
+    },
+    {
+      "id": "5cad8b74387e4fe0ac021b3685a54200",
+      "status": "completed",
+      "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_update": "2026-10-10 01:51:04.797000+00:00",
+      "artifact_count": 0,
+      "logs": [
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "5cad8b74387e4fe0ac021b3685a54200",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "Process completed successfully",
+          "timestamp": 1791597064768,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:51:04.755Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "5cad8b74387e4fe0ac021b3685a54200",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "{\"phase\": \"resource_probe_result\", \"report\": {\"task_id\": \"5cad8b74387e4fe0ac021b3685a54200\", \"files\": {\"/proc/self/cgroup\": \"0::/\", \"/sys/fs/cgroup/memory.max\": \"2147483648\", \"/sys/fs/cgroup/memory.swap.max\": \"0\", \"/sys/fs/cgroup/cpu.max\": \"100000 100000\", \"/sys/fs/cgroup/memory/memory.limit_in_bytes\": {\"unavailable\": \"FileNotFoundError\"}, \"/sys/fs/cgroup/memory/memory.memsw.limit_in_bytes\": {\"unavailable\": \"FileNotFoundError\"}, \"/sys/fs/cgroup/cpu/cpu.cfs_quota_us\": {\"unavailable\": \"FileNotFoundError\"}, \"/sys/fs/cgroup/cpu/cpu.cfs_period_us\": {\"unavailable\": \"FileNotFoundError\"}}, \"scientific_replay_executed\": false, \"CUDA_VISIBLE_DEVICES\": \"\", \"torch\": {\"version\": \"2.6.0+cu124\", \"cuda_available\": false, \"cuda_devices\": 0}, \"GPU\": {\"exit_code\": 0, \"stdout\": \"0, NVIDIA A100-PCIE-40GB, GPU-34b2e1f1-f1e9-9b47-b959-25a229ad3f8c, 40960 MiB, 0 MiB\\n1, NVIDIA A100-PCIE-40GB, GPU-61cda1ee-cb79-9c9c-16fe-8e77bc60c51f, 40960 MiB, 0 MiB\\n2, NVIDIA A100-PCIE-40GB, GPU-805b5ff4-452d-24ef-5ceb-cf0531a9e6dc, 40960 MiB, 0 MiB\\n3, NVIDIA A100-PCIE-40GB, GPU-1127a71f-f719-b690-0ba8-964a5aae51a1, 40960 MiB, 0 MiB\\n\", \"stderr\": \"\"}, \"disk\": {\"exit_code\": 0, \"stdout\": \"Filesystem        1B-blocks         Used    Available Use% Mounted on\\noverlay        703419777024 171952181248 501746020352  26% /\\n\", \"stderr\": \"\"}}}\n",
+          "timestamp": 1791597054682,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:50:54.672Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "5cad8b74387e4fe0ac021b3685a54200",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "Installing collected packages: distlib, filelock, virtualenv, clearml-agent\n\u001b[2K  Attempting uninstall: filelock\n\u001b[2K    Found existing installation: filelock 3.16.1\n\u001b[2K    Uninstalling filelock-3.16.1:\n\u001b[2K      Successfully uninstalled filelock-3.16.1\n\u001b[2K   \u001b[90m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m \u001b[32m4/4\u001b[0m [clearml-agent]\n\u001b[1A\u001b[2KSuccessfully installed clearml-agent-3.0.3 distlib-0.4.3 filelock-3.32.7 virtualenv-20.39.1\n\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.3\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.1\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m\nUsing custom configuration file from env var: /tmp/clearml.conf\nEnvironment variables set from configuration: ['CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL']\nCurrent configuration (clearml_agent v3.0.3, location: /tmp/clearml.conf):\n----------------------\nagent.worker_id = 10.100.34.18-A100:gpu0,1,2,3\nagent.worker_name = 10.100.34.18-A100\nagent.force_git_ssh_protocol = false\nagent.git_fetch_args.0 = --all\nagent.git_fetch_args.1 = --tags\nagent.git_fetch_args.2 = --recurse-submodules\nagent.python_binary = \nagent.package_manager.type = pip\nagent.package_manager.pip_version.0 = <20.2 ; python_version < '3.10'\nagent.package_manager.pip_version.1 = <22.3 ; python_version >\\= '3.10' and python_version <\\= '3.11'\nagent.package_manager.pip_version.2 = >\\=23,<26 ; python_version >\\= '3.12'\nagent.package_manager.uv_sync_locked_if_lock_file = true\nagent.package_manager.system_site_packages = true\nagent.package_manager.force_upgrade = false\nagent.package_manager.pip_legacy_resolver.0 = >\\=20.3,<24.3\nagent.package_manager.conda_channels.0 = pytorch\nagent.package_manager.conda_channels.1 = conda-forge\nagent.package_manager.conda_channels.2 = nvidia\nagent.package_manager.conda_channels.3 = defaults\nagent.package_manager.priority_optional_packages.0 = pygobject\nagent.package_manager.torch_nightly = false\nagent.package_manager.poetry_files_from_repo_working_dir = false\nagent.package_manager.uv_files_from_repo_working_dir = false\nagent.package_manager.conda_env_as_base_docker = false\nagent.venvs_dir = /root/.clearml/venvs-builds\nagent.venvs_cache.max_entries = 10\nagent.venvs_cache.free_space_threshold_gb = 2.0\nagent.venvs_cache.path = /root/.clearml/venvs-cache\nagent.vcs_cache.enabled = true\nagent.vcs_cache.path = /root/.clearml/vcs-cache\nagent.pip_download_cache.enabled = true\nagent.pip_download_cache.path = /root/.clearml/pip-download-cache\nagent.translate_ssh = true\nagent.translate_ssl_replacement_scheme = https\nagent.reload_config = false\nagent.docker_pip_cache = /home/ai-admin/.clearml/pip-cache\nagent.docker_apt_cache = /home/ai-admin/.clearml/apt-cache\nagent.forbidden_docker_args.0 = entrypoint\nagent.bootstrap.use_bootstrap = true\nagent.bootstrap.check_for_latest = false\nagent.bootstrap.check_for_latest_timeout = 5\nagent.bootstrap.host_bootstrap_dir = ~/.clearml.bootstrap\nagent.bootstrap.host_bootstrap_cache_dir = ~/.clearml.bootstrap.cache\nagent.bootstrap.skip_git_installation = true\nagent.bootstrap.always_use_static_git = false\nagent.bootstrap.always_install_ca_cert = true\nagent.docker_force_pull = false\nagent.default_docker.image = nvidia/cuda:12.6.3-cudnn-runtime-ubuntu20.04\nagent.default_docker.update_back_task = true\nagent.default_docker.match_rules.0.image = python:3.6-bullseye\nagent.default_docker.match_rules.0.arguments = --ipc\\=host\nagent.default_docker.match_rules.0.update_back_task = true\nagent.default_docker.match_rules.0.match.script.binary = python3.6$\nagent.default_docker.match_rules.1.image = python:3.7-bullseye\nagent.default_docker.match_rules.1.arguments = --ipc\\=host\nagent.default_docker.match_rules.1.update_back_task = true\nagent.default_docker.match_rules.1.match.script.binary = python3.7$\nagent.default_docker.match_rules.2.image = python:3.8-bullseye\nagent.default_docker.match_rules.2.arguments = --ipc\\=host\nagent.default_docker.match_rules.2.match.script.binary = python3.8$\nagent.default_docker.match_rules.3.image = python:3.9-bullseye\nagent.default_docker.match_rules.3.arguments = --ipc\\=host\nagent.default_docker.match_rules.3.match.script.binary = python3.9$\nagent.default_docker.match_rules.4.image = python:3.10-bullseye\nagent.default_docker.match_rules.4.arguments = --ipc\\=host\nagent.default_docker.match_rules.4.match.script.binary = python3.10$\nagent.default_docker.match_rules.5.image = python:3.11-bullseye\nagent.default_docker.match_rules.5.arguments = --ipc\\=host\nagent.default_docker.match_rules.5.match.script.binary = python3.11$\nagent.default_docker.match_rules.6.image = python:3.12-bullseye\nagent.default_docker.match_rules.6.arguments = --ipc\\=host\nagent.default_docker.match_rules.6.match.script.binary = python3.12$\nagent.default_docker.match_rules.7.image = python:3.13-bullseye\nagent.default_docker.match_rules.7.arguments = --ipc\\=host\nagent.default_docker.match_rules.7.match.script.binary = python3.13$\nagent.enable_task_env = false\nagent.sanitize_config_printout = ****\nagent.hide_docker_command_env_vars.enabled = true\nagent.hide_docker_command_env_vars.parse_embedded_urls = true\nagent.abort_callback_max_timeout = 1800\nagent.docker_internal_mounts.bootstrap_folder = /.clearml.bootstrap\nagent.docker_internal_mounts.bootstrap_cache = /.clearml.bootstrap.cache\nagent.docker_internal_mounts.sdk_cache = /clearml_agent_cache\nagent.docker_internal_mounts.apt_cache = /var/cache/apt/archives\nagent.docker_internal_mounts.ssh_folder = ~/.ssh\nagent.docker_internal_mounts.ssh_ro_folder = /.ssh\nagent.docker_internal_mounts.pip_cache = /root/.cache/pip\nagent.docker_internal_mounts.poetry_cache = /root/.cache/pypoetry\nagent.docker_internal_mounts.vcs_cache = /root/.clearml/vcs-cache\nagent.docker_internal_mounts.venvs_cache = /root/.clearml/venvs-cache\nagent.docker_internal_mounts.venv_build = ~/.clearml/venvs-builds\nagent.docker_internal_mounts.pip_download = /root/.clearml/pip-download-cache\nagent.apply_environment = true\nagent.docker_apply_environment_from_vault = true\nagent.apply_files = true\nagent.custom_build_script = \nagent.disable_task_docker_override = false\nagent.git_user = \nagent.git_pass = ****\nagent.extra_docker_arguments.0 = --shm-size\nagent.extra_docker_arguments.1 = 16g\nagent.extra_docker_arguments.2 = -v\nagent.extra_docker_arguments.3 = /opt/clearml_ssh:/root/.ssh:ro\nagent.extra_docker_arguments.4 = --add-host\nagent.extra_docker_arguments.5 = minio.zhht.ai.com:10.100.34.118\nagent.default_python = 3.12\nagent.cuda_version = 126\nagent.cudnn_version = 96\napi.version = 1.5\napi.verify_certificate = true\napi.default_version = 1.5\napi.http.max_req_size = 15728640\napi.http.retries.total = 240\napi.http.retries.connect = 240\napi.http.retries.read = 240\napi.http.retries.redirect = 240\napi.http.retries.status = 240\napi.http.retries.backoff_factor = 1.0\napi.http.retries.backoff_max = 120.0\napi.http.wait_on_maintenance_forever = true\napi.http.pool_maxsize = 512\napi.http.pool_connections = 512\napi.auth.token_expiration_threshold_sec = ****\napi.api_server = http://10.100.34.118:8008\napi.web_server = http://10.100.34.118:8080\napi.files_server = http://10.100.34.118:8081\napi.credentials.access_key = 8JSJOHGU9VSVKI2NSSE22M9KZBNIOA\napi.credentials.secret_key = ****\napi.host = http://10.100.34.118:8008\nsdk.storage.cache.default_base_dir = /clearml_agent_cache\nsdk.storage.cache.size.min_free_bytes = 10GB\nsdk.storage.cache.default_cache_manager_size = 1000\nsdk.storage.direct_access.0.url = file://*\nsdk.metrics.file_history_size = 100\nsdk.metrics.matplotlib_untitled_history_size = 100\nsdk.metrics.images.format = JPEG\nsdk.metrics.images.quality = 87\nsdk.metrics.images.subsampling = 0\nsdk.metrics.tensorboard_single_series_per_graph = false\nsdk.network.metrics.file_upload_threads = 4\nsdk.network.metrics.file_upload_starvation_warning_sec = 120\nsdk.network.iteration.max_retries_on_server_error = 5\nsdk.network.iteration.retry_backoff_factor_sec = 10\nsdk.aws.s3.key = \nsdk.aws.s3.secret = ****\nsdk.aws.s3.region = us-east-1\nsdk.aws.s3.credentials.0.host = minio.zhht.ai.com:9000\nsdk.aws.s3.credentials.0.key = YXvAuvSTYJ6CRX8SQDZu\nsdk.aws.s3.credentials.0.secret = ****\nsdk.aws.s3.credentials.0.bucket = clearml\nsdk.aws.s3.credentials.0.multipart = false\nsdk.aws.s3.credentials.0.secure = false\nsdk.aws.s3.credentials.0.verify = false\nsdk.aws.s3.credentials.1.host = 10.100.34.118:9000\nsdk.aws.s3.credentials.1.key = YXvAuvSTYJ6CRX8SQDZu\nsdk.aws.s3.credentials.1.secret = ****\nsdk.aws.s3.credentials.1.bucket = clearml\nsdk.aws.s3.credentials.1.multipart = false\nsdk.aws.s3.credentials.1.secure = false\nsdk.aws.s3.credentials.1.verify = false\nsdk.aws.boto3.pool_connections = 512\nsdk.aws.boto3.max_multipart_concurrency = 16\nsdk.log.null_log_propagate = false\nsdk.log.task_log_buffer_capacity = 66\nsdk.log.disable_urllib3_info = true\nsdk.development.task_reuse_time_window_in_hours = 72.0\nsdk.development.vcs_repo_detect_async = true\nsdk.development.store_uncommitted_code_diff = true\nsdk.development.support_stopping = true\nsdk.development.default_output_uri = \nsdk.development.force_analyze_entire_repo = false\nsdk.development.suppress_update_message = false\nsdk.development.detect_with_pip_freeze = false\nsdk.development.worker.report_period_sec = 2\nsdk.development.worker.ping_period_sec = 30\nsdk.development.worker.log_stdout = true\nsdk.development.worker.report_global_mem_used = false\nenvironment.CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL = ****\n\nExecuting task id [5cad8b74387e4fe0ac021b3685a54200]:\nrepository = \nbranch = \nversion_num = \ntag = \ndocker_cmd = gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb --memory 2g --memory-swap 2g --cpus 1 --shm-size 128m -e CUDA_VISIBLE_DEVICES= -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1\nentry_point = probe.py\nworking_dir = .\n\n\n\nRunning task id [5cad8b74387e4fe0ac021b3685a54200]:\n[.]$ /usr/bin/python3.12 -u probe.py\nNo freeze information available\nEnvironment setup completed successfully\n\nStarting Task Execution:\n\nClearML results page: http://10.100.34.118:8080/projects/554cc570cfe54f82acbc0577e4f74212/experiments/5cad8b74387e4fe0ac021b3685a54200/output/log\n{\"phase\": \"resource_probe_start\", \"task_id\": \"5cad8b74387e4fe0ac021b3685a54200\", \"python\": \"3.12.3\"}\n",
+          "timestamp": 1791597049837,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:50:49.612Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "5cad8b74387e4fe0ac021b3685a54200",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "Collecting distlib<1,>=0.3.7 (from virtualenv<21,>=16->clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/4b0/ce306c966eb73/distlib-0.4.3-py2.py3-none-any.whl (470 kB)\nCollecting filelock<4,>=3.24.2 (from virtualenv<21,>=16->clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/65f/f0d0190ea4203/filelock-3.32.7-py3-none-any.whl (100 kB)\nRequirement already satisfied: platformdirs<5,>=3.9.1 in /usr/local/lib/python3.12/dist-packages (from virtualenv<21,>=16->clearml-agent) (4.3.6)\n",
+          "timestamp": 1791597044573,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:50:44.556Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "5cad8b74387e4fe0ac021b3685a54200",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "Collecting virtualenv<21,>=16 (from clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/a00/332e0b089ba64/virtualenv-20.39.1-py3-none-any.whl (5.8 MB)\nRequirement already satisfied: requests<2.33,>=2.20.0 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (2.32.3)\nRequirement already satisfied: setuptools<82.0.0 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (70.3.0)\nRequirement already satisfied: charset-normalizer<4,>=2 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (3.4.0)\nRequirement already satisfied: idna<4,>=2.5 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (3.7)\nRequirement already satisfied: certifi>=2017.4.17 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (2024.8.30)\n",
+          "timestamp": 1791597039511,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:50:39.495Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "5cad8b74387e4fe0ac021b3685a54200",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "\n\n\nNote, selecting 'libglib2.0-0t64' instead of 'libglib2.0-0'\nThe following additional packages will be installed:\n  libice6 libpthread-stubs0-dev libx11-6 libx11-data libx11-dev libxau-dev\n  libxau6 libxcb1 libxcb1-dev libxdmcp-dev libxdmcp6 libxrender1 x11-common\n  x11proto-dev xorg-sgml-doctools xtrans-dev\nSuggested packages:\n  low-memory-monitor libx11-doc libxcb-doc\nRecommended packages:\n  libglib2.0-data shared-mime-info xdg-user-dirs\nThe following NEW packages will be installed:\n  libice6 libpthread-stubs0-dev libsm6 libx11-6 libx11-data libx11-dev\n  libxau-dev libxau6 libxcb1 libxcb1-dev libxdmcp-dev libxdmcp6 libxext6\n  libxrender-dev libxrender1 x11-common x11proto-dev xorg-sgml-doctools\n  xtrans-dev\nThe following packages will be upgraded:\n  libglib2.0-0t64\n1 upgraded, 19 newly installed, 0 to remove and 188 not upgraded.\nNeed to get 0 B/4074 kB of archives.\nAfter this operation, 9244 kB of additional disk space will be used.\n(Reading database ... 24732 files and directories currently installed.)\nPreparing to unpack .../00-libglib2.0-0t64_2.80.0-6ubuntu3.9_amd64.deb ...\nUnpacking libglib2.0-0t64:amd64 (2.80.0-6ubuntu3.9) over (2.80.0-6ubuntu3.2) ...\nSelecting previously unselected package libxau6:amd64.\nPreparing to unpack .../01-libxau6_1%3a1.0.9-1build6_amd64.deb ...\nUnpacking libxau6:amd64 (1:1.0.9-1build6) ...\nSelecting previously unselected package libxdmcp6:amd64.\nPreparing to unpack .../02-libxdmcp6_1%3a1.1.3-0ubuntu6_amd64.deb ...\nUnpacking libxdmcp6:amd64 (1:1.1.3-0ubuntu6) ...\nSelecting previously unselected package libxcb1:amd64.\nPreparing to unpack .../03-libxcb1_1.15-1ubuntu2_amd64.deb ...\nUnpacking libxcb1:amd64 (1.15-1ubuntu2) ...\nSelecting previously unselected package libx11-data.\nPreparing to unpack .../04-libx11-data_2%3a1.8.7-1build1_all.deb ...\nUnpacking libx11-data (2:1.8.7-1build1) ...\nSelecting previously unselected package libx11-6:amd64.\nPreparing to unpack .../05-libx11-6_2%3a1.8.7-1build1_amd64.deb ...\nUnpacking libx11-6:amd64 (2:1.8.7-1build1) ...\nSelecting previously unselected package libxext6:amd64.\nPreparing to unpack .../06-libxext6_2%3a1.3.4-1build2_amd64.deb ...\nUnpacking libxext6:amd64 (2:1.3.4-1build2) ...\nSelecting previously unselected package x11-common.\nPreparing to unpack .../07-x11-common_1%3a7.7+23ubuntu3_all.deb ...\nUnpacking x11-common (1:7.7+23ubuntu3) ...\nSelecting previously unselected package libice6:amd64.\nPreparing to unpack .../08-libice6_2%3a1.0.10-1build3_amd64.deb ...\nUnpacking libice6:amd64 (2:1.0.10-1build3) ...\nSelecting previously unselected package libpthread-stubs0-dev:amd64.\nPreparing to unpack .../09-libpthread-stubs0-dev_0.4-1build3_amd64.deb ...\nUnpacking libpthread-stubs0-dev:amd64 (0.4-1build3) ...\nSelecting previously unselected package libsm6:amd64.\nPreparing to unpack .../10-libsm6_2%3a1.2.3-1build3_amd64.deb ...\nUnpacking libsm6:amd64 (2:1.2.3-1build3) ...\nSelecting previously unselected package xorg-sgml-doctools.\nPreparing to unpack .../11-xorg-sgml-doctools_1%3a1.11-1.1_all.deb ...\nUnpacking xorg-sgml-doctools (1:1.11-1.1) ...\nSelecting previously unselected package x11proto-dev.\nPreparing to unpack .../12-x11proto-dev_2023.2-1_all.deb ...\nUnpacking x11proto-dev (2023.2-1) ...\nSelecting previously unselected package libxau-dev:amd64.\nPreparing to unpack .../13-libxau-dev_1%3a1.0.9-1build6_amd64.deb ...\nUnpacking libxau-dev:amd64 (1:1.0.9-1build6) ...\nSelecting previously unselected package libxdmcp-dev:amd64.\nPreparing to unpack .../14-libxdmcp-dev_1%3a1.1.3-0ubuntu6_amd64.deb ...\nUnpacking libxdmcp-dev:amd64 (1:1.1.3-0ubuntu6) ...\nSelecting previously unselected package xtrans-dev.\nPreparing to unpack .../15-xtrans-dev_1.4.0-1_all.deb ...\nUnpacking xtrans-dev (1.4.0-1) ...\nSelecting previously unselected package libxcb1-dev:amd64.\nPreparing to unpack .../16-libxcb1-dev_1.15-1ubuntu2_amd64.deb ...\nUnpacking libxcb1-dev:amd64 (1.15-1ubuntu2) ...\nSelecting previously unselected package libx11-dev:amd64.\nPreparing to unpack .../17-libx11-dev_2%3a1.8.7-1build1_amd64.deb ...\nUnpacking libx11-dev:amd64 (2:1.8.7-1build1) ...\nSelecting previously unselected package libxrender1:amd64.\nPreparing to unpack .../18-libxrender1_1%3a0.9.10-1.1build1_amd64.deb ...\nUnpacking libxrender1:amd64 (1:0.9.10-1.1build1) ...\nSelecting previously unselected package libxrender-dev:amd64.\nPreparing to unpack .../19-libxrender-dev_1%3a0.9.10-1.1build1_amd64.deb ...\nUnpacking libxrender-dev:amd64 (1:0.9.10-1.1build1) ...\nSetting up libxau6:amd64 (1:1.0.9-1build6) ...\nSetting up libxdmcp6:amd64 (1:1.1.3-0ubuntu6) ...\nSetting up libxcb1:amd64 (1.15-1ubuntu2) ...\nSetting up x11-common (1:7.7+23ubuntu3) ...\ninvoke-rc.d: could not determine current runlevel\ninvoke-rc.d: policy-rc.d denied execution of start.\nSetting up libpthread-stubs0-dev:amd64 (0.4-1build3) ...\nSetting up xtrans-dev (1.4.0-1) ...\nSetting up libglib2.0-0t64:amd64 (2.80.0-6ubuntu3.9) ...\nNo schema files found: doing nothing.\nSetting up libx11-data (2:1.8.7-1build1) ...\nSetting up libx11-6:amd64 (2:1.8.7-1build1) ...\nSetting up xorg-sgml-doctools (1:1.11-1.1) ...\nSetting up x11proto-dev (2023.2-1) ...\nSetting up libice6:amd64 (2:1.0.10-1build3) ...\nSetting up libxau-dev:amd64 (1:1.0.9-1build6) ...\nSetting up libxrender1:amd64 (1:0.9.10-1.1build1) ...\nSetting up libxext6:amd64 (2:1.3.4-1build2) ...\nSetting up libxdmcp-dev:amd64 (1:1.1.3-0ubuntu6) ...\nSetting up libsm6:amd64 (2:1.2.3-1build3) ...\nSetting up libxcb1-dev:amd64 (1.15-1ubuntu2) ...\nSetting up libx11-dev:amd64 (2:1.8.7-1build1) ...\nSetting up libxrender-dev:amd64 (1:0.9.10-1.1build1) ...\nProcessing triggers for libc-bin (2.39-0ubuntu8.3) ...\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ml.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ptxjitcompiler.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-opticalflow.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-gpucomp.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvcuvid.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-pkcs11-openssl3.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-nvvm.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcuda.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-cfg.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-opencl.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-allocator.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libvdpau_nvidia.so.1 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-pkcs11.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcudadebugger.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-encode.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libvdpau_nvidia.so.550.100 is empty, not checked.\n/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libdxcore.so is empty, not checked.\n\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/dill-0.3.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/nvfuser-0.2.13a0+0d33366-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/igraph-0.11.8-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_thunder-0.2.0.dev0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/texttable-1.7.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/looseversion-1.3.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_utilities-0.11.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/opt_einsum-3.4.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0mLooking in indexes: http://10.100.34.109:3141/root/pypi/+simple/\nIgnoring pip: markers 'python_version < \"3.10\"' don't match your environment\nIgnoring pip: markers 'python_version >= \"3.10\" and python_version <= \"3.11\"' don't match your environment\nRequirement already satisfied: pip<26,>=23 in /usr/local/lib/python3.12/dist-packages (24.3.1)\nCollecting pip<26,>=23\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/965/5943313a94722/pip-25.3-py3-none-any.whl (1.8 MB)\nInstalling collected packages: pip\n  Attempting uninstall: pip\n    Found existing installation: pip 24.3.1\n    Uninstalling pip-24.3.1:\n      Successfully uninstalled pip-24.3.1\nSuccessfully installed pip-25.3\n\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.3\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.1\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m\nLooking in indexes: http://10.100.34.109:3141/root/pypi/+simple/\nCollecting clearml-agent\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/0f0/f071f516c26df/clearml_agent-3.0.3-py3-none-any.whl (1.4 MB)\nRequirement already satisfied: psutil<7.3,>=3.4.2 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (6.1.0)\nRequirement already satisfied: urllib3<3,>=1.21.1 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (2.0.7)\n",
+          "timestamp": 1791597034532,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:50:34.376Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "5cad8b74387e4fe0ac021b3685a54200",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "Get:12 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]\nGet:13 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2166 kB]\nGet:14 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [67.4 kB]\nGet:15 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2177 kB]\nGet:16 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1702 kB]\nGet:17 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]\nGet:18 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [671 B]\nGet:19 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.0 kB]\nFetched 33.5 MB in 13s (2586 kB/s)\n\nReading package lists... 0%\n",
+          "timestamp": 1791597029313,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:50:29.290Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "5cad8b74387e4fe0ac021b3685a54200",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "Get:11 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]\n75% [7 Packages store 0 B] [11 Packages 45.6 kB/1808 kB 3%]        1781 kB/s 4s\n",
+          "timestamp": 1791597024256,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:50:24.243Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "5cad8b74387e4fe0ac021b3685a54200",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "\n=============\n== PyTorch ==\n=============\n\nNVIDIA Release 24.12 (build 126674149)\nPyTorch Version 2.6.0a0+df5bbc0\nContainer image Copyright (c) 2024, NVIDIA CORPORATION & AFFILIATES. All rights reserved.\nCopyright (c) 2014-2024 Facebook Inc.\nCopyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)\nCopyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)\nCopyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)\nCopyright (c) 2011-2013 NYU                      (Clement Farabet)\nCopyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)\nCopyright (c) 2006      Idiap Research Institute (Samy Bengio)\nCopyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)\nCopyright (c) 2015      Google Inc.\nCopyright (c) 2015      Yangqing Jia\nCopyright (c) 2013-2016 The Caffe contributors\nAll rights reserved.\n\nVarious files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.\n\nThis container image and its contents are governed by the NVIDIA Deep Learning Container License.\nBy pulling and using the container, you accept the terms and conditions of this license:\nhttps://developer.nvidia.com/ngc/nvidia-deep-learning-container-license\n\nERROR: The NVIDIA Driver is present, but CUDA failed to initialize.  GPU functionality will not be available.\n   [[ No CUDA-capable device is detected (error 100) ]]\n\n/usr/bin/python3.12\npip 24.3.1 from /usr/local/lib/python3.12/dist-packages/pip (python 3.12)\nGet:1 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]\nGet:2 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]\nGet:3 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2069 kB]\nGet:4 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]\nGet:5 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]\nGet:6 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]\nGet:7 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]\nGet:8 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1546 kB]\nGet:9 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [61.4 kB]\nGet:10 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1381 kB]\n30% [7 Packages 526 kB/19.3 MB 3%]\n",
+          "timestamp": 1791597019249,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:50:19.194Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "INFO",
+          "task": "5cad8b74387e4fe0ac021b3685a54200",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "Executing: ['docker', 'run', '-t', '--gpus', '\"device=0,1,2,3\"', '--shm-size', '16g', '-v', '/opt/clearml_ssh:/root/.ssh:ro', '--add-host', 'minio.zhht.ai.com:10.100.34.118', '--memory', '2g', '--memory-swap', '2g', '--cpus', '1', '--shm-size', '128m', '-e', 'CUDA_VISIBLE_DEVICES=', '-e', 'OMP_NUM_THREADS=1', '-e', 'OPENBLAS_NUM_THREADS=1', '-l', 'clearml-worker-id=10.100.34.18-A100:gpu0,1,2,3', '-l', 'clearml-parent-worker-id=10.100.34.18-A100:gpu0,1,2,3', '-e', 'CLEARML_WORKER_ID=10.100.34.18-A100:gpu0,1,2,3', '-e', 'CLEARML_DOCKER_IMAGE=gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb', '-e', 'CLEARML_TASK_ID=5cad8b74387e4fe0ac021b3685a54200', '-v', '/tmp/.clearml_agent.9ie9y5oj.cfg:/tmp/clearml.conf', '-e', 'CLEARML_CONFIG_FILE=/tmp/clearml.conf', '-v', '/home/ai-admin/.clearml/apt-cache:/var/cache/apt/archives', '-v', '/home/ai-admin/.clearml/pip-cache:/root/.cache/pip', '-v', '/home/ai-admin/.clearml/pip-download-cache:/root/.clearml/pip-download-cache', '-v', '/home/ai-admin/.clearml/cache:/clearml_agent_cache', '-v', '/home/ai-admin/.clearml/vcs-cache:/root/.clearml/vcs-cache', '-v', '/home/ai-admin/.clearml/venvs-cache:/root/.clearml/venvs-cache', '--rm', 'gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb', 'bash', '-c', 'echo \\'Binary::apt::APT::Keep-Downloaded-Packages \"true\";\\' > /etc/apt/apt.conf.d/docker-clean ; chown -R $(whoami) $HOME/.cache/pip ; export DEBIAN_FRONTEND=noninteractive ; export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL libsm6 libxext6 libxrender-dev libglib2.0-0\" ; [ ! -z $(which git 2> /dev/null || command -v git) ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL git\" ; declare LOCAL_PYTHON ; [ ! -z $LOCAL_PYTHON ] || for i in {20..5}; do (which python3.$i 2> /dev/null || command -v python3.$i) && python3.$i -m pip --version && export LOCAL_PYTHON=$(which python3.$i 2> /dev/null || command -v python3.$i) && break ; done ; [ ! -z $LOCAL_PYTHON ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL python3-pip\" ; [ -z \"$CLEARML_APT_INSTALL\" ] || (apt-get update -y ; apt-get install -y $CLEARML_APT_INSTALL) || (dnf install -y $CLEARML_APT_INSTALL) ; rm -f /usr/lib/python3.*/EXTERNALLY-MANAGED ; [ ! -z $LOCAL_PYTHON ] || export LOCAL_PYTHON=python3 ; $LOCAL_PYTHON -m pip --version > /dev/null || export LOCAL_PYTHON=$(PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin command -v python3) ; $LOCAL_PYTHON -m pip install -U \"pip<20.2 ; python_version < \\'3.10\\'\" \"pip<22.3 ; python_version >= \\'3.10\\' and python_version <= \\'3.11\\'\" \"pip>=23,<26 ; python_version >= \\'3.12\\'\" ; $LOCAL_PYTHON -m pip install -U clearml-agent ; cp /tmp/clearml.conf ~/default_clearml.conf ; NVIDIA_VISIBLE_DEVICES=all $LOCAL_PYTHON -u -m clearml_agent execute --disable-monitoring  --id 5cad8b74387e4fe0ac021b3685a54200']\n",
+          "timestamp": 1791597014099,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:50:14.086Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "INFO",
+          "task": "5cad8b74387e4fe0ac021b3685a54200",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "Running Task 5cad8b74387e4fe0ac021b3685a54200 inside docker: gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb arguments: ['--memory', '2g', '--memory-swap', '2g', '--cpus', '1', '--shm-size', '128m', '-e', 'CUDA_VISIBLE_DEVICES=', '-e', 'OMP_NUM_THREADS=1', '-e', 'OPENBLAS_NUM_THREADS=1']\n",
+          "timestamp": 1791597014039,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:50:14.026Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "INFO",
+          "task": "5cad8b74387e4fe0ac021b3685a54200",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "task 5cad8b74387e4fe0ac021b3685a54200 pulled from 9350f33af13a448da8339eb7bea52fdf by worker 10.100.34.18-A100:gpu0,1,2,3\n",
+          "timestamp": 1791597013957,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:50:13.944Z",
+          "metric": "",
+          "variant": ""
+        }
+      ]
+    }
+  ],
+  "active_teacher_name_filter": [],
+  "workers": [
+    {
+      "id": "10.100.34.26-V100:gpu4,5,6,7",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.26",
+      "register_time": "2026-07-29 03:15:25.980101+00:00",
+      "last_activity_time": "2026-10-10 09:05:35.124495+00:00",
+      "last_report_time": "2026-10-10 09:05:35.124495+00:00",
+      "queues": [
+        {
+          "id": "3925e906ce484620a941e6ccedc4bdbd",
+          "name": "GPU4-V100",
+          "num_tasks": 0
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.26-V100:gpu4,5,6,7"
+    },
+    {
+      "id": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.26",
+      "register_time": "2026-07-29 03:15:56.918176+00:00",
+      "last_activity_time": "2026-10-10 09:05:35.243876+00:00",
+      "last_report_time": "2026-10-10 09:05:35.243876+00:00",
+      "task": {
+        "id": "dbbd57f63e824689afc9730a5953f09c",
+        "name": "RBF final-refit recovery-off bound full-train seed2027 3117a472005fe590",
+        "running_time": 461391000,
+        "last_iteration": 0
+      },
+      "project": {
+        "id": "8b764cc64f514cf3bafabc4db763c038",
+        "name": "Thesis/Recover-Before-Fuse/Inference"
+      },
+      "queue": {
+        "id": "afc10238648c40808d68ea5b52c20c2a",
+        "name": "GPU8-V100",
+        "num_tasks": 0
+      },
+      "queues": [
+        {
+          "id": "afc10238648c40808d68ea5b52c20c2a",
+          "name": "GPU8-V100",
+          "num_tasks": 0
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.26-V100:gpu0,1,2,3,4,5,6,7"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.18",
+      "register_time": "2026-09-24 03:57:29.635830+00:00",
+      "last_activity_time": "2026-10-10 09:05:42.345104+00:00",
+      "last_report_time": "2026-10-10 09:05:42.345104+00:00",
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "next_task": {
+            "id": "bb9fb313fca94978973795cb3fd327e0",
+            "name": "RBF seed2027 authorized exact-original 8xA100 rerun 20261008"
+          },
+          "num_tasks": 1
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu0,1,2,3,4,5,6,7"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.18",
+      "register_time": "2026-09-24 03:56:43.802346+00:00",
+      "last_activity_time": "2026-10-10 09:05:26.483336+00:00",
+      "last_report_time": "2026-10-10 09:05:26.483336+00:00",
+      "task": {
+        "id": "b7032738f7ad4a2398d3ac27e44a6b10",
+        "name": "GTR-vehiclekptdet-640-20261010-12kpt-alldata",
+        "running_time": 23944000,
+        "last_iteration": 0
+      },
+      "project": {
+        "id": "4da31558a23c4e3e919928a1c7e9fb89",
+        "name": "VehicleKeypointDet"
+      },
+      "queue": {
+        "id": "9350f33af13a448da8339eb7bea52fdf",
+        "name": "GPU4-A100",
+        "num_tasks": 0
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu0,1,2,3"
+    },
+    {
+      "id": "10.100.34.26-V100:gpu0,1,2,3",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.26",
+      "register_time": "2026-07-29 03:16:04.011056+00:00",
+      "last_activity_time": "2026-10-10 09:05:16.376955+00:00",
+      "last_report_time": "2026-10-10 09:05:16.376955+00:00",
+      "queues": [
+        {
+          "id": "3925e906ce484620a941e6ccedc4bdbd",
+          "name": "GPU4-V100",
+          "num_tasks": 0
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.26-V100:gpu0,1,2,3"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.18",
+      "register_time": "2026-09-24 03:57:17.616761+00:00",
+      "last_activity_time": "2026-10-10 09:05:31.267797+00:00",
+      "last_report_time": "2026-10-10 09:05:31.267797+00:00",
+      "task": {
+        "id": "89e373577c9341ad8d5a6fcb16560931",
+        "name": "GTR-vehiclekptdet-640-20261009-8kpt-alldata-v1-loss-0.5-smalldata",
+        "running_time": 24163000,
+        "last_iteration": 0
+      },
+      "project": {
+        "id": "4da31558a23c4e3e919928a1c7e9fb89",
+        "name": "VehicleKeypointDet"
+      },
+      "queue": {
+        "id": "9350f33af13a448da8339eb7bea52fdf",
+        "name": "GPU4-A100",
+        "num_tasks": 0
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu4,5,6,7"
+    }
+  ],
+  "stats": {
+    "workers": [
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  6.384999990463257,
+                  5.878374934196472,
+                  6.281187415122986,
+                  6.145125031471252
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  8.471500396728516,
+                  7.710000038146973,
+                  8.502500057220459,
+                  8.831500053405762
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  43273.42578125,
+                  43487.8203125,
+                  44069.7109375,
+                  43559.59375
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  13.027124881744385,
+                  13.784812688827515,
+                  13.831437468528748,
+                  13.651562452316284,
+                  13.90137493610382
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  98.1259994506836,
+                  97.90800094604492,
+                  98.13850021362305,
+                  97.98149871826172,
+                  98.14399719238281
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  26919.990234375,
+                  26903.5791015625,
+                  26902.3798828125,
+                  26858.7275390625,
+                  26883.384765625
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  4.321499824523926,
+                  5.160749912261963,
+                  6.006749868392944,
+                  5.613875150680542,
+                  5.8571250438690186
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  7.933000087738037,
+                  8.147000074386597,
+                  7.769999742507935,
+                  8.592000007629395,
+                  8.879499912261963
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  42629.953125,
+                  43390.009765625,
+                  43698.771484375,
+                  43872.94140625,
+                  43645.037109375
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  7.96875,
+                  6.070125102996826,
+                  5.719749808311462,
+                  6.917500019073486,
+                  7.451749801635742
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  8.442999839782715,
+                  8.157000064849854,
+                  7.686999797821045,
+                  8.619500160217285,
+                  9.164999961853027
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  42775.66015625,
+                  43389.96875,
+                  43797.892578125,
+                  43759.81640625,
+                  43580.6796875
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.26-V100:gpu4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  21.65750026702881,
+                  23.373375177383423,
+                  22.77150011062622,
+                  22.933375358581543,
+                  24.69000005722046
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  98.13999938964844,
+                  97.95800018310547,
+                  98.12699890136719,
+                  97.94300079345703,
+                  98.13350296020508
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  26917.8671875,
+                  26903.8134765625,
+                  26901.2939453125,
+                  26856.90234375,
+                  26885.5458984375
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.26-V100:gpu0,1,2,3",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  4.974624872207642,
+                  4.6579999923706055,
+                  4.290374994277954,
+                  5.024749994277954
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  97.93600082397461,
+                  98.14550018310547,
+                  97.80999755859375,
+                  98.14750289916992
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  26896.751953125,
+                  26902.9482421875,
+                  26890.2724609375,
+                  26861.333984375
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

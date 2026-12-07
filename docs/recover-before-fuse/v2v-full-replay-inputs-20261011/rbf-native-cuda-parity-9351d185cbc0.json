@@ -1,0 +1,9 @@
+{
+  "started_at": "2026-10-11T08:42:28.483462+00:00",
+  "unit": "rbf-native-cuda-parity-9351d185cbc0",
+  "candidate_sha256": "32d952b6f3d7c6c50ec47e490b60e982e176da9164c8d842edb9dbc4b980cbb8",
+  "automatic_retry": false,
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "Running as unit: rbf-native-cuda-parity-9351d185cbc0.service; invocation ID: 5a771a4b16ce403ba5f62dedbfcd199f\nTraceback (most recent call last):\n  File \"<stdin>\", line 50, in <module>\n  File \"<stdin>\", line 24, in main\nAttributeError: 'torch._C._CudaDeviceProperties' object has no attribute 'uuid'\nFinished with result: exit-code\nMain processes terminated with: code=exited/status=1\nService runtime: 1.526s\nCPU time consumed: 1.422s\nMemory peak: 768.0K\nMemory swap peak: 0B\n"
+}

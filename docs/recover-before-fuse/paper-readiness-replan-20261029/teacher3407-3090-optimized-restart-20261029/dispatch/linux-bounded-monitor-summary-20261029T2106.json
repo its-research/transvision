@@ -1,0 +1,116 @@
+{
+  "kind": "teacher3407_linux_qualification_bounded_monitor_summary_v1",
+  "at": "2026-10-29T21:08:34.284056+08:00",
+  "task_id": "7e68c2d8dffe44dea5e14537a0c9f391",
+  "status_at_last_observation": "in_progress",
+  "worker": "ubuntu26-2:gpu0,1,2,3",
+  "last_observation": "2026-10-29T21:05:59.932330+08:00",
+  "monitor_evidence": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/linux-bounded-observation-20261029T205959.json",
+      "bytes": 19157,
+      "sha256": "2a8b983fee998f09ac14ded417d39ee9f987faf5a8e0fae8c17dc1463644287d"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/linux-bounded-observation-20261029T210129.json",
+      "bytes": 25579,
+      "sha256": "a0c381766c179b908182178c94b162313102f9ac7808dcaaf282663c417d5d77"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/linux-bounded-observation-20261029T210259.json",
+      "bytes": 32161,
+      "sha256": "555296f831e6f35e920278e307a20cc03d2d78fa89ac49182806de93dbfa8238"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/linux-bounded-observation-20261029T210429.json",
+      "bytes": 63261,
+      "sha256": "f0b365ec7b26f8b9dac63588e3dfdaaf0dba9ab495eca43745f4d9f2772e8b7d"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/linux-bounded-observation-20261029T210559.json",
+      "bytes": 72705,
+      "sha256": "89e050c2d3cac70a230017bc420b593c6608c6e403c232e2cd0d4446bef39698"
+    }
+  ],
+  "monitor_sample_count": 5,
+  "monitor_window_seconds": 360.050499,
+  "read_only": true,
+  "experiment_mutations": [],
+  "artifact_downloads": false,
+  "old3090_modified": false,
+  "platform_started": "2026-10-29T20:57:20.618000+08:00",
+  "platform_wall_seconds": 519.31433,
+  "initialization_result": "apt DNS failures were emitted, but container setup then completed and bootstrap entered original-input download, synthetic controls and paired0087; no retry performed by observer",
+  "paired_controller_start_BJT": "2026-10-29T21:03:39.604750+08:00",
+  "paired_controller_PID": 204,
+  "actual_numeric_start_BJT": "2026-10-29T21:03:41.634603+08:00",
+  "actual_numeric_progress": {
+    "at": "2026-10-29T21:05:16.252193+08:00",
+    "mode": "baseline",
+    "phase": "numeric",
+    "labels": 8000,
+    "wall_seconds": 94.61767043266445,
+    "CPU_seconds": 94.57629021599999
+  },
+  "actual_numeric_CPU_delta": {
+    "phase": "numeric",
+    "mode": "baseline",
+    "from_labels": 6000,
+    "to_labels": 8000,
+    "from_time_BJT": "2026-10-29T21:04:39.489972+08:00",
+    "to_time_BJT": "2026-10-29T21:05:16.252193+08:00",
+    "CPU_delta_seconds": 36.74566565499999,
+    "wall_delta_seconds": 36.7622209507972,
+    "mean_cores_equivalent": 0.9995496655161458
+  },
+  "controller_CPU_excluded_from_numerical_claim": {
+    "observed_CPU_seconds": 1.64,
+    "observed_CPU_increment_seconds": 0.0,
+    "reason": "PID204 is paired driver; pinned linux_full0087_pair.py executes each numerical arm using subprocess.run at line308. Real numerical CPU is the child-record time.process_time counter, not the driver process sample. Formal run_mixed remaining45 has a different direct-process CPU sampling scope.",
+    "source": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/entry/linux_full0087_pair.py",
+      "bytes": 17657,
+      "sha256": "e3da1de9be7ed3f47e725f6f260b43d08d18986c54c9a533b3c8fcc840010b6e"
+    }
+  },
+  "registered_artifacts": {
+    "attempt": {
+      "bytes": 2471,
+      "sha256": "fe88d0ddef629fbb79d46350cfedbf42d4db302d4b749d16995bf502406d5958"
+    },
+    "linux-synthetic-controls": {
+      "bytes": 1192,
+      "sha256": "488c5f7784880f2746c0aab180fb02663e1c69e8b97bd3dbeb2cf0b993c0ee98"
+    },
+    "log-synthetic": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "process-synthetic": {
+      "bytes": 87,
+      "sha256": "5156c2624e72e8f296c04c3a9aed645ff909f59fcd3ac28d5d18f13dcb2eaf08"
+    },
+    "resource-admission": {
+      "bytes": 2728,
+      "sha256": "5ec8bef9ed249363b6ae5602c8f7c91626203646452353e22453da3243e22c59"
+    },
+    "source-reuse-inventory": {
+      "bytes": 491,
+      "sha256": "e412655129e8df5c77c31022c0b6127479d8a28f443ef5b3e9a6ffc637496f48"
+    }
+  },
+  "full_SHA_readback_performed_by_this_monitor": false,
+  "linux_qualification_complete": false,
+  "candidate_arm_started_observed": false,
+  "actual_run_mixed_0087_started_observed": false,
+  "effective_computation_evidence": "Original baseline numeric progressed2000→4000→6000→8000 labels with matching positive numerical CPU increments; this is not heartbeat-only evidence. Current bound ends at21:05:59 observation.",
+  "remaining": [
+    "Complete baseline numeric and trajectory",
+    "Complete candidate numeric and trajectory, exact per-label/report paired comparison",
+    "Complete actual run_mixed0087 and original factor442-row check",
+    "Final registered artifact fullSHA readback by parent collector"
+  ],
+  "ETA_seconds": null,
+  "ETA_reason": "Full Linux original/candidate phase durations are not yet available; incomplete label rate cannot reliably extrapolate uneven prefix work.",
+  "next": "Parent owns full collection and safe replacement; observer stopped after five bounded samples without resubmitting or altering any experiment."
+}

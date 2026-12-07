@@ -1,0 +1,436 @@
+{
+  "observed_at": "2026-11-10T08:49:42.698577+08:00",
+  "task_id": "d3a1c0f3992548e28ec09dca460e069d",
+  "status": "in_progress",
+  "project": "8b764cc64f514cf3bafabc4db763c038",
+  "started": "2026-11-10 00:36:07.596000+00:00",
+  "completed": null,
+  "last_worker": "ubuntu26-2:gpu4,5,6,7",
+  "source_SHA_verified": true,
+  "artifacts": [
+    {
+      "name": "actual-production-runtime-manifest",
+      "bytes": 42112,
+      "sha256": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57"
+    },
+    {
+      "name": "complete-unit-resource",
+      "bytes": 4666,
+      "sha256": "5c13679fbb7a3bf57c1467b2297531c34e63cb555a7d602bdcf1b0757b949b6d"
+    },
+    {
+      "name": "nominal-original-path-readback",
+      "bytes": 2676,
+      "sha256": "ff5a18fbee7de2022052d41f6fbb3654be9927aa87fc1eef8b7babb0227fa278"
+    },
+    {
+      "name": "original-row-device-0",
+      "bytes": 22300,
+      "sha256": "be4f72eceec7d37371922a27888f47ce720b61218362afecd22eb4ce03698d91"
+    },
+    {
+      "name": "original-row-device-1",
+      "bytes": 22300,
+      "sha256": "84d39f8f0be11e1f97dc372bf7207ca9321dcf11e733e5eb4b770db82930aac2"
+    },
+    {
+      "name": "original-row-device-2",
+      "bytes": 22301,
+      "sha256": "c456289cb42d9f61e465365122715fba61532e765b460080c4cd93c47fde81c1"
+    },
+    {
+      "name": "original-row-device-3",
+      "bytes": 22301,
+      "sha256": "3ac30155caeb102ce2dd5c515b39090ca4c2853e92e6b0238f624387308637b9"
+    },
+    {
+      "name": "production-runtime-overlay",
+      "bytes": 1061,
+      "sha256": "8c394d66cfba7077af0c6cf09a5f429a01203ba84994a3b4fa7f17e85b9a3883"
+    },
+    {
+      "name": "runtime-admission-result",
+      "bytes": 977,
+      "sha256": "45541ffbb663bb3e85065d4e8b8340597a1ae74ceaab97e787e9c1643fd7d468"
+    }
+  ],
+  "verified_small_reports": {
+    "runtime-admission-result": {
+      "bytes": 977,
+      "sha256": "45541ffbb663bb3e85065d4e8b8340597a1ae74ceaab97e787e9c1643fd7d468",
+      "full_SHA_readback": true,
+      "fields": {
+        "CUDA_runtime_admitted": true,
+        "physical_gpu_uuids": [
+          "74c7ba00-1d65-9039-988c-45116d2bdf68",
+          "aa47bd10-e273-6056-6ce0-b49771e204fc",
+          "af7d1583-f687-75c5-b5de-b63f1a114a75",
+          "fe2b9c44-2d5b-7767-9f4a-fbcf430e20bb"
+        ],
+        "reports": [
+          {
+            "device": 0,
+            "sha256": "be4f72eceec7d37371922a27888f47ce720b61218362afecd22eb4ce03698d91",
+            "rows": 93
+          },
+          {
+            "device": 1,
+            "sha256": "84d39f8f0be11e1f97dc372bf7207ca9321dcf11e733e5eb4b770db82930aac2",
+            "rows": 93
+          },
+          {
+            "device": 2,
+            "sha256": "c456289cb42d9f61e465365122715fba61532e765b460080c4cd93c47fde81c1",
+            "rows": 93
+          },
+          {
+            "device": 3,
+            "sha256": "3ac30155caeb102ce2dd5c515b39090ca4c2853e92e6b0238f624387308637b9",
+            "rows": 93
+          }
+        ],
+        "full_replay_accepted": false
+      }
+    },
+    "complete-unit-resource": {
+      "bytes": 4666,
+      "sha256": "5c13679fbb7a3bf57c1467b2297531c34e63cb555a7d602bdcf1b0757b949b6d",
+      "full_SHA_readback": true,
+      "fields": {
+        "physical_gpu_uuids": [
+          "74c7ba00-1d65-9039-988c-45116d2bdf68",
+          "aa47bd10-e273-6056-6ce0-b49771e204fc",
+          "af7d1583-f687-75c5-b5de-b63f1a114a75",
+          "fe2b9c44-2d5b-7767-9f4a-fbcf430e20bb"
+        ],
+        "CPU_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "MemAvailable_bytes": 57527803904,
+        "disk_free_before_bytes": 5563594158080,
+        "original_unit": {
+          "seed": 1337,
+          "sequence_id": "testoutput_CAV_data_2022-03-15-09-54-40_0",
+          "delay_us": 100000,
+          "case_index": 1,
+          "event_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146
+          ],
+          "events": 147,
+          "expected_original_factor_rows": 12189,
+          "partition_original_bytes_sha256": "a5fa70d6b3b3e511f3f907ef48de557983d0e5f45e0592d6557eee5860ddf210",
+          "full_schedule_sha256": "d693cfb93417169e9901c39874bd9f3c268175f14d232b53aaea72d32e3c0033",
+          "configuration_sha256": "673c6413530b6580171c5cbd32afaf2da3c0d7b1424f57da0b3cf66d8ccad64e",
+          "checkpoint_sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b",
+          "cache_manifest_sha256": "901ce50208291bfc3b5753484a775890e65e8fed02ee2d87bd30a5da8e3479ec",
+          "independent_raw_report": {
+            "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/full81-collected-20261024T0134/cases/6/result.json",
+            "sha256": "00b4c5d857b4a141d4b2fc5d066854213d97f3ccbbb58f2bdedeb953bcc31d11",
+            "seed": 1337,
+            "sequence_id": "testoutput_CAV_data_2022-03-15-09-54-40_0",
+            "delay_us": 100000,
+            "resource_admission": {
+              "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/full81-collected-20261024T0134/resource-admission.json",
+              "sha256": "c296e22474cf965e206e482bab14d877a1b20d60b919eb501d1dd112d3dea3ae"
+            },
+            "relocation_map": {
+              "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/full81-collected-20261024T0134/relocation.json",
+              "sha256": "5ca4930cbe1909db23d3442c5324d76e745549b421117471d8520208efdb9562"
+            }
+          },
+          "full_nominal_admission_required_before_partition": true,
+          "individual_sequence_runtime_admission_pending": true
+        },
+        "teacher_modified": false
+      }
+    }
+  },
+  "log_stage_flags": {
+    "environment_ready": true,
+    "entry_started": true,
+    "DNS_warning": true
+  },
+  "workers": [
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "last_activity_time": "2026-11-10 00:49:22.121293+00:00",
+      "task": null,
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "last_activity_time": "2026-11-10 00:49:13.420629+00:00",
+      "task": {
+        "id": "d3a1c0f3992548e28ec09dca460e069d",
+        "name": "V2V unit9 production original147events approved once 20261110",
+        "running_time": 812000,
+        "last_iteration": 0
+      },
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "last_activity_time": "2026-11-10 00:49:13.457961+00:00",
+      "task": null,
+      "queues": [
+        {
+          "id": "9f096a047a6c426fae3650186aebd8ff",
+          "name": "GPU8-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "controller": {
+    "unit9-chain-controller-process.json": {
+      "at": "2026-11-10T08:42:51.947513+08:00",
+      "producer_task_id": "d3a1c0f3992548e28ec09dca460e069d",
+      "controller_SHA256": "ab9f044e757369701f807b1f19af915f220cd7d9ead0390b8bafe31bedc937e6",
+      "parent_registered_collection_interface_verified": true,
+      "parent_small_inventory_links_verified": 53,
+      "scientific_dispatcher_SHA256": "bd645ab14faface2f2700c314733a5f267ad32cd3b94e98b27a279645202c2af",
+      "scientific_tasks_on_ClearML_four_card_workers": true,
+      "controller_only_on112": true,
+      "automatic_retry": false,
+      "pid": 1503768,
+      "producer_status": "in_progress",
+      "producer_worker": "ubuntu26-2:gpu4,5,6,7",
+      "producer_artifacts": []
+    },
+    "unit9-chain-controller-current.json": {
+      "at": "2026-11-10T08:47:53.899006+08:00",
+      "producer_task_id": "d3a1c0f3992548e28ec09dca460e069d",
+      "unit_index": 9,
+      "events": 147,
+      "factor_rows": 12189,
+      "automatic_retry": false,
+      "qualified_coverage_not_changed_by_controller": true,
+      "stage": "waiting_original_production",
+      "producer_status": "in_progress",
+      "worker": "ubuntu26-2:gpu4,5,6,7"
+    },
+    "process_exists": true
+  },
+  "web_host": "http://10.100.35.118:8080"
+}

@@ -1,0 +1,123 @@
+{
+  "at": "2026-11-10T11:40:31.296308+08:00",
+  "stage": "submitted",
+  "task_id": "4c1df34213a244ccbe0d16c5325d6dcc",
+  "entry_SHA256": "c075f35869ca469044fa3004fbe02465161494f4ac1a233db699843ce3e6bf4d",
+  "plan_SHA256": "1aefb9029672d85212b1cdba35de1551214a7561ed71ca61265bf491201bbc0f",
+  "plan": {
+    "sequence": "0001",
+    "seed": 1337,
+    "prior_index24": {
+      "index_path": "/home/lbin/rbf-teacher1337-full-acceptance-20261110/index24-output/original1337-twentyfour-targets-twentyfour-factors-current-source-join-20261110.json",
+      "index_SHA256": "1737dab465abd129da3a4a67f88118bc7be26148c5c9922f5dc065d050ee0b23",
+      "external_preservation_SHA256": "797a67220105e3eec0bc41d1c18e235d8e81b776c119c40dab55d1a32c1b18e4",
+      "qualified_sequences": 24
+    },
+    "real_index24_external_closure_verified_on112": true,
+    "frozen_preparation_SHA256": "941410c12910adc4f2f83fbba485b1e0266d81aa5e4c507a5f655c54dc1dffea",
+    "numeric_oracle_execution": false,
+    "preparation_SHA256": "404f7de41c43faf61900ba4cd83405cef3acec6b38de2db8c9c7e33fd8957903",
+    "synthetic_controls_SHA256": "dbe4e9130c11d4e1bbc1f0f901163e3d7c216a9bd60e6aa89603fb34931c154d",
+    "automatic_retry": false,
+    "original_storage_and_independent_byte_assertions_unchanged": true,
+    "user_instruction": "\u7ee7\u7eed\u5b8c\u6210teacher1337\u7684\u5168\u90e8\u9a8c\u6536\uff0c\u5148\u6536\u53e30094\u5e76\u66f4\u65b0\u5408\u683c\u7d22\u5f15\uff0c\u518d\u63a8\u8fdb\u5269\u4f5922\u4e2a\u5e8f\u5217\u3002",
+    "resource_reply": "\u67e5\u627eclearml\u4e0a\u7a7a\u95f2\u56db\u5361"
+  },
+  "admission": {
+    "at_utc": "2026-11-10T03:40:31.296185+00:00",
+    "candidates": [
+      "ubuntu26-2:gpu0,1,2,3",
+      "ubuntu26-2:gpu4,5,6,7"
+    ],
+    "workers": [
+      {
+        "id": "ubuntu26-2:gpu0,1,2,3",
+        "last_activity_time": "2026-11-10T03:40:28.178653+00:00",
+        "task": null,
+        "queues": [
+          {
+            "id": "fba9d89ec29e485a9f35df12dd7639ad",
+            "name": "GPU4-2080ti",
+            "num_tasks": 0
+          }
+        ]
+      },
+      {
+        "id": "ubuntu26-2:gpu4,5,6,7",
+        "last_activity_time": "2026-11-10T03:40:30.328123+00:00",
+        "task": null,
+        "queues": [
+          {
+            "id": "fba9d89ec29e485a9f35df12dd7639ad",
+            "name": "GPU4-2080ti",
+            "num_tasks": 0
+          }
+        ]
+      },
+      {
+        "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+        "last_activity_time": "2026-11-10T03:40:23.926953+00:00",
+        "task": null,
+        "queues": [
+          {
+            "id": "9f096a047a6c426fae3650186aebd8ff",
+            "name": "GPU8-2080ti",
+            "num_tasks": 0
+          }
+        ]
+      }
+    ]
+  },
+  "automatic_retry": false,
+  "enqueue_admission": {
+    "at_utc": "2026-11-10T03:40:31.717115+00:00",
+    "candidates": [
+      "ubuntu26-2:gpu0,1,2,3",
+      "ubuntu26-2:gpu4,5,6,7"
+    ],
+    "workers": [
+      {
+        "id": "ubuntu26-2:gpu0,1,2,3",
+        "last_activity_time": "2026-11-10T03:40:28.178653+00:00",
+        "task": null,
+        "queues": [
+          {
+            "id": "fba9d89ec29e485a9f35df12dd7639ad",
+            "name": "GPU4-2080ti",
+            "num_tasks": 0
+          }
+        ]
+      },
+      {
+        "id": "ubuntu26-2:gpu4,5,6,7",
+        "last_activity_time": "2026-11-10T03:40:30.328123+00:00",
+        "task": null,
+        "queues": [
+          {
+            "id": "fba9d89ec29e485a9f35df12dd7639ad",
+            "name": "GPU4-2080ti",
+            "num_tasks": 0
+          }
+        ]
+      },
+      {
+        "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+        "last_activity_time": "2026-11-10T03:40:23.926953+00:00",
+        "task": null,
+        "queues": [
+          {
+            "id": "9f096a047a6c426fae3650186aebd8ff",
+            "name": "GPU8-2080ti",
+            "num_tasks": 0
+          }
+        ]
+      }
+    ]
+  },
+  "host_namespace": "/root/.clearml/cache/rbf1337-storage0001-4c1df34213a244ccbe0d16c5325d6dcc",
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "-e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -v /root/.clearml/cache/rbf1337-storage0001-4c1df34213a244ccbe0d16c5325d6dcc:/Volumes/Data/test/recover-before-fuse -v /root/.clearml/cache/rbf1337-storage0001-4c1df34213a244ccbe0d16c5325d6dcc/output:/output",
+    "setup_shell_script": ""
+  }
+}

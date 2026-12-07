@@ -1,0 +1,44 @@
+{
+  "at": "2026-10-31T03:53:14.368728+08:00",
+  "kind": "independent_existing_snapshot_integer_floor_readback_v1",
+  "report": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-unit5-preallocation-prefix-lower-bound-20261031/structural-lower-bound.json",
+    "bytes": 41118,
+    "sha256": "5ea7c7343684dff68808b1fe73568690a117cfb7b8f823d8e4be4779c1ed8121"
+  },
+  "entry": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-unit5-preallocation-prefix-lower-bound-20261031/check_lower_bound_readback.py",
+    "bytes": 6671,
+    "sha256": "90938efcd3c0b8dd72611db34e74273292854e76fbc81c42dec361000b115bdf"
+  },
+  "integer_results": {
+    "archived_prefix_records": 970394,
+    "live_member_rows": 34748,
+    "live_root_records": 38,
+    "minimum_prefix_records_with_archived_rows_fixed": 1005180,
+    "observed_total_prefix_records": 1005180,
+    "original_prefix_record_limit": 1000000,
+    "mandatory_floor_excess": 5180,
+    "all_namespace_single_chain_baseline": 910602,
+    "historical_prefix_surplus_over_single_chain_baseline": 94578
+  },
+  "checks": [
+    "raw terminal259components and actual frozen source floor independently verified",
+    "wrong_floor rejected",
+    "higher_cap rejected",
+    "drop_archived_cost rejected",
+    "changed_live_rows rejected",
+    "wrong_excess rejected",
+    "claim_pruning_proven rejected",
+    "claim_fix_feasible rejected",
+    "unbilled_archive rejected",
+    "claim_full_unit rejected",
+    "wrong_guard_order rejected"
+  ],
+  "passed": 11,
+  "new_failed_event_calls": 0,
+  "conditional_on_fixed_archive_partition_and_fallback_representation": true,
+  "original_warm_history_not_reexecuted": true,
+  "feasible_new_representation_or_earlier_trajectory_not_proven": true,
+  "full_unit5_or_A_K_accepted": false
+}

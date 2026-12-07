@@ -1,0 +1,117 @@
+"""One authorized, source-bound capacity diagnostic. No full scorer dispatch."""
+import ast
+import datetime
+import fcntl
+import hashlib
+import json
+from pathlib import Path
+import re
+from urllib.parse import urlsplit
+
+import requests
+from clearml import Task
+from clearml.backend_api.session import Session
+
+HERE = Path(__file__).resolve().parent
+RECORD = HERE / 'capacity-submission.json'
+QUEUE = '9f096a047a6c426fae3650186aebd8ff'
+WORKER = 'ubuntu26-2:gpu0,1,2,3,4,5,6,7'
+NAME = 'ubuntu26-2 seed1337 capacity envelope file-route-fix authorized 20261021'
+
+
+def main():
+    prepared = json.loads((HERE / 'prepared-capacity-probe.json').read_text())
+    source = Path(prepared['bootstrap_path']).read_text()
+    ast.parse(source)
+    assert hashlib.sha256(source.encode()).hexdigest() == prepared['recipe']['bootstrap_sha256']
+    assert prepared['recipe']['capacity_spec']['full_scorer_gate_changed'] is False
+    for key, path in prepared['upload_files'].items():
+        data = Path(path).read_bytes()
+        assert len(data) == prepared['input_assets'][key]['bytes']
+        assert hashlib.sha256(data).hexdigest() == prepared['input_assets'][key]['sha256']
+    session = Session()
+    assert str(Task.get_task(task_id='c473e573939545f091352f957c440e9b').status) == 'failed'
+    parent = Task.get_task(task_id='d19f19d2925641ca9f7a3155a83d8688')
+    assert str(parent.status) == 'completed'
+    assert parent.data.to_dict()['container']['image'].endswith('@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb')
+
+    def free_workers():
+        response = session.send_request('workers', 'get_all', json={})
+        response.raise_for_status()
+        now = datetime.datetime.now(datetime.timezone.utc)
+        selected = []
+        for worker in response.json()['data']['workers']:
+            if not worker['id'].startswith('ubuntu26-2:gpu'):
+                continue
+            assert not worker.get('task'), 'overlapping worker is occupied'
+            assert 0 <= (now-datetime.datetime.fromisoformat(worker['last_activity_time'])).total_seconds() < 90
+            selected.append(worker['id'])
+        assert set(selected) == {WORKER, 'ubuntu26-2:gpu0,1,2,3', 'ubuntu26-2:gpu4,5,6,7'}
+        response = session.send_request('queues', 'get_all', json={'id': [QUEUE, 'fba9d89ec29e485a9f35df12dd7639ad']})
+        response.raise_for_status()
+        queues = response.json()['data']['queues']
+        assert len(queues) == 2 and all(not q.get('entries') for q in queues)
+        return dict(checked_at=now.isoformat(), all_overlapping_workers_idle=selected,
+                    all_eight_physical_GPUs_reserved_for_diagnostic=True)
+
+    with (HERE / 'capacity-dispatch.lock').open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        assert not RECORD.exists(), 'preserve and inspect the recorded attempt; never duplicate'
+        assert not Task.get_tasks(project_name=parent.get_project_name(), task_name='^'+re.escape(NAME)+'$')
+        state = dict(status='create_requested', task_id=None, recipe=prepared['recipe'],
+                     resources=free_workers(), teacher_modified=False, production_modified=False,
+                     full_scorer_started=False, automatic_retry=False,
+                     authority='Explicit user approval: 批准这次地址修复重跑; one attempt; failed c473e573 preserved')
+
+        def save():
+            RECORD.write_text(json.dumps(state, indent=2)+'\n')
+
+        save()
+        task = Task.clone(source_task=parent, name=NAME)
+        state.update(task_id=task.id, status='created')
+        save()
+        script = parent.data.script.to_dict()
+        script.update(repository='', entry_point='capacity_bootstrap.py', working_dir='.', diff=source)
+        response = session.send_request('tasks', 'edit', json={'task': task.id, 'script': script})
+        response.raise_for_status()
+        assert response.json()['meta']['result_code'] == 200
+        task.set_parameters({'General/recipe': json.dumps(prepared['recipe'], sort_keys=True),
+                             'General/capacity_only': True, 'General/expected_worker': WORKER})
+        task.set_tags(['ubuntu26-2-capacity', 'synthetic-allocation-envelope', 'no-formal-scorer', 'no-teacher-mutation'])
+        state['input_readbacks'] = {}
+        with requests.Session() as http:
+            http.headers.update(session.add_auth_headers({}))
+            for key, path in prepared['upload_files'].items():
+                task.upload_artifact(key, artifact_object=Path(path), wait_on_upload=True)
+                task.reload()
+                item = task.artifacts[key]
+                expected = prepared['input_assets'][key]
+                assert item.size == expected['bytes'] and item.hash == expected['sha256']
+                address = urlsplit(item.url)
+                assert address.scheme == 'http' and address.netloc in {'10.100.34.118:8081', '10.100.35.118:8081'}
+                count = 0
+                digest = hashlib.sha256()
+                with http.get(item.url, headers={'Accept-Encoding': 'identity'}, stream=True,
+                              timeout=(15, 120), allow_redirects=False) as response:
+                    response.raise_for_status()
+                    assert response.status_code == 200 and response.headers.get('Content-Encoding', 'identity') == 'identity'
+                    for block in response.iter_content(1024**2):
+                        count += len(block)
+                        assert count <= item.size
+                        digest.update(block)
+                assert count == item.size and digest.hexdigest() == item.hash
+                state['input_readbacks'][key] = dict(bytes=count, sha256=digest.hexdigest())
+                save()
+        task.reload()
+        assert task.data.script.diff == source and task.data.to_dict()['container'] == parent.data.to_dict()['container']
+        state.update(resources=free_workers(), status='enqueue_requested')
+        save()
+        Task.enqueue(task, queue_id=QUEUE)
+        task.reload()
+        state['status'] = str(task.status)
+        save()
+        print(json.dumps(state))
+
+
+if __name__ == '__main__':
+    main()

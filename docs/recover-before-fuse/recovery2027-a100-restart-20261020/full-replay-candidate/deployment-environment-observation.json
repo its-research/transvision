@@ -1,0 +1,55 @@
+{
+  "checked_at": "2026-10-20T03:53:12.417578+00:00",
+  "original_task": {
+    "container": {
+      "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "arguments": "--shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1",
+      "setup_shell_script": ""
+    },
+    "id": "11359cd1a18c4083bb144ca3f6a6f352",
+    "status": "stopped"
+  },
+  "native_threads_per_rank": [
+    8,
+    8,
+    8,
+    8
+  ],
+  "OMP_threads": 1,
+  "OPENBLAS_threads": 1,
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "4bc3d58ae3774776932fdd6a6b1b84e8",
+        "last_iteration": 0,
+        "name": "train_6cls_yolo26s-seg_roadsidev3_20261016",
+        "running_time": 2817000
+      },
+      "last_activity_time": "2026-10-20T03:53:07.475367+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "85a82005271a4faeb2f01a9346736c42",
+        "last_iteration": 0,
+        "name": "recovery2027 projection 112-v2 8-thread reference rerun 20261020",
+        "running_time": 4250000
+      },
+      "last_activity_time": "2026-10-20T03:52:54.500349+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "d3c4da00634f4d6089fd21d26f779b0a",
+        "last_iteration": 0,
+        "name": "recovery2027 combined 112-v2 8-thread reference rerun 20261020",
+        "running_time": 4249000
+      },
+      "last_activity_time": "2026-10-20T03:52:44.265756+00:00"
+    }
+  ],
+  "physical_GPU_admission_completed": false,
+  "deployment_ready": false,
+  "no_dispatch": true
+}

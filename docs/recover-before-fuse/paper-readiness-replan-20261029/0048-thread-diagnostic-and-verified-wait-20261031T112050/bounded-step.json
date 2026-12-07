@@ -1,0 +1,38 @@
+{
+  "at": "2026-10-31T11:20:50.920746+08:00",
+  "kind": "bounded_goal_step_evidence_v1",
+  "classification": "verified_wait",
+  "previous_goal_turn_classification": "progress",
+  "reason": "原0048退出句柄1205及0005监督器退出句柄13593本轮实时存活。对0048确切容器/镜像/开始时间/PID只读5秒线程采样：主线程CPU+5秒，其余15线程0；1077次逻辑读取约2.38MB，物理read_bytes增量0。轨迹仍最后50/153回调、位置未知；当前权限读栈被拒且py-spy未安装，不越权或改变进程。严格绑定原冻结源码只证实候选/树重建循环和25事件回调粒度，不把静态热点冒充实际栈或有效进展。",
+  "new_numeric_acceptance": false,
+  "new_numeric_run_started": false,
+  "new_qualified_sequences": 0,
+  "new_source_transfer_started": false,
+  "new_local_numerical_work": false,
+  "new_remote_numerical_work": false,
+  "new_counterfactual_or_GT_execution": false,
+  "existing_remote_task_start_stop_restart_calls": 0,
+  "new_evidence": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/0048-thread-diagnostic-and-verified-wait-20261031T112050/bounded-thread-diagnostic-summary.json",
+      "bytes": 3842,
+      "sha256": "37144ae633fefa317f5170504a26590c35af43e2ad1d67d7e07b1d025d0f0d8c"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/current0048-readonly-thread-state-20261031T111918/observation.json",
+      "bytes": 12564,
+      "sha256": "b89066946aac69731b703ecfe3cdb5965e75725572d909510f1ab39282086e7d"
+    }
+  ],
+  "verified_wait_handles": [
+    {
+      "session_id": 1205,
+      "confirmed_live_this_turn": true
+    },
+    {
+      "session_id": 13593,
+      "confirmed_live_this_turn": true
+    }
+  ],
+  "goal_complete": false
+}

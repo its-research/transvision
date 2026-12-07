@@ -1,0 +1,43 @@
+{
+  "kind": "readonly_existing_archive_stream_backpressure_observation",
+  "at": "2026-11-02T11:50:37+08:00",
+  "source_task": "6291e52825e245a08c9a113fd80d1707",
+  "live_controller_session": 54329,
+  "specific_remote_forward_worker_PID": 636274,
+  "process_status": "Ss",
+  "process_CPU_cumulative": "00:00:10",
+  "process_elapsed": "02:38:46",
+  "process_reported_CPU_percent": 0.1,
+  "process_wait_channel": "anon_pipe_write",
+  "process_IO": {
+    "rchar": 2159188,
+    "wchar": 10192168819,
+    "syscr": 260,
+    "syscw": 1255,
+    "read_bytes": 0,
+    "write_bytes": 163840,
+    "cancelled_write_bytes": 0
+  },
+  "existing_HTTP_socket": {
+    "local": "10.100.35.112:60118",
+    "peer": "10.100.34.118:8081",
+    "state": "ESTAB",
+    "Recv_Q_bytes": 25007120,
+    "Send_Q_bytes": 0,
+    "bytes_received": 10200391573,
+    "RTT_ms": 0.209
+  },
+  "forward_progress_record": {
+    "started": "2026-11-02T09:11:50.962967+08:00",
+    "at": "2026-11-02T11:46:46.680426+08:00",
+    "bytes": 9932111872,
+    "total": 35727575040,
+    "wall_seconds": 9295.717463321052
+  },
+  "interpretation": "Existing source-forward worker was blocked writing its stdout pipe while source HTTP bytes were queued. Evidence points to downstream SSH/receiver/storage backpressure rather than SHA CPU saturation. Exact downstream cause has not been isolated.",
+  "source_code_has_no_deliberate_sleep_or_rate_limiter": true,
+  "new_HTTP_GETs_or_source_rereads": 0,
+  "signals_or_process_changes": 0,
+  "archive_or_member_full_SHA_complete": false,
+  "scientific_acceptance": false
+}

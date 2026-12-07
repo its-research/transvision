@@ -1,0 +1,14 @@
+{
+  "probe_path_coverage": {
+    "/sys/fs/cgroup/memory.max": true,
+    "/sys/fs/cgroup/memory.swap.max": true,
+    "/sys/fs/cgroup/memory/memory.limit_in_bytes": true,
+    "/sys/fs/cgroup/memory/memory.memsw.limit_in_bytes": true,
+    "/proc/swaps": true
+  },
+  "both_cgroup_v1_and_v2_paths_covered": true,
+  "prior_docker_warning_still_requires_host_fix": true,
+  "repeating_same_probe_without_host_change_not_useful": true,
+  "resource_gate_relaxed": false,
+  "new_scientific_acceptance": false
+}

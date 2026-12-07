@@ -1,0 +1,51 @@
+{
+  "created_at": "2026-10-20T17:42:47.561390+00:00",
+  "task_id": "b7b763da1e324de2acc0933fbc7ab292",
+  "status": "queued",
+  "expected_worker": "10.100.34.18-A100:gpu4,5,6,7",
+  "queue_id": "9350f33af13a448da8339eb7bea52fdf",
+  "recipe": {
+    "bootstrap_sha256": "1b0ee643e500e08eb5ab438e5960ebaac832e1f3c0c542dffca0e3dfb3201a46",
+    "qualification_plan": {
+      "bytes": 1289133,
+      "sha256": "00abaf0bd41abbbb61bc62c0819c49f4940bf8532a2bb20009620e7d9025f4c9"
+    }
+  },
+  "input_assets": {
+    "qualification-plan": {
+      "bytes": 1289133,
+      "sha256": "00abaf0bd41abbbb61bc62c0819c49f4940bf8532a2bb20009620e7d9025f4c9"
+    },
+    "cache-archive": {
+      "bytes": 96379528,
+      "sha256": "4cb6b7e3a8b2efbe7c954e7fe5d6b0526fd464bc1a4eedcf9968ddc844aeb95d"
+    },
+    "source-metadata": {
+      "bytes": 1418481,
+      "sha256": "36d445b864c4b49b09d05610a75d7bdf273a192a58c1fdf4bd0b86298d29260c"
+    }
+  },
+  "capacity": {
+    "checked_at": "2026-10-20T17:44:36.982307+00:00",
+    "overlapping_workers": [
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "age_seconds": 15.934387
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "age_seconds": 3.503899
+      }
+    ]
+  },
+  "automatic_retry_allowed": false,
+  "branch_state_executed": false,
+  "scientific_acceptance": false,
+  "scope": "new frozen cache/scorer prefix qualification, 108 events; no tracker",
+  "uploaded_assets": [
+    "qualification-plan",
+    "cache-archive",
+    "source-metadata"
+  ],
+  "enqueued_at": "2026-10-20T17:44:37.128503+00:00"
+}

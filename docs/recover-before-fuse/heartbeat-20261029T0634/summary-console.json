@@ -1,0 +1,333 @@
+{
+  "at": "2026-10-29T06:35:08.385825+08:00",
+  "summary_SHA": "d0f3d612eb7e220b7b0803741a3922f190ca8e595e77dc36c18cccbbe25d3175",
+  "platform_elapsed": 30364.552825,
+  "stage": {
+    "0004": {
+      "stage": "independent_exclusive_teacher_raw_labels",
+      "completed_events": 100,
+      "total_events": 201,
+      "completed_events_delta_since_previous_check": 0,
+      "unchanged_since_previous_check": true,
+      "reported_log_timestamp": "2026-10-29T05:24:06.514000+08:00",
+      "approximate_log_age_seconds_with_worker_clock_caveat": 4261.871825,
+      "ETA_seconds": null
+    },
+    "0002": {
+      "stage": "independent_exclusive_teacher_raw_labels",
+      "completed_events": 100,
+      "total_events": 452,
+      "completed_events_delta_since_previous_check": 0,
+      "unchanged_since_previous_check": true,
+      "reported_log_timestamp": "2026-10-29T05:20:40.151000+08:00",
+      "approximate_log_age_seconds_with_worker_clock_caveat": 4468.234825,
+      "ETA_seconds": null
+    },
+    "0000": {
+      "stage": "independent_exclusive_teacher_raw_labels",
+      "completed_events": 100,
+      "total_events": 195,
+      "completed_events_delta_since_previous_check": 0,
+      "unchanged_since_previous_check": true,
+      "reported_log_timestamp": "2026-10-29T04:34:09.441000+08:00",
+      "approximate_log_age_seconds_with_worker_clock_caveat": 7258.944825,
+      "ETA_seconds": null
+    },
+    "0001": {
+      "stage": "independent_exclusive_teacher_raw_labels",
+      "completed_events": 100,
+      "total_events": 183,
+      "completed_events_delta_since_previous_check": 25,
+      "unchanged_since_previous_check": false,
+      "reported_log_timestamp": "2026-10-29T06:14:03.562000+08:00",
+      "approximate_log_age_seconds_with_worker_clock_caveat": 1264.823825,
+      "ETA_seconds": null
+    }
+  },
+  "CPU": [
+    {
+      "sequence": "0000",
+      "numeric_wall_seconds": 30300.36609416455,
+      "CPU_seconds": 30292.88,
+      "wall_delta_seconds": 60.00040422566235,
+      "CPU_delta_seconds": 59.97999999999956,
+      "CPU_delta_since_previous_check": 1799.6200000000026,
+      "numeric_wall_delta_since_previous_check": 1800.0170510541648,
+      "child_log_bytes": 1001,
+      "sample_reported_timestamp": "2026-10-29T06:36:11.444000+08:00"
+    },
+    {
+      "sequence": "0001",
+      "numeric_wall_seconds": 30300.373420268297,
+      "CPU_seconds": 30291.89,
+      "wall_delta_seconds": 60.0006771273911,
+      "CPU_delta_seconds": 59.9900000000016,
+      "CPU_delta_since_previous_check": 1799.5800000000017,
+      "numeric_wall_delta_since_previous_check": 1800.022365000099,
+      "child_log_bytes": 1001,
+      "sample_reported_timestamp": "2026-10-29T06:36:01.322000+08:00"
+    },
+    {
+      "sequence": "0002",
+      "numeric_wall_seconds": 30240.38023159653,
+      "CPU_seconds": 30228.510000000002,
+      "wall_delta_seconds": 60.00077669136226,
+      "CPU_delta_seconds": 59.9800000000032,
+      "CPU_delta_since_previous_check": 1799.5900000000001,
+      "numeric_wall_delta_since_previous_check": 1800.0222993902862,
+      "child_log_bytes": 1001,
+      "sample_reported_timestamp": "2026-10-29T06:35:41.207000+08:00"
+    },
+    {
+      "sequence": "0004",
+      "numeric_wall_seconds": 30300.37156514451,
+      "CPU_seconds": 30292.73,
+      "wall_delta_seconds": 60.00074259378016,
+      "CPU_delta_seconds": 59.97999999999956,
+      "CPU_delta_since_previous_check": 1799.550000000003,
+      "numeric_wall_delta_since_previous_check": 1800.0221353862435,
+      "child_log_bytes": 1001,
+      "sample_reported_timestamp": "2026-10-29T06:36:06.376000+08:00"
+    }
+  ],
+  "transfers": [
+    {
+      "rank": 0,
+      "first": {
+        "phase": "registered_archive_readback",
+        "bytes": 60940091392,
+        "expected_bytes": 61393088813,
+        "wall_seconds": 120483.38277833303
+      },
+      "last": {
+        "phase": "registered_archive_readback",
+        "bytes": 61367910400,
+        "expected_bytes": 61393088813,
+        "wall_seconds": 120850.17141612503
+      },
+      "percent": 100,
+      "sample_window_seconds": 366.7886377919931,
+      "bytes_per_second": 1166391.114445092,
+      "remaining_transport_hours": 0,
+      "final_SHA_complete": true,
+      "failure": null,
+      "attempt_started_at": "2026-10-27T19:07:24.945641+08:00",
+      "PID": 4452,
+      "process_observed_at": "2026-10-29T06:35:04.715682+08:00",
+      "attempt_elapsed_seconds_at_process_observation": null,
+      "sample_observed_at_approx_from_start_and_monotonic": "2026-10-29T04:41:35.117057+08:00",
+      "phase": "registered archive transport and complete local SHA reread passed; members and numerical acceptance pending",
+      "CPU_cumulative_seconds": null,
+      "CPU_delta_since_previous_check": null,
+      "CPU_sample_interval_seconds": 1800.02235,
+      "currently_running_process_found": false,
+      "completed_at": "2026-10-29T04:46:03.973260+08:00",
+      "final_transport_and_local_SHA_wall_seconds": 121118.52653658303,
+      "completion_receipt_path": "/Volumes/Data/test/recover-before-fuse/teacher1337-original-rank-transport-20261027/rank0/complete-readback.json",
+      "completion_receipt_SHA": "014cb2bf9417dbbf6b33f7b476a957fbc702897e669aae1c4b4f4b4ae324e4b4",
+      "completion_receipt": {
+        "at": "2026-10-29T04:46:03.973260+08:00",
+        "task_id": "da292c8e4a084b689f8b1daedbc42cbd",
+        "artifact": "replay-rank0",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-original-rank-transport-20261027/rank0/replay-rank0.tar.gz",
+        "bytes": 61393088813,
+        "sha256": "7531c8bc3a560f6f7fecf4afeff514d9eec88ba42362a68b74b08cd671535233",
+        "download_stream_SHA_and_full_local_reread_SHA_passed": true,
+        "wall_seconds": 121118.52653658303,
+        "archive_members_not_yet_staged_or_independently_verified": true,
+        "numeric_execution": false,
+        "teacher1337_full_numeric_accepted": false,
+        "teacher3407_modified": false,
+        "source_deleted": false
+      },
+      "registered_metadata_matches": true,
+      "transfer_process_exit_code": 0,
+      "final_CPU_seconds_unknown": true
+    },
+    {
+      "rank": 1,
+      "first": {
+        "phase": "registered_archive_readback",
+        "bytes": 52163510272,
+        "expected_bytes": 52923689372,
+        "wall_seconds": 111733.10938162502
+      },
+      "last": {
+        "phase": "registered_archive_readback",
+        "bytes": 52910096384,
+        "expected_bytes": 52923689372,
+        "wall_seconds": 113036.78111733403
+      },
+      "percent": 100,
+      "sample_window_seconds": 1303.6717357090092,
+      "bytes_per_second": 572679.5262566346,
+      "remaining_transport_hours": 0,
+      "final_SHA_complete": true,
+      "failure": null,
+      "attempt_started_at": "2026-10-27T20:33:50.352638+08:00",
+      "PID": 66680,
+      "process_observed_at": "2026-10-29T06:35:04.715682+08:00",
+      "attempt_elapsed_seconds_at_process_observation": null,
+      "sample_observed_at_approx_from_start_and_monotonic": "2026-10-29T03:57:47.133755+08:00",
+      "phase": "registered archive transport and complete local SHA reread passed; members and numerical acceptance pending",
+      "CPU_cumulative_seconds": null,
+      "CPU_delta_since_previous_check": null,
+      "CPU_sample_interval_seconds": 1800.02235,
+      "currently_running_process_found": false,
+      "completed_at": "2026-10-29T04:01:47.051140+08:00",
+      "final_transport_and_local_SHA_wall_seconds": 113276.090452292,
+      "completion_receipt_path": "/Volumes/Data/test/recover-before-fuse/teacher1337-original-rank-transport-20261027/rank1/complete-readback.json",
+      "completion_receipt_SHA": "663a690392ed4bb4b75d64cd6426de2831965d968199f26f52c711b30f9a270e",
+      "completion_receipt": {
+        "at": "2026-10-29T04:01:47.051140+08:00",
+        "task_id": "da292c8e4a084b689f8b1daedbc42cbd",
+        "artifact": "replay-rank1",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-original-rank-transport-20261027/rank1/replay-rank1.tar.gz",
+        "bytes": 52923689372,
+        "sha256": "49916c0eaaa163b8ae93eb98bbee3bcecdebb5bc519b61de593ab9dd55f3ef2f",
+        "download_stream_SHA_and_full_local_reread_SHA_passed": true,
+        "wall_seconds": 113276.090452292,
+        "archive_members_not_yet_staged_or_independently_verified": true,
+        "numeric_execution": false,
+        "teacher1337_full_numeric_accepted": false,
+        "teacher3407_modified": false,
+        "source_deleted": false
+      },
+      "registered_metadata_matches": true,
+      "transfer_process_exit_code": 0,
+      "final_CPU_seconds_unknown": true
+    }
+  ],
+  "teacher_metrics": {
+    "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+    "gpu_usage": {
+      "last": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "sample_count": 6,
+      "latest_timestamp": "2026-10-29T06:34:00+08:00"
+    },
+    "gpu_memory_used": {
+      "last": 451.0,
+      "min": 451.0,
+      "max": 451.0,
+      "sample_count": 6,
+      "latest_timestamp": "2026-10-29T06:34:00+08:00"
+    },
+    "memory_free": {
+      "last": 248886.4375,
+      "min": 248886.4375,
+      "max": 248891.65625,
+      "sample_count": 6,
+      "latest_timestamp": "2026-10-29T06:34:00+08:00"
+    },
+    "cpu_usage": {
+      "last": 3.8230000734329224,
+      "min": 3.8230000734329224,
+      "max": 3.9014999866485596,
+      "sample_count": 6,
+      "latest_timestamp": "2026-10-29T06:34:00+08:00"
+    }
+  },
+  "new_terminal": [],
+  "new_artifacts": [],
+  "workers": [
+    {
+      "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+        "last_iteration": 0,
+        "name": "teacher3407 repaired observable payload-cache remaining45 on3090 whole host",
+        "running_time": 30363000
+      }
+    },
+    {
+      "id": "10.100.34.27-3090:gpu0,1,2,3",
+      "task": null
+    },
+    {
+      "id": "10.100.34.26-V100:gpu4,5,6,7",
+      "task": null
+    },
+    {
+      "id": "10.100.34.27-3090:gpu4,5,6,7",
+      "task": null
+    },
+    {
+      "id": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "a23e04f16b3041b9a661e37426688f3a",
+        "last_iteration": 11,
+        "name": "pose26n-retention-20261009-n05-plate_detect-s0-retry1",
+        "running_time": 60472000
+      }
+    },
+    {
+      "id": "10.100.35.121-L40S:gpu0,1,2",
+      "task": null
+    },
+    {
+      "id": "10.100.34.130-5090:gpu0,1,2,3",
+      "task": {
+        "id": "413f78b9f6214903b45e0b4ca00cc039",
+        "last_iteration": 6,
+        "name": "train_19cls_yolo26s-sem-960_datav3_20261027",
+        "running_time": 159949000
+      }
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 16,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 55468000
+      }
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "task": null
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": null
+    },
+    {
+      "id": "clearml-services",
+      "task": null
+    },
+    {
+      "id": "10.100.34.130-5090:gpu4,5,6,7",
+      "task": null
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "task": null
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task": null
+    },
+    {
+      "id": "10.100.34.26-V100:gpu0,1,2,3",
+      "task": null
+    },
+    {
+      "id": "10.100.35.121-L40S:gpu3,4,5",
+      "task": null
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 36,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 143673000
+      }
+    },
+    {
+      "id": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+      "task": null
+    }
+  ]
+}

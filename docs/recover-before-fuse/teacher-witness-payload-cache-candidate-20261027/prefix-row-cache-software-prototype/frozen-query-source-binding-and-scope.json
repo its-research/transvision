@@ -1,0 +1,39 @@
+{
+  "at": "2026-10-27T12:04:21.627556+08:00",
+  "frozen_oracle_archive_member": "runtime/independent-storage-v2/oracle.py",
+  "frozen_oracle_sha256": "686e72bf8180d90405da8070525a1bcb294871fb636fa6165d5fbc7d10ca8f78",
+  "exact_raw_query_shapes_bound": [
+    {
+      "frozen_source_line": 361,
+      "expression": "f'SELECT i,p,w FROM pc{c}_potentials WHERE i<? ORDER BY i,p'",
+      "representative_query_component_60": "SELECT i,p,w FROM pc60_potentials WHERE i<? ORDER BY i,p"
+    },
+    {
+      "frozen_source_line": 359,
+      "expression": "f'SELECT source,frame FROM pc{c}_observations WHERE i<? ORDER BY i'",
+      "representative_query_component_60": "SELECT source,frame FROM pc60_observations WHERE i<? ORDER BY i"
+    },
+    {
+      "frozen_source_line": 347,
+      "expression": "'SELECT global_i FROM component_members WHERE component=? ORDER BY local_i'",
+      "representative_query_component_60": "SELECT global_i FROM component_members WHERE component=? ORDER BY local_i"
+    }
+  ],
+  "prototype_sha256": "c36cd1d8b8224beff88d03dd93b106b865e803aea1b49164c7170ac76fc43def",
+  "synthetic_check_receipt_sha256": "52ec21215f6a8dd07b27cfb6c62e506fff162da247077e37eff6992eb76be930",
+  "only_raw_SQL_rows_cached": true,
+  "oracle_source_changed": false,
+  "numeric_results_cached": false,
+  "production_integration": false,
+  "real_duplicate_counts_measured": false,
+  "speedup_measured": false,
+  "full46_qualified": false,
+  "publication_or_execution_grant_used": false,
+  "already_authorized_overlay_SHA_rechecked_unchanged": "9d32aa0b5cb45f41b874820cc7fc5526187c719f48ccb608ea86f7f588179c49",
+  "next_gates": [
+    "Bind a new explicit source entry to this transport and sealed database SHA without changing old provenance.",
+    "Measure actual repeated-query hit counts and full end-to-end costs on separately admitted original inputs.",
+    "Preserve full oracle returned results and original tolerances; retain failed evidence; no live task switch."
+  ],
+  "memory_limit_scope": "64MiB conservatively accounted cached primitive rows per connection plus preexisting payload-cache budget; not a measured process RSS bound."
+}

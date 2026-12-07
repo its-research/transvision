@@ -1,0 +1,50 @@
+{
+  "at": "2026-10-27T05:38:17.613869+08:00",
+  "entry_sha256": "49190cfa32f4f4e46b3de5aad7d95770c3f3c3756c8b73b5a2a189ca19c6c06b",
+  "candidate_source_sha256": "e448da579d51af8800358f2c065ad6ca17f5b1607951236c575eafd98367136c",
+  "source_pins_sha256": "32ff622ab1f40b2a036f2a3036d5f2f399acd22e1723ad0c18e1f5addadb7978",
+  "original_source_bindings": [
+    [
+      "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-official-test-evaluation-sidecars-20261011/binding.json",
+      "767579af08db92dc3c36b849f24bd2155cedd40752c1be17e510592024109fee"
+    ],
+    [
+      "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-official-test-v10-seed1337-independent-readback-20261005T054719904092Z/projection-frames",
+      "5662c02a999eac83e8523f4cd0f483721fd49b2f5cfd19ea8bdf7471af42d61a"
+    ],
+    [
+      "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-official-test-evaluation-sidecars-20261011/world_to_ego.jsonl",
+      "ad63248af6d3b1b0375e8f8b129f7e836a1abfe87efd576a7fcb0bd2c2ed3adb"
+    ],
+    [
+      "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-official-test-evaluation-sidecars-20261011/frame_mapping.jsonl",
+      "318af260e5d0d2fb21618b13ffca2526d4ff6b4b5bb46440b93f32d527635c5e"
+    ]
+  ],
+  "records": 1993,
+  "all_returned_matrix_values_exact": true,
+  "inverse_identity_ATOL": 1e-10,
+  "inverse_identity_max_abs_error": 1.8189894035458565e-12,
+  "original_forward_rotation_orthogonality_max_abs_error": 1.387116689954837e-06,
+  "unchanged_generic_native_rigid_rejected_records": 354,
+  "negative_cases_rejected": [
+    "one_ULP_translation_change",
+    "unattested_proper_identity",
+    "transposed_original_matrix",
+    "changed_clock",
+    "changed_ego",
+    "unknown_source_sequence",
+    "nonfinite_matrix",
+    "contract_not_explicit",
+    "extra_unbound_field"
+  ],
+  "native_wrapper_sha256_before_after": "062a896f1597c3257eafb321bcb625df2144690b52cdd92febf08252269ea7da",
+  "native_wrapper_or_generic_rigid_function_modified": false,
+  "matrix_values_changed_or_orthogonalized": false,
+  "generic_rigid_admission_granted": false,
+  "native_evaluator_conversion_integrated": false,
+  "native_metrics_executed": false,
+  "complete_native_input_admitted": false,
+  "source_attestation_is_not_full_native_or_paper_acceptance": true,
+  "scope": "Candidate exact-source inverse attestation of known supplied matrix bytes. It intentionally does not assert that original matrices pass the generic orthonormal-rigid predicate. Any converter integration requires an explicitly named protocol/source contract, original fixed geometry control and complete cohort qualification."
+}

@@ -1,0 +1,56 @@
+{
+  "observed_at_utc": "2026-10-20T00:56:24Z",
+  "target": "SSH112 paired replay event313 threaded",
+  "pid": 1305435,
+  "cpu_sample": {
+    "start_unix": 1792457784.380116,
+    "end_unix": 1792457804.3804622,
+    "ticks_per_second": 100,
+    "main_user_ticks": [
+      6506280,
+      6508274
+    ],
+    "main_system_ticks": [
+      79358,
+      79363
+    ],
+    "main_CPU_seconds_delta": 19.99,
+    "main_state": [
+      "R",
+      "R"
+    ],
+    "main_wchan": [
+      "0",
+      "0"
+    ],
+    "heartbeat_thread_CPU_ticks_delta": 0,
+    "read_calls_delta": 86247,
+    "logical_read_bytes_delta": 353267712,
+    "physical_read_bytes_delta": 0
+  },
+  "stack_sample": {
+    "duration_seconds": 15,
+    "rate_hz": 10,
+    "valid_samples": 102,
+    "errors": 47,
+    "nonblocking": true,
+    "observed_path": "activate_kernel -> joined fallback _choices/_child -> HistoryRestriction.kernel_choice -> ancestor/_prefix -> SQLite / JSON decoding",
+    "full_raw_profile_retained": false,
+    "limitation": "Nonblocking sample errors; no exact hotspot percentage or monotonic internal handle counter established"
+  },
+  "conclusion": "112 is actively consuming CPU in history reconstruction, not idle lock or disk wait during sampled window. Productive monotonic progress and finite remaining time not independently proven. Current threaded action-factor candidate does not cover this pre-decode path.",
+  "optimization_candidates": [
+    "Reuse one-prefix historical projection (existing isolated candidate); verify real-event parity before adoption",
+    "Investigate incremental projection or batched ancestry reads to reduce repeated prefix decoding without changing support/order/budgets",
+    "Only parallelize independent pure constraint evaluations after profiling; do not share mutable SQLite kernel across threads"
+  ],
+  "A100": {
+    "projection_container": "ca8d340ca57e",
+    "combined_container": "d88b9ab2da6b",
+    "direct_CPU_stack_proven": false,
+    "diagnostic_submission": "blocked by automatic approval review; no new tasks submitted",
+    "proposed": "Two serial CPU-only ClearML diagnostics using each target PID namespace, 20-second per-thread CPU/IO samples plus 15-second nonblocking py-spy; SYS_PTRACE; no target signals/writes, no CPU/RAM caps"
+  },
+  "scientific_acceptance": false,
+  "original_tasks_modified": false
+}

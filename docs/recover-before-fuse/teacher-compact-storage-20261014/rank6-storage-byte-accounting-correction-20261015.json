@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-10-15T01:59:08.571551+00:00",
+  "original_manifest_sha256": "a05d1358be07f4b2bb384fec599b452319a82b36454d328f68aef1f65cb7428a",
+  "original_reported_bytes": 2562171225,
+  "measured_members_plus_storage_receipts_bytes": 2562171325,
+  "manifest_file_bytes_excluded": 12545,
+  "gzip_JSONL_files": 10,
+  "missing_header_bytes_per_file": 10,
+  "difference_bytes": 100,
+  "cause": "GzipFile constructor writes headers before first write delta; legacy live counter omitted those bytes",
+  "fixed_collector_sha256": "1e02f760bc2e44030b543a228c1b8f4e41616769113ff13e6aecf1221149baa2",
+  "regression_tests_passed": 5,
+  "original_remote_artifacts_unchanged": true,
+  "deployed": false,
+  "scientific_acceptance": false
+}

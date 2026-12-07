@@ -1,0 +1,112 @@
+{
+  "checked_at": "2026-10-11T11:04:04.044775+00:00",
+  "scope": "Existing native train anchors and metadata/image byte evidence, with original release byte identity reconciled on 2026-10-24; native runtime and full training acceptance remain pending.",
+  "sides": [
+    {
+      "side": "vehicle-side",
+      "files": {
+        "train_metadata": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-native-train-anchors-20261007T043612668136Z-native-reduction-layout-v2/independent-full-train-filter-dimension-and-center-diagnostics-final-native-member-v2/exact-native-train-inputs/vehicle-side-train.pkl",
+          "bytes": 15664051,
+          "sha256": "80aad8d0670839a19e733833e3de5f87aaa21240d5fc244d95b8776a732cc901"
+        },
+        "native_anchor": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-native-train-anchors-20261007T043612668136Z-native-reduction-layout-v2/CPU-output/vehicle-side-spd_kmeans900.npy",
+          "bytes": 79328,
+          "sha256": "5113802ad0e0f981ef08d17df6498c794eb11279c41c870b4962d1d09670c0e2"
+        }
+      }
+    },
+    {
+      "side": "infrastructure-side",
+      "files": {
+        "train_metadata": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-native-train-anchors-20261007T043612668136Z-native-reduction-layout-v2/independent-full-train-filter-dimension-and-center-diagnostics-final-native-member-v2/exact-native-train-inputs/infrastructure-side-train.pkl",
+          "bytes": 21155480,
+          "sha256": "f643b2d530c869e60d2de2c776e41845cd39c7562be017a5e7017f156355a16e"
+        },
+        "native_anchor": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-native-train-anchors-20261007T043612668136Z-native-reduction-layout-v2/CPU-output/infrastructure-side-spd_kmeans900.npy",
+          "bytes": 79328,
+          "sha256": "69cb644228aa35b4878ef0f244740ece1cec9e88ae5437fef40e8642b49f9501"
+        }
+      }
+    },
+    {
+      "side": "cooperative",
+      "files": {
+        "train_metadata": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-native-train-anchors-20261007T043612668136Z-native-reduction-layout-v2/independent-full-train-filter-dimension-and-center-diagnostics-final-native-member-v2/exact-native-train-inputs/cooperative-train.pkl",
+          "bytes": 41795657,
+          "sha256": "6a108cdca08b0cc52d27b0628f78f79c00b0d74c5a2ee8ed8bf07a11410a4261"
+        },
+        "native_anchor": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-native-train-anchors-20261007T043612668136Z-native-reduction-layout-v2/CPU-output/cooperative-spd_kmeans900.npy",
+          "bytes": 79328,
+          "sha256": "69768b15743bdb3b267edb742a5e6cc1d9d516dfb070ae6f7620e91f898bc9dd"
+        }
+      }
+    }
+  ],
+  "existing_independent_KMeans_acceptance": {
+    "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-SparseCoop-independent-full-train-KMeans-path-20261007T095430942059Z/independent-full-path-component-acceptance.json",
+    "sha256": "c422879aeebeaadd32ee6e57f7497f7070e9ccf83ff18057f37f77d4ed83b397",
+    "all2700_centers_accepted": true
+  },
+  "complete_image_and_calibration_payload_qualified_now": false,
+  "validation_metadata_qualified_now": true,
+  "author_native_CUDA_training_environment_qualified_now": false,
+  "original8GPU_training_ready": false,
+  "checkpoint_or_forward_accepted": false,
+  "next_required": "Qualify restored original native CUDA environment and full native execution; resolve original eight-GPU training or qualified alternative semantics, trained checkpoints, native queries and independent metrics. Preserve fresh calibration semantic gate.",
+  "current_byte_evidence": {
+    "SparseCoop-full-native-camera-byte-readback-current.json": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/SparseCoop-full-native-camera-byte-readback-current.json",
+      "sha256": "d8a87e4fef57c027400b09a888b698d12fa99f0e1e480a083b22fe797f3e05ee"
+    },
+    "SparseCoop-six-native-metadata-byte-readback-current.json": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/SparseCoop-six-native-metadata-byte-readback-current.json",
+      "sha256": "c20963cd84e999280710533374413e1bc5192e3a10c82e2a5d7f1f5d2444a0b2"
+    },
+    "SparseCoop-native-label-supplement-byte-readback-current.json": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/SparseCoop-native-label-supplement-byte-readback-current.json",
+      "sha256": "22cd2ed32c9f3dcc51fa1ba1aed0ba8d91f79ba5bc637f87b60390df1bbbfe79"
+    },
+    "SparseCoop-original-calibration-label-package-byte-readback-current.json": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/SparseCoop-original-calibration-label-package-byte-readback-current.json",
+      "sha256": "fc5bfe09f98509db6a253bc0d17078f8a8e3fc3994405d549769044256322a31"
+    },
+    "SparseCoop-complete-author-source-byte-readback-current.json": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/SparseCoop-complete-author-source-byte-readback-current.json",
+      "sha256": "18c21d5bfcac610c50256a3b18be042f0cd2792fff8fb10c59a8fba1f29f2bc7"
+    }
+  },
+  "complete_referenced_image_bytes_qualified_now": true,
+  "fresh_calibration_semantic_acceptance": false,
+  "original_source_release_identity_qualified_now": true,
+  "historical_full_calibration_geometry_acceptance": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/SparseCoop-native-calibration-historical-evidence-reconciliation-current.json",
+    "sha256": "0bfa8df2b482b1bd5f9c2d68a6e5d409c090a623f4b2a0e6b5c2189efa1dc8d4",
+    "receipts_rehashed_now": true,
+    "fresh_semantic_execution": false
+  },
+  "original_calibration_and_v2_label_package_bytes_qualified_now": true,
+  "v2_exact_union_of_original_and_supplement": true,
+  "historical_cleaning_proof_requires_scope_review": {
+    "source_release_identity": "qualified-by-full-official-release-byte-comparison-20261024",
+    "cooperative_label_update_section_executed": false,
+    "historical_missing_camera_references_superseded_by_current_full_image_SHA_readback": true,
+    "cooperative_update_scope_resolved": true
+  },
+  "author_cleaning_scope_resolution": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/SparseCoop-author-cooperative-cleaning-scope-resolution-current.json",
+    "sha256": "21791311d516dcb8fd53a0f0802a4c8d1fe006c009a22c2fcaa867fefc348566"
+  },
+  "all132_frozen_author_source_files_qualified_now": true,
+  "source_identity_reconciled_at": "2026-10-24T04:48:33.655378+08:00",
+  "source_identity_evidence": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-official-source-identity-accepted-20261024.json",
+    "sha256": "f5a59585064780e268c41042f1021e294cfc3e4cc5da6c223213f19635e1a403",
+    "scope": "Exact preserved V2X-Seq-SPD.zip compared with complete payload from previously identified official Drive file."
+  }
+}

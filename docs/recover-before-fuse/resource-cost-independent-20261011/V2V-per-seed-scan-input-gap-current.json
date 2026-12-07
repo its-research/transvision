@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-10-11T07:24:05.103712+00:00",
+  "scan_source_sha256": "9298db0dc73d6e91c8b2386329b6b6465e059d58ef194e80d2fb5b8ef6b6fe68",
+  "native_scope_evidence_sha256": "36e08cb106c336cb7b65dd383fb5a34ce153d97b1ce980df2780f29a208ae986",
+  "native_train_cache_by_seed": [
+    {
+      "seed": 1337,
+      "cache_manifest_sha256": "e2223b7b47efe9e2e26d508cf4f0f8dc2d3a2a9386607d125bf00bfd1ddefa50",
+      "source_frames": 14210,
+      "detections": 801957,
+      "sequences": 32
+    },
+    {
+      "seed": 2027,
+      "cache_manifest_sha256": "0f2766512168afeade5371684c30b478022f7212d317f926490b016ffa19c7db",
+      "source_frames": 14210,
+      "detections": 789401,
+      "sequences": 32
+    },
+    {
+      "seed": 3407,
+      "cache_manifest_sha256": "deb967373507cf579f6c03c9a98023d7dcfd1ca424d5a37322b65a923721b4d8",
+      "source_frames": 14210,
+      "detections": 773396,
+      "sequences": 32
+    }
+  ],
+  "existing_scan_contract": "One plan-level cache_manifest and schedule used for all per-seed jobs, lines 260-263",
+  "native_compatibility_gap": "Qualified native checkpoints have separately frozen seed-specific upstream cache identities. A single shared plan-level cache is not proven compatible with all three. Do not bind all seeds to seed1337 cache or relabel checkpoint upstream identities.",
+  "safe_next_implementation_requirement": "Support SHA-bound per-seed cache/schedule input bindings consistently in planning, replay invocation and independent freeze validation, preserving legacy shared-cache behavior where qualified. Review exact source authorization before deployment.",
+  "production_source_modified": false,
+  "experiment_launched": false,
+  "formal_I_accepted": false
+}

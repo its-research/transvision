@@ -1,0 +1,89 @@
+{
+  "at": "2026-10-27T09:07:36.691056+08:00",
+  "note": "The earlier no_unselected_sequence_staged field was success-conditioned; this receipt verifies actual payload bytes for success and rejection cases alike.",
+  "cases": [
+    {
+      "case": "valid",
+      "staged_payload_files_checked": [
+        "timings.json",
+        "plan.json",
+        "predictions.jsonl",
+        "sequence-0.sqlite",
+        "resources.json",
+        "audit.jsonl",
+        "receipt.json"
+      ],
+      "all_present_payloads_exact_selected_sequence": true
+    },
+    {
+      "case": "derived-member-SHA",
+      "staged_payload_files_checked": [
+        "timings.json",
+        "plan.json",
+        "predictions.jsonl",
+        "sequence-0.sqlite",
+        "resources.json",
+        "audit.jsonl",
+        "receipt.json"
+      ],
+      "all_present_payloads_exact_selected_sequence": true
+    },
+    {
+      "case": "bad-archive-SHA",
+      "staged_payload_files_checked": [],
+      "all_present_payloads_exact_selected_sequence": true
+    },
+    {
+      "case": "bad-member-SHA",
+      "staged_payload_files_checked": [
+        "audit.jsonl"
+      ],
+      "all_present_payloads_exact_selected_sequence": true
+    },
+    {
+      "case": "missing-inventory-member",
+      "staged_payload_files_checked": [
+        "timings.json",
+        "plan.json",
+        "predictions.jsonl",
+        "sequence-0.sqlite",
+        "resources.json",
+        "audit.jsonl",
+        "receipt.json"
+      ],
+      "all_present_payloads_exact_selected_sequence": true
+    },
+    {
+      "case": "duplicate",
+      "staged_payload_files_checked": [
+        "timings.json",
+        "plan.json",
+        "predictions.jsonl",
+        "sequence-0.sqlite",
+        "resources.json",
+        "audit.jsonl",
+        "receipt.json"
+      ],
+      "all_present_payloads_exact_selected_sequence": true
+    },
+    {
+      "case": "traversal",
+      "staged_payload_files_checked": [
+        "timings.json",
+        "plan.json",
+        "predictions.jsonl",
+        "sequence-0.sqlite",
+        "resources.json",
+        "audit.jsonl",
+        "receipt.json"
+      ],
+      "all_present_payloads_exact_selected_sequence": true
+    }
+  ],
+  "all_present_payloads_match_selected_sequence": true,
+  "tool_sha256": "6bd6838fa82d481601c88d5e6a3ee463a2ec774e4ea660184139af910dac031f",
+  "no_real_large_archive_read": true,
+  "no_deletion": true,
+  "numeric_execution": false,
+  "full_lifecycle_or_peak_qualified": false
+}

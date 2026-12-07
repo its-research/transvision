@@ -1,0 +1,52 @@
+{
+  "at": "2026-10-28T14:18:13.110952+08:00",
+  "fixture_only": true,
+  "original_trajectory_sha256": "37ddf0a7437064d41f6df36a0879eb67b19a430e306c2fb1c8d6e48827c894a9",
+  "bridge_sha256": "2e7cde37f4c84c6a46dc3029670f667d3abc5bb1c1bb3d016718b145812f368b",
+  "synthetic_worker_sha256": "51d9e63158fe742b6d00f2ae017fc9aba990e979df9266d1e57dc9309145ebda",
+  "cases": [
+    {
+      "key": "initial-late",
+      "database_sha256": "9057c23ef21b92395fb37ee743f7240166c9d77a25dc7b3e09ab87154486725b",
+      "events": 6,
+      "labels": 11,
+      "max_abs_error": 2.220446049250313e-16,
+      "complete_result_equal_excluding_wall_time": true,
+      "direct_seconds": 0.010089749994222075,
+      "isolated_seconds": 0.010285791999194771
+    },
+    {
+      "key": "initial-disconnected",
+      "database_sha256": "f21a9f0688974a8f31deeab5dadc34da8ec6a56dbf21f86cd6dc981e7892359e",
+      "events": 6,
+      "labels": 16,
+      "max_abs_error": 2.220446049250313e-16,
+      "complete_result_equal_excluding_wall_time": true,
+      "direct_seconds": 0.009891416993923485,
+      "isolated_seconds": 0.009860541962552816
+    },
+    {
+      "key": "initial-merge-archived",
+      "database_sha256": "9af36172f9924a3ead6f2214f7ccdcb8ecfa45be4f10fb28191e70242830f3f9",
+      "events": 6,
+      "labels": 21,
+      "max_abs_error": 5.551115123125783e-16,
+      "complete_result_equal_excluding_wall_time": true,
+      "direct_seconds": 0.013685749960131943,
+      "isolated_seconds": 0.013661500008311123
+    }
+  ],
+  "mutations_rejected_by_original_and_isolated": [
+    "archived_prefix_count",
+    "global_cap_count",
+    "missing_candidate",
+    "causal_loss_window",
+    "initial_state_discontinuity"
+  ],
+  "complete_scientific_result_equal_except_elapsed_seconds": true,
+  "synthetic_fixtures_only": true,
+  "production_compact_reader_not_exercised": true,
+  "actual_0030_not_executed": true,
+  "Linux_production_worker_not_executed": true,
+  "full_teacher_accepted": false
+}

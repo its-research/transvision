@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-10-21T15:54:00.911682+00:00",
+  "scope": "Partial disk budget for historical195-event SSH112 execution; not resource admission",
+  "terms": {
+    "runtime_unpacked_bytes": 5334185330,
+    "new_runner_input_archive_copy_bytes": 167431250,
+    "new_runner_manifest_copy_bytes": 29944,
+    "new_runner_bundle_extraction_bytes": 773075834,
+    "witness_plus_archive_coexistence_allowance_bytes": 24877180796
+  },
+  "accounted_future_bytes": 31151903154,
+  "last_observed_free_bytes": 50143621120,
+  "remaining_for_unbounded_items_at_old_observation_bytes": 18991717966,
+  "remaining_unbounded_items": [
+    "Candidate SQLite and journal peak",
+    "Output archive duplication of candidate SQLite and any serial SQLite",
+    "Source copies profiling and logs",
+    "Installer transient peak and filesystem safety headroom",
+    "SQLite temporary files from explicit temp_store=FILE, including actual temp path capacity"
+  ],
+  "existing_wheels_and_staged_inputs_already_in_free_space_observation": true,
+  "current_free_space_requires_refresh": true,
+  "workload_resource_admitted": false,
+  "GPU_started": false,
+  "source_entry_sha256": "b78310e643c0b73326b07fb159f600b2f4b8a8d97230420e46c5c55784d93686",
+  "latest_observed_free_bytes": 50072866816,
+  "latest_free_observed_at": "2026-10-21T16:06:57.605847+00:00",
+  "reference_database_measured_bytes": 770924544,
+  "reference_event_table_allocated_bytes": 424951808,
+  "reference_journal_mode": "delete",
+  "recorded_reference_avoids_second_serial_database": true,
+  "candidate_SQLite_upper_bound_proven": false,
+  "note": "Frozen qualifier uses recorded reference and removes serial execution. Reference database size is measured only; not a proven bound on CUDA candidate or its rollback journal.",
+  "disk_lifetime_review": "sqlite-disk-lifetime-review.json",
+  "remaining_after_accounted_terms_bytes": 18920963662,
+  "temporary_filesystem_readback": "temporary-filesystem-readback.json",
+  "post_install_observation": {
+    "record": "post-install-resource-readback.txt",
+    "sha256": "37b27cbe8da7aec1d8d674aecd223ddd22e6bf167b842cf97ea3806cc0dbaf15",
+    "recorded_at": "2026-10-21T23:57:44.018722+00:00",
+    "disk_free_bytes": 43988914176,
+    "RAM_available_bytes": 13507551232,
+    "swap_free_bytes": 8192,
+    "GPU_compute_processes_reported": 0
+  },
+  "post_install_remaining_known_disk_terms_bytes": 25817717824,
+  "post_install_remaining_for_unbounded_items_bytes": 18171196352,
+  "runtime_installation_now_in_observed_disk_usage": true,
+  "do_not_double_count_runtime_installation": true
+}

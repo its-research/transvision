@@ -1,0 +1,136 @@
+{
+  "observed_at": "2026-11-30T01:41:03.970431+08:00",
+  "delay_ms": 0,
+  "mechanism_receipt_sha256": "8392ed51e8e5f62541d11ef1eca901cb39f45ef6adb39fe09853493f0221a09a",
+  "groups": [
+    {
+      "group": 0,
+      "seed": 1337,
+      "delta_m4_minus_learned_ci": {
+        "AMOTA": -0.1266972214265253,
+        "AMOTP": 0.042677759245652536,
+        "sAMOTA": -0.18752386088068357
+      },
+      "count_decomposition": {
+        "shared_targets": 34,
+        "main_only_targets": [],
+        "m1_only_targets": [
+          "0.875000",
+          "0.900000"
+        ],
+        "matched_target_contributions": {
+          "FP": -0.1370707215379229,
+          "FN": 0.06024459721824374,
+          "IDS": -0.04203666571183042
+        },
+        "unmatched_target_contribution": -0.007834431395015756,
+        "m1_minus_main_AMOTA": -0.1266972214265253
+      },
+      "sources": [
+        {
+          "method": "learned-ci",
+          "metrics": "17cb3b71373a90563858e4928726fe9219ca6def0a8e88ed7d9abbea71cdcac7",
+          "counts": "e52de82e0b0fb5cb821d6cb94c462c790ba6dc72d1bb08a8db6a7619be5592de"
+        },
+        {
+          "method": "m4",
+          "metrics": "0d7ffa5bd7da0d511c763ccc182192ff6c1bb025adb2dcea4455ff388d7eff4f",
+          "counts": "6c9baedb65a4c9899613ce10a39699a2c03772c2b4fe830cfb9842b53c3e8ac6"
+        }
+      ]
+    },
+    {
+      "group": 3,
+      "seed": 2027,
+      "delta_m4_minus_learned_ci": {
+        "AMOTA": -0.09388506954390652,
+        "AMOTP": 0.020706377951878907,
+        "sAMOTA": -0.14683736734087394
+      },
+      "count_decomposition": {
+        "shared_targets": 35,
+        "main_only_targets": [],
+        "m1_only_targets": [
+          "0.900000"
+        ],
+        "matched_target_contributions": {
+          "FP": -0.12697651102835864,
+          "FN": 0.07174400840255896,
+          "IDS": -0.03687100162322162
+        },
+        "unmatched_target_contribution": -0.0017815652948852622,
+        "m1_minus_main_AMOTA": -0.09388506954390652
+      },
+      "sources": [
+        {
+          "method": "learned-ci",
+          "metrics": "7e792bb17d79f991054aa015f19e6b9cf0c8ea7b4e903555903208a1666ed7c1",
+          "counts": "05ca1a2077b72efa9dd07c3150755f1ba524ff2813c211b7173bc91d2523d45a"
+        },
+        {
+          "method": "m4",
+          "metrics": "e1a211ee7180388232c1886029b769307771f793371d959723c4bbfa3f038bc7",
+          "counts": "08aca0c6be7fd321bbc25b639d0cd057378cde2914f13b3ca07c40e3eb40700c"
+        }
+      ]
+    },
+    {
+      "group": 6,
+      "seed": 3407,
+      "delta_m4_minus_learned_ci": {
+        "AMOTA": -0.12206865272605748,
+        "AMOTP": 0.05790428480930476,
+        "sAMOTA": -0.16153958671429058
+      },
+      "count_decomposition": {
+        "shared_targets": 33,
+        "main_only_targets": [],
+        "m1_only_targets": [
+          "0.850000",
+          "0.875000",
+          "0.900000"
+        ],
+        "matched_target_contributions": {
+          "FP": -0.144331455488717,
+          "FN": 0.08987555300932557,
+          "IDS": -0.051341544925045356
+        },
+        "unmatched_target_contribution": -0.016271205321620675,
+        "m1_minus_main_AMOTA": -0.12206865272605748
+      },
+      "sources": [
+        {
+          "method": "learned-ci",
+          "metrics": "86d92b6be14556667c9ce94ffd845f87c14042986e427910d308058bb80500f4",
+          "counts": "5daa8f5998dee1cd5fd31b394bd24c5e05460810f5522f51f9ec934a26897b85"
+        },
+        {
+          "method": "m4",
+          "metrics": "e0033c2acdc3d87f4e7794d347ca78adcc672124b215530dc84d83f40bbcccd7",
+          "counts": "a846028becad197f5075e45e7bac8ae4ee70627b46f3349817eabf7b2f242451"
+        }
+      ]
+    }
+  ],
+  "mean_count_contributions": {
+    "FP": -0.13612622935166618,
+    "FN": 0.07395471954337608,
+    "IDS": -0.04341640408669913,
+    "unmatched_target_contribution": -0.008629067337173897
+  },
+  "paired_seed_descriptive": {
+    "AMOTA": {
+      "mean": -0.1142169812321631,
+      "sample_sd": 0.017759388692408198
+    },
+    "AMOTP": {
+      "mean": 0.04042947400227873,
+      "sample_sd": 0.0187005924650828
+    },
+    "sAMOTA": {
+      "mean": -0.1653002716452827,
+      "sample_sd": 0.020602299689692072
+    }
+  },
+  "complete_all_delays": false
+}

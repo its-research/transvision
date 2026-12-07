@@ -1,0 +1,314 @@
+{
+  "time": 1791603312.861526,
+  "tasks": [
+    {
+      "id": "1b7f24ea882d4534b573e281f4631281",
+      "status": "failed",
+      "last_worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_update": "2026-10-10 02:04:42.682000+00:00",
+      "artifact_count": 6,
+      "progress": []
+    },
+    {
+      "id": "7cd0fdee614e4c92965438a159280d61",
+      "status": "failed",
+      "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_update": "2026-10-10 01:50:13.828000+00:00",
+      "artifact_count": 6,
+      "progress": []
+    },
+    {
+      "id": "bb9fb313fca94978973795cb3fd327e0",
+      "status": "queued",
+      "last_update": "2026-10-08 04:09:36.384000+00:00",
+      "artifact_count": 0,
+      "progress": []
+    },
+    {
+      "id": "dbbd57f63e824689afc9730a5953f09c",
+      "status": "in_progress",
+      "last_worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "last_update": "2026-10-10 03:34:57.283000+00:00",
+      "artifact_count": 0,
+      "progress": [
+        {
+          "time": "2026-10-10T00:22:20.197Z",
+          "completed": 394,
+          "total": 452,
+          "sequence": [
+            "0002"
+          ]
+        },
+        {
+          "time": "2026-10-10T00:21:14.925Z",
+          "completed": 393,
+          "total": 452,
+          "sequence": [
+            "0002"
+          ]
+        },
+        {
+          "time": "2026-10-10T00:20:19.670Z",
+          "completed": 392,
+          "total": 452,
+          "sequence": [
+            "0002"
+          ]
+        }
+      ]
+    }
+  ],
+  "A100_workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "next_task": {
+            "id": "bb9fb313fca94978973795cb3fd327e0",
+            "name": "RBF seed2027 authorized exact-original 8xA100 rerun 20261008"
+          },
+          "num_tasks": 1
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "b7032738f7ad4a2398d3ac27e44a6b10",
+        "name": "GTR-vehiclekptdet-640-20261010-12kpt-alldata",
+        "running_time": 4117000,
+        "last_iteration": 0
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "89e373577c9341ad8d5a6fcb16560931",
+        "name": "GTR-vehiclekptdet-640-20261009-8kpt-alldata-v1-loss-0.5-smalldata",
+        "running_time": 4334000,
+        "last_iteration": 0
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "workers": [
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  8.164062738418579,
+                  8.63393759727478,
+                  6.768937528133392,
+                  3.2723124781623483,
+                  6.199749827384949
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  8.86799955368042,
+                  9.378499984741211,
+                  7.81000018119812,
+                  5.429499864578247,
+                  8.619999885559082
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  40231.912109375,
+                  40152.375,
+                  40342.892578125,
+                  39770.205078125,
+                  41812.611328125
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  19.440250158309937,
+                  19.97712516784668,
+                  18.563437461853027,
+                  16.409124970436096,
+                  17.186000108718872
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  94.78399658203125,
+                  94.36050033569336,
+                  95.95750045776367,
+                  96.53300094604492,
+                  97.39700317382812
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  26776.326171875,
+                  26786.958984375,
+                  26769.056640625,
+                  26756.2587890625,
+                  26779.59375
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  11.339250087738037,
+                  11.535624980926514,
+                  7.3147499561309814,
+                  0.0,
+                  5.191874980926514
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  8.821000099182129,
+                  9.411499977111816,
+                  7.809500217437744,
+                  5.438000202178955,
+                  8.608999729156494
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  40241.607421875,
+                  40189.119140625,
+                  40348.09375,
+                  39777.296875,
+                  41755.916015625
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  7.109375,
+                  6.067875146865845,
+                  6.129875183105469,
+                  6.089250087738037,
+                  7.9665000438690186
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  9.108500003814697,
+                  9.282500267028809,
+                  7.5945000648498535,
+                  5.504999876022339,
+                  8.776999950408936
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  40250.376953125,
+                  40180.0625,
+                  40338.416015625,
+                  39720.94140625,
+                  42042.640625
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

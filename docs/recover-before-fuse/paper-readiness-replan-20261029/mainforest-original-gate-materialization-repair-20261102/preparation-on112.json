@@ -1,0 +1,52 @@
+{
+  "at": "2026-11-02T06:31:36.498447+08:00",
+  "failure_task": "fb8dc175d0cb45f3bc8903a9cd6efebc",
+  "failure_before_numeric": true,
+  "job_gate_files": 5,
+  "job_gate_bytes": 18905,
+  "all_packaged_gate_bytes_match_original_manifest": true,
+  "controls": [
+    "original missing-path failure reproduced with packaged files",
+    "actual five packaged original receipts materialized and frozen binding passed",
+    "identical existing receipts retained",
+    "different existing receipt rejected without overwrite",
+    "packaged receipt tamper rejected gate",
+    "packaged receipt tamper rejected action_gate",
+    "packaged receipt tamper rejected own_gate",
+    "packaged receipt tamper rejected feature_gate",
+    "packaged receipt tamper rejected capacity_gate",
+    "reject absolute",
+    "reject parent",
+    "reject wrong_original_path",
+    "reject missing_role",
+    "reject duplicate_path",
+    "symlink destination rejected"
+  ],
+  "control_count": 15,
+  "unchanged_original_binding_function_SHA256": "9e0cf0c2661ad1ad2987096dfbbdb697a1363ef14facc65de0e37efa6bd8ad9d",
+  "bootstrap_original_AST_restored_after_removing_materialization_only": true,
+  "original_published_packages_unchanged": true,
+  "original_CPU_RAM_GPU_storage_numeric_and_tolerance_gates_retained": true,
+  "files": [
+    {
+      "name": "split-bootstrap-original-gates-repair-20261102.py",
+      "bytes": 18125,
+      "sha256": "b398421c7496f467da1b93b432572f0f2d719f21956df21e87b3ceda9257612a"
+    },
+    {
+      "name": "dispatch_original_gate_repair_once_20261102.py",
+      "bytes": 8019,
+      "sha256": "e55dda70475a99b3a1068a75e288e42d955c16bdfeec9529c2757bb453ffb228"
+    },
+    {
+      "name": "collect_original_gate_repair_outputs_20261102.py",
+      "bytes": 10321,
+      "sha256": "1335a2b27f723723be62536661506fb302ba17978360fa39b7084dd7bce6d7ac"
+    }
+  ],
+  "retry_authorized": false,
+  "retry_attempt_used": 0,
+  "new_package_publication_required": false,
+  "all_old_failure_evidence_preserved": true,
+  "Mac_computation": false
+}

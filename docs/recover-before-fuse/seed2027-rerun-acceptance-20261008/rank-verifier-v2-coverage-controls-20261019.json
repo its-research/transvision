@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-10-19T01:42:49.179922+00:00",
+  "kind": "rank_verifier_coverage_regression",
+  "baseline_verifier_sha256": "75aaf30214ca8c8f62acf18b041533484dd8162dad4f8dcbaf1c9b424bbac112",
+  "candidate_verifier_sha256": "777894c73bb9d33e8cf19ff2f3e333e6230ac6138881c134f7aa16e83dd4a768",
+  "test_sha256": "8cfd875dda334ffb8b8eaf2cf3510bf8b892d6c2c0f31531b9458d0f4554b535",
+  "command": "python3 docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/check_rank_v2_coverage_candidate.py",
+  "exit_code": 0,
+  "controls": [
+    "valid complete pipeline passes",
+    "orphan factor index99: old passes, V2 rejects and preserves scratch",
+    "NULL factor index: old passes, V2 rejects and preserves scratch",
+    "event ordinal7 instead of0: old passes, V2 rejects and preserves scratch"
+  ],
+  "tolerance_unchanged": true,
+  "scientific_acceptance": false,
+  "real_archive_processed": false,
+  "deployed": false,
+  "remaining_gates": [
+    "qualified runtime and input bytes on execution host",
+    "bind V2 source in a newly reviewed execution contract",
+    "full real eight-rank verification",
+    "independent forest state/recovery semantics and metrics"
+  ]
+}

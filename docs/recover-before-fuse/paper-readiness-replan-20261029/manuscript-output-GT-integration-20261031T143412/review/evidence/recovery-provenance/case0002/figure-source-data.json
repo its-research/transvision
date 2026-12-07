@@ -1,0 +1,101 @@
+{
+  "at": "2026-10-31T01:18:58.896326+08:00",
+  "kind": "fixed0002_recorded_class_historical_support_membership_only_v1",
+  "sources": {
+    "byte_readback": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-fixed0002-downstream-byte-readback-20261031/readback-20261031T0104/source-byte-readback.json",
+      "bytes": 347697,
+      "sha256": "d06c833ce66046c9c65a18f41ad9e0929f0fb396aed7cfa44bc6b214d6029f10"
+    },
+    "analysis": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-fixed0002-downstream-byte-readback-20261031/readback-20261031T0104/downstream-output-and-lineage-analysis.json",
+      "bytes": 12302,
+      "sha256": "60502358e8881d928430d6bb6103342c7c55e5166ced98f337a74dbaa715f123"
+    },
+    "integer_lineage": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-fixed0002-downstream-byte-readback-20261031/readback-20261031T0104/selected-root-lineage.json",
+      "bytes": 26503,
+      "sha256": "4d07178fb9672cb32db356c7f1b1ec452a13c97e9c825e89f0431c1438cc2cac"
+    },
+    "independent_SQL_readback": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-fixed0002-downstream-byte-readback-20261031/readback-20261031T0104/independent-SQL-lineage-and-output-readback.json",
+      "bytes": 1889,
+      "sha256": "9072e9ef98fc04ef7dde0b168b7b00338c168c83b2f0949bf5cb0dc0af3e3653"
+    }
+  },
+  "original_support_predicate": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/F-fixed0002-event3-support-enumeration-20261029/audit_support.py",
+    "bytes": 15666,
+    "sha256": "1b59d9176dabba0f50bd14647e535fb794e5bf0b7751aad803b75822e570b87e"
+  },
+  "clauses_match_exact_previous_component_members": [
+    38,
+    39
+  ],
+  "matrix": [
+    {
+      "keep_C38": false,
+      "keep_C39": false,
+      "recorded_main_class_in_history_support": true,
+      "recorded_off_class_in_history_support": true,
+      "counterfactual_replay_executed": false
+    },
+    {
+      "keep_C38": true,
+      "keep_C39": false,
+      "recorded_main_class_in_history_support": false,
+      "recorded_off_class_in_history_support": true,
+      "counterfactual_replay_executed": false
+    },
+    {
+      "keep_C38": false,
+      "keep_C39": true,
+      "recorded_main_class_in_history_support": false,
+      "recorded_off_class_in_history_support": true,
+      "counterfactual_replay_executed": false
+    },
+    {
+      "keep_C38": true,
+      "keep_C39": true,
+      "recorded_main_class_in_history_support": false,
+      "recorded_off_class_in_history_support": true,
+      "counterfactual_replay_executed": false
+    }
+  ],
+  "same_result_with_frozen_supports_function": true,
+  "membership_evaluations": 8,
+  "cells_describe_recorded_classes_only": true,
+  "counterfactual_posterior_action_or_output_not_computed": true,
+  "same_prestate_causal_effect_or_GT_quality_gain_proven": false,
+  "new_qualified_sequences": 0,
+  "full_F_or_A_K_complete": false,
+  "observed": {
+    "event3": {
+      "event": 3,
+      "frame": "000413",
+      "main_predictions": 28,
+      "off_predictions": 28,
+      "complete_prediction_bytes_equal": true,
+      "component39_selected_history_differs": true
+    },
+    "event4": {
+      "event": 4,
+      "frame": "000414",
+      "merged_predecessors": [
+        38,
+        39
+      ],
+      "main_predictions": 34,
+      "off_predictions": 38,
+      "changed_common_track_payloads": 2,
+      "fields": [
+        "mean",
+        "covariance",
+        "score"
+      ],
+      "preserves_component39_prior_history_both_sides": true,
+      "component38_history_also_changes": true
+    }
+  },
+  "caption_claim_limit": "Pure historical-support membership of already recorded classes, not counterfactual replay outputs, posterior values, causal identification or GT quality."
+}

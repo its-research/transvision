@@ -1,0 +1,60 @@
+{
+  "at": "2026-10-29T15:32:41.614688+08:00",
+  "platform_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T152850.json",
+    "bytes": 319378,
+    "sha256": "8d343d6c4e09565065ecefd9f6236b88b95fc78f16c3a84b69a9ab7f20e1bd3d"
+  },
+  "active_worker_bindings": [
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 27,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 87552000
+      },
+      "physical_gpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 42,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 175757000
+      },
+      "physical_gpus": [
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "occupied_physical_gpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "idle_candidate_four_card_groups": [],
+  "hardware_environment_admitted": false,
+  "new_mainforest_attempt_started": false,
+  "route": "A100 through ClearML only",
+  "external_jobs_changed": false,
+  "note": "Empty worker records do not override overlapping whole-machine bindings. Free physical groups still need fresh environment admission."
+}

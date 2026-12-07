@@ -1,0 +1,42 @@
+{
+  "at": "2026-10-30T18:23:32.749710+08:00",
+  "raw_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/physical-workers-observation-20261030T182332.json",
+    "bytes": 3498,
+    "sha256": "0ad2e755b8decc8745d946de90c4540eb0dd636b9bfe1a32dd46a423801c1722"
+  },
+  "active_allocations": [
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": "f445ea5c48594506ad227cc34ed8e37d",
+      "reserved_card_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": "92a82e0782c1499987fb9e9fcbbea248",
+      "reserved_card_indices": [
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "front4_reserved_by_whole_worker": true,
+  "rear4_reserved_by_whole_worker_and_rear_worker": true,
+  "available_nonoverlapping_four_card_groups": [],
+  "actual_GPU_utilization_not_measured": true,
+  "allocation_intersection_is_reservation_not_new_hardware_UUID_probe": true,
+  "actual_container_UUID_and_environment_gate_still_required_if_future_idle": true,
+  "new_task_enqueued": false,
+  "existing_task_mutations": 0
+}

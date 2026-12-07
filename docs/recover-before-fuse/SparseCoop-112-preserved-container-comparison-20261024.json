@@ -1,0 +1,50 @@
+{
+  "at": "2026-10-24T04:25:47.518852+08:00",
+  "host": "10.100.35.112",
+  "image_id": "sha256:85525aefed5d9a5d5f6d72d7853f1a9ba3744206c889c767a8dfac8202c1d2ab",
+  "executable": "/opt/cooptrack/bin/python",
+  "python": "3.8.20",
+  "distribution_metadata": {
+    "torch": "1.9.1+cu111",
+    "torchvision": "0.10.1+cu111",
+    "mmcv-full": "1.4.0",
+    "mmdet": "2.14.0",
+    "numpy": "1.19.5",
+    "nuscenes-devkit": "1.1.9"
+  },
+  "mismatches": {
+    "torch": {
+      "installed": "1.9.1+cu111",
+      "author_required": "1.13.0+cu116"
+    },
+    "torchvision": {
+      "installed": "0.10.1+cu111",
+      "author_required": "0.14.0+cu116"
+    },
+    "mmcv-full": {
+      "installed": "1.4.0",
+      "author_required": "1.7.1"
+    },
+    "mmdet": {
+      "installed": "2.14.0",
+      "author_required": "2.28.2"
+    },
+    "numpy": {
+      "installed": "1.19.5",
+      "author_required": "1.23.5"
+    },
+    "nuscenes-devkit": {
+      "installed": "1.1.9",
+      "author_required": "1.1.10"
+    }
+  },
+  "inspection_exit_code": 0,
+  "inspection_scope": "Read-only disposable container queried distribution metadata only; no model or CUDA execution. Container automatically removed.",
+  "qualified_for_sparsecoop": false,
+  "mutated_image_or_host_environment": false,
+  "resource_caps_applied": false,
+  "required_preparation": "Separate author Python3.8.20 / CUDA11.6 environment; retain CoopTrack image untouched. Full original environment.yaml and requirement.txt remain authoritative; six key pins alone are not a complete environment lock.",
+  "original_environment_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-SparseCoop-complete-native-source-20261006T230625589928Z/SparseCoop/author-source/environment.yaml",
+  "original_environment_sha256": "e2870e26d7568f17fccc07f320d53909aea561867a40cff0da3189fe87d15d9c",
+  "model_probe_rerun_performed": false
+}

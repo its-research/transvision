@@ -1,0 +1,31 @@
+{
+  "prepared_at": "2026-10-11T05:48:02.518523+00:00",
+  "builder_sha256": "706cee1dbdfe28fda469d733842e7b6e1847be98125937ca960e93bc8b41013c",
+  "model": {
+    "kind": "synthetic_past_observation_motion_potential_v1",
+    "birth_log_potential": -3.0,
+    "xy_variance": 0.4,
+    "candidate_rule": "latest strictly earlier observed frame per source plus earlier-index different-source observations in current frame; no identity labels, distance truncation, or future rows",
+    "normalization": "per-row log-softmax",
+    "learned_checkpoint": false,
+    "real_tracking_model_qualification": false
+  },
+  "cases": [
+    {
+      "case": "physical_path_crossing",
+      "rows": 84,
+      "input_sha256": "61a427e3b51ffef1a33bc10f2c71a7cd65c90c337c942e01254d9af8938a8f65",
+      "factor_sha256": "f47cb441aae41541e41300936cc07390766d3aabda3730e36030e3cfd989fd26",
+      "maximum_choices": 7
+    },
+    {
+      "case": "geometric_occlusion_reappearance",
+      "rows": 69,
+      "input_sha256": "0c499edd8c1b3918e42e7c28da6682c39d360afeaf30a42a78f5e2350a7356cb",
+      "factor_sha256": "0e03fe7a64e450dfe3071deb42c2e7ad28f8cc5a09527a1dab4f239a75473b8d",
+      "maximum_choices": 7
+    }
+  ],
+  "independent_factor_verification_pending": true,
+  "full_F_acceptance": false
+}

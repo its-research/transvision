@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "cases": 395,
+  "results": [
+    {
+      "indexed": false,
+      "seconds": 1.7297532251104712
+    },
+    {
+      "indexed": true,
+      "seconds": 0.007205612026154995
+    }
+  ],
+  "output_sha256": "8afc59ce2efd7e076e5cd99cdd437dea367122117ed2b2d5faef113bdb1d43e6",
+  "original_plan": [
+    [
+      4,
+      0,
+      0,
+      "SEARCH m USING INDEX sqlite_autoindex_component_members_1 (component=? AND local_i<?)"
+    ],
+    [
+      12,
+      0,
+      0,
+      "SEARCH o USING INTEGER PRIMARY KEY (rowid=?)"
+    ]
+  ],
+  "indexed_plan": [
+    [
+      5,
+      0,
+      0,
+      "SEARCH o USING COVERING INDEX observation_slots (source=? AND frame=?)"
+    ],
+    [
+      13,
+      0,
+      0,
+      "SEARCH m USING INDEX sqlite_autoindex_component_members_2 (component=? AND global_i=?)"
+    ],
+    [
+      27,
+      0,
+      0,
+      "USE TEMP B-TREE FOR ORDER BY"
+    ]
+  ]
+}

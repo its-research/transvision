@@ -1,0 +1,46 @@
+{
+  "at": "2026-10-26T20:03:58.200720+08:00",
+  "scope": "Storage accounting and optimization candidate; no remote execution or cleanup",
+  "sources": {
+    "/Volumes/Data/test/recover-before-fuse/teacher3407-hotpath-gpu4-7-20261023/report-name-fix/reuse-report-fix/numeric-112-source-package-v4-20261025/retained-storage-accounting-known45-20261026.json": "63940d01b1ac9eefa42165dd603f92ff308440a223c66e5b735b8b9e2124822a",
+    "/Volumes/Data/test/recover-before-fuse/teacher3407-hotpath-gpu4-7-20261023/report-name-fix/reuse-report-fix/sealed-sequence-readback/sequence0093/full-sequence-byte-readback.json": "7e0984b4a1285baabccbb9fca55c3c3eff9d7b22d908643ad1ec1a9e81fe475a",
+    "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/package-and-budget.json": "1934eb16dbb1df259df8cdcf1f9aebab0d644ef09cfc5d7600a6d170fe5bb687"
+  },
+  "teacher46": {
+    "sequence_count": 46,
+    "canonical_archive_bytes": 34462060721,
+    "expanded_bytes": 125328536977,
+    "retain_all_input_bytes": 159790597698,
+    "one_sequence_staged_input_lower_bound_bytes": 17005412064,
+    "canonical_plus_one_sequence_lower_bound_bytes": 51467472785,
+    "potential_duplicate_input_reduction_bytes": 108323124913,
+    "not_execution_admission": true,
+    "excluded": [
+      "existing copies and other experiments",
+      "runtime/reference bundles",
+      "oracle temporary files and journals",
+      "reports and transfer overlap",
+      "host safety reserve"
+    ],
+    "proposed_lifecycle": [
+      "Keep canonical archives and all evidence on Mac external disk",
+      "Use one uniquely owned staging directory on 112 per sequence",
+      "Run unchanged frozen independent oracles and original tolerances",
+      "Copy result and evidence back and verify complete SHA before eligibility to release disposable staging copies",
+      "On any failure retain staging and stop dispatch; no automatic retry",
+      "No cleanup implemented or executed; source archives and existing results preserved"
+    ]
+  },
+  "mainforest": {
+    "old_combined_free_floor_bytes": 1044896080039,
+    "candidate_combined_free_floor_bytes": 587205940002,
+    "reduction_bytes": 457690140037,
+    "root_floor_bytes": 474870010671,
+    "work_floor_bytes": 112335929331,
+    "teacher_reserve_counted_once_bytes": 454501766510,
+    "remote_admission_pending": true,
+    "publication_retry_authorization_pending": true
+  },
+  "source_deleted": false,
+  "live_tasks_modified": false
+}

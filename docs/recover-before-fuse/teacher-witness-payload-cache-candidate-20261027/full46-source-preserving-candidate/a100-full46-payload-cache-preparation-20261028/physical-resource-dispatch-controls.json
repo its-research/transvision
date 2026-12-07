@@ -1,0 +1,46 @@
+{
+  "at": "2026-10-28T10:35:47.755238+08:00",
+  "scope": "synthetic worker/queue metadata controls only",
+  "dispatcher_SHA": "6829b153775a5bbfed9af2c5d2a2222415bf7ac964ea7a94bc52ba6ffc915275",
+  "checks": [
+    {
+      "name": "one_free_disjoint_four_card_group_accepts",
+      "expected_success": true,
+      "observed_success": true
+    },
+    {
+      "name": "both_four_card_groups_busy_rejected",
+      "expected_success": false,
+      "observed_success": false
+    },
+    {
+      "name": "eight_card_physical_overlap_rejected",
+      "expected_success": false,
+      "observed_success": false
+    },
+    {
+      "name": "stale_worker_rejected",
+      "expected_success": false,
+      "observed_success": false
+    },
+    {
+      "name": "queued_work_blocks_submission",
+      "expected_success": false,
+      "observed_success": false
+    },
+    {
+      "name": "other_free_group_accepts_without_touching_existing_training",
+      "expected_success": true,
+      "observed_success": true
+    },
+    {
+      "name": "both_groups_empty_accepts_any_group",
+      "expected_success": true,
+      "observed_success": true
+    }
+  ],
+  "all_checks_passed": true,
+  "ClearML_contacted": false,
+  "numeric_executed": false,
+  "existing_tasks_modified": false
+}

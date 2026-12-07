@@ -1,0 +1,37 @@
+{
+  "at": "2026-10-30T11:34:24.675033+08:00",
+  "probe_task": "44d3402a829c40a8ba2e2ec24c4b010b",
+  "platform_state": "completed",
+  "artifact": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-preparation-20261030/first-platform-observation-20261030T1122/original-metadata-artifact.json",
+    "bytes": 34921,
+    "sha256": "16534207b75cfbddd41c26e3580efe5aaaba816f42ab0118949a8190042db31c"
+  },
+  "registered_full_SHA_readback": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-preparation-20261030/first-platform-observation-20261030T1122/complete-metadata-SHA-readback.json",
+    "bytes": 630,
+    "sha256": "0f48f3cca58d8c1f3215bccc162ed0c5198d65d7b34fe1e4ef1a6a3fd5614a17"
+  },
+  "matched_teacher_processes": 8,
+  "observed_sample_wall_seconds": 5.002379396930337,
+  "all_process_CPU_delta_seconds": 40.019999999999996,
+  "equivalent_total_cores": 8.000192873127114,
+  "host_MemAvailable": 257893830656,
+  "all_target_affinity_counts": [
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112,
+    112
+  ],
+  "actual_CPU_quota_proven": false,
+  "first_unset_cgroup_field": "same_cgroup_namespace_as_host_init",
+  "failure_stage_localized_to": "auxiliary namespace-link comparison before mount/quota file loop",
+  "interpretation": "Task completed and CPU observation collected, but quota evidence missing. Auxiliary permission handling prematurely skipped readable quota paths; no retry authorized by original once grant.",
+  "teacher_task_changes": 0,
+  "scope_completion": "partial metadata only",
+  "automatic_retry": false
+}

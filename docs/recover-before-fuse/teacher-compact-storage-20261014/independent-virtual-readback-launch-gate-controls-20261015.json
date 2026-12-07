@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-10-15T05:24:59.469006+00:00",
+  "scope": "generated remote admission controls on local small filesystem fixtures only",
+  "tests_passed": 7,
+  "test_command": "python3 -m unittest check_independent_virtual_readback_launch_gate.Controls -v",
+  "source_pins": {
+    "launch_independent_virtual_readback_ssh112.py": "0c51fe3482bad41c3ef135b515ef7b5203fa1ce44d17414e4b19a97f6d392c3f",
+    "check_independent_virtual_readback_launch_gate.py": "2ab7e5fe1618778c8e58c6103fc3c87bc6d95420635614343a7f077a6df02423"
+  },
+  "controls": [
+    "completed matching producer",
+    "live producer rejection",
+    "strict positive integer original8GiB bounds",
+    "stored bytes and proof SHA mismatch rejection",
+    "failed producer and unreleased scratch rejection",
+    "bounded metadata rejection before read",
+    "metadata symlink rejection"
+  ],
+  "producer_live_code_changed": false,
+  "deployment_ready": false,
+  "scientific_acceptance": false,
+  "full_teacher_target_acceptance": false
+}

@@ -1,0 +1,80 @@
+{
+  "reports": [
+    {
+      "case": "physical_path_crossing",
+      "all_legal_partitions": 1657,
+      "full_posterior_optimal_legal_risk": 0.03556940488317506,
+      "active_candidates": [
+        {
+          "handle": 21,
+          "risk": 0.03556940488317506,
+          "regret": 0.0
+        },
+        {
+          "handle": 25,
+          "risk": 0.14871293658878337,
+          "regret": 0.11314353170560831
+        },
+        {
+          "handle": 88,
+          "risk": 0.3810722244198158,
+          "regret": 0.34550281953664075
+        },
+        {
+          "handle": 71,
+          "risk": 0.3810722244198158,
+          "regret": 0.34550281953664075
+        }
+      ],
+      "fallback_risk": 0.5017030517083874,
+      "fallback_regret": 0.4661336468252123,
+      "active_contains_action_below_original_regret_threshold": true,
+      "scope": "Counterfactual actions under saved first-event posterior; not alternative full replay.",
+      "input_sha256": {
+        "input.json": "61a427e3b51ffef1a33bc10f2c71a7cd65c90c337c942e01254d9af8938a8f65",
+        "factors.json": "f47cb441aae41541e41300936cc07390766d3aabda3730e36030e3cfd989fd26",
+        "100000-audit.json": "f94fb032668f84887425020a8dc4e2c4c38a184b0ad853025cad00163d14a3e0",
+        "tracker.sqlite": "e00bf904214f3adea35d2cad0fbf788c6bb2e287dd7e98f46d22305656046f74"
+      }
+    },
+    {
+      "case": "geometric_occlusion_reappearance",
+      "all_legal_partitions": 1657,
+      "full_posterior_optimal_legal_risk": 0.03556940488317506,
+      "active_candidates": [
+        {
+          "handle": 21,
+          "risk": 0.03556940488317506,
+          "regret": 0.0
+        },
+        {
+          "handle": 25,
+          "risk": 0.14871293658878337,
+          "regret": 0.11314353170560831
+        },
+        {
+          "handle": 84,
+          "risk": 0.1516050585260713,
+          "regret": 0.11603565364289625
+        },
+        {
+          "handle": 71,
+          "risk": 0.3810722244198158,
+          "regret": 0.34550281953664075
+        }
+      ],
+      "fallback_risk": 0.5017030517083874,
+      "fallback_regret": 0.4661336468252123,
+      "active_contains_action_below_original_regret_threshold": true,
+      "scope": "Counterfactual actions under saved first-event posterior; not alternative full replay.",
+      "input_sha256": {
+        "input.json": "0c499edd8c1b3918e42e7c28da6682c39d360afeaf30a42a78f5e2350a7356cb",
+        "factors.json": "0e03fe7a64e450dfe3071deb42c2e7ad28f8cc5a09527a1dab4f239a75473b8d",
+        "100000-audit.json": "3d74c36da6c422926fa18487d83a867e144efdfa5976c84401ec0caf49c7c824",
+        "tracker.sqlite": "d40c9951ad0a7ad99afe46be1e674266b9fcd5aa509143c05309dd528c00b9cc"
+      }
+    }
+  ],
+  "full_F_accepted": false,
+  "policy_changed": false
+}

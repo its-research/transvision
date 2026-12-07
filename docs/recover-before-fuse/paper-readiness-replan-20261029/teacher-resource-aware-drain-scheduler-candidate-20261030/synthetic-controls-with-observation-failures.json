@@ -1,0 +1,33 @@
+{
+  "at": "2026-10-30T10:47:11.230124+08:00",
+  "passed": 17,
+  "checks": [
+    "observed resource budget admits prospective24; visible112 alone not selected",
+    "independent bottleneck caps 8",
+    "independent bottleneck caps 4",
+    "independent bottleneck caps 6",
+    "independent bottleneck caps 3",
+    "independent bottleneck caps 2",
+    "unknown or invalid resource rejected {'quota_visibility_complete': False}",
+    "unknown or invalid resource rejected {'quota_chain': []}",
+    "unknown or invalid resource rejected {'quota_chain': ['0 100000']}",
+    "unknown or invalid resource rejected {'available_CPU_budget': 0}",
+    "unknown or invalid resource rejected {'available_disk': 0}",
+    "normal workload each sequence exactly once",
+    "prelaunch drain runs nothing and never claims complete",
+    "mid-run drain preserves all3 in-flight results and launches no remainder",
+    "failure stops further dispatch and preserves other in-flight completions",
+    "unreadable drain observation fails closed without dispatch",
+    "mid-run drain read failure still collects every in-flight result"
+  ],
+  "synthetic_only": true,
+  "resource_values_are_synthetic_not_current_admission": true,
+  "remote_calls": 0,
+  "real_sequence_execution": false,
+  "numerical_oracles_changed": false,
+  "live_scheduler_changed": false,
+  "original_tolerances_unchanged": true,
+  "extra_parallelism_or_speedup_proven": false,
+  "source_sha256": "188a1f11f7f936fc357238df3ce187906953c6202155b8e612ca102bb8d4578e",
+  "checker_sha256": "af4c2d6ad448708bfc0df0ee46239937a5361d224977185236587f58ed04f2c8"
+}

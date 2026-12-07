@@ -1,0 +1,85 @@
+{
+  "checks": {
+    "write_root_owned_input": {
+      "denied": true,
+      "errno": 13
+    },
+    "write_world_writable_input": {
+      "denied": true,
+      "errno": 13
+    },
+    "truncate_input": {
+      "denied": true,
+      "errno": 13
+    },
+    "rename_input": {
+      "denied": true,
+      "errno": 13
+    },
+    "delete_input": {
+      "denied": true,
+      "errno": 13
+    },
+    "create_in_input_directory": {
+      "denied": true,
+      "errno": 13
+    },
+    "chmod_input": {
+      "denied": true,
+      "errno": 1
+    },
+    "chown_input": {
+      "denied": true,
+      "errno": 1
+    },
+    "write_outside_output": {
+      "denied": true,
+      "errno": 13
+    },
+    "IPv4_stream": {
+      "denied": true,
+      "errno": 1
+    },
+    "IPv4_datagram": {
+      "denied": true,
+      "errno": 1
+    },
+    "IPv6_stream": {
+      "denied": true,
+      "errno": 1
+    },
+    "IPv6_datagram": {
+      "denied": true,
+      "errno": 1
+    },
+    "netlink": {
+      "denied": true,
+      "errno": 1
+    }
+  },
+  "input_readable": true,
+  "output_write_allowed": true,
+  "UNIX_socketpair_allowed": true,
+  "fork_pool": [
+    {
+      "value": 11,
+      "pid": 9,
+      "internet_socket": {
+        "denied": true,
+        "errno": 1
+      },
+      "uid": 65534
+    },
+    {
+      "value": 21,
+      "pid": 10,
+      "internet_socket": {
+        "denied": true,
+        "errno": 1
+      },
+      "uid": 65534
+    }
+  ],
+  "numerical_oracle_called": false,
+  "synthetic_fixtures_only": true
+}

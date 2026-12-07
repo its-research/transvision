@@ -1,0 +1,45 @@
+{
+  "stage": "synthetic-success",
+  "actual_child_exit_code": 0,
+  "restrictions": {
+    "landlock_abi": 8,
+    "uid": 65534,
+    "gid": 65534,
+    "before": {
+      "Uid": "0\t0\t0\t0",
+      "Gid": "0\t0\t0\t0",
+      "CapInh": "0000000000000000",
+      "CapPrm": "00000000a80425fb",
+      "CapEff": "00000000a80425fb",
+      "CapAmb": "0000000000000000",
+      "NoNewPrivs": "0",
+      "Seccomp": "2",
+      "Seccomp_filters": "1"
+    },
+    "after": {
+      "Uid": "65534\t65534\t65534\t65534",
+      "Gid": "65534\t65534\t65534\t65534",
+      "CapInh": "0000000000000000",
+      "CapPrm": "0000000000000000",
+      "CapEff": "0000000000000000",
+      "CapAmb": "0000000000000000",
+      "NoNewPrivs": "1",
+      "Seccomp": "2",
+      "Seccomp_filters": "2"
+    },
+    "writable_paths": [
+      "/output",
+      "/dev/shm"
+    ],
+    "non_UNIX_socket_creation_denied": true,
+    "host_security_policy_modified": false,
+    "privileges_added": false,
+    "actual_input_namespace_qualified": false,
+    "numerical_execution": false
+  },
+  "restrictions_parse_error": null,
+  "monotonic_wall_seconds": 0.06641571689397097,
+  "automatic_retry": false,
+  "stdout_SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_SHA256": "aa7b09393cf6302a165614d9a0123ebfa20c5716789ed62c7e7376ddea437a8a"
+}

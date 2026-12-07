@@ -1,0 +1,31 @@
+{
+  "observed_at": "2026-10-19T01:29:04.855976+00:00",
+  "kind": "conditional_guard_local_candidate_controls",
+  "observer_tests_passed": 3,
+  "guard_flow_tests_passed": 2,
+  "source_sha256": {
+    "eta_guard_observation_candidate.py": "2023ca6bedec3ddad78af1d9aaff41aec81ec8332d85a98ab52e6c18d3495935",
+    "conditional_container_wall_guard_candidate.py": "51489956dc9aac27933e5d4b40606700ff3adae6c1015ac7c781860d183a192a",
+    "test_eta_guard_observation_candidate.py": "c47e8915c378d591e2722a69905ef14d3500e2520c08b9c8701e1ca8a7b8b347",
+    "test_conditional_container_wall_guard_candidate.py": "72b63563b64d28239dcfcd0c312c13bc6f293c321bbedc85208be96998611158"
+  },
+  "evidence_scope": "Real local durable checkpoints; guard flow with mocked Docker identity/process/timing/actions",
+  "verified": [
+    "Reader restart retains independently stored head",
+    "Producer rollback rejected after restart",
+    "Corrupt checkpoint refused",
+    "Absent log does not claim process terminal",
+    "Supported ETA allows wait beyond original deadline",
+    "Unsupported extension targets only original bound container in mocked flow"
+  ],
+  "remaining": [
+    "Production supervisor must stop imposing independent four-hour deadline",
+    "Job alarm replacement must match conditional policy",
+    "Linux lifecycle controls with real process identity and log updates",
+    "Frozen production log limits and source pins"
+  ],
+  "remote_mutation": false,
+  "existing_guard_changed": false,
+  "deployment_ready": false,
+  "scientific_acceptance": false
+}

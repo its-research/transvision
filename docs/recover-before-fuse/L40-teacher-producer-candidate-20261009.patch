@@ -1,0 +1,80 @@
+--- original/bootstrap.py
++++ L40-teacher-producer-candidate-20261009.py
+@@ -48,17 +48,17 @@
+  for name in ('transvision','transvision.models','transvision.models.event_track_v2x'):
+   m=types.ModuleType(name);m.__path__=[str(root.joinpath(*name.split('.')))];sys.modules[name]=m
+ 
+-def work(rank,base_raw,plan):
++def work(rank,base_raw,plan,physical_device):
+  import torch,numpy as np
+- base=Path(base_raw);packages(base/'source');torch.set_num_threads(1);torch.cuda.set_device(rank);torch.set_float32_matmul_precision('highest');torch.backends.cuda.matmul.allow_tf32=False;torch.backends.cudnn.allow_tf32=False
+- capability=torch.cuda.get_device_capability(rank);assert 'sm_'+str(capability[0])+str(capability[1]) in torch.cuda.get_arch_list(), 'native GPU architecture required';props=torch.cuda.get_device_properties(rank);assert str(getattr(props,'uuid','unavailable')) not in ('unavailable','None')
++ base=Path(base_raw);packages(base/'source');torch.set_num_threads(1);torch.cuda.set_device(physical_device);torch.set_float32_matmul_precision('highest');torch.backends.cuda.matmul.allow_tf32=False;torch.backends.cudnn.allow_tf32=False
++ capability=torch.cuda.get_device_capability(physical_device);assert 'sm_'+str(capability[0])+str(capability[1]) in torch.cuda.get_arch_list(), 'native GPU architecture required';props=torch.cuda.get_device_properties(physical_device);assert str(getattr(props,'uuid','unavailable')) not in ('unavailable','None')
+  from transvision.models.event_track_v2x.forest_cache_stream import VerifiedForestCache
+  from transvision.models.event_track_v2x.forest_training_checkpoint import load_identity_checkpoint
+  from transvision.models.event_track_v2x.forest_training_data import frozen_cache_identity
+  from transvision.models.event_track_v2x.forest_tracking import PaperForestTrackingConfig
+  from transvision.models.event_track_v2x.paper_protocol import PaperProtocol
+  from transvision.models.event_track_v2x.exclusive_witness_paper_runtime import replay,default_configuration
+- config=plan['configuration'];assert config==default_configuration(plan['method'],allocation='teacher',width=4);cache=VerifiedForestCache(base/plan['cache_relative_root'],plan['cache_manifest']['sha256']);scorer,ck=load_identity_checkpoint(base/'checkpoint',plan['checkpoint']['sha256'],config=PaperForestTrackingConfig(**config['state']),device='cuda:'+str(rank))
++ config=plan['configuration'];assert config==default_configuration(plan['method'],allocation='teacher',width=4);cache=VerifiedForestCache(base/plan['cache_relative_root'],plan['cache_manifest']['sha256']);scorer,ck=load_identity_checkpoint(base/'checkpoint',plan['checkpoint']['sha256'],config=PaperForestTrackingConfig(**config['state']),device='cuda:'+str(physical_device))
+  assert frozen_cache_identity(cache)==ck['frozen_cache_identity'] and ck['seed']==plan['seed'] and ck['row_protocol']['candidate_protocol']=='rbf-all-class-top64-v1'
+  bound={'candidate_protocol':'rbf-all-class-top64-v1','dataset':'spd','fit_split':'train','checkpoint_sha256':plan['checkpoint']['sha256'],'model_sha256':ck['model_sha256'],'seed':ck['seed'],'frozen_cache_identity':ck['frozen_cache_identity']}
+  event_asset=json.loads((base/'events.json').read_text());assert event_asset['cache_manifest_sha256']==cache.manifest_sha256;events=event_asset['events'];seqs=sorted(event_asset['origin_us_by_sequence'])[rank::plan['world_size']];expected={}
+@@ -66,7 +66,7 @@
+   for line in (base/f'forward-{i}.jsonl').open():
+    r=json.loads(line)
+    if r['sequence_id'] in seqs:expected.setdefault(r['sequence_id'],[]).append(r)
+- report={'rank':rank,'seed':plan['seed'],'method':plan['method'],'torch':torch.__version__,'numpy':np.__version__,'python':sys.version,'platform':platform.platform(),'world_size':plan['world_size'],'gpu_uuid':str(props.uuid),'capability':list(capability),'native_architectures':torch.cuda.get_arch_list(),'device':torch.cuda.get_device_name(rank),'CUDA':torch.version.cuda,'TF32_matmul':torch.backends.cuda.matmul.allow_tf32,'TF32_cudnn':torch.backends.cudnn.allow_tf32,'sequences':[],'events_committed':0,'all_sequences_completed':False,'paper_performance_complete':False};start=time.monotonic();out=base/f'rank-{rank}';out.mkdir()
++ report={'rank':rank,'physical_device':physical_device,'seed':plan['seed'],'method':plan['method'],'torch':torch.__version__,'numpy':np.__version__,'python':sys.version,'platform':platform.platform(),'world_size':plan['world_size'],'gpu_uuid':str(props.uuid),'capability':list(capability),'native_architectures':torch.cuda.get_arch_list(),'device':torch.cuda.get_device_name(physical_device),'CUDA':torch.version.cuda,'TF32_matmul':torch.backends.cuda.matmul.allow_tf32,'TF32_cudnn':torch.backends.cudnn.allow_tf32,'sequences':[],'events_committed':0,'all_sequences_completed':False,'paper_performance_complete':False};start=time.monotonic();out=base/f'rank-{rank}';out.mkdir()
+  with torch.inference_mode():
+   for sequence in seqs:
+    selected=[e for e in events if e['sequence_id']==sequence];destination=out/sequence;error=None;receipt=None
+@@ -121,9 +121,18 @@
+  for key,record in WITNESS_ADMISSION['registered_artifacts'].items():
+   assert witness.artifacts[key].hash==record['sha256'] and witness.artifacts[key].size==record['bytes']
+ 
++def logical_rank_entry(process_index,rank,base_raw,plan,physical_device):
++ assert process_index==0
++ work(rank,base_raw,plan,physical_device)
++
++def start_logical_rank(torch,rank,base,plan,physical_device):
++ return torch.multiprocessing.spawn(logical_rank_entry,args=(rank,str(base),plan,physical_device),nprocs=1,join=False)
++
+ def main():
+  import torch
+- task=Task.init(project_name='Thesis/Recover-Before-Fuse/Inference',task_name='final-refit capacity raw-witness full-train teacher candidate',reuse_last_task_id=False,auto_connect_frameworks=False,auto_connect_arg_parser=False,output_uri=FILES_SERVER);p=task.get_parameters();plan=json.loads(p['General/plan']);assert hashlib.sha256(canonical(plan)).hexdigest()==p['General/recipe_sha256'];assert sha(Path(__file__))==plan['bootstrap_sha256'];assert plan['artifact_files_host']==FILES_SERVER;assert plan['world_size'] in (4,8) and torch.cuda.device_count()==plan['world_size']
++ task=Task.init(project_name='Thesis/Recover-Before-Fuse/Inference',task_name='final-refit capacity raw-witness full-train teacher candidate',reuse_last_task_id=False,auto_connect_frameworks=False,auto_connect_arg_parser=False,output_uri=FILES_SERVER);p=task.get_parameters();plan=json.loads(p['General/plan']);assert hashlib.sha256(canonical(plan)).hexdigest()==p['General/recipe_sha256'];assert sha(Path(__file__))==plan['bootstrap_sha256'];assert plan['artifact_files_host']==FILES_SERVER;assert plan['world_size'] in (4,8) and torch.cuda.device_count()==3
++ assert plan['L40_scheduler_qualified'] is True and plan['L40_resource_contract_qualified'] is True
++ assert all('L40' in torch.cuda.get_device_name(i) for i in range(3))
+  base=Path('rbf-final-refit-capacity-witness-teacher').absolute();base.mkdir();started=time.monotonic();failure=None
+  try:
+   teacher_admission(plan,base)
+@@ -146,7 +155,25 @@
+   assert sha(roots[0]/'manifest.json')==sha(base/'cache_manifest');(base/'checkpoint').rename(base/'checkpoint.json');ck=json.loads((base/'checkpoint.json').read_text());root=base/'checkpoint';root.mkdir();(base/'checkpoint.json').rename(root/'checkpoint.json');weights=list((base/'weights-unpack').rglob('weights.pt'));assert len(weights)==1 and sha(weights[0])==ck['weights']['sha256'];assert ck['weights']['path']=='weights.pt';weights[0].rename(root/'weights.pt');(base/'events').rename(base/'events.json')
+   ev=json.loads((base/'events.json').read_text());assert len(ev['events'])==7445 and len(ev['origin_us_by_sequence'])==46
+   for i,spec in enumerate(plan['forward_outputs']):fetch(spec,base/f'forward-{i}.jsonl')
+-  torch.multiprocessing.spawn(work,args=(str(base),plan),nprocs=plan['world_size'],join=True)
++  for wave_start in range(0,plan['world_size'],3):
++   contexts=[]
++   try:
++    for rank in range(wave_start,min(wave_start+3,plan['world_size'])):
++     contexts.append(start_logical_rank(torch,rank,base,plan,rank-wave_start))
++    pending=list(contexts)
++    while pending:
++     pending=[context for context in pending if not context.join(timeout=0)]
++     if pending:time.sleep(0.25)
++   finally:
++    for context in contexts:
++     for process in context.processes:
++      if process.is_alive():
++       process.terminate()
++    for context in contexts:
++     for process in context.processes:
++      process.join(timeout=5)
++      if process.is_alive():
++       process.kill();process.join(timeout=5)
+  except Exception as e:
+   failure={'type':type(e).__name__,'message':str(e),'traceback':traceback.format_exc()};print(json.dumps({'phase':'coupled_failure_before_receipt_upload','exception_type':type(e).__name__,'file_host':FILES_SERVER,'receipt_local_path':str(base/'receipt.json'),'experiment_accepted':False}),flush=True)
+  reports=[json.loads(q.read_text()) for q in sorted(base.glob('rank-*-receipt.json'))];complete=failure is None and len(reports)==plan['world_size'] and all(r['all_sequences_completed'] for r in reports)

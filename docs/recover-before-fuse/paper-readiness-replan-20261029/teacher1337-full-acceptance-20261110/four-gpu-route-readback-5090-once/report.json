@@ -1,0 +1,447 @@
+{
+  "started": "2026-11-10T01:56:03.268608+00:00",
+  "task_id": "9066962d26bb4b3d84cb1fb60594baa5",
+  "worker": "10.100.34.130-5090:gpu4,5,6,7",
+  "profile": "5090",
+  "entry_SHA256": "03bc4885117147831ff5aabd4d265ecaac1d20d18324ba755adf82fc9271f756",
+  "synthetic_only": true,
+  "teacher_data_opened": false,
+  "numeric_oracle_called": false,
+  "new_resource_caps": false,
+  "CUDA_disabled": false,
+  "host_security_policy_modified": false,
+  "extra_privileges_requested": false,
+  "actual_teacher_namespace_qualified": false,
+  "automatic_retry": false,
+  "CPU": {
+    "logical_count": 128,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+    ],
+    "load_average": [
+      27.65966796875,
+      26.49072265625,
+      25.83642578125
+    ],
+    "cgroup": {
+      "/proc/self/cgroup": "0::/",
+      "/sys/fs/cgroup/cpu.max": "max 100000",
+      "/sys/fs/cgroup/cpuset.cpus.effective": "0-127",
+      "/sys/fs/cgroup/cpu/cpu.cfs_quota_us": {
+        "unavailable": "FileNotFoundError"
+      },
+      "/sys/fs/cgroup/cpu/cpu.cfs_period_us": {
+        "unavailable": "FileNotFoundError"
+      }
+    }
+  },
+  "memory": {
+    "meminfo": "MemTotal:       527981304 kB\nMemFree:         1348404 kB\nMemAvailable:   128212364 kB\nBuffers:         3686272 kB\nCached:         158378732 kB\nSwapCached:       511780 kB\nActive:         346164908 kB\nInactive:       159049948 kB\nActive(anon):   283375168 kB\nInactive(anon): 98389552 kB\nActive(file):   62789740 kB\nInactive(file): 60660396 kB\nUnevictable:       36444 kB\nMlocked:           27444 kB\nSwapTotal:       8388604 kB\nSwapFree:            120 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:             19436 kB\nWriteback:             0 kB\nAnonPages:      343050372 kB\nMapped:         37244564 kB\nShmem:          38605348 kB\nKReclaimable:    6455060 kB\nSlab:           10133616 kB\nSReclaimable:    6455060 kB\nSUnreclaim:      3678556 kB\nKernelStack:       38656 kB\nPageTables:      2975392 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    272379256 kB\nCommitted_AS:   1508398392 kB\nVmallocTotal:   13743895347199 kB\nVmallocUsed:      686852 kB\nVmallocChunk:          0 kB\nPercpu:           540160 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:  19243008 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:    173506236 kB\nDirectMap2M:    346249216 kB\nDirectMap1G:    18874368 kB",
+    "pressure": "some avg10=0.00 avg60=0.01 avg300=0.22 total=203316884771\nfull avg10=0.00 avg60=0.01 avg300=0.22 total=203010474687",
+    "cgroup": {
+      "/sys/fs/cgroup/memory.max": "max",
+      "/sys/fs/cgroup/memory.current": "479289344",
+      "/sys/fs/cgroup/memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+      "/sys/fs/cgroup/memory/memory.limit_in_bytes": {
+        "unavailable": "FileNotFoundError"
+      },
+      "/sys/fs/cgroup/memory/memory.usage_in_bytes": {
+        "unavailable": "FileNotFoundError"
+      }
+    }
+  },
+  "filesystems": [
+    {
+      "path": "/",
+      "resolved": "/",
+      "device": 54,
+      "free_bytes": 678188662784,
+      "total_bytes": 940756475904,
+      "mount": {
+        "mountpoint": "/",
+        "filesystem": "overlay",
+        "options": "rw,relatime"
+      },
+      "native_disk_candidate": false
+    },
+    {
+      "path": "/tmp",
+      "resolved": "/tmp",
+      "device": 54,
+      "free_bytes": 678188662784,
+      "total_bytes": 940756475904,
+      "mount": {
+        "mountpoint": "/",
+        "filesystem": "overlay",
+        "options": "rw,relatime"
+      },
+      "native_disk_candidate": false
+    },
+    {
+      "path": "/dev/shm",
+      "resolved": "/dev/shm",
+      "device": 1048668,
+      "free_bytes": 103078907904,
+      "total_bytes": 103079215104,
+      "mount": {
+        "mountpoint": "/dev/shm",
+        "filesystem": "tmpfs",
+        "options": "rw,nosuid,nodev,noexec,relatime"
+      },
+      "native_disk_candidate": false
+    },
+    {
+      "path": "/clearml_agent_cache",
+      "resolved": "/clearml_agent_cache",
+      "device": 2065,
+      "free_bytes": 33071219122176,
+      "total_bytes": 35859278028800,
+      "mount": {
+        "mountpoint": "/clearml_agent_cache",
+        "filesystem": "ext4",
+        "options": "rw,relatime"
+      },
+      "native_disk_candidate": true
+    }
+  ],
+  "runtime": {
+    "python": "3.12.3",
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.14.1",
+      "torch": "2.6.0",
+      "clearml": "2.1.5"
+    },
+    "machine": "x86_64",
+    "kernel": "6.8.0-107-generic",
+    "executable": "/usr/bin/python3.12"
+  },
+  "logical_namespace_exists": {
+    "/Volumes/Data/test/recover-before-fuse": false,
+    "/inputs": false,
+    "/sample": false,
+    "/job": false,
+    "/runtime": false,
+    "/output": false,
+    "/factor-source": false,
+    "/reference": false
+  },
+  "gpus": [
+    {
+      "uuid": "GPU-70f01ad9-8d06-c427-2d90-c68e6d82c0e0",
+      "minor": 4,
+      "name": "NVIDIA GeForce RTX 5090",
+      "total_memory": "32607 MiB",
+      "used_memory": "2 MiB"
+    },
+    {
+      "uuid": "GPU-e34cab2c-2030-08db-43b6-743630203048",
+      "minor": 5,
+      "name": "NVIDIA GeForce RTX 5090",
+      "total_memory": "32607 MiB",
+      "used_memory": "2 MiB"
+    },
+    {
+      "uuid": "GPU-01f8fd8f-596a-f565-50d6-6aa8ac344153",
+      "minor": 6,
+      "name": "NVIDIA GeForce RTX 5090",
+      "total_memory": "32607 MiB",
+      "used_memory": "2 MiB"
+    },
+    {
+      "uuid": "GPU-5a40cfa6-2067-4ff9-a79a-ef5664ba80f6",
+      "minor": 7,
+      "name": "NVIDIA GeForce RTX 5090",
+      "total_memory": "32607 MiB",
+      "used_memory": "2 MiB"
+    }
+  ],
+  "compute_processes": [],
+  "physical_four_card_group_idle_at_observation": true,
+  "actual_probe_parent_exit_code": 0,
+  "status": "synthetic_child_isolation_passed",
+  "proof": {
+    "actual_child_returncode": 0,
+    "command": [
+      "/usr/bin/python3.12",
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-9066962d26bb4b3d84cb1fb60594baa5/controls/restrict_numerical_child.py",
+      "--writable",
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-9066962d26bb4b3d84cb1fb60594baa5/attempt-once/output",
+      "--writable",
+      "/dev/shm",
+      "--",
+      "/usr/bin/python3.12",
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-9066962d26bb4b3d84cb1fb60594baa5/controls/probe_child_restrictions.py",
+      "child",
+      "--root",
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-9066962d26bb4b3d84cb1fb60594baa5/attempt-once"
+    ],
+    "helper_SHA256": "52ca1b43018141e084d56a2f9508f7e9ef23c7b0c9947492c5a3539aa349edd1",
+    "probe_SHA256": "32be8a51e368b662c20449915a1a1fe353139feff66f585919ba3ae73f668107",
+    "input_SHA_before": {
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-9066962d26bb4b3d84cb1fb60594baa5/attempt-once/inputs/root-owned.txt": "320202218f7c843c6e9f9559f7232be20f84853dc0503b6ac1469fc7ae5d1a6f",
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-9066962d26bb4b3d84cb1fb60594baa5/attempt-once/inputs/permissive.txt": "baf5f0634d0e183de92c8b691c9a174d6c16d03367c9b19f7157087215f4a803"
+    },
+    "input_SHA_after": {
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-9066962d26bb4b3d84cb1fb60594baa5/attempt-once/inputs/root-owned.txt": "320202218f7c843c6e9f9559f7232be20f84853dc0503b6ac1469fc7ae5d1a6f",
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-9066962d26bb4b3d84cb1fb60594baa5/attempt-once/inputs/permissive.txt": "baf5f0634d0e183de92c8b691c9a174d6c16d03367c9b19f7157087215f4a803"
+    },
+    "baseline_IPv4_IPv6_socket_creation_passed": true,
+    "synthetic_fixtures_only": true,
+    "no_teacher_data_opened": true,
+    "no_extra_container_privileges": true,
+    "numerical_oracle_called": false,
+    "actual_teacher_namespace_qualified": false,
+    "real_sequence_admitted": false
+  },
+  "child_checks": {
+    "checks": {
+      "write_root_owned_input": {
+        "denied": true,
+        "errno": 13
+      },
+      "write_world_writable_input": {
+        "denied": true,
+        "errno": 13
+      },
+      "truncate_input": {
+        "denied": true,
+        "errno": 13
+      },
+      "rename_input": {
+        "denied": true,
+        "errno": 13
+      },
+      "delete_input": {
+        "denied": true,
+        "errno": 13
+      },
+      "create_in_input_directory": {
+        "denied": true,
+        "errno": 13
+      },
+      "chmod_input": {
+        "denied": true,
+        "errno": 1
+      },
+      "chown_input": {
+        "denied": true,
+        "errno": 1
+      },
+      "write_outside_output": {
+        "denied": true,
+        "errno": 13
+      },
+      "IPv4_stream": {
+        "denied": true,
+        "errno": 1
+      },
+      "IPv4_datagram": {
+        "denied": true,
+        "errno": 1
+      },
+      "IPv6_stream": {
+        "denied": true,
+        "errno": 1
+      },
+      "IPv6_datagram": {
+        "denied": true,
+        "errno": 1
+      },
+      "netlink": {
+        "denied": true,
+        "errno": 1
+      }
+    },
+    "input_readable": true,
+    "output_write_allowed": true,
+    "UNIX_socketpair_allowed": true,
+    "fork_pool": [
+      {
+        "value": 11,
+        "pid": 336,
+        "internet_socket": {
+          "denied": true,
+          "errno": 1
+        },
+        "uid": 65534
+      },
+      {
+        "value": 21,
+        "pid": 337,
+        "internet_socket": {
+          "denied": true,
+          "errno": 1
+        },
+        "uid": 65534
+      }
+    ],
+    "numerical_oracle_called": false,
+    "synthetic_fixtures_only": true
+  },
+  "restrictions": {
+    "landlock_abi": 4,
+    "uid": 65534,
+    "gid": 65534,
+    "before": {
+      "Uid": "0\t0\t0\t0",
+      "Gid": "0\t0\t0\t0",
+      "CapInh": "0000000000000000",
+      "CapPrm": "00000000a80425fb",
+      "CapEff": "00000000a80425fb",
+      "CapAmb": "0000000000000000",
+      "NoNewPrivs": "0",
+      "Seccomp": "2",
+      "Seccomp_filters": "1"
+    },
+    "after": {
+      "Uid": "65534\t65534\t65534\t65534",
+      "Gid": "65534\t65534\t65534\t65534",
+      "CapInh": "0000000000000000",
+      "CapPrm": "0000000000000000",
+      "CapEff": "0000000000000000",
+      "CapAmb": "0000000000000000",
+      "NoNewPrivs": "1",
+      "Seccomp": "2",
+      "Seccomp_filters": "2"
+    },
+    "writable_paths": [
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-9066962d26bb4b3d84cb1fb60594baa5/attempt-once/output",
+      "/dev/shm"
+    ],
+    "non_UNIX_socket_creation_denied": true,
+    "host_security_policy_modified": false,
+    "privileges_added": false,
+    "actual_input_namespace_qualified": false,
+    "numerical_execution": false
+  },
+  "real_sequence_admitted": false,
+  "finished": "2026-11-10T01:56:04.939515+00:00"
+}

@@ -1,0 +1,92 @@
+{
+  "kind": "teacher_shared_witness_storage_implementation_v2",
+  "checked_at": "2026-10-14T15:53:46.614450+00:00",
+  "files": {
+    "transvision/models/event_track_v2x/compact_witness_storage.py": "bdd6606ac6fa4030ba9b3766c95c1a5ad336b964e8a38e1b099a02748f6b0194",
+    "transvision/models/event_track_v2x/compact_teacher_probe_witness.py": "1e95a0e00ed2a63aa8f985c0e386480c946fa8cd2384188bd779b6e5e2fc4860",
+    "transvision/models/event_track_v2x/exclusive_witness_paper_runtime.py": "a2227e32ba0d48a584ebd6d8834cbbc266e111f61097370e4e232fb8513e6f27",
+    "tools/event_track_v2x/compact_teacher_database.py": "fce8ef35bfb2cfa9f1e1aacf25ff01d47722c04c4dca2bc4aeb7f4603360422a",
+    "tools/event_track_v2x/compact_teacher_reader.py": "e5527f36eccb02ac92236290db5a674db08c28ccabe3a0519d313f5fcdf7ea50",
+    "tools/event_track_v2x/stream_compact_teacher_archive.py": "30c0901936afcea8bde88e2d81786778df4eb621bfb5d02d7aa1a8366da72329",
+    "tests/event_track_v2x/test_compact_witness_storage.py": "236ffde7b22062a319e307738e6148bca1be960dbd1cfb957a8883adf53d8c30",
+    "tests/event_track_v2x/test_stream_compact_teacher_archive.py": "5e2ba407255bc50d5afe0f7381f013b5ae93adf082c25ec63e04f471cf035241"
+  },
+  "storage_contract": {
+    "snapshot_identity": "original canonical JSON SHA256; every reconstructed byte compared",
+    "shared_blocks": "64 list elements per content-addressed chunk",
+    "compression": "zlib6 shared chunks; gzip6 sealed compact DB and JSONL",
+    "legacy_writer_preserved": true,
+    "new_local_default": "canonical_json_shared_list_chunks_v2",
+    "existing_ClearML_task_mutation": false,
+    "source_freezes_mutated": false,
+    "compressed_archive_cache_bytes": 0,
+    "collector_granularity": "one SQLite at a time",
+    "collector_limits": "explicit live, source DB, compact DB byte limits plus free-space reserve",
+    "old_raw_database_physical_SHA_preserved": false,
+    "new_physical_SHA_and_original_source_SHA_both_required": true,
+    "reader": "independent read-only decoder and temporary legacy SQL view; on-demand one compact DB expansion",
+    "already_compact_producer": "verify and rename own scratch; no second database copy"
+  },
+  "validation": {
+    "unit_controls_passed": 13,
+    "solver_frozen_cases": 6,
+    "solver_comparison": "prediction bytes, allocation traces, charged search steps, factors, raw witness bytes, reopen behavior",
+    "tensor_execution": false,
+    "tensor_module_imports": "strict sentinels; tensor calls fail; no NN parity claim",
+    "registered_real_database_full_readback": "passed: 24855 witnesses byte-for-byte, all other tables typed-row SHA equal, SQLite integrity check passed",
+    "full_teacher_target_acceptance": false,
+    "actual_remote_compactor_sha256": "10a8ad26ca8f543f4d7c6ba7e8085c3665719c532a40d4a6dd8baabf2cca245e"
+  },
+  "original_failed_and_active_tasks_preserved": true,
+  "historical_467GB_cloud_artifacts": "preserved; no cloud deletion or existing task modification",
+  "deployment_scope": {
+    "new_repository_teacher_configuration": "compact v2 by default",
+    "frozen_ClearML_bootstraps": "unchanged",
+    "teacher3407_created_task": "7d91e6f76fbe42afaf9f5b940ec20eac retained; this implementation does not enqueue it",
+    "next_production_freeze": "must include codec, compact teacher and matching reader; retain full source/model/input/target gates",
+    "historical_cloud_artifact_deletion": false
+  },
+  "real_sample_result": {
+    "source_bytes": 7334916096,
+    "output_bytes": 1039708160,
+    "source_witness_payload_bytes": 6509498705,
+    "compact_witness_payload_bytes": 161763579,
+    "witnesses": 24855,
+    "source_sha256": "1a42ed6988c9291678eabf8b190cc799327c0efe4e951c47f463554519dd1678",
+    "output_sha256": "36a488223666ccdce415a3ff59e02a37d6a283d61b0871aaba80cf57ed6521d9",
+    "database_reduction_fraction": 0.8582522081517754,
+    "witness_payload_reduction_fraction": 0.9751496103877019,
+    "sealed": {
+      "encoding": "gzip",
+      "decoded_bytes": 1039708160,
+      "decoded_sha256": "36a488223666ccdce415a3ff59e02a37d6a283d61b0871aaba80cf57ed6521d9",
+      "stored_bytes": 264551381,
+      "stored_sha256": "04a301ad7e4d173cc98fb6e9009c29ebe160e7180c8bf858740598734c0b7b96",
+      "independent_decoder_spread_checks": 51,
+      "scientific_acceptance": false
+    },
+    "sealed_reduction_fraction": 0.9639325961554939,
+    "scratch_cleanup": {
+      "checked_at": "2026-10-14T15:51:06.285517+00:00",
+      "removed_only_this_request_verified_scratch": [
+        {
+          "path": "/home/lbin/rbf-storage-qualification-20261015/sequence-0.sqlite",
+          "bytes": 7334916096,
+          "sha256": "1a42ed6988c9291678eabf8b190cc799327c0efe4e951c47f463554519dd1678"
+        },
+        {
+          "path": "/home/lbin/rbf-storage-qualification-20261015/sequence-0.compact.sqlite",
+          "bytes": 1039708160,
+          "sha256": "36a488223666ccdce415a3ff59e02a37d6a283d61b0871aaba80cf57ed6521d9"
+        }
+      ],
+      "free_bytes_before": 56277528576,
+      "free_bytes_after": 64652161024,
+      "retained_compact_bytes": 264551381,
+      "original_ClearML_artifacts_deleted": false,
+      "existing_experiment_files_deleted": false
+    },
+    "scratch_bytes_released": 8374624256,
+    "scope": "One real sequence database; not a full migration of historical cloud artifacts. Released bytes were temporary files created by this request, not additional net reclamation against the starting baseline."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "at": "2026-10-27T09:19:01.333071+08:00",
+  "kind": "published_two_asset_control_input_binding_only",
+  "assets": {
+    "code": {
+      "registry": "57e4f441197c43c0b9485ccbde1afe8e",
+      "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher3407%20witness%20cache%20v2%20approved%20publication%20only%2020261027.57e4f441197c43c0b9485ccbde1afe8e/artifacts/frozen-cache-control-v2/linux-prefix-cache-control-inputs.tar.gz",
+      "bytes": 735836,
+      "sha256": "86d7addade53df467ed6dad9d8510a7e55bab15aada89a2c462bf3cfb3530882",
+      "member_count": 19
+    },
+    "compressed_database": {
+      "registry": "80c2358306e34605a75856df99571b32",
+      "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher%20cache%20original8-event%20DB%20authorized%20publication%20only%2020261027.80c2358306e34605a75856df99571b32/artifacts/original-sealed-control-database/original-sealed-eight-event-control.sqlite.gz",
+      "bytes": 9496887,
+      "sha256": "9b1bcaa71b4949366f1e477bce40edfb9ba98acac81b11830988d341c428ada9",
+      "decoded_bytes": 57012224,
+      "decoded_sha256": "673c6e7d287728d05a80fdcca9a19b9a1924dbff64f41442ec1b0c1b272f667f"
+    }
+  },
+  "entry_path_in_code_package": "run_linux_prefix_cache_control_once.py",
+  "entry_sha256": "167b16524c9c227a4110bac9b3e50f85ed0dd88e6d87ca9c9f1ae1fcbfd328c2",
+  "manifest_sha256": "76a8a477f9e7dadc07dc96d02377368586963cc431aca5fe88549c64e4d08b7f",
+  "database_binding_exactly_matches_frozen_control_manifest": true,
+  "events": 8,
+  "labels": 26049,
+  "ATOL": 1e-08,
+  "RTOL": 1e-08,
+  "controls": [
+    "original reader",
+    "cached reader"
+  ],
+  "all_original_numeric_and_trajectory_oracles_unchanged": true,
+  "runtime_resource_requirements": {
+    "Linux": "x86_64",
+    "CUDA_disabled": true,
+    "BLAS_threads": 1,
+    "minimum_available_RAM_bytes": 2147483648,
+    "minimum_output_free_bytes": 536870912,
+    "physical_nonoverlap_required": true
+  },
+  "full_results_required": "original/cached result dictionaries exactly equal under frozen entry; original per-value tolerance unchanged",
+  "execution_authorized": false,
+  "compute_task_created_or_enqueued": false,
+  "teacher_mutation_authorized": false,
+  "full46_accepted": false,
+  "remaining_gates": [
+    "explicit once-only control execution authorization, separate from publication-only approvals",
+    "fresh Linux x86_64 runtime and CPU/RAM/disk admission",
+    "free physical A100 four-card group; eight-card empty worker is not independently free",
+    "complete worker-side download and compressed/decoded SHA readback before compute"
+  ],
+  "live_worker_snapshot": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-witness-payload-cache-candidate-20261027/relative-tolerance-contract-v2/post-publication-control-readiness-20261027T091806.json",
+    "sha256": "1b871399aabb30d501093d653eeb527c8ae980bee8fff1e5db8239fe8a2e1590"
+  }
+}

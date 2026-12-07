@@ -1,0 +1,146 @@
+{
+  "observed_at": "2026-10-31T11:19:24.052089+08:00",
+  "container_ID": "2a49135a9a5efcc5076844fb79af48774b80207fb8026561dd38dfa9ffa08403",
+  "PID": 422191,
+  "actual_started_UTC": "2026-10-31T01:31:03.618388814Z",
+  "actual_wall_seconds": 6500.433701,
+  "last_actual_callback": {
+    "stage": "independent_teacher_full_search_trajectory",
+    "completed_events": 50,
+    "total_events": 153,
+    "ETA_seconds": null,
+    "ETA_reason": "prefix sizes and label counts vary",
+    "observed_at": 1793412865.937031
+  },
+  "last_callback_BJT": "2026-10-31T10:14:25.937031+08:00",
+  "callback_age_seconds": 3898.115058,
+  "thread_sample_wall_seconds": 5.002008786017541,
+  "main_thread_CPU_cumulative_seconds": 6499.74,
+  "thread_CPU_delta": [
+    {
+      "TID": 422191,
+      "CPU_delta": 5.0,
+      "state": "R"
+    },
+    {
+      "TID": 422230,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422231,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422232,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422233,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422234,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422235,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422236,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422237,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422238,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422239,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422240,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422241,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422242,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422243,
+      "CPU_delta": 0.0,
+      "state": "S"
+    },
+    {
+      "TID": 422244,
+      "CPU_delta": 0.0,
+      "state": "S"
+    }
+  ],
+  "logical_IO_delta": {
+    "rchar": 2382614,
+    "wchar": 0,
+    "syscr": 1077,
+    "syscw": 0,
+    "read_bytes": 0,
+    "write_bytes": 0,
+    "cancelled_write_bytes": 0
+  },
+  "main_thread_running": true,
+  "others15_CPU_delta_zero": true,
+  "kernel_stack_access": {
+    "error_type": "PermissionError",
+    "errno": 13
+  },
+  "syscall_access": {
+    "error_type": "PermissionError",
+    "errno": 1
+  },
+  "py_spy_installed": false,
+  "no_debugger_attach_install_signal_or_task_change": true,
+  "internal_exact_event_and_label_unknown": true,
+  "numerical_progress_not_proven_by_CPU_or_IO": true,
+  "source_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/current0048-readonly-thread-state-20261031T111918/observation.json",
+    "bytes": 12564,
+    "sha256": "b89066946aac69731b703ecfe3cdb5965e75725572d909510f1ab39282086e7d"
+  },
+  "static_source_review": {
+    "trajectory": {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/trajectory.py",
+      "bytes": 24057,
+      "sha256": "37ddf0a7437064d41f6df36a0879eb67b19a430e306c2fb1c8d6e48827c894a9"
+    },
+    "numeric": {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/oracle.py",
+      "bytes": 22072,
+      "sha256": "2aecc66e8c6667b8cf3dc1b6b70eda596049d9eab5cfc2a63ab29e9d5298eef5"
+    },
+    "progress_callback_every25_events": true,
+    "trajectory_independent_candidate_loop_calls_numeric_verify_candidate": true,
+    "numeric_verify_candidate_rebuilds_before_after_snapshot": true,
+    "full_tree_rebuild_and_mass_are_possible_hotspots_not_sampled_runtime_cause": true,
+    "not_evidence_of_busy_spin_or_deadlock": true
+  }
+}

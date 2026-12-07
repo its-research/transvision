@@ -1,0 +1,188 @@
+{
+  "observed_at_utc": "2026-11-25T06:30:22.259695+00:00",
+  "scope": "Read-only source dependency audit and arithmetic on small existing evidence. No numerical execution, payload hashing, remote query, dispatch, cleanup or repository modification.",
+  "authorization": "User permits dropping unnecessary intermediate/derived payloads to lower reserved disk; original production inputs, frozen oracle and failure evidence remain protected.",
+  "conclusion": {
+    "successful_derived_payloads_may_be_pruned": true,
+    "existing_runner_already_implements_safe_pruning": false,
+    "exact_46_sequence_peak_available": false,
+    "reason": "The final prepared report-set verifier never reads the per-sequence assembly payload; complete final322 member sizes are still missing locally."
+  },
+  "last_use": [
+    {
+      "derived_file": "sequence-00.sqlite",
+      "last_read": "/private/tmp/teacher2027-runner-route-20261125/recovered-sources/single_sequence_stage_helper_reused_oracle.py:37",
+      "prerequisite": "All frozen six-stage checks returned at line32 and final DB/checkpoint SHA passed; process exited and closed readers."
+    },
+    {
+      "derived_file": "audit.jsonl",
+      "last_read": "collect_final_refit_capacity_teacher.py:214-215",
+      "prerequisite": "Collector generated from validated original events, wrote full bytes and SHA into immutable receipt."
+    },
+    {
+      "derived_file": "predictions.jsonl",
+      "last_read": "collect_final_refit_capacity_teacher.py:214-215",
+      "prerequisite": "Same as audit.jsonl."
+    }
+  ],
+  "prepared_path": {
+    "sequence_helper_lines": "13-38: frozen collector/acceptor source pins, original factor parity1e-4, original assemble, six-stage driver and final SHA",
+    "runner_lines": "74-77 presently reserves all derived payload;84 serial loop;94-96 collection labels join;97-101 report write/hash;102-111 final46/7445/225177 summary",
+    "final_verifier_lines": "28-64 only summary/reports;73-105 handoff/plan/prerequisite/rank/event/factor small inputs; never assembly payload",
+    "frozen_numeric_stage_names": [
+      "runtime_raw_cache203_context",
+      "structure",
+      "causal",
+      "fresh_state",
+      "action",
+      "targets"
+    ],
+    "factor_tolerance": {
+      "atol": 0.0001,
+      "rtol": 0.0001
+    },
+    "semantic_tolerance": {
+      "atol": 1e-08,
+      "rtol": 1e-08
+    }
+  },
+  "required_per_sequence_cleanup_gate": [
+    "Original seven member names, full bytes/SHA and stable metadata bound to final registered archive manifests; source remains actually RO without writable aliases.",
+    "Unchanged helper returned all factor/six-stage results; target labels match collection-binding; native SHA == collected SHA == independent stage database SHA == pinned source SHA.",
+    "Actual per-sequence numeric child exit0 recorded by the outside supervisor; no remaining child or open derived-file reader. A helper return alone is not an OS child exit.",
+    "Write and fsync report, collection metadata, source/entry/image/oracle identities, exact exit result and complete logs; publish through ClearML and independently fully read back retained evidence bytes and SHA.",
+    "External validation repeats the frozen final verifier per-sequence assertions: exact sid/events/factors/tolerances/model/source hashes/all six stages/target flags/label count. An upload success flag or self-reported passed boolean is insufficient.",
+    "Persist an immutable cleanup plan containing exact task-owned paths, size/SHA/device/inode, verified report/readback receipt hashes, original source pins and child exit before unlinking.",
+    "Only unlink three explicitly allowed regular, non-symlink, task-owned derived files after rechecking metadata; never recursively delete sequence directory. Reject paths/inodes linked to originals or any unverified file.",
+    "Keep source receipt unchanged; append separate cleanup ledger and measured f_bavail before/after plus each unlink result. Preserve partial deletion records after interruption; do not recompute or retry numeric work automatically.",
+    "Wait for cleanup/readback completion before starting next serial sequence. On failed child, failed check, missing acknowledgement or low space, stop and preserve remaining payload/failure evidence."
+  ],
+  "keep_local_and_registered_evidence": [
+    "Original322 production files and four registered archive provenance; no replacement by derived copies.",
+    "Frozen oracle archive, expanded namespace and source pins, original checkpoint, plan, events and forward-reference outputs.",
+    "Final production readback summary, receipt, exclusive-source-manifest, registered and all four rank JSON manifests, final-oracle-handoff and prerequisite evidence.",
+    "Per-sequence immutable assembly receipt, collection-binding, plan/events/timings/resources, native-receipt-00.json, native-resources-00.json, independent report and all logs/exit/source before-after evidence.",
+    "Global summary, independent final-verifier result, readback receipts, retention/deletion ledgers, all failed or incomplete attempt payloads and diagnostics."
+  ],
+  "capacity_formula": {
+    "definitions": {
+      "P_s": "bytes(sequence-0.sqlite)+bytes(audit.jsonl)+bytes(predictions.jsonl) for sequence s from hash-pinned final rank inventories; these match derived three-file logical sizes",
+      "M_1": "max over all46 sequences P_s",
+      "M_k": "maximum sum of P_s over simultaneously active or completed-but-not-yet-cleaned sequences; upper bound sum of k largest P_s",
+      "fixed_four_rank_bound": "sum over rank r of max(P_s for s owned by r), provided at most one unpruned sequence per rank",
+      "O_new": "Only oracle bytes not already physically allocated on target output filesystem at the measurement time; full retained archive+expanded is6253719470B",
+      "R": "Explicit positive bound for accumulated small evidence, logs, fs allocation rounding, task image/cache/scratch and failure logging; no second full cohort or automatic-retry reserve"
+    },
+    "old_all46_derived_payload_bytes": 651450939073,
+    "oracle_archive_bytes": 3053823815,
+    "oracle_expanded_bytes": 3199895655,
+    "oracle_total_retained_bytes": 6253719470,
+    "native_source_bytes": 651453698617,
+    "native_reuse_before_oracle_staging": "free(target_fs) >= O_new + M_1 + R (serial)",
+    "native_reuse_after_oracle_staging": "free(target_fs) >= M_1 + R, or per-step >= P_next + remaining-small-evidence-and-scratch-budget; do not count already allocated oracle twice",
+    "four_parallel": "free(target_fs) >= O_new + M_4 + R; cannot use M_1 if four sequence payloads can coexist",
+    "separate_host_staged_raw_inputs": "Peak allocated/source+oracle+working payload =651453698617+6253719470+M_k+R =657707418087+M_k+R, if originals must be staged locally and archives streamed",
+    "if_all_compressed_archives_locally_retained": "Add557903663324B on that filesystem, only if local storage of them is actually required; registered server retention is separate",
+    "input_vs_output_filesystems": "Apply physical allocated-byte budget per filesystem/device; RO mounted existing native source on same device is already reflected in current f_bavail and must not be added again to additional-free requirement.",
+    "failure_policy": "First failed/incomplete sequence holds its slot/payload and blocks new work; no all46 failure reserve needed when no automatic continuation/retry exists.",
+    "no_zero_copy_shortcut": "Do not hardlink original SQLite into RW assembly or use symlink/reflink as a reason to waive capacity; keep frozen collector byte-copy and all SHA checks unchanged."
+  },
+  "known_early11_example_only": {
+    "source": "Verified small early-seal report task637574c1d1c04e148462509b44f17d08; not the complete final322 inventory.",
+    "rows": [
+      {
+        "sequence_id": "0002",
+        "payload_bytes": 115578603854
+      },
+      {
+        "sequence_id": "0000",
+        "payload_bytes": 30644257639
+      },
+      {
+        "sequence_id": "0001",
+        "payload_bytes": 29229138883
+      },
+      {
+        "sequence_id": "0004",
+        "payload_bytes": 26902781604
+      },
+      {
+        "sequence_id": "0005",
+        "payload_bytes": 17322033802
+      },
+      {
+        "sequence_id": "0008",
+        "payload_bytes": 16385592798
+      },
+      {
+        "sequence_id": "0018",
+        "payload_bytes": 14208643470
+      },
+      {
+        "sequence_id": "0016",
+        "payload_bytes": 10767339857
+      },
+      {
+        "sequence_id": "0033",
+        "payload_bytes": 10421362931
+      },
+      {
+        "sequence_id": "0025",
+        "payload_bytes": 9847717032
+      },
+      {
+        "sequence_id": "0010",
+        "payload_bytes": 6556606669
+      }
+    ],
+    "largest_in_this_subset": {
+      "sequence_id": "0002",
+      "payload_bytes": 115578603854
+    },
+    "serial_floor_lower_bound_if_native_unchanged": 121832323324,
+    "cannot_use_as_admission_threshold": true,
+    "warning": "0002 subset payload115578603854B gives121832323324B with both oracle forms, before R; another of remaining35 sequences may be larger."
+  },
+  "minimal_changes": [
+    {
+      "file": "new low-retention ClearML supervisor/sequence child",
+      "change": "Keep frozen sources and current final verifier immutable. Isolate each original helper invocation in one ordinary child, preserve original report schema/values and six stages, collect actual exit externally, validate/readback then prune three named files. No Docker socket or host SSH. Child-oracle receives RO inputs; network and output collection stay outside numeric child."
+    },
+    {
+      "file": "/private/tmp/teacher2027-runner-route-20261125/recovered-sources/run_final_native_sequence_acceptance_prepared.py",
+      "change": "Retain as frozen reference. In a separately pinned optimized wrapper replace all46 sum reservation at74-77 with coverage-derived M_k and per-launch free check; preserve sorted serial schedule unless separately approved; preserve labels and final summary logic97-111. Add an exclusive attempt/sequence claim to prevent duplicate work."
+    },
+    {
+      "file": "/Volumes/Data/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher2027-clearml-admission-20261125/prepared/admit_teacher2027_metadata_once.py",
+      "change": "Replace fixed FLOOR657704658543 at27/259-261 with joined final inventory-derived working-set estimate plus only unstaged oracle bytes and explicit R; include per-sequence payloads/peak bound/concurrency/cleanup policy in gate receipt. Keep all source lineage, full322 coverage, RO alias and worker/resource checks intact."
+    },
+    {
+      "file": "/private/tmp/teacher2027-runner-route-20261125/recovered-sources/check_native_readonly_admission.py",
+      "change": "Historic fixed ASSEMBLY check12/66 is not executable low-disk policy; do not silently lower it. A new pinned metadata gate must explicitly require the low-retention wrapper identity and deletion gate."
+    },
+    {
+      "file": "/private/tmp/teacher2027-runner-route-20261125/recovered-sources/verify_completed_acceptance.py",
+      "change": "Keep unchanged and run in full after46 reports. Add external receipt/exit/retention-ledger consistency verification around it; do not drop any existing assertions."
+    },
+    {
+      "file": "/Volumes/Data/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher2027-clearml-admission-20261125/source-storage-contract.json",
+      "change": "When implementation is reviewed, replace retain-all-assembly clause and historic sum floor with the authorized conditional cleanup policy, preserving old numbers/provenance as historical and all protected originals."
+    }
+  ],
+  "validation_before_real_dispatch": [
+    "Static hash/AST check that collector, acceptor, helper, driver and completed verifier remain byte-identical.",
+    "Synthetic ordinary filesystem/subprocess controls for exit139/nonzero, truncated/tampered report, missing stage/target flag, missing readback acknowledgement, wrong path/inode/symlink, delayed close and cleanup interruption: all must retain payload or stop safely.",
+    "Synthetic success must remove only three allowed derived paths after durable evidence/readback and exit0, preserve all originals/small receipts, record actual reclaimed space and deny duplicate sequence execution.",
+    "Unit-level capacity calculations for serial and four concurrent active sets; absent/incomplete final322 inventory must deny admission. No real acceptance claimed from synthetic controls."
+  ],
+  "compatibility_limit": "Original accept_final_refit_capacity_teacher.py CLI118-120 verifies every receipt file and152-157 rereads databases; compacted sequence output is not an intact cohort for that CLI. Reconstruct from protected originals if rerunning it; never edit original receipt to conceal pruning.",
+  "remaining_blockers": [
+    "Complete pinned final46/322 inventory and handoff not yet locally recovered",
+    "Low-retention supervisor/readback/prune gate not implemented in this audit",
+    "Known0010 SIGSEGV still unresolved",
+    "Fresh worker/mount/resource gate still required"
+  ],
+  "repository_changed": false,
+  "data_deleted": false,
+  "task_dispatched": false
+}

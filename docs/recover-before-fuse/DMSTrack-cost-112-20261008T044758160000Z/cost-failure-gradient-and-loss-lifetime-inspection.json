@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-10-08T07:38:23.421357+00:00",
+  "author_source": "DMSTrack/DMSTrack/main_dkf.py",
+  "observed_source_facts": {
+    "evaluation_context": "track_and_evaluate wraps model.eval and train_one_epoch(False,...) in torch.no_grad()",
+    "loss_tensor_lifetime": "loss_list_dict reset inside each sub-sequence; inference sub-sequence is one sequence",
+    "loss_statistics_lifetime": "detached CPU numpy statistics persist across evaluation sequences",
+    "training": "num_epochs=0; initial evaluation runs before empty training loop",
+    "weights": "torch.load then load_state_dict, no explicit map_location"
+  },
+  "conclusions": {
+    "missing_no_grad_in_evaluation_supported": false,
+    "cross_sequence_loss_tensor_list_accumulation_supported": false,
+    "precise_peak_cause_established": false,
+    "safe_contract_preserving_patch_established": false
+  },
+  "source_modified": false,
+  "retry_started": false,
+  "resource_cap_relaxed": false,
+  "formal_cost_accepted": false,
+  "next_evidence_needed": "Allocation sizes and actual runtime ownership attribution under a separately qualified diagnostic contract; static source alone does not justify a rerun or cost acceptance."
+}

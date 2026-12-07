@@ -1,0 +1,783 @@
+{
+  "checked_at": "2026-10-25T00:42:53.309608+08:00",
+  "archive": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/registered-candidate.tar",
+    "sha256": "ca0b52f87fa076edac8afa2b9d65a4140f02eca37bd9eabd4c0b6bb8b38d38c7",
+    "all_94_member_bytes_reverified": true
+  },
+  "reader_sha256": "a9d65d2fa1b444d75ec726dc0cf07073c065dac332076e4eef4792f2b6cbb47c",
+  "source_bindings": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-1337-diagnostic-restart-20261010/diagnostic-producer-fixture/transvision/models/event_track_v2x/persistent_component_tracking.py",
+      "sha256": "5d39ae1578d7331968a4bf3ed60062135946d8f89975f1651ff7528454e8b5b1",
+      "excerpts": [
+        {
+          "start": 336,
+          "end": 357,
+          "text": "                blocked.add(component)\n        choices, decisions = {}, {}\n        action_remaining = self.config.state.paper_action_budget\n        for component in active_kernels:\n            self.kernels[component]._paper_action_remaining = action_remaining\n            active, absolute, retained, _, eta = masses[component]\n            choices[component], decisions[component] = self.kernels[component]._decode(\n                active, absolute, retained, eta, scopes[component], contexts[component]['fallback'], fallback_on_risk=False)\n            action_remaining -= decisions[component].get('action_search_steps', 0)\n            prefix_count, frontier_count = self._storage_counts()\n            if prefix_count > self.config.max_total_prefix_nodes:\n                raise ValueError('shared action materialization storage cap exceeded')\n        proposed_bound = math.fsum(weights[c] * decisions[c]['risk_bound'] for c in active_kernels)\n        # One is the explicit conditional-Bayes comparison mode. Do not enable\n        # fallback there due to floating summation above the unit loss range.\n        fallback_used = self.config.state.max_model_regret < 1. and proposed_bound > self.config.state.max_model_regret\n        if fallback_used:\n            for component in active_kernels:\n                active, absolute, retained, _, eta = masses[component]\n                choices[component], decisions[component] = self.kernels[component]._decode(\n                    active, absolute, retained, eta, scopes[component], contexts[component]['fallback'], force_fallback=True)\n        predictions, summaries, state_work = [], [], 0"
+        },
+        {
+          "start": 374,
+          "end": 400,
+          "text": "            summary = dict(\n                component=component,\n                nodes=kernel.n,\n                indices_count=counts[component],\n                weight=weights[component],\n                representation='exact_root_partition_classes_with_seeded_lower_mass_v1',\n                active=[dict(handle=h, sha256=kernel._prefix(h).sha256, log_weight=w) for h, w in zip(active, absolute)],\n                frontier=[dict(handle=h, sha256=kernel._prefix(h).sha256, depth=kernel._prefix(h).depth, log_upper=kernel._upper(h)) for h in sorted(kernel.frontier)],\n                log_retained=retained if active else None,\n                log_partition_upper=upper,\n                eta_upper=eta,\n                decision=decisions[component],\n                decision_indices=scopes[component],\n                output_handle=chosen,\n                output_sha256=kernel._prefix(chosen).sha256,\n                branches=branch_states,\n                prefix_nodes=kernel.prefix_count,\n                state_updates=kernel.state_updates,\n                expansions=spent[component],\n                proposal_steps=proposal_spent[component],\n                resource_limited=limited[component] or decisions[component].get('resource_limited', False),\n                expired_output_only=expired,\n                merge_restart=bool(change and change.merge_restart),\n                predecessors=change.predecessors if change else (component, ),\n                recovery_events=recoveries,\n                complete_raw_support_retained=True,\n                fallback_handle=contexts[component]['fallback'])"
+        }
+      ]
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-1337-diagnostic-restart-20261010/diagnostic-producer-fixture/transvision/models/event_track_v2x/persistent_component_store.py",
+      "sha256": "72a5a0cbd46eabddd07be4b8187f79ec21a96aecfb0065bfc3bd1b5062ea9745",
+      "excerpts": [
+        {
+          "start": 364,
+          "end": 404,
+          "text": "        \"\"\"Refresh a component from shared views before shared-budget\n        inference.\"\"\"\n        self._transaction()\n        if not isinstance(kernel.db, _Namespace) or kernel.db.connection is not self.db:\n            raise ValueError('kernel must belong to this shared transaction')\n        if type(rescore) is not bool or type(decision_us) is not int or decision_us < kernel.meta['decision_us']:\n            raise ValueError('invalid component rescore/decision')\n        old_n, old_active = kernel.n, set(kernel.active)\n        count, arrival = kernel.db.execute('SELECT count(*),max(arrival_us) FROM observations').fetchone()\n        if (count < old_n or count > kernel.config.max_observations or arrival is not None and arrival > decision_us):\n            raise ValueError('component history shrank, exceeded capacity, or includes future input')\n        kernel.n = count\n        kernel.revision += rescore\n        if count != old_n or rescore:\n            kernel.row_cache.clear()\n            kernel._bounds()\n        kernel.state_updates = 0\n        if fallback_parents is None:\n            fallback = kernel.meta['output']\n            if kernel._prefix(fallback).depth != old_n:\n                raise ValueError('previous component output has incorrect depth')\n            for _ in range(count - old_n):\n                fallback = kernel._child(fallback, -1)\n        else:\n            if old_n or len(fallback_parents) != count:\n                raise ValueError('explicit joined fallback is only for a new complete component')\n            fallback = 0\n            for choice in fallback_parents:\n                if type(choice) is not int or choice not in kernel._choices(fallback):\n                    raise ValueError('joined predecessor output is not a legal component action')\n                fallback = kernel._child(fallback, choice)\n        restarted = False\n        if count > old_n:\n            for handle in kernel.active:\n                if not kernel._covered(handle):\n                    kernel.frontier.add(handle)\n            kernel.active.clear()\n            if len(kernel.frontier) > kernel.config.state.max_frontier:\n                kernel.frontier, restarted = {0}, True\n        kernel._promote(decision_us)\n        return dict(old_n=old_n, old_active=old_active, fallback=fallback, frontier_restarted_from_root=restarted, old_decision_us=kernel.meta['decision_us'])"
+        },
+        {
+          "start": 423,
+          "end": 480,
+          "text": "    def output_recoveries(self, component, kernel, chosen, context, change):\n        \"\"\"Audit actual output classes recovered outside predecessor retained\n        sets.\n\n        Projection is reconstructed from current prefix + immutable member maps; complete parent histories are not duplicated into every audit record.\n        \"\"\"\n        if change is not None and change.merge_restart:\n            predecessors = change.predecessors\n        elif context['old_n']:\n            predecessors = (component, )\n        else:\n            return []\n        if change is not None and change.merge_restart:\n            current_members = self.members(component)\n            current_local = {i: local for local, i in enumerate(current_members)}\n        events = []\n        for previous in predecessors:\n            sql = _Namespace(self.db, previous)\n            if previous == component:\n                old_n = context['old_n']\n                handle = kernel.ancestor(chosen, old_n)\n                previous_meta = kernel.meta\n                known_active = context['old_active']\n                projection_sha = kernel._prefix(handle).sha256\n                projection_nodes = old_n\n            else:\n                previous_meta = json.loads(sql.execute(\"SELECT v FROM meta WHERE k='state'\").fetchone()[0])\n                known_active = set(previous_meta['active'])\n                old_members = self.members(previous)\n                old_local = {i: local for local, i in enumerate(old_members)}\n                parents = []\n                for global_i in old_members:\n                    prefix = kernel._prefix(kernel.ancestor(chosen, current_local[global_i] + 1))\n                    parents.append(-1 if prefix.choice < 0 else old_local[current_members[prefix.choice]])\n                projection_sha = digest(['root_partition_predecessor_projection_v1', previous, parents])\n                projection_nodes = len(parents)\n                handle = 0\n                for choice in parents:\n                    found = sql.execute('SELECT h FROM prefixes WHERE parent=? AND choice=?', (handle, choice)).fetchone()\n                    if found is None:\n                        handle = None\n                        break\n                    handle = found[0]\n            if handle in known_active or handle == previous_meta['output']:\n                continue\n            discovered = None if handle is None else sql.execute('SELECT decision_us FROM discovered WHERE h=?', (handle, )).fetchone()\n            events.append(\n                dict(\n                    previous_component=previous,\n                    current_component=component,\n                    output_handle=chosen,\n                    predecessor_handle=handle,\n                    projection_sha256=projection_sha,\n                    previously_discovered=discovered is not None and discovered[0] <= previous_meta['decision_us'],\n                    previously_unexpanded=discovered is None or discovered[0] > previous_meta['decision_us'],\n                    projection_nodes=projection_nodes,\n                    projection_recipe='restrict_current_class_to_predecessor_member_map',\n                    scope='actual_output_class_outside_previous_active_and_output'))"
+        }
+      ]
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-1337-diagnostic-restart-20261010/diagnostic-producer-fixture/transvision/models/event_track_v2x/persistent_forest.py",
+      "sha256": "c18a7cc808af096869748df2e947d3f7cf6599743054b63d65610d12460c002d",
+      "excerpts": [
+        {
+          "start": 388,
+          "end": 415,
+          "text": "        if not indices:\n            return active[0] if active and not force_fallback else fallback, dict(\n                risk_bound=0., conditional_risk=0., relaxed_bayes_lower=0., optimization_gap=0., empty_loss_scope=True)\n        if not active:\n            return fallback, dict(risk_bound=1., conditional_risk=None, relaxed_bayes_lower=None, optimization_gap=None, empty_loss_scope=False)\n        probabilities = [math.exp(w - retained) for w in weights]\n        marginal = [{} for _ in indices]\n\n        def roots(h):\n            return tuple(self._prefix(self.ancestor(h, i + 1)).root for i in indices)\n\n        for h, probability in zip(active, probabilities):\n            for row, root in zip(marginal, roots(h)):\n                row[root] = row.get(root, 0.) + probability\n\n        def risk(h):\n            return math.fsum(1 - row.get(root, 0.) for row, root in zip(marginal, roots(h))) / len(indices)\n\n        lower = max(0., math.fsum(1 - max(row.values()) for row in marginal) / len(indices))\n        chosen = fallback if force_fallback else min(set(active) | {fallback}, key=lambda h: (risk(h), self._prefix(h).sha256))\n        gap = max(0., risk(chosen) - lower)\n        bound = min(1., eta + gap)\n        if fallback_on_risk and bound > self.config.state.max_model_regret:\n            chosen = fallback\n            gap = max(0., risk(chosen) - lower)\n            bound = min(1., eta + gap)\n        return chosen, dict(risk_bound=bound, conditional_risk=risk(chosen), relaxed_bayes_lower=lower, optimization_gap=gap, empty_loss_scope=False)\n"
+        }
+      ]
+    }
+  ],
+  "events": 42,
+  "forced_fallback_events": 40,
+  "output_recovery_records": 0,
+  "decision_mode": "retained",
+  "threshold": 0.05,
+  "rows": [
+    {
+      "member": "geometric_occlusion_reappearance/0-audit.json",
+      "member_sha256": "92e7c287ed345628034dbc844dc9ab88d91cb695a651fbd584c3d1bebb4449d5",
+      "global_fallback_used": false,
+      "proposed_bound": 4.9737991503205776e-14,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": false,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": []
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/100000-audit.json",
+      "member_sha256": "3d74c36da6c422926fa18487d83a867e144efdfa5976c84401ec0caf49c7c824",
+      "global_fallback_used": true,
+      "proposed_bound": 0.12250480507043031,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/200000-audit.json",
+      "member_sha256": "2c3ec6f89d6fc9f9fe4f385be111c9bf2c221b8e2791cbea6cd5f33b741ac127",
+      "global_fallback_used": true,
+      "proposed_bound": 0.19166624891021392,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/300000-audit.json",
+      "member_sha256": "e69292350e50bc2d9cd0dad143ea4278dc33fd941d880f99e53bfcffd6ecfac7",
+      "global_fallback_used": true,
+      "proposed_bound": 0.25537660271329066,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/400000-audit.json",
+      "member_sha256": "a7bc3f8310e119b9f3515d2be16e6c13edc5eecb49ac6d943bd6b7fbe962035d",
+      "global_fallback_used": true,
+      "proposed_bound": 0.3140655044535733,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/500000-audit.json",
+      "member_sha256": "c63809f42edde5b7f704acac1e9cd3bec1e3e52522aa601eba3f4cc0d2255057",
+      "global_fallback_used": true,
+      "proposed_bound": 0.36812872939263075,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/600000-audit.json",
+      "member_sha256": "93db5a8a618d12f9c267789065ca62ca1adf2f0ab932e8775f95a58f6dcd2740",
+      "global_fallback_used": true,
+      "proposed_bound": 0.4179308636011526,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/700000-audit.json",
+      "member_sha256": "a861df30dce6939433b22d69adf7d3e442a4d681da3859f75a47ef25ccf4839b",
+      "global_fallback_used": true,
+      "proposed_bound": 0.46380830032208575,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/800000-audit.json",
+      "member_sha256": "5c8a87160bd2ff2a3eaa1f8a4c51b5e9e8acfcf0e417e2e034560ae6ff29aa38",
+      "global_fallback_used": true,
+      "proposed_bound": 0.5061009302898503,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/900000-audit.json",
+      "member_sha256": "f4cfe3ab8c17586ade9cadb4e293fe05a657036462d32629d7f5cbcc65fb8a11",
+      "global_fallback_used": true,
+      "proposed_bound": 0.5344654366185141,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/1000000-audit.json",
+      "member_sha256": "9f13d60699c433f620dd03528f06f3cc513a6c0f27b19e0372295cb081959d9b",
+      "global_fallback_used": true,
+      "proposed_bound": 0.5682156241023089,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/1100000-audit.json",
+      "member_sha256": "de9fd7f1e5197b888c433ac656fafe0edf13523cef7e2f82d57dd2541c182abb",
+      "global_fallback_used": true,
+      "proposed_bound": 0.604674707348473,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/1200000-audit.json",
+      "member_sha256": "7b309da8b6b7d58adad4647ead84a5a563bf2c82f9fba4d4fc8fef430ed28f35",
+      "global_fallback_used": true,
+      "proposed_bound": 0.6625431962448527,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/1300000-audit.json",
+      "member_sha256": "cd38da4703d9950cbbdbf6c3a66369819b4ce70af175594453276ab60289c587",
+      "global_fallback_used": true,
+      "proposed_bound": 0.7203897137443247,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/1400000-audit.json",
+      "member_sha256": "e36e4825f7d36b964cc8024757b8881952597f0a9762448e2a7c803c05ba5a6a",
+      "global_fallback_used": true,
+      "proposed_bound": 0.7538727128112999,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/1500000-audit.json",
+      "member_sha256": "c363fb87e88ae50163b89ace8f6145a36bb7419429f53b1542ce1d4ab4dc0ab5",
+      "global_fallback_used": true,
+      "proposed_bound": 0.7809884540422913,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/1600000-audit.json",
+      "member_sha256": "ab76427b97db164439f0b69fed76b19515b4a59c4f7d848335da5f6b1d80a882",
+      "global_fallback_used": true,
+      "proposed_bound": 0.8001475480006237,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/1700000-audit.json",
+      "member_sha256": "591785c022422f831b72d719d0fd6101735e975126044dea83e25fc3695ed934",
+      "global_fallback_used": true,
+      "proposed_bound": 0.8155323335063539,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/1800000-audit.json",
+      "member_sha256": "90e088e791470e0ea40004bcab908aefead6e45e6029878e113600452843324b",
+      "global_fallback_used": true,
+      "proposed_bound": 0.8312288476729439,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/1900000-audit.json",
+      "member_sha256": "37236310fe82774f1a6e47a60af6ddb3212e643263c6b8438f82f9a7edbc416d",
+      "global_fallback_used": true,
+      "proposed_bound": 0.8451791818523318,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "geometric_occlusion_reappearance/2000000-audit.json",
+      "member_sha256": "45824ab16070765d91f19aae26525d7183c4a6fc214e89a0a57cfc44508281ae",
+      "global_fallback_used": true,
+      "proposed_bound": 0.8618698110556763,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/0-audit.json",
+      "member_sha256": "d74f477cc7bfeb845de8cf0300f6879b9301128b24afc5bce4007d720edd4d15",
+      "global_fallback_used": false,
+      "proposed_bound": 4.9737991503205776e-14,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": false,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": []
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/100000-audit.json",
+      "member_sha256": "f94fb032668f84887425020a8dc4e2c4c38a184b0ad853025cad00163d14a3e0",
+      "global_fallback_used": true,
+      "proposed_bound": 0.12250480507043031,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/200000-audit.json",
+      "member_sha256": "d05c2fcfa69ac71cbb4c5621a59fc53966c0ed77db2da2427a0359155d760613",
+      "global_fallback_used": true,
+      "proposed_bound": 0.19166624891021392,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/300000-audit.json",
+      "member_sha256": "8086da6a724cfb1fcae61fbf32998f8e199e120cb1e9c4e46bb60b3fcb3111e7",
+      "global_fallback_used": true,
+      "proposed_bound": 0.25537660271329066,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/400000-audit.json",
+      "member_sha256": "85a84305f9ec68490483230d3fb3dcf851b95f19b201a77fc6c9808363b4072d",
+      "global_fallback_used": true,
+      "proposed_bound": 0.3140655044535733,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/500000-audit.json",
+      "member_sha256": "0f625280ee6765507552c296a0ffed26693535899f9419a62f3b017367a1ef7c",
+      "global_fallback_used": true,
+      "proposed_bound": 0.36812872939263075,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/600000-audit.json",
+      "member_sha256": "0e92680a0e6739c6284bc1dbb896626c04756fe13011f121faeea5991c8886e5",
+      "global_fallback_used": true,
+      "proposed_bound": 0.41793086360116094,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/700000-audit.json",
+      "member_sha256": "5ff464cc86d5406a2be8a0505700ea662b45deec2d50b19f582ba7d8148d9f8f",
+      "global_fallback_used": true,
+      "proposed_bound": 0.4638083003220935,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/800000-audit.json",
+      "member_sha256": "83bbb89a09b80cfc18de6a518ef2a4e44aabe294968bf54e7338bf6366ad039c",
+      "global_fallback_used": true,
+      "proposed_bound": 0.5061009302898575,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/900000-audit.json",
+      "member_sha256": "eacd881f8bae4f2612101aed1bec1db42a6a0c962ceea2b432fdd705fd4052a1",
+      "global_fallback_used": true,
+      "proposed_bound": 0.5457768309634311,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/1000000-audit.json",
+      "member_sha256": "461fd9d6a0595628775625ad00584bfbff04443601473b28eecd9d308fdcd7ad",
+      "global_fallback_used": true,
+      "proposed_bound": 0.5901370037068862,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/1100000-audit.json",
+      "member_sha256": "24d0f1009c78640b3d5af5857560f76f4ecc82e2e35c902eddb5d8abd464fbae",
+      "global_fallback_used": true,
+      "proposed_bound": 0.6641694946205488,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/1200000-audit.json",
+      "member_sha256": "2c239d4a11b89ad3884d8c77dd0e83f1723c9199fcfb7ab88c24de7d088291d3",
+      "global_fallback_used": true,
+      "proposed_bound": 0.745576141687914,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/1300000-audit.json",
+      "member_sha256": "95399b28258d673aaa0bde3e4235895ffb98cd7995458cd1f5b734bdd6515f9e",
+      "global_fallback_used": true,
+      "proposed_bound": 0.813102484117153,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/1400000-audit.json",
+      "member_sha256": "89a09e65dd023a0eee0257c09f8470266c80f25cf4a0233ea847e8004e2eb807",
+      "global_fallback_used": true,
+      "proposed_bound": 0.846135536512459,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/1500000-audit.json",
+      "member_sha256": "9fe1fcd06bdd3fa10acb5908c7a6006f0ddb8a9b770f6bc91a113c32ea06bf87",
+      "global_fallback_used": true,
+      "proposed_bound": 0.861548679826611,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/1600000-audit.json",
+      "member_sha256": "bbd9e3ce8bf3859f578323337d5fa16d78e1932bd41b3ce51dbb853ace04892a",
+      "global_fallback_used": true,
+      "proposed_bound": 0.872581168643289,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/1700000-audit.json",
+      "member_sha256": "c09ab202c12a816b95b6278f9e023473c25e0fd30e57bd553f1f6e8558f20f7c",
+      "global_fallback_used": true,
+      "proposed_bound": 0.8819042672652779,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/1800000-audit.json",
+      "member_sha256": "3166800b4d4041a5a0e10b6cb9da30249e43f6676c8a17a864fdbdef42329534",
+      "global_fallback_used": true,
+      "proposed_bound": 0.89046187980717,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/1900000-audit.json",
+      "member_sha256": "6b7bf156c97d174c33c1fdcd5a3bb9c9d87213496a8d47e1ed5e4a77ad8810ea",
+      "global_fallback_used": true,
+      "proposed_bound": 0.8987143423500992,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "member": "physical_path_crossing/2000000-audit.json",
+      "member_sha256": "fe166de31827ed499f5443320bded44052fe3694460d2e27a625a93eaf9b3c8e",
+      "global_fallback_used": true,
+      "proposed_bound": 0.9066878769036524,
+      "components": [
+        {
+          "component": 1,
+          "output_equals_fallback": true,
+          "merge_restart": false,
+          "recovery_records": 0,
+          "predecessor_components": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "conclusion": "All 40 post-initial events choose the stored fallback. For these non-merge components the source constructs fallback by extending the previous output with new births; the source recovery detector excludes projections already in the previous output. These sealed traces contain no output recovery witness.",
+  "limitations": [
+    "Source-bound interpretation of sealed traces, not a fresh numerical replay or independent database ancestor reconstruction.",
+    "Does not establish that no frontier branch was discovered or expanded internally.",
+    "Does not prove changing threshold or budget would produce a valid recovery benefit; original inputs and budgets remain unchanged.",
+    "Does not establish full F acceptance, recovery advantage, or applicability to all-legal-hamming mode."
+  ],
+  "replay_rerun": false,
+  "inputs_or_budgets_changed": false,
+  "teacher_modified": false,
+  "full_F_accepted": false,
+  "full_A_K_accepted": false
+}

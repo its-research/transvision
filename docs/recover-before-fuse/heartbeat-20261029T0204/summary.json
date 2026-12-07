@@ -1,0 +1,705 @@
+{
+  "checked_at": "2026-10-29T02:06:27.337882+08:00",
+  "scope": "single bounded read-only half-hour check",
+  "teacher3407": {
+    "task": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+    "status": "in_progress",
+    "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+    "started_UTC": "2026-10-28 14:09:03.833000+00:00",
+    "platform_elapsed_seconds": 14243.504882,
+    "platform_elapsed_includes_initialization_and_reporting": true,
+    "initialization_or_download_wall_seconds_independently_verified": null,
+    "latest_numeric_CPU_samples": [
+      {
+        "sequence": "0000",
+        "numeric_wall_seconds": 14160.173770396039,
+        "CPU_seconds": 14156.5,
+        "wall_delta_seconds": 60.00070983171463,
+        "CPU_delta_seconds": 59.98999999999978,
+        "CPU_delta_since_previous_check": 1799.6399999999994,
+        "numeric_wall_delta_since_previous_check": 1800.0221205931157,
+        "child_log_bytes": 500,
+        "sample_reported_timestamp": "2026-10-29T02:07:07.514000+08:00"
+      },
+      {
+        "sequence": "0001",
+        "numeric_wall_seconds": 14160.170312769711,
+        "CPU_seconds": 14155.86,
+        "wall_delta_seconds": 60.00069944746792,
+        "CPU_delta_seconds": 59.9900000000016,
+        "CPU_delta_since_previous_check": 1799.550000000001,
+        "numeric_wall_delta_since_previous_check": 1800.0223067384213,
+        "child_log_bytes": 500,
+        "sample_reported_timestamp": "2026-10-29T02:07:02.464000+08:00"
+      },
+      {
+        "sequence": "0002",
+        "numeric_wall_seconds": 14160.175994666293,
+        "CPU_seconds": 14152.44,
+        "wall_delta_seconds": 60.00079380534589,
+        "CPU_delta_seconds": 59.98000000000138,
+        "CPU_delta_since_previous_check": 1859.4899999999998,
+        "numeric_wall_delta_since_previous_check": 1860.022182200104,
+        "child_log_bytes": 500,
+        "sample_reported_timestamp": "2026-10-29T02:07:37.628000+08:00"
+      },
+      {
+        "sequence": "0004",
+        "numeric_wall_seconds": 14160.175970388576,
+        "CPU_seconds": 14156.5,
+        "wall_delta_seconds": 60.0007106680423,
+        "CPU_delta_seconds": 59.98000000000138,
+        "CPU_delta_since_previous_check": 1799.58,
+        "numeric_wall_delta_since_previous_check": 1800.021745197475,
+        "child_log_bytes": 500,
+        "sample_reported_timestamp": "2026-10-29T02:07:07.514000+08:00"
+      }
+    ],
+    "latest_internal_progress": {
+      "0000": {
+        "stage": "independent_exclusive_teacher_raw_labels",
+        "completed_events": 50,
+        "total_events": 195,
+        "completed_events_delta_since_previous_check": 0,
+        "unchanged_since_previous_check": true,
+        "reported_log_timestamp": "2026-10-29T00:20:08.785000+08:00",
+        "approximate_log_age_seconds_with_worker_clock_caveat": 6378.552882,
+        "ETA_seconds": null
+      },
+      "0002": {
+        "stage": "independent_exclusive_teacher_raw_labels",
+        "completed_events": 50,
+        "total_events": 452,
+        "completed_events_delta_since_previous_check": 0,
+        "unchanged_since_previous_check": true,
+        "reported_log_timestamp": "2026-10-29T00:23:40.032000+08:00",
+        "approximate_log_age_seconds_with_worker_clock_caveat": 6167.305882,
+        "ETA_seconds": null
+      },
+      "0001": {
+        "stage": "independent_exclusive_teacher_raw_labels",
+        "completed_events": 50,
+        "total_events": 183,
+        "completed_events_delta_since_previous_check": 0,
+        "unchanged_since_previous_check": true,
+        "reported_log_timestamp": "2026-10-29T00:30:02.341000+08:00",
+        "approximate_log_age_seconds_with_worker_clock_caveat": 5784.996882,
+        "ETA_seconds": null
+      },
+      "0004": {
+        "stage": "independent_exclusive_teacher_raw_labels",
+        "completed_events": 50,
+        "total_events": 201,
+        "completed_events_delta_since_previous_check": 0,
+        "unchanged_since_previous_check": true,
+        "reported_log_timestamp": "2026-10-29T00:48:09.054000+08:00",
+        "approximate_log_age_seconds_with_worker_clock_caveat": 4698.283882,
+        "ETA_seconds": null
+      }
+    },
+    "new_sequence_terminal_reports": 0,
+    "new_completed_sequence_artifacts": 0,
+    "qualified_reuse_sequence": "0087",
+    "remaining_sequences": 45,
+    "resource_artifact_SHA_full_readback": "b573a595b41acd3b7847ecdcea60f856883f401cd7c7f4cafb850d5d45fe6c94",
+    "resource_artifact_unchanged_this_round": true,
+    "ETA": null,
+    "assessment": "All four raw-label counters remain at 50; latest internal milestones are roughly 78 to 106 minutes old. CPU continues growing but does not prove new effective computation or a deadlock. No new complete sequence report or result artifact.",
+    "internal_counts_are_stage_only_not_full_sequence_acceptance": true,
+    "worker_timestamps_may_be_ahead_of_client_use_monotonic_durations": true
+  },
+  "teacher1337": {
+    "qualified_sequences": 10,
+    "remaining_sequences": 36,
+    "events": 1055,
+    "labels": 832675,
+    "factors": 29333,
+    "current_source_pins": {
+      "at": "2026-10-29T02:06:08.311966+08:00",
+      "source_pins": [
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-first0037-collection-20261028T2242/first0037-complete-source-target-factor-readback.json",
+          "sha256": "c46fc146111b5f8d3d86712e9f419c2d7903f5cc516bf73506c762e22999f9c5",
+          "matched_record": true
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/original1337-ten-targets-ten-factors-current-source-join-20261028.json",
+          "sha256": "34464ca10fed71e3b1042553511d978261aa8efc87491c6ffd96a27036936f59",
+          "matched_record": true
+        }
+      ],
+      "accepted_counts": {
+        "sequences": 10,
+        "events": 1055,
+        "labels": 832675,
+        "factors": 29333
+      },
+      "remaining_sequences": 36
+    }
+  },
+  "112": {
+    "at": "2026-10-29T02:06:08.311966+08:00",
+    "SSH_exit_code": 0,
+    "stderr": "",
+    "data": {
+      "at": "2026-10-29T02:06:07.649128+08:00",
+      "MemAvailable": 31246278656,
+      "SwapFree": 8589930496,
+      "disk": {
+        "total": 501809635328,
+        "used": 461393776640,
+        "free": 14850056192
+      },
+      "active_container_names": [],
+      "active_RBF": [],
+      "0037_state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-28T10:56:34.214772019Z",
+        "FinishedAt": "2026-10-28T14:35:03.54462085Z"
+      }
+    },
+    "Mac_external_disk": {
+      "total": 8001180098560,
+      "used": 5339912896512,
+      "free": 2661267202048
+    },
+    "local_transfer_processes": [
+      {
+        "pid": 4452,
+        "start_local": "Tue Oct 27 19:07:24 2026",
+        "elapsed": "01-06:58:44",
+        "CPU_time": "16:52.72",
+        "command": "/Users/lbin/.local/share/clearml/venv/bin/python -u /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/readback_original_rank0_once.py"
+      },
+      {
+        "pid": 66680,
+        "start_local": "Tue Oct 27 20:33:41 2026",
+        "elapsed": "01-05:32:27",
+        "CPU_time": "15:42.31",
+        "command": "/Users/lbin/.local/share/clearml/venv/bin/python -u /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/readback_original_rank1_once.py"
+      }
+    ]
+  },
+  "archive_transfers": [
+    {
+      "rank": 0,
+      "first": {
+        "phase": "registered_archive_readback",
+        "bytes": 53412364288,
+        "expected_bytes": 61393088813,
+        "wall_seconds": 109734.96174945799
+      },
+      "last": {
+        "phase": "registered_archive_readback",
+        "bytes": 54433677312,
+        "expected_bytes": 61393088813,
+        "wall_seconds": 111500.33148070803
+      },
+      "percent": 88.66417762071235,
+      "sample_window_seconds": 1765.3697312500444,
+      "bytes_per_second": 578526.4162634171,
+      "remaining_transport_hours": 3.3415412106413993,
+      "final_SHA_complete": false,
+      "attempt_started_at": "2026-10-27T19:07:24.945641+08:00",
+      "start_record_SHA": "ed49f552e13d0068928f4ab62f3d2eaff3f9483dd79ac4c9729a3d972833ab5b",
+      "PID": 4452,
+      "process_observed_at": "2026-10-29T02:06:08.311966+08:00",
+      "attempt_elapsed_seconds_at_process_observation": 111523.366325,
+      "sample_observed_at_approx_from_start_and_monotonic": "2026-10-29T02:05:45.277122+08:00",
+      "phase": "registered archive transport; final complete local SHA pending",
+      "CPU_cumulative_seconds": 1012.72,
+      "CPU_delta_since_previous_check": 22.980000000000018,
+      "CPU_sample_interval_seconds": 1809.899991,
+      "currently_running_process_found": true
+    },
+    {
+      "rank": 1,
+      "first": {
+        "phase": "registered_archive_readback",
+        "bytes": 48065675264,
+        "expected_bytes": 52923689372,
+        "wall_seconds": 104535.950465834
+      },
+      "last": {
+        "phase": "registered_archive_readback",
+        "bytes": 49099571200,
+        "expected_bytes": 52923689372,
+        "wall_seconds": 106303.88190425001
+      },
+      "percent": 92.77427893372982,
+      "sample_window_seconds": 1767.9314384160098,
+      "bytes_per_second": 584805.4475044158,
+      "remaining_transport_hours": 1.8164246798842565,
+      "final_SHA_complete": false,
+      "attempt_started_at": "2026-10-27T20:33:50.352638+08:00",
+      "start_record_SHA": "426945961c62ba0cbdf3a07a35099389570ac3a669b6d6800d72113ee3ffcfe4",
+      "PID": 66680,
+      "process_observed_at": "2026-10-29T02:06:08.311966+08:00",
+      "attempt_elapsed_seconds_at_process_observation": 106337.959328,
+      "sample_observed_at_approx_from_start_and_monotonic": "2026-10-29T02:05:34.234542+08:00",
+      "phase": "registered archive transport; final complete local SHA pending",
+      "CPU_cumulative_seconds": 942.31,
+      "CPU_delta_since_previous_check": 22.959999999999923,
+      "CPU_sample_interval_seconds": 1809.899991,
+      "currently_running_process_found": true
+    }
+  ],
+  "resource_metrics": [
+    {
+      "worker": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+      "gpu_usage": {
+        "last": 49.12162494659424,
+        "min": 48.92193794250488,
+        "max": 49.39274978637695,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 11010.5,
+        "min": 11010.5,
+        "max": 11010.5,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "memory_free": {
+        "last": 271185.09375,
+        "min": 271016.421875,
+        "max": 271366.90625,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 13.835999965667725,
+        "min": 12.927000045776367,
+        "max": 13.835999965667725,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "gpu_usage": {
+        "last": 60.41249942779541,
+        "min": 56.32724952697754,
+        "max": 63.658437728881836,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 30881.543212890625,
+        "min": 30881.25,
+        "max": 30881.543212890625,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "memory_free": {
+        "last": 66163.50390625,
+        "min": 66075.6171875,
+        "max": 66184.34375,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 20.261499404907227,
+        "min": 18.519999504089355,
+        "max": 20.261499404907227,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "gpu_usage": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 451.0,
+        "min": 451.0,
+        "max": 451.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "memory_free": {
+        "last": 249117.3359375,
+        "min": 249117.3359375,
+        "max": 249131.59375,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 3.809000015258789,
+        "min": 3.7960000038146973,
+        "max": 3.8429999351501465,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      }
+    },
+    {
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "gpu_usage": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 443.0,
+        "min": 443.0,
+        "max": 443.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "memory_free": {
+        "last": 55060.75,
+        "min": 55047.52734375,
+        "max": 55073.302734375,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 0.7960000038146973,
+        "min": 0.7944999933242798,
+        "max": 0.8349999785423279,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu0,1,2,3",
+      "gpu_usage": {
+        "last": 98.4158763885498,
+        "min": 97.98225021362305,
+        "max": 98.54087543487549,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 21524.0,
+        "min": 21524.0,
+        "max": 21524.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "memory_free": {
+        "last": 271198.265625,
+        "min": 271021.953125,
+        "max": 271397.5625,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 13.843500137329102,
+        "min": 12.918000221252441,
+        "max": 13.843500137329102,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu4,5,6,7",
+      "gpu_usage": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 497.0,
+        "min": 497.0,
+        "max": 497.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "memory_free": {
+        "last": 271234.171875,
+        "min": 271049.484375,
+        "max": 271466.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 13.849500179290771,
+        "min": 13.003000259399414,
+        "max": 13.849500179290771,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "gpu_usage": {
+        "last": 73.56375002861023,
+        "min": 65.22337579727173,
+        "max": 74.88625073432922,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 37035.0,
+        "min": 37035.0,
+        "max": 37035.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "memory_free": {
+        "last": 66165.9453125,
+        "min": 66120.9609375,
+        "max": 66184.4765625,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 20.569499969482422,
+        "min": 18.235000610351562,
+        "max": 20.569499969482422,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "gpu_usage": {
+        "last": 49.159000396728516,
+        "min": 47.27550029754639,
+        "max": 52.20062494277954,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 24728.0,
+        "min": 24727.5,
+        "max": 24728.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "memory_free": {
+        "last": 66172.74609375,
+        "min": 66126.3828125,
+        "max": 66174.44921875,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 20.047500610351562,
+        "min": 18.371000289916992,
+        "max": 20.22949981689453,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "gpu_usage": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 451.0,
+        "min": 451.0,
+        "max": 451.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "memory_free": {
+        "last": 249116.8984375,
+        "min": 249116.8984375,
+        "max": 249130.7265625,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 3.80649995803833,
+        "min": 3.80649995803833,
+        "max": 3.8289999961853027,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      }
+    },
+    {
+      "worker": "ubuntu26-2:gpu0,1,2,3",
+      "gpu_usage": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 443.0,
+        "min": 443.0,
+        "max": 443.0,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "memory_free": {
+        "last": 55060.75390625,
+        "min": 55047.478515625,
+        "max": 55073.287109375,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 0.7960000038146973,
+        "min": 0.7960000038146973,
+        "max": 0.8300000131130219,
+        "sample_count": 6,
+        "latest_timestamp": "2026-10-29T02:05:00+08:00"
+      }
+    }
+  ],
+  "current_worker_bindings": [
+    {
+      "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+        "last_iteration": 0,
+        "name": "teacher3407 repaired observable payload-cache remaining45 on3090 whole host",
+        "running_time": 14233000
+      }
+    },
+    {
+      "id": "10.100.34.27-3090:gpu0,1,2,3",
+      "task": null
+    },
+    {
+      "id": "10.100.34.27-3090:gpu4,5,6,7",
+      "task": null
+    },
+    {
+      "id": "10.100.34.130-5090:gpu0,1,2,3",
+      "task": {
+        "id": "413f78b9f6214903b45e0b4ca00cc039",
+        "last_iteration": 5,
+        "name": "train_19cls_yolo26s-sem-960_datav3_20261027",
+        "running_time": 143826000
+      }
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 11,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 39344000
+      }
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "task": null
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": null
+    },
+    {
+      "id": "10.100.34.130-5090:gpu4,5,6,7",
+      "task": null
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "task": null
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task": null
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 32,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 127551000
+      }
+    },
+    {
+      "id": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+      "task": null
+    }
+  ],
+  "other_task_live_statuses": {
+    "teacher3407_old": {
+      "task": "cf529ba944c04448bb371e1b45a98a7c",
+      "status": "stopped",
+      "completed": "2026-10-28 14:05:36.855000+00:00",
+      "artifact_count": 1
+    },
+    "teacher3407_production": {
+      "task": "832a23d19dec4ddab3aa07963e5f6b27",
+      "status": "completed",
+      "completed": "2026-10-26 11:39:46.745000+00:00",
+      "artifact_count": 120
+    },
+    "teacher1337_production": {
+      "task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "status": "completed",
+      "completed": "2026-10-14 01:34:22.134000+00:00",
+      "artifact_count": 10
+    },
+    "V2V_unit5": {
+      "task": "d730774aadd849879a2f3e8244f87f2b",
+      "status": "failed",
+      "completed": "2026-10-28 05:12:29.963000+00:00",
+      "artifact_count": 13
+    },
+    "SparseCoop_eight_rank": {
+      "task": "90d926aa64f44cf3b7f683aa5a57a9f2",
+      "status": "failed",
+      "completed": "2026-10-24 15:37:41.758000+00:00",
+      "artifact_count": 3
+    },
+    "5090_feasibility": {
+      "task": "8d0f21e0f2e04ecea5f45aa0f42022ae",
+      "status": "completed",
+      "completed": "2026-10-28 14:30:14.970000+00:00",
+      "artifact_count": 1
+    }
+  },
+  "mainforest2027": {
+    "accepted_sequences": 6,
+    "remaining_sequences": 40,
+    "blocked": "5090 frozen runtime does not support sm_120; no batch measurement performed",
+    "ETA": null
+  },
+  "V2V": {
+    "accepted_units": 5,
+    "total_units": 81,
+    "remaining_units": 76,
+    "unit5_still_failed": true,
+    "native_metric_blocker": "354 original rigid-contract rejections; exact 1993 inverse source identity passed",
+    "ETA": null
+  },
+  "SparseCoop": {
+    "status": "blocked_after_failure",
+    "original_eight_rank_qualification_pending": true,
+    "cgroup_OOM_kill_delta": 2,
+    "victim_PID_established": false,
+    "ETA": null
+  },
+  "authorized_pending_not_launched_in_this_monitor": [
+    "0010 optimized reader once retry after resource admission",
+    "23 sequence original source reads in five sequential rank groups after resource admission"
+  ],
+  "new_effective_internal_progress_sequences": [],
+  "new_completed_independent_acceptance": false,
+  "no_experiments_started_stopped_retried_or_modified": true,
+  "no_source_deleted": true,
+  "tolerances_unchanged": true
+}

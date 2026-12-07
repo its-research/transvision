@@ -41,7 +41,18 @@ def build(base, reviews, *, allow_3090=False):
 
 
 def verify_charge_program(c,job,reg):
-    if reg.get('processes_per_unit') == 8:
+    if reg.get('direct_charge_trio'):
+        from prepare_direct_charge_trio import verify_program
+        verify_program(job, reg)
+    elif reg.get('compact_charge_trio'):
+        from prepare_compact_charge_trio import verify
+        verify(c, job, reg)
+    elif reg.get('compact_charge'):
+        from prepare_compact_charge_quartet import verify, WORKERS, FOUR_UNIT_BATCH
+        assert tuple(reg['units'])==FOUR_UNIT_BATCH and reg['workers']==list(WORKERS)
+        assert reg['processes_per_unit']==16 and job['parent']==reg['parent'] and job['id']==reg['task']
+        assert verify(c,job)==reg['source_sha256']
+    elif reg.get('processes_per_unit') == 8:
         from prepare_charge_quartet import build as quartet, ENTRY as quartet_entry, OLD, WORKERS
         from prepare_resumed_activation_task import FOUR_UNIT_BATCH
         assert tuple(reg['units']) == FOUR_UNIT_BATCH and reg['workers'] == list(WORKERS)
@@ -109,7 +120,11 @@ def collect_numerical(c,job,parent,registration):
     keys={a['key'] for a in job['execution'].get('artifacts',[])}
     found=[]
     if 'resumed-ci-admission' in keys:
-        if job['last_worker'] in POOL_WORKERS:
+        if registration.get('optimized_trio_ci'):
+            from prepare_trio_resumed_ci import verify
+            verify(c, job, registration)
+            assert job['last_worker'] in assignments(job['script']['diff'], {'POOLS'})['POOLS']
+        elif job['last_worker'] in POOL_WORKERS:
             assert registration['tested_3090_groups'] == list(POOL_WORKERS)
             verify_worker(c,job,registration)
         else:
@@ -146,6 +161,24 @@ def collect_numerical(c,job,parent,registration):
             assert report['requires_recursive_replay'] is (report['nonpositive_logical_steps']>0)
             assert report['requires_roundoff_review'] is (report['non_bitwise_final_states']>0)
             assert report['formal_acceptance'] is False
+            if job['script']['entry_point'] in ('quartet_resumed_numerical.py', 'trio_resumed_numerical.py'):
+                ranks_raw,_=json_receipt(c,job,f'unit{n}-ci-ranks')
+                ranks=json.loads(ranks_raw)
+                is_trio = registration.get('optimized_trio_ci', False)
+                width = a['resource_plan']['width'] if is_trio else 16
+                assert type(width) is int and 4 <= width <= 25
+                for stage in ('census','replay'):
+                    rows=ranks[stage]
+                    assert [r['rank'] for r in rows]==list(range(width)) and len({r['pid'] for r in rows})==width
+                if is_trio:
+                    assert all(r['components'] == len(r['component_ids']) for r in ranks['census'])
+                    assert sorted(n for r in ranks['census'] for n in r['component_ids']) == sorted(
+                        n for r in charge['rank_processes'] for n in r['components'])
+                else:
+                    assert [r['components'] for r in ranks['census']]==[len(r['components']) for r in sorted(charge['rank_processes'],key=lambda r:r['rank'])]
+                assert sum(r['histories'] for r in ranks['replay'])==report['late_histories']
+                assert sum(r['ci_steps'] for r in ranks['replay'])==report['logical_late_ci_steps']
+                save_once(dest/f'unit{n}-ci-ranks.json',ranks_raw)
             save_once(dest/(key+'.json'),raw)
             if int(n) in (50,59,68):
                 lookup_key=f'unit{n}-retired-prefix-lookup'

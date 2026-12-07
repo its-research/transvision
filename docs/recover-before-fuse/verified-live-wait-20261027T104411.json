@@ -1,0 +1,68 @@
+{
+  "at": "2026-10-27T10:44:10.430246+08:00",
+  "classification": "verified_wait",
+  "teacher_status": "in_progress",
+  "teacher_numeric_report_count": 0,
+  "actual_CPU_samples": [
+    {
+      "phase": "sequence_independent_running",
+      "sequence": "0000",
+      "wall_seconds": 45240.484175852034,
+      "CPU_seconds": 45238.26,
+      "RSS_bytes": 615481344
+    },
+    {
+      "phase": "sequence_independent_running",
+      "sequence": "0001",
+      "wall_seconds": 45240.610752976034,
+      "CPU_seconds": 45237.060000000005,
+      "RSS_bytes": 563646464
+    },
+    {
+      "phase": "sequence_independent_running",
+      "sequence": "0004",
+      "wall_seconds": 45240.45479318779,
+      "CPU_seconds": 45236.49,
+      "RSS_bytes": 611168256
+    },
+    {
+      "phase": "sequence_independent_running",
+      "sequence": "0002",
+      "wall_seconds": 45180.47858349793,
+      "CPU_seconds": 45177.41,
+      "RSS_bytes": 740294656
+    }
+  ],
+  "workers": [
+    {
+      "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "task": null
+    },
+    {
+      "worker": "10.100.34.27-3090:gpu0,1,2,3",
+      "task": "a8892d1c32594b88bd59f918e7e32b54"
+    },
+    {
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "task": null
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": null
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": "cf529ba944c04448bb371e1b45a98a7c"
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": "3485ee95b7bf4412b4cba8f957cf7629"
+    }
+  ],
+  "archive_transfer_PID_live": true,
+  "archive_transferred_bytes": 5856296960,
+  "archive_expected_bytes": 34284235654,
+  "pending_candidate_authorization_not_assumed": true,
+  "new_tasks_submitted": false,
+  "teacher_modified": false
+}

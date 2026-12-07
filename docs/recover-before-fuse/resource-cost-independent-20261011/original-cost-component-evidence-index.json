@@ -1,0 +1,137 @@
+{
+  "created_at": "2026-10-11T07:07:32.759096+00:00",
+  "kind": "original_complete_replay_cost_component_evidence",
+  "evidence": {
+    "six-cohort-original-full-timing-readback.json": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/six-cohort-original-full-timing-readback.json",
+      "sha256": "2880267dd8637e1b6221f6face2134678a16f9de975629c3d977c68ab255e1e6"
+    },
+    "six-cohort-SQLite-storage-independent-readback.json": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/six-cohort-SQLite-storage-independent-readback.json",
+      "sha256": "bd4a04244ddcc6d864ed3d2fcc104262f1198f6387766ce91ef6a87f14ed04ca"
+    },
+    "six-cohort-storage-completion-validation.json": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/six-cohort-storage-completion-validation.json",
+      "sha256": "e93ec76685ac8aa1d0894a092091d5aba9e9774d388e8a59ad357cfa4674831b"
+    },
+    "six-cohort-maximum-latency-attribution.json": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/six-cohort-maximum-latency-attribution.json",
+      "sha256": "f5561ed90b4bffaa96f5ac57a360539061bbed67b25485bb845b8180fbeb68cd"
+    },
+    "six-cohort-original-resource-counter-scope.json": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/six-cohort-original-resource-counter-scope.json",
+      "sha256": "c2dcd53b6e7710525b55bed6423eca60d270b43d7f06086c25739295e9753ee7"
+    },
+    "formal-scan-runtime-measurement-gap.json": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/formal-scan-runtime-measurement-gap.json",
+      "sha256": "61944d75409c98812a7e122702fefb279dc97f17b7724c59688aa859b8acaad6"
+    }
+  },
+  "cohorts": [
+    {
+      "method": "Top1",
+      "seed": 1337,
+      "sequences": 46,
+      "events": 7445,
+      "complete_event_latency_seconds": {
+        "p50_seconds": 5.510233222041279,
+        "p95_seconds": 40.70223482688886,
+        "p99_seconds": 63.83156008984888
+      },
+      "maximum_seconds": 559.3033658410423,
+      "database_disk_bytes": 7840198656,
+      "sum_step_seconds": 87389.10257268278,
+      "sum_step_seconds_is_wall_time": false
+    },
+    {
+      "method": "Top1",
+      "seed": 2027,
+      "sequences": 46,
+      "events": 7445,
+      "complete_event_latency_seconds": {
+        "p50_seconds": 5.53029802441597,
+        "p95_seconds": 36.93785053938626,
+        "p99_seconds": 63.676223026644216
+      },
+      "maximum_seconds": 469.75295748375356,
+      "database_disk_bytes": 7701958656,
+      "sum_step_seconds": 83404.1879232768,
+      "sum_step_seconds_is_wall_time": false
+    },
+    {
+      "method": "Top1",
+      "seed": 3407,
+      "sequences": 46,
+      "events": 7445,
+      "complete_event_latency_seconds": {
+        "p50_seconds": 6.73256313893944,
+        "p95_seconds": 38.637631745263874,
+        "p99_seconds": 60.70096989892423
+      },
+      "maximum_seconds": 351.1455397615209,
+      "database_disk_bytes": 8381730816,
+      "sum_step_seconds": 89835.50653506164,
+      "sum_step_seconds_is_wall_time": false
+    },
+    {
+      "method": "K4",
+      "seed": 1337,
+      "sequences": 46,
+      "events": 7445,
+      "complete_event_latency_seconds": {
+        "p50_seconds": 4.8770922757685184,
+        "p95_seconds": 38.01450781933959,
+        "p99_seconds": 79.47789309944913
+      },
+      "maximum_seconds": 1869.757342462428,
+      "database_disk_bytes": 11063050240,
+      "sum_step_seconds": 98004.9397003511,
+      "sum_step_seconds_is_wall_time": false
+    },
+    {
+      "method": "K4",
+      "seed": 2027,
+      "sequences": 46,
+      "events": 7445,
+      "complete_event_latency_seconds": {
+        "p50_seconds": 5.977433555293828,
+        "p95_seconds": 44.22794988257808,
+        "p99_seconds": 103.83156036924552
+      },
+      "maximum_seconds": 1782.433101466857,
+      "database_disk_bytes": 11287793664,
+      "sum_step_seconds": 111908.02844445454,
+      "sum_step_seconds_is_wall_time": false
+    },
+    {
+      "method": "K4",
+      "seed": 3407,
+      "sequences": 46,
+      "events": 7445,
+      "complete_event_latency_seconds": {
+        "p50_seconds": 4.693751672282815,
+        "p95_seconds": 36.33207091223447,
+        "p99_seconds": 94.39420713122908
+      },
+      "maximum_seconds": 1615.3447252744809,
+      "database_disk_bytes": 11951030272,
+      "sum_step_seconds": 101401.36727504432,
+      "sum_step_seconds_is_wall_time": false
+    }
+  ],
+  "qualified_scope": "SHA-bound original full timing and independent SQLite page/table disk occupancy readback",
+  "database_full_content_rehashed": false,
+  "resource_counters_independently_recomputed": false,
+  "disk_is_resident_memory": false,
+  "formal_I_accepted": false,
+  "A_K_goal_complete": false,
+  "remaining": [
+    "all frozen feasible resource grid configurations",
+    "same hardware and threads",
+    "matched warmup",
+    "independent GPU exclusivity",
+    "isolated total resident memory",
+    "model forward and recomputation costs",
+    "at least three resource repeats per frozen configuration"
+  ]
+}

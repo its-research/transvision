@@ -1,0 +1,55 @@
+{
+  "at": "2026-10-27T04:37:36.729086+08:00",
+  "candidate_source": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/persistent_forest_output_prefilter_candidate.py",
+  "candidate_sha256": "37ee9698021e1a7001c02b347a2096e92afec93c2af17de7266cec989d1a6efe",
+  "original_sources": {
+    "persistent_forest.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/persistent_forest.py",
+      "sha256": "7a202dcffc1f973385a0351985d613c5bf71c0dc66e675621d0f37f7d3125ceb"
+    },
+    "tracking_v2.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/tracking_v2.py",
+      "sha256": "c89214cf9071b8e1e3de1c2a0bdd50c9f9b857b36034b52c9c1ba8fde837d189"
+    },
+    "recoverable_states.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/recoverable_states.py",
+      "sha256": "535cb49e22b1eb82055e16e49f2c6fe9828173dc6249d0358a5fd9580aae1863"
+    },
+    "forest_tracking.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_tracking.py",
+      "sha256": "2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb"
+    },
+    "identity_forest.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/identity_forest.py",
+      "sha256": "a37b66a4de30dab9c4e5b14dc7b850eaf1615a9d48877d7c5406c9ee968950d8"
+    },
+    "fusion.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/fusion.py",
+      "sha256": "71b3dede3b0cddb376c31960e17d26559f6708ada96ddf848d24bafd69cb9a02"
+    },
+    "prediction_features.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/prediction_features.py",
+      "sha256": "770b35f013d8c0d0c0bf1be4a2d814240b64a5f853970709281899c2445cd278"
+    },
+    "arrays.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/arrays.py",
+      "sha256": "c28bd7c17e81d8d8189417daad8d119d634e441079f499addc215c5d54c1954f"
+    },
+    "detection_cache_v2.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/detection_cache_v2.py",
+      "sha256": "9578ffd664c530c6436a791d6fb2bdf606d739b916216a0d09253a5b92efc8f0"
+    }
+  },
+  "changed_functions": [
+    "_predict"
+  ],
+  "all_state_CI_propagation_validation_and_charge_functions_AST_identical": true,
+  "state_work_cap": 65536,
+  "input_features_or_model_or_support_or_budget_changed": false,
+  "source_production_modified": false,
+  "mathematical_precondition": "For each legal root history, state.max_score=max raw score and state.last_us=max raw state_us by induction over unchanged ensure_state; source-admitted observations finite and valid. Same score/age predicates, only avoid ensure_state for roots that cannot be emitted. Raw histories retained and future eligibility triggers normal full reconstruction.",
+  "potential_scope": "all active and chosen branch emitted lists must match; independent complete source/causal/state/action acceptance still required",
+  "numeric_control_executed": false,
+  "failed_event_replayed": false,
+  "production_retry_executed": false
+}

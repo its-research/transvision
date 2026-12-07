@@ -1,0 +1,76 @@
+--- preserved/compare_once.py
++++ prepared/compare_once.py
+@@ -23,7 +23,7 @@
+ import traceback
+ 
+ HERE = Path(__file__).resolve().parent
+-PLAN = HERE.parent
++PLAN = HERE.parent.parent
+ REPO = PLAN.parents[2]
+ BASE = Path('/Volumes/Data/test/recover-before-fuse')
+ T = REPO / 'docs/recover-before-fuse/teacher-witness-payload-cache-candidate-20261027'
+@@ -39,6 +39,7 @@
+ DB_SHA = '6fa8f386718155f26b7f5e1605633bd9f62cd7cd851285bbdc90830921ec04f9'
+ DB_BYTES = 104509440
+ PINS = {
++    HERE / 'summary_contract.py': '82ba3253ffd33ead3b80389b208debdfb4c4f787336ead4a74e3876c2df6175f',
+     SOURCE / 'oracle.py': '686e72bf8180d90405da8070525a1bcb294871fb636fa6165d5fbc7d10ca8f78',
+     SOURCE / 'trajectory.py': '6586c45b3256852774aa0929c885ead43ee6225904a4a388d356bbb97ba6711b',
+     SOURCE / 'frozen_tree.py': '24be6bf660cbecadc3102320e18e5b12ff06063b050e4dfc44307d4defeea8a8',
+@@ -149,6 +150,7 @@
+ 
+ def run_arm(out, mode):
+     reference = sources()
++    policy = load("historical_summary_policy", HERE/"summary_contract.py")
+     database = out / 'original0087.sqlite'
+     assert database.stat().st_size == DB_BYTES and sha(database) == DB_SHA
+     reader = load('compact_teacher_live_reader', READER, register=True)
+@@ -199,8 +201,13 @@
+                 assert compare.read(1) == b''
+                 compare.close()
+             assert result['events'] == 20 and result['labels'] == label_count == 17307
+-            assert {k: v for k, v in result.items() if k != 'elapsed_seconds'} == {
+-                k: v for k, v in reference[phase].items() if k != 'elapsed_seconds'}
++            stream.flush(); os.fsync(stream.fileno())
++            raw_receipt = dict(at=now(), mode=mode, phase=phase, frozen_result=result,
++                full_original_oracle_returned=True, historical_differences=policy.differences(result, reference[phase]),
++                timings=counts.rows, structural=structural, labels=label_count,
++                wall_seconds=time.perf_counter()-wall, CPU_seconds=time.process_time()-cpu)
++            save(out/(mode+'-'+phase+'-returned-before-summary-check.json'), raw_receipt)
++            historical_check = policy.validate_historical_summary(result, reference[phase])
+             stream.flush(); os.fsync(stream.fileno())
+         report = dict(at=now(), started_at=begun, mode=mode, phase=phase,
+              wall_seconds=time.perf_counter()-wall, CPU_seconds=time.process_time()-cpu,
+@@ -208,7 +215,8 @@
+              structural=structural, timings=counts.rows,
+              timing_rows_are_inclusive_and_must_not_be_added=True,
+              per_label_digest_bytes=target.stat().st_size, per_label_digest_sha256=sha(target),
+-             complete_frozen_summary_matches_qualified_reference_except_elapsed=True,
++             historical_summary_comparison=historical_check,
++             complete_frozen_nondiagnostic_summary_matches_qualified_reference=True,
+              all_label_results_byte_equal_to_paired_baseline=(mode == 'candidate'),
+              full46_qualified=False, running_tasks_modified=False)
+         save(out / (mode + '-' + phase + '-result.json'), report)
+@@ -222,6 +230,11 @@
+     assert out.is_absolute() and out.is_relative_to(BASE) and not out.exists()
+     assert not any(p.is_symlink() for p in [out, *out.parents])
+     sources()
++    approval = json.loads((HERE/'direct-human-full0087-report-repair-once.json').read_bytes())
++    assert approval['approved'] is True
++    assert approval['scope'] == 'teacher3407_full0087_report_contract_repair_local_once'
++    assert approval['entry_sha256'] == sha(__file__)
++    assert approval['output'] == str(out)
+     pressure = subprocess.run(['memory_pressure', '-Q'], capture_output=True, text=True, check=True).stdout
+     match = re.search(r'System-wide memory free percentage:\s*(\d+)%', pressure)
+     assert match and int(match.group(1)) >= 30
+@@ -231,8 +244,8 @@
+     assert prior['archive_sha256'] == ARCHIVE_SHA and prior['all_members_verified']
+     out.mkdir()
+     save(out/'attempt.json', dict(at=now(), PID=os.getpid(), entry_SHA=sha(__file__),
+-         scope='first local full0087 two-phase paired structural-parser qualification',
+-         authorized_by='current explicit full A-K optimization and completion goal',
++         scope='approved once local full0087 report-contract-repair paired qualification',
++         authorized_by='specific once-only approval after preserved 2026-10-29 report-gate failure',
+          source_publication=False, remote_execution=False, no_automatic_retry=True,
+          no_teacher_or_production_changes=True, semantic_ATOL_RTOL=[1e-8,1e-8],
+          memory_pressure=pressure, disk_free_bytes=shutil.disk_usage(out).free,

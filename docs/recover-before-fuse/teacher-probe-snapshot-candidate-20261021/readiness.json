@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-10-21T11:51:16.718003+00:00",
+  "candidate": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-probe-snapshot-candidate-20261021/exclusive_teacher_probe_witness.py",
+    "sha256": "fab4c103e4c8c4bd6b8eacd09988f3a05cbdbf4ddcc1220bf3e9b80fa6588618"
+  },
+  "source_binding": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-probe-snapshot-candidate-20261021/source-binding.json",
+    "sha256": "314603de8678d7ad895fbc716c937e2ab725ae6923e190a7d53f09d6397050d2"
+  },
+  "storage_controls": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-probe-snapshot-candidate-20261021/storage-controls.json",
+    "sha256": "2b8de39de3982e6028e7ff9ba16c11a42ba404a7bd42492873c010accf42d9a1"
+  },
+  "test_script": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-probe-snapshot-candidate-20261021/check_snapshot_storage.py",
+    "sha256": "de8d6f83328dab1c5178c03c912fba3f4f456cc8a4c00a8e7a2b83b3db6c809a"
+  },
+  "changes": "Only the after snapshot of a single probe reuses its own before snapshot prefix rows and fixed inputs; it queries append-only new prefix rows. No reuse across probe calls, rollback, revision, or events.",
+  "software_controls_passed": 11,
+  "SQL_row_reduction_scope": "synthetic5000-prefix SQLite fixture with one appended row;5065 to1 returned rows; not timing or scientific performance",
+  "depends_on_frozen_probe_append_only_behavior": true,
+  "does_not_detect_out_of_contract_in_place_SQL_row_mutation": true,
+  "pending": [
+    "Prepare and byte-bind the same registered cache, model and full schedule in a separately admitted Linux runtime; preserve existing teacher/scorer GPU reservations",
+    "Run both variants on identical real event prefixes from empty state, same admitted device and frozen configuration; report wall, CPU and peak RSS",
+    "Compare all witnesses, teacher targets, legal actions and predictions with original tolerances; retain rollback and complete coverage evidence",
+    "Measure representative real workload and replacement cost before any request to change a live teacher"
+  ],
+  "deployment_ready": false,
+  "teacher_modified": false,
+  "scientific_acceptance": false,
+  "full_runtime_source_binding": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-probe-snapshot-candidate-20261021/full-runtime-source-binding.json",
+    "sha256": "15880248bce7df66c01648906dbd376a4cecfa90d50f5ce741fe2234a0b3cf1e"
+  },
+  "comparison_entry_readiness": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-probe-snapshot-candidate-20261021/comparison-entry-readiness.json",
+    "sha256": "798511bd6f15aa32db90c15523c6f39722f92953785355bc01e8075eea4ffe44"
+  },
+  "sealed_real_probe_storage_comparison": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-probe-snapshot-candidate-20261021/real-snapshot-storage-comparison.json",
+    "sha256": "97d30950c5692d031783db19c0b152294dfd694358717c8dca6316605cce8eba"
+  },
+  "real_probe_storage_pair_count": 3,
+  "real_event_parity_passed": false
+}

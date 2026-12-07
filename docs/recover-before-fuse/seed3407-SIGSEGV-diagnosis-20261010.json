@@ -1,0 +1,63 @@
+{
+  "task": "7cd0fdee614e4c92965438a159280d61",
+  "verified_failure": "rank 0 SIGSEGV",
+  "last_committed_event": "original-paired-train-v1:0000:000115",
+  "unfinished_event": "original-paired-train-v1:0000:000116",
+  "last_committed_count": 103,
+  "original_database_not_recovered": true,
+  "OOM_proven": false,
+  "faulthandler_root_cause_proven": false,
+  "same_image_isolated_test": [
+    {
+      "python": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+      "platform": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+      "scientific_replay_executed": false,
+      "trials": [
+        {
+          "trial": 0,
+          "returncode": 0,
+          "stdout": "completed\n",
+          "stderr": ""
+        },
+        {
+          "trial": 1,
+          "returncode": 0,
+          "stdout": "completed\n",
+          "stderr": ""
+        },
+        {
+          "trial": 2,
+          "returncode": 0,
+          "stdout": "completed\n",
+          "stderr": ""
+        },
+        {
+          "trial": 3,
+          "returncode": 0,
+          "stdout": "completed\n",
+          "stderr": ""
+        },
+        {
+          "trial": 4,
+          "returncode": 0,
+          "stdout": "completed\n",
+          "stderr": ""
+        }
+      ]
+    }
+  ],
+  "remaining_evidence": [
+    "native crash stack or core from exact replay",
+    "controlled original-event reproduction under unchanged input/model/budgets",
+    "specific Python/native library versions from crashed process"
+  ],
+  "automatic_scientific_retry_permitted": false,
+  "evidence_sha256": {
+    "seed3407-failure-receipt-20261010T0159Z.json": "4be325079111c248e3a2b77d9c005901b1a9a52d15d688fc9a4a331fc3092efc",
+    "seed3407-failure-rank0-20261010.tar.gz": "420502e3f1d596cb815200fd4c740222a78413c0a50de6a800d2db6a72e6eb4f",
+    "seed3407-failure-production-logs-20261010.json": "426938b032cc13e3ff225c5af9d449534e08ed91b66f801d07b1fdbfd546971c",
+    "seed3407-failure-SQLite-readonly-diagnostic-20261010.json": "63ff55777b4ad5cce1910725188fba392e22f0f8e4446ad4e4051e46944ddda8",
+    "A100-faulthandler-isolated-observation-20261010.json": "d888ca7449a41a64fc1f11d957bd2554dd442c8262c9ebff7cb7ef33a633ad06"
+  },
+  "experiment_accepted": false
+}

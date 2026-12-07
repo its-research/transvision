@@ -1,0 +1,58 @@
+{
+  "at": "2026-10-31T09:27:06.376992+08:00",
+  "kind": "F0080_typed_empty_rescore_list_v4_held_ready_v1",
+  "candidate": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-qualified0080-first-nonmerge-source-lineage-20261031/typed-rescore-list-v4-preparation/read_original_lineage_v4_once.py",
+    "bytes": 11667,
+    "sha256": "86e79a0691ae855dde7ff616b410738160f9f9521a5f9365c896fd7c2790e28b"
+  },
+  "patch": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-qualified0080-first-nonmerge-source-lineage-20261031/typed-rescore-list-v4-preparation/source-change.patch",
+    "bytes": 5537,
+    "sha256": "05fbc0d449d58e8a08b44a0979c6518dad1cba572f58eca2e700d267490e46a5"
+  },
+  "controls": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-qualified0080-first-nonmerge-source-lineage-20261031/typed-rescore-list-v4-preparation/source-protocol-and-once-controls.json",
+    "bytes": 2256,
+    "sha256": "e78e04baad9cb8dec33ef5559fbfee80c0ae3cc4ac8c7b2d8a0b70f8bfe0fb30"
+  },
+  "controls_passed": 39,
+  "previous_actual_exit": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-qualified0080-first-nonmerge-source-lineage-20261031/content-SHA-rebind-v3-preparation/authorized-once-exit.json",
+    "bytes": 359,
+    "sha256": "457c93fdaeb66eab2c53bc2adebdc23e70655a2718b653bc53cc96b9ac2df8ab"
+  },
+  "previous_failure": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-qualified0080-first-nonmerge-source-lineage-20261031/content-SHA-rebind-v3-preparation/failure.json",
+    "bytes": 166,
+    "sha256": "3679d8f0b678f07523d7bd3e5d3998e3a7ca64b6b1f39e81e6fb633f78909087"
+  },
+  "previous_stderr": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-qualified0080-first-nonmerge-source-lineage-20261031/content-SHA-rebind-v3-preparation/authorized-once.stderr",
+    "bytes": 1127,
+    "sha256": "428d0aa22f382c1e818ff88de0eb3906a447d37d10e7680feb403052f9c9861b"
+  },
+  "producer_schema_source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/transvision/models/event_track_v2x/persistent_component_tracking.py",
+    "bytes": 33234,
+    "sha256": "8365c6b35fffba9d1989cb1b840d48003d79ef310393ed53a262a4736fb2e219"
+  },
+  "source_schema": "step initializes updates=[] and stores rescored_rows=updates;JSON preserves lists",
+  "failure_explanation": "The readonly reader compared original row-list to scalar integer0. Existing traceback reached that assertion after all earlier SHA/commit/integer path gates;this is not proof of source rescore or a completed lineage report.",
+  "complete_full_SHA_and_integer_path_functions_AST_unchanged": [
+    "original_digest",
+    "checked_prediction_commit",
+    "rebind_original_database",
+    "walk",
+    "sql_walk"
+  ],
+  "strict_empty_list_not_scalar_zero_gate": true,
+  "nonempty_and_nonlist_both_rejected": true,
+  "successful_full_SHA_proof_will_be_persisted_before_event_read": true,
+  "new_authorization_required": true,
+  "prior_single_execution_consumed": true,
+  "actual_v4_source_checker_execution": false,
+  "new_numeric_model_or_counterfactual_calls": 0,
+  "original_tasks_or_sources_modified": false,
+  "full_F_K_A_K_complete": false
+}

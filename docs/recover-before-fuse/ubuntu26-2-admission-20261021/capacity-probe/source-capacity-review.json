@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-10-21T14:52:55.293055+00:00",
+  "plan_sha256": "3381098e279fd6e32e58a23b9d31cd10edf1b4ebaf934220474ca5118acbf1cd",
+  "source_sha256": {
+    "forest_tracking.py": "2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb",
+    "forest_row_context.py": "8090dbe48e631399f39e893c120abf08a1f36d345f7c367ff05e08c218cd5e7f",
+    "forest_training.py": "e136f87748f31b31e3afd82f9a8af82b64bb2492cde22ea69531ee7e7329f0fa",
+    "learned_identity.py": "d375d1e23ad6312f842d31cc5c8ee2aa71286226901c0b198ab335ff6b4734ef",
+    "paper_native_cache.py": "32eeeea76e48ed37e435c89ac8136538c2832863727c9a7dce9f3f1dc062bf8f",
+    "forest_training_checkpoint.py": "5b94a950c6bdeef7e0ab26a204996827b98de40516bf6c22cc0a588a449d6e1e"
+  },
+  "checkpoint_architecture": {
+    "dropout": 0.1,
+    "heads": 4,
+    "hidden": 128
+  },
+  "max_rows_per_case": 48000,
+  "maximum_simultaneous_producer_cases": 4,
+  "actual_numeric_arrays_per_largest_case_bytes": 118272000,
+  "cache_uncompressed_bytes": 111333123,
+  "source_findings": [
+    "Producer replaces observations/contexts/value lists at the start of each case",
+    "ForestRowContext retains references to immutable observations, not copied observation payloads",
+    "Each row has at most 9 context nodes; GPU batched forward has at most 64 rows",
+    "Independent verifier runs after the four CUDA processes join and loads one case at a time"
+  ],
+  "original_RAM_floor_bytes": 68719476736,
+  "original_RAM_floor_is_proven_peak": false,
+  "capacity_probe_task_id": "c473e573939545f091352f957c440e9b",
+  "capacity_probe_rows_per_process": 144000,
+  "capacity_probe_total_retained_rows": 576000,
+  "capacity_probe_status": "failed before capacity computation: registered input file server 10.100.35.118:8081 ConnectTimeout",
+  "complete_workload_resource_admitted": false,
+  "numerical_acceptance": false,
+  "next_required": "Review file-route-fix candidate and obtain one retry approval; complete capacity measurements before full-scorer admission"
+}

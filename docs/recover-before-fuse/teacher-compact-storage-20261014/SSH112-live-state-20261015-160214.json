@@ -1,0 +1,183 @@
+{
+  "checked_at": "2026-10-15T08:02:15.024796+00:00",
+  "free_bytes": 56439390208,
+  "jobs": {
+    "rbf-teacher-sequence0010-cached-numeric-20261015": {
+      "supervisor_alive": true,
+      "latest_production": [
+        {
+          "sequence": "0010",
+          "component": 68,
+          "states": 11119,
+          "events": 0,
+          "predictions": 0,
+          "max_abs_error": 6.366462912410498e-12,
+          "observed_at": 1792048639.2412577
+        },
+        {
+          "sequence": "0010",
+          "component": 69,
+          "states": 11120,
+          "events": 0,
+          "predictions": 0,
+          "max_abs_error": 6.366462912410498e-12,
+          "observed_at": 1792048639.2416556
+        },
+        {
+          "sequence": "0010",
+          "component": 70,
+          "states": 11121,
+          "events": 0,
+          "predictions": 0,
+          "max_abs_error": 6.366462912410498e-12,
+          "observed_at": 1792048639.242034
+        },
+        {
+          "sequence": "0010",
+          "component": 71,
+          "states": 11128,
+          "events": 0,
+          "predictions": 0,
+          "max_abs_error": 6.366462912410498e-12,
+          "observed_at": 1792048639.2435632
+        },
+        {
+          "sequence": "0010",
+          "component": 72,
+          "states": 11129,
+          "events": 0,
+          "predictions": 0,
+          "max_abs_error": 6.366462912410498e-12,
+          "observed_at": 1792048639.2439458
+        },
+        {
+          "stage": "independent_full_legal_action_search",
+          "completed_events": 25,
+          "total_events": 124,
+          "ETA_seconds": null,
+          "ETA_reason": "bounded per-event search cost varies with component histories",
+          "observed_at": 1792048654.9566827
+        },
+        {
+          "stage": "independent_full_legal_action_search",
+          "completed_events": 50,
+          "total_events": 124,
+          "ETA_seconds": null,
+          "ETA_reason": "bounded per-event search cost varies with component histories",
+          "observed_at": 1792048655.8968036
+        },
+        {
+          "stage": "independent_full_legal_action_search",
+          "completed_events": 75,
+          "total_events": 124,
+          "ETA_seconds": null,
+          "ETA_reason": "bounded per-event search cost varies with component histories",
+          "observed_at": 1792048656.958627
+        },
+        {
+          "stage": "independent_full_legal_action_search",
+          "completed_events": 100,
+          "total_events": 124,
+          "ETA_seconds": null,
+          "ETA_reason": "bounded per-event search cost varies with component histories",
+          "observed_at": 1792048658.3924053
+        },
+        {
+          "stage": "independent_teacher_full_search_trajectory",
+          "completed_events": 25,
+          "total_events": 124,
+          "ETA_seconds": null,
+          "ETA_reason": "prefix sizes and label counts vary",
+          "observed_at": 1792049669.083096
+        }
+      ],
+      "latest_transport": null,
+      "output_files": [
+        {
+          "name": "verification/independent-storage.json",
+          "bytes": 774
+        },
+        {
+          "name": "verification/binding.json",
+          "bytes": 498
+        },
+        {
+          "name": "verification/rbf-one-database-ivn9ycwt/state.sqlite",
+          "bytes": 1039708160
+        }
+      ],
+      "container": {
+        "Status": "running",
+        "Running": true,
+        "Pid": 960941,
+        "OOMKilled": false,
+        "StartedAt": "2026-10-15T07:10:01.241973045Z"
+      },
+      "cgroup": {
+        "memory.current": "2147336192",
+        "memory.peak": "2147483648",
+        "memory.max": "2147483648",
+        "memory.swap.current": "0",
+        "memory.events": "low 0\nhigh 0\nmax 8151\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+        "cpu.stat": "usage_usec 3125889076\nuser_usec 3113572577\nsystem_usec 12316499\nnice_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 31334\nnr_throttled 128\nthrottled_usec 56481\nnr_bursts 0\nburst_usec 0"
+      }
+    },
+    "rbf-teacher-rank2-0002-virtual-storage-20261015": {
+      "supervisor_alive": true,
+      "latest_production": [
+        {
+          "stage": "original_gzip_index_begin",
+          "decoded_archive_bytes": 121624934400,
+          "observed_at": 1792038953.6988502,
+          "memory_current_bytes": 17575936
+        },
+        {
+          "decoded_archive_bytes": 121624934400,
+          "index_points": 7240,
+          "index_spacing_bytes": 16777216,
+          "decoder_buffer_bytes": 67108864,
+          "compressed_read_buffer_bytes": 1048576,
+          "whole_process_memory_qualified": false,
+          "stage": "original_gzip_index_complete",
+          "observed_at": 1792040713.7530615,
+          "memory_current_bytes": 431816704
+        },
+        {
+          "stage": "original_member_full_SHA_begin",
+          "bytes": 70185304064,
+          "observed_at": 1792040713.7553208,
+          "memory_current_bytes": 431816704
+        },
+        {
+          "stage": "original_member_full_SHA_complete",
+          "sha256": "39440f7fe89882b6180e30a72d6262f32972779bd0990b8937f2c2e278213e3f",
+          "observed_at": 1792041536.537951,
+          "memory_current_bytes": 507396096
+        }
+      ],
+      "latest_transport": {
+        "stage": "range_transport_activity",
+        "bytes_received": 1012543034783,
+        "acceptance_proven": false,
+        "observed_at": 1792051332.65833,
+        "memory_current_bytes": 520433664
+      },
+      "output_files": [],
+      "container": {
+        "Status": "running",
+        "Running": true,
+        "Pid": 949264,
+        "OOMKilled": false,
+        "StartedAt": "2026-10-15T04:35:53.453823827Z"
+      },
+      "cgroup": {
+        "memory.current": "531963904",
+        "memory.peak": "538570752",
+        "memory.max": "2147483648",
+        "memory.swap.current": "0",
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+        "cpu.stat": "usage_usec 2347763894\nuser_usec 2099762800\nsystem_usec 248001093\nnice_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 123508\nnr_throttled 29\nthrottled_usec 22194\nnr_bursts 0\nburst_usec 0"
+      }
+    }
+  }
+}

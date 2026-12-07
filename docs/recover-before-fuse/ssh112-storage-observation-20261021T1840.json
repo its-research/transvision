@@ -1,0 +1,86 @@
+{
+  "checked_at": "2026-10-21T10:40:23.921785+00:00",
+  "host": "lbin@10.100.35.112",
+  "hostname": "Ununtu",
+  "block_devices": {
+    "blockdevices": [
+      {
+        "name": "nvme0n1",
+        "type": "disk",
+        "size": 512110190592,
+        "fstype": null,
+        "mountpoint": null,
+        "tran": "nvme",
+        "rm": false,
+        "children": [
+          {
+            "name": "nvme0n1p1",
+            "type": "part",
+            "size": 1127219200,
+            "fstype": "vfat",
+            "mountpoint": "/boot/efi",
+            "tran": "nvme",
+            "rm": false
+          },
+          {
+            "name": "nvme0n1p2",
+            "type": "part",
+            "size": 510980521984,
+            "fstype": "ext4",
+            "mountpoint": "/",
+            "tran": "nvme",
+            "rm": false
+          }
+        ]
+      }
+    ]
+  },
+  "mounts": [
+    {
+      "target": "/run/user/1000/doc",
+      "source": "portal",
+      "fstype": "fuse.portal",
+      "size": null,
+      "avail": null
+    },
+    {
+      "target": "/run/user/120/doc",
+      "source": "portal",
+      "fstype": "fuse.portal",
+      "size": null,
+      "avail": null
+    },
+    {
+      "target": "/boot/efi",
+      "source": "/dev/nvme0n1p1",
+      "fstype": "vfat",
+      "size": 1124999168,
+      "avail": 1118560256
+    },
+    {
+      "target": "/",
+      "source": "/dev/nvme0n1p2",
+      "fstype": "ext4",
+      "size": 501809635328,
+      "avail": 54170824704
+    }
+  ],
+  "memory_bytes": {
+    "MemTotal": 33510694912,
+    "MemAvailable": 13471735808,
+    "SwapTotal": 8589930496,
+    "SwapFree": 0,
+    "Shmem": 10560499712
+  },
+  "CPU_affinity_count": 16,
+  "root_free_bytes": 54170824704,
+  "pressure": {
+    "cpu": "some avg10=0.00 avg60=0.00 avg300=0.00 total=3207718134\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+    "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=49264050\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=48806923\n",
+    "io": "some avg10=0.00 avg60=0.00 avg300=0.00 total=3386024566\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=3334809593\n"
+  },
+  "remote_files_written": false,
+  "GPU_used": false,
+  "experiments_started": false,
+  "new_full_cohort_storage_admitted": false
+}

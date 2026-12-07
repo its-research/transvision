@@ -1,0 +1,81 @@
+{
+  "kind": "real_teacher_sequence0060_frozen_numeric_contract_v1",
+  "sequence_id": "0060",
+  "seed": 1337,
+  "task_id": "da292c8e4a084b689f8b1daedbc42cbd",
+  "artifact": "replay-rank6",
+  "archive_sha256": "129a4d691130fe0d07b5babc44c62e5a0101cbeccc4dcdd7c8499203322180bb",
+  "archive_bytes": 34284235654,
+  "expected_events": 203,
+  "input_manifest_sha256": "5fc8aaf8fe0d78d1aa864b5860952aba43c1631e35a5594a800c865e0bb0e7de",
+  "metadata": {
+    "sources": {
+      "name": "original-oracle-container-probe-files.json",
+      "bytes": 12509,
+      "sha256": "b0f8a69a11f9a677f55470af50834f59dc3d0f8f632aa488893cd6d864e19a47"
+    },
+    "source_bytes": {
+      "name": "sequence0060-original-member-source.json",
+      "bytes": 1387,
+      "sha256": "5167b51f388bfb6f0f1728c1a16a0d24c49ac0ee1b4befd9c12706136d95d282"
+    },
+    "storage": {
+      "name": "sequence0060-original-storage.json",
+      "bytes": 86776,
+      "sha256": "4e5fad536335ec8771218695f092e9d31db4eab8432f94bc583f78d327e38a47"
+    },
+    "sealed": {
+      "name": "sequence0060-sealed-storage.json",
+      "bytes": 400,
+      "sha256": "a7ec7df921716cda127e8ab2c69675bfe60f1f87aa138b8c5382d68566204963"
+    },
+    "constructor": {
+      "name": "seed1337-cache-admission-constructor-inputs.json",
+      "bytes": 6623,
+      "sha256": "85d9b2fcb8e02fc841dea9984d90fe23b9e2914a168eb25df383f08d88825b1f"
+    },
+    "current_source_binding": {
+      "name": "sequence0060-current-original-source-binding.json",
+      "bytes": 3474,
+      "sha256": "f02a479bdf5840d836a2737d3ed2ba874b05170af645801e1b1f55f18f0c2504"
+    },
+    "independent_storage": {
+      "name": "rank6-independent-storage.json",
+      "bytes": 2127,
+      "sha256": "c254d8560b30f872bda507247cf19fad6851011ca4f4a42ab267ffca14e98f88"
+    }
+  },
+  "reader_sources": {
+    "compact_teacher_reader.py": {
+      "name": "compact_teacher_reader.py",
+      "bytes": 6723,
+      "sha256": "56d315746ef08186622898e7bf19723951a87b73c89cfcb1c1f6719cbdf84b10"
+    },
+    "compact_teacher_oracle_adapter.py": {
+      "name": "compact_teacher_oracle_adapter.py",
+      "bytes": 3548,
+      "sha256": "8fe811b32ba8a1e41813184a90f5eebb58335f06799affc7b485fb65ed24cdcb"
+    },
+    "verify_compact_teacher_collection.py": {
+      "name": "verify_compact_teacher_collection.py",
+      "bytes": 9685,
+      "sha256": "ed4df7fc528e46406cbcb3f25a1fe744de336a6a21bcfbfd75240071acdc7aa4"
+    }
+  },
+  "runner": {
+    "name": "run_sequence0060_frozen_numeric.py",
+    "bytes": 13966,
+    "sha256": "4a61c208193212e283595303897488d43a805f724c62133fe3ab645b2459fb5b"
+  },
+  "resources": {
+    "CPU_RAM_affinity_BLAS_limits_added": false,
+    "CUDA_global_limit_added": false,
+    "wall_deadline_added": false,
+    "expected_decoded_scratch_bytes": 2073169920,
+    "scratch_identity_max_bytes": 2147483648,
+    "free_reserve_bytes": 8589934592,
+    "process_peak_disk_not_yet_measured": true
+  },
+  "full_teacher_target_acceptance": false,
+  "scope": "Complete original teacher1337 sequence0060 six numerical oracles only; no0010 retry; factor/full46 cohort and priority admission remain separate"
+}

@@ -1,0 +1,145 @@
+{
+  "at": "2026-10-29T20:23:55.942812+08:00",
+  "task": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+  "status": "in_progress",
+  "container_image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+  "script_SHA": "5d5d7a0805dcaddd8dbb78107fb4d980bcc1fc606fdc3bcbc59555b0444d4da2",
+  "artifacts": [
+    {
+      "name": "resource-admission",
+      "size": 1775,
+      "sha256": "b573a595b41acd3b7847ecdcea60f856883f401cd7c7f4cafb850d5d45fe6c94"
+    }
+  ],
+  "workers": [
+    {
+      "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+        "last_iteration": 0,
+        "name": "teacher3407 repaired observable payload-cache remaining45 on3090 whole host",
+        "running_time": 80091000
+      },
+      "queues": [
+        {
+          "id": "f599c282a8a848d1a0c8d47519a679c3",
+          "name": "GPU8-3090",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-29T12:23:44.054547+00:00"
+    },
+    {
+      "id": "10.100.34.27-3090:gpu0,1,2,3",
+      "task": null,
+      "queues": [
+        {
+          "id": "a42b106a00ce4ac09a42454df7541e89",
+          "name": "GPU4-3090",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-29T12:23:55.720700+00:00"
+    },
+    {
+      "id": "10.100.34.27-3090:gpu4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "a42b106a00ce4ac09a42454df7541e89",
+          "name": "GPU4-3090",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-29T12:23:54.992030+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 32,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 105192000
+      },
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "next_task": {
+            "id": "fdd46a65496440d592918546c23cd2c3",
+            "name": "ebike-fisheye-det-960-non-matmul-20261027"
+          },
+          "num_tasks": 1
+        }
+      ],
+      "last_activity_time": "2026-10-29T12:23:52.576042+00:00"
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "task": null,
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-29T12:23:34.994325+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": null,
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-29T12:23:52.909425+00:00"
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-29T12:23:39.963982+00:00"
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "9f096a047a6c426fae3650186aebd8ff",
+          "name": "GPU8-2080ti",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-29T12:23:38.088303+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 46,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 193402000
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-29T12:23:43.741731+00:00"
+    }
+  ],
+  "read_only": true,
+  "task_changed": false
+}

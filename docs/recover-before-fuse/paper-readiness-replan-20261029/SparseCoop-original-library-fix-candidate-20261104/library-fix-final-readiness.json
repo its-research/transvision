@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "authorization_controls": 10,
+  "environment_cases": 3,
+  "reader_controls": {
+    "Mac_computation": false,
+    "original_runtime_or_model_executed": false,
+    "positive": 1,
+    "real_artifacts_read": false,
+    "rejected": [
+      "wrong-loaded-library",
+      "failed-import-probe",
+      "empty-loaded-libraries",
+      "missing-duplicate-count",
+      "wrong-duplicate-digest",
+      "wrong-torch",
+      "wrong-python",
+      "missing-source-pins",
+      "failed-stage",
+      "model-claim",
+      "wrong-UUID",
+      "entry_sha256",
+      "status",
+      "registration_stable_across_transport",
+      "component_package_sha256"
+    ],
+    "synthetic_only": true
+  },
+  "actual_import_tested": false,
+  "Task_created": false,
+  "original_component_package_SHA": "28ad027a66227e255def53e97378cd4cba98ec7202c2a0f62d219e985d1b1e29",
+  "files": {
+    "candidate-worker-bindings.json": {
+      "bytes": 607,
+      "sha256": "5efa477751f1b5ddd7581e3c0efca8ea509f40335990a07e4e04be93f1c7521c"
+    },
+    "check_runtime_component_outputs.py": {
+      "bytes": 6156,
+      "sha256": "143071fcf71be53a383e26c39cda50c2ae315d5a836312986edff1a79fa3e150"
+    },
+    "collect_runtime_components_once.py": {
+      "bytes": 9089,
+      "sha256": "fabb1ac7f34b51c1f070283cfdb0184c8bbb8707b698d5d329c630b15a75f4f7"
+    },
+    "dispatch_runtime_components_once.py": {
+      "bytes": 7637,
+      "sha256": "dd589188f638890a19c35433724bdbdda9dd8d23f6955f86349f893bcd6e96e0"
+    },
+    "four-card-runtime-components.tar.gz": {
+      "bytes": 10824,
+      "sha256": "28ad027a66227e255def53e97378cd4cba98ec7202c2a0f62d219e985d1b1e29"
+    },
+    "four_card_queue_guard.py": {
+      "bytes": 2236,
+      "sha256": "353f3f2167d498e0b9feacd047d3d03118e3d8efcba82c5317f0aee5049c9b27"
+    },
+    "original_runtime_components_bootstrap.py": {
+      "bytes": 19178,
+      "sha256": "d68cc8b6c49162c3738de6314e68a23e0d1a54b01a6d481f15bc91b83c59cfbf"
+    },
+    "verify_runtime_component_outputs.py": {
+      "bytes": 9111,
+      "sha256": "c1948c38a8683a50799bd114228fd6aa7e77ec6c02d0a55865259c43e46b656a"
+    }
+  }
+}

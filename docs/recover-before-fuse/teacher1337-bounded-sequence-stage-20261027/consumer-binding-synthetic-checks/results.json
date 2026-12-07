@@ -1,0 +1,59 @@
+{
+  "at": "2026-10-27T10:59:49.620590+08:00",
+  "entry_sha256": "98a99afdb5588a2906ee754227c95b66bf664b972abc2d4b22b444abb48814b0",
+  "cases": [
+    {
+      "case": "valid",
+      "expected_success": true,
+      "actual_success": true,
+      "passed": true
+    },
+    {
+      "case": "changed_payload",
+      "expected_success": false,
+      "actual_success": false,
+      "passed": true
+    },
+    {
+      "case": "missing_member",
+      "expected_success": false,
+      "actual_success": false,
+      "passed": true
+    },
+    {
+      "case": "wrong_source_archive",
+      "expected_success": false,
+      "actual_success": false,
+      "passed": true
+    },
+    {
+      "case": "wrong_sequence",
+      "expected_success": false,
+      "actual_success": false,
+      "passed": true
+    },
+    {
+      "case": "extra_payload",
+      "expected_success": false,
+      "actual_success": false,
+      "passed": true
+    },
+    {
+      "case": "failed_stage",
+      "expected_success": false,
+      "actual_success": false,
+      "passed": true
+    },
+    {
+      "case": "forged_ready_member_digest",
+      "expected_success": false,
+      "actual_success": false,
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "real_archive_read": false,
+  "scientific_acceptance": false,
+  "cleanup_performed": false,
+  "source_and_all_failure_outputs_preserved": true
+}

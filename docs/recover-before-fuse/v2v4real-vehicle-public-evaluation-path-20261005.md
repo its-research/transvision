@@ -171,3 +171,9 @@ RBF 机制分析可继续保留原指标，但应与原生公开基准表区分�
 回执分别保留 `poses_and_frame_mapping_independently_accepted=False`、`full_rbf_native_path_accepted=False`
 和 `paper_performance_complete=False`；转换或软件测试通过不会自动改写真实实验验收。
 这些是具体输入和实现的绑定检查，不是物理会话独立性门槛。本次没有运行公开模型、训练或提交远端任务。
+
+## 官方 test 原始姿态转换入口（2026-11-27）
+
+正式入口 `--convert` 支持 `v2v4real_pinned_original_pose_conversion_v2`。输入清单仍需绑定预测、GT、帧映射与姿态文件的 SHA-256。此版本将官方 GT、映射、姿态与登记的源投影和原始姿态清单逐项绑定，逐帧核对场景、帧、ego、时间及矩阵内容，保留原始数值。通用 v1 输入沿用原刚体校验。
+
+预测导出用固定作者 float32 路径校验每个框的 8×3 个角点和 7 个原生字段，要求与独立实现逐值相等。0.0001 m 的 GT oracle 阈值用于原始标注生成的 GT 角点检查。三种子、三档延迟的九组正式输入另有逐组转换回执和实际评价器文本读回，共覆盖 17,937 帧次、7,687,730 个真实预测框。[九组输入、指标与主表状态](paper-readiness-replan-20261029/V2V-ci-reference-revision-validation-20261124/nine-cohort-formal-metrics.md)

@@ -1,0 +1,105 @@
+{
+  "kind": "remote_current_phase_repeated_prefix_work_observation_v1",
+  "at": "2026-10-30T03:49:19.580315+08:00",
+  "task_id": "18abed2123c14d63ac411ec7ea6ba611",
+  "counter_definition": "prefix_rows increments len(self.p) before each derived tree verification; repeated work, not unique input rows",
+  "intervals": [
+    {
+      "sequence": "0010",
+      "phase": "trajectory",
+      "snapshot_interval": [
+        "2026-10-30T02:56:00.947827+08:00",
+        "2026-10-30T03:28:52.915105+08:00"
+      ],
+      "internal_wall_seconds": 1919.323475278914,
+      "CPU_seconds": 1918.6789552839982,
+      "completed_label_increment": 9759,
+      "completed_tree_verification_increment": 22075,
+      "repeated_prefix_row_work_increment": 21453184,
+      "approx_prefix_row_work_per_completed_label": 2198.297366533456,
+      "approx_seconds_per_completed_label": 0.19667214625257853,
+      "window_boundary_may_include_inflight_label_work": true,
+      "unique_source_rows_or_scientific_acceptance": false
+    },
+    {
+      "sequence": "0010",
+      "phase": "trajectory",
+      "snapshot_interval": [
+        "2026-10-30T03:28:52.915105+08:00",
+        "2026-10-30T03:44:31.172813+08:00"
+      ],
+      "internal_wall_seconds": 955.1453663576394,
+      "CPU_seconds": 954.8437756390013,
+      "completed_label_increment": 1392,
+      "completed_tree_verification_increment": 3463,
+      "repeated_prefix_row_work_increment": 8664302,
+      "approx_prefix_row_work_per_completed_label": 6224.354885057472,
+      "approx_seconds_per_completed_label": 0.6861676482454306,
+      "window_boundary_may_include_inflight_label_work": true,
+      "unique_source_rows_or_scientific_acceptance": false
+    },
+    {
+      "sequence": "0002",
+      "phase": "numeric",
+      "snapshot_interval": [
+        "2026-10-30T02:56:00.947827+08:00",
+        "2026-10-30T03:28:52.915105+08:00"
+      ],
+      "internal_wall_seconds": 1981.6817982718349,
+      "CPU_seconds": 1981.1862208779985,
+      "completed_label_increment": 891,
+      "completed_tree_verification_increment": 1784,
+      "repeated_prefix_row_work_increment": 8805178,
+      "approx_prefix_row_work_per_completed_label": 9882.35465768799,
+      "approx_seconds_per_completed_label": 2.224109762370185,
+      "window_boundary_may_include_inflight_label_work": true,
+      "unique_source_rows_or_scientific_acceptance": false
+    },
+    {
+      "sequence": "0002",
+      "phase": "numeric",
+      "snapshot_interval": [
+        "2026-10-30T03:28:52.915105+08:00",
+        "2026-10-30T03:44:31.172813+08:00"
+      ],
+      "internal_wall_seconds": 896.3965039085597,
+      "CPU_seconds": 896.1769197409994,
+      "completed_label_increment": 243,
+      "completed_tree_verification_increment": 484,
+      "repeated_prefix_row_work_increment": 3439699,
+      "approx_prefix_row_work_per_completed_label": 14155.139917695473,
+      "approx_seconds_per_completed_label": 3.6888745016813154,
+      "window_boundary_may_include_inflight_label_work": true,
+      "unique_source_rows_or_scientific_acceptance": false
+    }
+  ],
+  "same_phase_comparisons_only": true,
+  "CPU_usage_alone_not_used_as_progress": true,
+  "JSON_decode_cause_or_candidate_speedup_proven": false,
+  "SQL_fresh_cache_not_same_codepath_as_remote_target_trajectory": true,
+  "pending_next_gate": "Existing full0087 lexical-cache paired control must prove full report parity and observed end-to-end timing; no live switch from telemetry alone",
+  "task_or_method_modified": false,
+  "new_numerical_experiment": false,
+  "sources": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/attempt-observation-20261030T025600947827.summary.json",
+      "bytes": 25796,
+      "sha256": "58dee4749c574ae6f5c91a6586d131ba0454dc7cd68b58054657ff17ec344392"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/attempt-observation-20261030T032852915105.summary.json",
+      "bytes": 25782,
+      "sha256": "1ad663e45cb7d4cfdd2a4b086b14bd151e1ac932155c545ee3e4aeb0a547bf41"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/attempt-observation-20261030T034431172813.summary.json",
+      "bytes": 25781,
+      "sha256": "f590631b9c5839aea3957bf4ea78f698ca3044ddcf3bd9c8710822b1d8e08e0a"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/entry/teacher_jumps_scope.py",
+      "bytes": 5032,
+      "sha256": "8d60af6f26d864777f7c7b0841200f249ec3e05ace7f3afbc4b7438c4ad731c3"
+    }
+  ]
+}

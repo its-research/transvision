@@ -1,0 +1,378 @@
+{
+  "docker": {
+    "Id": "d9ef05e8a2770a6de14b55eb64a00f3e8df645f60bf9b9a1af53902681c65152",
+    "State": {
+      "Status": "exited",
+      "Running": false,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 0,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-10-19T02:39:57.06300787Z",
+      "FinishedAt": "2026-10-19T02:39:57.263155364Z"
+    },
+    "HostConfig": {
+      "Binds": null,
+      "ContainerIDFile": "/home/lbin/rbf-semantic-adapter-controls-20261019/supervision/owned-container-id",
+      "LogConfig": {
+        "Type": "json-file",
+        "Config": {}
+      },
+      "NetworkMode": "none",
+      "PortBindings": {},
+      "RestartPolicy": {
+        "Name": "no",
+        "MaximumRetryCount": 0
+      },
+      "AutoRemove": false,
+      "VolumeDriver": "",
+      "VolumesFrom": null,
+      "ConsoleSize": [
+        0,
+        0
+      ],
+      "CapAdd": null,
+      "CapDrop": [
+        "ALL"
+      ],
+      "CgroupnsMode": "private",
+      "Dns": null,
+      "DnsOptions": [],
+      "DnsSearch": [],
+      "ExtraHosts": null,
+      "GroupAdd": null,
+      "IpcMode": "private",
+      "Cgroup": "",
+      "Links": null,
+      "OomScoreAdj": 0,
+      "PidMode": "",
+      "Privileged": false,
+      "PublishAllPorts": false,
+      "ReadonlyRootfs": true,
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "UTSMode": "",
+      "UsernsMode": "",
+      "ShmSize": 67108864,
+      "Runtime": "runc",
+      "Isolation": "",
+      "CpuShares": 0,
+      "Memory": 2147483648,
+      "NanoCpus": 1000000000,
+      "CgroupParent": "",
+      "BlkioWeight": 0,
+      "BlkioWeightDevice": [],
+      "BlkioDeviceReadBps": [],
+      "BlkioDeviceWriteBps": [],
+      "BlkioDeviceReadIOps": [],
+      "BlkioDeviceWriteIOps": [],
+      "CpuPeriod": 0,
+      "CpuQuota": 0,
+      "CpuRealtimePeriod": 0,
+      "CpuRealtimeRuntime": 0,
+      "CpusetCpus": "0",
+      "CpusetMems": "",
+      "Devices": [],
+      "DeviceCgroupRules": null,
+      "DeviceRequests": null,
+      "MemoryReservation": 0,
+      "MemorySwap": 2147483648,
+      "MemorySwappiness": null,
+      "OomKillDisable": null,
+      "PidsLimit": 64,
+      "Ulimits": [],
+      "CpuCount": 0,
+      "CpuPercent": 0,
+      "IOMaximumIOps": 0,
+      "IOMaximumBandwidth": 0,
+      "Mounts": [
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-semantic-adapter-controls-20261019",
+          "Target": "/job",
+          "ReadOnly": true
+        },
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-semantic-adapter-controls-20261019/output",
+          "Target": "/output"
+        },
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-semantic-adapter-controls-20261019/frozen",
+          "Target": "/Volumes/Data/test/recover-before-fuse/source-freezes",
+          "ReadOnly": true
+        }
+      ],
+      "MaskedPaths": [
+        "/proc/acpi",
+        "/proc/asound",
+        "/proc/interrupts",
+        "/proc/kcore",
+        "/proc/keys",
+        "/proc/latency_stats",
+        "/proc/sched_debug",
+        "/proc/scsi",
+        "/proc/timer_list",
+        "/proc/timer_stats",
+        "/sys/devices/virtual/powercap",
+        "/sys/firmware",
+        "/sys/devices/system/cpu/cpu0/thermal_throttle",
+        "/sys/devices/system/cpu/cpu1/thermal_throttle",
+        "/sys/devices/system/cpu/cpu2/thermal_throttle",
+        "/sys/devices/system/cpu/cpu3/thermal_throttle",
+        "/sys/devices/system/cpu/cpu4/thermal_throttle",
+        "/sys/devices/system/cpu/cpu5/thermal_throttle",
+        "/sys/devices/system/cpu/cpu6/thermal_throttle",
+        "/sys/devices/system/cpu/cpu7/thermal_throttle",
+        "/sys/devices/system/cpu/cpu8/thermal_throttle",
+        "/sys/devices/system/cpu/cpu9/thermal_throttle",
+        "/sys/devices/system/cpu/cpu10/thermal_throttle",
+        "/sys/devices/system/cpu/cpu11/thermal_throttle",
+        "/sys/devices/system/cpu/cpu12/thermal_throttle",
+        "/sys/devices/system/cpu/cpu13/thermal_throttle",
+        "/sys/devices/system/cpu/cpu14/thermal_throttle",
+        "/sys/devices/system/cpu/cpu15/thermal_throttle"
+      ],
+      "ReadonlyPaths": [
+        "/proc/bus",
+        "/proc/fs",
+        "/proc/irq",
+        "/proc/sys",
+        "/proc/sysrq-trigger"
+      ]
+    },
+    "Mounts": [
+      {
+        "Type": "bind",
+        "Source": "/home/lbin/rbf-semantic-adapter-controls-20261019",
+        "Destination": "/job",
+        "Mode": "",
+        "RW": false,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "/home/lbin/rbf-semantic-adapter-controls-20261019/output",
+        "Destination": "/output",
+        "Mode": "",
+        "RW": true,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "/home/lbin/rbf-semantic-adapter-controls-20261019/frozen",
+        "Destination": "/Volumes/Data/test/recover-before-fuse/source-freezes",
+        "Mode": "",
+        "RW": false,
+        "Propagation": "rprivate"
+      }
+    ],
+    "Image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb"
+  },
+  "source_pins": {
+    "harness.py": "fc6b8a26d57ede0273e3d5d4ab3d99fe9049bb2607e24a167843056a8ef11466",
+    "shared_storage_supervisor_candidate.py": "92d76d34d1ed7ee4d01c269cc658cbf32c55bcfddd8f1dfa201ff6bfbe31cc5b",
+    "shared_storage_lease_candidate.py": "f1d73b05d8ed569626ba2d4c46a196878cb19f7039ffc813d113c373baa07851",
+    "conditional_container_supervisor_candidate.py": "05d190bf5d43dae7540d171f71ff063628543adc3c2431a271ed104a295d6f4a",
+    "conditional_container_wall_guard_candidate.py": "27402b9fd4e3acb9c9b8354526f9343b6d860b3f3b45fec0c5507b19a4b24693",
+    "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+    "eta_guard_observation_candidate.py": "ce7fe6a9e8b6a0c263d551f753ffcd4afa33e6f9ab0f4586571ed26472fd69cf",
+    "durable_eta_log_candidate.py": "4e4ba4932a76d08975fcc3f2b3b13c3cb486e84759f09be0ef1d9e0fadf6b4f3",
+    "conditional_eta_extension_candidate.py": "3377dd18c16136b615077c3f5c752b141759ad439fbbffcb20b114fdd7de4721",
+    "storage_stage_eta_candidate.py": "6592c4e0f787a6ba000b11dc20436062accb587bd355e9f923c3105f2f8b43a1",
+    "semantic_sequence_adapter_candidate.py": "1a49975ee0ae4aa864298c9900b20cd7688299a4603ed00dc49d40999dccabee",
+    "load_frozen_semantic_oracles_candidate.py": "7dec9a4daee80c180a48aa89a97e5bb789c3ed7b98d3bd68e45c772f06fc6f21",
+    "rank_durable_eta_observer_candidate.py": "eb6c58f5f86d441ad284f21eee5351d62b0a474e47202eed946fa8a836036cb1",
+    "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/source-freeze.json": "f36f644f5f18fad3e5ab489edbc949e93bcab4efce22749dcb90211c8c8b27f7",
+    "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/decoder_capacity.py": "2f05714726a48280f64bdb559a330e1fb3582cf33d58d51ffc7a7a2e82c3d6cc",
+    "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/rbf_nested_seen_val_v2_common.py": "58e616f116155b9bd2a9f0ed52b6b0ebc47895c6e9957271a6d88db51b6502ec",
+    "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/accept_final_refit_cohort.py": "06fc3b18417c54169a327e69e2b6d5fafdd800445696d786c0d67b152adb0b2f",
+    "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/prepare_rbf_final_refit_forest_CPU.py": "58160ff22d24126f02aa9c029b2e115a95ec03c68ae68693892bb363548a3d16",
+    "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/rbf_final_refit_forest_binding.py": "d51fdf5ff8de7d7d7cc48d38ffedaa58f6f9fb3db7563013947a14112e438e92",
+    "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/final_cache203.py": "f1c2c1d5eb2b575b0029740deefb2afb37573da5302c9f1fe5ac67c792375801",
+    "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/source-control.json": "94983f2f1184f9d7b20140fb25c87260eba79c3bc0261eccc7b6f45f73746816",
+    "frozen/rbf-independent-action-capacity-undecided-v2-20261002/accept_real_cohort.py": "5cc190231525031ce665821576b6a1e82d55917affdf25103e71c2e9fbaf2629",
+    "frozen/rbf-independent-runtime-cache203-context-v1-20261002/cache203.py": "90eed7a5e907eafe6d9c4ab06111c3c1dd3df5bc1b5b07953b4128566d83cc35",
+    "frozen/rbf-independent-action-capacity-undecided-v2-20261002/decoder_capacity.py": "2f05714726a48280f64bdb559a330e1fb3582cf33d58d51ffc7a7a2e82c3d6cc",
+    "frozen/rbf-independent-action-capacity-undecided-v2-20261002/source-freeze.json": "558be258df1604e54cf1382a7ed842c88fa44c80f2a33dec9cbd5a898186d438",
+    "frozen/rbf-independent-action-capacity-undecided-v2-20261002/source-control.json": "ca707938e13fe7e1b6549ccec4d02cf2bb97727450afa110b7f0c7d8bef3b82a",
+    "frozen/rbf-independent-fresh-branch-state-v3-normalized-admission-20261001/oracle.py": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58",
+    "frozen/rbf-independent-exclusive-forest-structure-recovery-v1-20261002/oracle.py": "9db8a185698163081b18ac0beb7bf40ec408dfde8b5ac95c1d8786170797e939",
+    "frozen/rbf-independent-legal-action-search-v1-20261002/decoder.py": "671b4e5f38d28efca254888ab47305a8b81bb2b17cb294902cfc2f0cc8b7487a",
+    "frozen/rbf-independent-exclusive-forest-structure-recovery-v1-20261002/causal.py": "0579f22b617b17ba9139c2a8ce67cbff8c6e1c1e1f154422a311ebfb2cdcad32",
+    "frozen/rbf-final-refit-full-forest-independent-CPU-v3-20261004/source-freeze.json": "4cd2f58b77bfc458ff54ef1dd477888b3a627d651804fa157a806c02cb7555f7",
+    "frozen/rbf-final-refit-fixed-topK-full-independent-CPU-v2-receipt-rows-20261004/source-freeze.json": "7dbc44e80ac6b13c232a59004fb3baaaa67ebde9b6e95c4890ce57a74f2f47f4",
+    "frozen/rbf-independent-identity-forest-audit-v1-20261001/oracle.py": "24be6bf660cbecadc3102320e18e5b12ff06063b050e4dfc44307d4defeea8a8",
+    "controls.py": "c953ac34505e1a8b530e85efe48b004a52b1b4c3727e0f475a652604fa693b63",
+    "job.py": "7ecfec3c8dfd4f009dbb8108e1bfc536a64410f2dadd23f6a11b18a102f7ef7c",
+    "qualification-contract.json": "61c148c5923b0ef51e19ee8f235431fe192efd7c24d64c61f58d051e52d22f1c"
+  },
+  "slot_release": {
+    "attempt": "/home/lbin/rbf-semantic-adapter-controls-20261019",
+    "container_name": "rbf-semantic-adapter-controls-20261019",
+    "supervisor_pid": 1281895,
+    "started_at": 1792377596.989661,
+    "released_at": 1792377597.2964923,
+    "terminal_container_confirmed": true
+  },
+  "files": {
+    "output/result.json": {
+      "cases": [
+        "all five in original order",
+        "reject runtime_raw_cache203_context exception",
+        "reject structure exception",
+        "reject causal exception",
+        "reject fresh_state exception",
+        "reject conditional_action_search exception",
+        "reject runtime_raw_cache203_context coverage",
+        "reject structure coverage",
+        "reject causal coverage",
+        "reject fresh_state coverage",
+        "reject conditional_action_search coverage",
+        "unchanged frozen source imports and original tolerances"
+      ],
+      "passed": 12,
+      "source_sha256": {
+        "semantic_sequence_adapter_candidate.py": "1a49975ee0ae4aa864298c9900b20cd7688299a4603ed00dc49d40999dccabee",
+        "load_frozen_semantic_oracles_candidate.py": "7dec9a4daee80c180a48aa89a97e5bb789c3ed7b98d3bd68e45c772f06fc6f21"
+      },
+      "scope": "orchestration controls and frozen imports only; no real database semantics",
+      "real_semantic_database_audits": 0,
+      "status": "completed",
+      "CPU_affinity": [
+        0
+      ],
+      "RAM_bytes": 2147483648,
+      "swap_bytes": 0,
+      "CUDA_disabled": true,
+      "network_disabled": true,
+      "memory_peak_bytes": 24567808,
+      "source_pins": {
+        "harness.py": "fc6b8a26d57ede0273e3d5d4ab3d99fe9049bb2607e24a167843056a8ef11466",
+        "shared_storage_supervisor_candidate.py": "92d76d34d1ed7ee4d01c269cc658cbf32c55bcfddd8f1dfa201ff6bfbe31cc5b",
+        "shared_storage_lease_candidate.py": "f1d73b05d8ed569626ba2d4c46a196878cb19f7039ffc813d113c373baa07851",
+        "conditional_container_supervisor_candidate.py": "05d190bf5d43dae7540d171f71ff063628543adc3c2431a271ed104a295d6f4a",
+        "conditional_container_wall_guard_candidate.py": "27402b9fd4e3acb9c9b8354526f9343b6d860b3f3b45fec0c5507b19a4b24693",
+        "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+        "eta_guard_observation_candidate.py": "ce7fe6a9e8b6a0c263d551f753ffcd4afa33e6f9ab0f4586571ed26472fd69cf",
+        "durable_eta_log_candidate.py": "4e4ba4932a76d08975fcc3f2b3b13c3cb486e84759f09be0ef1d9e0fadf6b4f3",
+        "conditional_eta_extension_candidate.py": "3377dd18c16136b615077c3f5c752b141759ad439fbbffcb20b114fdd7de4721",
+        "storage_stage_eta_candidate.py": "6592c4e0f787a6ba000b11dc20436062accb587bd355e9f923c3105f2f8b43a1",
+        "semantic_sequence_adapter_candidate.py": "1a49975ee0ae4aa864298c9900b20cd7688299a4603ed00dc49d40999dccabee",
+        "load_frozen_semantic_oracles_candidate.py": "7dec9a4daee80c180a48aa89a97e5bb789c3ed7b98d3bd68e45c772f06fc6f21",
+        "rank_durable_eta_observer_candidate.py": "eb6c58f5f86d441ad284f21eee5351d62b0a474e47202eed946fa8a836036cb1",
+        "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/source-freeze.json": "f36f644f5f18fad3e5ab489edbc949e93bcab4efce22749dcb90211c8c8b27f7",
+        "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/decoder_capacity.py": "2f05714726a48280f64bdb559a330e1fb3582cf33d58d51ffc7a7a2e82c3d6cc",
+        "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/rbf_nested_seen_val_v2_common.py": "58e616f116155b9bd2a9f0ed52b6b0ebc47895c6e9957271a6d88db51b6502ec",
+        "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/accept_final_refit_cohort.py": "06fc3b18417c54169a327e69e2b6d5fafdd800445696d786c0d67b152adb0b2f",
+        "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/prepare_rbf_final_refit_forest_CPU.py": "58160ff22d24126f02aa9c029b2e115a95ec03c68ae68693892bb363548a3d16",
+        "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/rbf_final_refit_forest_binding.py": "d51fdf5ff8de7d7d7cc48d38ffedaa58f6f9fb3db7563013947a14112e438e92",
+        "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/final_cache203.py": "f1c2c1d5eb2b575b0029740deefb2afb37573da5302c9f1fe5ac67c792375801",
+        "frozen/rbf-final-refit-full-forest-independent-CPU-v4-receipt-rows-20261004/source-control.json": "94983f2f1184f9d7b20140fb25c87260eba79c3bc0261eccc7b6f45f73746816",
+        "frozen/rbf-independent-action-capacity-undecided-v2-20261002/accept_real_cohort.py": "5cc190231525031ce665821576b6a1e82d55917affdf25103e71c2e9fbaf2629",
+        "frozen/rbf-independent-runtime-cache203-context-v1-20261002/cache203.py": "90eed7a5e907eafe6d9c4ab06111c3c1dd3df5bc1b5b07953b4128566d83cc35",
+        "frozen/rbf-independent-action-capacity-undecided-v2-20261002/decoder_capacity.py": "2f05714726a48280f64bdb559a330e1fb3582cf33d58d51ffc7a7a2e82c3d6cc",
+        "frozen/rbf-independent-action-capacity-undecided-v2-20261002/source-freeze.json": "558be258df1604e54cf1382a7ed842c88fa44c80f2a33dec9cbd5a898186d438",
+        "frozen/rbf-independent-action-capacity-undecided-v2-20261002/source-control.json": "ca707938e13fe7e1b6549ccec4d02cf2bb97727450afa110b7f0c7d8bef3b82a",
+        "frozen/rbf-independent-fresh-branch-state-v3-normalized-admission-20261001/oracle.py": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58",
+        "frozen/rbf-independent-exclusive-forest-structure-recovery-v1-20261002/oracle.py": "9db8a185698163081b18ac0beb7bf40ec408dfde8b5ac95c1d8786170797e939",
+        "frozen/rbf-independent-legal-action-search-v1-20261002/decoder.py": "671b4e5f38d28efca254888ab47305a8b81bb2b17cb294902cfc2f0cc8b7487a",
+        "frozen/rbf-independent-exclusive-forest-structure-recovery-v1-20261002/causal.py": "0579f22b617b17ba9139c2a8ce67cbff8c6e1c1e1f154422a311ebfb2cdcad32",
+        "frozen/rbf-final-refit-full-forest-independent-CPU-v3-20261004/source-freeze.json": "4cd2f58b77bfc458ff54ef1dd477888b3a627d651804fa157a806c02cb7555f7",
+        "frozen/rbf-final-refit-fixed-topK-full-independent-CPU-v2-receipt-rows-20261004/source-freeze.json": "7dbc44e80ac6b13c232a59004fb3baaaa67ebde9b6e95c4890ce57a74f2f47f4",
+        "frozen/rbf-independent-identity-forest-audit-v1-20261001/oracle.py": "24be6bf660cbecadc3102320e18e5b12ff06063b050e4dfc44307d4defeea8a8",
+        "controls.py": "c953ac34505e1a8b530e85efe48b004a52b1b4c3727e0f475a652604fa693b63",
+        "job.py": "7ecfec3c8dfd4f009dbb8108e1bfc536a64410f2dadd23f6a11b18a102f7ef7c",
+        "qualification-contract.json": "61c148c5923b0ef51e19ee8f235431fe192efd7c24d64c61f58d051e52d22f1c"
+      }
+    },
+    "output/terminal.json": {
+      "status": "completed",
+      "result_sha256": "7c11fc972a6daa53884b4985402933a57502853b90af98b6a2dd14ecd744d22f"
+    },
+    "supervision/input-admission.json": {
+      "container_id": "d9ef05e8a2770a6de14b55eb64a00f3e8df645f60bf9b9a1af53902681c65152",
+      "client_PID": 1281935,
+      "guard_PID": 1282022,
+      "deadline_unix": 1792377837.063007,
+      "guard_ready_before_request": true,
+      "scientific_acceptance": false
+    },
+    "supervision/supervisor-terminal.json": {
+      "scientific_acceptance": false,
+      "request_started": true,
+      "status": "container_terminal",
+      "outcome": "container_exited",
+      "container_id": "d9ef05e8a2770a6de14b55eb64a00f3e8df645f60bf9b9a1af53902681c65152",
+      "final_state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-19T02:39:57.06300787Z",
+        "FinishedAt": "2026-10-19T02:39:57.263155364Z"
+      },
+      "guard_PID": 1282022,
+      "checked_at": "2026-10-19T02:39:57.285289+00:00"
+    },
+    "shared-resource-admission.json": {
+      "resource_observation": {
+        "disk_free_bytes": 49980841984,
+        "required_bytes": 34359738368,
+        "MemAvailable_bytes": 13578424320,
+        "active_container_ids": [],
+        "CPU": 0
+      },
+      "admission_plan": {
+        "concurrent_storage_jobs": 1,
+        "scratch_bytes": 17179869184,
+        "free_floor_bytes": 8589934592,
+        "other_reserved_bytes": 6442450944,
+        "numeric_reserved_bytes": 2147483648,
+        "minimum_available_memory_bytes": 8589934592
+      },
+      "lease_slot": "/home/lbin/rbf-shared-forest-teacher-storage-slot",
+      "scientific_acceptance": false
+    },
+    "shared-resource-terminal.json": {
+      "container_id": "d9ef05e8a2770a6de14b55eb64a00f3e8df645f60bf9b9a1af53902681c65152",
+      "state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-19T02:39:57.06300787Z",
+        "FinishedAt": "2026-10-19T02:39:57.263155364Z"
+      },
+      "scientific_acceptance": false
+    }
+  },
+  "file_sha256": {
+    "output/result.json": "7c11fc972a6daa53884b4985402933a57502853b90af98b6a2dd14ecd744d22f",
+    "output/terminal.json": "829f13de959b7b63dd832e948e5e049cb06fe14b1700e919cd3cd47285cc3675",
+    "output/eta.jsonl": "16bc99fd1b5859f108337e9f6a2b00a7857c81fe09cae416d8ed8d80f8967238",
+    "supervision/input-admission.json": "b1a48178893a1b3724e29d950214317d1831d054b32c46d1e370cad5dad37c9c",
+    "supervision/supervisor-terminal.json": "b09753b475f9a3dad2ce0c5cfe40afaf8330f45ba56f6de107802c983a0f18ca",
+    "shared-resource-admission.json": "9a315e9e8ea3cedd6b86682f4e19d9e6a7fb1760a269b2a9a1702f3c1f4ee154",
+    "shared-resource-terminal.json": "41413b9b20f10686c2a490807dbef500d41c80f235b4fcab38d7ee00c0230368"
+  },
+  "eta_chain_verified": true,
+  "software_controls_passed": 12,
+  "real_semantic_database_audits": 0,
+  "full_forest_accepted": false
+}

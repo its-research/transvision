@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-10-15T09:25:33.484442+00:00",
+  "status": "passed",
+  "scope": "synthetic Docker lifecycle only",
+  "source_pins": {
+    "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+    "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+    "harness.py": "4b287a2e8f7f7d4ff34db715d62b124a52c2e40e4be764f8b3844bc3f28b3391"
+  },
+  "result_sha256": "a8e6207ec9153ad26539e54d3b86af1c17ac36b6e64bf26128b0ed2b11f62947",
+  "cases": [
+    {
+      "case": "natural",
+      "exit_code": 0,
+      "actual_seconds": 0.317491,
+      "guard_ready_before_input": true
+    },
+    {
+      "case": "client-loss",
+      "exit_code": 0,
+      "actual_seconds": 2.119485,
+      "guard_ready_before_input": true
+    },
+    {
+      "case": "wall",
+      "exit_code": 137,
+      "actual_seconds": 2.029825,
+      "guard_ready_before_input": true
+    }
+  ],
+  "local_helper_controls": 9,
+  "v1_lookup_failure_preserved": true,
+  "real_inputs_mounted": false,
+  "real_large_storage_launcher_integrated": false,
+  "real_retry_authorized": false,
+  "scientific_acceptance": false
+}

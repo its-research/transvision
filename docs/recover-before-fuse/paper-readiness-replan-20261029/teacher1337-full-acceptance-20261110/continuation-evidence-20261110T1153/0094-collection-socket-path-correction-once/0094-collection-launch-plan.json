@@ -1,0 +1,95 @@
+{
+  "at": "2026-11-10T08:38:52.674600+08:00",
+  "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+  "user": "1000:1000",
+  "read_only_root": true,
+  "group_add": [
+    "984"
+  ],
+  "network_mode": "bridge",
+  "mounts": [
+    {
+      "source": "/var/run/docker.sock",
+      "destination": "/var/run/docker.sock",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/clearml.conf",
+      "destination": "/clearml-config",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-approved0094-Linux-collection-preparation-20261106",
+      "destination": "/home/lbin/rbf-approved0094-Linux-collection-preparation-20261106",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-original1337-first0094-cache-numeric-20261030",
+      "destination": "/home/lbin/rbf-original1337-first0094-cache-numeric-20261030",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-approved0033-terminal-collection-preparation-20261104/path-fix-once-20261104T1950",
+      "destination": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-capacity-undecided-teacher-full-target-admission-v2-20261002",
+      "readonly": true
+    },
+    {
+      "source": "/usr/bin/docker",
+      "destination": "/usr/local/bin/docker",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-clearml-sdk215-site-20261104",
+      "destination": "/sdk",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-teacher1337-full-acceptance-20261110",
+      "destination": "/home/lbin/rbf-teacher1337-full-acceptance-20261110",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf0094-cache8-collection-20261110",
+      "destination": "/home/lbin/rbf0094-cache8-collection-20261110",
+      "readonly": false
+    },
+    {
+      "source": "/home/lbin/rbf0094-cache8-collection-20261110/source7-once",
+      "destination": "/home/lbin/rbf0094-cache8-collection-20261110/source7-once",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf0094-validated-cache8-once-20261109",
+      "destination": "/home/lbin/rbf0094-validated-cache8-once-20261109",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-teacher1337-sequence0032-original-prepared-20261027T2253/namespace",
+      "destination": "/home/lbin/rbf-teacher1337-sequence0032-original-prepared-20261027T2253/namespace",
+      "readonly": true
+    }
+  ],
+  "container_name": "rbf0094-cache8-final-collection-20261110",
+  "args": [
+    "/home/lbin/rbf-teacher1337-full-acceptance-20261110/collect_cache8_mapped.py",
+    "--output",
+    "/home/lbin/rbf0094-cache8-collection-20261110/final-collection-on112-once",
+    "--original7-proof",
+    "/home/lbin/rbf0094-cache8-collection-20261110/source7-once/complete-source-seven.json",
+    "--expected-numeric-container-id",
+    "83e0342296fe30d6adb1977d48bb4b2a51fa4d0269a6271c6d79833665fb4c66"
+  ],
+  "environment": {
+    "PYTHONPATH": "/sdk",
+    "CLEARML_CONFIG_FILE": "/clearml-config",
+    "CLEARML_FILES_HOST": "http://10.100.34.118:8081",
+    "TMPDIR": "/home/lbin/rbf0094-cache8-collection-20261110/collection-tmp-cache8-once"
+  },
+  "TMPDIR": "/home/lbin/rbf0094-cache8-collection-20261110/collection-tmp-cache8-once",
+  "original_plan_SHA256": "ff4f392c2f0462321f029740758bfbc4838d3ef9a9f1064d49d1a6a324e13a9b",
+  "collector_SHA256": "fee648f4cc118446d26bcd1e776fdd6cfa23756c617c796a0a8672e6b1165fe1",
+  "successful_numeric_container_id": "83e0342296fe30d6adb1977d48bb4b2a51fa4d0269a6271c6d79833665fb4c66",
+  "numerical_reexecution": false,
+  "existing_tasks_mutated": false,
+  "automatic_retry": false
+}

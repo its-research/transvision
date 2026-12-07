@@ -1,0 +1,41 @@
+{
+  "at": "2026-10-28T14:59:13.799008+08:00",
+  "checks": [
+    {
+      "name": "production_worker_logic_matches_frozen_synthetic_trajectory",
+      "events": 6,
+      "labels": 21,
+      "all_semantic_fields_equal": true,
+      "test_only_substitution_counts": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "production_worker_logic_rejects_missing_candidate",
+      "test_only_substitution_counts": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ]
+    }
+  ],
+  "all_checks_passed": true,
+  "original_worker_sha256": "e0173208be0bac4ae4a03ed7ecde814bc21d80eea40acfa1cb4e31f7d1e8f43f",
+  "bridge_sha256": "2e7cde37f4c84c6a46dc3029670f667d3abc5bb1c1bb3d016718b145812f368b",
+  "test_only_substitutions": [
+    "allow Mac OS",
+    "fixture event count 6 instead of 148",
+    "synthetic job path",
+    "synthetic runtime path",
+    "synthetic runtime import path"
+  ],
+  "actual_linux_production_entry_not_executed": true,
+  "actual_0030_not_executed": true,
+  "scientific_acceptance": false
+}

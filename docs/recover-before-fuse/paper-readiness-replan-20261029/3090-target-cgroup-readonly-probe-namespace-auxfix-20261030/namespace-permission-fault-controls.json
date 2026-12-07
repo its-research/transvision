@@ -1,0 +1,33 @@
+{
+  "at": "2026-10-30T11:32:34.231280+08:00",
+  "passed": 14,
+  "checks": [
+    "v1 prior premature-return defect reproduced synthetically",
+    "v1 /proc/1/ns/cgroup denied: quota reads continue; identity remains unproven",
+    "v1 /proc/self/ns/cgroup denied: quota reads continue; identity remains unproven",
+    "v1 normal identity and complete ancestor walk retained",
+    "v1 missing leaf quota is not treated as unlimited",
+    "v1 cropped mount is not treated as host-root proof",
+    "v2 prior premature-return defect reproduced synthetically",
+    "v2 /proc/1/ns/cgroup denied: quota reads continue; identity remains unproven",
+    "v2 /proc/self/ns/cgroup denied: quota reads continue; identity remains unproven",
+    "v2 normal identity and complete ancestor walk retained",
+    "v2 missing leaf quota is not treated as unlimited",
+    "v2 cropped mount is not treated as host-root proof",
+    "only grant scope and auxiliary identity/read-path functions changed; collect snapshot target matcher main unchanged",
+    "dispatcher changes only unique Task name; no capability escalation"
+  ],
+  "controlled_permission_denial_only": true,
+  "real_proc_or_cgroup_reads": false,
+  "remote_calls": false,
+  "numeric_oracles_called": false,
+  "extra_privileges_added": false,
+  "namespace_identity_not_invented": true,
+  "changed_original_probe_functions": [
+    "validate_grant",
+    "read_legacy_cpu",
+    "read_cgroup"
+  ],
+  "source_SHA": "af1d5a9c9e6cc4ce2bb10cbd7ff472bfbc539c73111eb5ec332915bc2c13f135",
+  "checker_SHA": "2b1c6380957329463947ab732508a2992b0b42fab86dc7d9c9b37ef2266558dd"
+}

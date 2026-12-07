@@ -1,0 +1,34 @@
+{
+  "inputs": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/M3-seed2027-sealed-stream-difference-20261012.json",
+      "sha256": "0e0af26ef9f681e89abd699ca61835492511a1d06a99ffc0fa84cf56fe326d39"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/M3-seed2027-earliest-source-record-divergence-current.json",
+      "sha256": "be6c970c9e3f78421ed082c02e619b7f3dc95d373c865291989caa708f0bfce4"
+    }
+  ],
+  "total_frames": 3316,
+  "prediction_numeric_leaf_differences": 2,
+  "hash_chain_different_frames": 207,
+  "scope": "sealed-output reproducibility case; not tracking quality or causal recovery benefit",
+  "strict_replay_pass": false,
+  "historical_runtime_cause_proven": false,
+  "figure_files": {
+    "case.pdf": "472e36049941ad949705c1e5a0ecd4c6bb3a7f86ff300914b4cc6628949d78df",
+    "case.png": "69c9def19508c613c9eb66769be6d920b1d2321b38394f2f302f5470729004f2"
+  },
+  "plot_source": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/M3-seed2027-case-figure-20261012/plot_case.py",
+    "sha256": "3955955e1dad4be3af165070fc62e5ae8aab64333bd9a0172adab9e328498c35"
+  },
+  "caption": "M3 seed2027 fails strict byte replay. Across 3316 sealed prediction-frame records, two mean components differ, while commit differences propagate through 207 records. The first diagnostic frame has five vehicle-source yaw differences, each one representable floating-point step. A preserved controlled NumPy 1.26.4 probe reproduces first/replay yaw bytes with AVX512F enabled/disabled respectively. Original producer CPU dispatch was not recorded sufficiently to establish the historical trigger. No rounding, tolerance relaxation or failed-run replacement is used.",
+  "controlled_evidence": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/M3-seed2027-controlled-dispatch-revalidation-20261012.json",
+    "sha256": "ea658eb29db377b69c4d3ee6e6173edd5fb66811e3734c9257b564eb9b93023f"
+  },
+  "reproduction_python": "/Volumes/Data/test/recover-before-fuse/runtimes/native-DMSTrack-evaluator-historical-versions-20261011/bin/python",
+  "render_visually_inspected": true,
+  "reproduction_command": "plot_case.py --output <fresh-output-directory>"
+}

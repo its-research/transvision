@@ -1,0 +1,80 @@
+{
+  "at": "2026-10-30T21:41:52.139935+08:00",
+  "scope": "Mac0002 original missing-five teacher3407 checks; separate from3090target lane0002 and112teacher1337",
+  "latest_original_progress": {
+    "at": "2026-10-30T21:39:27.714780+08:00",
+    "sequence_id": "0002",
+    "stage": "fresh_state",
+    "wall_seconds": 37329.402257915935,
+    "CPU_seconds": 112190.98657000001,
+    "progress": {
+      "sequence": "0002",
+      "component": 130,
+      "states": 367998,
+      "events": 0,
+      "predictions": 0,
+      "max_abs_error": 7.976258542541359e-12
+    }
+  },
+  "stable_progress_snapshot": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/local0002-actual-component-growth-and-current-view-20261030T214152/original-running-progress-snapshot.jsonl",
+    "bytes": 58435,
+    "sha256": "a512c9ccc9057b3d98100fa1c803bb92b2264b920af04fef0c3d597f5cd97569"
+  },
+  "comparison_to_old_observation": {
+    "at": "2026-10-30T13:22:57.920479+08:00",
+    "component": 78,
+    "states": 83212,
+    "component_increment": 52,
+    "states_increment": 284786
+  },
+  "actual_PID_bound_CPU_and_native_stack": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/local0002-current-CPU-stack-readonly-20261030/20261030T213530/read-only-receipt.json",
+    "bytes": 2622,
+    "sha256": "8ed996bdd456fe0ad97ca71d3236f7b510ee575deeb865d51a2f53999ddd1b43"
+  },
+  "raw_native_stack": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/local0002-current-CPU-stack-readonly-20261030/20261030T213530/native-sample.txt",
+    "bytes": 93636,
+    "sha256": "5b7df834d3cabfd1f6947b2af9e4b3ed6cafbd40b1c8bd8f33d6ce5547aeb63e"
+  },
+  "CPU_delta_seconds": 8.960000000006403,
+  "sample_wall_seconds": 5.010583791998215,
+  "equivalent_process_cores": 1.788214781342508,
+  "short_native_sample_inclusive_sibling_counts": {
+    "gc_collect_with_callback": 27,
+    "pysqlite_cursor_fetchone_impl": 25,
+    "pysqlite_connection_execute_impl": 15
+  },
+  "main_thread_samples": 82,
+  "short_sample_not_full_elapsed_time_fraction": true,
+  "native_current_inference": "SQLite query execution and garbage collection both observed; completed components and states advanced. No evidence for a permanent whole-process deadlock; active component internal progress still unknown. CPU growth alone does not establish useful numerical work.",
+  "component_catalog_only_proof": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/local0002-current-CPU-stack-readonly-20261030/20261030T213530/catalog-only-scope-denominator.json",
+    "bytes": 1589,
+    "sha256": "539566d16c6563dc8fdf81069349badd7fce1ed1a57b3161e929114e469a1639"
+  },
+  "total_components": 135,
+  "last_completed_component": 130,
+  "remaining_component_ids": [
+    131,
+    132,
+    133,
+    134,
+    135
+  ],
+  "remaining_state_count_unknown": true,
+  "outputs_checked_only_after_all_components_by_original_oracle": true,
+  "expected_sequence_events": 452,
+  "subsequent_action_check_still_required": true,
+  "current_five_scope_completed_sequences": 45,
+  "current_five_scope_events": 6993,
+  "full_six_scope_completed_sequences": 1,
+  "current_0002_full_five_scope_qualified": false,
+  "source_or_tolerance_or_live_process_modified": false,
+  "new_numeric_acceptance": false,
+  "new_numeric_started": false,
+  "ETA": null,
+  "ETA_reason": "5remaining component costs unknown and output/action checks still follow; count fraction is not a time fraction",
+  "next": "Preserve current run and collect original terminal evidence when complete. No live checker replacement or resource restriction; future query-read optimization would require applicable complete parity evidence before switching."
+}

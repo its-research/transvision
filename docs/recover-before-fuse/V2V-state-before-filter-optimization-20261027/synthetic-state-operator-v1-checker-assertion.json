@@ -1,0 +1,7 @@
+{
+  "at": "2026-10-27T04:46:48.270666+08:00",
+  "entry_sha256": "6e0885101540a63b8c5df8b1382567597a1e7df33d3c578d264134860f03beb8",
+  "failure": "Python object equality compares freshly calculated tuple arrays to SQLite JSON cached list arrays; canonical output comparison already passed all seven cases before this assertion",
+  "fix": "compare exact canonical serialized state bytes, retaining all scalar values and numeric tolerances",
+  "scope": "synthetic software check only; no real data experiment executed"
+}

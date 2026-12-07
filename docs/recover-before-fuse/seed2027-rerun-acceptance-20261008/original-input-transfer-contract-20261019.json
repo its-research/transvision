@@ -1,0 +1,52 @@
+{
+  "prepared_at": "2026-10-19T01:47:16.604568+00:00",
+  "scope": "Stage and independently read back exact seed2027 input files only; no rank replay, teacher restart, or seed1337 reference export",
+  "destination": "lbin@10.100.35.112:/home/lbin/rbf-forest2027-original-inputs-20261019",
+  "manifest_sha256": "5706ac401b26d395e645423e96d90c398f15164d63e20bb037ae41e3981e169d",
+  "manifest_path": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/original-input-bundle-manifest-20261019.json",
+  "scope_review_sha256": "000f64340e75fe7a798f9dd008d54ef48859f11a746ff527b414d5bde044d6c3",
+  "expected_files": 10,
+  "expected_bytes": 94866519,
+  "max_input_bytes": 134217728,
+  "resource_contract": {
+    "CPU_affinity": [
+      1
+    ],
+    "CPU_quota": 1,
+    "RAM_bytes": 2147483648,
+    "swap_bytes": 0,
+    "CUDA_disabled": true,
+    "network": "none inside receiver container; bytes delivered by SSH stdin",
+    "wall_seconds": 600,
+    "free_disk_reserve_bytes": 8589934592,
+    "shared_reservations_required": true
+  },
+  "requirements": [
+    "Fresh physical CPU and shared memory/disk admission",
+    "Independent container wall guard ready before payload",
+    "New exclusive destination; never overwrite failed or existing output",
+    "Full bytes size/SHA and exact manifest membership check before terminal completion",
+    "Full independent stored-byte reread after transfer",
+    "Preserve failed partial transfer; no automatic retry"
+  ],
+  "original_loader_selected_seed_path_closure_verified": true,
+  "namespace_mount_read_only": "/Volumes/Data/test/recover-before-fuse",
+  "entry_implemented": false,
+  "export_performed": false,
+  "execution_host_inputs_admitted": false,
+  "scientific_acceptance": false,
+  "receiver_candidate": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/receive_input_bundle_candidate.py",
+    "sha256": "2149c573d47a506724a3cd29c1059f1889a240421204130df4bac26162e49879",
+    "controls": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/input-receiver-candidate-controls-20261019.json",
+    "controls_sha256": "80010fa3dba319536b677ec089968cbc8705fab674adf4db0934084273804de8",
+    "local_controls_passed": true,
+    "Linux_full_entry_qualified": true,
+    "Linux_control_scope": "synthetic valid and corrupt3-byte streams on CPU2; real transfer requires fresh CPU1 admission and exact manifest binding",
+    "Linux_evidence": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/input-receiver-linux-verified-20261019.json",
+      "sha256": "8108e03d82f3ce873f564a79ff2e1a3c6018bece165b19ba61c414e50a5b0367"
+    }
+  },
+  "remaining_entry_work": "Connect SSH sender to guarded binary stream without staging original payload as job code; revalidate manifest and exact sources before export"
+}

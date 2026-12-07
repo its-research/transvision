@@ -1,0 +1,38 @@
+{
+  "checks": [
+    "complete_real_schedule_synthetic_join_passes",
+    "wrong_numeric_seed",
+    "wrong_receipt_seed",
+    "omitted_numeric_case",
+    "duplicate_numeric_case",
+    "wrong_case_identity",
+    "wrong_rank",
+    "wrong_case_rows",
+    "wrong_numeric_score_hash",
+    "missing_input_pin",
+    "extra_input_pin",
+    "duplicate_normalized_pin",
+    "wrong_archive_hash",
+    "wrong_checkpoint",
+    "duplicate_GPU",
+    "missing_event",
+    "wrong_event_row_sum",
+    "unsafe_archive_path",
+    "nan_numeric_maximum",
+    "infinite_numeric_maximum",
+    "unsupported_scientific_claim"
+  ],
+  "checks_passed": 21,
+  "fixture": "synthetic rows on sealed real 5979 event identities",
+  "positive_join": {
+    "cases": 27,
+    "rank_receipts": 4,
+    "rank_input_pins": 58,
+    "report_receipt_archive_join_passed": true
+  },
+  "scientific_acceptance": false,
+  "remote_task_modified": false,
+  "collector_sha256": "92980f51e52a0b48aafc49f124b8a50375052abcd82cfcb541d6c7b4c9e7df94",
+  "controls_sha256": "9d12cf36d9d463e4eec9ee021d6376f9c418b8f361d32804f6026c517a406615",
+  "plan_sha256": "3381098e279fd6e32e58a23b9d31cd10edf1b4ebaf934220474ca5118acbf1cd"
+}

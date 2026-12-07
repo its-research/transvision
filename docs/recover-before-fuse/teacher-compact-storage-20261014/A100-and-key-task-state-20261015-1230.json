@@ -1,0 +1,98 @@
+{
+  "checked_at": "2026-10-15T04:30:05.439054+00:00",
+  "tasks": {
+    "tasks": [
+      {
+        "id": "11359cd1a18c4083bb144ca3f6a6f352",
+        "last_update": "2026-10-15T04:30:03.943000+00:00",
+        "last_worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "last_worker_report": "2026-10-15T04:30:03.943000+00:00",
+        "status": "in_progress",
+        "status_reason": ""
+      },
+      {
+        "id": "166327b707434299bc0b09e09cb93b6f",
+        "last_update": "2026-10-11T03:28:24.251000+00:00",
+        "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "last_worker_report": "2026-10-11T03:28:18.937000+00:00",
+        "status": "completed",
+        "status_reason": "worker execution done"
+      },
+      {
+        "id": "2a656949ec7c4b799a934aa2d47df3d2",
+        "last_update": "2026-10-11T04:58:04.857000+00:00",
+        "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "last_worker_report": "2026-10-11T04:57:42.923000+00:00",
+        "status": "completed",
+        "status_reason": "worker execution done"
+      },
+      {
+        "id": "7d91e6f76fbe42afaf9f5b940ec20eac",
+        "last_update": "2026-10-11T03:25:26.890000+00:00",
+        "status": "created"
+      },
+      {
+        "id": "ab40ed422d2e485c9c638d83b20a11c5",
+        "last_update": "2026-10-11T04:12:07.825000+00:00",
+        "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "last_worker_report": "2026-10-11T04:11:44.987000+00:00",
+        "status": "completed",
+        "status_reason": "worker execution done"
+      },
+      {
+        "id": "bb9fb313fca94978973795cb3fd327e0",
+        "last_update": "2026-10-12T19:37:22.737000+00:00",
+        "last_worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "last_worker_report": "2026-10-12T19:37:22.219000+00:00",
+        "status": "completed",
+        "status_reason": "worker execution done"
+      },
+      {
+        "id": "da292c8e4a084b689f8b1daedbc42cbd",
+        "last_update": "2026-10-14T01:34:22.137000+00:00",
+        "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "last_worker_report": "2026-10-14T01:34:08.638000+00:00",
+        "status": "completed",
+        "status_reason": "worker execution done"
+      },
+      {
+        "id": "e7fb605d869b4362b558f35b40ff9c2b",
+        "last_update": "2026-10-15T04:30:03.921000+00:00",
+        "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "last_worker_report": "2026-10-15T04:29:39.076000+00:00",
+        "status": "in_progress",
+        "status_reason": ""
+      }
+    ]
+  },
+  "logs": {
+    "11359cd1a18c4083bb144ca3f6a6f352": [
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "11359cd1a18c4083bb144ca3f6a6f352",
+        "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"completed\": 358, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 195146.5869771922, \"estimated_finish_utc\": \"2026-10-15T16:08:31.816664+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 51239.606636469456, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"659:1791834125623014151\", \"progress_percent\": 79.20353982300885, \"recent_units_per_second\": 0.02231207708799002, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0018345183769052612, \"whole_experiment_eta_seconds\": null}\n",
+        "timestamp": 1792029273582,
+        "model_event": false,
+        "@timestamp": "2026-10-15T01:54:33.579Z",
+        "metric": "",
+        "variant": ""
+      }
+    ],
+    "e7fb605d869b4362b558f35b40ff9c2b": [
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "e7fb605d869b4362b558f35b40ff9c2b",
+        "worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "msg": "SAM3 infer:  59% 80541/136202 [73:14:13<40:38:12,  2.63s/it]\n",
+        "timestamp": 1792038603904,
+        "model_event": false,
+        "@timestamp": "2026-10-15T04:30:03.882Z",
+        "metric": "",
+        "variant": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "at": "2026-10-31T13:09:12.502156+08:00",
+  "phase": "plan sealing,not experiment",
+  "error": "AssertionError: operating_plan_ref",
+  "cause": "seal started before build session42796 actual exit0; stale plan reference correctly rejected",
+  "build_actual_exit_code": 0,
+  "failed_seal_exit_code": 1,
+  "original_source_or_task_or_numerical_state_modified": false,
+  "resolution": "run seal only after both original build and rejected seal are terminal; no experiment retry"
+}

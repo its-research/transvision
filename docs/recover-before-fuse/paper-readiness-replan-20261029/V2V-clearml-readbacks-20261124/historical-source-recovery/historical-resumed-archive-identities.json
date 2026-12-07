@@ -1,0 +1,139 @@
+{
+  "added_coverage": 0,
+  "historical_journal": "rollout-2026-11-10T07-44-55-01a1c2b3-55a8-7060-b84a-a03ab21526c3.jsonl",
+  "records": {
+    "35": {
+      "case": [
+        2027,
+        "testoutput_CAV_data_2022-03-21-09-35-07_7",
+        0
+      ],
+      "current_archive": {
+        "bytes": 902224502,
+        "key": "unit35-complete-resume",
+        "sha256": "9c8d0c9f8b4a48f34af3d3e6711d722ffec3281d590d05b203c23b34654804dd"
+      },
+      "historical_acceptance_reference": {
+        "registered_slot_receipt_sha256": "3739d64c95ff54da462fa19af9233cfd576ddcaebdcf205369dc5052300ee874",
+        "retained_output_lines": [
+          "35 temporary resumed database reclaimed after accepted coverage and fresh ClearML readback",
+          "released_bytes 2093887488 archive 9c8d0c9f8b4a48f34af3d3e6711d722ffec3281d590d05b203c23b34654804dd"
+        ],
+        "source": "historical cleanup receipt recorded the archive hash after checking accepted coverage; current producer slot terminal independently read"
+      },
+      "historical_database": {
+        "bytes": 2093912064,
+        "sha256": "dc2e3111c97d1e393771bab7121f91ba4b1733beaf155440ee860f20c0afbd01"
+      },
+      "producer": "a13901d7508e4f9ba3511070d90afa0c",
+      "provenance": [
+        {
+          "journal_record_sha256": "81c3b99f3d37904ecd116c06b6119f84974e6b0a336beb1ffb9517a6539ede97",
+          "observed_at": "2026-11-23T01:10:51.928Z",
+          "ordinal": 57621
+        },
+        {
+          "journal_record_sha256": "5de59dd846596dc196420cc0183b30b0f5baa771521792049b150b0fb0af4e8f",
+          "observed_at": "2026-11-23T01:13:25.124Z",
+          "ordinal": 57676
+        }
+      ]
+    },
+    "62": {
+      "case": [
+        3407,
+        "testoutput_CAV_data_2022-03-21-09-35-07_7",
+        0
+      ],
+      "current_archive": {
+        "bytes": 902404972,
+        "key": "unit62-complete-resume",
+        "sha256": "0b1382af5e32b65ded7a79e29b9101f2fc09f685f9b7d1e1aa68bded0c0660ab"
+      },
+      "historical_acceptance_reference": {
+        "row": {
+          "delay_us": 0,
+          "events": 375,
+          "factor_rows": 48000,
+          "independent_observed_exit": "/home/lbin/rbf-V2V-units17-22-sequential-continuation-20261113/unit62-pinned-3090-resume-candidate/resumed-independent-readback/independent-observed-exit.json",
+          "independent_observed_exit_sha256": "b9a5ec0ea89c9b038c380663589a6e0401210e5c57f2a6d7b68382748d2dd6c8",
+          "proof_path": "/home/lbin/rbf-V2V-units17-22-sequential-continuation-20261113/unit62-pinned-3090-resume-candidate/resumed-independent-readback/independent-output-prefilter/unit62-six-checks-summary.json",
+          "proof_sha256": "a3258ef4a01478a93f5f7e566a7370b549fced16cbd8480752277c152c8d8825",
+          "registered_transport_proof": "/home/lbin/rbf-V2V-units17-22-sequential-continuation-20261113/unit62-pinned-3090-resume-candidate/clearml-resume-readback.json",
+          "registered_transport_proof_SHA256": "9402bee762c1df9b00af75160677f93e82c2d2ff87a8b83109a9e07a26ba60c7",
+          "resume_producer_task": "c499ae43442a431f99033504664a81b0",
+          "seed": 3407,
+          "sequence_id": "testoutput_CAV_data_2022-03-21-09-35-07_7",
+          "unit_index": 62
+        },
+        "source": "historical aggregate row read from the project host"
+      },
+      "historical_database": {
+        "bytes": 2097516544,
+        "sha256": "90b59b6ce3250a2f7180c87b6e96fb14879171015fe0328009b9495d93f815ce"
+      },
+      "producer": "c499ae43442a431f99033504664a81b0",
+      "provenance": [
+        {
+          "journal_record_sha256": "05733085b9ec3cfd0e5ee78f3d71cb80f478c25fa868d9a085fe08881b25cc59",
+          "observed_at": "2026-11-16T17:32:11.880Z",
+          "ordinal": 42373
+        },
+        {
+          "journal_record_sha256": "284786e421e1a5e326f9203383eb5b08b2f3f89d3f80e4a15058fd9b3c7c4416",
+          "observed_at": "2026-11-18T00:31:23.186Z",
+          "ordinal": 43463
+        }
+      ]
+    },
+    "80": {
+      "case": [
+        3407,
+        "testoutput_CAV_data_2022-03-21-09-35-07_7",
+        200000
+      ],
+      "current_archive": {
+        "bytes": 896589067,
+        "key": "unit80-complete-resume",
+        "sha256": "60ee7917884205077647f306eb37ec5e259d8e048dba8b7900faba668fe144c3"
+      },
+      "historical_acceptance_reference": {
+        "restored_transport_receipt": "unit80-historical-transport-readback.json",
+        "row": {
+          "delay_us": 200000,
+          "events": 375,
+          "factor_rows": 47936,
+          "independent_observed_exit": "/home/lbin/rbf-V2V-units17-22-sequential-continuation-20261113/unit80-pinned-3090-resume-candidate/resumed-independent-readback/independent-observed-exit.json",
+          "independent_observed_exit_sha256": "d4544fcf45518ec9d17fd8879aee76758968c9fbf31a15b002a8304ce02808b8",
+          "proof_path": "/home/lbin/rbf-V2V-units17-22-sequential-continuation-20261113/unit80-pinned-3090-resume-candidate/resumed-independent-readback/independent-output-prefilter/unit80-six-checks-summary.json",
+          "proof_sha256": "0c275aa2a5743933bae17d5e06d7890e6fbca9c020afc47b79bcd67d36949f0c",
+          "registered_transport_proof": "/home/lbin/rbf-V2V-units17-22-sequential-continuation-20261113/unit80-pinned-3090-resume-candidate/clearml-resume-readback.json",
+          "registered_transport_proof_SHA256": "15c2685bd3f63f8db1004f2243d08186398c7f92a86313ec8acdef27d6921a2b",
+          "resume_producer_task": "f67c13cf76a54dec8406524af3a99466",
+          "seed": 3407,
+          "sequence_id": "testoutput_CAV_data_2022-03-21-09-35-07_7",
+          "unit_index": 80
+        },
+        "source": "historical aggregate row read from the project host"
+      },
+      "historical_database": {
+        "bytes": 2077814784,
+        "sha256": "cfcaa564cf147a1015cc41c6e42d8a03037cc37e69ad4a9c764a44ea1db4e950"
+      },
+      "producer": "f67c13cf76a54dec8406524af3a99466",
+      "provenance": [
+        {
+          "journal_record_sha256": "d4155cc287c09e3fbd9d6459d2c2820663c64c9a3a640f0968c15b404cbaf81a",
+          "observed_at": "2026-11-18T09:51:12.097Z",
+          "ordinal": 43565
+        },
+        {
+          "journal_record_sha256": "62ac647b3505e8491845c5f23292c43afe571d0c1df57d86ba4894f8a35e6115",
+          "observed_at": "2026-11-19T00:34:14.825Z",
+          "ordinal": 45667
+        }
+      ]
+    }
+  },
+  "scope": "Identify which existing ClearML archive was used for historical acceptance; original six reports and large artifact bytes have separate readback requirements."
+}

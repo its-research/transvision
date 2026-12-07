@@ -1,0 +1,121 @@
+{
+  "status": "completed",
+  "synthetic_lifecycle_controls": [
+    {
+      "name": "natural",
+      "result": {
+        "scientific_acceptance": false,
+        "request_started": true,
+        "status": "container_terminal",
+        "outcome": "container_exited",
+        "container_id": "6c3ffb2cea11b534fd679969941140fa82c1c44a56b535f64f64c0e6da6286e1",
+        "final_state": {
+          "Status": "exited",
+          "Running": false,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 0,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-10-15T09:24:57.35573097Z",
+          "FinishedAt": "2026-10-15T09:24:57.673221326Z"
+        },
+        "guard_PID": 970418,
+        "checked_at": "2026-10-15T09:24:57.694578+00:00"
+      },
+      "observations": [],
+      "guard_before_input": true,
+      "output_preserved": true,
+      "resource_contract": {
+        "CPU_affinity": [
+          2
+        ],
+        "RAM_bytes": 2147483648,
+        "swap_bytes": 0,
+        "wall_seconds": 5
+      }
+    },
+    {
+      "name": "client-loss",
+      "result": {
+        "scientific_acceptance": false,
+        "request_started": true,
+        "status": "container_terminal",
+        "outcome": "container_exited",
+        "container_id": "e8ab91c10b1a2f6374080dec6406af30ca6c2e94fc156243982e733959651b7f",
+        "final_state": {
+          "Status": "exited",
+          "Running": false,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 0,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-10-15T09:24:57.752406199Z",
+          "FinishedAt": "2026-10-15T09:24:59.87189184Z"
+        },
+        "guard_PID": 970602,
+        "checked_at": "2026-10-15T09:24:59.896316+00:00"
+      },
+      "observations": [
+        {
+          "client_killed_after_input": true,
+          "container_still_running": true
+        }
+      ],
+      "guard_before_input": true,
+      "output_preserved": true,
+      "resource_contract": {
+        "CPU_affinity": [
+          2
+        ],
+        "RAM_bytes": 2147483648,
+        "swap_bytes": 0,
+        "wall_seconds": 6
+      }
+    },
+    {
+      "name": "wall",
+      "result": {
+        "scientific_acceptance": false,
+        "request_started": true,
+        "status": "container_terminal",
+        "outcome": "deadline_reached",
+        "container_id": "5912ba0de9557eea9bc85999c6eeda556e1137ae114e7d4d974a6120be803f2c",
+        "final_state": {
+          "Status": "exited",
+          "Running": false,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 0,
+          "ExitCode": 137,
+          "Error": "",
+          "StartedAt": "2026-10-15T09:24:59.956262038Z",
+          "FinishedAt": "2026-10-15T09:25:01.986087608Z"
+        },
+        "guard_PID": 970802,
+        "checked_at": "2026-10-15T09:25:02.030929+00:00"
+      },
+      "observations": [],
+      "guard_before_input": true,
+      "output_preserved": true,
+      "resource_contract": {
+        "CPU_affinity": [
+          2
+        ],
+        "RAM_bytes": 2147483648,
+        "swap_bytes": 0,
+        "wall_seconds": 2
+      }
+    }
+  ],
+  "real_inputs_mounted": false,
+  "scientific_acceptance": false,
+  "real_storage_retry_started": false
+}

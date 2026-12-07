@@ -1,0 +1,111 @@
+{
+  "at": "2026-10-28T19:36:24.353419+08:00",
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 3,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 15943000
+      },
+      "last_activity_time": "2026-10-28T11:36:17.081689+00:00",
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "task": null,
+      "last_activity_time": "2026-10-28T11:35:55.367566+00:00",
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "cf529ba944c04448bb371e1b45a98a7c",
+        "last_iteration": 0,
+        "name": "teacher3407 full46 independent numeric A100 four CPU lanes 20261026",
+        "running_time": 163641000
+      },
+      "last_activity_time": "2026-10-28T11:36:04.697829+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-28T11:36:17.935270+00:00",
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-28T11:35:53.906211+00:00",
+      "queues": [
+        {
+          "id": "9f096a047a6c426fae3650186aebd8ff",
+          "name": "GPU8-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 27,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 104150000
+      },
+      "last_activity_time": "2026-10-28T11:36:13.123394+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "teacher3407": {
+    "id": "cf529ba944c04448bb371e1b45a98a7c",
+    "status": "in_progress",
+    "started": "2026-10-26 14:08:39.280000+00:00",
+    "elapsed_wall_seconds": 163665.073419,
+    "artifacts": [
+      "resource-admission"
+    ],
+    "latest_console": [
+      "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0004\", \"wall_seconds\": 163501.60345601197, \"CPU_seconds\": 163415.34, \"RSS_bytes\": 943878144}\n",
+      "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0001\", \"wall_seconds\": 163501.764816307, \"CPU_seconds\": 163418.47, \"RSS_bytes\": 718127104}\n",
+      "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0000\", \"wall_seconds\": 163501.6630243091, \"CPU_seconds\": 161757.94999999998, \"RSS_bytes\": 659652608}\n",
+      "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0002\", \"wall_seconds\": 163501.65314094396, \"CPU_seconds\": 161731.27, \"RSS_bytes\": 773275648}\n",
+      "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0004\", \"wall_seconds\": 163561.60406597285, \"CPU_seconds\": 163474.91, \"RSS_bytes\": 943878144}\n",
+      "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0001\", \"wall_seconds\": 163561.76519575622, \"CPU_seconds\": 163478.24, \"RSS_bytes\": 718127104}\n",
+      "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0000\", \"wall_seconds\": 163561.66360487603, \"CPU_seconds\": 161816.56, \"RSS_bytes\": 659652608}\n",
+      "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0002\", \"wall_seconds\": 163561.65363603178, \"CPU_seconds\": 161784.75, \"RSS_bytes\": 773296128}\n"
+    ]
+  }
+}

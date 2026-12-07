@@ -1,0 +1,2838 @@
+{
+  "at": "2026-10-30T03:42:46.819879+00:00",
+  "target_task": "18abed2123c14d63ac411ec7ea6ba611",
+  "matched_processes": 8,
+  "processes": [
+    {
+      "PID": 1501926,
+      "sequence": "0000",
+      "before": {
+        "at": 1793331761.8089588,
+        "start_ticks": 998331782,
+        "threads": {
+          "1501926": {
+            "state": "R",
+            "CPU_ticks": 4762405,
+            "start_ticks": 998331782
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "version": 2,
+        "ancestor_visibility_complete": false,
+        "entries": [
+          {
+            "path": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/docker",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          }
+        ],
+        "target_cgroup": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "cgroup_mount_exposes_host_root": false,
+        "ancestor_walk_to_mount_root_complete": false,
+        "root_cpu_max_absence_is_not_a_numeric_quota_measurement": true
+      },
+      "after": {
+        "at": 1793331766.8180118,
+        "start_ticks": 998331782,
+        "threads": {
+          "1501926": {
+            "state": "R",
+            "CPU_ticks": 4762906,
+            "start_ticks": 998331782
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1501926,
+          "state": "R",
+          "CPU_delta_seconds": 5.01
+        }
+      ],
+      "CPU_delta_seconds": 5.01,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1501928,
+      "sequence": "0001",
+      "before": {
+        "at": 1793331761.810315,
+        "start_ticks": 998331782,
+        "threads": {
+          "1501928": {
+            "state": "R",
+            "CPU_ticks": 4762190,
+            "start_ticks": 998331782
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "version": 2,
+        "ancestor_visibility_complete": false,
+        "entries": [
+          {
+            "path": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/docker",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          }
+        ],
+        "target_cgroup": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "cgroup_mount_exposes_host_root": false,
+        "ancestor_walk_to_mount_root_complete": false,
+        "root_cpu_max_absence_is_not_a_numeric_quota_measurement": true
+      },
+      "after": {
+        "at": 1793331766.8183174,
+        "start_ticks": 998331782,
+        "threads": {
+          "1501928": {
+            "state": "R",
+            "CPU_ticks": 4762691,
+            "start_ticks": 998331782
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1501928,
+          "state": "R",
+          "CPU_delta_seconds": 5.01
+        }
+      ],
+      "CPU_delta_seconds": 5.01,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1501932,
+      "sequence": "0002",
+      "before": {
+        "at": 1793331761.8114102,
+        "start_ticks": 998331784,
+        "threads": {
+          "1501932": {
+            "state": "R",
+            "CPU_ticks": 4762007,
+            "start_ticks": 998331784
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "version": 2,
+        "ancestor_visibility_complete": false,
+        "entries": [
+          {
+            "path": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/docker",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          }
+        ],
+        "target_cgroup": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "cgroup_mount_exposes_host_root": false,
+        "ancestor_walk_to_mount_root_complete": false,
+        "root_cpu_max_absence_is_not_a_numeric_quota_measurement": true
+      },
+      "after": {
+        "at": 1793331766.8185863,
+        "start_ticks": 998331784,
+        "threads": {
+          "1501932": {
+            "state": "R",
+            "CPU_ticks": 4762508,
+            "start_ticks": 998331784
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1501932,
+          "state": "R",
+          "CPU_delta_seconds": 5.01
+        }
+      ],
+      "CPU_delta_seconds": 5.01,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1501933,
+      "sequence": "0004",
+      "before": {
+        "at": 1793331761.8124452,
+        "start_ticks": 998331784,
+        "threads": {
+          "1501933": {
+            "state": "R",
+            "CPU_ticks": 4762209,
+            "start_ticks": 998331784
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "version": 2,
+        "ancestor_visibility_complete": false,
+        "entries": [
+          {
+            "path": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/docker",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          }
+        ],
+        "target_cgroup": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "cgroup_mount_exposes_host_root": false,
+        "ancestor_walk_to_mount_root_complete": false,
+        "root_cpu_max_absence_is_not_a_numeric_quota_measurement": true
+      },
+      "after": {
+        "at": 1793331766.8188477,
+        "start_ticks": 998331784,
+        "threads": {
+          "1501933": {
+            "state": "R",
+            "CPU_ticks": 4762710,
+            "start_ticks": 998331784
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1501933,
+          "state": "R",
+          "CPU_delta_seconds": 5.01
+        }
+      ],
+      "CPU_delta_seconds": 5.01,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1501937,
+      "sequence": "0016",
+      "before": {
+        "at": 1793331761.813461,
+        "start_ticks": 998333840,
+        "threads": {
+          "1501937": {
+            "state": "R",
+            "CPU_ticks": 4760069,
+            "start_ticks": 998333840
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "version": 2,
+        "ancestor_visibility_complete": false,
+        "entries": [
+          {
+            "path": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/docker",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          }
+        ],
+        "target_cgroup": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "cgroup_mount_exposes_host_root": false,
+        "ancestor_walk_to_mount_root_complete": false,
+        "root_cpu_max_absence_is_not_a_numeric_quota_measurement": true
+      },
+      "after": {
+        "at": 1793331766.8190951,
+        "start_ticks": 998333840,
+        "threads": {
+          "1501937": {
+            "state": "R",
+            "CPU_ticks": 4760569,
+            "start_ticks": 998333840
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1501937,
+          "state": "R",
+          "CPU_delta_seconds": 5.0
+        }
+      ],
+      "CPU_delta_seconds": 5.0,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1501938,
+      "sequence": "0008",
+      "before": {
+        "at": 1793331761.8144748,
+        "start_ticks": 998334740,
+        "threads": {
+          "1501938": {
+            "state": "R",
+            "CPU_ticks": 4759436,
+            "start_ticks": 998334740
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "version": 2,
+        "ancestor_visibility_complete": false,
+        "entries": [
+          {
+            "path": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/docker",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          }
+        ],
+        "target_cgroup": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "cgroup_mount_exposes_host_root": false,
+        "ancestor_walk_to_mount_root_complete": false,
+        "root_cpu_max_absence_is_not_a_numeric_quota_measurement": true
+      },
+      "after": {
+        "at": 1793331766.8193386,
+        "start_ticks": 998334740,
+        "threads": {
+          "1501938": {
+            "state": "R",
+            "CPU_ticks": 4759936,
+            "start_ticks": 998334740
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1501938,
+          "state": "R",
+          "CPU_delta_seconds": 5.0
+        }
+      ],
+      "CPU_delta_seconds": 5.0,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1501939,
+      "sequence": "0005",
+      "before": {
+        "at": 1793331761.8154793,
+        "start_ticks": 998334753,
+        "threads": {
+          "1501939": {
+            "state": "R",
+            "CPU_ticks": 4759433,
+            "start_ticks": 998334753
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "version": 2,
+        "ancestor_visibility_complete": false,
+        "entries": [
+          {
+            "path": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/docker",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          }
+        ],
+        "target_cgroup": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "cgroup_mount_exposes_host_root": false,
+        "ancestor_walk_to_mount_root_complete": false,
+        "root_cpu_max_absence_is_not_a_numeric_quota_measurement": true
+      },
+      "after": {
+        "at": 1793331766.8195913,
+        "start_ticks": 998334753,
+        "threads": {
+          "1501939": {
+            "state": "R",
+            "CPU_ticks": 4759933,
+            "start_ticks": 998334753
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1501939,
+          "state": "R",
+          "CPU_delta_seconds": 5.0
+        }
+      ],
+      "CPU_delta_seconds": 5.0,
+      "same_process_identity": true
+    },
+    {
+      "PID": 1560367,
+      "sequence": "0018",
+      "before": {
+        "at": 1793331761.8164797,
+        "start_ticks": 1002088278,
+        "threads": {
+          "1560367": {
+            "state": "R",
+            "CPU_ticks": 1006661,
+            "start_ticks": 1002088278
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "cgroup": {
+        "version": 2,
+        "ancestor_visibility_complete": false,
+        "entries": [
+          {
+            "path": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/docker",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          },
+          {
+            "path": "/",
+            "files": {
+              "cpu.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpu.stat": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.max": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.current": {
+                "unavailable": "FileNotFoundError"
+              },
+              "memory.events": {
+                "unavailable": "FileNotFoundError"
+              },
+              "cpuset.cpus.effective": {
+                "unavailable": "FileNotFoundError"
+              }
+            }
+          }
+        ],
+        "target_cgroup": "/docker/3dee967fda755c34e3eec28461ab769ff24974251a08165a29ab77aec14124dc",
+        "same_cgroup_namespace_as_host_init": null,
+        "namespace_identity_read_errors": [
+          {
+            "path": "/proc/1/ns/cgroup",
+            "error": "PermissionError"
+          }
+        ],
+        "observed_namespace_links": {
+          "self": "cgroup:[4026531835]"
+        },
+        "cgroup_mount_exposes_host_root": false,
+        "ancestor_walk_to_mount_root_complete": false,
+        "root_cpu_max_absence_is_not_a_numeric_quota_measurement": true
+      },
+      "after": {
+        "at": 1793331766.8198333,
+        "start_ticks": 1002088278,
+        "threads": {
+          "1560367": {
+            "state": "R",
+            "CPU_ticks": 1007161,
+            "start_ticks": 1002088278
+          }
+        },
+        "affinity_observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      "threads": [
+        {
+          "TID": 1560367,
+          "state": "R",
+          "CPU_delta_seconds": 5.0
+        }
+      ],
+      "CPU_delta_seconds": 5.0,
+      "same_process_identity": true
+    }
+  ],
+  "sample_wall_seconds": 5.002434941008687,
+  "host_MemAvailable": 257826885632,
+  "unrelated_commands_retained": false,
+  "unrelated_environments_read": false,
+  "unrelated_process_read_errors_count": 0,
+  "numeric_work": false,
+  "GPU_calls": false,
+  "signals_sent": false,
+  "resource_limits_set": false,
+  "actual_runtime_speedup_proven": false,
+  "probe_task": "3514e4fae6eb411ca939d965bd0de10e",
+  "worker": "10.100.34.27-3090:gpu0,1,2,3",
+  "probe_SHA": "af1d5a9c9e6cc4ce2bb10cbd7ff472bfbc539c73111eb5ec332915bc2c13f135",
+  "authorization_SHA": "4bc1189af3d8f72a4f4dc6920361eb343e70bc4cdd8d4cd71b26ae8509c66b9d",
+  "automatic_retry": false
+}

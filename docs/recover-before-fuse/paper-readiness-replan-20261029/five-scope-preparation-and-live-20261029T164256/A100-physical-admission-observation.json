@@ -1,0 +1,76 @@
+{
+  "at": "2026-10-29T16:42:19.214955+08:00",
+  "platform_evidence": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T164219.json",
+    "bytes": 320476,
+    "sha256": "fc8e6670d50f0184d497680ff739c1b5a80ab5a7bd0bf68e4e5b77424012415f"
+  },
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 28,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 91904000
+      },
+      "last_activity_time": "2026-10-29T08:42:18.723522+00:00",
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "next_task": {
+            "id": "fdd46a65496440d592918546c23cd2c3",
+            "name": "ebike-fisheye-det-960-non-matmul-20261027"
+          },
+          "num_tasks": 1
+        }
+      ],
+      "register_time": "2026-10-20T02:07:46.009282+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": null,
+      "last_activity_time": "2026-10-29T08:42:10.756137+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "register_time": "2026-10-20T05:05:07.042822+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 43,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 180110000
+      },
+      "last_activity_time": "2026-10-29T08:42:12.478582+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "register_time": "2026-10-20T05:05:17.940674+00:00"
+    }
+  ],
+  "physical_occupied_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "free_four_groups": [],
+  "dispatch_performed": false,
+  "other_tasks_modified": false
+}

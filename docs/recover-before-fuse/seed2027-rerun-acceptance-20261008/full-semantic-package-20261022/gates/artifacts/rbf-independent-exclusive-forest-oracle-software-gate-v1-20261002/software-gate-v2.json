@@ -1,0 +1,89 @@
+{
+  "kind": "rbf_new_exclusive_independent_oracle_software_gate_v2",
+  "sources": {
+    "oracle.py": "9db8a185698163081b18ac0beb7bf40ec408dfde8b5ac95c1d8786170797e939",
+    "causal.py": "0579f22b617b17ba9139c2a8ce67cbff8c6e1c1e1f154422a311ebfb2cdcad32",
+    "check_oracle.py": "5e4e9aebe61b9aa2ae3b2a8929c9eff7b4b72ab4604222899ce32b070cd391ea"
+  },
+  "completed_cases": 297,
+  "completed_events": 1548,
+  "independent_output_class_recoveries": 9,
+  "causal_raw_factor_digest_checks": true,
+  "rejection_mutations": [
+    "missing_exclusion",
+    "duplicate_exclusion",
+    "unsupported_active_sha",
+    "wrong_region_depth",
+    "lowered_residual_upper",
+    "incorrect_exclusion_mass"
+  ],
+  "deep_log_mass_reference_cases": [
+    {
+      "gross": -100000000.0,
+      "delta": 1e-05,
+      "finite": true
+    },
+    {
+      "gross": -100000000.0,
+      "delta": 0.01,
+      "finite": true
+    },
+    {
+      "gross": -100000000.0,
+      "delta": 20.0,
+      "finite": true
+    },
+    {
+      "gross": 100000000.0,
+      "delta": 1e-05,
+      "finite": true
+    },
+    {
+      "gross": 100000000.0,
+      "delta": 0.01,
+      "finite": true
+    },
+    {
+      "gross": 100000000.0,
+      "delta": 20.0,
+      "finite": true
+    },
+    {
+      "gross": -1000000.0,
+      "delta": 1e-05,
+      "finite": true
+    },
+    {
+      "gross": -1000000.0,
+      "delta": 0.01,
+      "finite": true
+    },
+    {
+      "gross": -1000000.0,
+      "delta": 20.0,
+      "finite": true
+    },
+    {
+      "gross": 0.0,
+      "delta": 1e-05,
+      "finite": true
+    },
+    {
+      "gross": 0.0,
+      "delta": 0.01,
+      "finite": true
+    },
+    {
+      "gross": 0.0,
+      "delta": 20.0,
+      "finite": true
+    }
+  ],
+  "max_abs_arithmetic_error": 5.684341886080802e-14,
+  "atol": 1e-08,
+  "rtol": 1e-08,
+  "production_rerun": false,
+  "real_cohort_admitted": false,
+  "paper_performance_complete": false,
+  "elapsed_seconds": 1.3546834159642458
+}

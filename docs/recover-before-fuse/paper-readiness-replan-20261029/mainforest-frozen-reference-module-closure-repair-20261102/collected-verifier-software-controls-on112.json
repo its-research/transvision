@@ -1,0 +1,26 @@
+{
+  "checks": [
+    "actual100-member alias package validated with all source pins",
+    "full original verifier source byte-reversal passed",
+    "valid module preflight accepted; not numeric qualification",
+    "reject preflight exit:True",
+    "reject preflight exit:1",
+    "reject preflight stderr:warning",
+    "reject preflight numerical_or_model_inputs_supplied:True",
+    "reject preflight source_files:{}",
+    "reject preflight source_files:{'oracle.py': '46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58', 'frozen_cpu_reference.py': '46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58', 'independent_batched_history.py': '97ead2aff30e45a2acac4f9aea62ee9677de5a0b89d97abb75e8b86f1bfed005', 'full_sequence_GPU_candidate.py': 'f7a5de2ec15c14d475867e8983dbeb5289f860be559e40ba137e649ce418b3fe', 'bulk_kernel_candidate.py': '03f2799e73ed27324d97c02b5ed3996af1c81a2da76c11160618329fe649fa46', 'qualify_bulk_full_sequence_module_fix.py': 'f6846813a98481d337b45d7660b65068f966a3f305e50769a6ae71e9b4512474', 'oracle': '0000000000000000000000000000000000000000000000000000000000000000'}",
+    "reject observation only_module_import_and_source_checks",
+    "reject observation original_CPU_reference_loaded",
+    "reject observation GPU_or_model_or_database_math_executed",
+    "reject observation full_numeric_acceptance",
+    "missing module preflight rejected"
+  ],
+  "count": 14,
+  "source_bytes": 15057,
+  "source_SHA256": "5cd0b54b8e834ef31a6b5da88cb35b1ada8ba5bf17b8d6c9f34c8236747f0234",
+  "original_verifier_SHA256": "fd2cf94178aa2f109d80e666861f38c805b889d59a8cfb21f2510591880826aa",
+  "original_numeric_scope_and_receipt_assertions_unchanged": true,
+  "only_package_identity_size_and_additional_module_proof_gate_changed": true,
+  "full46_numeric_acceptance": false,
+  "Task_created": false
+}

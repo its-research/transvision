@@ -1,0 +1,45 @@
+{
+  "kind": "bounded_goal_step_evidence_v1",
+  "at": "2026-10-30T03:15:42.380955+08:00",
+  "classification": "complete_analytic_fresh_state_and_output_cache_control_passed",
+  "reason": "New read-only sample shows SQL work on main thread and BLAS clock polling in sampled interval. Added complete synthetic database with independently specified closed-form diagonal CI expectations; original and scoped cache full verifier reports match, and8 corrupted state/output cases rejected. No original experiment inputs or live code changed.",
+  "new_numeric_acceptance": false,
+  "new_numeric_run_started": false,
+  "new_source_transfer_started": false,
+  "new_qualified_sequences": 0,
+  "goal_complete": false,
+  "existing_remote_task_start_stop_restart_calls": 0,
+  "new_local_numerical_work": true,
+  "synthetic_numerical_software_control_only": true,
+  "new_real_experiment_numerical_work": false,
+  "new_remote_numerical_work": false,
+  "completed_actions": [
+    "Verified full synthetic fresh-state and chosen-output path against independent analytical mean/covariance",
+    "Original and raw-row cached reports exactly equal at original1e-8 tolerance",
+    "Eight mean/covariance/order/identity corruptions rejected and module restored after failures",
+    "Saved new one-second SQL/BLAS sample without pausing or changing0066",
+    "Kept real-sequence parity/performance and all final qualification gates open"
+  ],
+  "new_evidence": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/fresh-SQL-row-cache-reuse-20261030/check_analytic_state_and_output.py",
+      "bytes": 7050,
+      "sha256": "b16446243c91aca9c5185eeb82ebd9cf05586b93c923199ec888cbd274f30208"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/fresh-SQL-row-cache-reuse-20261030/analytic-state-output-controls-20261030T031352.json",
+      "bytes": 2498,
+      "sha256": "d993c90f1bac03e34b3ac689b23ca9a20116106132b845c66a05d5b849648210"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0066-readonly-stack-assessment-20261030T0314.json",
+      "bytes": 1089,
+      "sha256": "4694aac5791adbb15e388cfaf10f3b2ea21ac355c521f7efbc9f859a80133cc7"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0066-sample-20261030T0310.txt",
+      "bytes": 98702,
+      "sha256": "7882ec31d1e1766e7e0b09bd4cc74ac3ab46ffabf426c5f6d08473884ed450d4"
+    }
+  ]
+}

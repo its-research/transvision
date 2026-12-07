@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-10-11T01:26:33.264373+00:00",
+  "scope": "transport-only candidate for three failed V2V native training seeds",
+  "failed_tasks_preserved": [
+    "954b1c068a144ff3aaf6cb88b31ba7e6",
+    "377ddcce2d9948f4bbf2b0958e1e6a4c",
+    "be9844827fb744429fe692e7750b979f"
+  ],
+  "observations": [
+    "all three jobs failed on connection to original registered 35.118 input service before learning",
+    "original registered URLs return matching-size HTTP206 from local Mac",
+    "3090 successfully published its failure artifacts to existing 34.118 service"
+  ],
+  "root_cause_limit": "3090 network reachability failure observed; routing, firewall, proxy or transient cause not yet distinguished",
+  "candidate_policy": "bind each original owner,key,size,SHA and unchanged URI path to explicitly audited 34.118 endpoint; never change original metadata",
+  "candidate_file": "native_identity_v2_transport_candidate.py",
+  "before_any_retry": [
+    "explicit user repair/retry authorization",
+    "fresh 3090 physical-GPU occupancy admission",
+    "bounded input access verification in the same actual 3090 container; if failed, stop before any training submission",
+    "fresh consumer/recipe provenance checks"
+  ],
+  "retry_policy": "only new tasks; serial seed1337 first, verify runtime and first training progress before submitting 2027/3407; no automatic failed retry",
+  "scientific_acceptance": false,
+  "submitted": false,
+  "three_complete_alternate_endpoint_SHA_size_matches": true,
+  "candidate_recipes_file": "candidate-recipes.json",
+  "probe_source": "input_route_probe.py",
+  "independent_probe_readback_source": "verify_route_probe.py"
+}

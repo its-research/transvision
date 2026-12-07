@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-10-11T13:13:52.915310+00:00",
+  "changed_common_files": [
+    {
+      "file": "transvision/models/event_track_v2x/exclusive_paper_runtime.py",
+      "main_sha256": "a0512672665a726e059fe8d6b0cfce4505ec40b381184267b664a6f9110b463c",
+      "off_sha256": "26a3fd5085b42049fb34bac267d6f89e7e2e4ca2921d328e45867e1393f4ee13",
+      "diff": "--- transvision/models/event_track_v2x/exclusive_paper_runtime.py main\n+++ transvision/models/event_track_v2x/exclusive_paper_runtime.py off\n@@ -117,7 +117,11 @@\n         expected_sequences=sorted(sequences))\n     write_once(output / 'plan.json', plan)\n     trackers, streams, timings, databases = {}, {}, [], {}\n-    progress = ExperimentProgress(\"paper_replay_events\", len(events))\n+    progress = ExperimentProgress(\n+        \"paper_replay_events\", len(events),\n+        context=dict(sequence_ids=sorted(sequences), events_sha256=plan['events_sha256'],\n+                     output_directory=str(output)),\n+        eta_scope='this replay schedule only; excludes remaining schedules and independent acceptance')\n     try:\n         with (output / 'predictions.jsonl').open('xb') as predictions, (output / 'audit.jsonl').open('xb') as audits:\n             for index, event in enumerate(events):\n"
+    },
+    {
+      "file": "transvision/models/event_track_v2x/experiment_progress.py",
+      "main_sha256": "e45d8a303502d450bee032fc5c6163fe3077b6c3f6679c0601b3d5150209b00d",
+      "off_sha256": "3a1c83fce56e224bae151a30dca032325ab1119c5be520ef3a4ca5e0dafa2477",
+      "diff": "--- transvision/models/event_track_v2x/experiment_progress.py main\n+++ transvision/models/event_track_v2x/experiment_progress.py off\n@@ -1,16 +1,20 @@\n \"\"\"Wall-clock progress estimates; never interpreted as acceptance evidence.\"\"\"\n import datetime\n import json\n+import os\n import time\n from collections import deque\n \n \n class ExperimentProgress:\n     def __init__(self, stage, total, *, interval_seconds=30, clock=time.monotonic,\n-                 emit=None):\n+                 emit=None, context=None, eta_scope='current stage only'):\n         if type(total) is not int or total <= 0:\n             raise ValueError('positive integer total required')\n         self.stage, self.total = stage, total\n+        self.context = json.loads(json.dumps(context or {}, allow_nan=False))\n+        self.eta_scope = eta_scope\n+        self.progress_id = f'{os.getpid()}:{time.time_ns()}'\n         self.clock, self.interval = clock, interval_seconds\n         self.emit = emit or (lambda row: print(json.dumps(row, sort_keys=True), flush=True))\n         self.started = self.last_time = clock()\n@@ -35,6 +39,8 @@\n         eta_rate = min(rate, recent_rate) if rate and recent_rate else rate\n         remaining = (self.total - done) / eta_rate if eta_rate else None\n         row = dict(kind='rbf_experiment_progress_v1', stage=self.stage,\n+                   progress_id=self.progress_id, context=self.context,\n+                   eta_scope=self.eta_scope, whole_experiment_eta_seconds=None,\n                    completed=done, total=self.total, progress_percent=100*done/self.total,\n                    elapsed_seconds=elapsed, units_per_second=rate,\n                    recent_units_per_second=recent_rate,\n"
+    }
+  ],
+  "review": "common runtime changes add progress context and ETA scope; progress helper adds PID/time identifier and metadata fields. No arithmetic/model/budget changes in these two diffs. Logging timing and crash interaction are not ruled out. Added recovery-off modules require independent restricted-support acceptance.",
+  "sole_mechanism_causal_explanation_proven": false,
+  "same_resource_comparison_accepted": false
+}

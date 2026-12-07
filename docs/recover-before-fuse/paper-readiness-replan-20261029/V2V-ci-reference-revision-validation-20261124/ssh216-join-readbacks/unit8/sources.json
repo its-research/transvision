@@ -1,0 +1,201 @@
+{
+  "catalog": {
+    "archive": {
+      "bytes": 770034193,
+      "key": "complete-unit-archive",
+      "sha256": "4af385aeec4f7295337773ddf874ae244931f236f3b19265eb025956c9666b32"
+    },
+    "case": {
+      "cache_manifest_sha256": "901ce50208291bfc3b5753484a775890e65e8fed02ee2d87bd30a5da8e3479ec",
+      "checkpoint_sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b",
+      "configuration_sha256": "b6a1cfe232d731bcd4fdbcfdc600134f02c9e5de88b52c8d391a67295434f675",
+      "delay_us": 0,
+      "events": 375,
+      "expected_original_factor_rows": 48000,
+      "full_schedule_sha256": "05689615a6705aaca38f057de22cf99a4857261cda1927560fd5664b1695a586",
+      "partition_original_bytes_sha256": "3621c51fe4ff7f8e015a42585bfbbb3bb5b2e93017aa99d31c4e58ba2b2fb1a0",
+      "seed": 1337,
+      "sequence_id": "testoutput_CAV_data_2022-03-21-09-35-07_7",
+      "unit": 8
+    },
+    "database": {
+      "bytes": 2054946816,
+      "sha256": "eab8db634906987780089aa1bb914269822c8651082af9bfb9fbcc644ddea8e3"
+    },
+    "producer": "a9f94137b0554685ae3a1aed21f0b013",
+    "production_manifest_sha256": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57",
+    "production_receipt": {
+      "key": "complete-unit-result",
+      "sha256": "73599fcf53db16385536317fee96d02cb464c7e26cdf3cbe6854dc5b90784ee3"
+    },
+    "seal": {
+      "bytes": 1464,
+      "key": "complete-unit-seal",
+      "sha256": "8846bee828d557245d06e9a813d6ca38220b4d3f9175efd52a789e35ed20465d"
+    },
+    "unit": 8
+  },
+  "catalog_sha256": "6a42b4569dfb42d9d7edefc6fe3f9613d9af45743d0183df678b5382851f5e76",
+  "flags": {
+    "causal": [
+      "all_cumulative_raw_factor_commit_digests_verified",
+      "all_admitted_information_and_arrivals_before_decision",
+      "no_old_factor_rescore"
+    ],
+    "conditional_action_search": [
+      "all_selected_actions_raw_support_legal",
+      "bounded_search_gap_and_shared_budget_verified",
+      "own_selected_state_export_verified"
+    ],
+    "factors": [
+      "independent_logits_and_factors_recomputed"
+    ],
+    "fresh_state": [
+      "stored_states_and_chosen_outputs_checked"
+    ],
+    "raw": [
+      "complete_original_sequence",
+      "all_203_features_and_world_state_values_bound_to_raw_cache"
+    ],
+    "structure": [
+      "strict_explicit_residual_partition_pass",
+      "declared_fixed_support_coverage_pass",
+      "all_padded_mass_arithmetic_independently_verified"
+    ]
+  },
+  "historical": {
+    "acceptance_task": "f43303c87f6d4affa7d7a6bdd3e7a45b",
+    "archive": {
+      "artifact": {
+        "content_size": 770034193,
+        "display_data": [],
+        "hash": "4af385aeec4f7295337773ddf874ae244931f236f3b19265eb025956c9666b32",
+        "key": "complete-unit-archive",
+        "mode": "output",
+        "timestamp": 1794075085,
+        "type": "custom",
+        "type_data": {
+          "content_type": "application/x-tar",
+          "preview": "complete-unit-0008.tar.gz - 770.03 MB\n"
+        },
+        "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/V2V%20unit8%20production%20original375events%20approved%20once%2020261107.a9f94137b0554685ae3a1aed21f0b013/artifacts/complete-unit-archive/complete-unit-0008.tar.gz"
+      },
+      "name": "V2V unit8 production original375events approved once 20261107",
+      "status": "completed",
+      "task": "a9f94137b0554685ae3a1aed21f0b013"
+    },
+    "case": [
+      1337,
+      "testoutput_CAV_data_2022-03-21-09-35-07_7",
+      0
+    ],
+    "collection": {
+      "bytes": 4336,
+      "key": "unit8-collection--collection-receipt.json",
+      "local_path": "receipts/f43303c87f6d4affa7d7a6bdd3e7a45b/unit8-collection--collection-receipt.json",
+      "sha256": "1eabe7a4cb06a827d900d82030ff4a6c18cd7b21bce7e7b15d0d5ebf7fb65179",
+      "status": "completed",
+      "task": "f43303c87f6d4affa7d7a6bdd3e7a45b",
+      "task_name": "V2V unit8 independent original375events approved once 20261107"
+    },
+    "database_sha256": "eab8db634906987780089aa1bb914269822c8651082af9bfb9fbcc644ddea8e3",
+    "events": 375,
+    "factor_rows": 48000,
+    "index": {
+      "bytes": 2216,
+      "key": "unit8-collection--independent-output-prefilter--strict-case-index.json",
+      "local_path": "receipts/f43303c87f6d4affa7d7a6bdd3e7a45b/unit8-collection--independent-output-prefilter--strict-case-index.json",
+      "sha256": "04dfbefeb852ae641e829ff166185796955acedde9f7cc94ed3ee2e56d6f9707",
+      "status": "completed",
+      "task": "f43303c87f6d4affa7d7a6bdd3e7a45b",
+      "task_name": "V2V unit8 independent original375events approved once 20261107"
+    },
+    "join": {
+      "bytes": 2528,
+      "key": "unit8-collection--independent-output-prefilter--strict-case-join.json",
+      "local_path": "receipts/f43303c87f6d4affa7d7a6bdd3e7a45b/unit8-collection--independent-output-prefilter--strict-case-join.json",
+      "sha256": "ade8f4db5a0f416ad43d74607801d754fd9d43f2195a7f4e71c64c6bac015c11",
+      "status": "completed",
+      "task": "f43303c87f6d4affa7d7a6bdd3e7a45b",
+      "task_name": "V2V unit8 independent original375events approved once 20261107"
+    },
+    "producer": "a9f94137b0554685ae3a1aed21f0b013",
+    "reports": {
+      "causal": {
+        "bytes": 1199,
+        "key": "unit8-collection--independent-output-prefilter--causal--result.json",
+        "local_path": "receipts/f43303c87f6d4affa7d7a6bdd3e7a45b/unit8-collection--independent-output-prefilter--causal--result.json",
+        "sha256": "76b6954ddc1ce8edb8d819133a9a2b9625c035020580eff83dec7efe8eb1ea77",
+        "status": "completed",
+        "task": "f43303c87f6d4affa7d7a6bdd3e7a45b",
+        "task_name": "V2V unit8 independent original375events approved once 20261107"
+      },
+      "conditional_action_search": {
+        "bytes": 2004,
+        "key": "unit8-collection--independent-output-prefilter--conditional_action_search--result.json",
+        "local_path": "receipts/f43303c87f6d4affa7d7a6bdd3e7a45b/unit8-collection--independent-output-prefilter--conditional_action_search--result.json",
+        "sha256": "62efc30267a023858dfae896655b707ba7758d582ac1d8b5132ec243f526650b",
+        "status": "completed",
+        "task": "f43303c87f6d4affa7d7a6bdd3e7a45b",
+        "task_name": "V2V unit8 independent original375events approved once 20261107"
+      },
+      "factors": {
+        "bytes": 1130,
+        "key": "unit8-collection--independent-output-prefilter--factors.json",
+        "local_path": "receipts/f43303c87f6d4affa7d7a6bdd3e7a45b/unit8-collection--independent-output-prefilter--factors.json",
+        "sha256": "13508918e81aa91b75577a49fd3bd40bd05a957328b79f804c2f62eb23d75ff3",
+        "status": "completed",
+        "task": "f43303c87f6d4affa7d7a6bdd3e7a45b",
+        "task_name": "V2V unit8 independent original375events approved once 20261107"
+      },
+      "fresh_state": {
+        "bytes": 2616,
+        "key": "unit8-collection--independent-output-prefilter--fresh_state--result.json",
+        "local_path": "receipts/f43303c87f6d4affa7d7a6bdd3e7a45b/unit8-collection--independent-output-prefilter--fresh_state--result.json",
+        "sha256": "35d6e12ca931caa7735b55e22e0517c28de2991f6e04ba22208b8973cc952313",
+        "status": "completed",
+        "task": "f43303c87f6d4affa7d7a6bdd3e7a45b",
+        "task_name": "V2V unit8 independent original375events approved once 20261107"
+      },
+      "raw": {
+        "bytes": 2228,
+        "key": "unit8-collection--independent-output-prefilter--raw.json",
+        "local_path": "receipts/f43303c87f6d4affa7d7a6bdd3e7a45b/unit8-collection--independent-output-prefilter--raw.json",
+        "sha256": "c42a43a38faaa5d35146aea639ad0b1c2efce777e93fe2076b0a051cb42521fc",
+        "status": "completed",
+        "task": "f43303c87f6d4affa7d7a6bdd3e7a45b",
+        "task_name": "V2V unit8 independent original375events approved once 20261107"
+      },
+      "structure": {
+        "bytes": 2382,
+        "key": "unit8-collection--independent-output-prefilter--structure--result.json",
+        "local_path": "receipts/f43303c87f6d4affa7d7a6bdd3e7a45b/unit8-collection--independent-output-prefilter--structure--result.json",
+        "sha256": "17db9e750d214601250775cc0669e396f055b5cc962667ee0f5c07b82ae78c07",
+        "status": "completed",
+        "task": "f43303c87f6d4affa7d7a6bdd3e7a45b",
+        "task_name": "V2V unit8 independent original375events approved once 20261107"
+      }
+    },
+    "seal": {
+      "bytes": 1464,
+      "key": "unit8-collection--complete-unit-seal.json",
+      "local_path": "receipts/f43303c87f6d4affa7d7a6bdd3e7a45b/unit8-collection--complete-unit-seal.json",
+      "sha256": "8846bee828d557245d06e9a813d6ca38220b4d3f9175efd52a789e35ed20465d",
+      "status": "completed",
+      "task": "f43303c87f6d4affa7d7a6bdd3e7a45b",
+      "task_name": "V2V unit8 independent original375events approved once 20261107"
+    },
+    "terminal": {
+      "bytes": 10708,
+      "key": "unit8-collection--independent-output-prefilter--unit8-six-checks-terminal-full-readback.json",
+      "local_path": "receipts/f43303c87f6d4affa7d7a6bdd3e7a45b/unit8-collection--independent-output-prefilter--unit8-six-checks-terminal-full-readback.json",
+      "sha256": "a75541bd5b899dc7525a9463bf1f8fe9203f6f84d4d88a7b05621d306e672a11",
+      "status": "completed",
+      "task": "f43303c87f6d4affa7d7a6bdd3e7a45b",
+      "task_name": "V2V unit8 independent original375events approved once 20261107"
+    },
+    "unit": 8
+  },
+  "rank_sha256": "fdaadb6578d3d69b185feb0cafed2e23964e5ec1bcbfd065a8a300cd8113152f",
+  "runner_sha256": "e205ecb8d8e094a1e921ff7a64fbf0b9329d1b30e33d594ec4b19a81a7d57118"
+}

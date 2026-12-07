@@ -1,0 +1,109 @@
+{
+  "checked_at": "2026-10-11T06:46:20.534175+00:00",
+  "cohorts": [
+    {
+      "seed": 1337,
+      "train_test_model_bytes_identical": true,
+      "model_sha256": "5598ebe2da8d45d7f6e70afe38daab0fb6b177d192ffa60d853fa9f9ea0a06b0",
+      "covariances": [
+        {
+          "side": "infrastructure-side",
+          "status": "matched",
+          "minimum_eigenvalue_recomputed": 0.01538612974115263,
+          "max_abs_shrinkage_error": 0.0
+        },
+        {
+          "side": "infrastructure-side",
+          "status": "unavailable",
+          "minimum_eigenvalue_recomputed": 0.016880607564306004,
+          "max_abs_shrinkage_error": 0.0
+        },
+        {
+          "side": "vehicle-side",
+          "status": "matched",
+          "minimum_eigenvalue_recomputed": 0.014500978947386821,
+          "max_abs_shrinkage_error": 0.0
+        },
+        {
+          "side": "vehicle-side",
+          "status": "unavailable",
+          "minimum_eigenvalue_recomputed": 0.013958218832727035,
+          "max_abs_shrinkage_error": 0.0
+        }
+      ],
+      "initial_prior_policy": "per_seed_side_mean_of_fit_group_valid_past_GT_velocity_population_prior",
+      "unmatched_velocity_is_population_prior_not_measurement": true
+    },
+    {
+      "seed": 2027,
+      "train_test_model_bytes_identical": true,
+      "model_sha256": "47df699aa47b7632774454b834ffd17852e104eaa4ce2651e31daf6ad0cd3671",
+      "covariances": [
+        {
+          "side": "infrastructure-side",
+          "status": "matched",
+          "minimum_eigenvalue_recomputed": 0.015253466238264755,
+          "max_abs_shrinkage_error": 0.0
+        },
+        {
+          "side": "infrastructure-side",
+          "status": "unavailable",
+          "minimum_eigenvalue_recomputed": 0.016998319610011685,
+          "max_abs_shrinkage_error": 0.0
+        },
+        {
+          "side": "vehicle-side",
+          "status": "matched",
+          "minimum_eigenvalue_recomputed": 0.013576470550906614,
+          "max_abs_shrinkage_error": 0.0
+        },
+        {
+          "side": "vehicle-side",
+          "status": "unavailable",
+          "minimum_eigenvalue_recomputed": 0.017239711528212836,
+          "max_abs_shrinkage_error": 0.0
+        }
+      ],
+      "initial_prior_policy": "per_seed_side_mean_of_fit_group_valid_past_GT_velocity_population_prior",
+      "unmatched_velocity_is_population_prior_not_measurement": true
+    },
+    {
+      "seed": 3407,
+      "train_test_model_bytes_identical": true,
+      "model_sha256": "a124f40a201a468038bf476e3ef4ec86bf7c1cdcaeae49b1030b56b1ba582b88",
+      "covariances": [
+        {
+          "side": "infrastructure-side",
+          "status": "matched",
+          "minimum_eigenvalue_recomputed": 0.014897424670401213,
+          "max_abs_shrinkage_error": 0.0
+        },
+        {
+          "side": "infrastructure-side",
+          "status": "unavailable",
+          "minimum_eigenvalue_recomputed": 0.016635018935935796,
+          "max_abs_shrinkage_error": 0.0
+        },
+        {
+          "side": "vehicle-side",
+          "status": "matched",
+          "minimum_eigenvalue_recomputed": 0.01374968643033275,
+          "max_abs_shrinkage_error": 0.0
+        },
+        {
+          "side": "vehicle-side",
+          "status": "unavailable",
+          "minimum_eigenvalue_recomputed": 0.01656530856083824,
+          "max_abs_shrinkage_error": 0.0
+        }
+      ],
+      "initial_prior_policy": "per_seed_side_mean_of_fit_group_valid_past_GT_velocity_population_prior",
+      "unmatched_velocity_is_population_prior_not_measurement": true
+    }
+  ],
+  "atol": 0.0001,
+  "rtol": 0.0001,
+  "qualified_scope": "All fitted covariance shrinkage formulas, symmetry and positive definiteness independently recomputed; same train-only model bytes across train/test",
+  "raw_residual_moments_recomputed_this_turn": false,
+  "formal_paper_acceptance": false
+}

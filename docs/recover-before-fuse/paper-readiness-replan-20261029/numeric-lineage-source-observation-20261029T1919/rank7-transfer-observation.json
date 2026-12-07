@@ -1,0 +1,134 @@
+{
+  "at": "2026-10-29T19:19:19.726930+08:00",
+  "kind": "bounded_existing_source_transfer_observation",
+  "state": "source_transfer_running",
+  "rank": 7,
+  "sequences": [
+    "0016",
+    "0033",
+    "0048",
+    "0062",
+    "0080"
+  ],
+  "selected_original_bytes": 60056813065,
+  "actual_start": {
+    "at": "2026-10-29T17:52:40.281174+08:00",
+    "PID": 89647,
+    "rank": 7,
+    "numeric_execution": false
+  },
+  "wall_seconds": 5199.445756,
+  "latest_stream_progress": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 28979757083,
+    "expected_archive_bytes": 50562495004,
+    "verified_file_members": 26,
+    "wall_seconds": 5197.544869843987,
+    "numeric_use_admitted": false,
+    "observed_at": 1793272759.046989
+  },
+  "current_stage": "original_archive_stream",
+  "latest_transport_event": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 28979757083,
+    "expected_archive_bytes": 50562495004,
+    "verified_file_members": 26,
+    "wall_seconds": 5197.544869843987,
+    "numeric_use_admitted": false,
+    "observed_at": 1793272759.046989
+  },
+  "progress_observation_BJT": "2026-10-29T19:19:19.046989+08:00",
+  "source_reader_session": 70135,
+  "source_child_PID": 89625,
+  "local_processes": {
+    "89625": {
+      "PID": 89625,
+      "parent_PID": 89623,
+      "elapsed_text": "01:26:41",
+      "CPU_seconds": 271.8,
+      "state": "S"
+    },
+    "89647": {
+      "PID": 89647,
+      "parent_PID": 89625,
+      "elapsed_text": "01:26:39",
+      "CPU_seconds": 35.52,
+      "state": "S"
+    }
+  },
+  "CPU_delta_seconds": {
+    "89625": 76.5,
+    "89647": 9.590000000000003
+  },
+  "CPU_delta_reason": "Same actual start and same PIDs. A zombie child has no usable final ps CPU counter; its delta is unknown.",
+  "numeric_execution": false,
+  "numeric_use_admitted": false,
+  "source_complete": false,
+  "current_rank_once_grant_consumed": true,
+  "remaining_unconsumed_ranks": [
+    4,
+    2
+  ],
+  "source_states": {
+    "5": "source_readback_complete",
+    "3": "source_readback_complete",
+    "7": "source_transfer_running",
+    "4": "not_started",
+    "2": "not_started"
+  },
+  "completed_source_batches": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/numeric-lineage-source-observation-20261029T1919/rank5-complete-source-summary.json",
+      "bytes": 1666,
+      "sha256": "69b3130c8034f40995a93ddca9817f8ebcbd1d49080d13e832768cae4a8d3b3b"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/numeric-lineage-source-observation-20261029T1919/rank3-complete-source-summary.json",
+      "bytes": 1666,
+      "sha256": "b11f5a949cfab0bca2c130a971da71712382c7e1b0a6d5529a2b6aefebe76208"
+    }
+  ],
+  "authorization": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/direct-human-five-batch-source-read-once-authorization.json",
+    "bytes": 2169,
+    "sha256": "d74011bae5a55c17cec71b1536bec6fff30402e473b3f58ed389427b86f93adf"
+  },
+  "launch": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/advance-launch-20261029T175238.json",
+    "bytes": 271,
+    "sha256": "2e43d873a28764780a56c0578d1dfc01320a290c500a0e227866aacc637502d9"
+  },
+  "actual_start_record": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-once-20261028/actual-start.json",
+    "bytes": 106,
+    "sha256": "e316d866aa01529ab250962cf539c7d58f8b46cde2c0737e77b1faafe9c49f79"
+  },
+  "resource_admission": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-once-20261028/resource-admission.json",
+    "bytes": 377,
+    "sha256": "f3f858dbfda58f8bfad7abb155419a947a95683c05c78cd5114098c5fafd5998"
+  },
+  "current_Mac_external_disk_free_bytes": 2481471524864,
+  "current_Mac_required_free_before_start_bytes": 248962645010,
+  "terminal_receipts_present": {},
+  "ETA": null,
+  "other_jobs_changed": false,
+  "source_data_deleted": false,
+  "next": "rank7正在原授权来源传输；保留同一进程，完整归档和全部成员SHA通过后，重新资源准入再按顺序读取下一组。来源合格不等于数值验收。",
+  "previous_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/mixed-input-evidence-and-live-20261029T1855/rank7-transfer-observation.json",
+    "bytes": 5260,
+    "sha256": "1afbfc23fe3af724c7e39df9faf6f478ecb8eef3249f70223e6f6a733028b94b"
+  },
+  "CPU_delta_wall_seconds": 1485.937711,
+  "noncomparable_CPU_PIDs": [],
+  "previous_stream_progress": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 19411370011,
+    "expected_archive_bytes": 50562495004,
+    "verified_file_members": 19,
+    "wall_seconds": 3689.594642887998,
+    "numeric_use_admitted": false,
+    "observed_at": 1793271251.0967588
+  }
+}

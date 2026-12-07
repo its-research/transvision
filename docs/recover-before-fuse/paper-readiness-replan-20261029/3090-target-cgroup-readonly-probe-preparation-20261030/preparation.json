@@ -1,0 +1,73 @@
+{
+  "at": "2026-10-30T11:15:48.934341+08:00",
+  "kind": "3090_current_teacher_target_CPU_cgroup_readonly_probe_preparation_v1",
+  "target_task": "18abed2123c14d63ac411ec7ea6ba611",
+  "target_source_SHA": "711b05277b6b5f48e8a1358176a71678f89740a79ceecb34160cd1f7b9020262",
+  "probe": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-preparation-20261030/probe.py",
+    "bytes": 9839,
+    "sha256": "ba95624bf1989352cd368dee2a4d2e76b54f3b823caa6df228bbf4a4f5bc7dea"
+  },
+  "dispatcher": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-preparation-20261030/dispatch_once.py",
+    "bytes": 5008,
+    "sha256": "f53efe74ae356080d750d61ec50df3871abf64d3b008928102efc8fdfd54aa35"
+  },
+  "collector": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-preparation-20261030/collect_probe_once.py",
+    "bytes": 2832,
+    "sha256": "3e137912db9fa8855e846301d555cb1ec2aa08e3dfd83f45bb92c71b281e95b9"
+  },
+  "pure_controls": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-preparation-20261030/offline-controls.json",
+    "bytes": 1872,
+    "sha256": "6d4a2f2d34c0118fbeb9b09ed215c1f0cb2e4813c05b57b7cc473a1c59bda6c3"
+  },
+  "dispatch_controls": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-preparation-20261030/dispatch-and-collection-offline-controls.json",
+    "bytes": 1701,
+    "sha256": "a942792f2dea657f43f3f0a8135e2f39519afadce3904efa29e8360bf60867df"
+  },
+  "software_controls": 49,
+  "latest_worker_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-preparation-20261030/worker-queue-readonly-observation.json",
+    "bytes": 7058,
+    "sha256": "b398914b5ed0f7cce05035c342e99feb6b7f5ea40e20bab1c484f83e3edf72dc"
+  },
+  "eligible_workers": [
+    "10.100.34.27-3090:gpu0,1,2,3",
+    "10.100.34.27-3090:gpu4,5,6,7"
+  ],
+  "queue_id": "a42b106a00ce4ac09a42454df7541e89",
+  "queue_name": "GPU4-3090",
+  "new_Task_count": 1,
+  "enqueue_count": 1,
+  "source_destination_API": "http://10.100.35.118:8008",
+  "result_destination_files": "http://10.100.34.118:8081",
+  "source_publication_method": "new ClearML Task script diff; full SHA readback before enqueue",
+  "result_collection": "registered metadata JSON, full original-byte SHA readback after terminal",
+  "runtime_access": [
+    "host PID namespace",
+    "host cgroup namespace",
+    "process command lines only to match fixed Task root and frozen manifest SHA; unrelated commands not retained",
+    "matched process thread stat affinity and cgroup files plus host MemAvailable"
+  ],
+  "retained_capabilities": [
+    "DAC_OVERRIDE for existing agent cache/output directory ownership; no SYS_PTRACE"
+  ],
+  "sample_seconds": 5,
+  "GPU_calls": false,
+  "GPU_masks_added": false,
+  "resource_limits_set": false,
+  "signals_sent": false,
+  "numerical_oracles_executed": false,
+  "model_or_database_files_read": false,
+  "other_process_environments_read": false,
+  "physical_overlap_exception_with_existing_CPU_only_teacher_required": true,
+  "existing_teacher_modified": false,
+  "specific_publication_and_CPU_overlap_execution_authority_received": false,
+  "probe_or_dispatch_executed": false,
+  "source_published": false,
+  "automatic_retry": false,
+  "actual_CPU_capacity_admission_not_yet_proven": true
+}

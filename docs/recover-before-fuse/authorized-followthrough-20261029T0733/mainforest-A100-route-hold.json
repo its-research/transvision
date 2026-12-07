@@ -1,0 +1,47 @@
+{
+  "at": "2026-10-29T07:33:19.821996+08:00",
+  "direct_user_instruction": "主森林2027 在A100进行",
+  "route": "ClearML A100 four GPUs",
+  "eligible": false,
+  "reason": "Live eight-GPU worker intersects both four-GPU groups; rear four worker also active",
+  "occupied": [
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": "f445ea5c48594506ad227cc34ed8e37d"
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": "92a82e0782c1499987fb9e9fcbbea248"
+    }
+  ],
+  "existing_approved_full46_attempt_used": false,
+  "task_created": false,
+  "enqueued": false,
+  "old_qualified_sequences_reused": 6,
+  "remaining_independent_sequences": 40,
+  "expected_full_events": 7445,
+  "expected_full_factor_rows": 225177,
+  "semantic_ATOL_RTOL": [
+    1e-08,
+    1e-08
+  ],
+  "factor_ATOL_RTOL": [
+    0.0001,
+    0.0001
+  ],
+  "published_job_current_local_and_registration_SHA_verified": true,
+  "bootstrap_and_dispatcher_SHA_verified": true,
+  "root_free_floor_bytes": 474870010671,
+  "workspace_free_floor_bytes": 112335929331,
+  "fresh_runtime_checks_still_required": [
+    "physical UUID/worker overlap",
+    "shared queue consumer must match the selected four-GPU entry",
+    "frozen torch CUDA FP64 runtime",
+    "CPU affinity >=32",
+    "MemAvailable >=64GiB",
+    "separate writable workspace and original storage reserves"
+  ],
+  "teacher_modified": false,
+  "existing_tasks_modified": false,
+  "source_data_deleted": false
+}

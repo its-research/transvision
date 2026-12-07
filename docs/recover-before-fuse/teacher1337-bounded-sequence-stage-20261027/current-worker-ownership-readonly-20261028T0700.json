@@ -1,0 +1,101 @@
+{
+  "at": "2026-10-28T06:58:36.448426+08:00",
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-27T22:58:07.150787+00:00",
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "task": {
+        "id": "d730774aadd849879a2f3e8244f87f2b",
+        "last_iteration": 0,
+        "name": "V2V complete qualified-output-prefilter unit5 four-card ubuntu26-2 20261028",
+        "running_time": 23865000
+      },
+      "last_activity_time": "2026-10-27T22:58:22.111075+00:00",
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "cf529ba944c04448bb371e1b45a98a7c",
+        "last_iteration": 0,
+        "name": "teacher3407 full46 independent numeric A100 four CPU lanes 20261026",
+        "running_time": 118195000
+      },
+      "last_activity_time": "2026-10-27T22:58:18.197006+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "task": {
+        "id": "e87098a147084998a4095605a1d14113",
+        "last_iteration": 0,
+        "name": "sam3_infer_roadnet_zjk_fisheye3_20261027",
+        "running_time": 54646000
+      },
+      "last_activity_time": "2026-10-27T22:58:15.617411+00:00",
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-27T22:58:30.058653+00:00",
+      "queues": [
+        {
+          "id": "9f096a047a6c426fae3650186aebd8ff",
+          "name": "GPU8-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 15,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 58683000
+      },
+      "last_activity_time": "2026-10-27T22:58:25.138225+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "read_only": true,
+  "task_or_queue_changed": false,
+  "logical_eight_idle_does_not_override_four_worker_occupancy": true,
+  "new_task_submitted": false
+}

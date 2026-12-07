@@ -1,0 +1,20 @@
+{
+  "at": "2026-10-27T08:46:38.941999+08:00",
+  "sample_path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-checker-readonly-stack-20261027/sample-20261027T0846.txt",
+  "sample_sha256": "7585ee577df3e3cdc12ead39b5e877998b15c169309b3a355e5a13d879d32288",
+  "PID": 66103,
+  "sample_duration_seconds": 1,
+  "sample_interval_ms": 10,
+  "main_thread_samples": 83,
+  "disjoint_observed_subtrees": {
+    "Python_GC": 51,
+    "SQLite_fetchone": 22,
+    "SQLite_execute": 7
+  },
+  "SQLite_stack_includes_pread_and_Btree_traversal": true,
+  "current_Python_source_line_or_SQL_text_resolved": false,
+  "bounded_interpretation": "This short window observed Python GC and SQLite traversal/read activity. It does not establish next-component completion, deadlock absence for all time, full-run cost fractions, or a formal speedup.",
+  "process_after_sample": "  PID  ELAPSED      TIME  %CPU    RSS\n66103 07:03:23 1396:43.68  94.9 3868000\n",
+  "live_process_stopped_restarted_or_modified": false,
+  "existing_qualified_unit_not_recounted": true
+}

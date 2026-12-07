@@ -189,6 +189,24 @@ def groups(root, record):
         raise ValueError('priority shard group/row coverage changed')
 
 
+def _native_priority_partition(native, scenes):
+    if native['seed'] not in SEEDS or native['delay_us'] not in (0, 100000, 200000):
+        raise ValueError('unsupported V2V restricted priority cohort')
+    if native['events'] != 7105 or native['sequence_count'] != len(scenes) or len(scenes) != 32:
+        raise ValueError('complete V2V teacher cohort required')
+    if any(len(bytes.fromhex(native[key])) != 32 for key in (
+            'teacher_readback_sha256', 'input_plan_sha256', 'evidence_sha256', 'teacher_script_sha256',
+            'ci_source_sha256', 'schedule_sha256', 'train_partition_sha256')):
+        raise ValueError('incomplete V2V teacher and partition provenance')
+    fit, held = (set(native['fit_and_holdout'][part]['sequences']) for part in ('fit', 'holdout'))
+    recordings = native['original_sequence_to_name_group']
+    if (fit & held or fit | held != set(scenes) or set(recordings) != set(scenes)
+            or (len(fit), len(held)) != (28, 4)
+            or {recordings[s] for s in fit} & {recordings[s] for s in held}):
+        raise ValueError('V2V priority fit and holdout overlap in original recordings')
+    return held, (native['seed'],)
+
+
 def fit_priority(data, manifest_sha256, output, *, epochs=10, hidden=32, learning_rate=.001, require_full_train=True, select_best_train_holdout=False):
     import torch
     if (type(select_best_train_holdout) is not bool or type(require_full_train) is not bool or type(epochs) is not int or epochs < 1 or type(hidden) is not int
@@ -208,8 +226,16 @@ def fit_priority(data, manifest_sha256, output, *, epochs=10, hidden=32, learnin
     scenes = [r['sequence_id'] for r in records]
     if len(scenes) < 2 or len(set(scenes)) != len(scenes):
         raise ValueError('at least two distinct train sequences required for isolated head holdout')
-    ordered = sorted(scenes, key=lambda s: (hashlib.sha256(('priority-holdout-v1:' + s).encode()).hexdigest(), s))
-    holdout = set(ordered[:max(1, len(scenes) // 5)])
+    native = manifest.get('native_restricted_teacher')
+    if native is None:
+        ordered = sorted(scenes, key=lambda s: (hashlib.sha256(('priority-holdout-v1:' + s).encode()).hexdigest(), s))
+        holdout = set(ordered[:max(1, len(scenes) // 5)])
+        seeds = SEEDS
+    else:
+        if (not require_full_train or not select_best_train_holdout or manifest.get('fixture') is not False
+                or manifest['binding'].get('model_progress_support_scope') != 'conditional_on_irreversibly_pruned_support'):
+            raise ValueError('V2V restricted priority requires verified train-only data and isolated holdout selection')
+        holdout, seeds = _native_priority_partition(native, scenes)
     fit_records, held_records = ([r for r in records if (r['sequence_id'] in holdout) == held] for held in (False, True))
     if not sum(r['groups'] for r in fit_records) or not sum(r['groups'] for r in held_records):
         raise ValueError('train fit and sequence holdout both require nonempty trace groups')
@@ -219,7 +245,7 @@ def fit_priority(data, manifest_sha256, output, *, epochs=10, hidden=32, learnin
         dict(
             manifest_sha256=manifest_sha256,
             source_sha256=sources,
-            seeds=SEEDS,
+            seeds=seeds,
             epochs=epochs,
             hidden=hidden,
             learning_rate=learning_rate,
@@ -232,9 +258,17 @@ def fit_priority(data, manifest_sha256, output, *, epochs=10, hidden=32, learnin
             paper_eligible=False))
     results = []
     try:
-        for seed in SEEDS:
+        for seed in seeds:
             directory = output / str(seed)
             directory.mkdir()
+            progress = None
+            if native is not None:
+                from .experiment_progress import ExperimentProgress
+
+                epoch_groups = sum(r['groups'] for r in records)
+                progress = ExperimentProgress('restricted_priority_training_groups', epochs * epoch_groups,
+                    context=dict(seed=seed, delay_us=native['delay_us'], epochs=epochs),
+                    eta_scope='current priority fit and train holdout only')
             with torch.random.fork_rng(devices=[]):
                 torch.manual_seed(seed)
                 model = torch.nn.Sequential(torch.nn.Linear(len(FEATURES), hidden), torch.nn.Tanh(), torch.nn.Linear(hidden, 1), torch.nn.Tanh()).double()
@@ -253,12 +287,16 @@ def fit_priority(data, manifest_sha256, output, *, epochs=10, hidden=32, learnin
                                 optimizer.step()
                                 total += float(loss.detach())
                                 count += 1
+                                if progress is not None:
+                                    progress.update(epoch * epoch_groups + count)
                         held_loss = held_count = 0
                         with torch.no_grad():
                             for record in held_records:
                                 for x, y in groups(data, record):
                                     held_loss += float((model(torch.from_numpy(x))[:, 0] - torch.from_numpy(y)).square().mean())
                                     held_count += 1
+                                    if progress is not None:
+                                        progress.update(epoch * epoch_groups + count + held_count)
                         selection_loss = held_loss / held_count
                         if not np.isfinite(selection_loss):
                             raise ValueError('nonfinite priority holdout loss')
@@ -310,6 +348,8 @@ def fit_priority(data, manifest_sha256, output, *, epochs=10, hidden=32, learnin
                     selected_epoch=best_epoch,
                     selected_train_holdout_mse=best_loss,
                     official_validation_or_test_used_for_selection=False)
+            if native is not None:
+                checkpoint['native_restricted_teacher'] = native
             _new_json(directory / 'checkpoint.json', checkpoint)
             results.append(dict(seed=seed, checkpoint_sha256=sha_file(directory / 'checkpoint.json'), policy_signature=policy.signature))
         validate_backend_binding(manifest['binding'])

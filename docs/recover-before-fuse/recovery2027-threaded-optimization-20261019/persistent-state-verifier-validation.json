@@ -1,0 +1,175 @@
+{
+  "checked_at": "2026-10-19T07:49:54.553507+00:00",
+  "passed": true,
+  "verifier_sha256": "d627e13a62c1a718f3e16c2c0ca400a1875479532251da9751282fb280f2d611",
+  "equal_database_pairs": [
+    {
+      "baseline": "t1-w1-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t1-w1-b100-base.sqlite",
+      "tables": 29,
+      "rows": 92
+    },
+    {
+      "baseline": "t1-w4-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t1-w4-b100-base.sqlite",
+      "tables": 29,
+      "rows": 108
+    },
+    {
+      "baseline": "t16-w1-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t16-w1-b100-base.sqlite",
+      "tables": 29,
+      "rows": 92
+    },
+    {
+      "baseline": "t16-w4-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t16-w4-b100-base.sqlite",
+      "tables": 29,
+      "rows": 108
+    },
+    {
+      "baseline": "t2-w1-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t2-w1-b100-base.sqlite",
+      "tables": 29,
+      "rows": 92
+    },
+    {
+      "baseline": "t2-w4-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t2-w4-b100-base.sqlite",
+      "tables": 29,
+      "rows": 108
+    },
+    {
+      "baseline": "t32-w1-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t32-w1-b100-base.sqlite",
+      "tables": 29,
+      "rows": 92
+    },
+    {
+      "baseline": "t32-w4-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t32-w4-b100-base.sqlite",
+      "tables": 29,
+      "rows": 108
+    },
+    {
+      "baseline": "t4-w1-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t4-w1-b100-base.sqlite",
+      "tables": 29,
+      "rows": 92
+    },
+    {
+      "baseline": "t4-w4-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t4-w4-b100-base.sqlite",
+      "tables": 29,
+      "rows": 108
+    },
+    {
+      "baseline": "t64-w1-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t64-w1-b100-base.sqlite",
+      "tables": 29,
+      "rows": 92
+    },
+    {
+      "baseline": "t64-w4-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t64-w4-b100-base.sqlite",
+      "tables": 29,
+      "rows": 108
+    },
+    {
+      "baseline": "t8-w1-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t8-w1-b100-base.sqlite",
+      "tables": 29,
+      "rows": 92
+    },
+    {
+      "baseline": "t8-w4-b0-base.sqlite",
+      "tables": 29,
+      "rows": 83
+    },
+    {
+      "baseline": "t8-w4-b100-base.sqlite",
+      "tables": 29,
+      "rows": 108
+    }
+  ],
+  "mutation_cases": [
+    {
+      "case": "component_state",
+      "rejected": true,
+      "reason": "('pc3_states', 0, 'persistent row differs')"
+    },
+    {
+      "case": "prefix",
+      "rejected": true,
+      "reason": "('prefixes', 0, 'persistent row differs')"
+    },
+    {
+      "case": "component_control",
+      "rejected": true,
+      "reason": "('component_control', 0, 'persistent row differs')"
+    },
+    {
+      "case": "missing_event",
+      "rejected": true,
+      "reason": "('events', 0, 'persistent row differs')"
+    },
+    {
+      "case": "extra_table",
+      "rejected": true,
+      "reason": "database schemas differ"
+    }
+  ],
+  "scope": "completed synthetic fixtures; no live database accessed; not real replay acceptance"
+}

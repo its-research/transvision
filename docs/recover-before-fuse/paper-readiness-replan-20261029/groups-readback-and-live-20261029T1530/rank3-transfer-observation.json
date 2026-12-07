@@ -1,0 +1,118 @@
+{
+  "at": "2026-10-29T15:29:05.688655+08:00",
+  "kind": "bounded_existing_source_transfer_observation",
+  "state": "source_transfer_running",
+  "rank": 3,
+  "sequences": [
+    "0004",
+    "0025",
+    "0055",
+    "0072"
+  ],
+  "selected_original_bytes": 55766735488,
+  "actual_start": {
+    "at": "2026-10-29T14:33:06.465667+08:00",
+    "PID": 18011,
+    "rank": 3,
+    "numeric_execution": false
+  },
+  "wall_seconds": 3359.222988,
+  "latest_stream_progress": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 14617542683,
+    "expected_archive_bytes": 50704915030,
+    "verified_file_members": 5,
+    "wall_seconds": 3331.7885801609955,
+    "numeric_use_admitted": false,
+    "observed_at": 1793258919.3521116
+  },
+  "progress_observation_BJT": "2026-10-29T15:28:39.352112+08:00",
+  "source_reader_session": 94616,
+  "source_child_PID": 17974,
+  "local_processes": {
+    "17974": {
+      "PID": 17974,
+      "parent_PID": 17972,
+      "elapsed_text": "56:00",
+      "CPU_seconds": 241.74,
+      "state": "S"
+    },
+    "18011": {
+      "PID": 18011,
+      "parent_PID": 17974,
+      "elapsed_text": "55:59",
+      "CPU_seconds": 34.18,
+      "state": "S"
+    }
+  },
+  "CPU_delta_seconds": {
+    "17974": 92.18,
+    "18011": 14.36
+  },
+  "CPU_delta_reason": "Same actual start and same reader/SSH PIDs across both samples.",
+  "numeric_execution": false,
+  "numeric_use_admitted": false,
+  "source_complete": false,
+  "current_rank_once_grant_consumed": true,
+  "remaining_unconsumed_ranks": [
+    7,
+    4,
+    2
+  ],
+  "source_states": {
+    "5": "source_readback_complete",
+    "3": "source_transfer_running",
+    "7": "not_started",
+    "4": "not_started",
+    "2": "not_started"
+  },
+  "completed_source_batches": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/groups-readback-and-live-20261029T1530/rank5-complete-source-summary.json",
+      "bytes": 1666,
+      "sha256": "5a095dcc9494fa4f776b2ea185bf46efc8cad8424de99d629af229c1d5c2b9a4"
+    }
+  ],
+  "authorization": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/direct-human-five-batch-source-read-once-authorization.json",
+    "bytes": 2169,
+    "sha256": "d74011bae5a55c17cec71b1536bec6fff30402e473b3f58ed389427b86f93adf"
+  },
+  "launch": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/advance-launch-20261029T143305.json",
+    "bytes": 271,
+    "sha256": "577ec32ae88a4c65bf667c92daac5256913c710eea663f72a14b5c698c1a1637"
+  },
+  "actual_start_record": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank3-source-once-20261028/actual-start.json",
+    "bytes": 106,
+    "sha256": "22fe6c29805d86c61409948ab698f4fac0b7c19c761212db5317b0cd48f1d362"
+  },
+  "resource_admission": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank3-source-once-20261028/resource-admission.json",
+    "bytes": 376,
+    "sha256": "3bdfde77cc73dfe38af73493209c80504be663fe52ee6c25ce15c0a96f4b477a"
+  },
+  "current_Mac_external_disk_free_bytes": 2580063989760,
+  "current_Mac_required_free_before_start_bytes": 240382489856,
+  "terminal_receipts_present": {},
+  "ETA": null,
+  "other_jobs_changed": false,
+  "source_data_deleted": false,
+  "next": "rank3正在原授权来源传输；保留同一进程，完整归档和全部成员SHA通过后，重新资源准入再按顺序读取下一组。来源合格不等于数值验收。",
+  "previous_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-transition-and-live-20261029T1507/rank3-transfer-observation.json",
+    "bytes": 4462,
+    "sha256": "15ffeeb0197b3f3ed429a54c4476f2056dbbceaaa7c4b4bffb5c8a718eb1231c"
+  },
+  "CPU_delta_wall_seconds": 1336.139487,
+  "previous_stream_progress": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 9792520219,
+    "expected_archive_bytes": 50704915030,
+    "verified_file_members": 5,
+    "wall_seconds": 1995.099555888999,
+    "numeric_use_admitted": false,
+    "observed_at": 1793257582.6630871
+  }
+}

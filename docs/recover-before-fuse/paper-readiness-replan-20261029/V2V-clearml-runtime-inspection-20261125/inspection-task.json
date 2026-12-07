@@ -1,0 +1,13 @@
+{
+  "task": "a8a09f0261d24c4c8c62888adbe3c7c5",
+  "target": "663ee16c68c6493c8ba58ba3a5a986ac",
+  "name": "V2V read-only 130 unit50-59-68 live logs and process counters 45fdddad4edf18",
+  "source_sha256": "45fdddad4edf1817e72fcdcecd28c37251a520fd61722ba96c74dad338e53f0c",
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "--pid=host --cpus=0.5 --memory=1g --shm-size=64m --mount type=bind,src=/home/ai-admin/.clearml/cache,dst=/inspection-cache,readonly -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e CUDA_VISIBLE_DEVICES= -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1",
+    "setup_shell_script": ""
+  },
+  "queue": "5a84454c072349069e7b61af38637c6d",
+  "observed_at": "2026-11-25T14:19:58+08:00"
+}

@@ -1,0 +1,89 @@
+{
+  "kind": "paper_stated_native_protocol_not_runtime_qualification_v1",
+  "paper_version": "arXiv:2604.09206v1",
+  "primary_URL": "https://arxiv.org/html/2604.09206v1",
+  "paper_source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/Long-SCOPE-primary-native-protocol-20261030/arxiv-2604.09206v1.html",
+    "bytes": 230079,
+    "sha256": "3a987c7772704937f8f17f4e516c1cc525f5d8461c7a8291eb436106f042a622"
+  },
+  "section_evidence": {
+    "S4.SS1": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/Long-SCOPE-primary-native-protocol-20261030/S4.SS1-text.txt",
+      "bytes": 1398,
+      "sha256": "47f13bb4537a193d16ba04629a20c3234d0fcc515940013544137aab9a48a066"
+    },
+    "S4.SS2": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/Long-SCOPE-primary-native-protocol-20261030/S4.SS2-text.txt",
+      "bytes": 1598,
+      "sha256": "e94adac098766221c9cbbc4995d4b016d90643adccd47ecb7b7d30cd74830c72"
+    }
+  },
+  "architecture": {
+    "backbone": "ResNet50",
+    "pretraining": "ImageNet",
+    "static_queries": 900,
+    "maximum_dynamic_queries": 40,
+    "CAA_refinement_layers": 4
+  },
+  "training": {
+    "single_agent_epochs": 48,
+    "cooperative_finetune_epochs": 24,
+    "optimizer": "AdamW",
+    "global_batch": 16,
+    "weight_decay": 0.01,
+    "initial_learning_rate": 0.0002,
+    "schedule": "cosine",
+    "paper_reported_GPUs": 4,
+    "paper_reported_GPU": "RTX3090"
+  },
+  "evaluation": {
+    "V2X_Seq": {
+      "class_name": "car",
+      "stated_protocol": "official CVPR2025 challenge",
+      "radial_horizon_m": 150,
+      "resized_image_WH": [
+        960,
+        540
+      ]
+    },
+    "Griffin_25m": {
+      "class_name": "car",
+      "stated_protocol": "official dataset protocol",
+      "radial_horizon_m": 100,
+      "resized_image_WH": [
+        800,
+        448
+      ]
+    },
+    "reported_metric_names": [
+      "AP",
+      "AMOTA",
+      "BPS",
+      "FPS"
+    ]
+  },
+  "unknown_until_actual_assets": {
+    "author_implementation_version": null,
+    "checkpoint_files_and_SHA": null,
+    "precise_split_member_list": null,
+    "frequency_Hz": null,
+    "full_3D_ROI_bounds": null,
+    "padding_and_actual_tensor_shape": null,
+    "per_GPU_batch_distribution": null,
+    "worker_and_prefetch_settings": null,
+    "software_lock": null,
+    "native_evaluator_code_and_units": null
+  },
+  "scope": {
+    "actual_implementation_or_checkpoint_verified": false,
+    "native_prediction_or_metrics_qualified": false,
+    "full_training_admitted": false,
+    "paper_performance_numbers_copied": false,
+    "paper_contract_is_not_SparseCoop_8rank_configuration": true,
+    "paper_resize_is_not_proof_of_unpadded_tensor_shape": true,
+    "paper_or_search_absence_does_not_prove_assets_do_not_exist": true,
+    "author_contact_sent": false,
+    "live_process_changes": 0
+  }
+}

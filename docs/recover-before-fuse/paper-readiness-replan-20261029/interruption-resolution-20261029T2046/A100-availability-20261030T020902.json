@@ -1,0 +1,57 @@
+{
+  "at": "2026-10-30T02:09:02.211420+08:00",
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 38,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 125905000
+      },
+      "last_activity_time": "2026-10-29T18:08:52.656088+00:00",
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "next_task": {
+            "id": "fdd46a65496440d592918546c23cd2c3",
+            "name": "ebike-fisheye-det-960-non-matmul-20261027"
+          },
+          "num_tasks": 1
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": null,
+      "last_activity_time": "2026-10-29T18:08:50.517731+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 50,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 214108000
+      },
+      "last_activity_time": "2026-10-29T18:08:55.996220+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "read_only": true,
+  "task_mutations": 0
+}

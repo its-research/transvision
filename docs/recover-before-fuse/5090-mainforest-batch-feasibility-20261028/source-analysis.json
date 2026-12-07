@@ -1,0 +1,52 @@
+{
+  "at": "2026-10-28T22:29:36.508519+08:00",
+  "sources": {
+    "split-bootstrap-current-reservation-20261028.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/split-bootstrap-current-reservation-20261028.py",
+      "sha256": "1fdf468df268f00c6233b83bfad63b95e44e00e627d41e295eadbb13f2587d5d"
+    },
+    "job/cuda-fresh/independent_batched_history.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/job/cuda-fresh/independent_batched_history.py",
+      "sha256": "97ead2aff30e45a2acac4f9aea62ee9677de5a0b89d97abb75e8b86f1bfed005"
+    },
+    "job/cuda-fresh/full_sequence_GPU_candidate.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/job/cuda-fresh/full_sequence_GPU_candidate.py",
+      "sha256": "f7a5de2ec15c14d475867e8983dbeb5289f860be559e40ba137e649ce418b3fe"
+    },
+    "verify_split_full46_scope.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/verify_split_full46_scope.py",
+      "sha256": "3fad4eab8166becbfff452033e23a617234d734f0e0161fc633fd14f5a3bf494"
+    }
+  },
+  "finding": "39 GiB is an A100-specific hardware admission assertion, not a measured peak-memory requirement. Changing batch alone would not satisfy existing A100 name and capability assertions.",
+  "batch_kind": "independent history microbatch, no training optimizer or cross-history reduction",
+  "current_batch_size": 128,
+  "proposed_probe_sizes": [
+    128,
+    64,
+    32,
+    16
+  ],
+  "numerical_contract": {
+    "semantic_ATOL": 1e-08,
+    "semantic_RTOL": 1e-08,
+    "factor_tolerance": 0.0001,
+    "fresh_recompute_from_observations": true,
+    "original_budget_unchanged": true,
+    "TF32_disabled": true
+  },
+  "GPU_input_tensor_model": {
+    "formula_bytes": "n * history_length * (9 + 9*9) * 8; excludes dts, workspaces, transient arrays, allocator/runtime",
+    "at_history_length_1000_MiB": {
+      "128": 87.890625,
+      "64": 43.9453125,
+      "32": 21.97265625,
+      "16": 10.986328125
+    },
+    "scaling": "Dominant mean/covariance inputs halve with each halving of n; total peak need not halve",
+    "small_group_fallback": "groups smaller than16 use the same frozen CPU oracle"
+  },
+  "admission_not_yet_granted": true,
+  "real_full_sequence_pair_required": true,
+  "full46_accepted": false
+}

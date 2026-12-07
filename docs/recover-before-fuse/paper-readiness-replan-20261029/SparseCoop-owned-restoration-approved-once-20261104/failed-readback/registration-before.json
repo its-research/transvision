@@ -1,0 +1,38 @@
+{
+  "task_id": "1714cad60fa64529a0822b21e907e404",
+  "status": "failed",
+  "entry_sha256": "23da65d10bb2d220cdad58201bb5fa5dbbd556bbac30c590819ca861c4f272eb",
+  "last_worker": "ubuntu26-2:gpu4,5,6,7",
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "--shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1",
+    "setup_shell_script": ""
+  },
+  "parameters": {
+    "General/four_card_component_once_authorized": "yes",
+    "General/components_publication_task": "2ade728d9d6041d48e78c0bb28d008ac",
+    "General/candidate_bindings_json": "{\n  \"ubuntu26-2:gpu0,1,2,3\": {\n    \"GPU_UUIDs\": [\n      \"GPU-cb25f779-7739-80fd-839f-518b96d9fdce\",\n      \"GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de\",\n      \"GPU-1642eeac-6fb2-2254-4570-96e99452c91c\",\n      \"GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550\"\n    ],\n    \"cache_parent\": \"/clearml_agent_cache\"\n  },\n  \"ubuntu26-2:gpu4,5,6,7\": {\n    \"GPU_UUIDs\": [\n      \"GPU-74c7ba00-1d65-9039-988c-45116d2bdf68\",\n      \"GPU-fe2b9c44-2d5b-7767-9f4a-fbcf430e20bb\",\n      \"GPU-af7d1583-f687-75c5-b5de-b63f1a114a75\",\n      \"GPU-aa47bd10-e273-6056-6ce0-b49771e204fc\"\n    ],\n    \"cache_parent\": \"/clearml_agent_cache\"\n  }\n}\n"
+  },
+  "artifacts": {
+    "runtime/component-results/runtime-components-result.json": {
+      "bytes": 2165,
+      "sha256": "c5d15e63b059486cecf2bcd818462720ea0030e31b8054edf807e84d64fd8170",
+      "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/SparseCoop%20owned%20duplicate%20restoration%20software%20components%20once%2020261104.1714cad60fa64529a0822b21e907e404/artifacts/runtime.slash.component-results.slash.runtime-components-result.json/runtime-components-result.json"
+    },
+    "runtime/components.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/SparseCoop%20owned%20duplicate%20restoration%20software%20components%20once%2020261104.1714cad60fa64529a0822b21e907e404/artifacts/runtime.slash.components.stderr/components.stderr"
+    },
+    "runtime/components.stdout": {
+      "bytes": 176,
+      "sha256": "34bc350f51fedd2587a1ccd528d050c1173ac757e974ac88efe083deaac21da5",
+      "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/SparseCoop%20owned%20duplicate%20restoration%20software%20components%20once%2020261104.1714cad60fa64529a0822b21e907e404/artifacts/runtime.slash.components.stdout/components.stdout"
+    },
+    "runtime/software-runtime-result.json": {
+      "bytes": 4465,
+      "sha256": "2c6163c9bbddccd9a2a13b348ca23be407e698b42362e3df52e77b84300a7d87",
+      "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/SparseCoop%20owned%20duplicate%20restoration%20software%20components%20once%2020261104.1714cad60fa64529a0822b21e907e404/artifacts/runtime.slash.software-runtime-result.json/software-runtime-result.json"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "at": "2026-10-19T07:23:10.808080+00:00",
+  "source_sha256": {
+    "recovery_off_tracking.py": "4525e65a2a85a37c19aa5618a8cd5993d271fa4650266fbe3dcc61c1b3d465b2",
+    "persistent_forest.py": "c18a7cc808af096869748df2e947d3f7cf6599743054b63d65610d12460c002d"
+  },
+  "observed_timing_at": "2026-10-19T07:22:24.671182+00:00",
+  "slowest_visible_verified_pairs": [
+    {
+      "event_index": 45,
+      "event_id": "original-paired-train-v1:0002:000459",
+      "baseline_seconds": 53.69279924686998,
+      "projection_seconds": 16.711593202780932,
+      "observed_ratio": 3.212907267150035
+    },
+    {
+      "event_index": 43,
+      "event_id": "original-paired-train-v1:0002:000457",
+      "baseline_seconds": 23.6053650630638,
+      "projection_seconds": 9.051997101400048,
+      "observed_ratio": 2.6077521676860482
+    },
+    {
+      "event_index": 42,
+      "event_id": "original-paired-train-v1:0002:000456",
+      "baseline_seconds": 13.291453858371824,
+      "projection_seconds": 6.246525766327977,
+      "observed_ratio": 2.127815421817304
+    },
+    {
+      "event_index": 46,
+      "event_id": "original-paired-train-v1:0002:000460",
+      "baseline_seconds": 12.690672863274813,
+      "projection_seconds": 11.81426545791328,
+      "observed_ratio": 1.0741821324807383
+    },
+    {
+      "event_index": 41,
+      "event_id": "original-paired-train-v1:0002:000454",
+      "baseline_seconds": 12.52784958994016,
+      "projection_seconds": 5.783593057189137,
+      "observed_ratio": 2.1661014988542044
+    }
+  ],
+  "root_cause_confirmed": false,
+  "paths_requiring_attribution": [
+    {
+      "method": "_RecoveryOffStore._previous_clause",
+      "work": "Walks every retained/output predecessor history with one SELECT per prefix; repeats shared ancestry across retained handles.",
+      "covered_by_native_adapter": false,
+      "covered_by_projection_candidate": false
+    },
+    {
+      "method": "_RecoveryOffKernel._admitted_handle",
+      "work": "Reconstructs all roots via ancestor lookup on cache miss.",
+      "covered_by_native_adapter": false,
+      "covered_by_projection_candidate": false
+    },
+    {
+      "method": "HistoryRestriction.kernel_choice",
+      "work": "Reconstructs historical projection for each root candidate.",
+      "covered_by_native_adapter": false,
+      "covered_by_projection_candidate": true
+    },
+    {
+      "method": "_RecoveryOffKernel._decode",
+      "work": "Reconstructs active paths and final output roots, materializes action; costs can remain when action_search_steps is zero.",
+      "covered_by_native_adapter": "children search only",
+      "covered_by_projection_candidate": "restriction checks only"
+    }
+  ],
+  "next_diagnostic": {
+    "when": "After current validations finish, if late-event cost remains unexplained",
+    "method": "Separate diagnostic replay of identical event history with call-count and cumulative/self-time profiling; compare output and full audit with uninstrumented reference.",
+    "report": [
+      "previous_clause",
+      "admitted_handle",
+      "kernel_choice",
+      "ancestor",
+      "prefix cache misses / SQLite SELECTs",
+      "decode and output materialization"
+    ],
+    "performance_caveat": "Instrumented timings locate costs but do not qualify production speedup."
+  },
+  "live_jobs_modified": false,
+  "scientific_acceptance": false
+}

@@ -1,0 +1,117 @@
+{
+  "status": "synthetic_profile_completed_byte_readback_verified",
+  "variant_key": "selected_disk_cache",
+  "groups": {
+    "false": {
+      "runs": 2,
+      "mean_seconds": 3.466064480599016,
+      "range_bytes": [
+        708965136,
+        708965136
+      ],
+      "integrity_range_bytes": [
+        606861152,
+        606861152
+      ],
+      "mean_miss_time_fraction": 0.9060869448307538,
+      "window_misses": [
+        78,
+        78
+      ],
+      "mean_integrity_seconds": 2.357335312757641,
+      "selected_cache_info": [
+        null,
+        null
+      ],
+      "selected_cache_inclusive_timings": [
+        null,
+        null
+      ]
+    },
+    "true": {
+      "runs": 2,
+      "mean_seconds": 2.753562112338841,
+      "range_bytes": [
+        472643424,
+        472643424
+      ],
+      "integrity_range_bytes": [
+        353762224,
+        353762224
+      ],
+      "mean_miss_time_fraction": 0.7846232670898245,
+      "window_misses": [
+        53,
+        53
+      ],
+      "mean_integrity_seconds": 1.5621328856796026,
+      "selected_cache_info": [
+        {
+          "hits": 1734,
+          "misses": 26307,
+          "evictions": 0,
+          "pages": 1731,
+          "file_bytes": 7163512,
+          "max_file_bytes": 1073741824,
+          "max_slots": 259607,
+          "source_sha256": "4de4f2487a99f4a8f326e16d51715168fad669d52afd727bcc69ca5e69ba29cd",
+          "source_bytes": 107753472
+        },
+        {
+          "hits": 1734,
+          "misses": 26307,
+          "evictions": 0,
+          "pages": 1731,
+          "file_bytes": 7163512,
+          "max_file_bytes": 1073741824,
+          "max_slots": 259607,
+          "source_sha256": "4de4f2487a99f4a8f326e16d51715168fad669d52afd727bcc69ca5e69ba29cd",
+          "source_bytes": 107753472
+        }
+      ],
+      "selected_cache_inclusive_timings": [
+        {
+          "check_calls": 29773,
+          "check_seconds": 0.1597632635384798,
+          "get_calls": 28041,
+          "get_seconds": 0.1773035880178213,
+          "put_calls": 1731,
+          "put_seconds": 0.040103389881551266
+        },
+        {
+          "check_calls": 29773,
+          "check_seconds": 0.15685871616005898,
+          "get_calls": 28041,
+          "get_seconds": 0.17427537590265274,
+          "put_calls": 1731,
+          "put_seconds": 0.03972139209508896
+        }
+      ]
+    }
+  },
+  "source_profile_sha256": "6c90c58e6736c9d5bca80271dbe1c9ba1616677f3040ddae51dc3b4b36df6871",
+  "memory_peak_bytes": 883761152,
+  "CPU_affinity": [
+    2
+  ],
+  "RAM_bytes": 2147483648,
+  "swap_bytes": 0,
+  "CUDA_disabled": true,
+  "network_disabled": true,
+  "all_full_integrity_and_two_row_passes_equal": true,
+  "real_input_retried": false,
+  "scientific_acceptance": false,
+  "real_retry_ready": false,
+  "limitations": [
+    "Synthetic fixture lacks original witness payloads and 70GB page layout.",
+    "In-memory ranges do not measure actual network latency.",
+    "Does not establish original-run root cause or ETA."
+  ],
+  "evidence_files": {
+    "output/profile.json": "6c90c58e6736c9d5bca80271dbe1c9ba1616677f3040ddae51dc3b4b36df6871",
+    "output/terminal.json": "1387d74406adbc844b7322577249eb816ab0bfd9d408d0ffcd0eee59e48b5c82",
+    "supervision/supervisor-terminal.json": "ac913d9cbc9e944e6cc2207bbd84de47b4131a8614dfd249c7386afaf33383aa",
+    "supervision/guard/terminal.json": "b2cae060b83825517943ce379a75a642d2fbb1460f1332af751c7dbefcaf71fa",
+    "supervision/input-admission.json": "31bf1ded4829d5a7408bd63b488ca280fc8639a5f775c9d6073c2c69af1eaa2c"
+  }
+}

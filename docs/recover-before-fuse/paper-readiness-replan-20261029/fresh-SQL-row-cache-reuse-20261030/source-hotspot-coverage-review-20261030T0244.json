@@ -1,0 +1,26 @@
+{
+  "kind": "source_pinned_SQL_hotspot_coverage_review_v1",
+  "at": "2026-10-30T02:44:14.279066+08:00",
+  "original_oracle_sha256": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58",
+  "groups_SQL_execute_sites": [
+    {
+      "line": 79,
+      "SQL_template": "SELECT h,parent,depth,choice,root,previous_root FROM {component_prefix}prefixes WHERE h=?",
+      "covered_by_prepared_immutable_raw_row_cache": true
+    },
+    {
+      "line": 89,
+      "SQL_template": "SELECT 1 FROM {component_prefix}potentials WHERE i=? AND p=?",
+      "covered_by_prepared_immutable_raw_row_cache": true
+    }
+  ],
+  "all_groups_SQL_sites_covered": true,
+  "cache_scope": "immutable fetched SQLite row tuples; bounded32768 lookup entries",
+  "numeric_fresh_history_solve_calls_cached": false,
+  "groups_validation_results_cached": false,
+  "original_groups_and_outputs_kept": true,
+  "current_sequence_full_numerical_parity_and_timing_qualified": false,
+  "current_task_modified": false,
+  "next_gate": "A specifically approved full original-scope paired control, complete numerical readback and end-to-end timing, before any live switch",
+  "priority_reason": "Short0066 stack observed SQLite point lookups and row fetching; BLAS threads asleep in that sampled interval. Do not equate total CPU with useful parallel work."
+}

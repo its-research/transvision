@@ -1,0 +1,36 @@
+{
+  "at": 1793233206.920305,
+  "local_test_PID": 82357,
+  "local_tracker_PID": 82359,
+  "test_numeric_checks_written": true,
+  "numeric_report": "docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/transport-control-results.json",
+  "exit_wait_observed": "Py_FinalizeEx -> os_waitpid; resource tracker pipe writers remain in four torch_shm_manager helpers created during baseline/candidate control",
+  "bounded_cleanup_scope": "only listed test-created helper processes; no experiment, remote, source or result changes",
+  "helper_processes": [
+    {
+      "PID": 82379,
+      "parent": 1,
+      "command": "torch_shm_manager",
+      "inherited_this_test_resource_tracker_pipe": true
+    },
+    {
+      "PID": 82380,
+      "parent": 1,
+      "command": "torch_shm_manager",
+      "inherited_this_test_resource_tracker_pipe": true
+    },
+    {
+      "PID": 82447,
+      "parent": 1,
+      "command": "torch_shm_manager",
+      "inherited_this_test_resource_tracker_pipe": true
+    },
+    {
+      "PID": 82448,
+      "parent": 1,
+      "command": "torch_shm_manager",
+      "inherited_this_test_resource_tracker_pipe": true
+    }
+  ],
+  "cleanup_signal": "SIGTERM"
+}

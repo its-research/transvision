@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-10-09T02:08:49.035912+00:00",
+  "user_routing": {
+    "CPU": "L40",
+    "low_GPU_utilization": "L40",
+    "other_multi_GPU": "A100",
+    "single_GPU": "10.100.35.112"
+  },
+  "stopped_teacher_tasks": [
+    {
+      "id": "59d822eaf3d248afac762f3b5ddf2471",
+      "status": "stopped",
+      "seed": 3407,
+      "world_size": 4,
+      "script_sha256": "c847e3bef79402d7f8cf755530091f3a25601e07e7295c910f8aaefab8c01359",
+      "requires_exact_cuda_device_count": true,
+      "supports_resume": false,
+      "artifacts": []
+    },
+    {
+      "id": "b1122e3f236a4d498aaf4ffc2c7dd81e",
+      "status": "stopped",
+      "seed": 1337,
+      "world_size": 8,
+      "script_sha256": "c847e3bef79402d7f8cf755530091f3a25601e07e7295c910f8aaefab8c01359",
+      "requires_exact_cuda_device_count": true,
+      "supports_resume": false,
+      "artifacts": []
+    }
+  ],
+  "L40_workers": [
+    {
+      "id": "10.100.35.121-L40S:gpu0,1,2",
+      "queues": [
+        {
+          "id": "8d0f8b54037249eeb0f1cc70cbfe73ab",
+          "name": "GPU3-L40S",
+          "num_tasks": 0
+        }
+      ],
+      "task": null
+    },
+    {
+      "id": "10.100.35.121-L40S:gpu3,4,5",
+      "queues": [
+        {
+          "id": "8d0f8b54037249eeb0f1cc70cbfe73ab",
+          "name": "GPU3-L40S",
+          "num_tasks": 0
+        }
+      ],
+      "task": null
+    }
+  ],
+  "dispatch_performed": false,
+  "dispatch_gate": "Existing L40 worker exposes 3 GPUs per worker; stopped teachers require exact 8 and 4 GPUs and CUDA, with no resume path. Preserve source authorization gates and original replay contract; direct queue transfer would fail."
+}

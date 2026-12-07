@@ -1,0 +1,91 @@
+{
+  "at": "2026-10-28T14:35:26.839190+00:00",
+  "task_id": "8d0f21e0f2e04ecea5f45aa0f42022ae",
+  "plan": {
+    "ATOL": 1e-08,
+    "GPU_UUIDs": [
+      "GPU-70f01ad9-8d06-c427-2d90-c68e6d82c0e0",
+      "GPU-e34cab2c-2030-08db-43b6-743630203048",
+      "GPU-01f8fd8f-596a-f565-50d6-6aa8ac344153",
+      "GPU-5a40cfa6-2067-4ff9-a79a-ef5664ba80f6"
+    ],
+    "RTOL": 1e-08,
+    "at": "2026-10-28T22:16:39.263575+08:00",
+    "authority": "User: GPU\u5165\u53e3\u768439 GiB\uff0c\u68c0\u67e5\u964d\u4f4ebatch\u662f\u5426\u53ef\u4ee5",
+    "automatic_retry": false,
+    "batch_sizes": [
+      128,
+      64,
+      32,
+      16
+    ],
+    "entry_sha256": "bc94edd4b5a0038f9e5b1f8bbb1a459279f0bcb1dd92d9dc64699f42018a7467",
+    "existing_tasks_modified": false,
+    "frozen_image_unchanged": true,
+    "full46_accepted": false,
+    "histories": 128,
+    "history_length": 32,
+    "job_bytes": 1791255,
+    "job_sha256": "a50686900955d7ebf3a202c830257a96b8d4b7639692e4295d1b09d682da0b14",
+    "registered_job_task": "10c53b56a66745ca83d2194ee5675e2c",
+    "scope": "One bounded frozen-runtime feasibility control on admitted5090 rear4; synthetic histories only, no model or full sequence replay",
+    "source_files": {
+      "cuda-fresh/independent_batched_history.py": {
+        "bytes": 3493,
+        "sha256": "97ead2aff30e45a2acac4f9aea62ee9677de5a0b89d97abb75e8b86f1bfed005"
+      },
+      "cuda-fresh/oracle.py": {
+        "bytes": 9628,
+        "sha256": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58"
+      }
+    },
+    "worker": "10.100.34.130-5090:gpu4,5,6,7"
+  },
+  "scope": "synthetic_feasibility_only",
+  "original_real_sequence_verified": false,
+  "full46_accepted": false,
+  "GPU_runtime_usable": false,
+  "all_batch_sizes_passed": false,
+  "automatic_retry": false,
+  "errors": [
+    {
+      "stage": "frozen_CUDA_runtime_qualification",
+      "type": "RuntimeError",
+      "message": "CUDA error: no kernel image is available for execution on the device\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+      "traceback": "Traceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/check_batch_feasibility.py\", line 34, in main\n    torch.cuda.set_device(i);x=torch.arange(16,dtype=torch.float64,device='cuda:'+str(i));y=(x*x+1).cpu().numpy();torch.cuda.synchronize(i);assert np.array_equal(y,np.arange(16,dtype=np.float64)**2+1);del x\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: CUDA error: no kernel image is available for execution on the device\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n\n"
+    }
+  ],
+  "worker_snapshot": [
+    {
+      "worker": "10.100.34.130-5090:gpu0,1,2,3",
+      "task": "413f78b9f6214903b45e0b4ca00cc039"
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu4,5,6,7",
+      "task": "8d0f21e0f2e04ecea5f45aa0f42022ae"
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+      "task": null
+    }
+  ],
+  "numpy": "1.26.4",
+  "torch": "2.6.0+cu124",
+  "torch_CUDA_build": "12.4",
+  "compiled_arch_flags": "sm_50 sm_60 sm_70 sm_75 sm_80 sm_86 sm_90",
+  "CUDA_VISIBLE_DEVICES": null,
+  "devices": [
+    {
+      "logical_index": 0,
+      "name": "NVIDIA GeForce RTX 5090",
+      "compute_capability": [
+        12,
+        0
+      ],
+      "total_memory_bytes": 33670758400,
+      "UUID": "70f01ad9-8d06-c427-2d90-c68e6d82c0e0"
+    }
+  ],
+  "completed_at": "2026-10-28T14:35:29.683632+00:00",
+  "wall_seconds": 2.9151304718106985
+}

@@ -1,0 +1,460 @@
+{
+  "at": "2026-10-27T13:50:06.917651+08:00",
+  "scope": "V2V existing qualified motion/model provenance to current original official_test replay inputs; no new fitting or inference",
+  "seeds": [
+    {
+      "seed": 1337,
+      "checkpoint_sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b",
+      "weights_sha256": "233f916851879ea62c1236ac63d0087cfa01129ba41f76d2e425e4f64c29d605",
+      "model_sha256": "6e3524abbf93756a69f3fde6f6deec12fd1dec153be7e5174f36a2c2169339a5",
+      "full_training_numeric_rows_previously_accepted": 801957,
+      "training_sequences": 32,
+      "CPU_and_CUDA_acceptance_current_checkpoint_bound": true,
+      "current_official_test_cache_manifest_sha256": "901ce50208291bfc3b5753484a775890e65e8fed02ee2d87bd30a5da8e3479ec",
+      "test_frames_full_metadata_and_array_SHA_readback": 3986,
+      "test_detection_rows": 235801,
+      "empty_frames_preserved": 0,
+      "current_frozen_cache_identity_matches_checkpoint": true,
+      "scoring_sources": [
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/learned_identity.py",
+          "sha256": "d375d1e23ad6312f842d31cc5c8ee2aa71286226901c0b198ab335ff6b4734ef"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_potentials.py",
+          "sha256": "6b798905752f130b1ed3b94d0e1b3e790927e28bb0cc602367cf3f3ce298cbf0"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_row_context.py",
+          "sha256": "8090dbe48e631399f39e893c120abf08a1f36d345f7c367ff05e08c218cd5e7f"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_training.py",
+          "sha256": "e136f87748f31b31e3afd82f9a8af82b64bb2492cde22ea69531ee7e7329f0fa"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_tracking.py",
+          "sha256": "2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/prediction_features.py",
+          "sha256": "770b35f013d8c0d0c0bf1be4a2d814240b64a5f853970709281899c2445cd278"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/tracking_v2.py",
+          "sha256": "c89214cf9071b8e1e3de1c2a0bdd50c9f9b857b36034b52c9c1ba8fde837d189"
+        }
+      ],
+      "original_execution_units_bound": 27,
+      "test_in_selection": false,
+      "known_official_split_content_overlap_disclosed": true,
+      "selection_metadata": {
+        "selection": "original_train_name_group_holdout_then_full_train_refit",
+        "selected_epoch": 9,
+        "exact_joint_nll": false,
+        "local_partial_label_objective": true,
+        "paper_eligible": false,
+        "strict_pipeline_isolated_selection": false
+      },
+      "no_new_training_requirement_inferred_from_metadata_flags": true,
+      "full_replay_branch_action_output_accepted": false
+    },
+    {
+      "seed": 2027,
+      "checkpoint_sha256": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645",
+      "weights_sha256": "0edc22ebf5cb1209244432bdd4c6fd6919a0bd6d61f4999f67073e37e9e82fa7",
+      "model_sha256": "117e33316a775051041687c6b2ccaa9970725a989f05ab6fa4e1e8f006af7923",
+      "full_training_numeric_rows_previously_accepted": 789401,
+      "training_sequences": 32,
+      "CPU_and_CUDA_acceptance_current_checkpoint_bound": true,
+      "current_official_test_cache_manifest_sha256": "88c4d428083adf316e62634412a5e7b608b045f3f546f7584a92249e243eefd4",
+      "test_frames_full_metadata_and_array_SHA_readback": 3986,
+      "test_detection_rows": 229686,
+      "empty_frames_preserved": 0,
+      "current_frozen_cache_identity_matches_checkpoint": true,
+      "scoring_sources": [
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/learned_identity.py",
+          "sha256": "d375d1e23ad6312f842d31cc5c8ee2aa71286226901c0b198ab335ff6b4734ef"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_potentials.py",
+          "sha256": "6b798905752f130b1ed3b94d0e1b3e790927e28bb0cc602367cf3f3ce298cbf0"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_row_context.py",
+          "sha256": "8090dbe48e631399f39e893c120abf08a1f36d345f7c367ff05e08c218cd5e7f"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_training.py",
+          "sha256": "e136f87748f31b31e3afd82f9a8af82b64bb2492cde22ea69531ee7e7329f0fa"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_tracking.py",
+          "sha256": "2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/prediction_features.py",
+          "sha256": "770b35f013d8c0d0c0bf1be4a2d814240b64a5f853970709281899c2445cd278"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/tracking_v2.py",
+          "sha256": "c89214cf9071b8e1e3de1c2a0bdd50c9f9b857b36034b52c9c1ba8fde837d189"
+        }
+      ],
+      "original_execution_units_bound": 27,
+      "test_in_selection": false,
+      "known_official_split_content_overlap_disclosed": true,
+      "selection_metadata": {
+        "selection": "original_train_name_group_holdout_then_full_train_refit",
+        "selected_epoch": 8,
+        "exact_joint_nll": false,
+        "local_partial_label_objective": true,
+        "paper_eligible": false,
+        "strict_pipeline_isolated_selection": false
+      },
+      "no_new_training_requirement_inferred_from_metadata_flags": true,
+      "full_replay_branch_action_output_accepted": false
+    },
+    {
+      "seed": 3407,
+      "checkpoint_sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3",
+      "weights_sha256": "19793aad025d4d74e07f616bead8fd3a28b46ceb6f251dc739ab9d7180b3df53",
+      "model_sha256": "199d75b3cf2be83808dab63fcbef789b5dd322f3258110c90ebc665f76a4d126",
+      "full_training_numeric_rows_previously_accepted": 773396,
+      "training_sequences": 32,
+      "CPU_and_CUDA_acceptance_current_checkpoint_bound": true,
+      "current_official_test_cache_manifest_sha256": "32c56e9abdad47a7bd699558ed40a574a73a8d957aa465a0aafa08494a249d80",
+      "test_frames_full_metadata_and_array_SHA_readback": 3986,
+      "test_detection_rows": 229832,
+      "empty_frames_preserved": 0,
+      "current_frozen_cache_identity_matches_checkpoint": true,
+      "scoring_sources": [
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/learned_identity.py",
+          "sha256": "d375d1e23ad6312f842d31cc5c8ee2aa71286226901c0b198ab335ff6b4734ef"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_potentials.py",
+          "sha256": "6b798905752f130b1ed3b94d0e1b3e790927e28bb0cc602367cf3f3ce298cbf0"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_row_context.py",
+          "sha256": "8090dbe48e631399f39e893c120abf08a1f36d345f7c367ff05e08c218cd5e7f"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_training.py",
+          "sha256": "e136f87748f31b31e3afd82f9a8af82b64bb2492cde22ea69531ee7e7329f0fa"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_tracking.py",
+          "sha256": "2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/prediction_features.py",
+          "sha256": "770b35f013d8c0d0c0bf1be4a2d814240b64a5f853970709281899c2445cd278"
+        },
+        {
+          "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/tracking_v2.py",
+          "sha256": "c89214cf9071b8e1e3de1c2a0bdd50c9f9b857b36034b52c9c1ba8fde837d189"
+        }
+      ],
+      "original_execution_units_bound": 27,
+      "test_in_selection": false,
+      "known_official_split_content_overlap_disclosed": true,
+      "selection_metadata": {
+        "selection": "original_train_name_group_holdout_then_full_train_refit",
+        "selected_epoch": 9,
+        "exact_joint_nll": false,
+        "local_partial_label_objective": true,
+        "paper_eligible": false,
+        "strict_pipeline_isolated_selection": false
+      },
+      "no_new_training_requirement_inferred_from_metadata_flags": true,
+      "full_replay_branch_action_output_accepted": false
+    }
+  ],
+  "foundation_evidence_full_SHA_readback": {
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/motion-cache-digest-chain-current.json": {
+      "bytes": 3299,
+      "sha256": "960ed515cb585ff49f76995092ca6f07d4f5560ec8943fdd8a4069c89290ec84"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/motion-cache-full-array-binding-current.json": {
+      "bytes": 1740,
+      "sha256": "cf92757289014150a6730a70d516580af37abbc81ffe255dea91dae38edecdb4"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/motion-model-covariance-independent-current.json": {
+      "bytes": 3867,
+      "sha256": "0d72412a236a2bb8ff6e8183a9cccdf74edd5a87649b9af76c8bc6eafbffa222"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-9D-motion-contract-scope-current-20261011.json": {
+      "bytes": 23302,
+      "sha256": "28e1ff275b4addb02e6b1e91ad2e4c4ebb6e5c0ca06e6a1a47033b525da6cddb"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/native-three-seed-full-CUDA-qualification-current.json": {
+      "bytes": 2399,
+      "sha256": "c3e185bb0181e708b1b7ff02b38d79de1de1081400667c55bec03217f406a858"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/CPU-CUDA-checkpoint-binding-reconciliation-20261019.json": {
+      "bytes": 1787,
+      "sha256": "4ad53730cb5ed915d7f76166d43986a7d790b048cb9d7731989ddf8720d01777"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed1337/contract/original-full-motion-independent-admission.json": {
+      "bytes": 3002419,
+      "sha256": "91dc51a166a867006bffac5c923cd5e6b297b30318900b214de3d19162130ae1"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed1337/contract/independent-admission.json": {
+      "bytes": 933,
+      "sha256": "3be747aaf43170e9041dfe5ef4321a4bd98846180a7e730eb828b73c016e6a32"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed1337/cache-raw-bridge-receipt.json": {
+      "bytes": 3180076,
+      "sha256": "8708b3211e9035246e302588f5ef92751c21302ba7129d115c1bd067d0aa4973"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed2027/contract/original-full-motion-independent-admission.json": {
+      "bytes": 3002419,
+      "sha256": "063f89a4ae338d63cac1f32e5855fd13df8b115b92f9f92186bb5f9647bb8923"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed2027/contract/independent-admission.json": {
+      "bytes": 933,
+      "sha256": "65474f767f7d798e1b11d2ef1b61b9403ff46402dd5a8b2785d774e2b6574a48"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed2027/cache-raw-bridge-receipt.json": {
+      "bytes": 3180076,
+      "sha256": "a31bf1cfc4900899d6c3cac3df0ed80cc84ab1927f6bf07b7cf3320dc5fa0984"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed3407/contract/original-full-motion-independent-admission.json": {
+      "bytes": 3002419,
+      "sha256": "1483318264d7b6d84963d78323af2e434071d4f896531fe24bb7dc7b7d616c62"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed3407/contract/independent-admission.json": {
+      "bytes": 933,
+      "sha256": "9e5ded5b9a4bc3c243d7c942a716fd64531918af2ab3ee207637612924859f49"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed3407/cache-raw-bridge-receipt.json": {
+      "bytes": 3180076,
+      "sha256": "931227f3ca58f24a79668cce87f612a7723e2e0fd979293ea3aeec9e5e3d1a93"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/official_test-seed1337/contract/original-full-motion-independent-admission.json": {
+      "bytes": 877149,
+      "sha256": "efb8b501da79ba5da63782d2a839ead3bbb6987efa2c5e65fd98c64429d0b02e"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/official_test-seed1337/contract/independent-admission.json": {
+      "bytes": 940,
+      "sha256": "7cfde238549e2327de96f029f37fb3fdb5ee0ccdd0a597626a7676c4b4a19e41"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/official_test-seed1337/cache-raw-bridge-receipt.json": {
+      "bytes": 932846,
+      "sha256": "c51f0deb71069f6b04687714b60178fc1afbf14f9a68b1591a676d68a20edfa1"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/official_test-seed2027/contract/original-full-motion-independent-admission.json": {
+      "bytes": 877123,
+      "sha256": "937d4eaff1dc89819d19620dd82c463a7cab33763c80aed277f64ba9229a3b8f"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/official_test-seed2027/contract/independent-admission.json": {
+      "bytes": 940,
+      "sha256": "30047f681d8239325b74e78fc2cbd89bb96b21a58590f56f90bad56824850570"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/official_test-seed2027/cache-raw-bridge-receipt.json": {
+      "bytes": 932783,
+      "sha256": "5ba75148a8db5f8e9dc089d8fd1ca1379e8aec82d9702e7e7cc86ab580deee32"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/official_test-seed3407/contract/original-full-motion-independent-admission.json": {
+      "bytes": 877123,
+      "sha256": "6ad02438ce1841bf467fcabf872e9268ed5f38cfef112ca59b15da5f97edca09"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/official_test-seed3407/contract/independent-admission.json": {
+      "bytes": 940,
+      "sha256": "298d789f6ae67de7dd0e3af7d91b827829409da96d7346050817724f4465c375"
+    },
+    "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/official_test-seed3407/cache-raw-bridge-receipt.json": {
+      "bytes": 932783,
+      "sha256": "b676b9666f53c4423fef4d6cae6efe51adb59df5593f829eda731c5c1c9bc8e5"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/full81-original-execution-units-20261024/execution-units.json": {
+      "bytes": 392051,
+      "sha256": "028f962f47ae98b02a432ddf76e8a3303d7ff53ef3823d03354e36b5301be87d"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed1337-checkpoint-independent-qualification.json": {
+      "bytes": 1725,
+      "sha256": "b40a54b38d48f9cf8d8268b8a48e60de3a74420b73d54d1da688018a6e8da78c"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native1337-online-source-compatibility.json": {
+      "bytes": 3153,
+      "sha256": "5cf091a80f818c3c4fcb4583d17ee6bfee6c0984d9c058207a7102dd791e955b"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native1337-train-test-upstream-compatibility.json": {
+      "bytes": 956,
+      "sha256": "61fd2318b0f64244ebd120588b0cdc8ade290396565aff48bd205ea5fa6a27a8"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed1337-checkpoint-SSH112-readback.json": {
+      "bytes": 2871,
+      "sha256": "53badb238630e39780d96ae670488b34d9fc6146994593db0b5616b92c424f7c"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed1337-independent-SSH112-launch.json": {
+      "bytes": 221,
+      "sha256": "2027afb62bb7679f1b8282730efe1b6db339de3c01235f04e97a302e71eec0e0"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed1337-independent-SSH112-status.json": {
+      "bytes": 38816,
+      "sha256": "665c2500b7b11e9854f4a173855cdb4d70378c5cca4f31dbfbdf60db47b3ce6f"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed1337/checkpoint/checkpoint.json": {
+      "bytes": 9624,
+      "sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed1337/checkpoint/weights.pt": {
+      "bytes": 1041977,
+      "sha256": "233f916851879ea62c1236ac63d0087cfa01129ba41f76d2e425e4f64c29d605"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/learned_identity.py": {
+      "bytes": 9838,
+      "sha256": "d375d1e23ad6312f842d31cc5c8ee2aa71286226901c0b198ab335ff6b4734ef"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_potentials.py": {
+      "bytes": 9322,
+      "sha256": "6b798905752f130b1ed3b94d0e1b3e790927e28bb0cc602367cf3f3ce298cbf0"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_row_context.py": {
+      "bytes": 4171,
+      "sha256": "8090dbe48e631399f39e893c120abf08a1f36d345f7c367ff05e08c218cd5e7f"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_training.py": {
+      "bytes": 4338,
+      "sha256": "e136f87748f31b31e3afd82f9a8af82b64bb2492cde22ea69531ee7e7329f0fa"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_tracking.py": {
+      "bytes": 30130,
+      "sha256": "2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/prediction_features.py": {
+      "bytes": 9982,
+      "sha256": "770b35f013d8c0d0c0bf1be4a2d814240b64a5f853970709281899c2445cd278"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/tracking_v2.py": {
+      "bytes": 12296,
+      "sha256": "c89214cf9071b8e1e3de1c2a0bdd50c9f9b857b36034b52c9c1ba8fde837d189"
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed1337-independent-CUDA-acceptance-readback-current.json": {
+      "bytes": 35719,
+      "sha256": "abd876254466cdd729fe75980ceb578ee617fe2ef6f7431043345a64e56cb48c"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed1337/cache/manifest.json": {
+      "bytes": 1395933,
+      "sha256": "901ce50208291bfc3b5753484a775890e65e8fed02ee2d87bd30a5da8e3479ec"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed2027-checkpoint-independent-qualification.json": {
+      "bytes": 2435,
+      "sha256": "1895ff13f7028c67a096cf185233952d419b0378d35ab077fd36be52ad64f186"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native2027-online-source-compatibility.json": {
+      "bytes": 3153,
+      "sha256": "724378d0ebe0e2fda8615c965fcbf3988072fbf478f89cfd6e6cf742136ccf69"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native2027-train-test-upstream-compatibility.json": {
+      "bytes": 1061,
+      "sha256": "6ab2701d34699aeeff20712dfdbfb4e73270d60f1a59293dbcd3e3edab75893f"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed2027-checkpoint-SSH112-readback.json": {
+      "bytes": 2871,
+      "sha256": "018d4cafa6b846a770d855d421a189ebb9aef423c40ffcfb54936b0e38fcf3cc"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed2027-independent-SSH112-launch.json": {
+      "bytes": 221,
+      "sha256": "c0b1d0eb9259648db036acd499450497ad29758dfce660c417f424a89dc7d70f"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed2027-independent-SSH112-status.json": {
+      "bytes": 38589,
+      "sha256": "92ee7ff1d565475ac8026bf85637b148d0144e07d1aa6373dafb2998069f335b"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native2027-CPU312-online-load.json": {
+      "bytes": 503,
+      "sha256": "3548c996393020f46b1f7a588e34229d652caac33904497cda81ba053f64a0bd"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed2027/checkpoint/checkpoint.json": {
+      "bytes": 9624,
+      "sha256": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed2027/checkpoint/weights.pt": {
+      "bytes": 1041977,
+      "sha256": "0edc22ebf5cb1209244432bdd4c6fd6919a0bd6d61f4999f67073e37e9e82fa7"
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed2027-independent-CUDA-acceptance-readback-current.json": {
+      "bytes": 35492,
+      "sha256": "b580a97d6e06ca1a27a0a6b3164d27932a354eeead6753d9217606cfedae8012"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed2027/cache/manifest.json": {
+      "bytes": 1395750,
+      "sha256": "88c4d428083adf316e62634412a5e7b608b045f3f546f7584a92249e243eefd4"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed3407-checkpoint-independent-qualification.json": {
+      "bytes": 2215,
+      "sha256": "4b9a9a9c90d9af17e8d525a17b557e7dfb6932133a8e7ed785923d9d9e4ee5b3"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native3407-online-source-compatibility.json": {
+      "bytes": 3153,
+      "sha256": "8261aa2fdb13d50658353c10340e079062ec418e17f07f815c4fb80a33c4da5a"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native3407-train-test-upstream-compatibility.json": {
+      "bytes": 1061,
+      "sha256": "9aa0537b78150dcccbd5af54060f5d41b00e57fdf09242fc1fd407621290746a"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed3407-checkpoint-SSH112-readback.json": {
+      "bytes": 2871,
+      "sha256": "bdd8a4aeda80996408e3470d6f8d20f00534f1af09e00b2c2c7a0c96b9848aac"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed3407-independent-SSH112-launch.json": {
+      "bytes": 221,
+      "sha256": "bfa5c28688ab54e66702a09ae2f558d3f254452cd68f63bef72b53d5217a98d3"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed3407-independent-SSH112-status.json": {
+      "bytes": 38820,
+      "sha256": "3f6b8531f8fe2ea6c5028e93b7efbc722211b839c002079e893c00313ed10535"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native3407-full-cache-byte-readback.json": {
+      "bytes": 835,
+      "sha256": "cfb70d68611932fb3806c5f6886c0178e17ad9244004911e21df4790af24109c"
+    },
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native3407-CPU312-online-load.json": {
+      "bytes": 503,
+      "sha256": "785cb8cb220b0f56ffeb9126c91c0d9740543bccbc864191a3b4a4682259accd"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed3407/checkpoint/checkpoint.json": {
+      "bytes": 9624,
+      "sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed3407/checkpoint/weights.pt": {
+      "bytes": 1041977,
+      "sha256": "19793aad025d4d74e07f616bead8fd3a28b46ceb6f251dc739ab9d7180b3df53"
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-independent-CUDA-acceptance-readback-current.json": {
+      "bytes": 35721,
+      "sha256": "064be060c6d8ddcd3c9a794a5dc511b9889c99001b92ec91a7c4e376efa2fc07"
+    },
+    "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/seed3407/cache/manifest.json": {
+      "bytes": 1395683,
+      "sha256": "32c56e9abdad47a7bd699558ed40a574a73a8d957aa465a0aafa08494a249d80"
+    }
+  },
+  "metadata_identity_function": {
+    "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/forest_training_data.py",
+    "sha256": "cf1bf2082cedf729da7b1b2f6eaf109a4759c2154dbaa26d2a5b170e0548f904",
+    "function_AST_sha256": "94b83fe78911301307730c26abf6fd9c6662b7d80a1bd3529b071c17ed6318c4",
+    "only_metadata_identity_function_executed": true,
+    "model_or_array_math_imported": false
+  },
+  "current_cache_files_full_SHA_count": 23916,
+  "motion_model_fitting_or_training_or_numeric_forward_reexecuted": false,
+  "known_train_test_overlap_disclosed": true,
+  "physical_session_independence_new_gate_added": false,
+  "original_tolerances_unchanged": true,
+  "historical_1CPU_2GiB_checker_settings_not_reapplied_to112": true,
+  "C_SPD_applicability_audited_by_this_record": false,
+  "B_or_C_fully_complete": false,
+  "full81_replay_accepted": false,
+  "paper_eligibility_flag_not_overridden": true,
+  "full_A_K_complete": false,
+  "new_remaining_boundary": "Complete actual runtime/replay resource, causal branch-state/action/output acceptance and all81 units; production _predict candidate must retain its separate actual source identity and full numerical gate",
+  "teacher_or_production_task_changed": false,
+  "source_data_deleted": false
+}

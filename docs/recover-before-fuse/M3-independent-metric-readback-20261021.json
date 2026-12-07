@@ -1,0 +1,242 @@
+{
+  "checked_at": "2026-10-21T02:43:30.135099+00:00",
+  "scope": "SPD seen val car-only21sequences3316frames;newM3output sensitivity evaluation",
+  "current_report": {
+    "coverage": {
+      "all_input_classes_validated": true,
+      "all_input_predictions": 107938,
+      "car_predictions": 79780,
+      "empty_frames": 0,
+      "final_sequence_commit_sha256": {
+        "0003": "f8126933c22bf42cbb8879f738c2de09bb20fbcc8f6dae68bf3b9050658a61cc",
+        "0007": "dcb4c1d6c0423b3693a4ebb500aa6a658e601fbb5f8c5cbc2c2f5a4e937e433b",
+        "0014": "0fad9b5937cce10dc312d0919ca25fdd4f5e5e30007e25ad0060737398f941bf",
+        "0015": "5f54443d7035e5c5927c551391003f101bf904117547a2cb57b0469cab5de4fb",
+        "0017": "18f5b924aff95aac85349454ea3bee1e52aa15f9f390c9896f0b476568238fce",
+        "0020": "addc28014eb6917c70f8d84cfcb6f390da5163c4796f91da8bb982515eea63cb",
+        "0021": "5021e55c7951fed0202ba670ff3ed1850a3384abbd0daf6591ea76becf51bc4a",
+        "0042": "b80f2609e83d1db970138015b07324452bbe3dfa298358676ccb6862d530d8f5",
+        "0052": "5d43f94eaa9d9372820f5b3b2e8d9eb4f5283ce47c80b22591dafbd7845dda8f",
+        "0058": "2a0f5e62bac8e8d330aea1a18dedd277db8e8ba1d099fd65678c8fec2ecfe0fb",
+        "0059": "069e95f857b647df4280c6a35a376fe1350c1d573570cc0f06958174311b463a",
+        "0061": "290a073e06e395b24ce83fe706740daf1ef3c4be31ab7841c079d6af675166ed",
+        "0063": "2a24e5ca13b420befaf69edd667284f2b2e06c9d6d3fbb92a4b75beb391699de",
+        "0071": "54b428f9e273b008c851ae14aafabb4da9ab670491a74972d45a7d7ec1f5a75a",
+        "0073": "2f5e365cf3e2705f291d5463efcc1e9f4ceccc46c843e6a7ce54159de97c7724",
+        "0075": "0602ee51f80535e225c926ad8144b89a79e34f975b96657fcd1dd5fe25347dd4",
+        "0085": "d1ae78a1cad5fa5d21f17f251ed35c49aef49a0c96438a2d482c030b43b44f69",
+        "0086": "be2f8e60b04424bfeb24bcc304ebe3eaed4872a543f4ea3dcb85116a5d6a3a43",
+        "0088": "863c15345a4f7f2ea7e49e2a738a98d6345c7e874a83b54ff91c98aa28284945",
+        "0089": "0675d2ffd992e09141e9b9e9ee5771d61c4ca78deaac923c3d1511ca6009600e",
+        "0092": "c925934b70fc2b565ae5855aa07fa9a662d3231588f3daf16dad63ab027f0172"
+      },
+      "frames": 3316,
+      "sequences": 21
+    },
+    "files": {
+      "golden-cases.json": {
+        "sha256": "7566adf1d67acb1a38bf59437b591bae9ea0b21db97c9299cfb3891d1cc97712",
+        "size": 3254
+      },
+      "metrics.json": {
+        "sha256": "113361cb7cad628dd29eca6dffc4dfdc5d9348846b0329576a61f5c9a75c7f61",
+        "size": 93342
+      },
+      "runtime.json": {
+        "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51",
+        "size": 23546
+      }
+    },
+    "ground_truth_manifest_sha256": "94675ac8585d893195b7e801b754f62ca4ee3524cf852e05e53121fe2cc4084a",
+    "ground_truth_sha256": "94908e0010003b42a5ed2c35ccc894005fe8d40cadfe57653871bbd95e0a9a76",
+    "input_sources": {
+      "evaluation_cli": {
+        "sha256": "a9e80719682477c3f1a4ab6030d906d20f848d2584578e3fb8dfe45c6f399356",
+        "size": 18375
+      },
+      "ground_truth": {
+        "sha256": "94908e0010003b42a5ed2c35ccc894005fe8d40cadfe57653871bbd95e0a9a76",
+        "size": 21217411
+      },
+      "ground_truth_manifest": {
+        "sha256": "94675ac8585d893195b7e801b754f62ca4ee3524cf852e05e53121fe2cc4084a",
+        "size": 519636
+      },
+      "predictions": {
+        "sha256": "cb995b30f3aa30af4e9dbd122a847695e3fdc445f396c57a7d382b9cf51a5a10",
+        "size": 239263918
+      },
+      "sealed_adapter": {
+        "sha256": "659fbf0cafad0e942eb2bb72023f3a4b9cc4c4cfca6883503b48f3c5c3c9b7ec",
+        "size": 26260
+      }
+    },
+    "kind": "source_ablation_car_evaluation_v1",
+    "no_model_selection": true,
+    "no_test_payload": true,
+    "no_validation_parameter_fitting": true,
+    "paper_eligible": false,
+    "predictions_sha256": "cb995b30f3aa30af4e9dbd122a847695e3fdc445f396c57a7d382b9cf51a5a10",
+    "primary_car": {
+      "nuscenes": {
+        "amota": 0.2969895310540133,
+        "amotp": 1.313662483449643,
+        "faf": 165.96891849032667,
+        "fn": 15108.0,
+        "fp": 5233.0,
+        "frag": 317.0,
+        "gt": 26648.0,
+        "ids": 74.0,
+        "ml": 462.0,
+        "mota": 0.23390123086160308,
+        "motar": 0.5436071864643293,
+        "motp": 0.9879816376590582,
+        "mt": 126.0,
+        "recall": 0.4330531371960372,
+        "tp": 11466.0
+      },
+      "trackeval": {
+        "AssA": 0.2780489835594887,
+        "DetA": 0.1426058886060504,
+        "HOTA": 0.19676969255146762,
+        "IDF1": 0.17143288501943812,
+        "IDFN": 19835,
+        "IDFP": 46022,
+        "IDP": 0.1289486136084035,
+        "IDR": 0.2556664665265686,
+        "IDTP": 6813
+      }
+    },
+    "protocol": {
+      "box_state": "world gravity xyz physical length width height yaw vx vy; upright heading projection",
+      "evaluated_classes": [
+        "car"
+      ],
+      "expected_frames": 3316,
+      "expected_sequences": 21,
+      "input_candidate_selection": "unchanged all-class raw_score>=0.05 top64; car-only metrics",
+      "kind": "spd_native_source_ablation_car_protocol_v1",
+      "nuscenes": {
+        "engine": "nuscenes.eval.tracking.evaluate.TrackingEval.evaluate",
+        "excluded_headline_metrics": {
+          "lgd": "engine hardcodes 0.5s frame period",
+          "tid": "engine hardcodes 0.5s frame period"
+        },
+        "matching": "global XY center distance strictly less than 2m",
+        "min_recall": 0.1,
+        "mota_threshold": "standard engine maximum MOTA across recall thresholds; not model selection",
+        "recall_thresholds": 40,
+        "scores": "mean score per sequence/track computed only in evaluator",
+        "version": "1.2.0"
+      },
+      "primary_class": "car",
+      "qualification": "official metric engines with source-pinned SPD adapter; not OOF or leaderboard parity",
+      "reporting_scope": "car_only",
+      "roi": {
+        "bike_rack_filter": "not_applicable; no bike-rack category in SPD labels",
+        "class_range_m": {
+          "car": 50.0
+        },
+        "point_count_filter": "not_available_in_raw_spd_labels; no synthetic point counts or point filtering",
+        "source": "CoopTrack 29f1c52 projects/configs_spd_coop/cooptrack/tiny_track_r50_stream_bs8_48epoch_3cls.py",
+        "type": "strict_global_xy_distance_from_vehicle_ego_origin"
+      },
+      "source_ablation_reference": "vehicle clock, box reference time and ego pose for all conditions; infrastructure-only is not autonomous infrastructure tracking",
+      "split": "official_validation",
+      "split_sha256": "4453e56e371b9787f9847845b43ed81e2fcfd18eb6a7f49492ca152c4df054d3",
+      "supplementary_classes": [],
+      "temporal_policy": "native timestamp ordering; no resampling, absent-frame insertion, or box interpolation",
+      "trackeval": {
+        "hota_alphas": [
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3,
+          0.35,
+          0.4,
+          0.45,
+          0.5,
+          0.55,
+          0.6,
+          0.65,
+          0.7,
+          0.75,
+          0.8,
+          0.85,
+          0.9,
+          0.95
+        ],
+        "identity_iou_threshold": 0.5,
+        "prediction_score_threshold": "none beyond frozen tracker output",
+        "sequence_aggregation": "official metric combine_sequences; not arithmetic sequence mean",
+        "similarity": "upright oriented BEV rectangle IoU in world XY",
+        "version": "1.0.0"
+      }
+    },
+    "protocol_sha256": "3dd0eaa6d0f2a4fab7bad8f0fce3d52a637df720e5eba8f23cf818de76d290cd",
+    "reporting_scope": "car_only",
+    "sealed_protocol_sha256": "586cb7fdf9dcac58dea33b888d303dea4cc4962b58ca689f2f3c92b04aa7aa52",
+    "status": "completed"
+  },
+  "current_files": {
+    "golden-cases.json": {
+      "sha256": "7566adf1d67acb1a38bf59437b591bae9ea0b21db97c9299cfb3891d1cc97712",
+      "size": 3254
+    },
+    "metrics.json": {
+      "sha256": "113361cb7cad628dd29eca6dffc4dfdc5d9348846b0329576a61f5c9a75c7f61",
+      "size": 93342
+    },
+    "runtime.json": {
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51",
+      "size": 23546
+    },
+    "report.json": {
+      "sha256": "1ec16bf583af559f3b60fa0ee749a356b4462306ce5a51afb384f2d6b0a64a6f",
+      "size": 5934
+    }
+  },
+  "original_files": {
+    "golden-cases.json": {
+      "sha256": "817e6579b01bbc03a83f8d95f57dbda2b9ffdd31e82deef3259983caaa205815",
+      "size": 3252
+    },
+    "metrics.json": {
+      "sha256": "10e403d9e3854a6bc9d23d7e69973b4c0aef9abca8108d85b96bb03feb92687c",
+      "size": 93338
+    },
+    "runtime.json": {
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51",
+      "size": 23546
+    },
+    "report.json": {
+      "sha256": "4547b3abea2a7a3d00185b28ae9839406b401de467ba299497e82a4d5a6c934b",
+      "size": 5935
+    }
+  },
+  "metric_differences": {
+    "AMOTA": 0.0,
+    "AMOTP_m": -2.0851542714694915e-11,
+    "MOTA": 0.0,
+    "HOTA": 0.0,
+    "AssA": 0.0,
+    "DetA": 0.0,
+    "IDF1": 0.0,
+    "IDS": 0.0,
+    "Frag": 0.0,
+    "FP": 0.0,
+    "FN": 0.0
+  },
+  "all21_sequence_HOTA_AssA_DetA_IDF1_exact": true,
+  "strict_byte_acceptance": false,
+  "stage1_complete": false,
+  "historical_root_cause_proven": false,
+  "metric_admission_and_terminal_files_verified": true,
+  "external_readback": {
+    "checked_at": "2026-10-21T02:46:08.461018+00:00",
+    "directory": "/Volumes/Data/test/recover-before-fuse/M3-controlled-replay-20261021/M3-controlled-metric-evaluation-20261021",
+    "all_four_files_full_sha256_verified": true
+  }
+}

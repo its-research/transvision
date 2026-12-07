@@ -1,0 +1,26 @@
+{
+  "authority": "Human explicit approval: 批准一次资源探针",
+  "created_at": "2026-10-20T14:19:52.242657+00:00",
+  "probe_source_sha256": "67118c825ac95485aaf217a4675e103fc69b2fe0f04720a9dc3b1a984c4ecdcf",
+  "parent_teacher_task": "7d91e6f76fbe42afaf9f5b940ec20eac",
+  "expected_worker": "10.100.34.18-A100:gpu0,1,2,3",
+  "queue_id": "9350f33af13a448da8339eb7bea52fdf",
+  "capacity": {
+    "checked_at": "2026-10-20T14:19:52.795338+00:00",
+    "overlapping_workers": [
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "age_seconds": 30.188978
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "age_seconds": 16.183706
+      }
+    ]
+  },
+  "status": "queued",
+  "task_id": "6ecca29be17d452da651f0d97e933c8b",
+  "teacher_dispatched": false,
+  "automatic_retry_allowed": false,
+  "scientific_acceptance": false
+}

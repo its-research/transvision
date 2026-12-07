@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-10-08T07:37:45.371185+00:00",
+  "kind": "read_only_source_path_inspection",
+  "author_source": "DMSTrack/DMSTrack/main_dkf.py",
+  "observations": {
+    "feature_loading": [
+      99,
+      105,
+      110,
+      123,
+      129,
+      130,
+      136,
+      141
+    ],
+    "per_frame_feature_loading": [
+      456,
+      461,
+      463
+    ],
+    "loss_tensor_list_append": 478,
+    "detached_loss_statistics_append": 481,
+    "model_load": 921,
+    "warmup_and_measured_same_process": true
+  },
+  "interpretation": "Feature expansion and loss accumulation are candidate allocation paths. Source inspection alone does not establish the cause of the measured memory peak. Failure was during warmup, so retention between warmup and measured phases cannot explain this failure.",
+  "exact_peak_attribution_proven": false,
+  "author_source_modified": false,
+  "resource_caps_changed": false,
+  "retry_started": false,
+  "formal_cost_accepted": false,
+  "next_required_evidence": "Inspect evaluation grad mode and loss tensor retention before proposing any contract-compatible change; preserve original native inference and cost scope."
+}

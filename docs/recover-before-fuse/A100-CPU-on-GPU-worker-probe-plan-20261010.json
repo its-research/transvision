@@ -1,0 +1,29 @@
+{
+  "source": "docs/recover-before-fuse/A100-CPU-on-GPU-worker-probe-20261010.py",
+  "source_sha256": "1f26f1e31fec070f8b47daa1929d575d4e59e677ec271d126e7c9a5ca5ed9264",
+  "queue": "GPU4-A100",
+  "force_workers": false,
+  "resource_arguments": [
+    "--memory",
+    "2g",
+    "--memory-swap",
+    "2g",
+    "--cpus",
+    "1",
+    "-e",
+    "CUDA_VISIBLE_DEVICES=",
+    "-e",
+    "OMP_NUM_THREADS=1",
+    "-e",
+    "OPENBLAS_NUM_THREADS=1"
+  ],
+  "prior_probe_limits_preserved": true,
+  "scientific_task": false,
+  "submitted": true,
+  "requires_remote_cgroup_and_disk_validation": true,
+  "original_candidate_source_sha256": "59dfba9ea288cc4c4cf282799c75d23eca3e844799b8c2870ddaf39b8e87f3b7",
+  "task_id": "5cad8b74387e4fe0ac021b3685a54200",
+  "server_source_hash_verified": true,
+  "probe_torch_import_optional": true,
+  "torch_missing_does_not_qualify_scientific_runtime": true
+}

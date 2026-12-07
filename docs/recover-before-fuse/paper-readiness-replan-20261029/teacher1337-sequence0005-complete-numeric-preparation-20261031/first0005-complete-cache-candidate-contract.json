@@ -1,0 +1,202 @@
+{
+  "kind": "real_teacher_sequence0005_payload_cache_first_numeric_contract_v1",
+  "sequence_id": "0005",
+  "seed": 1337,
+  "task_id": "da292c8e4a084b689f8b1daedbc42cbd",
+  "artifact": "replay-rank4",
+  "archive_sha256": "85fd64d0463f114632ef6b72c934610e9cb23c2fbe2e0fcbe3ad515d91b254be",
+  "archive_bytes": 67082228644,
+  "expected_events": 204,
+  "input_manifest_sha256": "5fc8aaf8fe0d78d1aa864b5860952aba43c1631e35a5594a800c865e0bb0e7de",
+  "metadata": {
+    "sources": {
+      "name": "sources.json",
+      "bytes": 12509,
+      "sha256": "b0f8a69a11f9a677f55470af50834f59dc3d0f8f632aa488893cd6d864e19a47"
+    },
+    "constructor": {
+      "name": "constructor.json",
+      "bytes": 6623,
+      "sha256": "85d9b2fcb8e02fc841dea9984d90fe23b9e2914a168eb25df383f08d88825b1f"
+    },
+    "source_terminal": {
+      "name": "source_terminal.json",
+      "bytes": 29236,
+      "sha256": "e2d9e88ea766e19f6c75a147c58da5d0316733cd2246d79236f55abb1e610758"
+    },
+    "storage": {
+      "name": "storage.json",
+      "bytes": 101122,
+      "sha256": "e32a4cf0b8e45d5e5832882c7a4df05900e9bf15c7da9d9d2de2f9242156f335"
+    },
+    "sealed": {
+      "name": "sealed.json",
+      "bytes": 260,
+      "sha256": "4cd34e9445613a43640d371db6cb63061f37987593aad4902b487fc390ee862e"
+    },
+    "independent_storage": {
+      "name": "independent_storage.json",
+      "bytes": 101106,
+      "sha256": "ad6cb0c94dddd3b2b8dcd85b158d9b9fe070bb01a800ca99e1014bf31a074ac6"
+    },
+    "Linux_transport": {
+      "name": "Linux_transport.json",
+      "bytes": 1391,
+      "sha256": "f0c569d46bea98ebd398bc14e34bc4913d6005c70aa42d3be98ea01674c9e7d8"
+    },
+    "Mac_transport": {
+      "name": "Mac_transport.json",
+      "bytes": 3140,
+      "sha256": "a1895e874aa9b41092e20c5e76afbce7282a2ecec22a4dca9e1cc8af77da428e"
+    },
+    "source_preparation": {
+      "name": "source_preparation.json",
+      "bytes": 6410,
+      "sha256": "c07870b198e28625087f9f555503c6caedfc49ea63b4e4021128e87923f1c0a0"
+    }
+  },
+  "reader_sources": {
+    "compact_teacher_reader.py": {
+      "name": "compact_teacher_reader.py",
+      "bytes": 8030,
+      "sha256": "99e985781b8b3edaafe45ac2d310684ba5a28d057ac3d89496912796b07b23cd"
+    },
+    "compact_teacher_oracle_adapter.py": {
+      "name": "compact_teacher_oracle_adapter.py",
+      "bytes": 3548,
+      "sha256": "8fe811b32ba8a1e41813184a90f5eebb58335f06799affc7b485fb65ed24cdcb"
+    },
+    "verify_compact_teacher_collection.py": {
+      "name": "verify_compact_teacher_collection.py",
+      "bytes": 9685,
+      "sha256": "ed4df7fc528e46406cbcb3f25a1fe744de336a6a21bcfbfd75240071acdc7aa4"
+    },
+    "batch_source_admission.py": {
+      "name": "batch_source_admission.py",
+      "bytes": 3506,
+      "sha256": "cf45c3f1fab6de59abcbc98d97c654a68affaa566e80048df19a0e25ac40c097"
+    }
+  },
+  "runner": {
+    "name": "run_first0005_complete_cache_candidate.py",
+    "bytes": 16336,
+    "sha256": "0c31c0a5bc2cf1a34ba9b85c11edfa65500af5560959b6767684537fdcf7ee53"
+  },
+  "resources": {
+    "CPU_RAM_affinity_BLAS_limits_added": false,
+    "CUDA_global_limit_added": false,
+    "wall_deadline_added": false,
+    "expected_decoded_scratch_bytes": 2299301888,
+    "scratch_identity_max_bytes": 2299301888,
+    "free_reserve_bytes": 8589934592,
+    "process_peak_disk_not_yet_measured": true
+  },
+  "full_teacher_target_acceptance": false,
+  "scope": "Preparation only: original0005 204events,12287factor rows,six frozen independent checks;semantic1e-8/factor1e-4,no staging or numerical execution.",
+  "verification_source_chain": {
+    "original_reference_entry_SHA": "23aed2b65be741c1a6efe695723fb22864348cc215f858efd46a4ee0288629fe",
+    "original_decoder_SHA": "56d315746ef08186622898e7bf19723951a87b73c89cfcb1c1f6719cbdf84b10",
+    "candidate_reader_SHA": "99e985781b8b3edaafe45ac2d310684ba5a28d057ac3d89496912796b07b23cd",
+    "all_original_numerical_oracles_unchanged": true,
+    "complete0030_storage_byte_proof_SHA": "a1895e874aa9b41092e20c5e76afbce7282a2ecec22a4dca9e1cc8af77da428e",
+    "real_Linux_storage_byte_proof_SHA": "f0c569d46bea98ebd398bc14e34bc4913d6005c70aa42d3be98ea01674c9e7d8",
+    "transport_proofs_scope": "Prior0030Mac and0032Linux controls for unchanged reader;0005 must independently reread all20113 own witnesses and774 typed tables before numeric checks.",
+    "complete0005_source_storage_proof_SHA": "ad6cb0c94dddd3b2b8dcd85b158d9b9fe070bb01a800ca99e1014bf31a074ac6"
+  },
+  "factor_source_SHA": "6186a90746ee0439a7a4815fa0747fc7b322b607b8bc9bd990045fb542f0ec98",
+  "factor_function_source_SHA": "349423d30e6cff74efc13e0e3b1838e544d9f677193b176b0e437f126774c740",
+  "factor_wrapper_SHA": "34c618031bf2c8d8f5cdb1e0fd1ef14a563c77a511890828f56d6df78864b17d",
+  "factor_reference_assets": [
+    {
+      "bytes": 26519414,
+      "key": "predictions-rank0",
+      "sha256": "244b163431cce983d119c0b4bb750794ee24335aa7a0d7e8607346b8a208df1c",
+      "task": "798a5ccd31d342f79b27e0dba020bac9",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed1337/predictions-rank0.jsonl"
+    },
+    {
+      "bytes": 23456230,
+      "key": "predictions-rank1",
+      "sha256": "fa18a2fbb9bad410b9956063e2e02c213ef89fc4dbfa43c50e8d857783665164",
+      "task": "798a5ccd31d342f79b27e0dba020bac9",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed1337/predictions-rank1.jsonl"
+    },
+    {
+      "bytes": 23240134,
+      "key": "predictions-rank2",
+      "sha256": "2cc6eb986a5b24399f39144061a440d97143ee4b4e647a7a41f02385a8259294",
+      "task": "798a5ccd31d342f79b27e0dba020bac9",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed1337/predictions-rank2.jsonl"
+    },
+    {
+      "bytes": 19962669,
+      "key": "predictions-rank3",
+      "sha256": "2b4b5ce9f00c93ff0f071e9ea1c481c60b1509bd148d31c28c71da58501be1bc",
+      "task": "798a5ccd31d342f79b27e0dba020bac9",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed1337/predictions-rank3.jsonl"
+    }
+  ],
+  "factor_reference_receipts": {
+    "reference-manifest.json": "a113c692e370f0073fd69102445df3e0c6c703e8b4e82edb9b8dd1af579f3c9c",
+    "terminal.json": "d03d3e7511384016281a13b546293f2feff27c75777079cc8218c26eec8af933"
+  },
+  "factor_origin_us": 1626156341986415,
+  "factor_native_model_binding": {
+    "seed": 1337,
+    "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+    "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+    "dataset": "spd",
+    "fit_split": "train"
+  },
+  "expected_factor_rows": 12287,
+  "original_files": [
+    {
+      "archive_member": "rank-4/0005/audit.jsonl",
+      "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/original/0005/audit.jsonl",
+      "bytes": 1100254282,
+      "sha256": "e8b6dd4e565ca1d6c7d48588d69c732fedb28883ffaa7f0ae0ec132d08522f5b"
+    },
+    {
+      "archive_member": "rank-4/0005/plan.json",
+      "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/original/0005/plan.json",
+      "bytes": 18646,
+      "sha256": "7d9e3867ee92e5196153701e0356ee3416eb9a28ea1a12923c75efb660becf95"
+    },
+    {
+      "archive_member": "rank-4/0005/predictions.jsonl",
+      "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/original/0005/predictions.jsonl",
+      "bytes": 171173583,
+      "sha256": "1f2284c194d521ee5493ac8a35be9d2d3834c31a8d4f1338a2612063c0716ac1"
+    },
+    {
+      "archive_member": "rank-4/0005/receipt.json",
+      "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/original/0005/receipt.json",
+      "bytes": 843,
+      "sha256": "1c720e5e151ecdaeb9c20869b6b390cc867b1ee2658ac4cd0c105d90ffc80bf0"
+    },
+    {
+      "archive_member": "rank-4/0005/resources.json",
+      "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/original/0005/resources.json",
+      "bytes": 58948,
+      "sha256": "50c21b2f9d92ab1cab7b95eefb305f17345938b88a55490f539e16a5096c7f64"
+    },
+    {
+      "archive_member": "rank-4/0005/sequence-0.sqlite",
+      "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/original/0005/sequence-0.sqlite",
+      "bytes": 23211458560,
+      "sha256": "dbf60ea78d770bd0213f9d21383c3ca5bf3ccaf0c3a7234e037cbf1340645bf7"
+    },
+    {
+      "archive_member": "rank-4/0005/timings.json",
+      "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/original/0005/timings.json",
+      "bytes": 8566,
+      "sha256": "bce2732d3ce5d3d316da701de27dcfd93e14370cd05e49ababf3d9c9d95f501e"
+    }
+  ],
+  "original_database": {
+    "archive_member": "rank-4/0005/sequence-0.sqlite",
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/original/0005/sequence-0.sqlite",
+    "bytes": 23211458560,
+    "sha256": "dbf60ea78d770bd0213f9d21383c3ca5bf3ccaf0c3a7234e037cbf1340645bf7"
+  }
+}

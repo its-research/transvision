@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-10-11T10:32:13.374625+00:00",
+  "source_sha256": "ee2d21782d61058d5082b61db2e91629bb23eaa4afa1fc6842e09e11b9bc0f32",
+  "evidence_pins": {
+    "/Users/lbin/transvision/docs/recover-before-fuse/SPD-seen-val-old-to-repaired-training-lineage-current.json": "0b52ebb81d41911b2a4039fb750fb541bb5358d95ab7b4524ef12c1d0dbfc1a0",
+    "/Users/lbin/transvision/docs/recover-before-fuse/SPD-seen-val-replacement-training-priority-evidence-current.json": "cc9dc13aef23e4790a1f3796a8827ca7d80a12fc68f00f56e606ebdfff18c24e"
+  },
+  "syntax_valid": true,
+  "integrated_into_dispatcher": false,
+  "executed": false,
+  "approval_to_retry_failed_continuation": false,
+  "preserved_gates": [
+    "Original input and model admission",
+    "Duplicate task prevention",
+    "Physical GPU overlap and runtime resource admission",
+    "Failure preservation and no automatic retry"
+  ],
+  "dispatch_wrapper_sha256": "933e6b6dfa3595e0dc79baf233d07a417583c1877c053de6d9e0ee445989450a",
+  "wrapper_syntax_valid": true,
+  "original_dispatcher_loaded_by_exact_SHA": true,
+  "only_priority_function_replaced": false,
+  "execute_requires_explicit_bound_approval": true,
+  "changed_functions": [
+    "native_v2_training_priority",
+    "snapshot candidate A100 filter"
+  ],
+  "hardware_policy": "Preserve original task A100 restriction; original physical overlap snapshot runs before filtering; both initial and fresh checks use filter",
+  "all_idle_user_authorization_not_used_to_relax_original_task_contract": true
+}

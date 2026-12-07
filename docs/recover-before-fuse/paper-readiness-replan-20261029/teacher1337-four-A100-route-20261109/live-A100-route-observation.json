@@ -1,0 +1,53 @@
+{
+  "at": "2026-11-09T10:55:38.197580+08:00",
+  "eligible_candidates": [
+    "10.100.34.18-A100:gpu4,5,6,7"
+  ],
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-11-09T02:55:10.874133+00:00",
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "093d4a5b3d874ae1b51811faac07cb87",
+        "last_iteration": 0,
+        "name": "sam3_infer_roadside_panyu_20261104",
+        "running_time": 436684000
+      },
+      "last_activity_time": "2026-11-09T02:55:35.061717+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-11-09T02:55:08.242186+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "queue_empty": true,
+  "whole_worker_queue_empty": true,
+  "inside_container_resources_not_yet_verified": true,
+  "task_created": false
+}

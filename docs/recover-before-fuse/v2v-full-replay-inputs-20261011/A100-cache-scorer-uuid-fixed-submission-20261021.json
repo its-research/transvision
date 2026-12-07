@@ -1,0 +1,120 @@
+{
+  "created_at": "2026-10-21T00:33:16.702855+00:00",
+  "task_id": "644720b18626441f8949838e9c9729a9",
+  "status": "queued",
+  "expected_worker": "10.100.34.18-A100:gpu4,5,6,7",
+  "queue_id": "9350f33af13a448da8339eb7bea52fdf",
+  "recipe": {
+    "bootstrap_sha256": "bb4f1ef5bc2d13452e66aa12db806416bcc23b97a951247d9bf3933844810107",
+    "qualification_plan": {
+      "bytes": 1289480,
+      "sha256": "14059d6aac8dad3c84b385b98c0c70241caccade93bf070561070b19faba3143"
+    },
+    "runtime_dependencies": {
+      "bytes": 62639311,
+      "sha256": "070fb618b8bc09a711a1b5d54ad4da920651fcdfbe4e3a186e3b9801949ada89"
+    },
+    "dependency_members": {
+      "runtime-wheels/cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+        "bytes": 221822,
+        "sha256": "c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf",
+        "distribution": "cffi",
+        "version": "2.1.1"
+      },
+      "runtime-wheels/cryptography-46.0.3-cp311-abi3-manylinux_2_28_x86_64.whl": {
+        "bytes": 4482541,
+        "sha256": "a2c0cd47381a3229c403062f764160d57d4d175e022c1df84e168c6251a22eec",
+        "distribution": "cryptography",
+        "version": "46.0.3"
+      },
+      "runtime-wheels/numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+        "bytes": 17950613,
+        "sha256": "675d61ffbfa78604709862923189bad94014bef562cc35cf61d3a07bba02a7ed",
+        "distribution": "numpy",
+        "version": "1.26.4"
+      },
+      "runtime-wheels/pycparser-3.0-py3-none-any.whl": {
+        "bytes": 48172,
+        "sha256": "b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992",
+        "distribution": "pycparser",
+        "version": "3.0"
+      },
+      "runtime-wheels/scipy-1.14.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+        "bytes": 40849331,
+        "sha256": "8f9ea80f2e65bdaa0b7627fb00cbeb2daf163caa015e59b7516395fe3bd1e066",
+        "distribution": "scipy",
+        "version": "1.14.1"
+      }
+    },
+    "dependency_pins": {
+      "numpy": "1.26.4",
+      "scipy": "1.14.1",
+      "cryptography": "46.0.3",
+      "cffi": "2.1.1",
+      "pycparser": "3.0"
+    },
+    "dependency_import_sha256": {
+      "cffi": "c47b2db28c5f197e242d4dd4af95b7ebb0da65763fc76972cafd06f93e942cda",
+      "cryptography": "9ad86e52b4dde0544e0a9518ad322a863cfab3a4fd763019ad5ee7675a0c9b6a",
+      "numpy": "22cd1535fa14d74ef6f457cca149ffdc80875f460be313b8f895273f78bc402e",
+      "pycparser": "a6156247202e52682a13890d99a0aaa66e56544048bf351215aa41bf85d7df1a",
+      "scipy": "099cd64551527a8f4c4dd5488fbf7f441d4dd877bb2632807fd4e1dd0a642eb8"
+    }
+  },
+  "input_assets": {
+    "qualification-plan": {
+      "bytes": 1289480,
+      "sha256": "14059d6aac8dad3c84b385b98c0c70241caccade93bf070561070b19faba3143"
+    },
+    "cache-archive": {
+      "bytes": 96379528,
+      "sha256": "4cb6b7e3a8b2efbe7c954e7fe5d6b0526fd464bc1a4eedcf9968ddc844aeb95d"
+    },
+    "source-metadata": {
+      "bytes": 1420707,
+      "sha256": "6056c501a274c7c1f942259fc3da813b727703d3460e5458977f55516858fa91"
+    },
+    "runtime-dependencies": {
+      "bytes": 62639311,
+      "sha256": "070fb618b8bc09a711a1b5d54ad4da920651fcdfbe4e3a186e3b9801949ada89"
+    }
+  },
+  "capacity": {
+    "checked_at": "2026-10-21T00:37:02.781876+00:00",
+    "overlapping_workers": [
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "age_seconds": 1.609596
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "age_seconds": 22.133458
+      }
+    ]
+  },
+  "previous_failed_task_preserved": "df06f22b33a641a288b49104b4df266a",
+  "retry_authority": {
+    "approved_once": true,
+    "answer": "\u6279\u51c6 UUID \u4fee\u590d\u91cd\u8dd1\u4e00\u6b21",
+    "question_item_id": "call_65cead5d961f41efa42f72148b436839",
+    "recorded_at": "2026-10-21T00:33:08.028460+00:00",
+    "previous_failed_task": "df06f22b33a641a288b49104b4df266a",
+    "qualification_plan_sha256": "14059d6aac8dad3c84b385b98c0c70241caccade93bf070561070b19faba3143",
+    "bootstrap_sha256": "bb4f1ef5bc2d13452e66aa12db806416bcc23b97a951247d9bf3933844810107",
+    "runtime_dependencies_sha256": "070fb618b8bc09a711a1b5d54ad4da920651fcdfbe4e3a186e3b9801949ada89",
+    "automatic_further_retry": false,
+    "CPU_preflight_retry_authorized": false
+  },
+  "pip_requirements": "clearml==2.1.2\nnumpy==1.26.4\nscipy==1.14.1\ncryptography==46.0.3\ncffi==2.1.1\npycparser==3.0",
+  "automatic_retry_allowed": false,
+  "branch_state_executed": false,
+  "scientific_acceptance": false,
+  "scope": "new frozen cache/scorer prefix qualification, 108 events; no tracker",
+  "uploaded_assets": [
+    "qualification-plan",
+    "cache-archive",
+    "source-metadata",
+    "runtime-dependencies"
+  ],
+  "enqueued_at": "2026-10-21T00:37:02.933651+00:00"
+}

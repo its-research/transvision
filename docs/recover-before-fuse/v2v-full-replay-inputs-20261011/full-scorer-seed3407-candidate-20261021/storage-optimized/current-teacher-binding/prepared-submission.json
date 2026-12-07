@@ -1,0 +1,185 @@
+{
+  "scope": "seed3407 official_test complete scorer; 5979 events; no tracker",
+  "seed": 3407,
+  "recipe": {
+    "bootstrap_sha256": "0d5325c2236ea37d0888954c38d6487366077a7f5d6358430ef786c6e9d4e426",
+    "qualification_plan": {
+      "bytes": 1290353,
+      "sha256": "f962eeafd1e55a2820315302c68161d1aab73f3e21456923ef1a208c0f34e57b"
+    },
+    "runtime_dependencies": {
+      "bytes": 62639311,
+      "sha256": "070fb618b8bc09a711a1b5d54ad4da920651fcdfbe4e3a186e3b9801949ada89"
+    },
+    "dependency_members": {
+      "runtime-wheels/cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+        "bytes": 221822,
+        "sha256": "c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf",
+        "distribution": "cffi",
+        "version": "2.1.1"
+      },
+      "runtime-wheels/cryptography-46.0.3-cp311-abi3-manylinux_2_28_x86_64.whl": {
+        "bytes": 4482541,
+        "sha256": "a2c0cd47381a3229c403062f764160d57d4d175e022c1df84e168c6251a22eec",
+        "distribution": "cryptography",
+        "version": "46.0.3"
+      },
+      "runtime-wheels/numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+        "bytes": 17950613,
+        "sha256": "675d61ffbfa78604709862923189bad94014bef562cc35cf61d3a07bba02a7ed",
+        "distribution": "numpy",
+        "version": "1.26.4"
+      },
+      "runtime-wheels/pycparser-3.0-py3-none-any.whl": {
+        "bytes": 48172,
+        "sha256": "b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992",
+        "distribution": "pycparser",
+        "version": "3.0"
+      },
+      "runtime-wheels/scipy-1.14.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+        "bytes": 40849331,
+        "sha256": "8f9ea80f2e65bdaa0b7627fb00cbeb2daf163caa015e59b7516395fe3bd1e066",
+        "distribution": "scipy",
+        "version": "1.14.1"
+      }
+    },
+    "dependency_pins": {
+      "numpy": "1.26.4",
+      "scipy": "1.14.1",
+      "cryptography": "46.0.3",
+      "cffi": "2.1.1",
+      "pycparser": "3.0"
+    },
+    "dependency_import_sha256": {
+      "cffi": "c47b2db28c5f197e242d4dd4af95b7ebb0da65763fc76972cafd06f93e942cda",
+      "cryptography": "9ad86e52b4dde0544e0a9518ad322a863cfab3a4fd763019ad5ee7675a0c9b6a",
+      "numpy": "22cd1535fa14d74ef6f457cca149ffdc80875f460be313b8f895273f78bc402e",
+      "pycparser": "a6156247202e52682a13890d99a0aaa66e56544048bf351215aa41bf85d7df1a",
+      "scipy": "099cd64551527a8f4c4dd5488fbf7f441d4dd877bb2632807fd4e1dd0a642eb8"
+    }
+  },
+  "upload_files": {
+    "qualification-plan": "/Volumes/Data/test/recover-before-fuse/v2v3407-A100-complete-scorer-storage-payload-20261021/plan.json",
+    "cache-archive": "/Volumes/Data/test/recover-before-fuse/v2v3407-A100-scorer-cache-20261021/official-test-cache.tar.gz",
+    "source-metadata": "/Volumes/Data/test/recover-before-fuse/v2v3407-A100-complete-scorer-storage-payload-20261021/source-metadata.tar.gz",
+    "runtime-dependencies": "/Volumes/Data/test/recover-before-fuse/V2V-A100-scorer-runtime-wheels-20261021/runtime-dependencies.tar.gz"
+  },
+  "input_assets": {
+    "qualification-plan": {
+      "bytes": 1290353,
+      "sha256": "f962eeafd1e55a2820315302c68161d1aab73f3e21456923ef1a208c0f34e57b"
+    },
+    "cache-archive": {
+      "bytes": 92902688,
+      "sha256": "fb3a6803b43152e50c19f5890a098616b23f507d59b249d9e33f66a86aca34c2"
+    },
+    "source-metadata": {
+      "bytes": 1422380,
+      "sha256": "ac486f110d8b14f2c4ab07c83ce3e05edc8da10421fe30d1181fc69bfaf945ba"
+    },
+    "runtime-dependencies": {
+      "bytes": 62639311,
+      "sha256": "070fb618b8bc09a711a1b5d54ad4da920651fcdfbe4e3a186e3b9801949ada89"
+    }
+  },
+  "bootstrap_path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/current-teacher-binding/bootstrap_complete_scorer.py",
+  "expected_worker": "10.100.34.18-A100:gpu4,5,6,7",
+  "expected_GPU_UUIDs": [
+    "GPU-4c2f5864-985f-a768-63f4-8e018a8722fb",
+    "GPU-decfb0b5-3433-6a46-d51f-e3e295928133",
+    "GPU-fb345e2e-e231-9037-fbd3-ba0218db9997",
+    "GPU-fca4bf43-c561-4454-5a83-74680cf58784"
+  ],
+  "storage_contract": {
+    "score_format": "gzip-jsonl-v1",
+    "transport_release_after_full_restore_verification": true,
+    "conservative_required_free_bytes": 471012419565,
+    "teacher_reserve_bytes": 454501766510,
+    "RAM_floor_bytes": 68719476736,
+    "compression_savings_assumed_for_admission": false,
+    "extra_storage_metadata_allowance_bytes": 16777216
+  },
+  "checkpoint_qualification_sha256": "4b9a9a9c90d9af17e8d525a17b557e7dfb6932133a8e7ed785923d9d9e4ee5b3",
+  "model_binding": {
+    "checkpoint_sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3",
+    "weights_sha256": "19793aad025d4d74e07f616bead8fd3a28b46ceb6f251dc739ab9d7180b3df53",
+    "weights_archive": {
+      "task": "2a656949ec7c4b799a934aa2d47df3d2",
+      "key": "identity-training",
+      "bytes": 123224521,
+      "sha256": "4d1c491a622547f7c350ecf0e912e32348fbd4fd7ef2273df099ade5b7c687d8"
+    }
+  },
+  "preparation_evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/A100-complete-scorer-storage-payload-seed3407-20261021.json",
+      "bytes": 857,
+      "sha256": "d320a663cb217914c9800eec3a4632087016f751fd35078edcd52ccd76a87417"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/storage-entry-pins.json",
+      "bytes": 692,
+      "sha256": "7ba67f245a8a809b6b1370d55d677bc69d0ab6ced0e9b00453b1cdfd336c4269"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/local-restoration-import-control.json",
+      "bytes": 10413,
+      "sha256": "0222eaa8d0059a11b5476b50455900f5c6dfb39930eb5811867fca4b521768c5"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/full-weight-restoration-readback.json",
+      "bytes": 1126,
+      "sha256": "d082a07acb6008c499b5773cf5e1f895d3496beb82e6610cc946c224850bf1dc"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/storage-only-transform-evidence.json",
+      "bytes": 548,
+      "sha256": "931995f4e08763ba6bee2b310133b3ece09d1e37a8ff9d16f1449337bbe7c402"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/terminal-case-join-controls-20261021.json",
+      "bytes": 1167,
+      "sha256": "81bb0a0f4c9bc4b9a36149f7a27db8db7c374ce5b06495e6b729c92bf0af9d04"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-candidate-20261021/replacement-admission-20261021/prepared-submission.json",
+      "bytes": 4411,
+      "sha256": "06f3984424d3a69b63c7275032749926c81433c3a1fd2dd753ccc7cf2bc54826"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/current-teacher-binding/binding-evidence.json",
+      "bytes": 1492,
+      "sha256": "decbf4a04ade35a18aeb6abd4536d625e47561a2bc3df14afd3ff7ee34407d3f"
+    }
+  ],
+  "serial_resource_order": [
+    2027,
+    1337,
+    3407
+  ],
+  "observed_resource_predecessor": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+  "resource_predecessor_is_scientific_qualification": false,
+  "pending_launch_conditions": [
+    "Collect current scorer terminal outputs and investigate any new failure without automatic retry",
+    "Resolve exact preceding task and check no existing attempt for this plan before creation",
+    "Fresh four/eight worker physical intersection and GPU process checks; preserve teacher",
+    "Fresh CPU RAM disk coexistence and GPU memory admission bound to this plan",
+    "Verify Linux x86_64 Python3.12 torch2.6.0+cu124 and actual offline dependency imports",
+    "Confirm applicable authority; preserve separate branch-state and tracker authorization gates",
+    "Revalidate all sealed inputs and read back every uploaded artifact before enqueue",
+    "Recheck current teacher task identity and physical GPU binding at dispatch; this prepared binding is not live admission"
+  ],
+  "prepared_only": true,
+  "task_created": false,
+  "resource_admitted": false,
+  "dispatch_ready": false,
+  "automatic_retry": false,
+  "scientific_acceptance": false,
+  "numeric_tolerance": {
+    "atol": 0.0001,
+    "rtol": 0.0001
+  },
+  "teacher_modified": false,
+  "running_scorer_modified": false,
+  "coexisting_teacher_task": "75f081a82a3a4d4eb115437c2e27e69c"
+}

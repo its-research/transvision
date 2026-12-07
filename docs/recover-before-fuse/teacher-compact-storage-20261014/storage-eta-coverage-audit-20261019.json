@@ -1,0 +1,30 @@
+{
+  "observed_at": "2026-10-19T01:22:20.937324+00:00",
+  "kind": "local_eta_coverage_audit",
+  "tests_passed": 22,
+  "source_sha256": {
+    "run_virtual_teacher_storage_eta_candidate.py": "b732141cfdbe59291daeb786404d8a414ac3f34dacc9fade503b9f962cbe2769",
+    "compact_verified_pages_eta_candidate.py": "c23e8a0e315e3fb34bfd2a49146d5bfe87f939fe7d10a88eaeb2c941d97adb5a",
+    "test_compaction_eta_candidate.py": "766715abf0bf729f7189a47c6d43c7f4d37b1bf7bb52f592e8d3f410877a9b24"
+  },
+  "added_observation": [
+    "gzip index construction",
+    "independent table digests",
+    "source and compact table digests",
+    "compact schema finalization",
+    "compact SQLite integrity",
+    "payload size scans",
+    "compact output SHA",
+    "scratch SHA before release"
+  ],
+  "unknown_totals_remain_explicit": true,
+  "validation_scope": "Synthetic SQLite and codec parity with mocked transport and disk admission; runner syntax only",
+  "remaining": [
+    "Full entry Linux validation",
+    "Conditional runtime guard and admitted source pins",
+    "Reliable integrity-work ETA remains unknown; periodic observation is not actual progress"
+  ],
+  "deployment_ready": false,
+  "remote_mutation": false,
+  "scientific_acceptance": false
+}

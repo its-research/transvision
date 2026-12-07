@@ -1,0 +1,48 @@
+{
+  "execution": {
+    "started_UTC": "2026-11-03T15:21:16.259257+00:00",
+    "finished_UTC": "2026-11-03T15:21:20.212642+00:00",
+    "exit_code": 0,
+    "sources": {
+      "logical_state_bank.py": {
+        "bytes": 3344,
+        "sha256": "8d21522ab34cda4887d81eba8484f089c1dc847fa2c4f9840f8c5f54c0809e04"
+      },
+      "check_torch_logical_state_bank.py": {
+        "bytes": 8631,
+        "sha256": "51d09af11b8b512198dea902696c310c56053de2266f8a30bbf10eacd424aa8e"
+      }
+    },
+    "image": "sha256:85525aefed5d9a5d5f6d72d7853f1a9ba3744206c889c767a8dfac8202c1d2ab",
+    "container": "rbf-fourcard-state-bank-software-20261103",
+    "container_state": {
+      "Status": "exited",
+      "Running": false,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 0,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-11-03T15:21:16.31120426Z",
+      "FinishedAt": "2026-11-03T15:21:20.139474264Z"
+    },
+    "stdout_tail": "\n==========\n== CUDA ==\n==========\n\nCUDA Version 11.8.0\n\nContainer image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n\nThis container image and its contents are governed by the NVIDIA Deep Learning Container License.\nBy pulling and using the container, you accept the terms and conditions of this license:\nhttps://developer.nvidia.com/ngc/nvidia-deep-learning-container-license\n\nA copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.\n\n{\"torch\": \"1.9.1+cu111\", \"controls_passed\": true, \"cases\": 2, \"full_SparseCoop_four_card_qualified\": false}\n",
+    "stderr_tail": "",
+    "source_files_unchanged": true,
+    "real_SparseCoop_or_dataset_or_weights_executed": false,
+    "new_resource_caps": false,
+    "CUDA_disabled": false,
+    "container_and_outputs_preserved": true,
+    "original_Torch113_runtime_qualified": false,
+    "automatic_retry": false
+  },
+  "passed": true,
+  "report_bytes": 1149,
+  "report_sha256": "b6b3c17887977d5fde467c54fb7bced1ade9c7a3c499da07a08db7b88198331a",
+  "saved_check": {
+    "saved_reverse_SHA_verified": true,
+    "sha256": "b6b3c17887977d5fde467c54fb7bced1ade9c7a3c499da07a08db7b88198331a"
+  }
+}

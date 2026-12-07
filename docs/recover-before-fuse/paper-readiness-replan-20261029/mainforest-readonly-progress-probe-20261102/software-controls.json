@@ -1,0 +1,28 @@
+{
+  "checks": [
+    "valid exact attempt with strict source chain and filtered metadata",
+    "reject altered attempt_id",
+    "reject altered sequence",
+    "reject altered previous_sha256",
+    "reject altered sha256",
+    "reject altered record",
+    "partial current append remains explicit",
+    "no complete line never fabricates progress",
+    "reject unsafe path /tmp/other",
+    "reject unsafe path ../outside",
+    "symlink rejected",
+    "oversize evidence not silently truncated",
+    "foreign task identity rejected",
+    "ambiguous JSON rejected",
+    "ambiguous JSON rejected",
+    "fixture source bytes unchanged by diagnostic reads",
+    "absent workspace stays unknown",
+    "no GPU proc subprocess or environment masking interface"
+  ],
+  "count": 18,
+  "probe_sha256": "a309d5f118350c186f4a0791d64c66679e4954e665d2d28863a1fd9fd00ecaac",
+  "probe_bytes": 5391,
+  "actual_API_calls": 0,
+  "actual_target_workspace_read": false,
+  "model_or_GPU_executed": false
+}

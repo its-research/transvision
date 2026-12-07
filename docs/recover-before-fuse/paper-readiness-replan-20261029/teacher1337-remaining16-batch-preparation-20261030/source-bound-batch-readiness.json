@@ -1,0 +1,1677 @@
+{
+  "at": "2026-10-30T10:21:52.285096+08:00",
+  "kind": "teacher1337_remaining16_source_bound_batch_preparation_only_v1",
+  "source_preparation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining18-frozen-plan-schedule-model-preparation-20261030T071304.json",
+    "bytes": 95266,
+    "sha256": "a64244a2360b85e1e1fbea309283a1a996e3d095fdef4ab4bf93da626c47032c"
+  },
+  "storage_manifest": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/remaining17-source-bound-storage-preparation.json",
+    "bytes": 28683,
+    "sha256": "ae8c81deac1cc867ab056281352b918fb4d60a1b476dfd20d6e00bbefa2c072b"
+  },
+  "qualified_index": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/original1337-ten-targets-ten-factors-current-source-join-20261028.json",
+    "bytes": 53220,
+    "sha256": "34464ca10fed71e3b1042553511d978261aa8efc87491c6ffd96a27036936f59"
+  },
+  "excluded_existing_once_scopes": [
+    "0055",
+    "0029"
+  ],
+  "exclusion_reason": "0055 approved first attempt already running;0029 separately conditionally approved. Neither may be duplicated by this prospective batch.",
+  "sequences": 16,
+  "events": 2838,
+  "factor_rows": 101338,
+  "rows": [
+    {
+      "sequence": "0004",
+      "source_rank": 3,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 201,
+      "factor_rows": 10797,
+      "database": {
+        "archive_member": "rank-3/0004/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank3-source-once-20261028/original/0004/sequence-0.sqlite",
+        "bytes": 24770789376,
+        "sha256": "35301017fe30f99b07a314e9a34b7fe010e0577d2d0a2307c6135a7bcc61e0ea"
+      },
+      "event_schedule_SHA": "8684c86c9587dbacb70dab33d1dc030bddfc586128462cf820845393dda8c441",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank3-source-once-20261028/complete-source-readback.json",
+        "bytes": 23975,
+        "sha256": "fcc6eda706e37506e32ad89e0ba3a4a243bd56593642620a72b7879b9054d11e"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0004/preparation.json",
+        "bytes": 5606,
+        "sha256": "c67bad334525f2d9efe8654eb5b93756566a98b3dc779eadba6574e9a389e9fa"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0005",
+      "source_rank": 4,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 204,
+      "factor_rows": 12287,
+      "database": {
+        "archive_member": "rank-4/0005/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/original/0005/sequence-0.sqlite",
+        "bytes": 23211458560,
+        "sha256": "dbf60ea78d770bd0213f9d21383c3ca5bf3ccaf0c3a7234e037cbf1340645bf7"
+      },
+      "event_schedule_SHA": "1cbe2e048edbda9cd103e1244f57e03f13f6fb8d2a7744099293e374c1d161d0",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/complete-source-readback.json",
+        "bytes": 29236,
+        "sha256": "e2d9e88ea766e19f6c75a147c58da5d0316733cd2246d79236f55abb1e610758"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0005/preparation.json",
+        "bytes": 5606,
+        "sha256": "73782a23baad7b4a52cf4e93796947d39072afaa39bdc5f893d33de10bdec61f"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0008",
+      "source_rank": 5,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 196,
+      "factor_rows": 10579,
+      "database": {
+        "archive_member": "rank-5/0008/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/original/0008/sequence-0.sqlite",
+        "bytes": 16872001536,
+        "sha256": "d73cec89ad4ac6998cc3fd105394501d7b11be6c4ed3d1816293be1da35201c2"
+      },
+      "event_schedule_SHA": "67b87dd943c5795a37915813b5a5d826da9666d17648d4a201692c0a13e70696",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/complete-source-readback.json",
+        "bytes": 23975,
+        "sha256": "dcdd77a0433af1277c7d5ae94169935f8e542c187f7efc9c5fe247a865e2c473"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0008/preparation.json",
+        "bytes": 5605,
+        "sha256": "06cb0497d676c02a8e25b8595cf5ff5b6ef0f7ed6e76b86a0a68626a3c224b10"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0016",
+      "source_rank": 7,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 143,
+      "factor_rows": 3469,
+      "database": {
+        "archive_member": "rank-7/0016/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-observed-retry-once-20261029/original/0016/sequence-0.sqlite",
+        "bytes": 8301051904,
+        "sha256": "b8310095a9cfac68b60a82dcaaefbdb6282b6df48e79242c933f1b2488130c6a"
+      },
+      "event_schedule_SHA": "9a44888eddc134b3b7052e4b3af5c3604ee3c274e9e23809f9fb38dff8caa87f",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-observed-retry-once-20261029/complete-source-readback.json",
+        "bytes": 29736,
+        "sha256": "bd70bfb46ba55ed9e456ff7de6bf685c800cc0ae6b7caa6361d30f0d85fc96f0"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0016/preparation.json",
+        "bytes": 5736,
+        "sha256": "d516a5176da8a1a8425a0ab93206e3f62c5276eec4c2092fc2d54682a4feacc6"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0025",
+      "source_rank": 3,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 172,
+      "factor_rows": 3936,
+      "database": {
+        "archive_member": "rank-3/0025/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank3-source-once-20261028/original/0025/sequence-0.sqlite",
+        "bytes": 8603213824,
+        "sha256": "749ea0db5e61af16f8f8e2b0c1402f18d1ab7498f2a69a60cd4aa20cd096cc87"
+      },
+      "event_schedule_SHA": "6f9bd65cca7a7c07060f1b38d501bbc242828dfb2f77eb1343f5c268d7f48e2c",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank3-source-once-20261028/complete-source-readback.json",
+        "bytes": 23975,
+        "sha256": "fcc6eda706e37506e32ad89e0ba3a4a243bd56593642620a72b7879b9054d11e"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0025/preparation.json",
+        "bytes": 5602,
+        "sha256": "c41d5c2453ed7f4250484b9a51e91d36da9644d959e524800b3bd980e7e0ccee"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0033",
+      "source_rank": 7,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 189,
+      "factor_rows": 3679,
+      "database": {
+        "archive_member": "rank-7/0033/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-observed-retry-once-20261029/original/0033/sequence-0.sqlite",
+        "bytes": 8610492416,
+        "sha256": "a5f9761d15d356956e397462000b5e8b749e996de48a4a53f2b3cd8f23e07986"
+      },
+      "event_schedule_SHA": "264e8552ba490545f10ab87156382857ccdc15b173be3d01891eeaeb0d47d4cd",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-observed-retry-once-20261029/complete-source-readback.json",
+        "bytes": 29736,
+        "sha256": "bd70bfb46ba55ed9e456ff7de6bf685c800cc0ae6b7caa6361d30f0d85fc96f0"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0033/preparation.json",
+        "bytes": 5737,
+        "sha256": "73a69779c07322464fc2e5fcb60b9a445dd001c33c868e1147bf91075dbe95dd"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0040",
+      "source_rank": 4,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 193,
+      "factor_rows": 2633,
+      "database": {
+        "archive_member": "rank-4/0040/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/original/0040/sequence-0.sqlite",
+        "bytes": 11753988096,
+        "sha256": "2c1cb1a97c789035d961ac5442cdf933c957c483e1a5710e7a710feedbd1d41e"
+      },
+      "event_schedule_SHA": "cea38ad2e006cf59b9278c56f3272306a1c4fbb307513b69f89bf4e8f43d99ed",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/complete-source-readback.json",
+        "bytes": 29236,
+        "sha256": "e2d9e88ea766e19f6c75a147c58da5d0316733cd2246d79236f55abb1e610758"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0040/preparation.json",
+        "bytes": 5604,
+        "sha256": "7d1f3e7720b9ade8ffed70350649a7064af57f60033c7d1e75999148fbb91625"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0041",
+      "source_rank": 5,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 169,
+      "factor_rows": 3072,
+      "database": {
+        "archive_member": "rank-5/0041/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/original/0041/sequence-0.sqlite",
+        "bytes": 9948676096,
+        "sha256": "2a1c9a078e15934f67a325d888f0be9e760cb1f62ab3616d64dc716519c3d52f"
+      },
+      "event_schedule_SHA": "54b1103452b6ada0d56a547d4e95d6329bc1e85e31ae3c5adae7ba2e4d1df9c2",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/complete-source-readback.json",
+        "bytes": 23975,
+        "sha256": "dcdd77a0433af1277c7d5ae94169935f8e542c187f7efc9c5fe247a865e2c473"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0041/preparation.json",
+        "bytes": 5601,
+        "sha256": "2951a58d241d9c4884be14fb6ac4be17348c0afd52e6c4f0756c5b3e7559ef91"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0048",
+      "source_rank": 7,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 153,
+      "factor_rows": 2672,
+      "database": {
+        "archive_member": "rank-7/0048/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-observed-retry-once-20261029/original/0048/sequence-0.sqlite",
+        "bytes": 8281284608,
+        "sha256": "3ab84a6526b22168709dc1eef43e0bcca632bd9accd10a5f4d06e7e03a08d8c9"
+      },
+      "event_schedule_SHA": "bb560d27c37d23ad793a52b36446363d2ac9a7faaa682d01911837f23ec06b05",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-observed-retry-once-20261029/complete-source-readback.json",
+        "bytes": 29736,
+        "sha256": "bd70bfb46ba55ed9e456ff7de6bf685c800cc0ae6b7caa6361d30f0d85fc96f0"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0048/preparation.json",
+        "bytes": 5736,
+        "sha256": "72b558cb7eac0a477a3a853eefdb0df01db62c432a43c640f7ecd43fc6a0687e"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0056",
+      "source_rank": 4,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 188,
+      "factor_rows": 4964,
+      "database": {
+        "archive_member": "rank-4/0056/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/original/0056/sequence-0.sqlite",
+        "bytes": 10785091584,
+        "sha256": "649a3b8dcf385ed1de56b8c450d7e2f0ae2ec320d5c25dae7ddcaebc5f5b6529"
+      },
+      "event_schedule_SHA": "39bfe9a7c088bc120d457044c15b1511a0db1fce7f14de97d125f0b5bf222501",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/complete-source-readback.json",
+        "bytes": 29236,
+        "sha256": "e2d9e88ea766e19f6c75a147c58da5d0316733cd2246d79236f55abb1e610758"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0056/preparation.json",
+        "bytes": 5604,
+        "sha256": "49d7e01c92228cb8f7caee89a7487834de22caafcd6e7d0302ff9ca10aa3bbf7"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0057",
+      "source_rank": 5,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 183,
+      "factor_rows": 5525,
+      "database": {
+        "archive_member": "rank-5/0057/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/original/0057/sequence-0.sqlite",
+        "bytes": 8153313280,
+        "sha256": "818ed20001b4040347cc54fc17e633b028bad44e427a88c32cc2f746daa06805"
+      },
+      "event_schedule_SHA": "e945409928b0ef40d8c5649157775b6c2a5f2b1bcf77ec1ee127529b56a81466",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/complete-source-readback.json",
+        "bytes": 23975,
+        "sha256": "dcdd77a0433af1277c7d5ae94169935f8e542c187f7efc9c5fe247a865e2c473"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0057/preparation.json",
+        "bytes": 5602,
+        "sha256": "3713f9e18b15f2a57e3b6bb06bfc3b3624c11a353ac0982a92cfaeb2014843a0"
+      },
+      "storage_state": "existing_storage_attempt_not_a_numeric_attempt",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0062",
+      "source_rank": 7,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 182,
+      "factor_rows": 7119,
+      "database": {
+        "archive_member": "rank-7/0062/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-observed-retry-once-20261029/original/0062/sequence-0.sqlite",
+        "bytes": 21497315328,
+        "sha256": "f06af1251803e37d23f9347eac66bef2faae66eee8d8827c4e8d0c7d9474fe9d"
+      },
+      "event_schedule_SHA": "69f6bcc26a34b2f3f8110fc8a11d2702b18cd1184d72d6ff1cc2f8c3c6d74f37",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-observed-retry-once-20261029/complete-source-readback.json",
+        "bytes": 29736,
+        "sha256": "bd70bfb46ba55ed9e456ff7de6bf685c800cc0ae6b7caa6361d30f0d85fc96f0"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0062/preparation.json",
+        "bytes": 5738,
+        "sha256": "10ddda25e02c081b801c89c1237f0b275ff2a0f529ceca07d48985b10455ba47"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0072",
+      "source_rank": 3,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 143,
+      "factor_rows": 6397,
+      "database": {
+        "archive_member": "rank-3/0072/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank3-source-once-20261028/original/0072/sequence-0.sqlite",
+        "bytes": 10155008000,
+        "sha256": "1bd68cdafc1d92708f52040caa816d7343396154a188fac467af217e65c80509"
+      },
+      "event_schedule_SHA": "666b9577cec4fb996667e2b4ff25a588439b813fe4dfc0d3e8a03f107dade897",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank3-source-once-20261028/complete-source-readback.json",
+        "bytes": 23975,
+        "sha256": "fcc6eda706e37506e32ad89e0ba3a4a243bd56593642620a72b7879b9054d11e"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0072/preparation.json",
+        "bytes": 5603,
+        "sha256": "acd4a1a384d3b697dfc8535115c44336ee3c91b549596699ba3504f67d0aa6da"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0080",
+      "source_rank": 7,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 145,
+      "factor_rows": 3218,
+      "database": {
+        "archive_member": "rank-7/0080/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-observed-retry-once-20261029/original/0080/sequence-0.sqlite",
+        "bytes": 8097853440,
+        "sha256": "61882de31ed998ffa75c25a3a9662d6798f7fa4f9406f7fd4dcf27a1561889a4"
+      },
+      "event_schedule_SHA": "edc3c079f411060be416c240c8e0a2cc2df3cc66dc52e612a85590528c82474e",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-observed-retry-once-20261029/complete-source-readback.json",
+        "bytes": 29736,
+        "sha256": "bd70bfb46ba55ed9e456ff7de6bf685c800cc0ae6b7caa6361d30f0d85fc96f0"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0080/preparation.json",
+        "bytes": 5735,
+        "sha256": "40228678fac0fb86a489be1af5b2e98677a727b557889a4f31e43f77c36765ee"
+      },
+      "storage_state": "storage_fidelity_collected",
+      "storage_complete_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0080/complete-storage-qualified-followup.json",
+        "bytes": 7578,
+        "sha256": "d12b1e530b4df752a0209d82f1d533ada834f969363f1ba584dcc8a30a024b35"
+      },
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0093",
+      "source_rank": 4,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 179,
+      "factor_rows": 9677,
+      "database": {
+        "archive_member": "rank-4/0093/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/original/0093/sequence-0.sqlite",
+        "bytes": 17145769984,
+        "sha256": "0857059d26e6030e93ab9515ac7a93bd722f9ee3ef468187e9e74f9924e0bf1d"
+      },
+      "event_schedule_SHA": "2a7c1e85819fcdc42c44df905c9f585d67e196deb051810cb8892688ddcd4c5a",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank4-source-once-20261028/complete-source-readback.json",
+        "bytes": 29236,
+        "sha256": "e2d9e88ea766e19f6c75a147c58da5d0316733cd2246d79236f55abb1e610758"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0093/preparation.json",
+        "bytes": 5604,
+        "sha256": "9a99272db1e54614b20aa9bfd6150a2554be12f82e14df09d5bd13e416238804"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    },
+    {
+      "sequence": "0094",
+      "source_rank": 5,
+      "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "events": 198,
+      "factor_rows": 11314,
+      "database": {
+        "archive_member": "rank-5/0094/sequence-0.sqlite",
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/original/0094/sequence-0.sqlite",
+        "bytes": 13268443136,
+        "sha256": "c20d9f46a970ac54e91d1ad5512f17c15adc23956abf137161ea571e312edee9"
+      },
+      "event_schedule_SHA": "1711d11994e39003b11996840052cb4d1d7b08aa6e4c05541fa3b249cef12bfa",
+      "original_model_binding": {
+        "candidate_protocol": "rbf-all-class-top64-v1",
+        "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+        "dataset": "spd",
+        "fit_split": "train",
+        "frozen_cache_identity": {
+          "calibration_sha256": "362e64b5942ecc15026f1d69539472fb995bea86050c4ffc0f718ea1f71f2db5",
+          "detector_checkpoint_sha256": {
+            "infrastructure-side": "137636f793821c4744f95f7e26231bb8e888d4a7139477b258a135b4a163fdc0",
+            "vehicle-side": "84c301e1f780b4f9489f407485af2335d71fba36e8887d5d29098b62616dba8e"
+          },
+          "feature_checkpoint_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "feature_method": "imagenet-r50-c5-roialign3-mean16x128-l2-v1"
+        },
+        "model_sha256": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+        "seed": 1337
+      },
+      "original_configuration": {
+        "allocation": "teacher",
+        "backend": "exclusive_root_partition_regions_v1",
+        "history_features": true,
+        "limits": {
+          "coverage_admission_version": 1,
+          "frontier_completions_per_component": 1,
+          "max_components": 4096,
+          "max_decision_nodes": 4096,
+          "max_events": 100000,
+          "max_member_rows": 1000000,
+          "max_new_observations": 256,
+          "max_observations": 100000,
+          "max_prefix_nodes": 500000,
+          "max_total_cache_entries": 8192,
+          "max_total_frontier": 65536,
+          "max_total_prefix_nodes": 1000000,
+          "prefix_cache_entries": 4096,
+          "residual_partition_version": 1,
+          "sqlite_cache_kib": 8192
+        },
+        "method": "rbf",
+        "state": {
+          "action_budget": 256,
+          "action_frontier": 4096,
+          "active_limit": 4,
+          "birth_score": 0.3,
+          "candidate_protocol": "rbf-all-class-top64-v1",
+          "ci_weight": 0.5,
+          "component_mode": false,
+          "decision_mode": "all-legal-hamming",
+          "expansion_budget": 256,
+          "gate_distance_m": 8.0,
+          "max_age_us": 2000000,
+          "max_commits": 64,
+          "max_component_nodes": 128,
+          "max_components": 2048,
+          "max_discovered": 65536,
+          "max_frontier": 4096,
+          "max_model_regret": 1.0,
+          "max_nodes": 128,
+          "max_parent_gap_us": 2000000,
+          "max_replay_operations": 65536,
+          "max_total_discovered": 262144,
+          "max_total_frontier": 65536,
+          "paper_action_budget": 4096,
+          "paper_action_frontier": 8192,
+          "parent_limit": 8,
+          "potential_context": "auto",
+          "process_noise": 0.1,
+          "prune_score": 0.05,
+          "survival_per_second": 0.95,
+          "window_us": 2000000
+        }
+      },
+      "source_receipt": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/complete-source-readback.json",
+        "bytes": 23975,
+        "sha256": "dcdd77a0433af1277c7d5ae94169935f8e542c187f7efc9c5fe247a865e2c473"
+      },
+      "storage_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0094/preparation.json",
+        "bytes": 5606,
+        "sha256": "6e15c3d63328f11fe60e92c6d90e1befb5b3c05f998d6b877e3f6e8d852802e2"
+      },
+      "storage_state": "not_started",
+      "storage_complete_receipt": null,
+      "numeric_execution_authorized_by_this_document": false,
+      "complete_numeric_entry_prepared": false,
+      "new_attempt": false
+    }
+  ],
+  "semantic_ATOL_RTOL": [
+    1e-08,
+    1e-08
+  ],
+  "factor_ATOL_RTOL": [
+    0.0001,
+    0.0001
+  ],
+  "current_qualified_teacher_sequences": 10,
+  "all46_qualified": false,
+  "large_original_database_SHA_not_recomputed_in_metadata_join": true,
+  "future_fresh_resource_full_input_and_source_SHA_required": true,
+  "each_numeric_attempt_must_keep_original_six_oracles": true,
+  "remaining_missing": [
+    "complete and independently collect per-sequence lossless storage",
+    "prepare and qualify per-sequence frozen numerical entry plus independent terminal collector",
+    "specific numerical/staging authority for16 new scopes",
+    "fresh112resource and original input/model admission before each actual attempt"
+  ],
+  "numeric_execution": false,
+  "source_transfer": false,
+  "task_changes": 0,
+  "originals_deleted": false,
+  "entry": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining16-batch-preparation-20261030/build_source_bound_batch_readiness.py",
+    "bytes": 4741,
+    "sha256": "e35a8b4959bb463fc6be60b8fa9fe515eabc145bf38730ee37e2ceae394f4209"
+  }
+}

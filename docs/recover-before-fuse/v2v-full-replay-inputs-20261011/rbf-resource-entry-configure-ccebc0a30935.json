@@ -1,0 +1,39 @@
+{
+  "started_at": "2026-10-12T01:04:58.333792+00:00",
+  "unit": "rbf-resource-entry-configure-ccebc0a30935",
+  "request": {
+    "approval_pending": false,
+    "source_sha256": "9b4bcb79f7905290a821a104fa5b40ba87fad6b1bf88d3b65baef63c467e93e5",
+    "GPU_uuid": "GPU-68c03b8c-acc3-421c-0e7a-8da0bb9ad3fa",
+    "CPU_quota": 1,
+    "RAM_bytes": 2147483648,
+    "swap_bytes": 0,
+    "wall_seconds": 120,
+    "Torch_GPU_allocator_bytes": 1073741824,
+    "model_forward": false,
+    "forest_replay": false,
+    "automatic_retry": false,
+    "contract": {
+      "kind": "rbf_single_GPU_resource_runtime_v1",
+      "device": "cuda:0",
+      "gpu_uuid": "GPU-68c03b8c-acc3-421c-0e7a-8da0bb9ad3fa",
+      "warmup_events": 1,
+      "torch_threads": 1,
+      "torch_interop_threads": 1,
+      "OMP_NUM_THREADS": 1,
+      "OPENBLAS_NUM_THREADS": 1,
+      "forward_batch_protocol": "native_causal_frontier_one_call_at_a_time_v1",
+      "TF32": false,
+      "memory_target_percent": [
+        75,
+        80
+      ]
+    },
+    "explicit_user_authorization": "\u7528\u6237\u6279\u51c6\u9650\u5b9a\u914d\u7f6e\u63a2\u9488",
+    "authorized_at": "2026-10-12T01:04:58.306116+00:00"
+  },
+  "automatic_retry": false,
+  "exit_code": 0,
+  "stdout": "{\"hardware\": {\"device\": \"cuda:0\", \"GPU_uuid\": \"GPU-68c03b8c-acc3-421c-0e7a-8da0bb9ad3fa\", \"GPU_name\": \"NVIDIA GeForce RTX 3060\", \"GPU_total_memory_bytes\": 12490440704, \"torch_version\": \"2.4.1+cu121\", \"CUDA_version\": \"12.1\", \"torch_threads\": 1, \"torch_interop_threads\": 1, \"TF32_matmul\": false, \"TF32_cudnn\": false}, \"source_sha256\": \"9b4bcb79f7905290a821a104fa5b40ba87fad6b1bf88d3b65baef63c467e93e5\", \"configure_only\": true, \"full_module_dependency_qualification\": false, \"model_forward\": false, \"forest_replay\": false, \"cgroup_memory_peak_bytes\": 281673728}\n",
+  "stderr": "Running as unit: rbf-resource-entry-configure-ccebc0a30935.service; invocation ID: fd7b98ebb532405fab946166caf61f9d\nFinished with result: success\nMain processes terminated with: code=exited/status=0\nService runtime: 1.361s\nCPU time consumed: 1.269s\nMemory peak: 1.0M\nMemory swap peak: 0B\n"
+}

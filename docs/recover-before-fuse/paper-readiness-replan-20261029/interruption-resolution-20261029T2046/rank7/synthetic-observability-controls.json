@@ -1,0 +1,90 @@
+{
+  "kind": "rank7_terminal_observability_synthetic_controls_v1",
+  "passed": true,
+  "cases": [
+    {
+      "name": "connection_reset_with_good_stderr",
+      "exit_code": 1,
+      "primary_failure": {
+        "error_type": "ConnectionResetError",
+        "message": "synthetic source failure containing [REDACTED]",
+        "traceback": "Traceback (most recent call last):\n  File \"synthetic_candidate_wrapper\", line 75, in <module>\n  File \"/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/check_terminal_observation.py\", line 42, in operation\n    raise primary('synthetic source failure containing [REDACTED]')\nConnectionResetError: synthetic source failure containing [REDACTED]\n"
+      },
+      "stderr_failure": null,
+      "observed_counters_preserved": true,
+      "secret_values_redacted": true,
+      "source_terminal_written": true
+    },
+    {
+      "name": "connection_reset_plus_broken_stderr",
+      "exit_code": 1,
+      "primary_failure": {
+        "error_type": "ConnectionResetError",
+        "message": "synthetic source failure containing [REDACTED]",
+        "traceback": "Traceback (most recent call last):\n  File \"synthetic_candidate_wrapper\", line 75, in <module>\n  File \"/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/check_terminal_observation.py\", line 42, in operation\n    raise primary('synthetic source failure containing [REDACTED]')\nConnectionResetError: synthetic source failure containing [REDACTED]\n"
+      },
+      "stderr_failure": {
+        "error_type": "BrokenPipeError",
+        "message": "diagnostic stream unavailable",
+        "traceback": "Traceback (most recent call last):\n  File \"synthetic_candidate_wrapper\", line 44, in progress\n  File \"/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/check_terminal_observation.py\", line 15, in write\n    def write(self,value):raise self.error('diagnostic stream unavailable')\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nBrokenPipeError: diagnostic stream unavailable\n"
+      },
+      "observed_counters_preserved": true,
+      "secret_values_redacted": true,
+      "source_terminal_written": true
+    },
+    {
+      "name": "stdout_broken_pipe_plus_reset_stderr",
+      "exit_code": 1,
+      "primary_failure": {
+        "error_type": "BrokenPipeError",
+        "message": "synthetic source failure containing [REDACTED]",
+        "traceback": "Traceback (most recent call last):\n  File \"synthetic_candidate_wrapper\", line 75, in <module>\n  File \"/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/check_terminal_observation.py\", line 42, in operation\n    raise primary('synthetic source failure containing [REDACTED]')\nBrokenPipeError: synthetic source failure containing [REDACTED]\n"
+      },
+      "stderr_failure": {
+        "error_type": "ConnectionResetError",
+        "message": "diagnostic stream unavailable",
+        "traceback": "Traceback (most recent call last):\n  File \"synthetic_candidate_wrapper\", line 44, in progress\n  File \"/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/check_terminal_observation.py\", line 15, in write\n    def write(self,value):raise self.error('diagnostic stream unavailable')\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nConnectionResetError: diagnostic stream unavailable\n"
+      },
+      "observed_counters_preserved": true,
+      "secret_values_redacted": true,
+      "source_terminal_written": true
+    },
+    {
+      "name": "integrity_assertion_plus_broken_stderr",
+      "exit_code": 1,
+      "primary_failure": {
+        "error_type": "AssertionError",
+        "message": "synthetic source failure containing [REDACTED]",
+        "traceback": "Traceback (most recent call last):\n  File \"synthetic_candidate_wrapper\", line 75, in <module>\n  File \"/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/check_terminal_observation.py\", line 42, in operation\n    raise primary('synthetic source failure containing [REDACTED]')\nAssertionError: synthetic source failure containing [REDACTED]\n"
+      },
+      "stderr_failure": {
+        "error_type": "BrokenPipeError",
+        "message": "diagnostic stream unavailable",
+        "traceback": "Traceback (most recent call last):\n  File \"synthetic_candidate_wrapper\", line 44, in progress\n  File \"/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/check_terminal_observation.py\", line 15, in write\n    def write(self,value):raise self.error('diagnostic stream unavailable')\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nBrokenPipeError: diagnostic stream unavailable\n"
+      },
+      "observed_counters_preserved": true,
+      "secret_values_redacted": true,
+      "source_terminal_written": true
+    },
+    {
+      "name": "success_but_diagnostic_disconnected",
+      "exit_code": 0,
+      "primary_failure": null,
+      "stderr_failure": {
+        "error_type": "BrokenPipeError",
+        "message": "diagnostic stream unavailable",
+        "traceback": "Traceback (most recent call last):\n  File \"synthetic_candidate_wrapper\", line 44, in progress\n  File \"/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/check_terminal_observation.py\", line 15, in write\n    def write(self,value):raise self.error('diagnostic stream unavailable')\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nBrokenPipeError: diagnostic stream unavailable\n"
+      },
+      "observed_counters_preserved": true,
+      "secret_values_redacted": true,
+      "source_terminal_written": true
+    }
+  ],
+  "first_failure_cannot_be_overwritten": true,
+  "candidate_REMOTE_sha256": "adfe59bb33e376e366601afac8a6f65cbf606c3b90c6fd4025ba656738a06d5b",
+  "check_sha256": "3e48677e785a305307658411ca88e180599a4c2177931e65e2d35b3cfbf71175",
+  "SSH_HTTP_or_archive_executed": false,
+  "real_source_retry": false,
+  "original_rank7_root_cause_known": false,
+  "original_transmission_problem_fixed": false
+}

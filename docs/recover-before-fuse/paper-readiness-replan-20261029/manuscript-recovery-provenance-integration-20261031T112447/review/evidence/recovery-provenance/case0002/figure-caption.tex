@@ -1,0 +1,16 @@
+\caption{A fixed delayed-output observation in SPD train sequence0002, seed3407.
+At event3, the main and recovery-off runs select different C39 history classes,
+yet all 28 emitted predictions are byte-identical. At event4, C38 and C39 merge
+into C40: the main run emits 34 predictions and recovery-off emits 38, with two
+common track payloads differing in mean, covariance and score. Stored integer
+root paths, original hashes and committed event bytes were independently checked
+using recursive SQL. Each event4 class preserves its own event3 C39 projection;
+the main run also changes its selected C38 history. Panel B evaluates only the
+historical-support membership of these two recorded classes. Either original
+off-history clause excludes the recorded main class; singly removing one clause
+does not admit it. These cells are not counterfactual replay or posterior results.
+Cumulative factor commitments match over events0--5 and no old-row rescore is
+logged. This observational, failure-prefix comparison does not identify an
+isolated C39 causal effect, evaluate GT quality or establish a same-resource
+advantage or complete F/H acceptance.}
+\label{fig:fixed0002-delayed-output-guards}

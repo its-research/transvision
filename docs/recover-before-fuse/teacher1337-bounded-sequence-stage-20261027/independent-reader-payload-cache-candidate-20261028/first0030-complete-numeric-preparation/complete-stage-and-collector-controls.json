@@ -1,0 +1,40 @@
+{
+  "at": "2026-10-28T11:49:39.443104+08:00",
+  "actual_exact_stage_byte_loop_tests": [
+    {
+      "name": "exact_binary_and_empty_file",
+      "expected_success": true,
+      "observed_success": true
+    },
+    {
+      "name": "truncated_stream_rejected",
+      "expected_success": false,
+      "observed_success": false
+    },
+    {
+      "name": "wrong_SHA_rejected",
+      "expected_success": false,
+      "observed_success": false
+    },
+    {
+      "name": "unsafe_parent_rejected",
+      "expected_success": false,
+      "observed_success": false
+    },
+    {
+      "name": "negative_size_rejected",
+      "expected_success": false,
+      "observed_success": false
+    }
+  ],
+  "all5_tests_passed": true,
+  "actual_current_source_admission_block_passed": true,
+  "controller_SHA": "115db1744707c8fcb0ee7e7800ebcef16316b38f3b33ae69e7a28f806ba70542",
+  "collector_SHA": "c2510f76899ef1fdc10ab388c4d0018684351f30a8c0c2fa970a50472f39a972",
+  "entry_SHA": "b5e983f633c1170d072e586c038b642a01940a28bee4fb19ade0db6b60b7a476",
+  "contract_SHA": "e7bd51b14049154230771d45b2734ea9f14b57fb124f40d360e7d327f8a8f89a",
+  "source_stage_manifest_SHA": "efbeb69fafb37a2041ad58b6bdf89da2abefef1321d0da0ebe77922b025f601f",
+  "stage_files": 18,
+  "stage_bytes": 301841451,
+  "no_real_transfer_or_numeric_execution": true
+}

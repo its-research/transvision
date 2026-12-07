@@ -1,0 +1,825 @@
+{
+  "at": "2026-10-29T09:02:52.593020+08:00",
+  "task_id": "b102d97a7f324f06a3f7de7cd44fedb3",
+  "status": "completed",
+  "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+  "started": "2026-10-29 00:51:13.023000+00:00",
+  "completed": "2026-10-29 01:02:52.083000+00:00",
+  "wall_since_worker_started_seconds": 699.57002,
+  "CPU_boundary_completed_batches_visible": 64,
+  "last_log_timestamp": 1793235769118,
+  "structured": [
+    {
+      "timestamp": 1793235485793,
+      "data": {
+        "stage": "asset_SHA_passed",
+        "name": "frozen-runtime.tar.gz",
+        "bytes": 2392552132
+      }
+    },
+    {
+      "timestamp": 1793235485793,
+      "data": {
+        "stage": "asset_SHA_passed",
+        "name": "python-base-libraries.tar.gz",
+        "bytes": 53072125
+      }
+    },
+    {
+      "timestamp": 1793235485793,
+      "data": {
+        "stage": "asset_SHA_passed",
+        "name": "frozen-gcc11.tar.gz",
+        "bytes": 57566913
+      }
+    },
+    {
+      "timestamp": 1793235505927,
+      "data": {
+        "stage": "asset_SHA_passed",
+        "name": "native-model-inputs-20261024.tar",
+        "bytes": 1312972800
+      }
+    },
+    {
+      "timestamp": 1793235505927,
+      "data": {
+        "stage": "asset_SHA_passed",
+        "name": "native-model-inputs-20261024-manifest.json",
+        "bytes": 777519
+      }
+    },
+    {
+      "timestamp": 1793235505927,
+      "data": {
+        "stage": "asset_SHA_passed",
+        "name": "qualify_eight_rank.py",
+        "bytes": 3742
+      }
+    },
+    {
+      "timestamp": 1793235531055,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "tar",
+          "-xzf"
+        ],
+        "at": "2026-10-29T00:58:46.818221"
+      }
+    },
+    {
+      "timestamp": 1793235571216,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "tar",
+          "-xzf"
+        ],
+        "at": "2026-10-29T00:59:27.282153"
+      }
+    },
+    {
+      "timestamp": 1793235571216,
+      "data": {
+        "stage": "public_build_prerequisites_SHA_passed",
+        "members": 156
+      }
+    },
+    {
+      "timestamp": 1793235571216,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "tar",
+          "-xzf"
+        ],
+        "at": "2026-10-29T00:59:28.672295"
+      }
+    },
+    {
+      "timestamp": 1793235571216,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "tar",
+          "-xf"
+        ],
+        "at": "2026-10-29T00:59:29.769195"
+      }
+    },
+    {
+      "timestamp": 1793235576282,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "/tmp/rbf-sparse-eight-tosxes_u/compiler/usr/bin/g++",
+          "--version"
+        ],
+        "at": "2026-10-29T00:59:35.051674"
+      }
+    },
+    {
+      "timestamp": 1793235576282,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "/work/native-py38-venv/bin/python",
+          "-c"
+        ],
+        "at": "2026-10-29T00:59:35.054012"
+      }
+    },
+    {
+      "timestamp": 1793235581403,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "/work/native-py38-venv/bin/python",
+          "setup.py"
+        ],
+        "at": "2026-10-29T00:59:41.048301"
+      }
+    },
+    {
+      "timestamp": 1793235606600,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "/work/native-py38-venv/bin/python",
+          "-c"
+        ],
+        "at": "2026-10-29T01:00:06.303773"
+      }
+    },
+    {
+      "timestamp": 1793235621754,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "/work/native-py38-venv/bin/python",
+          "/tmp/rbf-sparse-eight-tosxes_u/boundary-candidate/compare_frozen_pipeline_boundary.py"
+        ],
+        "at": "2026-10-29T01:00:21.264202"
+      }
+    },
+    {
+      "timestamp": 1793235641976,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 0,
+        "batch": 0,
+        "completed_batches": 1
+      }
+    },
+    {
+      "timestamp": 1793235641976,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 0,
+        "batch": 1,
+        "completed_batches": 2
+      }
+    },
+    {
+      "timestamp": 1793235641976,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 0,
+        "batch": 2,
+        "completed_batches": 3
+      }
+    },
+    {
+      "timestamp": 1793235647038,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 0,
+        "batch": 3,
+        "completed_batches": 4
+      }
+    },
+    {
+      "timestamp": 1793235647038,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 1,
+        "batch": 0,
+        "completed_batches": 5
+      }
+    },
+    {
+      "timestamp": 1793235647038,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 1,
+        "batch": 1,
+        "completed_batches": 6
+      }
+    },
+    {
+      "timestamp": 1793235652100,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 1,
+        "batch": 2,
+        "completed_batches": 7
+      }
+    },
+    {
+      "timestamp": 1793235652100,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 1,
+        "batch": 3,
+        "completed_batches": 8
+      }
+    },
+    {
+      "timestamp": 1793235652100,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 2,
+        "batch": 0,
+        "completed_batches": 9
+      }
+    },
+    {
+      "timestamp": 1793235657176,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 2,
+        "batch": 1,
+        "completed_batches": 10
+      }
+    },
+    {
+      "timestamp": 1793235657176,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 2,
+        "batch": 2,
+        "completed_batches": 11
+      }
+    },
+    {
+      "timestamp": 1793235657176,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 2,
+        "batch": 3,
+        "completed_batches": 12
+      }
+    },
+    {
+      "timestamp": 1793235657176,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 3,
+        "batch": 0,
+        "completed_batches": 13
+      }
+    },
+    {
+      "timestamp": 1793235662272,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 3,
+        "batch": 1,
+        "completed_batches": 14
+      }
+    },
+    {
+      "timestamp": 1793235662272,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 3,
+        "batch": 2,
+        "completed_batches": 15
+      }
+    },
+    {
+      "timestamp": 1793235662272,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 3,
+        "batch": 3,
+        "completed_batches": 16
+      }
+    },
+    {
+      "timestamp": 1793235667335,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 4,
+        "batch": 0,
+        "completed_batches": 17
+      }
+    },
+    {
+      "timestamp": 1793235667335,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 4,
+        "batch": 1,
+        "completed_batches": 18
+      }
+    },
+    {
+      "timestamp": 1793235667335,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 4,
+        "batch": 2,
+        "completed_batches": 19
+      }
+    },
+    {
+      "timestamp": 1793235672382,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 4,
+        "batch": 3,
+        "completed_batches": 20
+      }
+    },
+    {
+      "timestamp": 1793235672382,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 5,
+        "batch": 0,
+        "completed_batches": 21
+      }
+    },
+    {
+      "timestamp": 1793235677495,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 5,
+        "batch": 1,
+        "completed_batches": 22
+      }
+    },
+    {
+      "timestamp": 1793235677495,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 5,
+        "batch": 2,
+        "completed_batches": 23
+      }
+    },
+    {
+      "timestamp": 1793235677495,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 5,
+        "batch": 3,
+        "completed_batches": 24
+      }
+    },
+    {
+      "timestamp": 1793235677495,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 6,
+        "batch": 0,
+        "completed_batches": 25
+      }
+    },
+    {
+      "timestamp": 1793235682556,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 6,
+        "batch": 1,
+        "completed_batches": 26
+      }
+    },
+    {
+      "timestamp": 1793235682556,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 6,
+        "batch": 2,
+        "completed_batches": 27
+      }
+    },
+    {
+      "timestamp": 1793235687630,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 6,
+        "batch": 3,
+        "completed_batches": 28
+      }
+    },
+    {
+      "timestamp": 1793235687630,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 7,
+        "batch": 0,
+        "completed_batches": 29
+      }
+    },
+    {
+      "timestamp": 1793235687630,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 7,
+        "batch": 1,
+        "completed_batches": 30
+      }
+    },
+    {
+      "timestamp": 1793235692833,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 7,
+        "batch": 2,
+        "completed_batches": 31
+      }
+    },
+    {
+      "timestamp": 1793235692833,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 7,
+        "batch": 3,
+        "completed_batches": 32
+      }
+    },
+    {
+      "timestamp": 1793235692833,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 0,
+        "batch": 0,
+        "completed_batches": 33
+      }
+    },
+    {
+      "timestamp": 1793235698271,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 0,
+        "batch": 1,
+        "completed_batches": 34
+      }
+    },
+    {
+      "timestamp": 1793235698271,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 0,
+        "batch": 2,
+        "completed_batches": 35
+      }
+    },
+    {
+      "timestamp": 1793235698271,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 0,
+        "batch": 3,
+        "completed_batches": 36
+      }
+    },
+    {
+      "timestamp": 1793235703394,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 1,
+        "batch": 0,
+        "completed_batches": 37
+      }
+    },
+    {
+      "timestamp": 1793235703394,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 1,
+        "batch": 1,
+        "completed_batches": 38
+      }
+    },
+    {
+      "timestamp": 1793235703394,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 1,
+        "batch": 2,
+        "completed_batches": 39
+      }
+    },
+    {
+      "timestamp": 1793235708461,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 1,
+        "batch": 3,
+        "completed_batches": 40
+      }
+    },
+    {
+      "timestamp": 1793235708461,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 2,
+        "batch": 0,
+        "completed_batches": 41
+      }
+    },
+    {
+      "timestamp": 1793235708461,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 2,
+        "batch": 1,
+        "completed_batches": 42
+      }
+    },
+    {
+      "timestamp": 1793235713510,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 2,
+        "batch": 2,
+        "completed_batches": 43
+      }
+    },
+    {
+      "timestamp": 1793235713510,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 2,
+        "batch": 3,
+        "completed_batches": 44
+      }
+    },
+    {
+      "timestamp": 1793235713510,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 3,
+        "batch": 0,
+        "completed_batches": 45
+      }
+    },
+    {
+      "timestamp": 1793235718589,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 3,
+        "batch": 1,
+        "completed_batches": 46
+      }
+    },
+    {
+      "timestamp": 1793235718589,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 3,
+        "batch": 2,
+        "completed_batches": 47
+      }
+    },
+    {
+      "timestamp": 1793235723662,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 3,
+        "batch": 3,
+        "completed_batches": 48
+      }
+    },
+    {
+      "timestamp": 1793235723662,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 4,
+        "batch": 0,
+        "completed_batches": 49
+      }
+    },
+    {
+      "timestamp": 1793235723662,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 4,
+        "batch": 1,
+        "completed_batches": 50
+      }
+    },
+    {
+      "timestamp": 1793235728711,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 4,
+        "batch": 2,
+        "completed_batches": 51
+      }
+    },
+    {
+      "timestamp": 1793235728711,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 4,
+        "batch": 3,
+        "completed_batches": 52
+      }
+    },
+    {
+      "timestamp": 1793235728711,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 5,
+        "batch": 0,
+        "completed_batches": 53
+      }
+    },
+    {
+      "timestamp": 1793235733761,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 5,
+        "batch": 1,
+        "completed_batches": 54
+      }
+    },
+    {
+      "timestamp": 1793235733761,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 5,
+        "batch": 2,
+        "completed_batches": 55
+      }
+    },
+    {
+      "timestamp": 1793235738828,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 5,
+        "batch": 3,
+        "completed_batches": 56
+      }
+    },
+    {
+      "timestamp": 1793235738828,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 6,
+        "batch": 0,
+        "completed_batches": 57
+      }
+    },
+    {
+      "timestamp": 1793235738828,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 6,
+        "batch": 1,
+        "completed_batches": 58
+      }
+    },
+    {
+      "timestamp": 1793235743965,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 6,
+        "batch": 2,
+        "completed_batches": 59
+      }
+    },
+    {
+      "timestamp": 1793235743965,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 6,
+        "batch": 3,
+        "completed_batches": 60
+      }
+    },
+    {
+      "timestamp": 1793235743965,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 7,
+        "batch": 0,
+        "completed_batches": 61
+      }
+    },
+    {
+      "timestamp": 1793235749019,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 7,
+        "batch": 1,
+        "completed_batches": 62
+      }
+    },
+    {
+      "timestamp": 1793235749019,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 7,
+        "batch": 2,
+        "completed_batches": 63
+      }
+    },
+    {
+      "timestamp": 1793235749019,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "infrastructure-side",
+        "rank": 7,
+        "batch": 3,
+        "completed_batches": 64
+      }
+    }
+  ],
+  "errors": [],
+  "artifacts": [
+    {
+      "key": "memory-watch",
+      "bytes": 414101,
+      "sha256": "65116386dcf453da55e5b6e93910227483f82f4a7a7e98188e2dcb87ecf7c7b1"
+    },
+    {
+      "key": "partial-or-complete-rank-reports",
+      "bytes": 17886,
+      "sha256": "7e934cdcb0ddbfb62d61afb93c0d7e290448fa81794a93bb8c69c1ccc74b4b72"
+    },
+    {
+      "key": "qualification-result",
+      "bytes": 2323,
+      "sha256": "16d318a4f9ff62ea8fc55f83fd00b395a502197be24180d6f3ce2ca98bc75b8f"
+    }
+  ]
+}

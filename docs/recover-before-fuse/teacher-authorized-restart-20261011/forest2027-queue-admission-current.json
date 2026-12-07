@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-10-11T06:31:33.573653+00:00",
+  "task_id": "bb9fb313fca94978973795cb3fd327e0",
+  "queue_listener_live": true,
+  "next_task_identity_verified": true,
+  "physical_overlap_blocks_admission": [
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": "b7032738f7ad4a2398d3ac27e44a6b10",
+      "intersecting_physical_GPUs": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "all_eight_GPUs_idle": false,
+  "GPU4_7_worker_task_field_empty": true,
+  "GPU4_7_physical_PID_idle_proven": false,
+  "queue_entry_preserved": true,
+  "existing_tasks_preserved": true,
+  "next_step": "wait for GPU0-3 predecessor termination, then revalidate all8 physical GPU admission before execution; do not force concurrent worker",
+  "forest_replay_ETA": "unknown",
+  "live_evidence_sha256": "a13ba763f0ab41521fc680f991091767fc372ce8d2ef421c9b74fded25fa9252"
+}

@@ -1,0 +1,64 @@
+{
+  "checked_at": "2026-10-11T05:30:51.564132+00:00",
+  "kind": "V2V_native_three_seed_checkpoint_qualification_evidence_matrix_v1",
+  "all_referenced_evidence_hashes_verified": true,
+  "seeds": [
+    {
+      "seed": 1337,
+      "task_id": "166327b707434299bc0b09e09cb93b6f",
+      "checkpoint_sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b",
+      "qualification_sha256": "b40a54b38d48f9cf8d8268b8a48e60de3a74420b73d54d1da688018a6e8da78c",
+      "CPU_load_evidence": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native1337-online-load-CPU312-SSH112.json",
+        "sha256": "6958bb4bafde6f74e8f9e60f61a3de1eaf115b8aa6fe91cb12c435cf8b1667c4"
+      },
+      "sequences": 32,
+      "rows": 801957,
+      "numeric_failed_rows": 0,
+      "max_absolute_error": 3.316969917932511e-05,
+      "actual_CPU_online_load_passed": true,
+      "actual_CUDA_online_load_passed": false,
+      "full_RBF_replay_accepted": false
+    },
+    {
+      "seed": 2027,
+      "task_id": "ab40ed422d2e485c9c638d83b20a11c5",
+      "checkpoint_sha256": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645",
+      "qualification_sha256": "1895ff13f7028c67a096cf185233952d419b0378d35ab077fd36be52ad64f186",
+      "CPU_load_evidence": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native2027-CPU312-online-load.json",
+        "sha256": "3548c996393020f46b1f7a588e34229d652caac33904497cda81ba053f64a0bd"
+      },
+      "sequences": 32,
+      "rows": 789401,
+      "numeric_failed_rows": 0,
+      "max_absolute_error": 7.358561871839697e-05,
+      "actual_CPU_online_load_passed": true,
+      "actual_CUDA_online_load_passed": false,
+      "full_RBF_replay_accepted": false
+    },
+    {
+      "seed": 3407,
+      "task_id": "2a656949ec7c4b799a934aa2d47df3d2",
+      "checkpoint_sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3",
+      "qualification_sha256": "4b9a9a9c90d9af17e8d525a17b557e7dfb6932133a8e7ed785923d9d9e4ee5b3",
+      "CPU_load_evidence": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native3407-CPU312-online-load.json",
+        "sha256": "785cb8cb220b0f56ffeb9126c91c0d9740543bccbc864191a3b4a4682259accd"
+      },
+      "sequences": 32,
+      "rows": 773396,
+      "numeric_failed_rows": 0,
+      "max_absolute_error": 3.1903526632959256e-05,
+      "actual_CPU_online_load_passed": true,
+      "actual_CUDA_online_load_passed": false,
+      "full_RBF_replay_accepted": false
+    }
+  ],
+  "total_rows": 2364754,
+  "train_test_overlap_disclosed": true,
+  "full_CUDA_runtime_accepted": false,
+  "full_tracking_replay_accepted": false,
+  "teacher_targets_accepted": false,
+  "paper_metrics_complete": false
+}

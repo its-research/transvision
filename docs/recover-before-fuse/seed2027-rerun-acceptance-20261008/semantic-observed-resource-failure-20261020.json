@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-10-20T05:04:47.658357+00:00",
+  "attempt": "rbf-semantic-runtime-input-observed-resources-20261019",
+  "container_id": "192adb1e82131fa1edb544989f4bb5cfa2113bc8ad37eff8b52479982a72e82c",
+  "terminal_state": {
+    "Status": "exited",
+    "Running": false,
+    "Pid": 0,
+    "ExitCode": 137
+  },
+  "failure": "conditional_container_supervisor_candidate.py:112 requires HostConfig.PidsLimit == 64; actual null",
+  "disk_admitted_bytes": 57222389760,
+  "required_bytes": 34359738368,
+  "memory_available_bytes": 13490561024,
+  "input_admission_exists": false,
+  "output_files": [],
+  "scientific_acceptance": false,
+  "retry_launched": false,
+  "note": "Exit code alone does not establish OOM. Failure occurred before input admission. Preserve old attempt; prepare supervisor contract correction separately."
+}

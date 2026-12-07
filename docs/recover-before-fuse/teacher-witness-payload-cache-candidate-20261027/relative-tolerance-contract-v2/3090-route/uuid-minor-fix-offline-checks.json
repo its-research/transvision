@@ -1,0 +1,65 @@
+{
+  "at": "2026-10-27T09:51:57.802997+08:00",
+  "source_sha256": "ed3879b5e88bb633118446366258b66020ac3df04ba9635575b2301923a06352",
+  "checks": [
+    {
+      "case": "local0to3_host4to7",
+      "expected_accepted": true,
+      "actual_accepted": true
+    },
+    {
+      "case": "local4to7_host4to7",
+      "expected_accepted": true,
+      "actual_accepted": true
+    },
+    {
+      "case": "permuted_local_indices",
+      "expected_accepted": true,
+      "actual_accepted": true
+    },
+    {
+      "case": "host0to3_partition",
+      "expected_accepted": true,
+      "actual_accepted": true
+    },
+    {
+      "case": "wrong_host_partition",
+      "expected_accepted": false,
+      "actual_accepted": false
+    },
+    {
+      "case": "duplicate_visible_UUID",
+      "expected_accepted": false,
+      "actual_accepted": false
+    },
+    {
+      "case": "incomplete_global_driver_map",
+      "expected_accepted": false,
+      "actual_accepted": false
+    },
+    {
+      "case": "duplicate_global_UUID",
+      "expected_accepted": false,
+      "actual_accepted": false
+    },
+    {
+      "case": "unexpected_host_minor",
+      "expected_accepted": false,
+      "actual_accepted": false
+    },
+    {
+      "case": "unmapped_visible_UUID",
+      "expected_accepted": false,
+      "actual_accepted": false
+    },
+    {
+      "case": "mixed_host_partitions",
+      "expected_accepted": false,
+      "actual_accepted": false
+    }
+  ],
+  "checks_passed": 11,
+  "real_worker_retry_performed": false,
+  "actual_host_mapping_not_yet_verified": true,
+  "numeric_execution": false
+}

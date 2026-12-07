@@ -1,0 +1,57 @@
+{
+  "at": "2026-10-27T12:17:58.271075+08:00",
+  "database": "/Volumes/Data/test/recover-before-fuse/teacher-hotpath-candidate-v2-20261022/readback/results/candidate/sequence-0.sqlite",
+  "database_SHA_before_and_after": "673c6e7d287728d05a80fdcca9a19b9a1924dbff64f41442ec1b0c1b272f667f",
+  "unique_query_complete_raw_row_equality_checked": 269,
+  "sequence_of_logical_requests": 80166,
+  "passes": [
+    {
+      "variant": "payload_only_baseline",
+      "logical_requests": 80166,
+      "returned_primitive_rows": 1481383,
+      "wall_seconds": 0.6317116669961251,
+      "CPU_seconds": 0.631611
+    },
+    {
+      "variant": "raw_rows_64",
+      "logical_requests": 80166,
+      "returned_primitive_rows": 1481383,
+      "wall_seconds": 0.6142166659701616,
+      "CPU_seconds": 0.6140950000000001,
+      "actual_transport_cache_metrics": {
+        "hits": 16097,
+        "misses": 64069,
+        "evictions": 64005,
+        "bypasses": 0,
+        "accounted_cache_bytes": 1857416,
+        "cache_entries": 64
+      }
+    },
+    {
+      "variant": "raw_rows_128",
+      "logical_requests": 80166,
+      "returned_primitive_rows": 1481383,
+      "wall_seconds": 0.18105841695796698,
+      "CPU_seconds": 0.181052,
+      "actual_transport_cache_metrics": {
+        "hits": 79897,
+        "misses": 269,
+        "evictions": 141,
+        "bypasses": 0,
+        "accounted_cache_bytes": 2093941,
+        "cache_entries": 128
+      }
+    }
+  ],
+  "scope": "One pass per variant, raw SQLite result materialization only, Mac not isolated; baseline then64 then128. Not formal cost data or end-to-end oracle timing.",
+  "oracle_source_imported_or_executed": false,
+  "teacher_targets_or_states_recomputed": false,
+  "numeric_tolerance_or_model_changed": false,
+  "full46_accepted": false,
+  "production_entry_changed": false,
+  "Linux_gate_bypassed": false,
+  "remaining": [
+    "Real complete frozen-oracle result equality and end-to-end costs in a separately admitted Linux execution.",
+    "Formal isolated repetitions and full-cohort resource curves remain separate."
+  ]
+}

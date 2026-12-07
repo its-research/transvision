@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-10-19T01:14:37.788988+00:00",
+  "kind": "local_eta_candidate_preparation",
+  "controls_passed": 6,
+  "files": {
+    "storage_stage_eta_candidate.py": "6592c4e0f787a6ba000b11dc20436062accb587bd355e9f923c3105f2f8b43a1",
+    "test_storage_stage_eta_candidate.py": "129b5cd2e1de677f056df3b0b0e32caa49818f904048aba2189ff594424ced59",
+    "compact_verified_pages_eta_candidate.py": "cdd4f03427873b3508febcff77d99a1b3effd2deab7ae302fc7b4e30df9575e4"
+  },
+  "finding": "Source SQLite integrity_check follows full SHA without an existing stage boundary; cumulative transport is not bounded work progress. This does not establish the cause of the real timeout.",
+  "deployment_ready": false,
+  "remaining": [
+    "Integrate periodic counters and ETA into complete storage entry, including full SHA, compaction, independent verification and sealing",
+    "Provide honest observability for unbounded SQLite integrity work; unknown ETA does not meet extension condition by itself",
+    "Qualify updated launcher/guard and complete Linux resource-limited controls before deployment"
+  ],
+  "remote_mutation": false,
+  "new_attempt_started": false,
+  "scientific_acceptance": false
+}

@@ -1,0 +1,43 @@
+{
+  "returncode": 0,
+  "stderr": "",
+  "result": {
+    "at": "2026-10-31T19:18:40.864341+08:00",
+    "checks": [
+      "syntax:remote_storage_admission_readonly.py",
+      "syntax:remote_capacity_probe_dispatch_once.py",
+      "syntax:remote_capacity_probe_collect_on_remote.py",
+      "composed_probe_syntax",
+      "exact_specific_grant",
+      "reject_grant:approved",
+      "reject_grant:direct_human_reply_received",
+      "reject_grant:script_SHA256",
+      "reject_grant:dispatcher_SHA256",
+      "reject_grant:scope",
+      "reject_grant:automatic_retry",
+      "reject_grant:execution_count",
+      "reject_grant:eligible_workers",
+      "reject_grant:ubuntu26_route_exception_for_metadata_only",
+      "fresh_empty_host",
+      "reject_worker:whole_host_task",
+      "reject_worker:four_task",
+      "reject_worker:stale",
+      "reject_worker:queued",
+      "exact_report",
+      "reject_report:task_id",
+      "reject_report:numerical_acceptance",
+      "reject_report:source_bytes_verified",
+      "reject_report:available_bytes",
+      "reject_report:full_environment_or_physical_GPU_admitted",
+      "reject_report:required_free_bytes_before_transfer"
+    ],
+    "check_count": 26,
+    "composed_script_SHA256": "b44e334875acda2d77a92fec289692fc5533e09ef7c49c354a0a987a18c4efbb",
+    "composed_script_bytes": 3712,
+    "dispatcher_SHA256": "5441e272a866b37dc954410f1abe2d1dd4fe5dc8e975b96f7ef0eb8180abb4b7",
+    "collector_SHA256": "8adc35240d9d4c900546266c079bf89ef209fcc5492e46ff90d34416e28f59fe",
+    "Task_created": false,
+    "actual_probe_run": false,
+    "remote_software_controls_only": true
+  }
+}

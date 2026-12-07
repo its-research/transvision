@@ -1,0 +1,115 @@
+{
+  "checked_at": "2026-10-15T04:28:34.941037+00:00",
+  "tests_run": 13,
+  "failures": 0,
+  "errors": 0,
+  "measurements": [
+    {
+      "decoded_archive_bytes": 201326592,
+      "index_points": 13,
+      "index_spacing_bytes": 16777216,
+      "decoder_buffer_bytes": 67108864,
+      "compressed_read_buffer_bytes": 1048576,
+      "whole_process_memory_qualified": false,
+      "synthetic_extent_only": true,
+      "compressed_file_bytes": 781324,
+      "full_decoded_file_created": false
+    },
+    {
+      "original_SQLite_bytes": 222208,
+      "compressed_archive_bytes": 215163,
+      "verified_compressed_cache_peak_bytes": 8192,
+      "decoded_member_cache_peak_bytes": 32768,
+      "range_fetches": 159,
+      "typed_rows": 128,
+      "index": {
+        "decoded_archive_bytes": 225280,
+        "index_points": 0,
+        "index_spacing_bytes": 16777216,
+        "decoder_buffer_bytes": 67108864,
+        "compressed_read_buffer_bytes": 1048576,
+        "whole_process_memory_qualified": false
+      },
+      "WITHOUT_ROWID_rows": 128,
+      "uncompressed_SQLite_files_remaining": 0
+    }
+  ],
+  "dependencies": {
+    "apsw": "3.50.4.0",
+    "indexed-gzip": "1.10.3"
+  },
+  "APSW_SQLite_version": "3.50.4",
+  "stdlib_SQLite_version": "3.45.1",
+  "source_sha256": {
+    "check_range_sqlite_candidate.py": "ccfbb2fd65d894ec19b3101a8226645b0694fcdb7d95ef5b4fa093a3f108e34b",
+    "range_sqlite_candidate.py": "1080fc234313354f35b18f9e2491818ce69bbd167deaf258a10fc55373c618f0"
+  },
+  "scope": "Linux bounded synthetic software controls only; not real teacher SQLite, compaction, frozen numerical or scientific qualification",
+  "typed_digest_verifier_sha256": "ed4df7fc528e46406cbcb3f25a1fe744de336a6a21bcfbfd75240071acdc7aa4",
+  "real_large_database_qualified": false,
+  "old_16GiB_materialized_source_cap_changed": false,
+  "deployed": false,
+  "scientific_acceptance": false,
+  "original_test_scope": "small local synthetic software controls including HTTP response rejection and existing typed-table digest parity; no real teacher SQLite, Linux resource or frozen numeric qualification",
+  "environment_contract": {
+    "CPU_affinity": [
+      0
+    ],
+    "RAM_bytes": 2147483648,
+    "swap_bytes": 0,
+    "CUDA_disabled": true,
+    "network_disabled": true,
+    "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "python": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+    "disk_contract_bytes": 67108864
+  },
+  "cgroup_memory_peak_bytes": 199614464,
+  "output_tree_bytes": 26448742,
+  "source_pins": {
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/range_sqlite_candidate.py": "1080fc234313354f35b18f9e2491818ce69bbd167deaf258a10fc55373c618f0",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/check_range_sqlite_candidate.py": "ccfbb2fd65d894ec19b3101a8226645b0694fcdb7d95ef5b4fa093a3f108e34b",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/scan_range_archive_binding_candidate.py": "c3258ee227fbea50879152d49b404533d80d1055ac55307340e4aa85ffc5fb50",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/check_range_archive_binding_candidate.py": "f1a845d7452e82cb6c96ac21d2d4094d9a67c824acfb5a3cd3436f7b153a3cb4",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/compact_verified_pages_candidate.py": "87da8389c79aa5e14503abb63faa0dd3c6df698f9a4e49525f672541d6e7a3dd",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/check_compact_verified_pages_candidate.py": "936e9d3f0303dfa90afe02a27693273f2a8273f335ece9331fa9046b42bf4d16",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/launch_rank2_range_binding_scan_ssh112.py": "8422f7d4dc063b51588677c09844173d6d95fdf9c48e29a83a60f4255aed5a9e",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/check_rank2_range_launch_gates.py": "cfdb086d37940534255085739e26837dc61d48067b4f8faf02c1707296f5a732",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/run_virtual_teacher_storage_qualification.py": "0fa27131d9241e454a2174f6f45efc47fa4cebf8d4f993745bb4626a2b2ce9fe",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/check_virtual_teacher_storage_qualification.py": "b9a486c6add794c7e94712b6848207c16d829b3fead67da9f443f5b6fec1ded8",
+    "tools/event_track_v2x/verify_compact_teacher_collection.py": "ed4df7fc528e46406cbcb3f25a1fe744de336a6a21bcfbfd75240071acdc7aa4",
+    "tools/event_track_v2x/compact_teacher_reader.py": "56d315746ef08186622898e7bf19723951a87b73c89cfcb1c1f6719cbdf84b10",
+    "tools/event_track_v2x/compact_teacher_database.py": "fce8ef35bfb2cfa9f1e1aacf25ff01d47722c04c4dca2bc4aeb7f4603360422a",
+    "transvision/models/event_track_v2x/compact_witness_storage.py": "bdd6606ac6fa4030ba9b3766c95c1a5ad336b964e8a38e1b099a02748f6b0194",
+    "wheels/indexed_gzip-1.10.3-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": "38b6bf3f336d9ed6ef8c8533bd10a228dfc8a940e58015d71671584e0204a2a2",
+    "wheels/apsw-3.50.4.0-cp312-cp312-manylinux_2_28_x86_64.whl": "5cc2890bdd299804f410e193431cf32f01e7f22fa0cc91f0b4f8ec51260604b5",
+    "job.py": "3d319b95c9be4a94541a31c9b347087d21a0a3dd3c2ff56dac43cd783a251933"
+  },
+  "status": "completed",
+  "extra_controls": [
+    {
+      "test": "docs/recover-before-fuse/teacher-compact-storage-20261014/check_range_archive_binding_candidate.py",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "test": "docs/recover-before-fuse/teacher-compact-storage-20261014/check_compact_verified_pages_candidate.py",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "test": "docs/recover-before-fuse/teacher-compact-storage-20261014/check_rank2_range_launch_gates.py",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "test": "docs/recover-before-fuse/teacher-compact-storage-20261014/check_virtual_teacher_storage_qualification.py",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "total_software_controls": 29
+}

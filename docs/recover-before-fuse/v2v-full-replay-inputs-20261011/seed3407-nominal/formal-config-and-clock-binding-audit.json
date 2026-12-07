@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-10-11T03:55:32.551072+00:00",
+  "source_archive_sha256": "25a63d96f67096f9567cc54534e33f2956dc88dfe437b990181e26675f0fb98e",
+  "config_sha256": "40479859c407db27cc7e609c889a447057319905f94e887769ef919d57004334",
+  "validator_sha256": "d45dcf4d7572192a59384ddb55035dad47aa3204e91df29a592e5ab572b6ed3a",
+  "exact_archived_validate_formal_variant_passed": true,
+  "execution_method": "Unmodified function AST with original constant values; no runtime schedule acceptance inferred",
+  "cache_clock_binding": [
+    {
+      "split": "train",
+      "embedded_clock_present": false,
+      "clock_sha256": "d50ff03e46e0122bcebe2ef4e234b4140921c630c25dff1daea7e51e8c79d912",
+      "external_clock": {
+        "dataset": "v2v4real",
+        "measured": false,
+        "nominal_rate_hz": 10,
+        "origin": "zero_relative_nominal_time_per_published_sequence",
+        "period_us": 100000,
+        "protocol_id": "v2v4real-nominal-10hz-formal-v1"
+      },
+      "original_nominal_run_binding_would_return_none": true
+    },
+    {
+      "split": "official_test",
+      "embedded_clock_present": false,
+      "clock_sha256": "d50ff03e46e0122bcebe2ef4e234b4140921c630c25dff1daea7e51e8c79d912",
+      "external_clock": {
+        "dataset": "v2v4real",
+        "measured": false,
+        "nominal_rate_hz": 10,
+        "origin": "zero_relative_nominal_time_per_published_sequence",
+        "period_us": 100000,
+        "protocol_id": "v2v4real-nominal-10hz-formal-v1"
+      },
+      "original_nominal_run_binding_would_return_none": true
+    }
+  ],
+  "formal_schedule_binding_passed": false,
+  "ready_to_launch": false,
+  "scientific_acceptance": false,
+  "next_action": "Build separate hash-pinned shared mapping and explicit nominal run adapter; preserve frozen cache bytes and require independent full schedule verification",
+  "reference_scope": "Shared archived validator/config identity only; seed3407 complete schedule binding independently checked by downstream verifier",
+  "reference_sha256": "911ddb367ddefd9c3bf5b3bff90af0b1d1709fcc220199894775d635d4070338"
+}

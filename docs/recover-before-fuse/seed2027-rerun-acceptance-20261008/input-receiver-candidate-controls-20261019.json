@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-10-19T01:48:32.551707+00:00",
+  "kind": "manifest_ordered_input_receiver_candidate_controls",
+  "source_sha256": "2149c573d47a506724a3cd29c1059f1889a240421204130df4bac26162e49879",
+  "test_sha256": "ee991412e41effd94ec38043b75aa05e5574c83d278181b074e63dff56003c97",
+  "tests_passed": 10,
+  "command": "python3 -m unittest discover -s docs/recover-before-fuse/seed2027-rerun-acceptance-20261008 -p test_receive_input_bundle_candidate.py -v",
+  "exit_code": 0,
+  "controls": [
+    "valid receive and separate full readback",
+    "truncated stream retains partial bytes",
+    "wrong SHA retains failed file",
+    "extra stream bytes rejected",
+    "existing destination unchanged",
+    "path traversal rejected before writes",
+    "duplicate and file-directory collision rejected",
+    "byte cap enforced before writes",
+    "modified stored file rejected",
+    "symlink replacement rejected"
+  ],
+  "deployed": false,
+  "real_input_transferred": false,
+  "scientific_acceptance": false,
+  "remaining": [
+    "wire bounded stream to guard-first resource-limited container",
+    "Linux full entry controls",
+    "fresh resource admission and transport approval review",
+    "real input transfer and independent remote readback"
+  ]
+}

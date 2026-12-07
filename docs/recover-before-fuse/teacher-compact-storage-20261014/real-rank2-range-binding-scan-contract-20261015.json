@@ -1,0 +1,70 @@
+{
+  "checked_at": "2026-10-15T04:16:22.337559+00:00",
+  "kind": "real_teacher_range_binding_scan_candidate_v1",
+  "scope": "full original rank2 compressed archive and all42 original file members; no SQLite queries/compaction/teacher numerical acceptance",
+  "task_id": "da292c8e4a084b689f8b1daedbc42cbd",
+  "artifact_name": "replay-rank2",
+  "archive_bytes": 99845707167,
+  "archive_sha256": "46e6606b26216a7629729c7b92ec096caca7fbeb4ee55d608e9e8c2d4768cf4e",
+  "inventory_path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/remaining-teacher-archive-inventory-readback-20261015/rank-2.json",
+  "inventory_file_sha256": "af7f2a034410bc2682ba68c254547018256d9d3be2a6656b3d3401ed78ef659a",
+  "inventory_canonical_sha256": "306924ed697dcfaf99b9326a21bb377d9c6381cef6788c859d2e62e0efd96bb9",
+  "target_original_database": {
+    "name": "rank-2/0002/sequence-0.sqlite",
+    "bytes": 70185304064,
+    "sha256": "39440f7fe89882b6180e30a72d6262f32972779bd0990b8937f2c2e278213e3f"
+  },
+  "resource_contract": {
+    "host": "10.100.35.112",
+    "CPU_affinity": [
+      2
+    ],
+    "CPU_quota": 1,
+    "RAM_bytes": 2147483648,
+    "swap_bytes": 0,
+    "CUDA_disabled": true,
+    "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "wall_seconds": 14400,
+    "max_streamed_decoded_bytes": 137438953472,
+    "max_compressed_block_bytes": 16777216,
+    "max_output_metadata_bytes": 1048576,
+    "persistent_archive_bytes": 0,
+    "extracted_SQLite_bytes": 0,
+    "min_disk_free_reserve_bytes": 8589934592,
+    "min_MemAvailable_bytes": 8589934592
+  },
+  "source_sha256": {
+    "scan_range_archive_binding_candidate.py": "c3258ee227fbea50879152d49b404533d80d1055ac55307340e4aa85ffc5fb50",
+    "check_range_archive_binding_candidate.py": "f1a845d7452e82cb6c96ac21d2d4094d9a67c824acfb5a3cd3436f7b153a3cb4",
+    "range_sqlite_candidate.py": "8dcf37caad2dfe600e33f255f16a6a9ccb425286a1b2fdad1413fd7fb44c7096"
+  },
+  "predecessor": {
+    "PID": 941181,
+    "remote_root": "/home/lbin/rbf-teacher-remaining-archive-inventory-20261015",
+    "require_supervisor_returncode": 0,
+    "require_full_inventory_terminal": true,
+    "purpose": "avoid competing full-archive transports; never stop predecessor",
+    "inventory_sha256": "ad44472b67abe4bffcb8e30dec5c853907c5f317d094ddda80b51f1ee424744c",
+    "independent_readback_summary_sha256": "39136908625258b644c5d8d8e2d7d6e0a34aa1de6b2119891b704d0576e3246f",
+    "independent_readback_summary_path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/remaining-teacher-complete-inventory-readback-20261015/readback-summary.json"
+  },
+  "prelaunch_gates": [
+    "fresh ClearML completed producer script/recipe and artifact size/SHA binding",
+    "prior inventory completed with independent metadata SHA readback",
+    "CPU2 free of managed active containers; current host memory/disk contract",
+    "Linux synthetic scanner controls pass before real stream",
+    "credentials through encrypted SSH and container stdin only; never stored"
+  ],
+  "deployment_ready": true,
+  "old_16GiB_materialization_cap_changed": false,
+  "teacher_numeric_reference_export_gate_preserved": true,
+  "scientific_acceptance": false,
+  "launcher": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/launch_rank2_range_binding_scan_ssh112.py",
+    "sha256": "8422f7d4dc063b51588677c09844173d6d95fdf9c48e29a83a60f4255aed5a9e",
+    "gate_control_sha256": "cfdb086d37940534255085739e26837dc61d48067b4f8faf02c1707296f5a732",
+    "negative_gate_controls_passed": 4,
+    "Linux_scanner_controls_required_before_HTTP": 5
+  },
+  "readiness_scope": "Only registered rank2 disk-free SHA/member-offset/block scan; actual deployment still requires fresh ClearML and host admission; no SQLite or scientific qualification"
+}

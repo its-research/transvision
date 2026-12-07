@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-02T20:20:25.124132+00:00",
+  "source_bytes": 4890,
+  "source_SHA256": "9a2d7f57b2f4cfc0a9b773a90cd49093bc6fd9f42f607932a1df4c59d281ba97",
+  "checks": [
+    "missing workspace is unknown",
+    "missing request is unknown",
+    "wrong target rejected",
+    "only whitelist files, no database",
+    "progress count retained and payload excluded",
+    "environment fields excluded",
+    "strict JSON rejection {\"x\":1,\"x\":2}",
+    "strict JSON rejection {\"x\":NaN}",
+    "strict JSON rejection {\"x\":Infinity}",
+    "symlink workspace rejected",
+    "symlink metadata rejected",
+    "oversized metadata rejected",
+    "bounded tail skips partial first line"
+  ],
+  "count": 13,
+  "fixtures_only": true,
+  "ClearML_or_real_Task_or_GPU_or_database_access": false,
+  "main_not_executed": true
+}

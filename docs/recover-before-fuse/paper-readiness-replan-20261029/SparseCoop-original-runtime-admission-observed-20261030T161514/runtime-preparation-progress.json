@@ -1,0 +1,63 @@
+{
+  "at": "2026-10-30T16:15:14.867782+08:00",
+  "task_id": "1ca6bdac80bf4ba5acd18b04e173d1ae",
+  "actual_observation_at": "2026-10-30T16:13:39.922567+08:00",
+  "source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/native-eight-rank-integration/platform-stage-20261030T161339.json",
+    "bytes": 22673,
+    "sha256": "4a4a355000aaddc9d37c2badecdced418f03204d93b35f3a7d457b0b132dfe3d"
+  },
+  "platform_status": "in_progress",
+  "last_worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+  "observed_stages": [
+    {
+      "stage": "asset_SHA_passed",
+      "name": "frozen-runtime.tar.gz",
+      "bytes": 2392552132
+    },
+    {
+      "stage": "asset_SHA_passed",
+      "name": "python-base-libraries.tar.gz",
+      "bytes": 53072125
+    },
+    {
+      "stage": "asset_SHA_passed",
+      "name": "frozen-gcc11.tar.gz",
+      "bytes": 57566913
+    },
+    {
+      "stage": "asset_SHA_passed",
+      "name": "native-model-inputs-20261024.tar",
+      "bytes": 1312972800
+    },
+    {
+      "stage": "asset_SHA_passed",
+      "name": "native-model-inputs-20261024-manifest.json",
+      "bytes": 777519
+    },
+    {
+      "stage": "asset_SHA_passed",
+      "name": "qualify_eight_rank.py",
+      "bytes": 3742
+    },
+    {
+      "stage": "command_begin",
+      "command": [
+        "tar",
+        "-xzf",
+        "/tmp/rbf-sparse-eight-ceh0e2d2/frozen-runtime.tar.gz",
+        "-C",
+        "/"
+      ],
+      "at": "2026-10-30T08:13:35.496400"
+    }
+  ],
+  "original6assets_reported_SHA_passed": true,
+  "current_stage": "runtime_extraction",
+  "model_step_start_known": false,
+  "actual192worker_memory_and_OOM_qualified": false,
+  "full_terminal_SHA_artifacts_collected": false,
+  "whole_qualification_ETA": null,
+  "new_numeric_acceptance": false,
+  "existing_tasks_changed": 0
+}

@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-10-11T10:11:25.860368+00:00",
+  "scope": "Original default bound candidate; not train-selected resource optimum or formal run admission",
+  "configuration_sha256": "fe72f2d3ceb09728e4319e05df6e6c1c6da03af5cf1cc182f2856bd013fc2e1d",
+  "backend": "exclusive_root_partition_regions_v1",
+  "allocation": "bound",
+  "checkpoint_row_protocol_exact_match_seeds": [
+    1337,
+    2027,
+    3407
+  ],
+  "runtime": "transvision.models.event_track_v2x.exclusive_paper_runtime",
+  "row_protocol": {
+    "context_recipe": "persistent-forest-arrival-row-parent-context-v1",
+    "feature_recipe": "recover-before-fuse-physical-world-cache203-v1",
+    "class_scope": [
+      "car",
+      "bicycle",
+      "pedestrian"
+    ],
+    "parent_limit": 8,
+    "max_parent_gap_us": 2000000,
+    "gate_distance_m": 8.0,
+    "process_noise": 0.1,
+    "minimum_raw_score": 0.05,
+    "maximum_detections": 64,
+    "arrival_policy": "scheduled_pair_snapshot_at_reference_plus_100ms",
+    "old_row_rescoring": false,
+    "candidate_protocol": "rbf-all-class-top64-v1",
+    "evaluation_class": "car"
+  },
+  "budget_changed": false,
+  "learned_or_teacher_configuration_claimed": false,
+  "resource_scan_selection_completed": false,
+  "remote_deployed": false,
+  "replay_executed": false
+}

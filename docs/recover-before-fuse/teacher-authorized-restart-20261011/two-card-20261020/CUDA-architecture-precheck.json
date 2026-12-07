@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-10-20T14:43:23.086217+00:00",
+  "source_report": "docs/recover-before-fuse/teacher-authorized-restart-20261011/A100-CUDA-visible-probe-live-readback-20261020.json",
+  "source_sha256": "a1e4e6c0a365969caf2246da32aa39936f020729decb573f1967db63fa3ec499",
+  "observed_runtime": {
+    "version": "2.6.0+cu124",
+    "CUDA_runtime": "12.4",
+    "native_architectures": [
+      "sm_50",
+      "sm_60",
+      "sm_70",
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90"
+    ]
+  },
+  "L40_required_native_architecture": "sm_89",
+  "sm89_present_in_A100_observed_build": false,
+  "scope": "Same parent-container probe on A100; indicates architecture gate risk, not actual L40 installed runtime proof. L40 probe remains authoritative when it returns.",
+  "native_architecture_gate_unchanged": true,
+  "L40_dispatch_qualified": false
+}

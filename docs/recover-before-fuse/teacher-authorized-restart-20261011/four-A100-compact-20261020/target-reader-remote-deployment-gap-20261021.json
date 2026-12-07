@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-10-21T01:36:47.741448+00:00",
+  "scope": "teacher3407 independent target reader deployment review; no execution or acceptance",
+  "source_sha256": {
+    "sequence_factors.py": "1c4a0b19add9f0ddc38618b533e533a977659a218fa70372ddb08f48385b3524",
+    "verify_sequence_targets.py": "892da5aa5e0a7a878c8856115ad2aa28d453aa80aaeeca2bd409fadf97b6befb",
+    "join_sequence_targets.py": "48c05a78ec9edbccc966888b16852216fc6261ad949268d0dbe90847689e17da"
+  },
+  "findings": [
+    {
+      "source": "sequence_factors.py:load_references",
+      "issue": "EVIDENCE_ROOT and nested admission proof paths refer to Mac external storage; relocation contract is absent",
+      "consequence": "SSH112 cannot be treated as admitted from available local disk alone"
+    },
+    {
+      "source": "sequence_factors.py:load_references",
+      "issue": "All 46 sequence reference rows are loaded into expected before one sequence is verified",
+      "consequence": "Single-sequence archive staging does not bound reference RAM to one sequence"
+    },
+    {
+      "source": "verify_sequence_targets.py:verify_collected_sequence",
+      "issue": "Preserves materialized sequence after success; release is explicitly separate",
+      "consequence": "Repeated staging cannot assume automatic reclamation"
+    }
+  ],
+  "required_before_remote_execution": [
+    "Bind every relocated reference byte to the existing SHA without editing historical provenance",
+    "Qualify actual process RAM and total staged storage including model references and retained outputs",
+    "Preserve archive originals and explicitly account for staged retention"
+  ],
+  "remote_execution_admitted": false,
+  "production_modified": false,
+  "scientific_acceptance": false
+}

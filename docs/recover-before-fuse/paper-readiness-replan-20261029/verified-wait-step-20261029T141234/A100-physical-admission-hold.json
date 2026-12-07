@@ -1,0 +1,76 @@
+{
+  "at": "2026-10-29T14:08:22.630596+08:00",
+  "source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T140822.json",
+    "bytes": 321414,
+    "sha256": "b2fc7bc0411c7279d6ebaea787d406a50b9f7f6630ad5d2c729066e2619af30c"
+  },
+  "workers": [
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 25,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 82734000
+      },
+      "physical_devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "last_activity_time": "2026-10-29T06:09:30.308853+00:00"
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "fdd46a65496440d592918546c23cd2c3",
+        "last_iteration": 0,
+        "name": "ebike-fisheye-det-960-non-matmul-20261027",
+        "running_time": 612000
+      },
+      "physical_devices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "last_activity_time": "2026-10-29T06:09:06.508060+00:00"
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 41,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 170941000
+      },
+      "physical_devices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "last_activity_time": "2026-10-29T06:09:24.400656+00:00"
+    }
+  ],
+  "occupied_physical_devices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "admissible_free_four_card_groups": [],
+  "mainforest_retry_authority_consumed_this_step": false,
+  "dispatch_performed": false,
+  "other_tasks_modified": false
+}

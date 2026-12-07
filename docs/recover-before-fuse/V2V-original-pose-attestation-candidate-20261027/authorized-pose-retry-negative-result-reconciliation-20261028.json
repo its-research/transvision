@@ -1,0 +1,15 @@
+{
+  "at": "2026-10-28T20:35:33.828565+08:00",
+  "report": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/fixed-author-oneway-original-pose-corrected-once.json",
+  "report_sha256": "4f0448790c952b9321332f9f6d5a4245647b40567d6e5ad9194a64806137fe5a",
+  "frames": 1993,
+  "nonexact_frames": 1417,
+  "maximum_absolute_difference": 9.094947017729282e-13,
+  "generic_rejected_frames": 354,
+  "strict_source_identity_passed": false,
+  "source_code_finding": "Frozen author ndarray branch computes np.dot(np.linalg.inv(x2), x1); candidate passes identity x1 and original forward x2. Attestor returns literal saved sidecar values. Original sidecar generation implementation and original numerical runtime not located in current repository search; root cause unproven.",
+  "do_not_infer": "Small error does not prove BLAS root cause or qualify exact agreement. No tolerance relaxation or regenerated matrices.",
+  "native_metrics_authorized_by_this_result": false,
+  "retry_authorization_consumed": true,
+  "next_gate": "Locate original sidecar producer and runtime evidence, then prepare scoped diagnostic; do not rerun failed comparison automatically."
+}

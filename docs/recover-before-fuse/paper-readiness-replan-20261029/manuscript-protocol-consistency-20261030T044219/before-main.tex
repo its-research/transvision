@@ -1,0 +1,273 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\input{preamble}
+\begin{document}
+\title{Recover Before Fuse: Recoverable Identity Hypotheses\\for Cooperative 3D Tracking}
+\author{Anonymous research draft}
+\maketitle
+\begin{abstract}
+Cooperative observations can improve localization without improving identity continuity. We study whether irreversible compression of ambiguous identity histories prevents a tracker from exploiting later disambiguating evidence. We formulate Recover Before Fuse, a bounded-window inference design that stores explicit identity branches together with a disjoint, reconstructible frontier of unexpanded configurations. Branches retain separate continuous states; a learned scorer proposes associations and expansion priorities, while deterministic constraints and partition-function bounds control inference. A Bayesian analysis shows how initially small omitted mass can dominate after new evidence, and separates truncation, approximation, and model error in bounded identity-decision regret. These are model-conditional guarantees, not guarantees on tracking metrics. We report existing exploratory interventions on V2X-Seq-SPD: none improves the frozen backend's mean HOTA, so the proposed causal explanation remains unconfirmed. We specify car-only experiments on SPD and the official V2V4Real test split, with shared-input baselines, recovery ablations, and resource-matched comparisons. Full-method empirical validation is pending; no accuracy, real-time, or state-of-the-art claim is made.
+\end{abstract}
+
+\section{Introduction}
+Cooperative 3D tracking must decide not only where an object is, but whether observations from different agents and times refer to the same physical identity. Complementary viewpoints can reduce geometric uncertainty while introducing ambiguous correspondences. A wrong cross-agent association may enter the continuous state, influence the next temporal assignment, and persist after the original ambiguity has disappeared. Whether this chain explains observed tracking degradation is an empirical question, not a consequence of improved localization alone.
+
+A common approximation retains a small set of assignments and then commits to a single state or permanently prunes the alternatives. This is economical at the current decision time. However, a currently unlikely assignment can become the dominant explanation after a new view, an occlusion exit, or a legally arriving delayed message. Once the supporting factors and branch-specific state have been discarded, a new observation cannot reconstruct the original hypothesis from its probability alone. Increasing a fixed beam width delays this failure but does not provide an unconditional future guarantee.
+
+We ask a narrower question than whether multi-hypothesis tracking is useful: \emph{under a fixed computational budget, is it preferable to preserve a reconstructible representation of unresolved identity configurations rather than permanently remove them?} Our proposed representation separates an explicit set of branches from a constrained frontier. Frontier nodes store immutable factor references and prefix constraints, not averaged object states. New evidence can change their priority and trigger reconstruction. Recovery changes current and future outputs only; it does not retroactively correct an already emitted ID.
+
+The intended contributions are a recoverable identity representation, decision-risk-guided expansion, and a falsifiable experimental account of when this representation helps. The probability identities below are analytical foundations rather than claims of new probability theory. The distinction from existing MHT must be established by recovery-disabled and resource-matched baselines, not by using the term ``hypothesis bank.'' The present manuscript contains the method specification, proofs, preliminary negative diagnostic evidence, and a complete evaluation design. The remaining empirical claims are explicitly marked \pending.
+
+\section{Related Work}
+\paragraph{Cooperative sequential perception.}
+V2X-Seq provides sequential vehicle--infrastructure perception data~\cite{Yu2023}; V2V4Real includes real-world vehicle--vehicle tracking~\cite{Xu2023}. CoopTrack~\cite{Zhong2025}, SparseCoop~\cite{WangSparse2026}, and Long-SCOPE~\cite{WangLong2026} motivate comparisons with learned, sparse cooperative association. Learned cross-agent scoring, sparse queries, and retaining unmatched observations are not by themselves our novelty. We instead examine what remains recoverable after an identity hypothesis is no longer explicit. The public-method comparison must verify each method's detector, labels, frequency, and evaluation region before treating scores as comparable.
+
+\paragraph{Multiple hypotheses and probabilistic filtering.}
+MHT Revisited~\cite{Kim2015} maintains alternative histories and branch-dependent appearance. RAPNet~\cite{Dehler2024} learns ranked assignment, so learning an expansion order is also not sufficient differentiation. DMSTrack~\cite{Chiu2024} provides a cooperative differentiable multi-sensor filtering comparison. We additionally require JPDA-style marginal association and probabilistic Kalman-filter adaptations. These adaptations must be identified by their actual inference rules rather than represented as exact reproductions of an entire method family. Our comparison isolates permanent pruning, moment matching, and reconstructible frontiers under the same association potentials.
+
+\paragraph{Evaluation versus decision theory.}
+HOTA~\cite{Luiten2021} separates detection and association quality. Its sequence-level objective is not the bounded per-decision loss used in our analysis. A small model-conditional regret bound neither proves HOTA improvement nor establishes probability calibration on real data. This separation is central to the experimental design.
+
+\paragraph{Recent complementary alternatives.}
+TSA Graph Lap-CoMOT~\cite{Damanaki2025} combines graph-based geometric refinement and two-stage association on V2V4Real. CoTrack~\cite{XuCoTrack2025}, distinct from CoopTrack, combines spatio-temporal aggregation and online association. These newer alternatives prevent treating DMSTrack alone as the current best cooperative tracker. Their official implementation availability and full protocol compatibility remain to be verified.
+
+\section{Problem and Truncation Analysis}
+\subsection{Causal information and common actions}
+Let $\mathcal F_d$ contain only messages fully available by decision time $d$, including their source identities, acquisition times, arrival times, and valid coordinate transforms. Let $S=(H,X)$ contain a legal joint identity history $H$ and continuous trajectory $X$. Distinguish the true posterior from the learned model:
+\begin{equation}
+ \pi_d(dS)=p(dS\mid\mathcal F_d),\qquad
+ \rho_d(dS)=q_\theta(dS\mid\mathcal F_d).
+\end{equation}
+Model support is restricted to a declared, finite candidate space. True configurations excluded by a gate are not covered by a partition bound on this space. Shared-source or retransmitted messages are not independent new evidence.
+
+Let $\mathcal D$ be a finite legal action set containing matching, holding, and unmatched choices. Historical outputs are fixed in every action. All compared posterior approximations use the \emph{same} $\mathcal D$. For a loss $0\leq\ell(a,S)\leq L$, define $R_P(a)=\mathbb E_P\ell(a,S)$. One implementable loss is normalized row-wise identity error, with unmatched as an additional label and a predeclared target set. It is not IDF1 or HOTA.
+
+\subsection{Small omitted mass need not stay small}
+For a retained event $A$, let $\eta=\pi_d(A^c)$ with $0<\eta<1$. For later legally available evidence $y$, write $g_y(S)=p(y\mid S,\mathcal F_d)$ and assume $0<\mathbb E_{\pi_d}g_y<\infty$. Set $u=\mathbb E[g_y\mid A]$ and $v=\mathbb E[g_y\mid A^c]$.
+\begin{proposition}[Evidence amplification]
+The omitted mass after the update is
+\begin{equation}\label{eq:amplification}
+ \eta_y=\frac{\eta v}{(1-\eta)u+\eta v}.
+\end{equation}
+If $u>0$ and $v/u\leq\kappa<\infty$, then
+\begin{equation}\label{eq:ratio}
+ \eta_y\leq\frac{\kappa\eta}{1-\eta+\kappa\eta}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Bayes' rule divides $\int_{A^c}g_y\,d\pi_d=\eta v$ by the sum of integrals on $A$ and $A^c$. Dividing by $u$ and using monotonicity in $v/u$ proves the inequality.
+\end{proof}
+For example, $\eta=10^{-3}$ and $v/u=10^6$ yield $\eta_y\simeq0.999002$. This is a constructed example, not a measured frequency. Taking $p(y\mid h_0)=1/\kappa$ and $p(y\mid h_1)=1$ realizes the example with valid discrete probabilities. Letting $\kappa$ grow makes the bound approach one. Even equal-variance Gaussian densities with distinct means generally have an unbounded likelihood ratio. Thus a fixed retained mass alone gives no nontrivial universal future guarantee.
+
+\subsection{From omitted mass to identity regret}
+Write $\pi_y=(1-\eta_y)q_y+\eta_y r_y$, where $q_y=\pi_y(\cdot\mid A)$ and $\eta_y<1$. Let $a_q$ and $a_\pi$ minimize risk over $\mathcal D$ under $q_y$ and $\pi_y$.
+\begin{proposition}[Truncation regret]\label{prop:regret}
+The excess risk satisfies
+\begin{equation}\label{eq:regret}
+0\leq R_{\pi_y}(a_q)-R_{\pi_y}(a_\pi)\leq L\eta_y.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Expanding the difference under the mixture gives
+\begin{align*}
+ &(1-\eta_y)[R_{q_y}(a_q)-R_{q_y}(a_\pi)]\\
+ &\quad+\eta_y[R_{r_y}(a_q)-R_{r_y}(a_\pi)].
+\end{align*}
+The first term is nonpositive by optimality on the same action set. The second is at most $L\eta_y$. Nonnegativity follows from the optimality of $a_\pi$.
+\end{proof}
+For the learned model, instead set $\eta_y=\rho_y(A^c)$ and $q_y=\rho_y(\cdot\mid A)$. If $\mathrm{TV}(\widetilde q_y,q_y)\leq\epsilon$ and $\mathrm{TV}(\rho_y,\pi_y)\leq\zeta$, the action optimal under $\widetilde q_y$ obeys
+\begin{equation}\label{eq:errors}
+ \mathrm{Regret}\leq
+ L\eta_y+2L(1-\eta_y)\epsilon+2L\zeta.
+\end{equation}
+The bound is also capped by $L$. Here $\mathrm{TV}(P,Q)=\sup_E|P(E)-Q(E)|$; the supplement proves the transfer using bounded expectations. If decoding has suboptimality $\delta$ under $\widetilde q_y$, add $(1-\eta_y)\delta$. Neither $\epsilon$ nor $\zeta$ is supplied by an ECE score. Restricting actions to retained hypotheses invalidates Proposition~\ref{prop:regret}, even when omitted mass is zero.
+
+\section{Recoverable Joint Identity Inference}
+\subsection{Branch model and learned factors}
+Each observation stores an immutable message key, source/time information, a frozen visual embedding, a geometric state and covariance, and separate existence evidence. A branch identifies a legal history, its parent, unnormalized log weight, and its own continuous state. Cross-agent edges link compatible observations; temporal edges link observations to prior identities. Global constraints prohibit multiple observations from the same source/time being assigned to one identity and prohibit inconsistent temporal predecessors. Conditional on a history prefix, local updates are legal partial matchings. Higher-order constraints are retained in the search, not discarded by calling pair probabilities a joint posterior.
+
+For an allowed edge, a causal network receives appearance, relative motion, agent encoding, time offsets, and available history. Its finite output $s_{ij}$ defines $\psi_{ij}=\exp(s_{ij})>0$; unmatched choices have their own positive potentials. A history weight is the product of its specified factors on one common scale. If the network re-scores an entire window, replace that window energy rather than multiply a new copy of already used evidence. Branch-state filtering is a declared approximation, not an exact continuous posterior.
+
+For small train components we propose the structured objective
+\begin{equation}
+ \mathcal L_{\rm assoc}=-\log w_\theta(H^*)+\log Z_\theta,
+\end{equation}
+when $H^*$ is supported and fully labeled. Cross-agent and temporal terms are logged separately. For larger components, pairwise cross-entropy or sampled normalization is explicitly a surrogate, not exact joint NLL. Unlabeled or gated-out identities are masked and counted. Frozen detection features and sequence-isolated training prevent a stronger detector or leakage from being credited to inference. Architecture, surrogate choice, and final hyperparameters remain \pending{} until train-only selection is frozen.
+
+The archived SPD and V2V identity checkpoints use a local partial-label surrogate rather than exact joint NLL. Numerical agreement with their frozen forward passes does not establish probability calibration or complete teacher and priority qualification; these remain separate acceptance requirements.
+
+\subsection{Explicit leaves and reconstructible frontier}
+The \texttt{HypothesisBank} contains explicit leaves $K$ and frontier nodes $\mathcal U$. Each node stores a prefix, unused row/column constraints, original factor references, and a weight upper bound. Their supports are mutually disjoint and cover the declared space. Expanding a prefix replaces it with exhaustive, disjoint children: choose one remaining row and branch over unmatched and every feasible unused column. A pruned explicit leaf may return to the frontier only if it is removed from the explicit set; duplicate coverage is forbidden.
+
+Different identities never share mutable state. If a new action needs a previously uninstantiated state, replay its original observations under its own assignment, using the frozen branch-state filter. Averaging states across mutually exclusive identities would defeat this representation. Immutable history prefixes may be shared to reduce storage. This is bounded-window recoverability, not constant-memory tracking and not a promise to resurrect permanently expired history.
+
+\begin{figure}[t]
+\centering
+\fbox{\begin{minipage}{0.92\linewidth}\small
+Arrived observations + immutable factors\\
+$\downarrow$ causal scoring and legal constraints\\
+\textbf{Explicit leaves $K$} $\quad\vert\quad$ \textbf{Disjoint frontier $\mathcal U$}\\
+separate states $\qquad$ prefixes + bounds + factors\\
+$\updownarrow$ new evidence: re-score and reconstruct\\
+Common-action decoding $\rightarrow$ current output\\
+Append-only IDs + recovery/expiry audit
+\end{minipage}}
+\caption{Proposed representation, not an experimental result. An unexpanded branch remains reconstructible only while its factors and prefix are retained. Past outputs are never rewritten.}
+\label{fig:bank}
+\end{figure}
+
+\subsection{Computable residual-mass bounds}
+For a conditional bipartite matching $M$ with unmatched sets $U_L,U_R$, suppose the weight actually factorizes as
+\begin{equation}
+w(M)=\prod_{(i,j)\in M}\psi_{ij}
+       \prod_{i\in U_L}\psi_{i\varnothing}
+       \prod_{j\in U_R}\psi_{\varnothing j}.
+\end{equation}
+With $B=\prod_j\psi_{\varnothing j}$, relaxing column uniqueness gives
+\begin{equation}\label{eq:partition}
+ Z\leq Z_U=B\prod_i\left(\psi_{i\varnothing}
+                   +\sum_{j:(i,j)\in E}\frac{\psi_{ij}}{\psi_{\varnothing j}}\right).
+\end{equation}
+Indeed, expanding the product includes every legal row assignment with its correct weight, plus nonnegative illegal column collisions. For the retained weight $Z_K$, $\eta\leq1-Z_K/Z_U$. More usefully, apply the relaxation to the remaining problem of each constrained prefix, including its fixed factors. If $U(u)$ bounds the mass under frontier node $u$, then
+\begin{equation}\label{eq:frontier}
+ U_R=\sum_{u\in\mathcal U}U(u),\qquad
+ \eta\leq\bar\eta=\frac{U_R}{Z_K+U_R}.
+\end{equation}
+This follows from $Z=Z_K+Z_R$ and $Z_R\leq U_R$. The complete proof and boundary cases are in the supplement.
+
+For a temporal search node, Eq.~\eqref{eq:partition} is valid only for its conditional matching subproblem. All remaining state/history-dependent factors require admissible descendant bounds; multiplying convenient per-frame normalizers is not valid in general. Where such a bound is unavailable, report the residual bound as unavailable and do not certify a decision. Components factorize only if both factors and constraints separate conditional on the fixed prefix. Learned cross-component interactions require joint inference or a separately justified relaxation.
+
+\subsection{Risk-guided expansion and decoding}
+For separable component actions and losses with ranges $L_c$, prioritize unresolved components by the model-risk envelope $L_c\bar\eta_c$. A learned priority $s_\phi(u)$ orders candidate expansions within eligible components. It predicts useful compute, not posterior mass or a mathematical bound. A train-only teacher can compare identity loss before and after a fixed expansion budget and assign positive priority to expansions that improve the legal action. The proposed pairwise ranking loss is
+\begin{equation}
+ \mathcal L_{\rm rank}=\log(1+\exp[-(s_\phi(u^+)-s_\phi(u^-))]).
+\end{equation}
+Use out-of-fold or held-out train sequences to build teacher examples, log zero-gain prevalence, and retain fixed-order and upper-bound-first controls. Priority training and its independent benefit remain \pending.
+
+At each decision, re-score both leaves and frontier for the new evidence version, invalidate old bounds, and expand until the fixed budget is exhausted or the required model-risk envelope is met. For normalized row-wise Hamming loss, conditional Bayes decoding minimizes expected row errors subject to all legal constraints; choosing MAP is not generally equivalent. The action space is not restricted to $K$. If exact constrained decoding times out, retain a feasible action and report a valid optimization gap if available; otherwise Eq.~\eqref{eq:errors} is not certified. Budget exhaustion leaves alternatives unmerged rather than turning uncertainty into a high-confidence state.
+
+\paragraph{Complexity and expiry.}
+An $m$ by $n$ component has $\sum_{k=0}^{\min(m,n)}\binom mk\binom nk k!$ legal partial matchings. Exact enumeration is exponential. A row relaxation costs $O(|E|+m+n)$ per prefix before reuse; reconstruction additionally costs the replayed window length. Total accounting includes factors, frontier, prefix storage, explicit states, neural activations, and replay. Hard limits cover elapsed time, frontier/leaf counts, bytes, and window length. If even the coverage representation cannot fit, explicitly expire its support and withdraw the previous coverage claim. Duplicate messages are idempotent; conflicting content under one key is rejected. Neither expiry nor recovery edits an old output.
+
+\section{Experiments and Evaluation Design}
+\subsection{Protocol and completion labels}
+\textbf{Scope.} Only car is evaluated. SPD uses official train for fitting and sequence-isolated selection, and the already-seen official val for exploratory evaluation; test/test\_A are excluded. V2V4Real uses official train for development and the official test for final frozen evaluation. A configuration field named \texttt{validation\_dir} does not change a test split's identity. Train/test overlap, detector provenance, class mapping, and session grouping must pass an audit before final testing. Official split agreement alone does not imply identical class or metric protocols.
+
+\textbf{Input equality.} Historical SPD diagnostics used all-class score-$\geq0.05$/top-64 candidate selection before car evaluation, 21 sequences, 3,316 frames, and a 100\,ms arrival deadline. New car-first caches alter the competition for this cap. They cannot be ranked against historical rows without re-running every baseline on the same manifest. No pedestrian result is reported. The final candidate rule, source timing, motion model, embeddings, ROI, and lifecycle policy must be frozen together.
+
+\textbf{Labels.} \emph{Observed} denotes existing descriptive evidence, not full-method validation. \emph{Pending} means no qualified result is inserted in this manuscript; it includes incomplete runs and completed components lacking a comparable, audited end-to-end evaluation. ``P'' in tables means Pending, never zero or failure. Experiment execution remains paused while this draft is prepared.
+
+\subsection{E1: Intervene on the frozen backend}
+M0 reproduces the sealed cooperative baseline. M1 forces one all-unmatched assignment while retaining both agents' observations. M2 retains original pairings and weights but replaces each matched CI component by the propagated roadside state; subsequent mixture matching remains unchanged. M3 restores the original calibrated score on existing roadside residual nodes in all score-consuming channels. M4 restores it \emph{only} for birth gating and new-track initialization. Neither creates a node when unmatched mass is zero. M3 is not a birth-only intervention; M3 minus M4 is not an additive non-birth causal effect.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Frozen diagnostic & HOTA $\uparrow$ & IDF1 $\uparrow$ & AMOTA $\uparrow$\\
+\midrule
+Roadside reference & .239171 & .214283 & .339185\\
+M0 cooperative & .201841 & .176210 & .331380\\
+M1 all-unmatched & .197858 & .171828 & .326844\\
+M2 road state & .201686 & .175557 & .328325\\
+M3 residual score & .196463 & .171061 & .301966\\
+M4 birth only & .166462 & .132087 & .260395\\
+\bottomrule
+\end{tabular}
+\caption{Observed, exploratory SPD diagnostics on the historical candidate protocol, not the proposed method. Three-seed means except deterministic roadside/M1; sample deviations are in the supplement. All values use the 0--1 scale. One M3 strict replay audit remains failed despite numerically identical re-evaluated metrics.}
+\label{tab:diagnostic}
+\end{table}
+
+Table~\ref{tab:diagnostic} does not support treating restored birth scores as a successful fix. M4 reduces mean HOTA by 0.035379 relative to M0. None of M1--M4 improves mean HOTA. The roadside reference uses the vehicle time base and common pose reference; it is not an independent roadside deployment. One M3 rerun differs by one ULP in two predicted headings, and its propagated audit chain differs. Re-evaluated numerical metrics agree, but strict replay acceptance is not retrospectively relaxed.
+
+The mechanism chain remains unconfirmed. Only about 5.53--5.74\% of cross-agent pair occurrences are uniquely evaluable under the diagnostic geometry, and the anchored-identity proxy covers about 27\% of ROI GT frames. Unknown mappings cannot be called correct. A first uniquely matched anchor may itself be wrong, and a span across unobserved frames is not continuous error duration. A stronger backend and traceable branch-level failure events are needed before claiming that compression caused the degradation.
+
+\subsection{E2: Exhaustive inference and invariants}
+Existing local verification covers 128 finite graphs, 256 Bayesian/TV cases, and two reconstruction examples. These check model algebra and local primitives, not a trained full tracker. The reported maximum Bayes-formula absolute error is $2.22\times10^{-16}$. Float64 padding is not a directed-rounding interval certificate.
+
+The full synthetic campaign remains \pending: construct crossing cars, similar appearance, occlusion/reappearance, and delayed evidence that reverses the earlier preferred identity. Independently enumerate complete histories and actions; compare Top-1, fixed Top-$K$, moment matching, irrecoverable history, deterministic recovery, and learned-priority recovery. Sweep initial omitted mass, likelihood ratio, component size, window length, and compute budget. Measure exact omitted mass, bound slack, identity regret, expansions, recovery latency, and total memory. Intentionally violate action-space equality, calibration, factor independence, and assumed likelihood-ratio limits; the corresponding unsupported guarantees must be rejected. Test future-input exclusion, branch exclusivity, duplicate-message idempotence, conflict rejection, expiry, and immutable historical output.
+
+\subsection{E3: Shared-input method comparison}
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{lcccccccc}
+\toprule
+&\multicolumn{4}{c}{SPD: seen official val}&\multicolumn{4}{c}{V2V4Real: official test}\\
+Method & HOTA & AssA & IDF1 & AMOTA & HOTA & AssA & IDF1 & AMOTA\\
+\midrule
+Ego only / partner only (separate rows in final table)&P&P&P&P&P&P&P&P\\
+Geometric fusion / frozen learned+CI&P&P&P&P&P&P&P&P\\
+JPDA-style / probabilistic Kalman adaptation&P&P&P&P&P&P&P&P\\
+MHT, shared potentials, resource sweep&P&P&P&P&P&P&P&P\\
+Fixed Top-$K$, shared learned potentials&P&P&P&P&P&P&P&P\\
+Irrecoverable graph, same representation budget&P&P&P&P&P&P&P&P\\
+Recoverable graph, deterministic priority&P&P&P&P&P&P&P&P\\
+Recover Before Fuse, learned priority&P&P&P&P&P&P&P&P\\
+\bottomrule
+\end{tabular}
+\caption{Designed mechanism main table. P = Pending qualified comparison. Slash-separated method families will be expanded into individual rows, not averaged. The same detector, embeddings, candidate manifest, event availability, and motion model are required within each dataset. Existing unmatched-protocol or incomplete baseline runs do not fill these cells. FP/FN, memory, and latency are mandatory companion outputs, not optional favorable-case reporting.}
+\label{tab:main}
+\end{table*}
+
+Table~\ref{tab:main} tests whether recoverability improves car identity under shared inputs. Train separate identity modules per dataset using seeds 1337, 2027, and 3407. Use all three checkpoints; deterministic baselines are single controls, not three independent samples. Keep both single-agent baselines, especially the stronger partner-only tracker. Adapted JPDA/PKF and MHT must share potentials where possible and explicitly disclose state-update differences. Do not call a different state-time protocol an inference-only ablation.
+
+Compare Pareto fronts rather than only one arbitrarily small beam. The frozen train-development candidates are Top-$K$/MHT widths $K\in\{1,4,16,64\}$, expansion budgets $\{64,256,1024\}$, and action budgets $\{1024,4096\}$; only combinations actually supported by a method are eligible. Freeze chosen operating points before evaluation. Measure p50/p95/p99 end-to-end latency, throughput, peak RSS and GPU allocation on the same otherwise idle hardware, with identical threads, batch size, warm-up, and timing boundaries, using at least three independent resource-measurement repetitions per configuration. Report warm-up separately. Costs include original factors, frontier, branch states, caches, model forward passes, and reconstruction. Paused or contended runs are ineligible for latency comparisons. Report the actual admitted training and measurement resources; compute availability is not evidence of completed training.
+
+\subsection{E4: Ablations and recovery mechanism}
+\begin{table}[t]
+\centering\small
+\begin{tabular}{p{0.52\linewidth}p{0.36\linewidth}}
+\toprule
+Controlled change & Required outcome; status\\
+\midrule
+Delete frontier, keep explicit budget & Identity/resource gap; P\\
+Disable reconstruction, retain storage & Recovery contribution; P\\
+Moment-match branch states & Identity/state separation; P\\
+Remove causal history features & Temporal contribution; P\\
+Fixed / bound-first / learned priority & Allocation benefit; P\\
+Increase ordinary MHT budget & Substitution frontier; P\\
+Vary recovery window / evidence delay & Expiry sensitivity; P\\
+\bottomrule
+\end{tabular}
+\caption{Ablation design. All variants keep frozen detection inputs. Report HOTA, IDF1, FP/FN, recovery counts/denominators, unresolved fraction, expansions, memory, and tail latency for each individual setting.}
+\label{tab:ablation}
+\end{table}
+
+A successful recovery requires an identity configuration previously outside the explicit set but still covered by the stored frontier, subsequent expansion without GT access, and an effect on the current legal decision. Reordering an always-explicit branch is not recovery. Count eligible events, attempted reconstructions, correct and incorrect recoveries, unchanged decisions, expired opportunities, and unknown offline labels separately. Report both recovery among eligible labeled events and label coverage; do not remove unknowns or expired cases from the audit. The theorem explains model mass, while these event traces test the proposed real-world mechanism.
+
+\subsection{E5: Public methods and statistical analysis}
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lll}
+\toprule
+Dataset & Public comparison & Status\\
+\midrule
+SPD & CoopTrack (2025) & P: align + run\\
+SPD & SparseCoop (2026) & P: labels + 2 Hz\\
+SPD & Long-SCOPE (2026) & P: code + ROI\\
+V2V4Real & DMSTrack (2024) & P: align + run\\
+V2V4Real & Graph Lap-CoMOT & P: code + protocol\\
+V2V4Real & CoTrack (2025) & P: code + protocol\\
+\bottomrule
+\end{tabular}
+\caption{Four core comparisons and two recent complementary methods (last two rows). P = Pending. These are strong methods under their own protocols, not a verified common leaderboard. Original-protocol reproduction and shared-input adaptation remain distinct.}
+\end{table}
+
+The core set covers instance association (CoopTrack), kinematic sparse queries (SparseCoop), long-range contextual association (Long-SCOPE), and learned observation uncertainty (DMSTrack). Official repositories are identified for CoopTrack, SparseCoop, and DMSTrack; this audit has not confirmed official code/weights for Long-SCOPE or the two complementary methods. SparseCoop's official conversion explicitly updates labels and samples at 2 Hz. DMSTrack requires per-detection BEV and positional features. Native query-based systems cannot be called fixed-cache baselines simply by substituting generic embeddings. Compare full systems under aligned protocols, and label any feasible frozen-input backend variant as an adaptation. All six results remain pending; literature numbers are not inserted as our results.
+
+HOTA is primary; report AssA, DetA, IDF1, AMOTA, FP, FN, IDS, and fragmentation. SPD's frozen HOTA uses oriented BEV overlap; its AMOTA uses the declared native distance evaluator. V2V4Real's native AMOTP definition, unit, and direction must be verified independently rather than copied from SPD. Report normalized metrics consistently, with no cross-dataset AMOTP average. Calibration uses NLL, Brier score, and ECE with frozen bins and explicit labeled coverage; none estimates joint posterior TV automatically.
+
+Report per-seed values, mean and sample standard deviation, and paired sequence-level differences. Use 10,000 paired cluster-bootstrap replicates with seed 1337, retaining all seeds inside each sampled sequence. For fragments of the same drive, cluster by drive rather than frame. Recompute nonadditive tracking metrics from sampled sequence sufficient statistics, rather than averaging per-frame HOTA or pooling duplicated track IDs. Freeze drive grouping before opening final test results. SPD intervals are descriptive because val informed the hypothesis. Report comparisons against the strong single agent, fixed Top-$K$, and resource-matched MHT regardless of direction.
+
+\paragraph{Planned visual evidence.}
+The final figures will show one traceable crossing/occlusion sequence with identical inputs across methods; exact omitted mass versus its bound in enumerable cases; HOTA/IDF1 versus total memory and p99 latency; and error episodes with unknown intervals and censoring retained. Include incorrect recovery and window-expiry failures, not only successes. These plots are \pending; Fig.~\ref{fig:bank} is a method schematic, not a substitute for empirical visualization.
+
+\section{Limitations and Completion Criteria}
+Recoverability is limited by candidate support, stored factors, and a finite window. Dense ambiguity can make both representation and exact action decoding expensive. An upper bound may be too loose to certify anything useful, and finite-precision calculations require separate numerical validation. State-filter approximations, miscalibrated learned potentials, and excluded candidates contribute errors not controlled by retained mass. Delayed evidence outside the declared window has no recovery guarantee. Keeping the past immutable also means recovery cannot erase previously incurred ID errors.
+
+The present evidence does not establish the hypothesized compression mechanism or a full-method gain. Strong single-agent comparisons, completed priority learning, independent causal failure traces, two-dataset evaluation, and matched-resource ablations remain \pending. Acceptance of the scientific claim requires improvements over both strong single-agent and ordinary multi-hypothesis baselines on both datasets, with no material recall or overall-quality sacrifice. If gains are explained by score correction, stronger embeddings, or additional compute, or if larger MHT substitutes for recovery at the same resource cost, the claimed contribution must be narrowed or rejected.
+
+\section{Conclusion}
+Recover Before Fuse treats unresolved identity information as a reconstructible object rather than an averaged state or a permanently discarded branch. The analysis establishes why a small present omission does not ensure a small future omission, and how model-conditional residual bounds relate to bounded identity decisions under explicit assumptions. Existing frozen-backend diagnostics are negative and do not establish the motivating causal chain. The proposed representation and evaluation protocol define a testable research direction; full-method effectiveness and publication readiness remain pending.
+
+{\small\bibliographystyle{ieee}\bibliography{references}}
+\end{document}

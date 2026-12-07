@@ -1,0 +1,68 @@
+{
+  "at": "2026-10-29T11:22:29.481362+08:00",
+  "state": "prepared_not_authorized_not_staged",
+  "scope": "One complete M3 seed2027 replay,21 sequences3316frames; original exact predictions/associations/diagnostics byte acceptance",
+  "staged_files": [
+    {
+      "destination": "/home/lbin/rbf-M3-single-BLAS-20261029/run_M3_2027_preserved_plan_candidate.py",
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/M3-single-BLAS-candidate-20261021/run_M3_2027_preserved_plan_candidate.py",
+      "bytes": 7473,
+      "sha256": "33176a3916e5e0085a6072d37d6bfc1fcbe2ec3b2cdfa5983d718a3ee7c47b39"
+    },
+    {
+      "destination": "/home/lbin/rbf-M3-single-BLAS-20261029/verify_M3_2027_preserved_plan_candidate.py",
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/M3-single-BLAS-candidate-20261021/verify_M3_2027_preserved_plan_candidate.py",
+      "bytes": 6234,
+      "sha256": "65ee0b38ae6569d1fd753e8a15ac7d5310c849d77f0f8d8b5ac2001c92c6daec"
+    },
+    {
+      "destination": "/home/lbin/rbf-M3-single-BLAS-20261029/supervisor.py",
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/M3-single-BLAS-candidate-20261021/supervisor.py",
+      "bytes": 2649,
+      "sha256": "a27358520d36c3b59c89c9d4d0d96073ca47791d394d4dcae20a0c082291874e"
+    },
+    {
+      "destination": "/home/lbin/rbf-M3-single-BLAS-20261029/launch.json",
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/M3-attempt-identity-audit/prepared-single-BLAS-launch.json",
+      "bytes": 2568,
+      "sha256": "57bc14a7e00d65a32929524a73499bf44df07a9cdbaa46df961bbaf7b27685a7"
+    }
+  ],
+  "staged_file_count": 4,
+  "staged_bytes": 18924,
+  "unchanged_original_producer_and_numeric_verifier": true,
+  "specific_human_grant_required": true,
+  "prior_full_attempt_authorization_consumed": true,
+  "candidate_attempt_executed": false,
+  "full_transfer_SHA_readback_required_before_launch": true,
+  "fresh_all_original_source_input_model_SHA_required": true,
+  "fresh_runtime_imported_version_BLAS_library_CPU_feature_pre_post_gates_required": true,
+  "resource_gate": {
+    "free_disk_min_bytes": 8589934592,
+    "runtime_min_free_bytes": 2147483648,
+    "no_new_CPU_RAM_affinity_caps": true,
+    "BLAS_OMP_MKL_threads": 1,
+    "reason": "Explicit numerical reproducibility setting of this proposed candidate, not a throughput limit or proof of historical threading."
+  },
+  "wait_current_0010_terminal": true,
+  "automatic_retry": false,
+  "external_preservation": "/Volumes/Data/test/recover-before-fuse/M3-single-BLAS-replay-20261029",
+  "required_terminal_readback": [
+    "all output artifacts including failure and logs",
+    "strict original predictions, associations and deterministic diagnostic gzip hashes",
+    "attempt and pre/post imported runtime bound to actual candidate SHA",
+    "complete21sequences3316frames and unchanged input/model/source identities"
+  ],
+  "old_and_other_experiments_preserved": true,
+  "teacher_mutations": false,
+  "collector": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/M3-attempt-identity-audit/collect_single_blas_once.py",
+    "bytes": 6566,
+    "sha256": "50792b81f51c23ac075e1b1d94d413166a105b8edabc590dd553e5146ae3d4e0"
+  },
+  "collector_controls": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/M3-attempt-identity-audit/collector-controls.json",
+    "sha256": "bc6389b0d62e64b12589f825a3d57f86bf26b8f7f54c569ce2b15cd9681cca7c",
+    "checks": 10
+  }
+}

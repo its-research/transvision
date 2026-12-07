@@ -1,0 +1,8 @@
+{
+  "at": "2026-10-30T23:13:49.712917+08:00",
+  "error_type": "KeyError",
+  "error": "'events'",
+  "traceback": "Traceback (most recent call last):\n  File \"/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/full46-source-aware-five-scope-completion-20261030/check_all46_source_aware_five_reports_once.py\", line 32, in <module>\n    results.append(dict(sequence_id=row['sequence_id'],events=receipt['events'],source_task=receipt['original_source_task'],original_archive=receipt.get('original_archive',receipt.get('archive')),original_database=receipt.get('original_database',receipt.get('database')),receipt=row['receipt'],original_five_reports=report_refs,numeric_counts={name:{key:value for key,value in r.items() if key in ['events','observations','rows','states','predictions','prefixes','component_decisions']} for name,r in values.items()},source_protocol=protocol,original_numeric_report_postconditions_called_unchanged=True,complete_six_scope=False))\n                                                              ~~~~~~~^^^^^^^^^^\nKeyError: 'events'\n",
+  "numeric_execution": false,
+  "automatic_retry": false
+}

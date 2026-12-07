@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-10-15T00:07:40.749035+00:00",
+  "source_sha256": {
+    "tools/event_track_v2x/verify_compact_teacher_collection.py": "ed4df7fc528e46406cbcb3f25a1fe744de336a6a21bcfbfd75240071acdc7aa4",
+    "tools/event_track_v2x/compact_teacher_reader.py": "e5527f36eccb02ac92236290db5a674db08c28ccabe3a0519d313f5fcdf7ea50",
+    "tests/event_track_v2x/test_verify_compact_teacher_collection.py": "7ec642039bc872ff04217075035f577ba11eede6b3729f007206199b461f3d64"
+  },
+  "inventory_source_sha256": "115c1bd1606468c52c72d20adc3d2be5fcdf5977610526b8cda3621c651f6551",
+  "inventory_sha256": "19be205293913ed3b7a84212f33cf9807d1fa4a669dac3f328806247b640d4c4",
+  "tests": {
+    "command": "python3 -m unittest discover -s tests/event_track_v2x -p test_verify_compact_teacher_collection.py -v",
+    "passed": 5,
+    "exit_code": 0,
+    "negative_controls": [
+      "registered archive identity",
+      "full member coverage",
+      "non-witness table digest",
+      "compressed database corruption",
+      "native receipt database identity"
+    ]
+  },
+  "real_archive_independent_verification_started": false,
+  "scientific_acceptance": false,
+  "full_teacher_target_acceptance": false,
+  "requires_before_execution": [
+    "same collector PID terminal completed",
+    "complete compact-storage.json and SHA captured",
+    "single CPU 2GiB CUDA disabled resource readmission",
+    "one database at a time max8GiB scratch and8GiB free reserve"
+  ],
+  "next_numeric_gate": "Original complete teacher structural causal fresh-state action cache203 and trajectory oracles; original 46 sequences/7445 events and all model/provenance gates remain mandatory."
+}

@@ -1,0 +1,65 @@
+{
+  "status": "synthetic_profile_completed_byte_readback_verified",
+  "variant_key": "cache_kib",
+  "groups": {
+    "128": {
+      "runs": 2,
+      "mean_seconds": 3.4819138483144343,
+      "range_bytes": [
+        708965136,
+        708965136
+      ],
+      "integrity_range_bytes": [
+        606861152,
+        606861152
+      ],
+      "mean_miss_time_fraction": 0.9073580405926102,
+      "window_misses": [
+        78,
+        78
+      ]
+    },
+    "8192": {
+      "runs": 2,
+      "mean_seconds": 3.5137132070958614,
+      "range_bytes": [
+        725742352,
+        725742352
+      ],
+      "integrity_range_bytes": [
+        606861152,
+        606861152
+      ],
+      "mean_miss_time_fraction": 0.9158004083723373,
+      "window_misses": [
+        79,
+        79
+      ]
+    }
+  },
+  "source_profile_sha256": "8bcb771a0630e2577fbdd641e381c1229ec0601a484c428efa87e7c7a4b53157",
+  "memory_peak_bytes": 893288448,
+  "CPU_affinity": [
+    2
+  ],
+  "RAM_bytes": 2147483648,
+  "swap_bytes": 0,
+  "CUDA_disabled": true,
+  "network_disabled": true,
+  "all_full_integrity_and_two_row_passes_equal": true,
+  "real_input_retried": false,
+  "scientific_acceptance": false,
+  "real_retry_ready": false,
+  "limitations": [
+    "Synthetic fixture lacks original witness payloads and 70GB page layout.",
+    "In-memory ranges do not measure actual network latency.",
+    "Does not establish original-run root cause or ETA."
+  ],
+  "evidence_files": {
+    "output/profile.json": "8bcb771a0630e2577fbdd641e381c1229ec0601a484c428efa87e7c7a4b53157",
+    "output/terminal.json": "f7137d995ea9a8179e7e8568a1f59a2d6d6668fd4258c89a0b6b9429f3780164",
+    "supervision/supervisor-terminal.json": "c5203785cb837f134cab63702cb60db7958c6a6e9371ce1e60d82cca8a2cc038",
+    "supervision/guard/terminal.json": "910fe51dabdbd5d1d93362ec6eac01b6beb05e905e6c60dd84031f5eb24b9498",
+    "supervision/input-admission.json": "e27bd339295ef165f4ed82d456eb85c2c23266626f669a07d19c9d10449ebaaa"
+  }
+}

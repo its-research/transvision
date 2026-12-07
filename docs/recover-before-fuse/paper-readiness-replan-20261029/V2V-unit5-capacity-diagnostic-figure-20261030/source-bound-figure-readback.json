@@ -1,0 +1,220 @@
+{
+  "kind": "source_bound_V2V_committed_capacity_diagnostic_figure_v1",
+  "at": "2026-10-30T17:28:09.543371+08:00",
+  "scope": "one failed unit; original production audit counts plus independently collected failed single transaction; no numeric oracle or replay",
+  "summary": {
+    "committed_events": 272,
+    "last_committed_ordinal": 271,
+    "last_committed_total": 970694,
+    "last_committed_archived": 935361,
+    "last_committed_archived_fraction": 0.9636002694979057,
+    "failed_transaction_ordinal": 272,
+    "failed_transaction_total": 1005180,
+    "failed_transaction_excess_records": 5180,
+    "original_prefix_record_limit": 1000000,
+    "committed_events_containing_merges": 74,
+    "increments_on_events_containing_merges": 882761,
+    "counts_are_records_not_bytes": true,
+    "archived_records_not_excluded": true,
+    "failed_event_not_committed": true,
+    "complete_sequence_or_A_K_accepted": false
+  },
+  "source_refs": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/unit5-qualified-overlay-preparation/four-card-route/failed-transaction-observer-20261029/committed-capacity-trajectory.json",
+      "bytes": 132257,
+      "sha256": "5c3165cc16a82d16c5fc148d394196c63159edf27abea21b0bee3c2b9047f99c"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-unit5-single272-diagnostic-collection-20261030T1651/single272-capacity-and-rollback-assessment.json",
+      "bytes": 1384,
+      "sha256": "1a87593547dc0fe37e93fbe7384cf2b72321b8cff8e80d588f48287b226499e4"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-unit5-single272-diagnostic-collection-20261030T1651/all-registered-and-single-transaction-readback.json",
+      "bytes": 117813,
+      "sha256": "3b926360382b5b94a4e05d9c093017707bee6212510723981aa3402a883fb325"
+    }
+  ],
+  "original_database": {
+    "path": "/Volumes/Data/test/recover-before-fuse/V2V-unit5-failed-partial-readonly-analysis-20261028T1350/original-committed-state.sqlite",
+    "bytes": 1223376896,
+    "sha256": "ea9429baf9e8c48f21ff4599d6de141ebd92a4846d3a87a74704b2badf583666",
+    "full_file_SHA_reread_this_export": false,
+    "prior_complete_SHA_receipt_reused": true
+  },
+  "all272_source_audit_count_rows_cross_checked": true,
+  "final_original_SQL_prefix_and_archived_counts_cross_checked": true,
+  "source_DB_stat_unchanged": true,
+  "exports": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-unit5-capacity-diagnostic-figure-20261030/capacity-trace-values.csv",
+      "bytes": 9478,
+      "sha256": "6697a65d1ba8950cf325773c85a341ef315154999b6a0cb02b9b08b3d89234d1"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-unit5-capacity-diagnostic-figure-20261030/capacity-diagnostic.pdf",
+      "bytes": 8339,
+      "sha256": "46f96f20ea4a241eb9edf94949085322e28b538ef519cf808b6cb7e7d101bb54"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-unit5-capacity-diagnostic-figure-20261030/capacity-diagnostic.png",
+      "bytes": 182397,
+      "sha256": "a61e68d45b2c3b923f96547d1eed4c082dd08762724c478c018531a496150fe7"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-unit5-capacity-diagnostic-figure-20261030/capacity-diagnostic.svg",
+      "bytes": 26610,
+      "sha256": "0fc0c4849d5d2dd97e634356aaafed656780c063d1ea5b572e7375926801ef94"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-unit5-capacity-diagnostic-figure-20261030/capacity-diagnostic-fragment.tex",
+      "bytes": 971,
+      "sha256": "81a2f3b0ee13ee0218f33fe558c0ec0c567bd15a4990dbd3ca61da6b840c84a4"
+    }
+  ],
+  "builder": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-unit5-capacity-diagnostic-figure-20261030/build_capacity_figure_reportlab.py",
+    "bytes": 11073,
+    "sha256": "73c3124703a0a11c8add702de3387f707dc0f2f36817b9238ffb881794d33657"
+  },
+  "renderer": "ReportLab standard LinePlot",
+  "panel_scales": [
+    {
+      "plot_rect_points": [
+        62,
+        133,
+        290,
+        161
+      ],
+      "x_min": -3,
+      "x_max": 276,
+      "y_min": 0,
+      "y_max": 1070000,
+      "committed_points": 272,
+      "failed_point": {
+        "x": 272,
+        "y": 1005180
+      }
+    },
+    {
+      "plot_rect_points": [
+        455,
+        133,
+        290,
+        161
+      ],
+      "x_min": 263.5,
+      "x_max": 273,
+      "y_min": 850000,
+      "y_max": 1025000,
+      "committed_points": 8,
+      "failed_point": {
+        "x": 272,
+        "y": 1005180
+      }
+    }
+  ],
+  "label_bounds": [
+    {
+      "text": "V2V unit 5: original prefix-record capacity",
+      "x": 25,
+      "y": 349,
+      "size": 22.4
+    },
+    {
+      "text": "272 committed events and one separately rolled-back cold-resume diagnostic",
+      "x": 25,
+      "y": 330,
+      "size": 14.0
+    },
+    {
+      "text": "(a) Complete committed trace",
+      "x": 44,
+      "y": 307,
+      "size": 15.399999999999999
+    },
+    {
+      "text": "Event ordinal (zero-based)",
+      "x": 62,
+      "y": 106,
+      "size": 12.6
+    },
+    {
+      "text": "Prefix records (millions)",
+      "x": 62,
+      "y": 270,
+      "size": 11.76
+    },
+    {
+      "text": "(b) Final events - focused vertical scale",
+      "x": 437,
+      "y": 307,
+      "size": 15.399999999999999
+    },
+    {
+      "text": "Event ordinal (zero-based)",
+      "x": 455,
+      "y": 106,
+      "size": 12.6
+    },
+    {
+      "text": "Prefix records (millions)",
+      "x": 455,
+      "y": 284,
+      "size": 11.76
+    },
+    {
+      "text": "Uncommitted: 1,005,180",
+      "x": 471,
+      "y": 257,
+      "size": 12.6
+    },
+    {
+      "text": "Excess: 5,180 records",
+      "x": 471,
+      "y": 244,
+      "size": 11.899999999999999
+    },
+    {
+      "text": "Commit: 970,694 | archived: 935,361 (96.36%)",
+      "x": 455,
+      "y": 89,
+      "size": 11.899999999999999
+    },
+    {
+      "text": "All retained prefix records",
+      "x": 96,
+      "y": 65,
+      "size": 12.6
+    },
+    {
+      "text": "Archived component records",
+      "x": 489,
+      "y": 65,
+      "size": 12.6
+    },
+    {
+      "text": "Original limit: 1,000,000 records",
+      "x": 96,
+      "y": 46,
+      "size": 12.6
+    },
+    {
+      "text": "Rolled-back event 272 (not committed)",
+      "x": 489,
+      "y": 46,
+      "size": 12.6
+    },
+    {
+      "text": "Production audit-count diagnostic; no repaired full-unit or new independent numerical acceptance.",
+      "x": 25,
+      "y": 16,
+      "size": 11.899999999999999
+    }
+  ],
+  "original_matplotlib_import_failure_preserved": true,
+  "original_manuscript_modified": false,
+  "visual_inspection_pending": true,
+  "scientific_coverage_increment": 0
+}

@@ -1,0 +1,607 @@
+{
+  "checked_at": "2026-10-28T23:40:49.503061+08:00",
+  "scope": "single bounded read-only half-hour heartbeat",
+  "teacher3407": {
+    "task": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+    "status": "in_progress",
+    "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+    "started_UTC": "2026-10-28 14:09:03.833000+00:00",
+    "platform_elapsed_seconds": 5505.670061,
+    "platform_elapsed_includes_initialization_and_reporting": true,
+    "initialization_or_download_wall_seconds_independently_verified": null,
+    "latest_numeric_CPU_samples": [
+      {
+        "sequence": "0000",
+        "numeric_wall_seconds": 5400.066582523286,
+        "CPU_seconds": 5398.45,
+        "wall_delta_seconds": 60.000721007585526,
+        "CPU_delta_seconds": 59.97999999999956,
+        "CPU_delta_since_previous_check": 1979.5099999999998,
+        "numeric_wall_delta_since_previous_check": 1980.0239380598068,
+        "child_log_bytes": 250,
+        "sample_timestamp": "2026-10-28T23:41:10.223000+08:00"
+      },
+      {
+        "sequence": "0001",
+        "numeric_wall_seconds": 5460.068624744192,
+        "CPU_seconds": 5458.23,
+        "wall_delta_seconds": 60.00074064359069,
+        "CPU_delta_seconds": 59.97999999999956,
+        "CPU_delta_since_previous_check": 2039.3699999999994,
+        "numeric_wall_delta_since_previous_check": 2040.0247577354312,
+        "child_log_bytes": 250,
+        "sample_timestamp": "2026-10-28T23:42:00.450000+08:00"
+      },
+      {
+        "sequence": "0002",
+        "numeric_wall_seconds": 5400.067771341652,
+        "CPU_seconds": 5394.76,
+        "wall_delta_seconds": 60.00077352300286,
+        "CPU_delta_seconds": 59.98000000000047,
+        "CPU_delta_since_previous_check": 1979.4500000000003,
+        "numeric_wall_delta_since_previous_check": 1980.0247540213168,
+        "child_log_bytes": 250,
+        "sample_timestamp": "2026-10-28T23:41:40.331000+08:00"
+      },
+      {
+        "sequence": "0004",
+        "numeric_wall_seconds": 5400.069522531703,
+        "CPU_seconds": 5398.38,
+        "wall_delta_seconds": 60.000750828534365,
+        "CPU_delta_seconds": 59.99000000000069,
+        "CPU_delta_since_previous_check": 1979.44,
+        "numeric_wall_delta_since_previous_check": 1980.0244799237698,
+        "child_log_bytes": 250,
+        "sample_timestamp": "2026-10-28T23:41:05.177000+08:00"
+      }
+    ],
+    "latest_internal_progress": {
+      "0000": {
+        "stage": "independent_exclusive_teacher_raw_labels",
+        "completed_events": 25,
+        "total_events": 195,
+        "unchanged_since_previous_check": true,
+        "ETA_seconds": null,
+        "reported_log_timestamp": "2026-10-28T22:49:07.505000+08:00",
+        "approximate_log_age_seconds_with_worker_clock_caveat": 3101.998061
+      },
+      "0002": {
+        "stage": "independent_exclusive_teacher_raw_labels",
+        "completed_events": 25,
+        "total_events": 452,
+        "unchanged_since_previous_check": true,
+        "ETA_seconds": null,
+        "reported_log_timestamp": "2026-10-28T22:52:38.503000+08:00",
+        "approximate_log_age_seconds_with_worker_clock_caveat": 2891.000061
+      },
+      "0001": {
+        "stage": "independent_exclusive_teacher_raw_labels",
+        "completed_events": 25,
+        "total_events": 183,
+        "unchanged_since_previous_check": true,
+        "ETA_seconds": null,
+        "reported_log_timestamp": "2026-10-28T22:58:00.427000+08:00",
+        "approximate_log_age_seconds_with_worker_clock_caveat": 2569.076061
+      },
+      "0004": {
+        "stage": "independent_exclusive_teacher_raw_labels",
+        "completed_events": 25,
+        "total_events": 201,
+        "unchanged_since_previous_check": true,
+        "ETA_seconds": null,
+        "reported_log_timestamp": "2026-10-28T23:08:08.927000+08:00",
+        "approximate_log_age_seconds_with_worker_clock_caveat": 1960.576061
+      }
+    },
+    "new_sequence_terminal_reports": 0,
+    "new_completed_sequence_artifacts": 0,
+    "qualified_reuse_sequence": "0087",
+    "remaining_sequences": 45,
+    "resource_artifact_SHA_full_readback": "b573a595b41acd3b7847ecdcea60f856883f401cd7c7f4cafb850d5d45fe6c94",
+    "resource_artifact_unchanged_this_round": true,
+    "ETA": null,
+    "assessment": "CPU consumption continues; latest internal event milestones unchanged, so effective new progress versus costly work/spinning cannot be established this round. Do not infer a deadlock either.",
+    "internal_counts_are_stage_only_not_full_sequence_acceptance": true,
+    "worker_timestamps_may_be_ahead_of_client_use_monotonic_durations": true,
+    "initialization_timing_caveat": "Platform start measures worker attempt; child monotonic elapsed measures numerical lane only. Do not subtract or infer exact setup time from unsynchronized clocks."
+  },
+  "teacher1337": {
+    "qualified_sequences": 10,
+    "remaining_sequences": 36,
+    "events": 1055,
+    "labels": 832675,
+    "factors": 29333,
+    "0037_complete_final_wall_seconds": 13109.087232686012,
+    "source_pins_reread": {
+      "teacher1337_0037_proof": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-first0037-collection-20261028T2242/first0037-complete-source-target-factor-readback.json",
+        "sha256": "c46fc146111b5f8d3d86712e9f419c2d7903f5cc516bf73506c762e22999f9c5"
+      },
+      "teacher1337_current_index": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/original1337-ten-targets-ten-factors-current-source-join-20261028.json",
+        "sha256": "34464ca10fed71e3b1042553511d978261aa8efc87491c6ffd96a27036936f59"
+      }
+    }
+  },
+  "112": {
+    "at": "2026-10-28T23:40:34.493496+08:00",
+    "SSH_exit_code": 0,
+    "stderr": "",
+    "data": {
+      "at": "2026-10-28T23:40:33.827775+08:00",
+      "MemAvailable": 31257759744,
+      "SwapFree": 8589930496,
+      "disk": {
+        "total": 501809635328,
+        "used": 461393240064,
+        "free": 14850592768
+      },
+      "active_container_names": [],
+      "active_RBF": [],
+      "0037_state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-28T10:56:34.214772019Z",
+        "FinishedAt": "2026-10-28T14:35:03.54462085Z"
+      }
+    },
+    "Mac_external_disk": {
+      "total": 8001180098560,
+      "used": 5329855135744,
+      "free": 2671324962816
+    }
+  },
+  "archive_transfers": [
+    {
+      "rank": 0,
+      "session_id": 60087,
+      "first": {
+        "phase": "registered_archive_readback",
+        "bytes": 48387588096,
+        "expected_bytes": 61393088813,
+        "wall_seconds": 100714.981566625
+      },
+      "last": {
+        "phase": "registered_archive_readback",
+        "bytes": 49268391936,
+        "expected_bytes": 61393088813,
+        "wall_seconds": 102487.26171020803
+      },
+      "percent": 80.25071370177974,
+      "sample_window_seconds": 1772.2801435830188,
+      "bytes_per_second": 496989.05852394126,
+      "remaining_transport_hours": 6.776751513856474,
+      "final_SHA_complete": false,
+      "CPU_cumulative_seconds": 905.06,
+      "CPU_delta_seconds": null,
+      "attempt_started_at": "2026-10-27T19:07:24.945641+08:00",
+      "start_record_SHA": "ed49f552e13d0068928f4ab62f3d2eaff3f9483dd79ac4c9729a3d972833ab5b",
+      "PID": 4452,
+      "process_observed_at": "2026-10-28T23:42:18.116109+08:00",
+      "attempt_elapsed_seconds_at_process_observation": 102893.170468,
+      "sample_observed_at_approx_from_start_and_monotonic": "2026-10-28T23:35:32.207351+08:00",
+      "phase": "registered archive transport; final complete local SHA pending",
+      "CPU_increment_unavailable_no_prior_comparable_sample": true
+    },
+    {
+      "rank": 1,
+      "session_id": 2580,
+      "first": {
+        "phase": "registered_archive_readback",
+        "bytes": 43016781824,
+        "expected_bytes": 52923689372,
+        "wall_seconds": 95511.30610187503
+      },
+      "last": {
+        "phase": "registered_archive_readback",
+        "bytes": 43942674432,
+        "expected_bytes": 52923689372,
+        "wall_seconds": 97293.84513183404
+      },
+      "percent": 83.03025536093573,
+      "sample_window_seconds": 1782.5390299590072,
+      "bytes_per_second": 519423.4698026739,
+      "remaining_transport_hours": 4.802875721364603,
+      "final_SHA_complete": false,
+      "CPU_cumulative_seconds": 835.24,
+      "CPU_delta_seconds": null,
+      "attempt_started_at": "2026-10-27T20:33:50.352638+08:00",
+      "start_record_SHA": "426945961c62ba0cbdf3a07a35099389570ac3a669b6d6800d72113ee3ffcfe4",
+      "PID": 66680,
+      "process_observed_at": "2026-10-28T23:42:18.116109+08:00",
+      "attempt_elapsed_seconds_at_process_observation": 97707.763471,
+      "sample_observed_at_approx_from_start_and_monotonic": "2026-10-28T23:35:24.197770+08:00",
+      "phase": "registered archive transport; final complete local SHA pending",
+      "CPU_increment_unavailable_no_prior_comparable_sample": true
+    }
+  ],
+  "resource_metrics": [
+    {
+      "worker": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+      "gpu_usage": {
+        "last": 49.11424970626831,
+        "min": 49.027249336242676,
+        "max": 49.4193754196167,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 11010.5,
+        "min": 11010.5,
+        "max": 11010.5,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "memory_free": {
+        "last": 277157.71875,
+        "min": 276972.03125,
+        "max": 277533.21875,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 13.533499717712402,
+        "min": 12.670499801635742,
+        "max": 13.929999828338623,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "gpu_usage": {
+        "last": 62.06481206417084,
+        "min": 62.06481206417084,
+        "max": 64.54293739795685,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 30896.5,
+        "min": 30896.5,
+        "max": 30896.5,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "memory_free": {
+        "last": 67270.6328125,
+        "min": 67264.796875,
+        "max": 67404.9765625,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 19.500500679016113,
+        "min": 16.423999786376953,
+        "max": 20.466999053955078,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "gpu_usage": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 451.0,
+        "min": 0.0,
+        "max": 451.0,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "memory_free": {
+        "last": 249322.015625,
+        "min": 0.0,
+        "max": 249328.578125,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 3.8075000047683716,
+        "min": 0.0,
+        "max": 3.843500018119812,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      }
+    },
+    {
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "gpu_usage": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 443.0,
+        "min": 443.0,
+        "max": 443.0,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu0,1,2,3",
+      "gpu_usage": {
+        "last": 98.20937442779541,
+        "min": 97.8953742980957,
+        "max": 98.57062530517578,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 21524.0,
+        "min": 21524.0,
+        "max": 21524.0,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "memory_free": {
+        "last": 277144.515625,
+        "min": 276960.03125,
+        "max": 277483.34375,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 13.494999885559082,
+        "min": 12.683000087738037,
+        "max": 13.982000350952148,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu4,5,6,7",
+      "gpu_usage": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 497.0,
+        "min": 0.0,
+        "max": 497.0,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "memory_free": {
+        "last": 277088.859375,
+        "min": 0.0,
+        "max": 277436.015625,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 13.573000431060791,
+        "min": 0.0,
+        "max": 13.919500350952148,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "gpu_usage": {
+        "last": 73.51624941825867,
+        "min": 0.0,
+        "max": 75.10462522506714,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 37051.5,
+        "min": 0.0,
+        "max": 37051.5,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "memory_free": {
+        "last": 67255.88671875,
+        "min": 0.0,
+        "max": 67343.93359375,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 19.20300006866455,
+        "min": 0.0,
+        "max": 19.20300006866455,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "gpu_usage": {
+        "last": 50.19012498855591,
+        "min": 50.19012498855591,
+        "max": 55.93175029754639,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 24741.5,
+        "min": 24741.5,
+        "max": 24741.5,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "memory_free": {
+        "last": 67275.3125,
+        "min": 67275.3125,
+        "max": 67449.890625,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 19.04050064086914,
+        "min": 16.677500247955322,
+        "max": 19.107999801635742,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.27-3090:gpu0,1,2,3",
+      "gpu_usage": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 451.0,
+        "min": 0.0,
+        "max": 451.0,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "memory_free": {
+        "last": 249321.8515625,
+        "min": 0.0,
+        "max": 249329.1640625,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 3.808500051498413,
+        "min": 0.0,
+        "max": 3.843500018119812,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      }
+    },
+    {
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "gpu_usage": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "gpu_memory_used": {
+        "last": 451.0,
+        "min": 451.0,
+        "max": 451.0,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "memory_free": {
+        "last": 249322.1796875,
+        "min": 249321.9921875,
+        "max": 249334.390625,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 3.8075000047683716,
+        "min": 3.796999931335449,
+        "max": 3.859999895095825,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      }
+    },
+    {
+      "worker": "ubuntu26-2:gpu0,1,2,3",
+      "memory_free": {
+        "last": 55074.390625,
+        "min": 55049.072265625,
+        "max": 55074.390625,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      },
+      "cpu_usage": {
+        "last": 0.8034999966621399,
+        "min": 0.7915000021457672,
+        "max": 0.859000027179718,
+        "sample_count": 6,
+        "last_sample": "2026-10-28T23:39:00+08:00"
+      }
+    }
+  ],
+  "other_task_live_statuses": {
+    "teacher3407_old": {
+      "task": "cf529ba944c04448bb371e1b45a98a7c",
+      "status": "stopped",
+      "completed": "2026-10-28 14:05:36.855000+00:00",
+      "artifact_count": 1
+    },
+    "teacher3407_production": {
+      "task": "832a23d19dec4ddab3aa07963e5f6b27",
+      "status": "completed",
+      "completed": "2026-10-26 11:39:46.745000+00:00",
+      "artifact_count": 120
+    },
+    "teacher1337_production": {
+      "task": "da292c8e4a084b689f8b1daedbc42cbd",
+      "status": "completed",
+      "completed": "2026-10-14 01:34:22.134000+00:00",
+      "artifact_count": 10
+    },
+    "V2V_unit5": {
+      "task": "d730774aadd849879a2f3e8244f87f2b",
+      "status": "failed",
+      "completed": "2026-10-28 05:12:29.963000+00:00",
+      "artifact_count": 13
+    },
+    "SparseCoop_eight_rank": {
+      "task": "90d926aa64f44cf3b7f683aa5a57a9f2",
+      "status": "failed",
+      "completed": "2026-10-24 15:37:41.758000+00:00",
+      "artifact_count": 3
+    },
+    "5090_feasibility": {
+      "task": "8d0f21e0f2e04ecea5f45aa0f42022ae",
+      "status": "completed",
+      "completed": "2026-10-28 14:30:14.970000+00:00",
+      "artifact_count": 1
+    }
+  },
+  "mainforest2027": {
+    "accepted_sequences": 6,
+    "remaining_sequences": 40,
+    "blocked": "5090 frozen torch2.6.0+cu124 does not support sm_120; batch memory and timing comparison not performed",
+    "ETA": null
+  },
+  "V2V": {
+    "accepted_units": 5,
+    "total_units": 81,
+    "remaining_units": 76,
+    "unit5_still_failed": true,
+    "native_metric_blocker": "354 original rigid-contract rejections; 1993 exact source inverses reproduced",
+    "ETA": null
+  },
+  "SparseCoop": {
+    "status": "blocked_after_failure",
+    "cgroup_OOM_kill_delta": 2,
+    "victim_PID_established": false,
+    "original_eight_rank_qualification_pending": true,
+    "ETA": null
+  },
+  "authorized_pending_not_launched_in_this_monitor": [
+    "0010 optimized reader once retry after resource admission",
+    "23 sequence original source reads in five sequential rank groups after resource admission"
+  ],
+  "new_completed_independent_acceptance": false,
+  "no_experiments_started_stopped_retried_or_modified": true,
+  "no_source_deleted": true,
+  "tolerances_unchanged": true
+}

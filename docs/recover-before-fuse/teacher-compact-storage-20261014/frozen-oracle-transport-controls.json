@@ -1,0 +1,75 @@
+{
+  "kind": "compact_teacher_unchanged_frozen_trajectory_transport_controls_v1",
+  "checked_at": "2026-10-15T00:15:35.931605+00:00",
+  "source_sha256": {
+    "tools/event_track_v2x/compact_teacher_oracle_adapter.py": "8fe811b32ba8a1e41813184a90f5eebb58335f06799affc7b485fb65ed24cdcb",
+    "tools/event_track_v2x/compact_teacher_reader.py": "e5527f36eccb02ac92236290db5a674db08c28ccabe3a0519d313f5fcdf7ea50",
+    "tests/event_track_v2x/test_compact_teacher_oracle_adapter.py": "faddd4c6ad3f4ccd030bbe644ea6c4a699485ec15c5d2dd46729fa6229ae0311"
+  },
+  "runtime": "/Users/lbin/.local/share/recover-before-fuse/calibration-venv/bin/python",
+  "tests_passed": 2,
+  "frozen_cases": [
+    {
+      "regime": "late",
+      "width": 1,
+      "budget": 4
+    },
+    {
+      "regime": "late",
+      "width": 4,
+      "budget": 16
+    },
+    {
+      "regime": "conflicts",
+      "width": 1,
+      "budget": 1
+    },
+    {
+      "regime": "conflicts",
+      "width": 4,
+      "budget": 4
+    },
+    {
+      "regime": "extreme",
+      "width": 1,
+      "budget": 16
+    },
+    {
+      "regime": "disconnected",
+      "width": 4,
+      "budget": 4
+    }
+  ],
+  "events_per_case": 4,
+  "oracle_sha256": "37ddf0a7437064d41f6df36a0879eb67b19a430e306c2fb1c8d6e48827c894a9",
+  "matrix_sha256": "0662e77b541fcfd88fefa9d7df3266d69f555468e1c824251505dbdff5f1484a",
+  "comparison": "Every returned field equal except actual physical database SHA and elapsed wall time; nonzero labels required in every case",
+  "atol": 1e-08,
+  "rtol": 1e-08,
+  "negative_controls": [
+    "unbound database URI",
+    "write mode URI",
+    "duplicate mode URI",
+    "missing uri flag",
+    "physical SHA mismatch",
+    "frozen source SHA mismatch",
+    "write attempt",
+    "corrupt snapshot rejected by unchanged frozen trajectory reader even with recalculated physical SHA",
+    "module binding restoration and connection close on exception"
+  ],
+  "global_sqlite_module_unchanged": true,
+  "frozen_sources_changed": false,
+  "numerical_functions_changed": false,
+  "tensor_execution": false,
+  "torch_import_only_sentinels": true,
+  "real_database_numeric_acceptance": false,
+  "full_teacher_target_acceptance": false,
+  "scientific_acceptance": false,
+  "scope": "Transport controls for historical original-schema databases after lossless compaction. Does not admit new producer schema or replace full cohort provenance.",
+  "next_gates": [
+    "collector completes original rank6 archive SHA",
+    "independent complete storage readback",
+    "real complete cache203 structure causal fresh state action and trajectory checks",
+    "all46 sequences7445 events source model inputs and original tolerances"
+  ]
+}

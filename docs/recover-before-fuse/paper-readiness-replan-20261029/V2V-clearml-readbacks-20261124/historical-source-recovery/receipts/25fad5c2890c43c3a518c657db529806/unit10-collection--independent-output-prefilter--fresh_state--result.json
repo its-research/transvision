@@ -1,0 +1,62 @@
+{
+  "binding": {
+    "kind": "fresh_state",
+    "entry_sha256": "fc96356c48c38e551ae2d9ee65ebef304e74a07947e911faf0369dd1255bb6e3",
+    "manifest_sha256": "c7b1bcb9d9a7b4ad12992efb3a608c9fe9545ee43630df3cdd978518930bbc0b",
+    "original_source_sha256": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58",
+    "qualified_candidate_sha256": "323d158666c892b70e469ab3d897539e6a4638efa991373b39924349b3910865",
+    "qualification_readback_sha256": "a5de6c5a062f2692ea17642107add9bdfa9678e48496436bab5087a8de9d57a7",
+    "reference_qualified_entry_sha256": "278edc0b7ffa1bee29f8417260bcaa39921ea12040b3de184db384acc8014912",
+    "runtime_adapter": "Linux_observed_inherited_resources_v1",
+    "runtime_route_sha256": "8abfa79cf6b8e09d76acb32312c6c09ca71ea7fcd54b62296666d2603a10535a",
+    "database": "/Volumes/Data/test/recover-before-fuse/unit10-independent-25fad5c2890c43c3a518c657db529806/collection/complete-unit-0010/replay/sequence-0.sqlite",
+    "database_sha256": "2fce7ef39d972b5e259c76ab9c00babeac846eef620b1608c4eeb0f5aca516db",
+    "NumPy": "1.26.4",
+    "BLAS": [
+      {
+        "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+        "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+        "interfaces": [
+          {
+            "symbol": "openblas_get_num_threads64_",
+            "threads": 1
+          },
+          {
+            "symbol": "openblas_get_num_threads_64_",
+            "threads": 1
+          }
+        ],
+        "RTLD_NOLOAD": true
+      }
+    ],
+    "original_checker_replaced": false,
+    "automatic_retry": false,
+    "resource_settings_changed": false,
+    "selected_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": null,
+      "CUDA_VISIBLE_DEVICES": null,
+      "NVIDIA_VISIBLE_DEVICES": "all"
+    },
+    "started_at": "2026-11-10T06:17:34.681888+00:00"
+  },
+  "result": {
+    "sequence": "testoutput_CAV_data_2022-03-15-10-29-43_3",
+    "database_sha256": "2fce7ef39d972b5e259c76ab9c00babeac846eef620b1608c4eeb0f5aca516db",
+    "states": 10374,
+    "events": 114,
+    "predictions": 8716,
+    "max_abs_error": 4.3511860781109135e-12,
+    "atol": 1e-08,
+    "rtol": 1e-08,
+    "stored_states_and_chosen_outputs_checked": true,
+    "identity_search_and_partition_bound_acceptance": false,
+    "paper_performance_complete": false
+  },
+  "wall_seconds": 195.19387960992754,
+  "CPU_seconds": 195.119787843,
+  "thread_settings_unchanged": true,
+  "full_tracker_accepted": false,
+  "formal_same_resource_measurement": false
+}

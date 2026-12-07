@@ -1,0 +1,56 @@
+{
+  "at": "2026-11-02T15:13:51.616426+00:00",
+  "source_manifest_sha256": "ece23a7afe2061b265b2b61078f7f18e527452fd8d1fbd89e6098a7bc948998f",
+  "source_files_verified": 61,
+  "historical_payloads_verified": 1,
+  "source_and_runtime_preflight_passed": true,
+  "runtime": {
+    "python": "/usr/bin/python3.12",
+    "NumPy": "1.26.4",
+    "BLAS": [
+      {
+        "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+        "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+        "interfaces": [
+          {
+            "symbol": "openblas_get_num_threads64_",
+            "threads": 1
+          },
+          {
+            "symbol": "openblas_get_num_threads_64_",
+            "threads": 1
+          }
+        ],
+        "RTLD_NOLOAD": true
+      }
+    ],
+    "resource_settings_changed": false,
+    "numeric_execution": false
+  },
+  "source_only": false,
+  "actual_native_disk_observed": true,
+  "exact_complete_artifact_capacity_admitted": false,
+  "production_or_independent_attempt_consumed": false,
+  "model_or_event_recomputation": false,
+  "resource_settings_changed": false,
+  "automatic_retry": false,
+  "full_route_qualified": false,
+  "disk": {
+    "root": "/Volumes/Data/test/recover-before-fuse",
+    "device": 64513,
+    "inode": 131072177,
+    "mount": {
+      "mountpoint": "/Volumes/Data/test/recover-before-fuse",
+      "filesystem": "ext4",
+      "source": "/dev/mapper/ubuntu--vg-ssd--lv",
+      "mount_id": "793",
+      "major_minor": "252:1",
+      "mount_root": "/.clearml/cache/rbf-v2v-unit6-source-admission-20261102",
+      "options": "rw,relatime"
+    },
+    "available_bytes": 5622816567296,
+    "MemAvailable_bytes": 57691930624
+  },
+  "visible_gpu_observation": "GPU-cb25f779-7739-80fd-839f-518b96d9fdce, 11264, 1, 0\nGPU-9223f2c3-17fd-8061-278c-abafe4c8a1de, 11264, 1, 0\nGPU-1642eeac-6fb2-2254-4570-96e99452c91c, 11264, 1, 0\nGPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550, 11264, 1, 0\n",
+  "exact_C_E_required_before_collection": true
+}

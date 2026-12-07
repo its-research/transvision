@@ -1,0 +1,16 @@
+{
+  "original_task_id": "4b153c2d129e4ea1bf2fd78f8e528623",
+  "original_bootstrap_sha256": "dad6776c7af8666023ed466ddd8c90aa31315e4498b48255c689d54aac7a81a5",
+  "candidate_bootstrap_sha256": "48a43d6ff3bbe9c19e07fdb47cac56881c1fc4d195cdba4c27188f1a81536007",
+  "runtime_unchanged": true,
+  "only_change": {
+    "before": "if receipt is not None:assert committed==len(selected) and comparison['full_original_factor_row_numeric_parity']",
+    "after": "if receipt is not None:assert committed==len(selected) and comparison.get('committed_original_factor_rows_numerically_verified',False)"
+  },
+  "unchanged_inputs_models_budgets": true,
+  "syntax_valid": true,
+  "submitted": false,
+  "running_task_modified": false,
+  "independent_prefix_factor_row_readback_required": true,
+  "scientific_acceptance": false
+}

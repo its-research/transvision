@@ -1,0 +1,44 @@
+{
+  "at": "2026-11-10T11:47:29.949295+08:00",
+  "tasks": [
+    {
+      "task_id": "4c1df34213a244ccbe0d16c5325d6dcc",
+      "status": "in_progress",
+      "worker": "ubuntu26-2:gpu4,5,6,7",
+      "last_worker_report": "2026-11-10 03:47:04.916000+00:00",
+      "artifacts": {},
+      "filtered_log_lines": [
+        "{\"source_progress\": {\"stage\": \"original_archive_full_SHA\", \"compressed_bytes\": 872468480, \"total_compressed_bytes\": 52923689372}}",
+        "{\"source_progress\": {\"stage\": \"original_archive_full_SHA\", \"compressed_bytes\": 939581440, \"total_compressed_bytes\": 52923689372}}",
+        "{\"source_progress\": {\"stage\": \"original_archive_full_SHA\", \"compressed_bytes\": 1006694400, \"total_compressed_bytes\": 52923689372}}",
+        "{\"source_progress\": {\"stage\": \"original_archive_full_SHA\", \"compressed_bytes\": 1073807360, \"total_compressed_bytes\": 52923689372}}",
+        "{\"source_progress\": {\"stage\": \"original_archive_full_SHA\", \"compressed_bytes\": 1140920320, \"total_compressed_bytes\": 52923689372}}",
+        "{\"source_progress\": {\"stage\": \"original_archive_full_SHA\", \"compressed_bytes\": 1208033280, \"total_compressed_bytes\": 52923689372}}",
+        "{\"source_progress\": {\"stage\": \"original_archive_full_SHA\", \"compressed_bytes\": 1275146240, \"total_compressed_bytes\": 52923689372}}",
+        "{\"source_progress\": {\"stage\": \"original_archive_full_SHA\", \"compressed_bytes\": 1342259200, \"total_compressed_bytes\": 52923689372}}",
+        "{\"source_progress\": {\"stage\": \"original_archive_full_SHA\", \"compressed_bytes\": 1409372160, \"total_compressed_bytes\": 52923689372}}",
+        "{\"source_progress\": {\"stage\": \"original_archive_full_SHA\", \"compressed_bytes\": 1476485120, \"total_compressed_bytes\": 52923689372}}",
+        "{\"source_progress\": {\"stage\": \"original_archive_full_SHA\", \"compressed_bytes\": 1543598080, \"total_compressed_bytes\": 52923689372}}",
+        "{\"source_progress\": {\"stage\": \"original_archive_full_SHA\", \"compressed_bytes\": 1610711040, \"total_compressed_bytes\": 52923689372}}"
+      ]
+    },
+    {
+      "task_id": "5c26a913590b41f88e5088804de59f3e",
+      "status": "in_progress",
+      "worker": "ubuntu26-2:gpu0,1,2,3",
+      "last_worker_report": "2026-11-10 03:47:02.833000+00:00",
+      "artifacts": {},
+      "filtered_log_lines": [
+        "Running Task 5c26a913590b41f88e5088804de59f3e inside docker: gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb arguments: ['-e', 'CLEARML_AGENT_FORCE_TASK_INIT=0', '-e', 'CLEARML_FILES_HOST=http://10.100.34.118:8081', '-e', 'NVIDIA_DRIVER_CAPABILITIES=compute,utility', '-v', '/root/.clearml/cache/rbf1337-0008-output-5c26a913590b41f88e5088804de59f3e:/output']",
+        "/usr/bin/python3.12",
+        "pip 24.3.1 from /usr/local/lib/python3.12/dist-packages/pip (python 3.12)"
+      ]
+    }
+  ],
+  "0010": {
+    "receiver_pid": 1535019,
+    "completed_files": 0,
+    "complete": false,
+    "receiver_io": "rchar: 587697227\nwchar: 40561\nsyscr: 18158\nsyscw: 14\nread_bytes: 0\nwrite_bytes: 4096\ncancelled_write_bytes: 0\n"
+  }
+}

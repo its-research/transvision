@@ -1,0 +1,22 @@
+{
+  "scope": "Independent CPU target admission, separate from GPU teacher producer and environment probe",
+  "original_GPU_world_sizes": [
+    8,
+    4
+  ],
+  "CPU_environment_probe_contract": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "--memory 2g --memory-swap 2g --cpus 1 --shm-size 128m -e CUDA_VISIBLE_DEVICES= -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1",
+    "setup_shell_script": ""
+  },
+  "CPU_environment_probe_is_full_target_memory_admission": false,
+  "full_target_readiness_requires_CPU_memory_admission": true,
+  "full_target_CPU_RAM_disk_wall_contract_present_in_execution_readiness": false,
+  "limits_increased": false,
+  "formal_target_acceptance_started": false,
+  "next_required_evidence": "Predeclared CPU RAM disk/wall contract plus qualified execution route and completed full byte cohort; preserve numerical and algorithm budgets",
+  "input_sha256": {
+    "A100-original-CPU-container-route.json": "eda930891acf77dfd417a280386e5ea8e6844448127294b13525fee08d5154d1",
+    "independent-target-execution-readiness.json": "24181e66fc8830353edaee23917ac66f870b4a9e8cf3262e2eb48b6ea902ab4e"
+  }
+}

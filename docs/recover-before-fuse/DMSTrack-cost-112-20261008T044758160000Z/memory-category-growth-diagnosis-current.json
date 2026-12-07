@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-10-11T14:07:24.761601+00:00",
+  "scope": "preserved 69-sample CPU memory category observations",
+  "source_sha256": "f7749e81a2e00449a8696de693df1bdbb04e61410474233023ac3a728e1bf67c",
+  "first_20_seconds_anon_bytes": 4358569984,
+  "last_anon_bytes": 4409683968,
+  "last_file_bytes": 2004942848,
+  "last_kernel_bytes": 26996736,
+  "late_window_seconds": 50.795788682065904,
+  "late_anon_growth_bytes": 51113984,
+  "late_file_growth_bytes": 887140352,
+  "late_process_RSS_growth_bytes": 51507200,
+  "late_reclaimed_pages": 70560,
+  "interpretation": "Large anonymous footprint is already present by sample 20. Later observed growth is predominantly file pages, while reclamation is also observed. This supports file accounting as a contributor, but does not attribute anonymous allocations or prove a leak.",
+  "categories_are_current_snapshots_not_peak_decomposition": true,
+  "file_pages_remain_in_frozen_total_memory_contract": true,
+  "dropping_file_accounting_would_change_contract": true,
+  "retry_started": false,
+  "formal_cost_accepted": false
+}

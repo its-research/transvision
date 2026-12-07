@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-10-19T02:01:32.966748+00:00",
+  "source_pins": {
+    "original_forest_rank_job_candidate.py": "efc568baf09de9390c779dc8ed6253a72b68808066d57d464e2af5d8294c1203",
+    "original_forest_rank_job_v2_candidate.py": "f7db32062974735fb830f2e088134c4e53b4c70db67a5ee2788ef0233637f675",
+    "test_rank_job_entry_v2.py": "31a9253b24a7e3269ffefd95c6ac16c2e6155287a17b87033b01a4a67f70c1e2"
+  },
+  "local_controls_passed": 6,
+  "controls": [
+    "required pins and byte tampering",
+    "missing required pins",
+    "path traversal before file read",
+    "preflight/stream exception terminal redaction and scratch retention (injected)",
+    "successful terminal and re-entry rejection before work",
+    "redirect handler rejection"
+  ],
+  "scope": "local controls of entry guards and failure lifecycle; mocked work and errors; not full HTTP or Linux integration",
+  "linux_full_entry_qualified": false,
+  "real_output_archive_bytes_read": 0,
+  "scientific_acceptance": false,
+  "remaining": [
+    "full Linux entry with real HTTP streaming success/truncation/corruption controls",
+    "fresh shared resource admission",
+    "exact real archive execution and cohort aggregation",
+    "full original state/recovery semantics and independent metrics"
+  ]
+}

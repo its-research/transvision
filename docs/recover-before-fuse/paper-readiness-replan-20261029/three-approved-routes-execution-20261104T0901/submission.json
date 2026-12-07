@@ -1,0 +1,51 @@
+{
+  "scope": "four-card original-runtime software components once; no model or training",
+  "stage": "submitted",
+  "resources": {
+    "eligible_workers": [
+      "ubuntu26-2:gpu4,5,6,7"
+    ],
+    "queue_id": "fba9d89ec29e485a9f35df12dd7639ad",
+    "scheduling_observed_at": "2026-11-04T01:16:41.291124+00:00",
+    "shared_queue_can_choose_any_eligible_worker": true,
+    "actual_GPU_UUIDs_admitted": false,
+    "actual_runtime_and_disk_admitted": false,
+    "task_created": false,
+    "task_enqueued": false
+  },
+  "candidate_bindings": {
+    "ubuntu26-2:gpu0,1,2,3": {
+      "GPU_UUIDs": [
+        "GPU-cb25f779-7739-80fd-839f-518b96d9fdce",
+        "GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de",
+        "GPU-1642eeac-6fb2-2254-4570-96e99452c91c",
+        "GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550"
+      ],
+      "cache_parent": "/clearml_agent_cache"
+    },
+    "ubuntu26-2:gpu4,5,6,7": {
+      "GPU_UUIDs": [
+        "GPU-74c7ba00-1d65-9039-988c-45116d2bdf68",
+        "GPU-fe2b9c44-2d5b-7767-9f4a-fbcf430e20bb",
+        "GPU-af7d1583-f687-75c5-b5de-b63f1a114a75",
+        "GPU-aa47bd10-e273-6056-6ce0-b49771e204fc"
+      ],
+      "cache_parent": "/clearml_agent_cache"
+    }
+  },
+  "bootstrap_sha256": "560647548fc63826ff4cb803a0aa80ccfc6a755dccdb2480559cf001b39a20f8",
+  "package_sha256": "28ad027a66227e255def53e97378cd4cba98ec7202c2a0f62d219e985d1b1e29",
+  "reader_sha256": "adb06fc0c3194be572d6737b8baecff3e8033ad4ad175e6856a7763f26f174e0",
+  "publication_task": "2ade728d9d6041d48e78c0bb28d008ac",
+  "original_container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "--shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1",
+    "setup_shell_script": ""
+  },
+  "source_parent_task": "49b7ee412456475d9514b7f78ccbada6",
+  "teacher_modified": false,
+  "model_executed": false,
+  "automatic_retry": false,
+  "task_id": "f9ced78dbacc411e8c8533effdb52f41",
+  "status": "queued"
+}

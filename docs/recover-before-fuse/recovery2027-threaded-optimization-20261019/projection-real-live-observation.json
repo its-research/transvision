@@ -1,0 +1,125 @@
+{
+  "checked_at": "2026-10-19T09:19:25.610160+00:00",
+  "task_id": "7c9beb09c18e48999fd94e0047c81b74",
+  "status": "in_progress",
+  "worker": "10.100.34.18-A100:gpu0,1,2,3",
+  "source_verified": true,
+  "candidate": "history projection only; native action adapter disabled",
+  "latest_actual_event": {
+    "stage": "event_begin",
+    "completed_events": 157,
+    "observation": "actual event entry",
+    "event_index": 157,
+    "event_id": "original-paired-train-v1:0002:000574",
+    "arm": "baseline",
+    "event_seconds": null,
+    "at": "2026-10-19T09:12:54.938373+00:00",
+    "ETA_seconds": null,
+    "ETA_reason": "heterogeneous replay event costs; no reliable remaining time"
+  },
+  "verified_pairs_visible_in_log_window": 157,
+  "total_events": 452,
+  "log_window_events": 200,
+  "artifact_keys": [],
+  "ETA_seconds": null,
+  "ETA_reason": "variable event costs; early prefix cannot predict late history search",
+  "scientific_acceptance": false,
+  "resource_last_metrics": [
+    {
+      "metric": ":monitor:machine",
+      "variant": "io_read_mbs",
+      "value": 0.0,
+      "min_value": 0.0,
+      "max_value": 5.611,
+      "count": 241
+    },
+    {
+      "metric": ":monitor:machine",
+      "variant": "io_write_mbs",
+      "value": 0.006,
+      "min_value": 0.002,
+      "max_value": 89.226,
+      "count": 241
+    },
+    {
+      "metric": ":monitor:machine",
+      "variant": "memory_free_gb",
+      "value": 220.707,
+      "min_value": 201.152,
+      "max_value": 221.467,
+      "count": 241
+    },
+    {
+      "metric": ":monitor:machine",
+      "variant": "cpu_usage",
+      "value": 2.23,
+      "min_value": 1.204,
+      "max_value": 6.057,
+      "count": 241
+    },
+    {
+      "metric": ":monitor:machine",
+      "variant": "memory_used_gb",
+      "value": 0.786,
+      "min_value": 0.651,
+      "max_value": 0.786,
+      "count": 241
+    },
+    {
+      "metric": ":monitor:machine",
+      "variant": "disk_free_percent",
+      "value": 75.3,
+      "min_value": 75.3,
+      "max_value": 75.6,
+      "count": 241
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_0_utilization",
+      "value": 0.0,
+      "min_value": 0.0,
+      "max_value": 0.0,
+      "count": 241
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_2_utilization",
+      "value": 0.0,
+      "min_value": 0.0,
+      "max_value": 0.0,
+      "count": 241
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_3_utilization",
+      "value": 0.0,
+      "min_value": 0.0,
+      "max_value": 0.0,
+      "count": 241
+    },
+    {
+      "metric": ":monitor:gpu",
+      "variant": "gpu_1_utilization",
+      "value": 0.0,
+      "min_value": 0.0,
+      "max_value": 0.0,
+      "count": 241
+    }
+  ],
+  "resource_interpretation": {
+    "sample_timestamp_available": false,
+    "CPU_usage_is_not_verified_task_process_CPU": true,
+    "machine_aggregates_do_not_establish_thread_count_or_wait_cause": true,
+    "CUDA_disabled_for_this_reference_factor_CPU_validation": true,
+    "GPU_utilization_does_not_measure_replay_progress": true
+  },
+  "seconds_since_actual_event": 390.671787,
+  "timing_pairs_visible": 78,
+  "latest_complete_timing": {
+    "event_index": 156,
+    "event_id": "original-paired-train-v1:0002:000573",
+    "baseline_seconds": 9.784095904324204,
+    "projection_seconds": 9.564461823087186,
+    "observed_ratio": 1.0229635587761827
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "fresh_state",
+  "entry_sha256": "367d1cfc34cd56871a5decb385dfc13681e4c36be18756dc8654b0c5fabc20e5",
+  "manifest_sha256": "c7b1bcb9d9a7b4ad12992efb3a608c9fe9545ee43630df3cdd978518930bbc0b",
+  "original_source_sha256": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58",
+  "qualified_candidate_sha256": "323d158666c892b70e469ab3d897539e6a4638efa991373b39924349b3910865",
+  "qualification_readback_sha256": "a5de6c5a062f2692ea17642107add9bdfa9678e48496436bab5087a8de9d57a7",
+  "reference_qualified_entry_sha256": "278edc0b7ffa1bee29f8417260bcaa39921ea12040b3de184db384acc8014912",
+  "runtime_adapter": "Linux_frozen_oracle_cpu_shards_candidate_v1",
+  "runtime_route_sha256": "186cdd38e9fbe9b956a0300c913c0ff6cbe1a540dd5e6b19453c63fd49e1b807",
+  "database": "/production-db.sqlite",
+  "database_sha256": "46522a16769a2f55ecbccfc20dbc2aaea97e7c1ac4064c8b28b948fb9c15489d",
+  "NumPy": "1.26.4",
+  "BLAS": [
+    {
+      "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+      "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+      "interfaces": [
+        {
+          "symbol": "openblas_get_num_threads64_",
+          "threads": 1
+        },
+        {
+          "symbol": "openblas_get_num_threads_64_",
+          "threads": 1
+        }
+      ],
+      "RTLD_NOLOAD": true
+    }
+  ],
+  "original_checker_replaced": false,
+  "automatic_retry": false,
+  "resource_settings_changed": true,
+  "selected_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "CUDA_VISIBLE_DEVICES": "",
+    "NVIDIA_VISIBLE_DEVICES": null
+  },
+  "started_at": "2026-11-26T11:15:03.094796+00:00",
+  "parallel_engine_sha256": "2ce22dc8892ee9179814caf37ab797f081e0293e0cc4cef719e7af673035eb30",
+  "requested_cpu_processes": 8,
+  "original_qualified_linux_entry_sha256": "fc96356c48c38e551ae2d9ee65ebef304e74a07947e911faf0369dd1255bb6e3"
+}

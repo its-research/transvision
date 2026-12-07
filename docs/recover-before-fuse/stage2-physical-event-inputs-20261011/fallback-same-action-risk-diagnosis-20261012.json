@@ -1,0 +1,46 @@
+{
+  "status": "derived_from_hash_verified_full_event_audit",
+  "reference_sha256": "c33eba55ffc5c954614b6b54cdfb7e7b241caf798606cb5003c2459c3962c45f",
+  "reports": [
+    {
+      "case": "physical_path_crossing",
+      "events": 21,
+      "fallback_events": 20,
+      "fallback_with_better_same_candidate_action": 20,
+      "first_witness": {
+        "event_id": "100000",
+        "same_candidate_action_count": 5,
+        "chosen_retained_risk": 0.5059282341471958,
+        "best_same_candidate_retained_risk": 0.013832546343456778,
+        "same_candidate_regret": 0.492095687803739,
+        "reported_relaxation_gap": 0.492095687803739,
+        "reported_eta": 0.12250480507043031,
+        "verified_model_bound": 0.6146004928741693,
+        "output_equals_fallback": true
+      },
+      "maximum_same_candidate_regret": 0.9407145661920736
+    },
+    {
+      "case": "geometric_occlusion_reappearance",
+      "events": 21,
+      "fallback_events": 20,
+      "fallback_with_better_same_candidate_action": 20,
+      "first_witness": {
+        "event_id": "100000",
+        "same_candidate_action_count": 5,
+        "chosen_retained_risk": 0.5019760780490652,
+        "best_same_candidate_retained_risk": 0.009880390245326207,
+        "same_candidate_regret": 0.49209568780373897,
+        "reported_relaxation_gap": 0.49209568780373897,
+        "reported_eta": 0.12250480507043031,
+        "verified_model_bound": 0.6146004928741693,
+        "output_equals_fallback": true
+      },
+      "maximum_same_candidate_regret": 0.9188009407863383
+    }
+  ],
+  "current_control_source_sha256": "5192b41dea3b7bdb68972e3cfe44bddd52f9ded0a72bba82256a36200c7b52e3",
+  "inference": "fallback often selects higher retained risk despite a better action in the same candidate set; this alone does not identify bound tightness, capacity, or algorithm defect as root cause",
+  "budgets_inputs_algorithms_changed": false,
+  "recovery_advantage_proven": false
+}

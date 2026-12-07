@@ -1,0 +1,4474 @@
+{
+  "at": "2026-10-27T11:25:18.908241+08:00",
+  "entry_sha256": "e83b9699030c526fbc5e62ec2b56008434817b53894b4eda8355d0a555239ec4",
+  "revalidation_sha256": "2815570632c225010e2ea2231f916055b71dd857842ed887b90ecf42e2b5c36b",
+  "witness_report_sha256": "3ba1480e588d34ba1b37ac44fd53dd502f943d0c6f7574476dd3e477bfce6040",
+  "source_bindings": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-native-identity-episode-and-structural-chain-20261006T175705414418Z/M0-seed-1337/full-native-audit/episode-receipt.json",
+      "sha256": "bf48eae89005d4805c6a23b186a04df73fd7acc2dccb98d7451f91c8ba876d95",
+      "bytes": 5246
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-native-identity-episode-and-structural-chain-20261006T175705414418Z/M0-seed-1337/full-native-audit/identity-observations.jsonl",
+      "sha256": "a61acefa601d4c28a876a8325eb39f2b3110eb539ef1b64a7ebd37c6d78250ac",
+      "bytes": 22552298
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-native-identity-episode-and-structural-chain-20261006T175705414418Z/M4-seed-1337/full-native-audit/episode-receipt.json",
+      "sha256": "4d14b06f0a1e8090260433e6cb0fda2abedff3471c8484aa94ed30c158660e7f",
+      "bytes": 5230
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-native-identity-episode-and-structural-chain-20261006T175705414418Z/M4-seed-1337/full-native-audit/identity-observations.jsonl",
+      "sha256": "6814832466dd4e1539ebf927fa465ecc9cf5dda5564537eefad40d400cf2058d",
+      "bytes": 22381923
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-native-identity-episode-and-structural-chain-20261006T175705414418Z/M0-seed-2027/full-native-audit/episode-receipt.json",
+      "sha256": "f453701bd22d6229fcfb41ee55f0bc7be5ee7853b325c78533a65ba30766d2c4",
+      "bytes": 5246
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-native-identity-episode-and-structural-chain-20261006T175705414418Z/M0-seed-2027/full-native-audit/identity-observations.jsonl",
+      "sha256": "746f731b12dde937764c03f7cc8f5be65ad3bfcff524c59d227aef987dc0ca4b",
+      "bytes": 22553631
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-native-identity-episode-and-structural-chain-20261006T175705414418Z/M4-seed-2027/full-native-audit/episode-receipt.json",
+      "sha256": "64057e5ad1f13dcff48eab0c775b72b8f82570a2502d7e13bd404291c3cc7879",
+      "bytes": 5230
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-native-identity-episode-and-structural-chain-20261006T175705414418Z/M4-seed-2027/full-native-audit/identity-observations.jsonl",
+      "sha256": "82a828d5b70ebe05a4febf7bfe640df02954b60d9274fbb8a67dc1adf1e0d7c9",
+      "bytes": 22391808
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-native-identity-episode-and-structural-chain-20261006T175705414418Z/M0-seed-3407/full-native-audit/episode-receipt.json",
+      "sha256": "1c3fe996b3bab22aabed719cb7594af357d7471a51f37a669c0172d015fb4ac4",
+      "bytes": 5246
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-native-identity-episode-and-structural-chain-20261006T175705414418Z/M0-seed-3407/full-native-audit/identity-observations.jsonl",
+      "sha256": "7b1a13d813453333ed4bd3083e99260b7d884df6aa6f7d6bc43a17138b5721df",
+      "bytes": 22529106
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-native-identity-episode-and-structural-chain-20261006T175705414418Z/M4-seed-3407/full-native-audit/episode-receipt.json",
+      "sha256": "946c7545fdc508adb1015c0d3b55a8ba16c08d29c09299b43d9353e6a9bca237",
+      "bytes": 5230
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-native-identity-episode-and-structural-chain-20261006T175705414418Z/M4-seed-3407/full-native-audit/identity-observations.jsonl",
+      "sha256": "e900094bd9ef622c500786f9db4be23ba966920931f290fe864ed4c977fe3fb9",
+      "bytes": 22415873
+    }
+  ],
+  "fixed_witnesses": 57,
+  "changed_birth_records": 120,
+  "existing_M0_links": 6,
+  "existing_M4_links": 6,
+  "birth_decision_record_counts": {
+    "birth_decision_same": 99,
+    "birth_decision_changed": 21
+  },
+  "M0_anchor_counterpart_status_counts": {
+    "counterpart_unique": 6
+  },
+  "cases": [
+    {
+      "seed": 1337,
+      "sequence_id": "0003",
+      "frame_id": "000933",
+      "frame_index": 63,
+      "M0_prediction_commit_sha256": "433a58975dd44b08bc24f6784e9a07a2ef15d89a70e30bb95317baa8ccb0ef11",
+      "M4_prediction_commit_sha256": "eabd79dce9c92b7ead83019520f50d303a3e9cab352d9e126d0864360bfce7aa",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 28,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.9746361430968681,
+            "raw_birth_score": 0.9746361430968679,
+            "M0_birth": true,
+            "M4_birth_track_id": "0003:000045",
+            "M0_birth_track_id": "0003:000045",
+            "prediction_mean": [
+              2675.756721368682,
+              1685.356806458611,
+              20.437482105753165,
+              4.819182395935059,
+              1.941853642463684,
+              1.685073971748352,
+              -0.9474307026434314,
+              5.4807190734228435,
+              -8.319148799467907
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 31,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.4523344889610494,
+            "raw_birth_score": 0.4523344889610493,
+            "M0_birth": true,
+            "M4_birth_track_id": "0003:000046",
+            "M0_birth_track_id": "0003:000046",
+            "prediction_mean": [
+              2691.044054294037,
+              1661.3800523799773,
+              20.69593976032784,
+              4.533007621765137,
+              1.9077568054199219,
+              1.6193681955337524,
+              2.9175860811010517,
+              -6.073658061336317,
+              0.6051477389097784
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0007",
+      "frame_id": "001757",
+      "frame_index": 246,
+      "M0_prediction_commit_sha256": "af739fa4b0b31737d3c93e0661b6264cea947c0bcab63a0b05f2a386ae4395f3",
+      "M4_prediction_commit_sha256": "94e464776db0920af8aeef76d64f3e270acc9124905117c438a21801e857caa6",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 23,
+            "class_label": "car",
+            "unmatched_mass": 0.1314362122219585,
+            "weighted_score": 0.13066103618144467,
+            "raw_birth_score": 0.9941022643044157,
+            "M0_birth": false,
+            "M4_birth_track_id": "0007:000031",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              2705.642566197023,
+              1662.8189454470307,
+              20.778653296214742,
+              4.608738899230957,
+              1.976320743560791,
+              1.639673113822937,
+              0.5103434521832887,
+              9.867339752707352,
+              5.586906784137709
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0014",
+      "frame_id": "002886",
+      "frame_index": 358,
+      "M0_prediction_commit_sha256": "bfe015544379ca4bca127fae52da89e5abff22a011f51182d201fb155c4233af",
+      "M4_prediction_commit_sha256": "31cb4aa6b067a5a8f824db727f2f48f3399bff5804d3c0e4647a70bb725e8732",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 29,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.6190078513284558,
+            "raw_birth_score": 0.6190078513284557,
+            "M0_birth": true,
+            "M4_birth_track_id": "0014:000016",
+            "M0_birth_track_id": "0014:000016",
+            "prediction_mean": [
+              3987.901190951392,
+              2438.669521931848,
+              19.450380531452755,
+              4.602687358856201,
+              1.9690296649932861,
+              1.5117079019546509,
+              -2.767285660513113,
+              -6.8934257595774575,
+              -2.7408244541088207
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0015",
+      "frame_id": "003073",
+      "frame_index": 543,
+      "M0_prediction_commit_sha256": "7184a753f6e90e88fce7f4c1f4e62e7e54c55695527c0e79b4338e5a3b9cfbc8",
+      "M4_prediction_commit_sha256": "60ad3a9393f6c5ece858b2994962ad997beec1d56e5105eb184b029a30c1a75d",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 33,
+            "class_label": "car",
+            "unmatched_mass": 0.0036152932825988106,
+            "weighted_score": 0.00359081430557182,
+            "raw_birth_score": 0.9932290480706466,
+            "M0_birth": false,
+            "M4_birth_track_id": "0015:000017",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3954.6635572170667,
+              2437.3240958902097,
+              19.62216632417192,
+              4.637587547302246,
+              1.9287620782852173,
+              1.6601507663726807,
+              -1.0603887579342341,
+              0.1554736616465393,
+              -0.0540747474171972
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0017",
+      "frame_id": "003372",
+      "frame_index": 682,
+      "M0_prediction_commit_sha256": "cc6b8628fca868da80ffacb7cf3e1b3204410f582aca40e7b34b2584863c739e",
+      "M4_prediction_commit_sha256": "ab32a4fc701c1968bd2de2f1e4b7adbbf3ace911382780a55857c326644684cd",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 23,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.9596031515899258,
+            "raw_birth_score": 0.9596031515899256,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000007",
+            "M0_birth_track_id": "0017:000007",
+            "prediction_mean": [
+              3969.240814648537,
+              2424.042196423799,
+              20.1736629929183,
+              6.179271697998047,
+              2.3643674850463867,
+              2.4706366062164307,
+              -2.758283049605375,
+              -8.90048899979863,
+              -3.5853186546158193
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 24,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.6160068342450791,
+            "raw_birth_score": 0.616006834245079,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000008",
+            "M0_birth_track_id": "0017:000008",
+            "prediction_mean": [
+              3953.628488140584,
+              2440.045834916964,
+              20.025337671456075,
+              8.471661567687988,
+              2.6878511905670166,
+              2.530561923980713,
+              -1.0673460357356925,
+              2.492860508815589,
+              -4.277890034085093
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 25,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.5822699216752499,
+            "raw_birth_score": 0.5822699216752498,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000009",
+            "M0_birth_track_id": "0017:000009",
+            "prediction_mean": [
+              3963.218724896962,
+              2440.1476126203293,
+              20.263173721946057,
+              11.758931159973145,
+              3.088968276977539,
+              3.1337594985961914,
+              1.417776654670795,
+              0.4720462726718182,
+              6.057536899988193
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 26,
+            "class_label": "car",
+            "unmatched_mass": 0.9771078033928677,
+            "weighted_score": 0.555303154474876,
+            "raw_birth_score": 0.5683130894530418,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000010",
+            "M0_birth_track_id": "0017:000010",
+            "prediction_mean": [
+              3944.9084068702555,
+              2410.3618391508357,
+              19.871958343107824,
+              4.513367176055908,
+              2.051659345626831,
+              1.612151861190796,
+              -2.7115721816237723,
+              -12.252541888203016,
+              -5.591638404393546
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 27,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.5550997545193787,
+            "raw_birth_score": 0.5550997545193785,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000011",
+            "M0_birth_track_id": "0017:000011",
+            "prediction_mean": [
+              3943.443654129044,
+              2409.71545928509,
+              19.86341206395531,
+              4.495850086212158,
+              2.0264694690704346,
+              1.6383030414581299,
+              -2.7113840758181373,
+              -12.317824886496767,
+              -5.698198074511474
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 28,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.4792026070590681,
+            "raw_birth_score": 0.479202607059068,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000012",
+            "M0_birth_track_id": "0017:000012",
+            "prediction_mean": [
+              3991.7666271359544,
+              2438.327052880855,
+              19.68063869669846,
+              5.844292163848877,
+              2.2573862075805664,
+              1.9297206401824951,
+              -2.704061537535599,
+              -8.222088281604272,
+              -3.9912280012391648
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0020",
+      "frame_id": "003873",
+      "frame_index": 794,
+      "M0_prediction_commit_sha256": "e8ede307195cf6dd6032a910418a1c6c2b6f572455b7921f705af7f5343dd02a",
+      "M4_prediction_commit_sha256": "78ffea5b550f7dbc6fd6565c543d7a0cc3bc4b3a58e7bd81d3cadeffd1611abb",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 6,
+            "class_label": "car",
+            "unmatched_mass": 8.956837056413465e-06,
+            "weighted_score": 8.900526787664782e-06,
+            "raw_birth_score": 0.9937131524896545,
+            "M0_birth": false,
+            "M4_birth_track_id": "0020:000008",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3991.7083031660604,
+              2434.898949141432,
+              19.674587621808268,
+              4.573284149169922,
+              2.064114570617676,
+              1.8277770280838013,
+              -2.7423139897878626,
+              -9.682476510277748,
+              -4.246021089051679
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0021",
+      "frame_id": "004097",
+      "frame_index": 1017,
+      "M0_prediction_commit_sha256": "787c67208c7e5fd03fa76a39792fd2d22036711551e4a865951013ad8008f945",
+      "M4_prediction_commit_sha256": "c59b2e4695f0e96a5910a82deb5019d92b8de366e8bc484397f3fb3c8c98d7e4",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 19,
+            "class_label": "car",
+            "unmatched_mass": 0.006500479730166004,
+            "weighted_score": 0.006375567419007896,
+            "raw_birth_score": 0.9807841395799693,
+            "M0_birth": false,
+            "M4_birth_track_id": "0021:000014",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3956.224384799233,
+              2396.988363443354,
+              21.070766161200684,
+              14.147693634033203,
+              3.512000560760498,
+              4.0013861656188965,
+              0.44317555188716207,
+              4.549219474834787,
+              2.596364934962189
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0042",
+      "frame_id": "007663",
+      "frame_index": 1216,
+      "M0_prediction_commit_sha256": "f4f062c6f22935bdad5a39c26267604db84830447e9d9ece7ce28696a6bdcf4b",
+      "M4_prediction_commit_sha256": "b7b0cc56e0b7c9058e5f3df8b9cb7be2d1a52f8f7ca1d25c0747382f5e596c32",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 20,
+            "class_label": "car",
+            "unmatched_mass": 0.11306483277598214,
+            "weighted_score": 0.11257850819678522,
+            "raw_birth_score": 0.9956987104897551,
+            "M0_birth": false,
+            "M4_birth_track_id": "0042:000013",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3715.9150253886232,
+              2254.597414248795,
+              19.89183622777448,
+              5.355802536010742,
+              2.1814825534820557,
+              1.9538730382919312,
+              2.1363746630305736,
+              -0.08092392077139599,
+              0.08655704831232469
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0052",
+      "frame_id": "009363",
+      "frame_index": 1349,
+      "M0_prediction_commit_sha256": "a5d93d8a9b3372df84de04458bf917b12881237c4cf9063efbef977f3162ed05",
+      "M4_prediction_commit_sha256": "04cbda16f1098ed25a6e01b6b3532f52910b7e1d72b1525d85523807b209c857",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 23,
+            "class_label": "car",
+            "unmatched_mass": 0.8875916624684642,
+            "weighted_score": 0.8762915184932261,
+            "raw_birth_score": 0.9872687583118891,
+            "M0_birth": true,
+            "M4_birth_track_id": "0052:000005",
+            "M0_birth_track_id": "0052:000005",
+            "prediction_mean": [
+              3669.7486944147454,
+              2250.3543073903547,
+              19.795553864292224,
+              4.486180782318115,
+              1.8903049230575562,
+              1.7695797681808472,
+              0.4669011667665365,
+              7.105261879199979,
+              3.5159931363301737
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [
+            {
+              "GT_identity": "007995",
+              "label": "correct",
+              "reason": null,
+              "prediction_id": "0052:000005",
+              "correspondence": {
+                "IoU": 0.5555491962675796,
+                "other": "0052:000005",
+                "status": "unique"
+              },
+              "observation_line_sha256": "1a8c94e07afc74a27d7d0013d794fba95fdab011cda12bfde6943975407a104f",
+              "prediction_commit_sha256": "a5d93d8a9b3372df84de04458bf917b12881237c4cf9063efbef977f3162ed05"
+            }
+          ],
+          "original_M4_existing_geometric_links": [
+            {
+              "GT_identity": "007995",
+              "label": "correct",
+              "reason": null,
+              "prediction_id": "0052:000005",
+              "correspondence": {
+                "IoU": 0.5555491962675796,
+                "other": "0052:000005",
+                "status": "unique"
+              },
+              "observation_line_sha256": "636f75fc6528cf306d2c5d3024777beedb648f1d92272a5b0505b7353601a435",
+              "prediction_commit_sha256": "04cbda16f1098ed25a6e01b6b3532f52910b7e1d72b1525d85523807b209c857"
+            }
+          ],
+          "counterpart_existing_GT_observations": [
+            {
+              "anchor_method": "M0",
+              "GT_identity": "007995",
+              "counterpart_method": "M4",
+              "existing_observation": {
+                "GT_identity": "007995",
+                "label": "correct",
+                "reason": null,
+                "prediction_id": "0052:000005",
+                "correspondence": {
+                  "IoU": 0.5555491962675796,
+                  "other": "0052:000005",
+                  "status": "unique"
+                },
+                "observation_line_sha256": "636f75fc6528cf306d2c5d3024777beedb648f1d92272a5b0505b7353601a435",
+                "prediction_commit_sha256": "04cbda16f1098ed25a6e01b6b3532f52910b7e1d72b1525d85523807b209c857"
+              },
+              "status": "counterpart_unique"
+            },
+            {
+              "anchor_method": "M4",
+              "GT_identity": "007995",
+              "counterpart_method": "M0",
+              "existing_observation": {
+                "GT_identity": "007995",
+                "label": "correct",
+                "reason": null,
+                "prediction_id": "0052:000005",
+                "correspondence": {
+                  "IoU": 0.5555491962675796,
+                  "other": "0052:000005",
+                  "status": "unique"
+                },
+                "observation_line_sha256": "1a8c94e07afc74a27d7d0013d794fba95fdab011cda12bfde6943975407a104f",
+                "prediction_commit_sha256": "a5d93d8a9b3372df84de04458bf917b12881237c4cf9063efbef977f3162ed05"
+              },
+              "status": "counterpart_unique"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0058",
+      "frame_id": "010512",
+      "frame_index": 1516,
+      "M0_prediction_commit_sha256": "7fa6909f5cec2b95d53a78009a7b4c3e984cb2bf0f90429be3b5cc7066bc7834",
+      "M4_prediction_commit_sha256": "4e188cac97f42340dfa97a449d3567cafc52290e1da4a52b60b243158b8a6d19",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 42,
+            "class_label": "car",
+            "unmatched_mass": 0.0005029845010048974,
+            "weighted_score": 0.000359758466988872,
+            "raw_birth_score": 0.7152476194994508,
+            "M0_birth": false,
+            "M4_birth_track_id": "0058:000036",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3718.421029560614,
+              2244.285958000426,
+              19.819434531954045,
+              4.368867874145508,
+              1.8590737581253052,
+              1.5539100170135498,
+              2.1343823812297784,
+              -1.1030497324467312,
+              2.1262317918398743
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0059",
+      "frame_id": "010746",
+      "frame_index": 1749,
+      "M0_prediction_commit_sha256": "2d2b45dd1f4e81225cccc025bc4576108b278b11a7606e4c26dd088d9d2e8dd0",
+      "M4_prediction_commit_sha256": "f88279275e2fa2f59dfae19ac89bf0d0b28fa5673f3d60cfd2de5cf8fc694976",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 66,
+            "class_label": "bicycle",
+            "unmatched_mass": 0.9961669073653193,
+            "weighted_score": 0.7234273502395497,
+            "raw_birth_score": 0.726210984214366,
+            "M0_birth": true,
+            "M4_birth_track_id": "0059:000043",
+            "M0_birth_track_id": "0059:000043",
+            "prediction_mean": [
+              3721.7332801843772,
+              2271.6676353696807,
+              19.20603808919123,
+              1.786556363105774,
+              0.6448426246643066,
+              1.6001479625701904,
+              0.6052158529994998,
+              1.7155415714787932,
+              1.5607786573918947
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0061",
+      "frame_id": "011181",
+      "frame_index": 1950,
+      "M0_prediction_commit_sha256": "f83db9c44f845fd457855a8d9a3d37cd0f1cd528efabd392c3cf4882105aea0d",
+      "M4_prediction_commit_sha256": "ed5738043ca37ceef8060b6aa9e86118a8bbbe65de735d6ea4f394c0b5f5c083",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 35,
+            "class_label": "bicycle",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.48032598202341253,
+            "raw_birth_score": 0.4803259820234124,
+            "M0_birth": true,
+            "M4_birth_track_id": "0061:000024",
+            "M0_birth_track_id": "0061:000024",
+            "prediction_mean": [
+              552.2044448842665,
+              2261.8495525017315,
+              22.465435357142248,
+              1.8727238178253174,
+              0.8050737977027893,
+              1.5435781478881836,
+              -1.0599309514939934,
+              3.2469591791726593,
+              -5.62269927936525
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0063",
+      "frame_id": "011473",
+      "frame_index": 2043,
+      "M0_prediction_commit_sha256": "72614737bb47c56e7d4931a74d697b26ee5c7cdb5f21b9d729c4caba32637207",
+      "M4_prediction_commit_sha256": "14cddd82a758bc44addbeac11ac874e7300b46c68daad9243f4d44de1352e2a2",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 50,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.4375438896188193,
+            "raw_birth_score": 0.4375438896188192,
+            "M0_birth": true,
+            "M4_birth_track_id": "0063:000047",
+            "M0_birth_track_id": "0063:000047",
+            "prediction_mean": [
+              555.0582541272612,
+              2303.392280136114,
+              23.27417913538136,
+              4.510032653808594,
+              1.9156805276870728,
+              1.614131212234497,
+              -1.6731208469370211,
+              0.06368618092773204,
+              -5.724516233078624
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 51,
+            "class_label": "pedestrian",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.4354154082620737,
+            "raw_birth_score": 0.4354154082620736,
+            "M0_birth": true,
+            "M4_birth_track_id": "0063:000048",
+            "M0_birth_track_id": "0063:000048",
+            "prediction_mean": [
+              565.8229914870342,
+              2299.2862962014738,
+              23.24859392699588,
+              0.8369186520576477,
+              0.5367497205734253,
+              1.6363040208816528,
+              0.560844595531578,
+              1.6603557866846117,
+              1.0903603246447418
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 52,
+            "class_label": "car",
+            "unmatched_mass": 0.9991272921291305,
+            "weighted_score": 0.3292193419061413,
+            "raw_birth_score": 0.32950690517579406,
+            "M0_birth": true,
+            "M4_birth_track_id": "0063:000049",
+            "M0_birth_track_id": "0063:000049",
+            "prediction_mean": [
+              585.6582433805194,
+              2299.0790211189487,
+              22.991180296206096,
+              4.406666278839111,
+              1.8940666913986206,
+              1.5910353660583496,
+              2.120261170292206,
+              -0.06693663056802768,
+              -0.09346183885543224
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0071",
+      "frame_id": "013216",
+      "frame_index": 2209,
+      "M0_prediction_commit_sha256": "0e2ffe083049851b5611a3b3de8966093e71454e86ad6336bbf66d86b9324b7b",
+      "M4_prediction_commit_sha256": "a04b7b481adf6f5d123fd6dabc3aa7e98c18353e31efb47acabf9a5e2993bae5",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 45,
+            "class_label": "car",
+            "unmatched_mass": 0.9999754333967485,
+            "weighted_score": 0.7558534367066309,
+            "raw_birth_score": 0.755872005914309,
+            "M0_birth": true,
+            "M4_birth_track_id": "0071:000012",
+            "M0_birth_track_id": "0071:000012",
+            "prediction_mean": [
+              540.5682856534396,
+              2329.2558812052275,
+              23.420263431012863,
+              4.612176895141602,
+              1.9917868375778198,
+              1.6950534582138062,
+              -0.42123109808686393,
+              5.511021026427585,
+              -2.2447600682894944
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 48,
+            "class_label": "car",
+            "unmatched_mass": 0.9750258648527338,
+            "weighted_score": 0.40696799675398265,
+            "raw_birth_score": 0.4173920009962509,
+            "M0_birth": true,
+            "M4_birth_track_id": "0071:000015",
+            "M0_birth_track_id": "0071:000015",
+            "prediction_mean": [
+              532.522039738968,
+              2339.184302964514,
+              23.439708136105267,
+              4.485581398010254,
+              2.069798707962036,
+              1.6221035718917847,
+              -0.9375645028649855,
+              2.7155180521838673,
+              -2.144184553857709
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [
+            {
+              "GT_identity": "008536",
+              "label": "correct",
+              "reason": null,
+              "prediction_id": "0071:000015",
+              "correspondence": {
+                "IoU": 0.824098343738831,
+                "other": "0071:000015",
+                "status": "unique"
+              },
+              "observation_line_sha256": "556ef69c2084755495c145491659ba5332f6c8e9235ae0180478884ed29f8807",
+              "prediction_commit_sha256": "0e2ffe083049851b5611a3b3de8966093e71454e86ad6336bbf66d86b9324b7b"
+            }
+          ],
+          "original_M4_existing_geometric_links": [
+            {
+              "GT_identity": "008536",
+              "label": "correct",
+              "reason": null,
+              "prediction_id": "0071:000015",
+              "correspondence": {
+                "IoU": 0.824098343738831,
+                "other": "0071:000015",
+                "status": "unique"
+              },
+              "observation_line_sha256": "c9640c71f2779dd284bb314fb0979d0031ba1a9bf122e119e316fab84cac7999",
+              "prediction_commit_sha256": "a04b7b481adf6f5d123fd6dabc3aa7e98c18353e31efb47acabf9a5e2993bae5"
+            }
+          ],
+          "counterpart_existing_GT_observations": [
+            {
+              "anchor_method": "M0",
+              "GT_identity": "008536",
+              "counterpart_method": "M4",
+              "existing_observation": {
+                "GT_identity": "008536",
+                "label": "correct",
+                "reason": null,
+                "prediction_id": "0071:000015",
+                "correspondence": {
+                  "IoU": 0.824098343738831,
+                  "other": "0071:000015",
+                  "status": "unique"
+                },
+                "observation_line_sha256": "c9640c71f2779dd284bb314fb0979d0031ba1a9bf122e119e316fab84cac7999",
+                "prediction_commit_sha256": "a04b7b481adf6f5d123fd6dabc3aa7e98c18353e31efb47acabf9a5e2993bae5"
+              },
+              "status": "counterpart_unique"
+            },
+            {
+              "anchor_method": "M4",
+              "GT_identity": "008536",
+              "counterpart_method": "M0",
+              "existing_observation": {
+                "GT_identity": "008536",
+                "label": "correct",
+                "reason": null,
+                "prediction_id": "0071:000015",
+                "correspondence": {
+                  "IoU": 0.824098343738831,
+                  "other": "0071:000015",
+                  "status": "unique"
+                },
+                "observation_line_sha256": "556ef69c2084755495c145491659ba5332f6c8e9235ae0180478884ed29f8807",
+                "prediction_commit_sha256": "0e2ffe083049851b5611a3b3de8966093e71454e86ad6336bbf66d86b9324b7b"
+              },
+              "status": "counterpart_unique"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0073",
+      "frame_id": "013708",
+      "frame_index": 2414,
+      "M0_prediction_commit_sha256": "ffac6fba3a7eee63afbf0939c8d0d4fdac5af0b14d12219cc46d815fba7fb3ee",
+      "M4_prediction_commit_sha256": "e27c945cab6ed4502173a7652a58f538cc58603a8d1c0f332f9d67e816380298",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 44,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.6418963990820997,
+            "raw_birth_score": 0.6418963990820996,
+            "M0_birth": true,
+            "M4_birth_track_id": "0073:000016",
+            "M0_birth_track_id": "0073:000016",
+            "prediction_mean": [
+              581.1938296493763,
+              2288.389085954485,
+              22.88150406876704,
+              4.393473148345947,
+              1.926457166671753,
+              1.5887430906295776,
+              2.1238010222082018,
+              -2.686269370100252,
+              4.506791493889114
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 45,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.5682857051719417,
+            "raw_birth_score": 0.5682857051719415,
+            "M0_birth": true,
+            "M4_birth_track_id": "0073:000017",
+            "M0_birth_track_id": "0073:000017",
+            "prediction_mean": [
+              577.3467936508057,
+              2288.583434240231,
+              23.01254833786816,
+              4.327620983123779,
+              1.895250916481018,
+              1.5579063892364502,
+              2.159566199931603,
+              -1.163800790865892,
+              1.5890456803687885
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 47,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.36823717763292146,
+            "raw_birth_score": 0.3682371776329214,
+            "M0_birth": true,
+            "M4_birth_track_id": "0073:000018",
+            "M0_birth_track_id": "0073:000018",
+            "prediction_mean": [
+              578.6949237176954,
+              2287.0014606280033,
+              23.00246180094117,
+              4.412047386169434,
+              1.9163050651550293,
+              1.5670068264007568,
+              2.143295573341724,
+              -1.550160009869039,
+              2.0573683423764573
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 48,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.3467668238751271,
+            "raw_birth_score": 0.34676682387512703,
+            "M0_birth": true,
+            "M4_birth_track_id": "0073:000019",
+            "M0_birth_track_id": "0073:000019",
+            "prediction_mean": [
+              582.5382625360869,
+              2274.68506482098,
+              22.95837331753844,
+              4.250205039978027,
+              1.8838722705841064,
+              1.5421921014785767,
+              2.1346646307197386,
+              -2.1604836443415074,
+              3.565221152451422
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0085",
+      "frame_id": "015412",
+      "frame_index": 2636,
+      "M0_prediction_commit_sha256": "adb799929338ef10f9d853453a6e72f0dd075791623c2a05747ec8629a013377",
+      "M4_prediction_commit_sha256": "329fbcb59ec52b0e7d1178815b79c1cd8cb753b6f92d3136a799e132b20ff812",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 52,
+            "class_label": "bicycle",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.9071224813435753,
+            "raw_birth_score": 0.9071224813435751,
+            "M0_birth": true,
+            "M4_birth_track_id": "0085:000018",
+            "M0_birth_track_id": "0085:000018",
+            "prediction_mean": [
+              3414.0597566388287,
+              2091.7368196786415,
+              19.797419550107193,
+              2.095191717147827,
+              0.8982324004173279,
+              1.5587480068206787,
+              0.5716073389630418,
+              6.175203900511107,
+              4.14929897112421
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0086",
+      "frame_id": "015708",
+      "frame_index": 2803,
+      "M0_prediction_commit_sha256": "900cda17ad7abec81fcf9205f784dbc559b702434f58207219527769ffdc85d4",
+      "M4_prediction_commit_sha256": "94351644136e7b956cf7c214a59f5d65086971c42b761587a52d0f4b62c5f11b",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 55,
+            "class_label": "car",
+            "unmatched_mass": 0.421777654713705,
+            "weighted_score": 0.4154517576553288,
+            "raw_birth_score": 0.9850018203011014,
+            "M0_birth": true,
+            "M4_birth_track_id": "0086:000020",
+            "M0_birth_track_id": "0086:000020",
+            "prediction_mean": [
+              3444.4650005094963,
+              2089.339635999791,
+              19.787376358886338,
+              4.611608982086182,
+              1.907019853591919,
+              1.6768170595169067,
+              2.082645632123413,
+              -0.5457911135326547,
+              1.8674323675062539
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [
+            {
+              "GT_identity": "009282",
+              "label": "wrong_under_unique_global_ID_assignment",
+              "reason": null,
+              "prediction_id": "0086:000020",
+              "correspondence": {
+                "IoU": 0.5231647558601806,
+                "other": "0086:000020",
+                "status": "unique"
+              },
+              "observation_line_sha256": "3bac730137372d0cba89cd9f958cdb898087153816288d363f720ce9666ef39b",
+              "prediction_commit_sha256": "900cda17ad7abec81fcf9205f784dbc559b702434f58207219527769ffdc85d4"
+            }
+          ],
+          "original_M4_existing_geometric_links": [
+            {
+              "GT_identity": "009282",
+              "label": "unknown",
+              "reason": "unassigned_or_zero_overlap",
+              "prediction_id": "0086:000020",
+              "correspondence": {
+                "IoU": 0.5231647558601806,
+                "other": "0086:000020",
+                "status": "unique"
+              },
+              "observation_line_sha256": "66305bfc2d69c750c5d66312d11f2c8d9e496fa811555db3218cc8a27a8edc4a",
+              "prediction_commit_sha256": "94351644136e7b956cf7c214a59f5d65086971c42b761587a52d0f4b62c5f11b"
+            }
+          ],
+          "counterpart_existing_GT_observations": [
+            {
+              "anchor_method": "M0",
+              "GT_identity": "009282",
+              "counterpart_method": "M4",
+              "existing_observation": {
+                "GT_identity": "009282",
+                "label": "unknown",
+                "reason": "unassigned_or_zero_overlap",
+                "prediction_id": "0086:000020",
+                "correspondence": {
+                  "IoU": 0.5231647558601806,
+                  "other": "0086:000020",
+                  "status": "unique"
+                },
+                "observation_line_sha256": "66305bfc2d69c750c5d66312d11f2c8d9e496fa811555db3218cc8a27a8edc4a",
+                "prediction_commit_sha256": "94351644136e7b956cf7c214a59f5d65086971c42b761587a52d0f4b62c5f11b"
+              },
+              "status": "counterpart_unique"
+            },
+            {
+              "anchor_method": "M4",
+              "GT_identity": "009282",
+              "counterpart_method": "M0",
+              "existing_observation": {
+                "GT_identity": "009282",
+                "label": "wrong_under_unique_global_ID_assignment",
+                "reason": null,
+                "prediction_id": "0086:000020",
+                "correspondence": {
+                  "IoU": 0.5231647558601806,
+                  "other": "0086:000020",
+                  "status": "unique"
+                },
+                "observation_line_sha256": "3bac730137372d0cba89cd9f958cdb898087153816288d363f720ce9666ef39b",
+                "prediction_commit_sha256": "900cda17ad7abec81fcf9205f784dbc559b702434f58207219527769ffdc85d4"
+              },
+              "status": "counterpart_unique"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0089",
+      "frame_id": "016091",
+      "frame_index": 2916,
+      "M0_prediction_commit_sha256": "2421a3fa3b86baf9a8592471934a6ccbbfe55eddb5a5cfce18c5b4b88021f133",
+      "M4_prediction_commit_sha256": "79d99fb160d36496f3627553ffbca908759b334d701bf353947efa60357e6023",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 78,
+            "class_label": "car",
+            "unmatched_mass": 0.35994675386134944,
+            "weighted_score": 0.32194955529392777,
+            "raw_birth_score": 0.8944366127495121,
+            "M0_birth": true,
+            "M4_birth_track_id": "0089:000058",
+            "M0_birth_track_id": "0089:000058",
+            "prediction_mean": [
+              1599.318584864095,
+              555.6975537154302,
+              21.23211475774142,
+              4.395702362060547,
+              1.8972481489181519,
+              1.4402235746383667,
+              -2.568494578672662,
+              -0.1791209743688098,
+              0.004683829579754217
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0092",
+      "frame_id": "016700",
+      "frame_index": 3094,
+      "M0_prediction_commit_sha256": "359f27e5b4fe4c0c31c0a051dd394c3159cee8be9238252e779d3f49c1f4f847",
+      "M4_prediction_commit_sha256": "cfb6109cc21521f2ce78b10c67330bd114d9070095579ad0807b3fa0e6173b91",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 42,
+            "class_label": "bicycle",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.9252311493616123,
+            "raw_birth_score": 0.9252311493616121,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000013",
+            "M0_birth_track_id": "0092:000013",
+            "prediction_mean": [
+              1673.3931776926468,
+              550.1895908941403,
+              20.670839911045,
+              1.728472352027893,
+              0.668178379535675,
+              1.672743558883667,
+              2.8912483811323644,
+              -1.3134085017942816,
+              0.45441946708885794
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 43,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.8515869563909123,
+            "raw_birth_score": 0.8515869563909121,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000014",
+            "M0_birth_track_id": "0092:000014",
+            "prediction_mean": [
+              1638.4528726772924,
+              550.0108993096549,
+              21.198522759606924,
+              4.758589267730713,
+              1.897070050239563,
+              1.930087685585022,
+              -1.5399401015595204,
+              1.0656885565044831,
+              -4.24283603695244
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 46,
+            "class_label": "car",
+            "unmatched_mass": 0.9882864576510271,
+            "weighted_score": 0.6506227811755694,
+            "raw_birth_score": 0.658334206786541,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000015",
+            "M0_birth_track_id": "0092:000015",
+            "prediction_mean": [
+              1601.3660664053027,
+              554.0468315975747,
+              21.09604616984962,
+              4.350751876831055,
+              1.9341795444488525,
+              1.496252417564392,
+              -2.565860296227452,
+              -0.6238789253036923,
+              -0.3847755411751552
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 47,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.5576249094592668,
+            "raw_birth_score": 0.5576249094592667,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000016",
+            "M0_birth_track_id": "0092:000016",
+            "prediction_mean": [
+              1597.5196218765152,
+              557.6708458216561,
+              21.22757753920373,
+              4.483065128326416,
+              1.955063819885254,
+              1.5216857194900513,
+              -2.606607002460663,
+              -0.6641636952912231,
+              -0.1767748149950643
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 48,
+            "class_label": "bicycle",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.4027108493897486,
+            "raw_birth_score": 0.4027108493897485,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000017",
+            "M0_birth_track_id": "0092:000017",
+            "prediction_mean": [
+              1630.133445220289,
+              523.8865910337278,
+              20.720344737697136,
+              1.7258137464523315,
+              0.6787269711494446,
+              1.6309458017349243,
+              0.518274301038868,
+              2.384163469815927,
+              1.670969421255006
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0003",
+      "frame_id": "000949",
+      "frame_index": 79,
+      "M0_prediction_commit_sha256": "d351171204a50e32faef08eb4a4127c4272484c3bd9c2866650f0706b2d7aab0",
+      "M4_prediction_commit_sha256": "afe103b1165ce5573a28f7d9342177ff55d50f2d5f0e61bb6462f7a9c954f0f6",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 49,
+            "class_label": "car",
+            "unmatched_mass": 0.005898830074148774,
+            "weighted_score": 0.00585726033058903,
+            "raw_birth_score": 0.992952883362089,
+            "M0_birth": false,
+            "M4_birth_track_id": "0003:000055",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              2681.441031138453,
+              1660.183145216457,
+              20.72378473189937,
+              4.420531272888184,
+              1.9127362966537476,
+              1.615770697593689,
+              -2.8879810650857327,
+              -7.844136693216676,
+              -2.867579238403799
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 50,
+            "class_label": "bicycle",
+            "unmatched_mass": 0.20903697737571136,
+            "weighted_score": 0.20666114848196954,
+            "raw_birth_score": 0.9886344084976332,
+            "M0_birth": false,
+            "M4_birth_track_id": "0003:000056",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              2707.6445515387727,
+              1673.5458928172523,
+              20.675165900961197,
+              1.8993339538574219,
+              0.7472605109214783,
+              1.6165939569473267,
+              -1.0160725508575186,
+              2.7783599839035418,
+              -3.521631964063058
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0007",
+      "frame_id": "001757",
+      "frame_index": 246,
+      "M0_prediction_commit_sha256": "523320609ba2d44904fae976136d3f14c79f4e5c5ffff368daf3734ee9c6aeb8",
+      "M4_prediction_commit_sha256": "20d472b79e74fafc3f90bcc38c053b7fae1468093f0bc09ce9b7b56ef6579bce",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 23,
+            "class_label": "car",
+            "unmatched_mass": 0.033217611187394566,
+            "weighted_score": 0.03302170249617263,
+            "raw_birth_score": 0.9941022643044157,
+            "M0_birth": false,
+            "M4_birth_track_id": "0007:000031",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              2705.642566197023,
+              1662.8189454470307,
+              20.778653296214742,
+              4.608738899230957,
+              1.976320743560791,
+              1.639673113822937,
+              0.5103434521832887,
+              9.867339752707352,
+              5.586906784137709
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0014",
+      "frame_id": "002899",
+      "frame_index": 371,
+      "M0_prediction_commit_sha256": "bc32e7344b5b4541b4d5771d001abf1040b916811c0318e01c56891939574f9a",
+      "M4_prediction_commit_sha256": "20eb7f88f4b6104ccca8fb76bfb8b2f87bd27332413c999fc0bca07533bd3efa",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 15,
+            "class_label": "car",
+            "unmatched_mass": 0.0037918353293487786,
+            "weighted_score": 0.0037810242135873752,
+            "raw_birth_score": 0.997148843548736,
+            "M0_birth": false,
+            "M4_birth_track_id": "0014:000022",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3990.675174799404,
+              2427.6322747951917,
+              19.6526863994228,
+              4.3371477127075195,
+              1.9761455059051514,
+              1.4912371635437012,
+              -2.7140280318010346,
+              -0.08049679117254455,
+              -0.03505617052790111
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 21,
+            "class_label": "car",
+            "unmatched_mass": 0.1311473695603146,
+            "weighted_score": 0.12183984175886965,
+            "raw_birth_score": 0.9290300077489209,
+            "M0_birth": false,
+            "M4_birth_track_id": "0014:000023",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3945.5028873997794,
+              2392.4062889184115,
+              19.766668506668694,
+              4.495952129364014,
+              1.9633519649505615,
+              1.6863985061645508,
+              0.38892095912786434,
+              10.423723589417845,
+              4.556549995557122
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 23,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.517237249428623,
+            "raw_birth_score": 0.5172372494286231,
+            "M0_birth": true,
+            "M4_birth_track_id": "0014:000024",
+            "M0_birth_track_id": "0014:000022",
+            "prediction_mean": [
+              3923.7046675171982,
+              2379.799001393442,
+              19.796241831923673,
+              4.567563533782959,
+              1.9450346231460571,
+              1.5701613426208496,
+              0.4653475428130367,
+              9.503771349830714,
+              4.63881999146497
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0015",
+      "frame_id": "003073",
+      "frame_index": 543,
+      "M0_prediction_commit_sha256": "18114e8179a79447c450501f66cfeb227920adf2569289de6ca80e5198facaee",
+      "M4_prediction_commit_sha256": "12bfe30ffbdfc2c9390f3cefaac96547af9fffeafe88a88aada39e73025f0ad0",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 33,
+            "class_label": "car",
+            "unmatched_mass": 0.0014748782162176681,
+            "weighted_score": 0.0014648918867140078,
+            "raw_birth_score": 0.9932290480706466,
+            "M0_birth": false,
+            "M4_birth_track_id": "0015:000017",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3954.6635572170667,
+              2437.3240958902097,
+              19.62216632417192,
+              4.637587547302246,
+              1.9287620782852173,
+              1.6601507663726807,
+              -1.0603887579342341,
+              0.1554736616465393,
+              -0.0540747474171972
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0017",
+      "frame_id": "003372",
+      "frame_index": 682,
+      "M0_prediction_commit_sha256": "36f59f21d05edbb23e45c2b42faf8252e0e8bbd1c17163fe5b79221ad7d995cd",
+      "M4_prediction_commit_sha256": "924ccb11f9f1d452b501e1f5087440d61434d396e0634edc474f9a5855d210fd",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 23,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.9596031515899255,
+            "raw_birth_score": 0.9596031515899256,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000007",
+            "M0_birth_track_id": "0017:000007",
+            "prediction_mean": [
+              3969.240814648537,
+              2424.042196423799,
+              20.1736629929183,
+              6.179271697998047,
+              2.3643674850463867,
+              2.4706366062164307,
+              -2.758283049605375,
+              -8.90048899979863,
+              -3.5853186546158193
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 24,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.6160068342450788,
+            "raw_birth_score": 0.616006834245079,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000008",
+            "M0_birth_track_id": "0017:000008",
+            "prediction_mean": [
+              3953.628488140584,
+              2440.045834916964,
+              20.025337671456075,
+              8.471661567687988,
+              2.6878511905670166,
+              2.530561923980713,
+              -1.0673460357356925,
+              2.492860508815589,
+              -4.277890034085093
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 25,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.5822699216752497,
+            "raw_birth_score": 0.5822699216752498,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000009",
+            "M0_birth_track_id": "0017:000009",
+            "prediction_mean": [
+              3963.218724896962,
+              2440.1476126203293,
+              20.263173721946057,
+              11.758931159973145,
+              3.088968276977539,
+              3.1337594985961914,
+              1.417776654670795,
+              0.4720462726718182,
+              6.057536899988193
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 26,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.5683130894530417,
+            "raw_birth_score": 0.5683130894530418,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000010",
+            "M0_birth_track_id": "0017:000010",
+            "prediction_mean": [
+              3944.9084068702555,
+              2410.3618391508357,
+              19.871958343107824,
+              4.513367176055908,
+              2.051659345626831,
+              1.612151861190796,
+              -2.7115721816237723,
+              -12.252541888203016,
+              -5.591638404393546
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 27,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.5550997545193784,
+            "raw_birth_score": 0.5550997545193785,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000011",
+            "M0_birth_track_id": "0017:000011",
+            "prediction_mean": [
+              3943.443654129044,
+              2409.71545928509,
+              19.86341206395531,
+              4.495850086212158,
+              2.0264694690704346,
+              1.6383030414581299,
+              -2.7113840758181373,
+              -12.317824886496767,
+              -5.698198074511474
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 28,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.4792026070590679,
+            "raw_birth_score": 0.479202607059068,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000012",
+            "M0_birth_track_id": "0017:000012",
+            "prediction_mean": [
+              3991.7666271359544,
+              2438.327052880855,
+              19.68063869669846,
+              5.844292163848877,
+              2.2573862075805664,
+              1.9297206401824951,
+              -2.704061537535599,
+              -8.222088281604272,
+              -3.9912280012391648
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0020",
+      "frame_id": "003873",
+      "frame_index": 794,
+      "M0_prediction_commit_sha256": "cfe8ca7534161a64bb3211ff8aa214743d479c5ddd98eb95ceb64d9280f4a9db",
+      "M4_prediction_commit_sha256": "8659b60f1cd80e8cb92c5c251fffe1b9cf942a8f2deb0c79e41e415e8f857469",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 6,
+            "class_label": "car",
+            "unmatched_mass": 7.96640114425457e-05,
+            "weighted_score": 7.9163175950544e-05,
+            "raw_birth_score": 0.9937131524896545,
+            "M0_birth": false,
+            "M4_birth_track_id": "0020:000008",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3991.7083031660604,
+              2434.898949141432,
+              19.674587621808268,
+              4.573284149169922,
+              2.064114570617676,
+              1.8277770280838013,
+              -2.7423139897878626,
+              -9.682476510277748,
+              -4.246021089051679
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0021",
+      "frame_id": "004097",
+      "frame_index": 1017,
+      "M0_prediction_commit_sha256": "88d8a43b1d462f03714a4f986ac2b17b8c482a4f06ea9572a18e1890cf9f1ca4",
+      "M4_prediction_commit_sha256": "2750f37f74d3956db9df7328e94782d259a717a71a70e93602c83ff2a926add4",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 19,
+            "class_label": "car",
+            "unmatched_mass": 0.04910765563393606,
+            "weighted_score": 0.04816400977771942,
+            "raw_birth_score": 0.9807841395799693,
+            "M0_birth": false,
+            "M4_birth_track_id": "0021:000014",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3956.224384799233,
+              2396.988363443354,
+              21.070766161200684,
+              14.147693634033203,
+              3.512000560760498,
+              4.0013861656188965,
+              0.44317555188716207,
+              4.549219474834787,
+              2.596364934962189
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0042",
+      "frame_id": "007663",
+      "frame_index": 1216,
+      "M0_prediction_commit_sha256": "e3e329762e6991be704abf06a21e4f025f1bd81a8d7fabc00d6ee8504eb45603",
+      "M4_prediction_commit_sha256": "63793af5a55275dddbd36f5d665f2b4536b9b4464174f6756486ed34f39be330",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 20,
+            "class_label": "car",
+            "unmatched_mass": 0.0005590348507950722,
+            "weighted_score": 0.0005566302800554861,
+            "raw_birth_score": 0.9956987104897551,
+            "M0_birth": false,
+            "M4_birth_track_id": "0042:000013",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3715.9150253886232,
+              2254.597414248795,
+              19.89183622777448,
+              5.355802536010742,
+              2.1814825534820557,
+              1.9538730382919312,
+              2.1363746630305736,
+              -0.08092392077139599,
+              0.08655704831232469
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0052",
+      "frame_id": "009363",
+      "frame_index": 1349,
+      "M0_prediction_commit_sha256": "60975003e29184f251c164c3cc83e26c9ccc77998e3d4aaf56dbc34460337758",
+      "M4_prediction_commit_sha256": "c0f4640a15969546b2495ee39f279df2edcaa3364fc5a75accecd70421ce45bd",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 22,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.9891555934853716,
+            "raw_birth_score": 0.9891555934853717,
+            "M0_birth": true,
+            "M4_birth_track_id": "0052:000005",
+            "M0_birth_track_id": "0052:000005",
+            "prediction_mean": [
+              3672.4092937722044,
+              2303.2358312887413,
+              19.743241240903302,
+              4.909338474273682,
+              2.233104705810547,
+              1.8690072298049927,
+              -1.0529943206338368,
+              2.1760428763173607,
+              -3.900766674779014
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 23,
+            "class_label": "car",
+            "unmatched_mass": 0.5245188592588672,
+            "weighted_score": 0.5178410828916703,
+            "raw_birth_score": 0.9872687583118891,
+            "M0_birth": true,
+            "M4_birth_track_id": "0052:000006",
+            "M0_birth_track_id": "0052:000006",
+            "prediction_mean": [
+              3669.7486944147454,
+              2250.3543073903547,
+              19.795553864292224,
+              4.486180782318115,
+              1.8903049230575562,
+              1.7695797681808472,
+              0.4669011667665365,
+              7.105261879199979,
+              3.5159931363301737
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 24,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.9831847134401066,
+            "raw_birth_score": 0.9831847134401067,
+            "M0_birth": true,
+            "M4_birth_track_id": "0052:000007",
+            "M0_birth_track_id": "0052:000007",
+            "prediction_mean": [
+              3685.6919595482414,
+              2265.3942980375496,
+              19.786030952863285,
+              4.7674431800842285,
+              1.90448796749115,
+              1.6937673091888428,
+              0.22385721979643972,
+              8.755708267429398,
+              3.2367718853162586
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 25,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.9222371136832956,
+            "raw_birth_score": 0.9222371136832958,
+            "M0_birth": true,
+            "M4_birth_track_id": "0052:000008",
+            "M0_birth_track_id": "0052:000008",
+            "prediction_mean": [
+              3674.3242067236724,
+              2276.3916635648447,
+              20.0580673577672,
+              7.791926860809326,
+              2.4441163539886475,
+              2.195145606994629,
+              -2.3873377036735066,
+              -5.930312879587724,
+              -5.333869022937186
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 26,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.6149714491664214,
+            "raw_birth_score": 0.6149714491664215,
+            "M0_birth": true,
+            "M4_birth_track_id": "0052:000009",
+            "M0_birth_track_id": "0052:000009",
+            "prediction_mean": [
+              3663.415194440712,
+              2308.621658595896,
+              19.936445084237896,
+              6.769299030303955,
+              2.3165628910064697,
+              2.237173080444336,
+              -1.027905529001903,
+              2.739212297989715,
+              -3.7428793657018407
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 27,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.5617773268440227,
+            "raw_birth_score": 0.5617773268440228,
+            "M0_birth": true,
+            "M4_birth_track_id": "0052:000010",
+            "M0_birth_track_id": "0052:000010",
+            "prediction_mean": [
+              3703.212517198152,
+              2272.564211772238,
+              19.841665742469235,
+              5.217011451721191,
+              2.154578685760498,
+              2.0274593830108643,
+              0.1696128124009003,
+              9.846126202646701,
+              2.245090862545112
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 28,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.46745382030008714,
+            "raw_birth_score": 0.4674538203000872,
+            "M0_birth": true,
+            "M4_birth_track_id": "0052:000011",
+            "M0_birth_track_id": "0052:000011",
+            "prediction_mean": [
+              3703.585405806874,
+              2272.16477838252,
+              19.89801279652597,
+              5.1396164894104,
+              2.0672223567962646,
+              1.9515010118484497,
+              0.2530985945556726,
+              10.271201186337265,
+              3.4542220626941855
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 29,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.3475004867088797,
+            "raw_birth_score": 0.34750048670887973,
+            "M0_birth": true,
+            "M4_birth_track_id": "0052:000012",
+            "M0_birth_track_id": "0052:000012",
+            "prediction_mean": [
+              3707.9604219461953,
+              2274.6169940183313,
+              20.20047351054334,
+              8.940184593200684,
+              2.9198849201202393,
+              2.871994972229004,
+              0.4994472918888025,
+              9.119273781228618,
+              5.15800811370023
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0058",
+      "frame_id": "010512",
+      "frame_index": 1516,
+      "M0_prediction_commit_sha256": "945086a2196e9ea31bd5a8d49b8e408aa43409108f9a706065b0a05f7b187233",
+      "M4_prediction_commit_sha256": "42040796617b0aff7e2c06bb5ee45200a61a1f10db82f8c3c4ec6e397ab6bb3f",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 42,
+            "class_label": "car",
+            "unmatched_mass": 9.279379300996362e-05,
+            "weighted_score": 6.637053955470125e-05,
+            "raw_birth_score": 0.7152476194994508,
+            "M0_birth": false,
+            "M4_birth_track_id": "0058:000036",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3718.421029560614,
+              2244.285958000426,
+              19.819434531954045,
+              4.368867874145508,
+              1.8590737581253052,
+              1.5539100170135498,
+              2.1343823812297784,
+              -1.1030497324467312,
+              2.1262317918398743
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0059",
+      "frame_id": "010740",
+      "frame_index": 1743,
+      "M0_prediction_commit_sha256": "4abb859a8b4eb4d1c7b5ca640241550d46d93486333e3952fb9cb75416cabdf8",
+      "M4_prediction_commit_sha256": "fdae24617520fe88352d9dd57745df78b3dde97c0de6bb0e654665b441da5098",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 57,
+            "class_label": "bicycle",
+            "unmatched_mass": 0.9999999920325465,
+            "weighted_score": 0.3620861795375237,
+            "raw_birth_score": 0.3620861824224285,
+            "M0_birth": true,
+            "M4_birth_track_id": "0059:000038",
+            "M0_birth_track_id": "0059:000038",
+            "prediction_mean": [
+              3719.4559719586073,
+              2267.4361520187517,
+              19.634850530630835,
+              1.8095762729644775,
+              0.728039026260376,
+              1.6199705600738525,
+              1.8813150081687635,
+              -1.0186836192016102,
+              2.887537894842339
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0061",
+      "frame_id": "011175",
+      "frame_index": 1944,
+      "M0_prediction_commit_sha256": "18f85512d38c311f12ab5e550caa54686411d7b4768d61dfb6adf3b7687a48c6",
+      "M4_prediction_commit_sha256": "711b4a4be4437465627306ad7bd1a7eb40ea7972ae04e3d1d93fe4e781c8a2a3",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 31,
+            "class_label": "bicycle",
+            "unmatched_mass": 0.9999999999927468,
+            "weighted_score": 0.9234885044252946,
+            "raw_birth_score": 0.9234885044319928,
+            "M0_birth": true,
+            "M4_birth_track_id": "0061:000007",
+            "M0_birth_track_id": "0061:000007",
+            "prediction_mean": [
+              560.6270917574914,
+              2299.322858798568,
+              23.057060522212932,
+              1.736469030380249,
+              0.6549623012542725,
+              1.5816233158111572,
+              0.4555186593603313,
+              1.443905813414215,
+              -0.27016543690883665
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0063",
+      "frame_id": "011459",
+      "frame_index": 2029,
+      "M0_prediction_commit_sha256": "d567fa1d105b912b148ded2fe958f4c2791753b3c6a8b53a7aebee561b3ea9d6",
+      "M4_prediction_commit_sha256": "dd24b271036372e8c5a674c4758b2e26fc7171ebbdd236b46b17878c0ad1200a",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 52,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.47432704062222764,
+            "raw_birth_score": 0.4743270406222275,
+            "M0_birth": true,
+            "M4_birth_track_id": "0063:000032",
+            "M0_birth_track_id": "0063:000032",
+            "prediction_mean": [
+              584.6134362861357,
+              2282.53583694905,
+              22.945860509265344,
+              4.320067882537842,
+              1.8465192317962646,
+              1.5709834098815918,
+              2.11637997074243,
+              -0.4990803920697786,
+              0.5546375107450618
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 53,
+            "class_label": "pedestrian",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.4555452334436374,
+            "raw_birth_score": 0.4555452334436373,
+            "M0_birth": true,
+            "M4_birth_track_id": "0063:000033",
+            "M0_birth_track_id": "0063:000033",
+            "prediction_mean": [
+              553.2093823325079,
+              2292.4869729262987,
+              23.071999992341233,
+              0.5821297764778137,
+              0.4941907823085785,
+              1.6932532787322998,
+              0.5382408285345085,
+              1.0388811066514894,
+              0.5544759067942302
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 54,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.39008652584459336,
+            "raw_birth_score": 0.39008652584459325,
+            "M0_birth": true,
+            "M4_birth_track_id": "0063:000034",
+            "M0_birth_track_id": "0063:000034",
+            "prediction_mean": [
+              572.5432522432513,
+              2290.3620729290114,
+              23.104088623277278,
+              4.260840892791748,
+              1.896667242050171,
+              1.541591763496399,
+              2.1294546074906866,
+              0.06603717830145373,
+              -0.11983597215602354
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 55,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.31936327780162405,
+            "raw_birth_score": 0.319363277801624,
+            "M0_birth": true,
+            "M4_birth_track_id": "0063:000035",
+            "M0_birth_track_id": "0063:000035",
+            "prediction_mean": [
+              580.6995749457758,
+              2280.9073098975205,
+              23.205367897169765,
+              4.328845977783203,
+              1.8796977996826172,
+              1.5876622200012207,
+              2.117783720314093,
+              -0.5078349402394,
+              0.7213606299431701
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0071",
+      "frame_id": "013216",
+      "frame_index": 2209,
+      "M0_prediction_commit_sha256": "87f27049faf0dde968f543a6ea66275091c8cb0c87171e0997fe67de1fec6993",
+      "M4_prediction_commit_sha256": "89dcd006323fbd87bb3ea8017141ee0077fc961f567d81188667477d01581f83",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 45,
+            "class_label": "car",
+            "unmatched_mass": 0.9991419882880093,
+            "weighted_score": 0.7552234588804686,
+            "raw_birth_score": 0.755872005914309,
+            "M0_birth": true,
+            "M4_birth_track_id": "0071:000012",
+            "M0_birth_track_id": "0071:000012",
+            "prediction_mean": [
+              540.5682856534396,
+              2329.2558812052275,
+              23.420263431012863,
+              4.612176895141602,
+              1.9917868375778198,
+              1.6950534582138062,
+              -0.42123109808686393,
+              5.511021026427585,
+              -2.2447600682894944
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 48,
+            "class_label": "car",
+            "unmatched_mass": 0.9841767426220653,
+            "weighted_score": 0.41078749993699604,
+            "raw_birth_score": 0.4173920009962509,
+            "M0_birth": true,
+            "M4_birth_track_id": "0071:000015",
+            "M0_birth_track_id": "0071:000015",
+            "prediction_mean": [
+              532.522039738968,
+              2339.184302964514,
+              23.439708136105267,
+              4.485581398010254,
+              2.069798707962036,
+              1.6221035718917847,
+              -0.9375645028649855,
+              2.7155180521838673,
+              -2.144184553857709
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [
+            {
+              "GT_identity": "008536",
+              "label": "correct",
+              "reason": null,
+              "prediction_id": "0071:000015",
+              "correspondence": {
+                "IoU": 0.824098343738831,
+                "other": "0071:000015",
+                "status": "unique"
+              },
+              "observation_line_sha256": "43d9343e2b0d2900dea09bb130b8c84755cc7b6dd18f6d012a8db5dc368009e8",
+              "prediction_commit_sha256": "87f27049faf0dde968f543a6ea66275091c8cb0c87171e0997fe67de1fec6993"
+            }
+          ],
+          "original_M4_existing_geometric_links": [
+            {
+              "GT_identity": "008536",
+              "label": "correct",
+              "reason": null,
+              "prediction_id": "0071:000015",
+              "correspondence": {
+                "IoU": 0.824098343738831,
+                "other": "0071:000015",
+                "status": "unique"
+              },
+              "observation_line_sha256": "64bf48cfbad03ad7e893ee46542aa69abbde6bb023f934a0124e06a8e021de9e",
+              "prediction_commit_sha256": "89dcd006323fbd87bb3ea8017141ee0077fc961f567d81188667477d01581f83"
+            }
+          ],
+          "counterpart_existing_GT_observations": [
+            {
+              "anchor_method": "M0",
+              "GT_identity": "008536",
+              "counterpart_method": "M4",
+              "existing_observation": {
+                "GT_identity": "008536",
+                "label": "correct",
+                "reason": null,
+                "prediction_id": "0071:000015",
+                "correspondence": {
+                  "IoU": 0.824098343738831,
+                  "other": "0071:000015",
+                  "status": "unique"
+                },
+                "observation_line_sha256": "64bf48cfbad03ad7e893ee46542aa69abbde6bb023f934a0124e06a8e021de9e",
+                "prediction_commit_sha256": "89dcd006323fbd87bb3ea8017141ee0077fc961f567d81188667477d01581f83"
+              },
+              "status": "counterpart_unique"
+            },
+            {
+              "anchor_method": "M4",
+              "GT_identity": "008536",
+              "counterpart_method": "M0",
+              "existing_observation": {
+                "GT_identity": "008536",
+                "label": "correct",
+                "reason": null,
+                "prediction_id": "0071:000015",
+                "correspondence": {
+                  "IoU": 0.824098343738831,
+                  "other": "0071:000015",
+                  "status": "unique"
+                },
+                "observation_line_sha256": "43d9343e2b0d2900dea09bb130b8c84755cc7b6dd18f6d012a8db5dc368009e8",
+                "prediction_commit_sha256": "87f27049faf0dde968f543a6ea66275091c8cb0c87171e0997fe67de1fec6993"
+              },
+              "status": "counterpart_unique"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0073",
+      "frame_id": "013710",
+      "frame_index": 2416,
+      "M0_prediction_commit_sha256": "99e4f18a99588ff8727a19144677b1a74f7cc9e47ef7cbf3f7337e9cc1b1ab51",
+      "M4_prediction_commit_sha256": "cb2f8d99a7279a7cb352b439f0292bc3cb6ae24a0d7feba80d72f54d310f1cf6",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 56,
+            "class_label": "car",
+            "unmatched_mass": 0.9999032918016474,
+            "weighted_score": 0.5056536164437054,
+            "raw_birth_score": 0.5057025220235127,
+            "M0_birth": true,
+            "M4_birth_track_id": "0073:000022",
+            "M0_birth_track_id": "0073:000022",
+            "prediction_mean": [
+              550.8540822679903,
+              2296.3797290298626,
+              22.981331838931723,
+              4.270508289337158,
+              1.900648832321167,
+              1.526632308959961,
+              -1.0153128693479179,
+              5.482055476955246,
+              -9.300935532336084
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0085",
+      "frame_id": "015412",
+      "frame_index": 2636,
+      "M0_prediction_commit_sha256": "1b9aa401c6a5782e0addbe90f89aa988147ee6b3fbb34f5a9240330cd6ac8f13",
+      "M4_prediction_commit_sha256": "24a94518fd6e06f28ec1d61302cb2051a38be926bf0db687cf6c11008b534cf5",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 52,
+            "class_label": "bicycle",
+            "unmatched_mass": 0.9999999999999915,
+            "weighted_score": 0.9071224813435673,
+            "raw_birth_score": 0.9071224813435751,
+            "M0_birth": true,
+            "M4_birth_track_id": "0085:000018",
+            "M0_birth_track_id": "0085:000018",
+            "prediction_mean": [
+              3414.0597566388287,
+              2091.7368196786415,
+              19.797419550107193,
+              2.095191717147827,
+              0.8982324004173279,
+              1.5587480068206787,
+              0.5716073389630418,
+              6.175203900511107,
+              4.14929897112421
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0086",
+      "frame_id": "015708",
+      "frame_index": 2803,
+      "M0_prediction_commit_sha256": "76b622fd5c8ce6aa7186b1d148bdc69ee4cd7109d0622b8f0b136728b60e1592",
+      "M4_prediction_commit_sha256": "0699ed9857878fb45c465beff03a297bc970451e07590fd82a3339b69ae9c199",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 55,
+            "class_label": "car",
+            "unmatched_mass": 0.4609388704686951,
+            "weighted_score": 0.45402562645919825,
+            "raw_birth_score": 0.9850018203011014,
+            "M0_birth": true,
+            "M4_birth_track_id": "0086:000020",
+            "M0_birth_track_id": "0086:000020",
+            "prediction_mean": [
+              3444.4650005094963,
+              2089.339635999791,
+              19.787376358886338,
+              4.611608982086182,
+              1.907019853591919,
+              1.6768170595169067,
+              2.082645632123413,
+              -0.5457911135326547,
+              1.8674323675062539
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [
+            {
+              "GT_identity": "009282",
+              "label": "unknown",
+              "reason": "unassigned_or_zero_overlap",
+              "prediction_id": "0086:000020",
+              "correspondence": {
+                "IoU": 0.5231647558601806,
+                "other": "0086:000020",
+                "status": "unique"
+              },
+              "observation_line_sha256": "87574bdb7d3c887f51c1ba7b62c4e663ff24dc3cbd85a9526d5c4ded00f28188",
+              "prediction_commit_sha256": "76b622fd5c8ce6aa7186b1d148bdc69ee4cd7109d0622b8f0b136728b60e1592"
+            }
+          ],
+          "original_M4_existing_geometric_links": [
+            {
+              "GT_identity": "009282",
+              "label": "unknown",
+              "reason": "unassigned_or_zero_overlap",
+              "prediction_id": "0086:000020",
+              "correspondence": {
+                "IoU": 0.5231647558601806,
+                "other": "0086:000020",
+                "status": "unique"
+              },
+              "observation_line_sha256": "a51473a20fbebcb0c4bdbddf9b2bed773bdfac4030e1b51fdc933ebe7ecdf4c9",
+              "prediction_commit_sha256": "0699ed9857878fb45c465beff03a297bc970451e07590fd82a3339b69ae9c199"
+            }
+          ],
+          "counterpart_existing_GT_observations": [
+            {
+              "anchor_method": "M0",
+              "GT_identity": "009282",
+              "counterpart_method": "M4",
+              "existing_observation": {
+                "GT_identity": "009282",
+                "label": "unknown",
+                "reason": "unassigned_or_zero_overlap",
+                "prediction_id": "0086:000020",
+                "correspondence": {
+                  "IoU": 0.5231647558601806,
+                  "other": "0086:000020",
+                  "status": "unique"
+                },
+                "observation_line_sha256": "a51473a20fbebcb0c4bdbddf9b2bed773bdfac4030e1b51fdc933ebe7ecdf4c9",
+                "prediction_commit_sha256": "0699ed9857878fb45c465beff03a297bc970451e07590fd82a3339b69ae9c199"
+              },
+              "status": "counterpart_unique"
+            },
+            {
+              "anchor_method": "M4",
+              "GT_identity": "009282",
+              "counterpart_method": "M0",
+              "existing_observation": {
+                "GT_identity": "009282",
+                "label": "unknown",
+                "reason": "unassigned_or_zero_overlap",
+                "prediction_id": "0086:000020",
+                "correspondence": {
+                  "IoU": 0.5231647558601806,
+                  "other": "0086:000020",
+                  "status": "unique"
+                },
+                "observation_line_sha256": "87574bdb7d3c887f51c1ba7b62c4e663ff24dc3cbd85a9526d5c4ded00f28188",
+                "prediction_commit_sha256": "76b622fd5c8ce6aa7186b1d148bdc69ee4cd7109d0622b8f0b136728b60e1592"
+              },
+              "status": "counterpart_unique"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0089",
+      "frame_id": "016103",
+      "frame_index": 2928,
+      "M0_prediction_commit_sha256": "02884ae63f4c332f68d2229419776af37a9580d5d7344efb095c7a4c428b835c",
+      "M4_prediction_commit_sha256": "d28d48f2324ea55f99089d53755b1cbfefe86fb1a491773ff9402aa75703261d",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 81,
+            "class_label": "bicycle",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.3128241736834084,
+            "raw_birth_score": 0.3128241736834085,
+            "M0_birth": true,
+            "M4_birth_track_id": "0089:000073",
+            "M0_birth_track_id": "0089:000073",
+            "prediction_mean": [
+              1626.2372056941624,
+              548.4417065168869,
+              20.674241966461835,
+              1.818741798400879,
+              0.6624602675437927,
+              1.5851062536239624,
+              -1.027254917858498,
+              0.5619344693931492,
+              -0.46999561044187743
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0092",
+      "frame_id": "016700",
+      "frame_index": 3094,
+      "M0_prediction_commit_sha256": "b2af681089c4f2d8da0999afd2b91baabe10fabb0967c5b273e0e0532b2b9d0d",
+      "M4_prediction_commit_sha256": "5e2a63066bc5c8ca4769220b2b8ef099da02757271adfe50bf1c43ce39298af4",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 35,
+            "class_label": "car",
+            "unmatched_mass": 0.9277919287960639,
+            "weighted_score": 0.9226169594411803,
+            "raw_birth_score": 0.9944222737940835,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000013",
+            "M0_birth_track_id": "0092:000013",
+            "prediction_mean": [
+              1629.687806787666,
+              555.3133465557585,
+              20.846665346792467,
+              4.6369428634643555,
+              1.9587833881378174,
+              1.6003938913345337,
+              -1.135754842511186,
+              1.4613325031720485,
+              -3.1433182786169844
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 42,
+            "class_label": "bicycle",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.925231149361612,
+            "raw_birth_score": 0.9252311493616121,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000014",
+            "M0_birth_track_id": "0092:000014",
+            "prediction_mean": [
+              1673.3931776926468,
+              550.1895908941403,
+              20.670839911045,
+              1.728472352027893,
+              0.668178379535675,
+              1.672743558883667,
+              2.8912483811323644,
+              -1.3134085017942816,
+              0.45441946708885794
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 43,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.851586956390912,
+            "raw_birth_score": 0.8515869563909121,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000015",
+            "M0_birth_track_id": "0092:000015",
+            "prediction_mean": [
+              1638.4528726772924,
+              550.0108993096549,
+              21.198522759606924,
+              4.758589267730713,
+              1.897070050239563,
+              1.930087685585022,
+              -1.5399401015595204,
+              1.0656885565044831,
+              -4.24283603695244
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 46,
+            "class_label": "car",
+            "unmatched_mass": 0.8466493929112008,
+            "weighted_score": 0.5573782565085018,
+            "raw_birth_score": 0.658334206786541,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000016",
+            "M0_birth_track_id": "0092:000016",
+            "prediction_mean": [
+              1601.3660664053027,
+              554.0468315975747,
+              21.09604616984962,
+              4.350751876831055,
+              1.9341795444488525,
+              1.496252417564392,
+              -2.565860296227452,
+              -0.6238789253036923,
+              -0.3847755411751552
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 47,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.5576249094592666,
+            "raw_birth_score": 0.5576249094592667,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000017",
+            "M0_birth_track_id": "0092:000017",
+            "prediction_mean": [
+              1597.5196218765152,
+              557.6708458216561,
+              21.22757753920373,
+              4.483065128326416,
+              1.955063819885254,
+              1.5216857194900513,
+              -2.606607002460663,
+              -0.6641636952912231,
+              -0.1767748149950643
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 48,
+            "class_label": "bicycle",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.40271084938974844,
+            "raw_birth_score": 0.4027108493897485,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000018",
+            "M0_birth_track_id": "0092:000018",
+            "prediction_mean": [
+              1630.133445220289,
+              523.8865910337278,
+              20.720344737697136,
+              1.7258137464523315,
+              0.6787269711494446,
+              1.6309458017349243,
+              0.518274301038868,
+              2.384163469815927,
+              1.670969421255006
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0003",
+      "frame_id": "000933",
+      "frame_index": 63,
+      "M0_prediction_commit_sha256": "b29414f5557d45e42fe5fc11bdafc6e9f6855fb807a7c016c4ffb11784982542",
+      "M4_prediction_commit_sha256": "df0f653526bac4554acfce36b0b20a34aca233bcb04ec6bec7e4a38af69c0efa",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 28,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.9746361430968677,
+            "raw_birth_score": 0.9746361430968679,
+            "M0_birth": true,
+            "M4_birth_track_id": "0003:000045",
+            "M0_birth_track_id": "0003:000045",
+            "prediction_mean": [
+              2675.756721368682,
+              1685.356806458611,
+              20.437482105753165,
+              4.819182395935059,
+              1.941853642463684,
+              1.685073971748352,
+              -0.9474307026434314,
+              5.4807190734228435,
+              -8.319148799467907
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 31,
+            "class_label": "car",
+            "unmatched_mass": 0.9999999999999999,
+            "weighted_score": 0.4523344889610492,
+            "raw_birth_score": 0.4523344889610493,
+            "M0_birth": true,
+            "M4_birth_track_id": "0003:000046",
+            "M0_birth_track_id": "0003:000046",
+            "prediction_mean": [
+              2691.044054294037,
+              1661.3800523799773,
+              20.69593976032784,
+              4.533007621765137,
+              1.9077568054199219,
+              1.6193681955337524,
+              2.9175860811010517,
+              -6.073658061336317,
+              0.6051477389097784
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0007",
+      "frame_id": "001757",
+      "frame_index": 246,
+      "M0_prediction_commit_sha256": "b0ce559b30a1e2cb2f81800e39cff8346346ab0466efdd3cfd69ef231eda9e05",
+      "M4_prediction_commit_sha256": "921993ba8520f905fbe295e767de7db2608a756c62b93409ca221062c1e6ce4d",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 23,
+            "class_label": "car",
+            "unmatched_mass": 0.1791220825358106,
+            "weighted_score": 0.17806566783577177,
+            "raw_birth_score": 0.9941022643044157,
+            "M0_birth": false,
+            "M4_birth_track_id": "0007:000031",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              2705.642566197023,
+              1662.8189454470307,
+              20.778653296214742,
+              4.608738899230957,
+              1.976320743560791,
+              1.639673113822937,
+              0.5103434521832887,
+              9.867339752707352,
+              5.586906784137709
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0014",
+      "frame_id": "002899",
+      "frame_index": 371,
+      "M0_prediction_commit_sha256": "8def7a13864424c08ef4cb3fde6e2bace021cbcb42fb774c5291a4073fd2af54",
+      "M4_prediction_commit_sha256": "3d4a4c441c477eefb0abe8e3bd34300bbafcc25b6cdfbc517d19b34744fcab7f",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 21,
+            "class_label": "car",
+            "unmatched_mass": 0.3438385285470573,
+            "weighted_score": 0.3194363108404502,
+            "raw_birth_score": 0.9290300077489209,
+            "M0_birth": true,
+            "M4_birth_track_id": "0014:000022",
+            "M0_birth_track_id": "0014:000022",
+            "prediction_mean": [
+              3945.5028873997794,
+              2392.4062889184115,
+              19.766668506668694,
+              4.495952129364014,
+              1.9633519649505615,
+              1.6863985061645508,
+              0.38892095912786434,
+              10.423723589417845,
+              4.556549995557122
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0015",
+      "frame_id": "003073",
+      "frame_index": 543,
+      "M0_prediction_commit_sha256": "b430e7574b8da3d5c3b335765f5e3cc613d0c10bd122a24e19a76c01b9d4a06d",
+      "M4_prediction_commit_sha256": "3753b4b24886c1068a91e24e890a2fa790843b15835012caf6e24c3bb00649ec",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 33,
+            "class_label": "car",
+            "unmatched_mass": 0.00897503024893263,
+            "weighted_score": 0.008914260750552615,
+            "raw_birth_score": 0.9932290480706466,
+            "M0_birth": false,
+            "M4_birth_track_id": "0015:000017",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3954.6635572170667,
+              2437.3240958902097,
+              19.62216632417192,
+              4.637587547302246,
+              1.9287620782852173,
+              1.6601507663726807,
+              -1.0603887579342341,
+              0.1554736616465393,
+              -0.0540747474171972
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0017",
+      "frame_id": "003372",
+      "frame_index": 682,
+      "M0_prediction_commit_sha256": "8625b647af92a10a220dffd21a06c463df8a01e691c788d3668028a03ac53f87",
+      "M4_prediction_commit_sha256": "0204c1bcd603f4ef17869c18e2530747e93f47641f8da73c73eaf087b60725ab",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 23,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.9596031515899258,
+            "raw_birth_score": 0.9596031515899256,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000007",
+            "M0_birth_track_id": "0017:000007",
+            "prediction_mean": [
+              3969.240814648537,
+              2424.042196423799,
+              20.1736629929183,
+              6.179271697998047,
+              2.3643674850463867,
+              2.4706366062164307,
+              -2.758283049605375,
+              -8.90048899979863,
+              -3.5853186546158193
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 24,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.6160068342450791,
+            "raw_birth_score": 0.616006834245079,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000008",
+            "M0_birth_track_id": "0017:000008",
+            "prediction_mean": [
+              3953.628488140584,
+              2440.045834916964,
+              20.025337671456075,
+              8.471661567687988,
+              2.6878511905670166,
+              2.530561923980713,
+              -1.0673460357356925,
+              2.492860508815589,
+              -4.277890034085093
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 25,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.5822699216752499,
+            "raw_birth_score": 0.5822699216752498,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000009",
+            "M0_birth_track_id": "0017:000009",
+            "prediction_mean": [
+              3963.218724896962,
+              2440.1476126203293,
+              20.263173721946057,
+              11.758931159973145,
+              3.088968276977539,
+              3.1337594985961914,
+              1.417776654670795,
+              0.4720462726718182,
+              6.057536899988193
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 26,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.5683130894530419,
+            "raw_birth_score": 0.5683130894530418,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000010",
+            "M0_birth_track_id": "0017:000010",
+            "prediction_mean": [
+              3944.9084068702555,
+              2410.3618391508357,
+              19.871958343107824,
+              4.513367176055908,
+              2.051659345626831,
+              1.612151861190796,
+              -2.7115721816237723,
+              -12.252541888203016,
+              -5.591638404393546
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 27,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.5550997545193787,
+            "raw_birth_score": 0.5550997545193785,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000011",
+            "M0_birth_track_id": "0017:000011",
+            "prediction_mean": [
+              3943.443654129044,
+              2409.71545928509,
+              19.86341206395531,
+              4.495850086212158,
+              2.0264694690704346,
+              1.6383030414581299,
+              -2.7113840758181373,
+              -12.317824886496767,
+              -5.698198074511474
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 28,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.4792026070590681,
+            "raw_birth_score": 0.479202607059068,
+            "M0_birth": true,
+            "M4_birth_track_id": "0017:000012",
+            "M0_birth_track_id": "0017:000012",
+            "prediction_mean": [
+              3991.7666271359544,
+              2438.327052880855,
+              19.68063869669846,
+              5.844292163848877,
+              2.2573862075805664,
+              1.9297206401824951,
+              -2.704061537535599,
+              -8.222088281604272,
+              -3.9912280012391648
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0020",
+      "frame_id": "003873",
+      "frame_index": 794,
+      "M0_prediction_commit_sha256": "863e952c7738dd8e6089c6495e71a28d66ced0ad54d3252cb85a222e8cacdd1f",
+      "M4_prediction_commit_sha256": "2151eec6b9e53948efebc6532aaa823adc81caff2aa9610462b5d0a1425e2df8",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 6,
+            "class_label": "car",
+            "unmatched_mass": 0.00046548097450021007,
+            "weighted_score": 0.0004625545665945602,
+            "raw_birth_score": 0.9937131524896545,
+            "M0_birth": false,
+            "M4_birth_track_id": "0020:000008",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3991.7083031660604,
+              2434.898949141432,
+              19.674587621808268,
+              4.573284149169922,
+              2.064114570617676,
+              1.8277770280838013,
+              -2.7423139897878626,
+              -9.682476510277748,
+              -4.246021089051679
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0021",
+      "frame_id": "004103",
+      "frame_index": 1023,
+      "M0_prediction_commit_sha256": "09c36c08a4a3f64b6840f59dca8cb6ae3a2e92cb7957be7dee10dfb3224f35d9",
+      "M4_prediction_commit_sha256": "6d937fd3a6f939e2b622d41804be655b309a31603b195d2efd1799551fb57a40",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 23,
+            "class_label": "car",
+            "unmatched_mass": 0.11349269600345142,
+            "weighted_score": 0.11163768291911509,
+            "raw_birth_score": 0.9836552205590401,
+            "M0_birth": false,
+            "M4_birth_track_id": "0021:000014",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3956.1866886717876,
+              2396.8913312449185,
+              20.97695434377538,
+              12.730757713317871,
+              3.3508877754211426,
+              3.783567428588867,
+              0.44826860533969093,
+              4.311415597016186,
+              2.3992120843618636
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0042",
+      "frame_id": "007663",
+      "frame_index": 1216,
+      "M0_prediction_commit_sha256": "3a83e60d4f230ae7dbe1c5fccbd4c2d77f300656ff585e06287391d32c389822",
+      "M4_prediction_commit_sha256": "8c61c02e5bb4e5512da827b82f8f85ac8016412270ea19b946eb2b6c40610e4d",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 20,
+            "class_label": "car",
+            "unmatched_mass": 0.0031593482669949203,
+            "weighted_score": 0.0031457589954348845,
+            "raw_birth_score": 0.9956987104897551,
+            "M0_birth": false,
+            "M4_birth_track_id": "0042:000013",
+            "M0_birth_track_id": null,
+            "prediction_mean": [
+              3715.9150253886232,
+              2254.597414248795,
+              19.89183622777448,
+              5.355802536010742,
+              2.1814825534820557,
+              1.9538730382919312,
+              2.1363746630305736,
+              -0.08092392077139599,
+              0.08655704831232469
+            ]
+          },
+          "birth_acceptance_changed": true,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0052",
+      "frame_id": "009363",
+      "frame_index": 1349,
+      "M0_prediction_commit_sha256": "f6d934ef1ad7e55cc4a2c7526ced24168792b59ae02e17e19bbe62d369604e32",
+      "M4_prediction_commit_sha256": "5f9063f6e03e0af77863335c4163c1382913a64e97bfd3ede8d72ea94900ce01",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 23,
+            "class_label": "car",
+            "unmatched_mass": 0.7590641559309173,
+            "weighted_score": 0.7494003267049788,
+            "raw_birth_score": 0.9872687583118891,
+            "M0_birth": true,
+            "M4_birth_track_id": "0052:000006",
+            "M0_birth_track_id": "0052:000006",
+            "prediction_mean": [
+              3669.7486944147454,
+              2250.3543073903547,
+              19.795553864292224,
+              4.486180782318115,
+              1.8903049230575562,
+              1.7695797681808472,
+              0.4669011667665365,
+              7.105261879199979,
+              3.5159931363301737
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0058",
+      "frame_id": "010486",
+      "frame_index": 1490,
+      "M0_prediction_commit_sha256": "a3f10a6a11551518d4be0ebb180260c3c861bc8ebf0cf7b817863c8ab5d8658c",
+      "M4_prediction_commit_sha256": "7f9ccf509e865e475da8543658769f0042369a8bd00da9aa5b023fc30c26e9f7",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 20,
+            "class_label": "bicycle",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.3905358148638397,
+            "raw_birth_score": 0.3905358148638396,
+            "M0_birth": true,
+            "M4_birth_track_id": "0058:000022",
+            "M0_birth_track_id": "0058:000022",
+            "prediction_mean": [
+              3693.401348929874,
+              2245.4027829686647,
+              19.965014548882813,
+              2.0166687965393066,
+              0.8133669495582581,
+              1.5655304193496704,
+              -0.9808891241449906,
+              4.20470150099638,
+              -6.670875313498064
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 21,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.3162921670159378,
+            "raw_birth_score": 0.31629216701593776,
+            "M0_birth": true,
+            "M4_birth_track_id": "0058:000023",
+            "M0_birth_track_id": "0058:000023",
+            "prediction_mean": [
+              3670.2257798328687,
+              2307.1412429436155,
+              19.428977474480682,
+              4.552870750427246,
+              2.0606017112731934,
+              1.5629909038543701,
+              -1.0344835786846538,
+              0.78487724997958,
+              -1.5493110266644194
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0059",
+      "frame_id": "010740",
+      "frame_index": 1743,
+      "M0_prediction_commit_sha256": "8d4d63582ff32ecbb37e733a5871d373c383f9ff5b95f155921fe712eb01e5fa",
+      "M4_prediction_commit_sha256": "1f26f962cdee202bb92fa0f32d4996329a0bd8ce71723211565f039d200d4e51",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 52,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.5086421291066446,
+            "raw_birth_score": 0.5086421291066445,
+            "M0_birth": true,
+            "M4_birth_track_id": "0059:000036",
+            "M0_birth_track_id": "0059:000036",
+            "prediction_mean": [
+              3677.778034111307,
+              2251.9907193657846,
+              19.888350666155574,
+              5.519128322601318,
+              2.1823949813842773,
+              2.0409393310546875,
+              0.5263208338896748,
+              3.032418848822207,
+              1.4105039512857012
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 54,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.42118724505796024,
+            "raw_birth_score": 0.4211872450579601,
+            "M0_birth": true,
+            "M4_birth_track_id": "0059:000037",
+            "M0_birth_track_id": "0059:000037",
+            "prediction_mean": [
+              3710.94441056203,
+              2255.9345398570304,
+              19.70729445125025,
+              4.349320411682129,
+              1.9105353355407715,
+              1.5743647813796997,
+              2.1583673854289636,
+              -1.1892249307434803,
+              2.091984349359222
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 57,
+            "class_label": "bicycle",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.36208618242242857,
+            "raw_birth_score": 0.3620861824224285,
+            "M0_birth": true,
+            "M4_birth_track_id": "0059:000038",
+            "M0_birth_track_id": "0059:000038",
+            "prediction_mean": [
+              3719.4559719586073,
+              2267.4361520187517,
+              19.634850530630835,
+              1.8095762729644775,
+              0.728039026260376,
+              1.6199705600738525,
+              1.8813150081687635,
+              -1.0186836192016102,
+              2.887537894842339
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0061",
+      "frame_id": "011175",
+      "frame_index": 1944,
+      "M0_prediction_commit_sha256": "e81e34f2d211c7a9e8ad1a15ecbc5beaa0cca50e97abf4905ca440bc3ffca8be",
+      "M4_prediction_commit_sha256": "4cf2893587335a4da6e1a89ad5066dc2ac13f8ba76646461f69a1147ad70e522",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 30,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.9784892080056184,
+            "raw_birth_score": 0.9784892080056182,
+            "M0_birth": true,
+            "M4_birth_track_id": "0061:000006",
+            "M0_birth_track_id": "0061:000006",
+            "prediction_mean": [
+              574.388990311215,
+              2288.9408255384506,
+              22.96102926385059,
+              4.316167831420898,
+              1.8407446146011353,
+              1.5113677978515625,
+              2.273969829704702,
+              -4.408613773074762,
+              4.864288755116824
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 31,
+            "class_label": "bicycle",
+            "unmatched_mass": 0.9999999999998428,
+            "weighted_score": 0.9234885044318476,
+            "raw_birth_score": 0.9234885044319928,
+            "M0_birth": true,
+            "M4_birth_track_id": "0061:000007",
+            "M0_birth_track_id": "0061:000007",
+            "prediction_mean": [
+              560.6270917574914,
+              2299.322858798568,
+              23.057060522212932,
+              1.736469030380249,
+              0.6549623012542725,
+              1.5816233158111572,
+              0.4555186593603313,
+              1.443905813414215,
+              -0.27016543690883665
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 32,
+            "class_label": "pedestrian",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.8950689313072759,
+            "raw_birth_score": 0.8950689313072757,
+            "M0_birth": true,
+            "M4_birth_track_id": "0061:000008",
+            "M0_birth_track_id": "0061:000008",
+            "prediction_mean": [
+              536.0259832903885,
+              2279.5804191525817,
+              22.498503938970153,
+              0.7285541296005249,
+              0.5192762613296509,
+              1.697790265083313,
+              0.4554917154566571,
+              2.1040028046440167,
+              0.8051080264438806
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 33,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.8457590384373022,
+            "raw_birth_score": 0.8457590384373019,
+            "M0_birth": true,
+            "M4_birth_track_id": "0061:000009",
+            "M0_birth_track_id": "0061:000009",
+            "prediction_mean": [
+              577.4022537141943,
+              2286.7201615475315,
+              22.825870519811062,
+              4.2738518714904785,
+              1.8681153059005737,
+              1.4941946268081665,
+              2.1611188351422452,
+              -5.022732446991171,
+              7.338843057446201
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 34,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.6026860560801128,
+            "raw_birth_score": 0.6026860560801127,
+            "M0_birth": true,
+            "M4_birth_track_id": "0061:000010",
+            "M0_birth_track_id": "0061:000010",
+            "prediction_mean": [
+              574.0932376345654,
+              2299.071998087468,
+              23.145651108518543,
+              5.110800266265869,
+              2.107544183731079,
+              1.805297613143921,
+              2.104406179408425,
+              -4.618183214979478,
+              9.028711867000002
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 35,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.39043561357641093,
+            "raw_birth_score": 0.3904356135764108,
+            "M0_birth": true,
+            "M4_birth_track_id": "0061:000011",
+            "M0_birth_track_id": "0061:000011",
+            "prediction_mean": [
+              589.739211619153,
+              2276.490335579363,
+              22.829627278828415,
+              4.4376630783081055,
+              1.8828438520431519,
+              1.5538551807403564,
+              2.1073759493346533,
+              -5.288417594364532,
+              8.18940939642689
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 36,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.35512778765103314,
+            "raw_birth_score": 0.3551277876510331,
+            "M0_birth": true,
+            "M4_birth_track_id": "0061:000012",
+            "M0_birth_track_id": "0061:000012",
+            "prediction_mean": [
+              574.4298401351687,
+              2298.698495474335,
+              22.99486073108709,
+              4.946578502655029,
+              2.0662498474121094,
+              1.7317142486572266,
+              2.123590284163504,
+              -5.195768785496174,
+              9.327842274036913
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0063",
+      "frame_id": "011473",
+      "frame_index": 2043,
+      "M0_prediction_commit_sha256": "5e52e2b3ef1dee9b406b76702a4298c233d06bbb7bd0e04d34de15e2340cbb43",
+      "M4_prediction_commit_sha256": "4f5de62695119791a1db7800bb6018582fb9a8bfe865c6c66a8b1bd92f28e1fd",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 52,
+            "class_label": "car",
+            "unmatched_mass": 0.9999793429610291,
+            "weighted_score": 0.3295000985388127,
+            "raw_birth_score": 0.32950690517579406,
+            "M0_birth": true,
+            "M4_birth_track_id": "0063:000049",
+            "M0_birth_track_id": "0063:000049",
+            "prediction_mean": [
+              585.6582433805194,
+              2299.0790211189487,
+              22.991180296206096,
+              4.406666278839111,
+              1.8940666913986206,
+              1.5910353660583496,
+              2.120261170292206,
+              -0.06693663056802768,
+              -0.09346183885543224
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0071",
+      "frame_id": "013216",
+      "frame_index": 2209,
+      "M0_prediction_commit_sha256": "2b2e9bf29aad662bca875cf735afbab478753cc92123a0adf109fa30e0999452",
+      "M4_prediction_commit_sha256": "39a85a4acc0c844db0bd64445d6078a3a2566c07d50507a30fffb2dc2afd10c5",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 45,
+            "class_label": "car",
+            "unmatched_mass": 0.9984935333669777,
+            "weighted_score": 0.7547333099585635,
+            "raw_birth_score": 0.755872005914309,
+            "M0_birth": true,
+            "M4_birth_track_id": "0071:000012",
+            "M0_birth_track_id": "0071:000012",
+            "prediction_mean": [
+              540.5682856534396,
+              2329.2558812052275,
+              23.420263431012863,
+              4.612176895141602,
+              1.9917868375778198,
+              1.6950534582138062,
+              -0.42123109808686393,
+              5.511021026427585,
+              -2.2447600682894944
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 48,
+            "class_label": "car",
+            "unmatched_mass": 0.9213771267432754,
+            "weighted_score": 0.38457544260355203,
+            "raw_birth_score": 0.4173920009962509,
+            "M0_birth": true,
+            "M4_birth_track_id": "0071:000015",
+            "M0_birth_track_id": "0071:000015",
+            "prediction_mean": [
+              532.522039738968,
+              2339.184302964514,
+              23.439708136105267,
+              4.485581398010254,
+              2.069798707962036,
+              1.6221035718917847,
+              -0.9375645028649855,
+              2.7155180521838673,
+              -2.144184553857709
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [
+            {
+              "GT_identity": "008536",
+              "label": "correct",
+              "reason": null,
+              "prediction_id": "0071:000015",
+              "correspondence": {
+                "IoU": 0.824098343738831,
+                "other": "0071:000015",
+                "status": "unique"
+              },
+              "observation_line_sha256": "35dd5be981fc83895d4bd6884d20ea9f6d4ca1d1bdcdb36283457ab1c299d1ce",
+              "prediction_commit_sha256": "2b2e9bf29aad662bca875cf735afbab478753cc92123a0adf109fa30e0999452"
+            }
+          ],
+          "original_M4_existing_geometric_links": [
+            {
+              "GT_identity": "008536",
+              "label": "correct",
+              "reason": null,
+              "prediction_id": "0071:000015",
+              "correspondence": {
+                "IoU": 0.824098343738831,
+                "other": "0071:000015",
+                "status": "unique"
+              },
+              "observation_line_sha256": "83dc849b4875084e4b60145d751aa1368f1e247ee793de5cbc4de1db60c2ef3f",
+              "prediction_commit_sha256": "39a85a4acc0c844db0bd64445d6078a3a2566c07d50507a30fffb2dc2afd10c5"
+            }
+          ],
+          "counterpart_existing_GT_observations": [
+            {
+              "anchor_method": "M0",
+              "GT_identity": "008536",
+              "counterpart_method": "M4",
+              "existing_observation": {
+                "GT_identity": "008536",
+                "label": "correct",
+                "reason": null,
+                "prediction_id": "0071:000015",
+                "correspondence": {
+                  "IoU": 0.824098343738831,
+                  "other": "0071:000015",
+                  "status": "unique"
+                },
+                "observation_line_sha256": "83dc849b4875084e4b60145d751aa1368f1e247ee793de5cbc4de1db60c2ef3f",
+                "prediction_commit_sha256": "39a85a4acc0c844db0bd64445d6078a3a2566c07d50507a30fffb2dc2afd10c5"
+              },
+              "status": "counterpart_unique"
+            },
+            {
+              "anchor_method": "M4",
+              "GT_identity": "008536",
+              "counterpart_method": "M0",
+              "existing_observation": {
+                "GT_identity": "008536",
+                "label": "correct",
+                "reason": null,
+                "prediction_id": "0071:000015",
+                "correspondence": {
+                  "IoU": 0.824098343738831,
+                  "other": "0071:000015",
+                  "status": "unique"
+                },
+                "observation_line_sha256": "35dd5be981fc83895d4bd6884d20ea9f6d4ca1d1bdcdb36283457ab1c299d1ce",
+                "prediction_commit_sha256": "2b2e9bf29aad662bca875cf735afbab478753cc92123a0adf109fa30e0999452"
+              },
+              "status": "counterpart_unique"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0073",
+      "frame_id": "013708",
+      "frame_index": 2414,
+      "M0_prediction_commit_sha256": "7b93f91da89870b659a3baf92abb9ec90618a9bdac4d68d2906bc4db12f82680",
+      "M4_prediction_commit_sha256": "4573da389f96259ee1e584cc138454924a5b913c92b4df2bbf8029b444e5eae3",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 44,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.6418963990820997,
+            "raw_birth_score": 0.6418963990820996,
+            "M0_birth": true,
+            "M4_birth_track_id": "0073:000016",
+            "M0_birth_track_id": "0073:000016",
+            "prediction_mean": [
+              581.1938296493763,
+              2288.389085954485,
+              22.88150406876704,
+              4.393473148345947,
+              1.926457166671753,
+              1.5887430906295776,
+              2.1238010222082018,
+              -2.686269370100252,
+              4.506791493889114
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 45,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.5682857051719417,
+            "raw_birth_score": 0.5682857051719415,
+            "M0_birth": true,
+            "M4_birth_track_id": "0073:000017",
+            "M0_birth_track_id": "0073:000017",
+            "prediction_mean": [
+              577.3467936508057,
+              2288.583434240231,
+              23.01254833786816,
+              4.327620983123779,
+              1.895250916481018,
+              1.5579063892364502,
+              2.159566199931603,
+              -1.163800790865892,
+              1.5890456803687885
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 47,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.36823717763292146,
+            "raw_birth_score": 0.3682371776329214,
+            "M0_birth": true,
+            "M4_birth_track_id": "0073:000018",
+            "M0_birth_track_id": "0073:000018",
+            "prediction_mean": [
+              578.6949237176954,
+              2287.0014606280033,
+              23.00246180094117,
+              4.412047386169434,
+              1.9163050651550293,
+              1.5670068264007568,
+              2.143295573341724,
+              -1.550160009869039,
+              2.0573683423764573
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 48,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.3467668238751271,
+            "raw_birth_score": 0.34676682387512703,
+            "M0_birth": true,
+            "M4_birth_track_id": "0073:000019",
+            "M0_birth_track_id": "0073:000019",
+            "prediction_mean": [
+              582.5382625360869,
+              2274.68506482098,
+              22.95837331753844,
+              4.250205039978027,
+              1.8838722705841064,
+              1.5421921014785767,
+              2.1346646307197386,
+              -2.1604836443415074,
+              3.565221152451422
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0085",
+      "frame_id": "015422",
+      "frame_index": 2646,
+      "M0_prediction_commit_sha256": "682989f62673e1b076828b12b3377957b111e14be0532c0051d52829bb659859",
+      "M4_prediction_commit_sha256": "fefc0ddee8a721c905bdf6ce8dc8f9a2f1433cfc8061cdce3d38116137c6b19a",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 53,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.9892851154334473,
+            "raw_birth_score": 0.9892851154334471,
+            "M0_birth": true,
+            "M4_birth_track_id": "0085:000031",
+            "M0_birth_track_id": "0085:000031",
+            "prediction_mean": [
+              3409.708426338524,
+              2092.4323497389782,
+              19.586893266633673,
+              4.313117504119873,
+              2.025064706802368,
+              1.6091737747192383,
+              0.5728917878544966,
+              5.076790682984928,
+              3.3064497001412807
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0086",
+      "frame_id": "015708",
+      "frame_index": 2803,
+      "M0_prediction_commit_sha256": "8508386524987ae2aee3d0c73504b11c0da7dcb7d7663dcd6834778faa79aac2",
+      "M4_prediction_commit_sha256": "4ce0e3105ce4ca40885155d9d943a87872919b1022b04e2479566ef6d55b1f4a",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 53,
+            "class_label": "car",
+            "unmatched_mass": 0.42331486921512596,
+            "weighted_score": 0.4213416233328487,
+            "raw_birth_score": 0.9953385859421006,
+            "M0_birth": true,
+            "M4_birth_track_id": "0086:000020",
+            "M0_birth_track_id": "0086:000020",
+            "prediction_mean": [
+              3444.7818157820075,
+              2089.42342573808,
+              19.68077345479109,
+              4.509069442749023,
+              1.8766822814941406,
+              1.6500959396362305,
+              2.103893384524376,
+              -0.27971633898313364,
+              1.3860438172015463
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0089",
+      "frame_id": "016075",
+      "frame_index": 2900,
+      "M0_prediction_commit_sha256": "84e11cece31c39f272b67cf0997e8820309017755c3806bdb7bcc2b41a55a407",
+      "M4_prediction_commit_sha256": "3db34c4b28b35beaa1b10964432a920462b337aa56f1ed1e81e02f7e59f97959",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 86,
+            "class_label": "bicycle",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.3077200443080363,
+            "raw_birth_score": 0.30772004430803623,
+            "M0_birth": true,
+            "M4_birth_track_id": "0089:000037",
+            "M0_birth_track_id": "0089:000037",
+            "prediction_mean": [
+              1615.4476494272972,
+              552.4006867783748,
+              20.89615055191763,
+              1.6055245399475098,
+              0.6770393252372742,
+              1.5053218603134155,
+              -1.058484495983453,
+              0.2608541055469452,
+              -0.378815539230854
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0092",
+      "frame_id": "016700",
+      "frame_index": 3094,
+      "M0_prediction_commit_sha256": "c54f54d49df820f26966173e6564e850a458dd2b0d789d52f7c51873510daa53",
+      "M4_prediction_commit_sha256": "0412b9dd381765fad2395173c7107e65875479c43c1a6c23672ef257d18f61e2",
+      "all_previous_complete_output_states_equal": true,
+      "all_current_nonbirth_tracks_equal": true,
+      "all_current_assignments_equal": true,
+      "changed_births": [
+        {
+          "original_changed_birth": {
+            "node_index": 42,
+            "class_label": "bicycle",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.9252311493616123,
+            "raw_birth_score": 0.9252311493616121,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000013",
+            "M0_birth_track_id": "0092:000013",
+            "prediction_mean": [
+              1673.3931776926468,
+              550.1895908941403,
+              20.670839911045,
+              1.728472352027893,
+              0.668178379535675,
+              1.672743558883667,
+              2.8912483811323644,
+              -1.3134085017942816,
+              0.45441946708885794
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 43,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.8515869563909123,
+            "raw_birth_score": 0.8515869563909121,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000014",
+            "M0_birth_track_id": "0092:000014",
+            "prediction_mean": [
+              1638.4528726772924,
+              550.0108993096549,
+              21.198522759606924,
+              4.758589267730713,
+              1.897070050239563,
+              1.930087685585022,
+              -1.5399401015595204,
+              1.0656885565044831,
+              -4.24283603695244
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 46,
+            "class_label": "car",
+            "unmatched_mass": 0.7838287442400059,
+            "weighted_score": 0.5160212745957348,
+            "raw_birth_score": 0.658334206786541,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000015",
+            "M0_birth_track_id": "0092:000015",
+            "prediction_mean": [
+              1601.3660664053027,
+              554.0468315975747,
+              21.09604616984962,
+              4.350751876831055,
+              1.9341795444488525,
+              1.496252417564392,
+              -2.565860296227452,
+              -0.6238789253036923,
+              -0.3847755411751552
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 47,
+            "class_label": "car",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.5576249094592668,
+            "raw_birth_score": 0.5576249094592667,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000016",
+            "M0_birth_track_id": "0092:000016",
+            "prediction_mean": [
+              1597.5196218765152,
+              557.6708458216561,
+              21.22757753920373,
+              4.483065128326416,
+              1.955063819885254,
+              1.5216857194900513,
+              -2.606607002460663,
+              -0.6641636952912231,
+              -0.1767748149950643
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        },
+        {
+          "original_changed_birth": {
+            "node_index": 48,
+            "class_label": "bicycle",
+            "unmatched_mass": 1.0000000000000002,
+            "weighted_score": 0.4027108493897486,
+            "raw_birth_score": 0.4027108493897485,
+            "M0_birth": true,
+            "M4_birth_track_id": "0092:000017",
+            "M0_birth_track_id": "0092:000017",
+            "prediction_mean": [
+              1630.133445220289,
+              523.8865910337278,
+              20.720344737697136,
+              1.7258137464523315,
+              0.6787269711494446,
+              1.6309458017349243,
+              0.518274301038868,
+              2.384163469815927,
+              1.670969421255006
+            ]
+          },
+          "birth_acceptance_changed": false,
+          "original_M0_existing_geometric_links": [],
+          "original_M4_existing_geometric_links": [],
+          "counterpart_existing_GT_observations": []
+        }
+      ]
+    }
+  ],
+  "selection_unchanged": true,
+  "index_semantics_original_auditor_sha256": "07deef93fff14aae5bb32107cf07b886f5cd099c8db541c348cab1fe05f7bf58",
+  "frame_index_axes": "Witness global GT-stream index; observation per-sequence index; both checked against the same SHA-bound GT frame order",
+  "new_matching_replay_or_numeric_execution": false,
+  "GT_fed_to_inference": false,
+  "physical_identity_or_recovery_truth_proven": false,
+  "branch_frontier_recovery_and_current_decision_change_proven": false,
+  "official_FP_FN_change_not_inferred_from_diagnostic_status": true,
+  "full_E_F_K_accepted": false,
+  "full_A_K_complete": false
+}

@@ -26,7 +26,8 @@ def put(name, body, *, remote_root=REMOTE):
                           f'else umask 077; set -C; cat > {target}; fi'], input=body, check=True)
 
 
-def stage(n):
+def stage(n, *, remote_root=REMOTE, transfer=None):
+    from prepare_historical_join import source_ready
     client = CoverageReader()
     reg = json.loads((ROOT / f'historical-unit{n}-join-task.json').read_bytes())
     task = client.get_task(reg['task'])
@@ -45,14 +46,14 @@ def stage(n):
     upstream = {}
     for kind, tid in routes.items():
         dep = client.get_task(tid)
-        assert dep['status'] == 'completed'
+        assert source_ready(dep,n)
         upstream[tid] = dep['script']['diff']
         key = f'unit{n}-independent-{kind}'
         a = metadata_for(dep, key)
         refs.append(dict(task=tid, key=key, bytes=a['content_size'], sha256=a['hash']))
-    put(f'unit{n}-source.py', src.encode())
+    put(f'unit{n}-source.py', src.encode(), remote_root=remote_root)
     for tid, script in upstream.items():
-        put(f'unit{n}-{tid}-source.py', script.encode())
+        put(f'unit{n}-{tid}-source.py', script.encode(), remote_root=remote_root)
     refs.append(dict(task=spec['producer'], **spec['archive']))
     for ref in refs:
         dep = client.get_task(ref['task'])
@@ -62,12 +63,12 @@ def stage(n):
         if ref['bytes'] <= MAX_RECEIPT_BYTES:
             body = client.read_artifact(art)
             assert len(body) == ref['bytes'] and digest(body) == ref['sha256']
-            put(name, body)
+            put(name, body, remote_root=remote_root)
         else:
-            stream_archive(client, art, name, ref)
+            (transfer or stream_archive)(client, art, name, ref, remote_root=remote_root)
         print(n, ref['key'], ref['bytes'], flush=True)
     manifest = {'registration': reg, 'refs': refs, 'source_tasks': sorted(upstream)}
-    put(f'unit{n}-inputs.json', json.dumps(manifest, sort_keys=True).encode())
+    put(f'unit{n}-inputs.json', json.dumps(manifest, sort_keys=True).encode(), remote_root=remote_root)
 
 
 def stream_archive(client, art, name, ref, *, remote_root=REMOTE):

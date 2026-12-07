@@ -1,0 +1,55 @@
+{
+  "at": "2026-11-02T07:30:46.090402+08:00",
+  "kind": "existing_paper_MHT_route_protocol_compatibility_only",
+  "source_pins": {
+    "paper_runtime.py": {
+      "bytes": 12312,
+      "sha256": "ff62d5e05acde2f019a8630ef74735b0d880e852fc09fc6374550cde5f48f364"
+    },
+    "run_paper.py": {
+      "bytes": 10461,
+      "sha256": "a314110327007697958c6ee676e361fd741b18c0fbb23c6dbe6da0107dff6ebf"
+    },
+    "forest_tracking.py": {
+      "bytes": 30130,
+      "sha256": "2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb"
+    },
+    "forest_training_data.py": {
+      "bytes": 19970,
+      "sha256": "cf1bf2082cedf729da7b1b2f6eaf109a4759c2154dbaa26d2a5b170e0548f904"
+    }
+  },
+  "existing_CLI": "tools/event_track_v2x/run_paper.py",
+  "existing_backend": "transvision/models/event_track_v2x/paper_runtime.py:make_backend(method=mht)",
+  "paper_configuration_defaults_used_without_model_import": true,
+  "three_seed_protocol_predicate_checks": [
+    {
+      "seed": 1337,
+      "original_row_protocol_exact_match": true,
+      "original_loader_protocol_predicate_rejects": false,
+      "full_checkpoint_loader_executed": false
+    },
+    {
+      "seed": 2027,
+      "original_row_protocol_exact_match": true,
+      "original_loader_protocol_predicate_rejects": false,
+      "full_checkpoint_loader_executed": false
+    },
+    {
+      "seed": 3407,
+      "original_row_protocol_exact_match": true,
+      "original_loader_protocol_predicate_rejects": false,
+      "full_checkpoint_loader_executed": false
+    }
+  ],
+  "original_legacy_MHT_rejection_retained": true,
+  "new_backend_implementation_required_by_this_protocol_gap": false,
+  "actual_backend_constructed": false,
+  "actual_checkpoint_weight_source_and_cache_admission": false,
+  "original_Linux_full_execution_contract_gate_retained": true,
+  "complete_sequence_replay": false,
+  "independent_full_numeric_acceptance": false,
+  "formal_same_resource_evidence": false,
+  "source_or_frozen_contract_modified": false,
+  "next": "Reuse existing paper route. Prepare explicit source/model/cache/schedule/runtime contract and independent full-input checks; qualify before any full MHT dispatch, preserving existing decision gate and I0/I1 requirements."
+}

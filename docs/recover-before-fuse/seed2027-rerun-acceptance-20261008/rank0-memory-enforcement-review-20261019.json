@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-10-19T02:16:57.652422+00:00",
+  "rank": 0,
+  "configured_memory_max_bytes": 2147483648,
+  "docker_memory_swap_bytes": 2147483648,
+  "job_asserted_memory_swap_max_bytes": 0,
+  "reported_memory_peak_bytes": 2147909632,
+  "peak_excess_bytes": 425984,
+  "kernel": "7.0.0-28-generic",
+  "OOMKilled": false,
+  "limit_changed": false,
+  "cgroup_after_exit": "removed; historical memory.events not recoverable",
+  "kernel_reference": "https://www.kernel.org/doc/html/latest/admin-guide/cgroup-v2.html",
+  "interpretation": "Kernel documentation permits temporary usage above memory.max. Observation is compatible with documented enforcement semantics, not proof of its exact cause. Configured 2GiB isolation was preserved; strict observed peak <=2GiB is not established.",
+  "next_rank_decision": "same unchanged enforced 2GiB contract; record memory.current, memory.events, memory.stat and swap at completion; preserve peak exactly; no resource-comparison claim",
+  "scientific_factor_result_invalidated": false,
+  "strict_peak_within_2GiB": false
+}

@@ -1,0 +1,1042 @@
+{
+  "source_sha256": {
+    "job.py": "dea7711bd393b47040eda43f525453619dd6b2db211796f3bcb52aabed61fb91",
+    "harness.py": "ce87f3995af767824c28489258475013d4113576524c773a1e3dd1ee763327ad",
+    "manifest.json": "5706ac401b26d395e645423e96d90c398f15164d63e20bb037ae41e3981e169d",
+    "dispatch-binding.json": "ee9702a18a7944928af40a87da8f02dcd3226d4c8afe65672d17ddb38dff2d46",
+    "forest_rank_inputs_candidate.py": "f96f6bfb24152b7930a4f1dbad40ce79043198c9e8b79956beea620b80ebe38b",
+    "receive_input_bundle_candidate.py": "2149c573d47a506724a3cd29c1059f1889a240421204130df4bac26162e49879",
+    "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+    "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+    "qualification-contract.json": "0f009f52328437e85ccb0c5e8a7f93be189cdec6a7780ed691d94e10475d6b0d"
+  },
+  "docker": {
+    "Id": "142c147b7776f61c42ee9540e5568e1b13b58a20eeec590cfb796b1ca2ca4b49",
+    "Image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "State": {
+      "Status": "exited",
+      "Running": false,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 0,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-10-19T01:55:29.32156012Z",
+      "FinishedAt": "2026-10-19T01:55:38.425393132Z"
+    },
+    "HostConfig": {
+      "Binds": null,
+      "ContainerIDFile": "/home/lbin/rbf-forest2027-input-namespace-20261019/supervision/owned-container-id",
+      "LogConfig": {
+        "Type": "json-file",
+        "Config": {}
+      },
+      "NetworkMode": "none",
+      "PortBindings": {},
+      "RestartPolicy": {
+        "Name": "no",
+        "MaximumRetryCount": 0
+      },
+      "AutoRemove": false,
+      "VolumeDriver": "",
+      "VolumesFrom": null,
+      "ConsoleSize": [
+        0,
+        0
+      ],
+      "CapAdd": null,
+      "CapDrop": [
+        "ALL"
+      ],
+      "CgroupnsMode": "private",
+      "Dns": null,
+      "DnsOptions": [],
+      "DnsSearch": [],
+      "ExtraHosts": null,
+      "GroupAdd": null,
+      "IpcMode": "private",
+      "Cgroup": "",
+      "Links": null,
+      "OomScoreAdj": 0,
+      "PidMode": "",
+      "Privileged": false,
+      "PublishAllPorts": false,
+      "ReadonlyRootfs": true,
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "UTSMode": "",
+      "UsernsMode": "",
+      "ShmSize": 67108864,
+      "Runtime": "runc",
+      "Isolation": "",
+      "CpuShares": 0,
+      "Memory": 2147483648,
+      "NanoCpus": 1000000000,
+      "CgroupParent": "",
+      "BlkioWeight": 0,
+      "BlkioWeightDevice": [],
+      "BlkioDeviceReadBps": [],
+      "BlkioDeviceWriteBps": [],
+      "BlkioDeviceReadIOps": [],
+      "BlkioDeviceWriteIOps": [],
+      "CpuPeriod": 0,
+      "CpuQuota": 0,
+      "CpuRealtimePeriod": 0,
+      "CpuRealtimeRuntime": 0,
+      "CpusetCpus": "2",
+      "CpusetMems": "",
+      "Devices": [],
+      "DeviceCgroupRules": null,
+      "DeviceRequests": null,
+      "MemoryReservation": 0,
+      "MemorySwap": 2147483648,
+      "MemorySwappiness": null,
+      "OomKillDisable": null,
+      "PidsLimit": 64,
+      "Ulimits": [],
+      "CpuCount": 0,
+      "CpuPercent": 0,
+      "IOMaximumIOps": 0,
+      "IOMaximumBandwidth": 0,
+      "Mounts": [
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-forest2027-input-namespace-20261019",
+          "Target": "/job",
+          "ReadOnly": true
+        },
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-forest2027-input-namespace-20261019/output",
+          "Target": "/output"
+        },
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-forest2027-original-inputs-20261019/output/bundle",
+          "Target": "/Volumes/Data/test/recover-before-fuse",
+          "ReadOnly": true
+        }
+      ],
+      "MaskedPaths": [
+        "/proc/acpi",
+        "/proc/asound",
+        "/proc/interrupts",
+        "/proc/kcore",
+        "/proc/keys",
+        "/proc/latency_stats",
+        "/proc/sched_debug",
+        "/proc/scsi",
+        "/proc/timer_list",
+        "/proc/timer_stats",
+        "/sys/devices/virtual/powercap",
+        "/sys/firmware",
+        "/sys/devices/system/cpu/cpu0/thermal_throttle",
+        "/sys/devices/system/cpu/cpu1/thermal_throttle",
+        "/sys/devices/system/cpu/cpu2/thermal_throttle",
+        "/sys/devices/system/cpu/cpu3/thermal_throttle",
+        "/sys/devices/system/cpu/cpu4/thermal_throttle",
+        "/sys/devices/system/cpu/cpu5/thermal_throttle",
+        "/sys/devices/system/cpu/cpu6/thermal_throttle",
+        "/sys/devices/system/cpu/cpu7/thermal_throttle",
+        "/sys/devices/system/cpu/cpu8/thermal_throttle",
+        "/sys/devices/system/cpu/cpu9/thermal_throttle",
+        "/sys/devices/system/cpu/cpu10/thermal_throttle",
+        "/sys/devices/system/cpu/cpu11/thermal_throttle",
+        "/sys/devices/system/cpu/cpu12/thermal_throttle",
+        "/sys/devices/system/cpu/cpu13/thermal_throttle",
+        "/sys/devices/system/cpu/cpu14/thermal_throttle",
+        "/sys/devices/system/cpu/cpu15/thermal_throttle"
+      ],
+      "ReadonlyPaths": [
+        "/proc/bus",
+        "/proc/fs",
+        "/proc/irq",
+        "/proc/sys",
+        "/proc/sysrq-trigger"
+      ]
+    },
+    "Mounts": [
+      {
+        "Type": "bind",
+        "Source": "/home/lbin/rbf-forest2027-input-namespace-20261019",
+        "Destination": "/job",
+        "Mode": "",
+        "RW": false,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "/home/lbin/rbf-forest2027-input-namespace-20261019/output",
+        "Destination": "/output",
+        "Mode": "",
+        "RW": true,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "/home/lbin/rbf-forest2027-original-inputs-20261019/output/bundle",
+        "Destination": "/Volumes/Data/test/recover-before-fuse",
+        "Mode": "",
+        "RW": false,
+        "Propagation": "rprivate"
+      }
+    ]
+  },
+  "real_inputs_mounted": true,
+  "launch_stdout_annotation_correction": "Inherited synthetic deploy printed real_inputs_mounted=false; Docker Mounts proves read-only original input mount. Output archives were not mounted.",
+  "checked_at": "2026-10-19T01:55:51.631092+00:00",
+  "files": {
+    "output/result.json": {
+      "status": "completed",
+      "ranks": [
+        {
+          "seed": 2027,
+          "rank": 0,
+          "world_size": 8,
+          "index_sha256": "93e7e3849dfdce2814c9a22510575dade16efd7a2fd5c6569f5074f0e3550816",
+          "events_sha256": "3440542d0fb6b7c52a6b97a886a888ab5acca73ab1b73a37139e1c49b37c6c25",
+          "forward_readbacks": [
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank0.jsonl",
+              "bytes": 26415597,
+              "sha256": "3052479c7896e795ebe2782fa2ea0bdf85c55dd725a3994e495a7f418ba1167b"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank1.jsonl",
+              "bytes": 22698147,
+              "sha256": "65d54b9fd038d9a380163a44d7903aba9f21cbbcfdd53fb717170744f4c37b29"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank2.jsonl",
+              "bytes": 22502701,
+              "sha256": "cdf1acc96cb82b3382b57e5f7445a457a567d52d6a7cd4f0c3fb59e9d1a955b9"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank3.jsonl",
+              "bytes": 19908859,
+              "sha256": "4efc3eabafd2e92ed6c174e76a3cccc1dd20de4a925be4071d6ef1ed5896455c"
+            }
+          ],
+          "full_reference_rows_verified": 225177,
+          "reference_rows_by_sequence": {
+            "0000": 7573,
+            "0001": 5380,
+            "0002": 21278,
+            "0004": 9818,
+            "0005": 12026,
+            "0008": 9990,
+            "0010": 1680,
+            "0016": 3894,
+            "0018": 2601,
+            "0022": 2664,
+            "0023": 1774,
+            "0025": 3858,
+            "0029": 3538,
+            "0030": 2780,
+            "0032": 2483,
+            "0033": 3774,
+            "0034": 2033,
+            "0035": 2142,
+            "0036": 1633,
+            "0037": 4593,
+            "0040": 2615,
+            "0041": 2881,
+            "0047": 3692,
+            "0048": 2187,
+            "0049": 4407,
+            "0050": 4251,
+            "0054": 5108,
+            "0055": 3345,
+            "0056": 4755,
+            "0057": 5689,
+            "0060": 9582,
+            "0062": 7077,
+            "0066": 11918,
+            "0068": 7424,
+            "0070": 5279,
+            "0072": 6720,
+            "0077": 1865,
+            "0078": 582,
+            "0079": 1012,
+            "0080": 3381,
+            "0081": 2267,
+            "0082": 1704,
+            "0084": 1643,
+            "0087": 414,
+            "0093": 9353,
+            "0094": 10514
+          },
+          "selected_sequences": [
+            "0000",
+            "0018",
+            "0034",
+            "0049",
+            "0066",
+            "0081"
+          ],
+          "retained_reference_rows": 30799,
+          "scientific_acceptance": false,
+          "selected_events": 958
+        },
+        {
+          "seed": 2027,
+          "rank": 1,
+          "world_size": 8,
+          "index_sha256": "93e7e3849dfdce2814c9a22510575dade16efd7a2fd5c6569f5074f0e3550816",
+          "events_sha256": "3440542d0fb6b7c52a6b97a886a888ab5acca73ab1b73a37139e1c49b37c6c25",
+          "forward_readbacks": [
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank0.jsonl",
+              "bytes": 26415597,
+              "sha256": "3052479c7896e795ebe2782fa2ea0bdf85c55dd725a3994e495a7f418ba1167b"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank1.jsonl",
+              "bytes": 22698147,
+              "sha256": "65d54b9fd038d9a380163a44d7903aba9f21cbbcfdd53fb717170744f4c37b29"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank2.jsonl",
+              "bytes": 22502701,
+              "sha256": "cdf1acc96cb82b3382b57e5f7445a457a567d52d6a7cd4f0c3fb59e9d1a955b9"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank3.jsonl",
+              "bytes": 19908859,
+              "sha256": "4efc3eabafd2e92ed6c174e76a3cccc1dd20de4a925be4071d6ef1ed5896455c"
+            }
+          ],
+          "full_reference_rows_verified": 225177,
+          "reference_rows_by_sequence": {
+            "0000": 7573,
+            "0001": 5380,
+            "0002": 21278,
+            "0004": 9818,
+            "0005": 12026,
+            "0008": 9990,
+            "0010": 1680,
+            "0016": 3894,
+            "0018": 2601,
+            "0022": 2664,
+            "0023": 1774,
+            "0025": 3858,
+            "0029": 3538,
+            "0030": 2780,
+            "0032": 2483,
+            "0033": 3774,
+            "0034": 2033,
+            "0035": 2142,
+            "0036": 1633,
+            "0037": 4593,
+            "0040": 2615,
+            "0041": 2881,
+            "0047": 3692,
+            "0048": 2187,
+            "0049": 4407,
+            "0050": 4251,
+            "0054": 5108,
+            "0055": 3345,
+            "0056": 4755,
+            "0057": 5689,
+            "0060": 9582,
+            "0062": 7077,
+            "0066": 11918,
+            "0068": 7424,
+            "0070": 5279,
+            "0072": 6720,
+            "0077": 1865,
+            "0078": 582,
+            "0079": 1012,
+            "0080": 3381,
+            "0081": 2267,
+            "0082": 1704,
+            "0084": 1643,
+            "0087": 414,
+            "0093": 9353,
+            "0094": 10514
+          },
+          "selected_sequences": [
+            "0001",
+            "0022",
+            "0035",
+            "0050",
+            "0068",
+            "0082"
+          ],
+          "retained_reference_rows": 23565,
+          "scientific_acceptance": false,
+          "selected_events": 900
+        },
+        {
+          "seed": 2027,
+          "rank": 2,
+          "world_size": 8,
+          "index_sha256": "93e7e3849dfdce2814c9a22510575dade16efd7a2fd5c6569f5074f0e3550816",
+          "events_sha256": "3440542d0fb6b7c52a6b97a886a888ab5acca73ab1b73a37139e1c49b37c6c25",
+          "forward_readbacks": [
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank0.jsonl",
+              "bytes": 26415597,
+              "sha256": "3052479c7896e795ebe2782fa2ea0bdf85c55dd725a3994e495a7f418ba1167b"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank1.jsonl",
+              "bytes": 22698147,
+              "sha256": "65d54b9fd038d9a380163a44d7903aba9f21cbbcfdd53fb717170744f4c37b29"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank2.jsonl",
+              "bytes": 22502701,
+              "sha256": "cdf1acc96cb82b3382b57e5f7445a457a567d52d6a7cd4f0c3fb59e9d1a955b9"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank3.jsonl",
+              "bytes": 19908859,
+              "sha256": "4efc3eabafd2e92ed6c174e76a3cccc1dd20de4a925be4071d6ef1ed5896455c"
+            }
+          ],
+          "full_reference_rows_verified": 225177,
+          "reference_rows_by_sequence": {
+            "0000": 7573,
+            "0001": 5380,
+            "0002": 21278,
+            "0004": 9818,
+            "0005": 12026,
+            "0008": 9990,
+            "0010": 1680,
+            "0016": 3894,
+            "0018": 2601,
+            "0022": 2664,
+            "0023": 1774,
+            "0025": 3858,
+            "0029": 3538,
+            "0030": 2780,
+            "0032": 2483,
+            "0033": 3774,
+            "0034": 2033,
+            "0035": 2142,
+            "0036": 1633,
+            "0037": 4593,
+            "0040": 2615,
+            "0041": 2881,
+            "0047": 3692,
+            "0048": 2187,
+            "0049": 4407,
+            "0050": 4251,
+            "0054": 5108,
+            "0055": 3345,
+            "0056": 4755,
+            "0057": 5689,
+            "0060": 9582,
+            "0062": 7077,
+            "0066": 11918,
+            "0068": 7424,
+            "0070": 5279,
+            "0072": 6720,
+            "0077": 1865,
+            "0078": 582,
+            "0079": 1012,
+            "0080": 3381,
+            "0081": 2267,
+            "0082": 1704,
+            "0084": 1643,
+            "0087": 414,
+            "0093": 9353,
+            "0094": 10514
+          },
+          "selected_sequences": [
+            "0002",
+            "0023",
+            "0036",
+            "0054",
+            "0070",
+            "0084"
+          ],
+          "retained_reference_rows": 36715,
+          "scientific_acceptance": false,
+          "selected_events": 1252
+        },
+        {
+          "seed": 2027,
+          "rank": 3,
+          "world_size": 8,
+          "index_sha256": "93e7e3849dfdce2814c9a22510575dade16efd7a2fd5c6569f5074f0e3550816",
+          "events_sha256": "3440542d0fb6b7c52a6b97a886a888ab5acca73ab1b73a37139e1c49b37c6c25",
+          "forward_readbacks": [
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank0.jsonl",
+              "bytes": 26415597,
+              "sha256": "3052479c7896e795ebe2782fa2ea0bdf85c55dd725a3994e495a7f418ba1167b"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank1.jsonl",
+              "bytes": 22698147,
+              "sha256": "65d54b9fd038d9a380163a44d7903aba9f21cbbcfdd53fb717170744f4c37b29"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank2.jsonl",
+              "bytes": 22502701,
+              "sha256": "cdf1acc96cb82b3382b57e5f7445a457a567d52d6a7cd4f0c3fb59e9d1a955b9"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank3.jsonl",
+              "bytes": 19908859,
+              "sha256": "4efc3eabafd2e92ed6c174e76a3cccc1dd20de4a925be4071d6ef1ed5896455c"
+            }
+          ],
+          "full_reference_rows_verified": 225177,
+          "reference_rows_by_sequence": {
+            "0000": 7573,
+            "0001": 5380,
+            "0002": 21278,
+            "0004": 9818,
+            "0005": 12026,
+            "0008": 9990,
+            "0010": 1680,
+            "0016": 3894,
+            "0018": 2601,
+            "0022": 2664,
+            "0023": 1774,
+            "0025": 3858,
+            "0029": 3538,
+            "0030": 2780,
+            "0032": 2483,
+            "0033": 3774,
+            "0034": 2033,
+            "0035": 2142,
+            "0036": 1633,
+            "0037": 4593,
+            "0040": 2615,
+            "0041": 2881,
+            "0047": 3692,
+            "0048": 2187,
+            "0049": 4407,
+            "0050": 4251,
+            "0054": 5108,
+            "0055": 3345,
+            "0056": 4755,
+            "0057": 5689,
+            "0060": 9582,
+            "0062": 7077,
+            "0066": 11918,
+            "0068": 7424,
+            "0070": 5279,
+            "0072": 6720,
+            "0077": 1865,
+            "0078": 582,
+            "0079": 1012,
+            "0080": 3381,
+            "0081": 2267,
+            "0082": 1704,
+            "0084": 1643,
+            "0087": 414,
+            "0093": 9353,
+            "0094": 10514
+          },
+          "selected_sequences": [
+            "0004",
+            "0025",
+            "0037",
+            "0055",
+            "0072",
+            "0087"
+          ],
+          "retained_reference_rows": 28748,
+          "scientific_acceptance": false,
+          "selected_events": 854
+        },
+        {
+          "seed": 2027,
+          "rank": 4,
+          "world_size": 8,
+          "index_sha256": "93e7e3849dfdce2814c9a22510575dade16efd7a2fd5c6569f5074f0e3550816",
+          "events_sha256": "3440542d0fb6b7c52a6b97a886a888ab5acca73ab1b73a37139e1c49b37c6c25",
+          "forward_readbacks": [
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank0.jsonl",
+              "bytes": 26415597,
+              "sha256": "3052479c7896e795ebe2782fa2ea0bdf85c55dd725a3994e495a7f418ba1167b"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank1.jsonl",
+              "bytes": 22698147,
+              "sha256": "65d54b9fd038d9a380163a44d7903aba9f21cbbcfdd53fb717170744f4c37b29"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank2.jsonl",
+              "bytes": 22502701,
+              "sha256": "cdf1acc96cb82b3382b57e5f7445a457a567d52d6a7cd4f0c3fb59e9d1a955b9"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank3.jsonl",
+              "bytes": 19908859,
+              "sha256": "4efc3eabafd2e92ed6c174e76a3cccc1dd20de4a925be4071d6ef1ed5896455c"
+            }
+          ],
+          "full_reference_rows_verified": 225177,
+          "reference_rows_by_sequence": {
+            "0000": 7573,
+            "0001": 5380,
+            "0002": 21278,
+            "0004": 9818,
+            "0005": 12026,
+            "0008": 9990,
+            "0010": 1680,
+            "0016": 3894,
+            "0018": 2601,
+            "0022": 2664,
+            "0023": 1774,
+            "0025": 3858,
+            "0029": 3538,
+            "0030": 2780,
+            "0032": 2483,
+            "0033": 3774,
+            "0034": 2033,
+            "0035": 2142,
+            "0036": 1633,
+            "0037": 4593,
+            "0040": 2615,
+            "0041": 2881,
+            "0047": 3692,
+            "0048": 2187,
+            "0049": 4407,
+            "0050": 4251,
+            "0054": 5108,
+            "0055": 3345,
+            "0056": 4755,
+            "0057": 5689,
+            "0060": 9582,
+            "0062": 7077,
+            "0066": 11918,
+            "0068": 7424,
+            "0070": 5279,
+            "0072": 6720,
+            "0077": 1865,
+            "0078": 582,
+            "0079": 1012,
+            "0080": 3381,
+            "0081": 2267,
+            "0082": 1704,
+            "0084": 1643,
+            "0087": 414,
+            "0093": 9353,
+            "0094": 10514
+          },
+          "selected_sequences": [
+            "0005",
+            "0029",
+            "0040",
+            "0056",
+            "0077",
+            "0093"
+          ],
+          "retained_reference_rows": 34152,
+          "scientific_acceptance": false,
+          "selected_events": 1032
+        },
+        {
+          "seed": 2027,
+          "rank": 5,
+          "world_size": 8,
+          "index_sha256": "93e7e3849dfdce2814c9a22510575dade16efd7a2fd5c6569f5074f0e3550816",
+          "events_sha256": "3440542d0fb6b7c52a6b97a886a888ab5acca73ab1b73a37139e1c49b37c6c25",
+          "forward_readbacks": [
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank0.jsonl",
+              "bytes": 26415597,
+              "sha256": "3052479c7896e795ebe2782fa2ea0bdf85c55dd725a3994e495a7f418ba1167b"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank1.jsonl",
+              "bytes": 22698147,
+              "sha256": "65d54b9fd038d9a380163a44d7903aba9f21cbbcfdd53fb717170744f4c37b29"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank2.jsonl",
+              "bytes": 22502701,
+              "sha256": "cdf1acc96cb82b3382b57e5f7445a457a567d52d6a7cd4f0c3fb59e9d1a955b9"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank3.jsonl",
+              "bytes": 19908859,
+              "sha256": "4efc3eabafd2e92ed6c174e76a3cccc1dd20de4a925be4071d6ef1ed5896455c"
+            }
+          ],
+          "full_reference_rows_verified": 225177,
+          "reference_rows_by_sequence": {
+            "0000": 7573,
+            "0001": 5380,
+            "0002": 21278,
+            "0004": 9818,
+            "0005": 12026,
+            "0008": 9990,
+            "0010": 1680,
+            "0016": 3894,
+            "0018": 2601,
+            "0022": 2664,
+            "0023": 1774,
+            "0025": 3858,
+            "0029": 3538,
+            "0030": 2780,
+            "0032": 2483,
+            "0033": 3774,
+            "0034": 2033,
+            "0035": 2142,
+            "0036": 1633,
+            "0037": 4593,
+            "0040": 2615,
+            "0041": 2881,
+            "0047": 3692,
+            "0048": 2187,
+            "0049": 4407,
+            "0050": 4251,
+            "0054": 5108,
+            "0055": 3345,
+            "0056": 4755,
+            "0057": 5689,
+            "0060": 9582,
+            "0062": 7077,
+            "0066": 11918,
+            "0068": 7424,
+            "0070": 5279,
+            "0072": 6720,
+            "0077": 1865,
+            "0078": 582,
+            "0079": 1012,
+            "0080": 3381,
+            "0081": 2267,
+            "0082": 1704,
+            "0084": 1643,
+            "0087": 414,
+            "0093": 9353,
+            "0094": 10514
+          },
+          "selected_sequences": [
+            "0008",
+            "0030",
+            "0041",
+            "0057",
+            "0078",
+            "0094"
+          ],
+          "retained_reference_rows": 32436,
+          "scientific_acceptance": false,
+          "selected_events": 934
+        },
+        {
+          "seed": 2027,
+          "rank": 6,
+          "world_size": 8,
+          "index_sha256": "93e7e3849dfdce2814c9a22510575dade16efd7a2fd5c6569f5074f0e3550816",
+          "events_sha256": "3440542d0fb6b7c52a6b97a886a888ab5acca73ab1b73a37139e1c49b37c6c25",
+          "forward_readbacks": [
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank0.jsonl",
+              "bytes": 26415597,
+              "sha256": "3052479c7896e795ebe2782fa2ea0bdf85c55dd725a3994e495a7f418ba1167b"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank1.jsonl",
+              "bytes": 22698147,
+              "sha256": "65d54b9fd038d9a380163a44d7903aba9f21cbbcfdd53fb717170744f4c37b29"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank2.jsonl",
+              "bytes": 22502701,
+              "sha256": "cdf1acc96cb82b3382b57e5f7445a457a567d52d6a7cd4f0c3fb59e9d1a955b9"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank3.jsonl",
+              "bytes": 19908859,
+              "sha256": "4efc3eabafd2e92ed6c174e76a3cccc1dd20de4a925be4071d6ef1ed5896455c"
+            }
+          ],
+          "full_reference_rows_verified": 225177,
+          "reference_rows_by_sequence": {
+            "0000": 7573,
+            "0001": 5380,
+            "0002": 21278,
+            "0004": 9818,
+            "0005": 12026,
+            "0008": 9990,
+            "0010": 1680,
+            "0016": 3894,
+            "0018": 2601,
+            "0022": 2664,
+            "0023": 1774,
+            "0025": 3858,
+            "0029": 3538,
+            "0030": 2780,
+            "0032": 2483,
+            "0033": 3774,
+            "0034": 2033,
+            "0035": 2142,
+            "0036": 1633,
+            "0037": 4593,
+            "0040": 2615,
+            "0041": 2881,
+            "0047": 3692,
+            "0048": 2187,
+            "0049": 4407,
+            "0050": 4251,
+            "0054": 5108,
+            "0055": 3345,
+            "0056": 4755,
+            "0057": 5689,
+            "0060": 9582,
+            "0062": 7077,
+            "0066": 11918,
+            "0068": 7424,
+            "0070": 5279,
+            "0072": 6720,
+            "0077": 1865,
+            "0078": 582,
+            "0079": 1012,
+            "0080": 3381,
+            "0081": 2267,
+            "0082": 1704,
+            "0084": 1643,
+            "0087": 414,
+            "0093": 9353,
+            "0094": 10514
+          },
+          "selected_sequences": [
+            "0010",
+            "0032",
+            "0047",
+            "0060",
+            "0079"
+          ],
+          "retained_reference_rows": 18449,
+          "scientific_acceptance": false,
+          "selected_events": 703
+        },
+        {
+          "seed": 2027,
+          "rank": 7,
+          "world_size": 8,
+          "index_sha256": "93e7e3849dfdce2814c9a22510575dade16efd7a2fd5c6569f5074f0e3550816",
+          "events_sha256": "3440542d0fb6b7c52a6b97a886a888ab5acca73ab1b73a37139e1c49b37c6c25",
+          "forward_readbacks": [
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank0.jsonl",
+              "bytes": 26415597,
+              "sha256": "3052479c7896e795ebe2782fa2ea0bdf85c55dd725a3994e495a7f418ba1167b"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank1.jsonl",
+              "bytes": 22698147,
+              "sha256": "65d54b9fd038d9a380163a44d7903aba9f21cbbcfdd53fb717170744f4c37b29"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank2.jsonl",
+              "bytes": 22502701,
+              "sha256": "cdf1acc96cb82b3382b57e5f7445a457a567d52d6a7cd4f0c3fb59e9d1a955b9"
+            },
+            {
+              "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank3.jsonl",
+              "bytes": 19908859,
+              "sha256": "4efc3eabafd2e92ed6c174e76a3cccc1dd20de4a925be4071d6ef1ed5896455c"
+            }
+          ],
+          "full_reference_rows_verified": 225177,
+          "reference_rows_by_sequence": {
+            "0000": 7573,
+            "0001": 5380,
+            "0002": 21278,
+            "0004": 9818,
+            "0005": 12026,
+            "0008": 9990,
+            "0010": 1680,
+            "0016": 3894,
+            "0018": 2601,
+            "0022": 2664,
+            "0023": 1774,
+            "0025": 3858,
+            "0029": 3538,
+            "0030": 2780,
+            "0032": 2483,
+            "0033": 3774,
+            "0034": 2033,
+            "0035": 2142,
+            "0036": 1633,
+            "0037": 4593,
+            "0040": 2615,
+            "0041": 2881,
+            "0047": 3692,
+            "0048": 2187,
+            "0049": 4407,
+            "0050": 4251,
+            "0054": 5108,
+            "0055": 3345,
+            "0056": 4755,
+            "0057": 5689,
+            "0060": 9582,
+            "0062": 7077,
+            "0066": 11918,
+            "0068": 7424,
+            "0070": 5279,
+            "0072": 6720,
+            "0077": 1865,
+            "0078": 582,
+            "0079": 1012,
+            "0080": 3381,
+            "0081": 2267,
+            "0082": 1704,
+            "0084": 1643,
+            "0087": 414,
+            "0093": 9353,
+            "0094": 10514
+          },
+          "selected_sequences": [
+            "0016",
+            "0033",
+            "0048",
+            "0062",
+            "0080"
+          ],
+          "retained_reference_rows": 20313,
+          "scientific_acceptance": false,
+          "selected_events": 812
+        }
+      ],
+      "sequences": 46,
+      "events": 7445,
+      "reference_rows": 225177,
+      "full_byte_proof": {
+        "verified_files": 10,
+        "verified_bytes": 94866519,
+        "files": [
+          {
+            "original_path": "/Volumes/Data/test/recover-before-fuse/receipts/rbf-final-refit-three-seed-all-row-full-independent-numeric-acceptance-20261004.json",
+            "bundle_relative_path": "receipts/rbf-final-refit-three-seed-all-row-full-independent-numeric-acceptance-20261004.json",
+            "bytes": 11043,
+            "sha256": "93e7e3849dfdce2814c9a22510575dade16efd7a2fd5c6569f5074f0e3550816"
+          },
+          {
+            "original_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-original-cache-CPU-metadata-export-v1-20261001/seed2027/events.json",
+            "bundle_relative_path": "artifacts/rbf-original-cache-CPU-metadata-export-v1-20261001/seed2027/events.json",
+            "bytes": 3308460,
+            "sha256": "3440542d0fb6b7c52a6b97a886a888ab5acca73ab1b73a37139e1c49b37c6c25"
+          },
+          {
+            "original_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed2027/acceptance.json",
+            "bundle_relative_path": "artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed2027/acceptance.json",
+            "bytes": 4992,
+            "sha256": "077e7519cfa1464eff1f3b67d40c3835f7ac4a43b52011d5c6a84d6e030f1720"
+          },
+          {
+            "original_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/independent-byte-coverage-receipt.json",
+            "bundle_relative_path": "artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/independent-byte-coverage-receipt.json",
+            "bytes": 3110,
+            "sha256": "8b148dadbd787b9e23635dde1ac6c8cb5620194a492c41ee3312d8015fdd123e"
+          },
+          {
+            "original_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/numeric-v1/completion.json",
+            "bundle_relative_path": "artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/numeric-v1/completion.json",
+            "bytes": 7219,
+            "sha256": "7848d6f477cbd805823a085eabfb3aec9ee288a970729ead7fbd483f60aa7e55"
+          },
+          {
+            "original_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed2027/checkpoint",
+            "bundle_relative_path": "artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed2027/checkpoint",
+            "bytes": 6391,
+            "sha256": "d8e0232501883401c70e66b3742ea1a1630f1405ed6faa28e800afbdabe84a3c"
+          },
+          {
+            "original_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank0.jsonl",
+            "bundle_relative_path": "artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank0.jsonl",
+            "bytes": 26415597,
+            "sha256": "3052479c7896e795ebe2782fa2ea0bdf85c55dd725a3994e495a7f418ba1167b"
+          },
+          {
+            "original_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank1.jsonl",
+            "bundle_relative_path": "artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank1.jsonl",
+            "bytes": 22698147,
+            "sha256": "65d54b9fd038d9a380163a44d7903aba9f21cbbcfdd53fb717170744f4c37b29"
+          },
+          {
+            "original_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank2.jsonl",
+            "bundle_relative_path": "artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank2.jsonl",
+            "bytes": 22502701,
+            "sha256": "cdf1acc96cb82b3382b57e5f7445a457a567d52d6a7cd4f0c3fb59e9d1a955b9"
+          },
+          {
+            "original_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank3.jsonl",
+            "bundle_relative_path": "artifacts/rbf-final-refit-all-row-independent-numeric-v1-20261004/seed2027/predictions-rank3.jsonl",
+            "bytes": 19908859,
+            "sha256": "4efc3eabafd2e92ed6c174e76a3cccc1dd20de4a925be4071d6ef1ed5896455c"
+          }
+        ],
+        "full_byte_readback": true,
+        "scientific_acceptance": false
+      },
+      "source_pins": {
+        "job.py": "dea7711bd393b47040eda43f525453619dd6b2db211796f3bcb52aabed61fb91",
+        "harness.py": "ce87f3995af767824c28489258475013d4113576524c773a1e3dd1ee763327ad",
+        "manifest.json": "5706ac401b26d395e645423e96d90c398f15164d63e20bb037ae41e3981e169d",
+        "dispatch-binding.json": "ee9702a18a7944928af40a87da8f02dcd3226d4c8afe65672d17ddb38dff2d46",
+        "forest_rank_inputs_candidate.py": "f96f6bfb24152b7930a4f1dbad40ce79043198c9e8b79956beea620b80ebe38b",
+        "receive_input_bundle_candidate.py": "2149c573d47a506724a3cd29c1059f1889a240421204130df4bac26162e49879",
+        "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+        "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+        "qualification-contract.json": "0f009f52328437e85ccb0c5e8a7f93be189cdec6a7780ed691d94e10475d6b0d"
+      },
+      "memory_peak_bytes": 93360128,
+      "CPU_affinity": [
+        2
+      ],
+      "RAM_bytes": 2147483648,
+      "swap_bytes": 0,
+      "CUDA_disabled": true,
+      "network_disabled": true,
+      "scientific_acceptance": false,
+      "real_output_archives_read": 0
+    },
+    "output/terminal.json": {
+      "status": "completed",
+      "result_sha256": "9bf8bf9f55cffc18f11c781239ef0e3d2bf4bd3aa746f9e3add96c85a7a6957f"
+    },
+    "supervision/supervisor-terminal.json": {
+      "scientific_acceptance": false,
+      "request_started": true,
+      "status": "container_terminal",
+      "outcome": "container_exited",
+      "container_id": "142c147b7776f61c42ee9540e5568e1b13b58a20eeec590cfb796b1ca2ca4b49",
+      "final_state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-19T01:55:29.32156012Z",
+        "FinishedAt": "2026-10-19T01:55:38.425393132Z"
+      },
+      "guard_PID": 1272345,
+      "checked_at": "2026-10-19T01:55:38.450341+00:00"
+    },
+    "supervision/input-admission.json": {
+      "container_id": "142c147b7776f61c42ee9540e5568e1b13b58a20eeec590cfb796b1ca2ca4b49",
+      "client_PID": 1272254,
+      "guard_PID": 1272345,
+      "deadline_unix": 1792375169.32156,
+      "guard_ready_before_request": true,
+      "scientific_acceptance": false
+    }
+  },
+  "file_sha256": {
+    "output/result.json": "9bf8bf9f55cffc18f11c781239ef0e3d2bf4bd3aa746f9e3add96c85a7a6957f",
+    "output/terminal.json": "187c56c2bc52fb0b5f682d2f17b29171968a6c8c620ad1a711e7d99c714c1319",
+    "supervision/supervisor-terminal.json": "d91f710f97e4c0b26ead93bcec6c174286461b346579ad5bc1ea351b3882843d",
+    "supervision/input-admission.json": "f5e7a9d1ada51b67532b7658dd14d5caf280a30bda64486cc7f3251adc5638e1"
+  },
+  "scientific_acceptance": false,
+  "real_archive_processed": false
+}

@@ -1,0 +1,51 @@
+{
+  "binding": {
+    "kind": "fresh_state",
+    "entry_sha256": "278edc0b7ffa1bee29f8417260bcaa39921ea12040b3de184db384acc8014912",
+    "manifest_sha256": "c7b1bcb9d9a7b4ad12992efb3a608c9fe9545ee43630df3cdd978518930bbc0b",
+    "original_source_sha256": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58",
+    "qualified_candidate_sha256": "323d158666c892b70e469ab3d897539e6a4638efa991373b39924349b3910865",
+    "qualification_readback_sha256": "a5de6c5a062f2692ea17642107add9bdfa9678e48496436bab5087a8de9d57a7",
+    "database": "/Volumes/Data/test/recover-before-fuse/V2V-unit4-authorized-complete-pipeline-runtime-route-20261027T1843/collection/complete-unit-0004/replay/sequence-0.sqlite",
+    "database_sha256": "db733e17443eb9a05242a4aa108a9352631fe449def26fdc403edeac81d8a556",
+    "pid": 90037,
+    "started_at": "2026-10-27T21:34:15.874860+08:00",
+    "BLAS": [
+      {
+        "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/native-loader-macos-venv/lib/python3.12/site-packages/numpy/.dylibs/libopenblas64_.0.dylib",
+        "sha256": "dde2b735d01caa531885115ea853b5a4172b935167b95a1acb2a10243e0d97e7",
+        "interfaces": [
+          {
+            "symbol": "openblas_get_num_threads64_",
+            "threads": 1
+          },
+          {
+            "symbol": "openblas_get_num_threads_64_",
+            "threads": 1
+          }
+        ],
+        "RTLD_NOLOAD": true
+      }
+    ],
+    "NumPy": "1.26.4",
+    "automatic_retry": false,
+    "original_checker_replaced": false
+  },
+  "result": {
+    "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_1",
+    "database_sha256": "db733e17443eb9a05242a4aa108a9352631fe449def26fdc403edeac81d8a556",
+    "states": 44849,
+    "events": 180,
+    "predictions": 120030,
+    "max_abs_error": 1.318767317570746e-11,
+    "atol": 1e-08,
+    "rtol": 1e-08,
+    "stored_states_and_chosen_outputs_checked": true,
+    "identity_search_and_partition_bound_acceptance": false,
+    "paper_performance_complete": false
+  },
+  "wall_seconds": 1266.3134707920253,
+  "CPU_seconds": 1247.079493,
+  "full_tracker_accepted": false,
+  "formal_same_resource_measurement": false
+}

@@ -1,0 +1,87 @@
+{
+  "checked_at": "2026-10-15T15:34:26.585079+00:00",
+  "diagnostic_task_id": "8e2b1aa405eb44388abb67e73f2431b7",
+  "diagnostic_status": "completed",
+  "target_task_id": "11359cd1a18c4083bb144ca3f6a6f352",
+  "container_hostname": "0fe68a0c25d6",
+  "artifact_path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/A100-bounded-readonly-PID-observation-20261015.json",
+  "artifact_SHA256": "b7b68c91274db4f6e05ba63e63c6187af6937c31c109e46728c00f313e7841bc",
+  "artifact_bytes": 13111,
+  "interval_seconds": 5.002770662307739,
+  "process_deltas": [
+    {
+      "PID": 1,
+      "state_before": "S",
+      "state_after": "S",
+      "user_CPU_tick_delta": 0,
+      "system_CPU_tick_delta": 0,
+      "IO_delta": {
+        "rchar": 0,
+        "read_bytes": 0,
+        "wchar": 0,
+        "write_bytes": 0
+      },
+      "wchan_before": "poll_schedule_timeout.constprop.0",
+      "wchan_after": "poll_schedule_timeout.constprop.0"
+    },
+    {
+      "PID": 638,
+      "state_before": "S",
+      "state_after": "S",
+      "user_CPU_tick_delta": 18,
+      "system_CPU_tick_delta": 20,
+      "IO_delta": {
+        "rchar": 164483,
+        "read_bytes": 0,
+        "wchar": 0,
+        "write_bytes": 0
+      },
+      "wchan_before": "futex_do_wait",
+      "wchan_after": "futex_do_wait"
+    },
+    {
+      "PID": 656,
+      "state_before": "S",
+      "state_after": "S",
+      "user_CPU_tick_delta": 0,
+      "system_CPU_tick_delta": 0,
+      "IO_delta": {
+        "rchar": 0,
+        "read_bytes": 0,
+        "wchar": 0,
+        "write_bytes": 0
+      },
+      "wchan_before": "anon_pipe_read",
+      "wchan_after": "anon_pipe_read"
+    },
+    {
+      "PID": 659,
+      "state_before": "R",
+      "state_after": "R",
+      "user_CPU_tick_delta": 500,
+      "system_CPU_tick_delta": 0,
+      "IO_delta": {
+        "rchar": 0,
+        "read_bytes": 0,
+        "wchar": 0,
+        "write_bytes": 0
+      },
+      "wchan_before": "0",
+      "wchan_after": "0"
+    }
+  ],
+  "interpretation": "PID659 was runnable in both samples and accrued500 user CPU ticks with no IO change. This disproves no-live-production-process at the sampling interval; it does not establish replay event completion or exact hot code path. PID659 matches latest production progress_id PID, but no env rank selector was present.",
+  "matching_processes_each_sample": [
+    4,
+    4
+  ],
+  "inaccessible_entries_each_sample": [
+    1,
+    1
+  ],
+  "thread_sample_truncated_PID638": true,
+  "source_code_location_proven": false,
+  "target_stopped_or_restarted": false,
+  "scientific_acceptance": false,
+  "ETA_seconds": null
+}

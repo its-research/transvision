@@ -1,0 +1,32 @@
+{
+  "at": "2026-10-31T20:01:32.800230+08:00",
+  "kind": "uncompiled_manuscript_source_only_model_reuse_and_selection_scope_clarification",
+  "prior_goal_turn_classification": "verified_wait",
+  "current_goal_turn_classification": "progress: corrected concrete manuscript training instruction and selection-scope omission from current model registry",
+  "previous_main": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/manuscript-output-GT-integration-20261031T143426/review/latex/main.tex",
+  "candidate_main": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/manuscript-source-only-model-reuse-20261031T200132/latex/main.tex",
+  "source_changes": [
+    {
+      "before": "The archived SPD and V2V identity checkpoints use a local partial-label surrogate rather than exact joint NLL. Numerical agreement with their frozen forward passes does not establish probability calibration or complete teacher and priority qualification; these remain separate acceptance requirements.",
+      "after": "The archived SPD and V2V identity checkpoints use a local partial-label surrogate rather than exact joint NLL. Numerical agreement with their frozen forward passes does not establish probability calibration or complete teacher and priority qualification; these remain separate acceptance requirements. The archived SPD checkpoints have train-only sequence-isolated selection followed by full-train refitting. The archived V2V selection is not certified as strictly pipeline-isolated; its original selection provenance and the known train/test content overlap remain explicit limitations. Forward-pass agreement does not remove these limitations or establish independent generalization."
+    },
+    {
+      "before": "Train separate identity modules per dataset using seeds 1337, 2027, and 3407.",
+      "after": "Use separate identity modules per dataset with seeds 1337, 2027, and 3407. Reuse an existing frozen checkpoint only when its inputs, features, cross-agent and temporal supervision, selection protocol, and runtime provenance match the experiment contract; train or refit only where that applicability check fails. Reusing accepted train-forward evidence does not qualify a new validation/test or restricted-support configuration."
+    }
+  ],
+  "factual_sources": [
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/BC-six-model-reuse-and-claim-boundaries-20261031/current-six-model-registry-and-limits.json",
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/BC-current-model-fixed-train-pair-source-join-20261031/complete-existing-train-current-model-pair-join.json"
+  ],
+  "changes_are_method_and_claim_scope_only": true,
+  "no_metric_or_effect_size_changes": true,
+  "existing_sources_and_PDF_untouched": true,
+  "source_only_not_compiled_or_rendered": true,
+  "not_a_replacement_for_verified12page_PDF": true,
+  "SHA_computation_onMac": false,
+  "new_numerical_experiment_or_training": false,
+  "new_external_publication": false,
+  "paper_publication_ready": false,
+  "full_A_K_complete": false
+}

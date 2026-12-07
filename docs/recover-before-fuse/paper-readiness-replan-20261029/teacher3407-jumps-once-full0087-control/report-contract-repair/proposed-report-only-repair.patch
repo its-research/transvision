@@ -1,0 +1,45 @@
+--- preserved/compare_once.py
++++ prepared/compare_once.py
+@@ -23,7 +23,7 @@
+ import traceback
+ 
+ HERE = Path(__file__).resolve().parent
+-PLAN = HERE.parent
++PLAN = HERE.parent.parent
+ REPO = PLAN.parents[2]
+ BASE = Path('/Volumes/Data/test/recover-before-fuse')
+ T = REPO / 'docs/recover-before-fuse/teacher-witness-payload-cache-candidate-20261027'
+@@ -149,6 +149,7 @@
+ 
+ def run_arm(out, mode):
+     reference = sources()
++    policy = load("historical_summary_policy", HERE/"summary_contract.py")
+     database = out / 'original0087.sqlite'
+     assert database.stat().st_size == DB_BYTES and sha(database) == DB_SHA
+     reader = load('compact_teacher_live_reader', READER, register=True)
+@@ -199,8 +200,13 @@
+                 assert compare.read(1) == b''
+                 compare.close()
+             assert result['events'] == 20 and result['labels'] == label_count == 17307
+-            assert {k: v for k, v in result.items() if k != 'elapsed_seconds'} == {
+-                k: v for k, v in reference[phase].items() if k != 'elapsed_seconds'}
++            stream.flush(); os.fsync(stream.fileno())
++            raw_receipt = dict(at=now(), mode=mode, phase=phase, frozen_result=result,
++                full_original_oracle_returned=True, historical_differences=policy.differences(result, reference[phase]),
++                timings=counts.rows, structural=structural, labels=label_count,
++                wall_seconds=time.perf_counter()-wall, CPU_seconds=time.process_time()-cpu)
++            save(out/(mode+'-'+phase+'-returned-before-summary-check.json'), raw_receipt)
++            historical_check = policy.validate_historical_summary(result, reference[phase])
+             stream.flush(); os.fsync(stream.fileno())
+         report = dict(at=now(), started_at=begun, mode=mode, phase=phase,
+              wall_seconds=time.perf_counter()-wall, CPU_seconds=time.process_time()-cpu,
+@@ -208,7 +214,8 @@
+              structural=structural, timings=counts.rows,
+              timing_rows_are_inclusive_and_must_not_be_added=True,
+              per_label_digest_bytes=target.stat().st_size, per_label_digest_sha256=sha(target),
+-             complete_frozen_summary_matches_qualified_reference_except_elapsed=True,
++             historical_summary_comparison=historical_check,
++             complete_frozen_nondiagnostic_summary_matches_qualified_reference=True,
+              all_label_results_byte_equal_to_paired_baseline=(mode == 'candidate'),
+              full46_qualified=False, running_tasks_modified=False)
+         save(out / (mode + '-' + phase + '-result.json'), report)

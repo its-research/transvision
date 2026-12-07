@@ -1,0 +1,5 @@
+{
+  "exit": 1,
+  "stdout": "\n",
+  "stderr": "Traceback (most recent call last):\n  File \"/home/lbin/rbf-seed-aware-resource-scan-candidate-20261102/check_routing_on112.py\", line 27, in <module>\n    plan=ns['plan_scan'](spec,work/'plan');assert plan['kind']=='rbf_resource_scan_plan_v3_seed_inputs';assert plan['seed_inputs']==inputs and len(plan['jobs'])==3;checks.append('new planner retains all three seed input tuples and candidates')\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"actual-candidate-functions\", line 184, in plan_scan\n  File \"actual-candidate-functions\", line 36, in checked\nNameError: name 'sha_file' is not defined\n\n"
+}

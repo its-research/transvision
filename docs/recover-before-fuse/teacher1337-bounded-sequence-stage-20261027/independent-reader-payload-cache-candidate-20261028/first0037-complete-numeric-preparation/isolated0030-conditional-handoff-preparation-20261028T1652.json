@@ -1,0 +1,68 @@
+{
+  "at": "2026-10-28T16:52:10.290942+08:00",
+  "kind": "0037_conditional_handoff_preparation_only",
+  "pins": {
+    "controller": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/independent-reader-payload-cache-candidate-20261028/first0037-complete-numeric-preparation/control_first0037_after_isolated0030_once.py",
+      "sha256": "2d56dff53c41017655458032fdbd61f2e1e9e79ded48d959348a803e7644ab44"
+    },
+    "original_controller": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/independent-reader-payload-cache-candidate-20261028/first0037-complete-numeric-preparation/control_first0037_once.py",
+      "sha256": "6eb8985e550ce578c5a14ee0a762cdf28828ecaf138e679a0c60eeef50b87b57"
+    },
+    "manifest": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/independent-reader-payload-cache-candidate-20261028/first0037-complete-numeric-preparation/source-stage-manifest.json",
+      "sha256": "9c1bd2e260b305e92e9bc811974cdc37854b88ebf7396fd3a66fdb8f5fed0205"
+    },
+    "authorization": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/independent-reader-payload-cache-candidate-20261028/first0037-complete-numeric-preparation/direct-human-first0037-stage-and-complete-numeric-once.json",
+      "sha256": "40b502a172990da013535d97cbd12d1603a5dede0cee13752b33985f8c07c6db"
+    },
+    "remote_guard_controls": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/independent-reader-payload-cache-candidate-20261028/first0037-complete-numeric-preparation/isolated0030-dependency-offline-controls-v2.json",
+      "sha256": "1f2d35635ebdea6e0c2ceb441db78bb96cf5003b38a77e913e51466c084f283b"
+    },
+    "local_gate_controls": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/independent-reader-payload-cache-candidate-20261028/first0037-complete-numeric-preparation/isolated0030-local-once-gate-offline-controls-v2.json",
+      "sha256": "82c097e7231a77f43dbef6d3e21f764f196b75f3d05e2e78f102dc46a9e68e44"
+    },
+    "first_test_failure": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/independent-reader-payload-cache-candidate-20261028/first0037-complete-numeric-preparation/first-offline-controller-test-failure.json",
+      "sha256": "b3eb0ea50eb45a968abe7cde495e5c3d32c1f6121f540aedbf611987c4bd6dee"
+    },
+    "latest_0030_observation": {
+      "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-isolated0030-collection-20261028T1643/SSH-observation.json",
+      "sha256": "2d5c7d5e7ef5b6a93e049745ffc317ed3e2404534ebecc157040ee7e8e97d3b4"
+    }
+  },
+  "why": "The original controller referenced the old failed 0030 container; the candidate requires the source-checked isolated 0030 result before any 0037 stage, preflight or numeric execution.",
+  "original_0037_numeric_and_staged_sources_unchanged": true,
+  "local_18_source_files_sha_verified": true,
+  "remote_guard_offline_cases": 11,
+  "local_once_gate_offline_cases": 10,
+  "stage_sources_rehashed_before_once_marker": true,
+  "original_0030_previous_failed_attempt_not_reused": true,
+  "0030_current_isolated_container_running": true,
+  "0030_last_actual_trajectory_completed": 75,
+  "0030_total_trajectory_events": 148,
+  "0030_latest_progress_timestamp": 1793176766.551597,
+  "0030_complete_source_target_factor_readback_required": true,
+  "0030_scratch_release_and_112_fresh_resource_admission_required": true,
+  "stage_started": false,
+  "preflight_started": false,
+  "numeric_started": false,
+  "authorization_consumed": false,
+  "next_after_0030_full_pass": "Use the pinned candidate controller with the full qualified isolated0030 readback proof and existing direct human authorization. Refresh 112 resources; then stage, preflight, and run exactly once in that order. Inspect and preserve any failure; do not automatically retry.",
+  "semantic_ATOL_RTOL": [
+    1e-08,
+    1e-08
+  ],
+  "factor_ATOL_RTOL": [
+    0.0001,
+    0.0001
+  ],
+  "no_new_CPU_memory_thread_caps": true,
+  "0060_and_A100_modified": false,
+  "old_outputs_preserved": true,
+  "scientific_acceptance_claimed": false
+}

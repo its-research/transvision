@@ -1,0 +1,653 @@
+{
+  "authority": "User 2026-10-11: 批准补齐依赖并按门槛重跑",
+  "jobs": {
+    "1337": {
+      "status": "queued",
+      "name": "V2V native corrected-target joint identity seed1337 frozen dependency repair 20261011",
+      "parent_failed_task": "8156c24cb057439a8eaea2ae37eb2fd3",
+      "recipe": {
+        "seed": 1337,
+        "world_size": 8,
+        "input_bundle": {
+          "task": "0bb8e724879749aeb438f7f9d0e7d91e",
+          "key": "input-bundle",
+          "bytes": 576267181,
+          "sha256": "1fbc7d3cef6f9211a8fed9cf544053114bdb2a8db35880614209ab1d35ccd6d2"
+        },
+        "bundle_plan_sha256": "4924b1ce1407a4fadab13ea13986cc94e01340b04f9044cc0df01d0134e797cc",
+        "semantic_training_identity": "cd3fe7b7c16127bdb00f5bfa9f09f3a8d3b2759856440784ece08505f04ce878",
+        "consumer_sha256": "e0e33ec0149b2a0dc0c15ee07ee95f15a7bcc1a12b42090c01a6762cc6898d75",
+        "cloud_input_bytes_independently_read": true,
+        "disjoint_physical_worker_admitted": true,
+        "cloud_input_admission_sha256": "825c447218dfaa21b3452e5ffd34594eee6fa44859b4ffb1f1cb2218f4499165",
+        "native_target_contract": "author_native_mapped_id_one_explicit_association_v2"
+      },
+      "recipe_sha256": "f050cb548aa033e225e632886b20df962940f9bccfb35230abbbd1ebe4695b82",
+      "fleet": {
+        "checked_at": "2026-10-11T02:42:15.970048+00:00",
+        "workers": [
+          {
+            "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.088123+00:00",
+            "last_activity_time": "2026-10-11 02:41:51.091384+00:00",
+            "last_report_time": "2026-10-11 02:41:51.091384+00:00",
+            "queues": [
+              {
+                "id": "f599c282a8a848d1a0c8d47519a679c3",
+                "name": "GPU8-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3,4,5,6,7"
+          },
+          {
+            "id": "10.100.34.27-3090:gpu0,1,2,3",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.086463+00:00",
+            "last_activity_time": "2026-10-11 02:41:51.534779+00:00",
+            "last_report_time": "2026-10-11 02:41:51.534779+00:00",
+            "queues": [
+              {
+                "id": "a42b106a00ce4ac09a42454df7541e89",
+                "name": "GPU4-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3"
+          },
+          {
+            "id": "10.100.34.27-3090:gpu4,5,6,7",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.070505+00:00",
+            "last_activity_time": "2026-10-11 02:42:07.694226+00:00",
+            "last_report_time": "2026-10-11 02:42:07.694226+00:00",
+            "queues": [
+              {
+                "id": "a42b106a00ce4ac09a42454df7541e89",
+                "name": "GPU4-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu4,5,6,7"
+          }
+        ],
+        "queues": [
+          {
+            "id": "a42b106a00ce4ac09a42454df7541e89",
+            "name": "GPU4-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-03-23 06:30:05.832000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          },
+          {
+            "id": "f599c282a8a848d1a0c8d47519a679c3",
+            "name": "GPU8-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-04-22 01:35:04.476000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          },
+          {
+            "id": "f3abe3d95cd443e4bf15fac45ef7a6f1",
+            "name": "GPU3-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-05-14 06:56:22.537000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          }
+        ],
+        "active_tasks": [
+          {
+            "id": "b7032738f7ad4a2398d3ac27e44a6b10",
+            "status": "in_progress",
+            "execution": {
+              "queue": "9350f33af13a448da8339eb7bea52fdf"
+            },
+            "last_worker": "10.100.34.18-A100:gpu0,1,2,3"
+          },
+          {
+            "id": "dbbd57f63e824689afc9730a5953f09c",
+            "status": "in_progress",
+            "execution": {
+              "queue": "afc10238648c40808d68ea5b52c20c2a"
+            },
+            "last_worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7"
+          },
+          {
+            "id": "e7fb605d869b4362b558f35b40ff9c2b",
+            "status": "in_progress",
+            "execution": {
+              "queue": "fba9d89ec29e485a9f35df12dd7639ad"
+            },
+            "last_worker": "ubuntu26-2:gpu0,1,2,3"
+          },
+          {
+            "id": "fa0584efec5d47cbae385c2d184fc4f2",
+            "status": "in_progress",
+            "execution": {
+              "queue": "fba9d89ec29e485a9f35df12dd7639ad"
+            },
+            "last_worker": "ubuntu26-2:gpu4,5,6,7"
+          },
+          {
+            "id": "de1d7195de56413285750ebbf140ff54",
+            "status": "in_progress",
+            "execution": {
+              "queue": "5a84454c072349069e7b61af38637c6d"
+            },
+            "last_worker": "10.100.34.130-5090:gpu0,1,2,3"
+          },
+          {
+            "id": "bb9fb313fca94978973795cb3fd327e0",
+            "status": "queued",
+            "execution": {
+              "queue": "b4848a934ecc4aa6b48a80e6fc8ec602"
+            }
+          }
+        ],
+        "local_non_GPU_publication_tasks": [
+          "0bb8e724879749aeb438f7f9d0e7d91e"
+        ]
+      },
+      "task_id": "166327b707434299bc0b09e09cb93b6f"
+    },
+    "2027": {
+      "status": "queued",
+      "name": "V2V native corrected-target joint identity seed2027 frozen dependency repair 20261011",
+      "parent_failed_task": "377ddcce2d9948f4bbf2b0958e1e6a4c",
+      "recipe": {
+        "seed": 2027,
+        "world_size": 8,
+        "input_bundle": {
+          "task": "e9d298d0f0e84bf193ce615a0e0d7eba",
+          "key": "input-bundle",
+          "bytes": 548454011,
+          "sha256": "282a208a556306b3f722164cdba1969239e92424ac34a77f331aa71baaa45c2f"
+        },
+        "bundle_plan_sha256": "daaf3c8ea9300653cbc3d5d4785502eac60b8fcb61493cc48dc0ee9f50fdc317",
+        "semantic_training_identity": "aeb7505a7d614e12bb9f3cc2baddaf20adc40904dd9c7386e9eb182bf8bfa22d",
+        "consumer_sha256": "e0e33ec0149b2a0dc0c15ee07ee95f15a7bcc1a12b42090c01a6762cc6898d75",
+        "cloud_input_bytes_independently_read": true,
+        "disjoint_physical_worker_admitted": true,
+        "cloud_input_admission_sha256": "a530a1ec0fa4e96b4a59ad6e119ac03b05a342285b0124d7adaf9abfcf3f8dd2",
+        "native_target_contract": "author_native_mapped_id_one_explicit_association_v2"
+      },
+      "recipe_sha256": "c3944911f3920bcbf0918ec7c6defae310a936443a47ba3b73d974d035eaa9fa",
+      "fleet": {
+        "checked_at": "2026-10-11T02:52:28.382210+00:00",
+        "workers": [
+          {
+            "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.088123+00:00",
+            "last_activity_time": "2026-10-11 02:52:27.440957+00:00",
+            "last_report_time": "2026-10-11 02:52:27.440957+00:00",
+            "task": {
+              "id": "166327b707434299bc0b09e09cb93b6f",
+              "name": "V2V native corrected-target joint identity seed1337 frozen dependency repair 20261011",
+              "running_time": 606000,
+              "last_iteration": 0
+            },
+            "project": {
+              "id": "e30491b7c54a48aea056748ec079fd95",
+              "name": "Thesis/Recover-Before-Fuse/Training"
+            },
+            "queue": {
+              "id": "f599c282a8a848d1a0c8d47519a679c3",
+              "name": "GPU8-3090",
+              "num_tasks": 0
+            },
+            "queues": [
+              {
+                "id": "f599c282a8a848d1a0c8d47519a679c3",
+                "name": "GPU8-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3,4,5,6,7"
+          },
+          {
+            "id": "10.100.34.27-3090:gpu0,1,2,3",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.086463+00:00",
+            "last_activity_time": "2026-10-11 02:52:27.399618+00:00",
+            "last_report_time": "2026-10-11 02:52:27.399618+00:00",
+            "queues": [
+              {
+                "id": "a42b106a00ce4ac09a42454df7541e89",
+                "name": "GPU4-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3"
+          },
+          {
+            "id": "10.100.34.27-3090:gpu4,5,6,7",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.070505+00:00",
+            "last_activity_time": "2026-10-11 02:52:12.749663+00:00",
+            "last_report_time": "2026-10-11 02:52:12.749663+00:00",
+            "queues": [
+              {
+                "id": "a42b106a00ce4ac09a42454df7541e89",
+                "name": "GPU4-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu4,5,6,7"
+          }
+        ],
+        "queues": [
+          {
+            "id": "a42b106a00ce4ac09a42454df7541e89",
+            "name": "GPU4-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-03-23 06:30:05.832000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          },
+          {
+            "id": "f599c282a8a848d1a0c8d47519a679c3",
+            "name": "GPU8-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-04-22 01:35:04.476000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          },
+          {
+            "id": "f3abe3d95cd443e4bf15fac45ef7a6f1",
+            "name": "GPU3-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-05-14 06:56:22.537000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          }
+        ],
+        "active_tasks": [
+          {
+            "id": "b3c91b4f76114fd68bcbbdfa808a73ac",
+            "status": "in_progress",
+            "execution": {}
+          },
+          {
+            "id": "dbbd57f63e824689afc9730a5953f09c",
+            "status": "in_progress",
+            "execution": {
+              "queue": "afc10238648c40808d68ea5b52c20c2a"
+            },
+            "last_worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7"
+          },
+          {
+            "id": "de1d7195de56413285750ebbf140ff54",
+            "status": "in_progress",
+            "execution": {
+              "queue": "5a84454c072349069e7b61af38637c6d"
+            },
+            "last_worker": "10.100.34.130-5090:gpu0,1,2,3"
+          },
+          {
+            "id": "166327b707434299bc0b09e09cb93b6f",
+            "status": "in_progress",
+            "execution": {
+              "queue": "f599c282a8a848d1a0c8d47519a679c3"
+            },
+            "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7"
+          },
+          {
+            "id": "fa0584efec5d47cbae385c2d184fc4f2",
+            "status": "in_progress",
+            "execution": {
+              "queue": "fba9d89ec29e485a9f35df12dd7639ad"
+            },
+            "last_worker": "ubuntu26-2:gpu4,5,6,7"
+          },
+          {
+            "id": "e7fb605d869b4362b558f35b40ff9c2b",
+            "status": "in_progress",
+            "execution": {
+              "queue": "fba9d89ec29e485a9f35df12dd7639ad"
+            },
+            "last_worker": "ubuntu26-2:gpu0,1,2,3"
+          },
+          {
+            "id": "b7032738f7ad4a2398d3ac27e44a6b10",
+            "status": "in_progress",
+            "execution": {
+              "queue": "9350f33af13a448da8339eb7bea52fdf"
+            },
+            "last_worker": "10.100.34.18-A100:gpu0,1,2,3"
+          },
+          {
+            "id": "bb9fb313fca94978973795cb3fd327e0",
+            "status": "queued",
+            "execution": {
+              "queue": "b4848a934ecc4aa6b48a80e6fc8ec602"
+            }
+          }
+        ],
+        "local_non_GPU_publication_tasks": [
+          "0bb8e724879749aeb438f7f9d0e7d91e",
+          "e9d298d0f0e84bf193ce615a0e0d7eba",
+          "b3c91b4f76114fd68bcbbdfa808a73ac"
+        ]
+      },
+      "task_id": "ab40ed422d2e485c9c638d83b20a11c5"
+    },
+    "3407": {
+      "status": "queued",
+      "name": "V2V native corrected-target joint identity seed3407 frozen dependency repair 20261011",
+      "parent_failed_task": "be9844827fb744429fe692e7750b979f",
+      "recipe": {
+        "seed": 3407,
+        "world_size": 8,
+        "input_bundle": {
+          "task": "b3c91b4f76114fd68bcbbdfa808a73ac",
+          "key": "input-bundle",
+          "bytes": 533280505,
+          "sha256": "1dee2f35c2bfde26aa548e1c72135daa7f005cd7ddfb99290d9b242a64cb49b9"
+        },
+        "bundle_plan_sha256": "29146e7934824808a42895255952e0413c6d74d8f02c9c31a87f9c9a369b6a06",
+        "semantic_training_identity": "9a49e54aa0a90d4fdb5e1d911a4b594574bc0027d65deb4e6fca73694e610023",
+        "consumer_sha256": "e0e33ec0149b2a0dc0c15ee07ee95f15a7bcc1a12b42090c01a6762cc6898d75",
+        "cloud_input_bytes_independently_read": true,
+        "disjoint_physical_worker_admitted": true,
+        "cloud_input_admission_sha256": "48b46ca2c2a64fd2c1c85bbc6332370d181aef18760f335ce4618a59f8cf89c0",
+        "native_target_contract": "author_native_mapped_id_one_explicit_association_v2"
+      },
+      "recipe_sha256": "3c2d858b57e97bb0f3a1f87fcc1623c1e2c1d776254d469a7963aae0d560a5fd",
+      "fleet": {
+        "checked_at": "2026-10-11T03:00:08.790225+00:00",
+        "workers": [
+          {
+            "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.088123+00:00",
+            "last_activity_time": "2026-10-11 03:00:02.159833+00:00",
+            "last_report_time": "2026-10-11 03:00:02.159833+00:00",
+            "task": {
+              "id": "166327b707434299bc0b09e09cb93b6f",
+              "name": "V2V native corrected-target joint identity seed1337 frozen dependency repair 20261011",
+              "running_time": 1067000,
+              "last_iteration": 0
+            },
+            "project": {
+              "id": "e30491b7c54a48aea056748ec079fd95",
+              "name": "Thesis/Recover-Before-Fuse/Training"
+            },
+            "queue": {
+              "id": "f599c282a8a848d1a0c8d47519a679c3",
+              "name": "GPU8-3090",
+              "next_task": {
+                "id": "ab40ed422d2e485c9c638d83b20a11c5",
+                "name": "V2V native corrected-target joint identity seed2027 frozen dependency repair 20261011"
+              },
+              "num_tasks": 1
+            },
+            "queues": [
+              {
+                "id": "f599c282a8a848d1a0c8d47519a679c3",
+                "name": "GPU8-3090",
+                "next_task": {
+                  "id": "ab40ed422d2e485c9c638d83b20a11c5",
+                  "name": "V2V native corrected-target joint identity seed2027 frozen dependency repair 20261011"
+                },
+                "num_tasks": 1
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3,4,5,6,7"
+          },
+          {
+            "id": "10.100.34.27-3090:gpu0,1,2,3",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.086463+00:00",
+            "last_activity_time": "2026-10-11 03:00:01.343142+00:00",
+            "last_report_time": "2026-10-11 03:00:01.343142+00:00",
+            "queues": [
+              {
+                "id": "a42b106a00ce4ac09a42454df7541e89",
+                "name": "GPU4-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3"
+          },
+          {
+            "id": "10.100.34.27-3090:gpu4,5,6,7",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.070505+00:00",
+            "last_activity_time": "2026-10-11 02:59:46.083722+00:00",
+            "last_report_time": "2026-10-11 02:59:46.083722+00:00",
+            "queues": [
+              {
+                "id": "a42b106a00ce4ac09a42454df7541e89",
+                "name": "GPU4-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu4,5,6,7"
+          }
+        ],
+        "queues": [
+          {
+            "id": "a42b106a00ce4ac09a42454df7541e89",
+            "name": "GPU4-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-03-23 06:30:05.832000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          },
+          {
+            "id": "f599c282a8a848d1a0c8d47519a679c3",
+            "name": "GPU8-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-04-22 01:35:04.476000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [
+              {
+                "task": "ab40ed422d2e485c9c638d83b20a11c5",
+                "added": "2026-10-11 02:53:48.575000+00:00"
+              }
+            ],
+            "metadata": {}
+          },
+          {
+            "id": "f3abe3d95cd443e4bf15fac45ef7a6f1",
+            "name": "GPU3-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-05-14 06:56:22.537000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          }
+        ],
+        "active_tasks": [
+          {
+            "id": "dbbd57f63e824689afc9730a5953f09c",
+            "status": "in_progress",
+            "execution": {
+              "queue": "afc10238648c40808d68ea5b52c20c2a"
+            },
+            "last_worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7"
+          },
+          {
+            "id": "de1d7195de56413285750ebbf140ff54",
+            "status": "in_progress",
+            "execution": {
+              "queue": "5a84454c072349069e7b61af38637c6d"
+            },
+            "last_worker": "10.100.34.130-5090:gpu0,1,2,3"
+          },
+          {
+            "id": "e7fb605d869b4362b558f35b40ff9c2b",
+            "status": "in_progress",
+            "execution": {
+              "queue": "fba9d89ec29e485a9f35df12dd7639ad"
+            },
+            "last_worker": "ubuntu26-2:gpu0,1,2,3"
+          },
+          {
+            "id": "d362834feba74ed3956dfe22c821f56a",
+            "status": "in_progress",
+            "execution": {
+              "queue": "9350f33af13a448da8339eb7bea52fdf"
+            },
+            "last_worker": "10.100.34.18-A100:gpu4,5,6,7"
+          },
+          {
+            "id": "fa0584efec5d47cbae385c2d184fc4f2",
+            "status": "in_progress",
+            "execution": {
+              "queue": "fba9d89ec29e485a9f35df12dd7639ad"
+            },
+            "last_worker": "ubuntu26-2:gpu4,5,6,7"
+          },
+          {
+            "id": "166327b707434299bc0b09e09cb93b6f",
+            "status": "in_progress",
+            "execution": {
+              "queue": "f599c282a8a848d1a0c8d47519a679c3"
+            },
+            "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7"
+          },
+          {
+            "id": "b7032738f7ad4a2398d3ac27e44a6b10",
+            "status": "in_progress",
+            "execution": {
+              "queue": "9350f33af13a448da8339eb7bea52fdf"
+            },
+            "last_worker": "10.100.34.18-A100:gpu0,1,2,3"
+          },
+          {
+            "id": "bb9fb313fca94978973795cb3fd327e0",
+            "status": "queued",
+            "execution": {
+              "queue": "b4848a934ecc4aa6b48a80e6fc8ec602"
+            }
+          },
+          {
+            "id": "ab40ed422d2e485c9c638d83b20a11c5",
+            "status": "queued",
+            "execution": {
+              "queue": "f599c282a8a848d1a0c8d47519a679c3"
+            }
+          }
+        ],
+        "local_non_GPU_publication_tasks": [
+          "0bb8e724879749aeb438f7f9d0e7d91e",
+          "e9d298d0f0e84bf193ce615a0e0d7eba",
+          "b3c91b4f76114fd68bcbbdfa808a73ac"
+        ]
+      },
+      "task_id": "2a656949ec7c4b799a934aa2d47df3d2"
+    }
+  },
+  "scientific_acceptance": false
+}

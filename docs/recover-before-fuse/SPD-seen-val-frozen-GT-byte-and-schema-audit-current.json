@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-10-11T10:44:56.391294+00:00",
+  "source_directory": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/evaluator-only-ground-truth",
+  "files": {
+    "manifest.json": {
+      "bytes": 519636,
+      "sha256": "94675ac8585d893195b7e801b754f62ca4ee3524cf852e05e53121fe2cc4084a"
+    },
+    "ground-truth.jsonl": {
+      "bytes": 21217411,
+      "sha256": "94908e0010003b42a5ed2c35ccc894005fe8d40cadfe57653871bbd95e0a9a76"
+    }
+  },
+  "original_frozen_plan_byte_pins_match": true,
+  "manifest_kind": "spd_official_validation_evaluator_ground_truth_v2",
+  "frames": 3316,
+  "unique_sequence_frame_keys": 3316,
+  "sequence_counts": {
+    "0003": 207,
+    "0007": 144,
+    "0014": 163,
+    "0015": 167,
+    "0017": 101,
+    "0020": 210,
+    "0021": 189,
+    "0042": 168,
+    "0052": 137,
+    "0058": 249,
+    "0059": 209,
+    "0061": 83,
+    "0063": 182,
+    "0071": 204,
+    "0073": 181,
+    "0075": 40,
+    "0085": 168,
+    "0086": 61,
+    "0088": 31,
+    "0089": 199,
+    "0092": 223
+  },
+  "row_fields": [
+    "box_reference_timestamp_us",
+    "ego_translation_world",
+    "frame_id",
+    "objects",
+    "sequence_id"
+  ],
+  "new_evaluator_required_manifest_kind": "rbf_paper_evaluation_gt_v1",
+  "manifest_schema_compatible_without_adapter": false,
+  "full_replay_frame_binding_verified": false,
+  "new_metrics_executed": false,
+  "next_required": "Bind full qualified replay schedule frame keys and protocol to original GT; prepare explicit provenance-preserving adapter without changing labels, ROI, or timestamps."
+}

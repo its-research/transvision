@@ -1,0 +1,96 @@
+{
+  "observed_at": "2026-11-30T00:38:32.607634+08:00",
+  "frozen_plan_sha256": "0f1a977a158d9ed47750e20d051ace32aad4acb593aef8af84bb9eba5fd13724",
+  "source_code_sha256": {
+    "materialize_native_cluster_draw.py": "461c96e0110d3637f109d414e85e6885141f9aa137be36043f0dae6839778d26",
+    "run_native_cluster_bootstrap.py": "ca310b452e82a0f250af72d3966ec910fdfe03fa329d28937b29a352b024abec",
+    "audit_native_cluster_bootstrap.py": "6fbe66264873d053e899239890c08afd07f2da437765c74e8bb8ef4c4ce89623"
+  },
+  "selected_synthetic_draws": [
+    {
+      "draw_index": 0,
+      "indices": [
+        4,
+        7,
+        6,
+        1,
+        4,
+        8,
+        3,
+        8,
+        2
+      ],
+      "metrics": {
+        "AMOTA": 0.425,
+        "AMOTP": 0.425,
+        "sAMOTA": 0.425
+      },
+      "summary_sha256": {
+        "AB3DMOT/results/v2v4real/rbf_vehicle/summary_car_average_eval3D.txt": "b8531d1a35cdfd43faaacb22849fe28b8e2efb97f304ba42b93564c5c5cf48aa"
+      },
+      "ordered_slots_verified": 18
+    },
+    {
+      "draw_index": 1,
+      "indices": [
+        7,
+        4,
+        1,
+        0,
+        1,
+        1,
+        3,
+        2,
+        4
+      ],
+      "metrics": {
+        "AMOTA": 0.29166666666666674,
+        "AMOTP": 0.375,
+        "sAMOTA": 0.375
+      },
+      "summary_sha256": {
+        "AB3DMOT/results/v2v4real/rbf_vehicle/summary_car_average_eval3D.txt": "a66b4d8eb1012a2f744467a9681979979448390d6d52f9a9a9e4aaf0cd23ca87"
+      },
+      "ordered_slots_verified": 18
+    },
+    {
+      "draw_index": 1000,
+      "indices": [
+        0,
+        3,
+        5,
+        5,
+        8,
+        8,
+        3,
+        6,
+        5
+      ],
+      "metrics": {
+        "AMOTA": 0.29166666666666674,
+        "AMOTP": 0.375,
+        "sAMOTA": 0.375
+      },
+      "summary_sha256": {
+        "AB3DMOT/results/v2v4real/rbf_vehicle/summary_car_average_eval3D.txt": "eaf7fc1799e0fdee7bf321606858884737ee1cf81e8409259e5f06dd093ce512"
+      },
+      "ordered_slots_verified": 18
+    }
+  ],
+  "typed_metrics_exact": true,
+  "native_summary_bytes_equal": true,
+  "changed_private_snapshot_rejected": true,
+  "immutable_original_bytes_verified": true,
+  "verified_original_single_draw_budget_bytes": 2340,
+  "copy_three_draws_fixture_object_bytes": 7020,
+  "real_45_cohorts_storage_estimate": {
+    "shared_snapshot_payload_bytes": 2201575275,
+    "copy_each_draw_payload_bytes": 21950132635286
+  },
+  "formal_draws_executed": 0,
+  "independent_auditor_controls": [
+    "copied draw accepted",
+    "shared snapshot draw accepted",
+    "same-content detached slot rejected"
+  ]
+}

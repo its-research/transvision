@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-10-11T14:06:51.081354+00:00",
+  "scope": "static AST check of preserved native author evaluation path",
+  "source": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-DMSTrack-full-native-cost-instrumentation-20261007T182637063469Z/qualified-author-main_dkf.py",
+  "sha256": "4a78f056d364795091e3a2b4f609a2b07a874874ff428aef1e56dde6ff904da6",
+  "evaluation_function_line": 680,
+  "no_grad_context_line": 684,
+  "tracking_call_line": 714,
+  "is_training_argument": false,
+  "evaluation_tracking_call_lexically_inside_no_grad": true,
+  "loss_tensor_retention_observed_in_source": true,
+  "gradient_graph_accumulation_not_supported_by_this_entry_path": true,
+  "actual_failed_runtime_grad_mode_observed": false,
+  "allocation_root_cause_proven": false,
+  "remaining_candidates": [
+    "per-frame feature expansion and concatenation",
+    "retained native state and tensors",
+    "cgroup file-page accounting"
+  ],
+  "limits_unchanged": true,
+  "retry_started": false
+}

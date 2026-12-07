@@ -1,0 +1,33 @@
+{
+  "kind": "readonly_existing_Mac_archive_transport_route_and_process_observation",
+  "observation_window_clock": "2026-11-02T12:01:39+08:00",
+  "Mac_experiment_SHA_or_benchmark_computation_performed": false,
+  "route_to_112": {
+    "destination": "10.100.35.112",
+    "gateway": "2.0.0.8",
+    "interface": "utun5",
+    "MTU": 1400,
+    "cached_RTT_ms_not_new_latency_measurement": 734,
+    "cached_RTT_variation_ms": 72
+  },
+  "specific_active_archive_writer": {
+    "SSH_PID": 39347,
+    "parent_controller_PID": 39338,
+    "SSH_state": "S",
+    "SSH_CPU_cumulative": "0:51.53",
+    "SSH_elapsed": "02:49:57",
+    "SSH_reported_CPU_percent": 0.7,
+    "controller_state": "Ss",
+    "controller_CPU_cumulative": "0:00.32",
+    "controller_reported_CPU_percent": 0.0,
+    "established_TCP": "2.0.0.8:63789->10.100.35.112:22",
+    "open_destination": "/Volumes/Data/test/recover-before-fuse/mainforest2027-6291e528-full-failure-archive-readback-20261102/attempt-preservation.tar.part",
+    "observed_destination_bytes": 10942349312
+  },
+  "interpretation": "Actual SSH flow uses a tunnel interface with high cached route RTT and low local CPU. Together with remote HTTP receive backlog and stdout-pipe blocking, this strengthens the network/tunnel backpressure hypothesis. This is not a disk throughput test or complete bottleneck attribution.",
+  "network_route_proxy_or_interface_changed": false,
+  "process_signalled_or_restarted": false,
+  "new_source_GET_or_payload_reread": false,
+  "source_and_saved_archive_full_SHA_still_required": true,
+  "scientific_acceptance": false
+}

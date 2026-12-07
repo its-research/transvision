@@ -1,0 +1,44 @@
+{
+  "at": "2026-11-10T08:55:50.617935+08:00",
+  "pins": {
+    "restrict_numerical_child.py": {
+      "bytes": 7345,
+      "sha256": "52ca1b43018141e084d56a2f9508f7e9ef23c7b0c9947492c5a3539aa349edd1"
+    },
+    "probe_child_restrictions.py": {
+      "bytes": 5808,
+      "sha256": "32be8a51e368b662c20449915a1a1fe353139feff66f585919ba3ae73f668107"
+    }
+  },
+  "command": [
+    "docker",
+    "run",
+    "--detach",
+    "--restart=no",
+    "--pull=never",
+    "--read-only",
+    "--security-opt=no-new-privileges",
+    "--name",
+    "rbf1337-child-isolation-probe-20261110a",
+    "--mount",
+    "type=bind,source=/home/lbin/rbf-teacher1337-full-acceptance-20261110,target=/candidate,readonly",
+    "--mount",
+    "type=bind,source=/home/lbin/rbf-teacher1337-full-acceptance-20261110/child-isolation-synthetic-once,target=/probe-base",
+    "--tmpfs",
+    "/tmp:rw,nosuid,nodev",
+    "--env",
+    "PYTHONDONTWRITEBYTECODE=1",
+    "--entrypoint",
+    "python3",
+    "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "/candidate/probe_child_restrictions.py",
+    "parent",
+    "--root",
+    "/probe-base/attempt-once",
+    "--helper",
+    "/candidate/restrict_numerical_child.py"
+  ],
+  "synthetic_only": true,
+  "teacher_data_opened": false,
+  "extra_capabilities": false
+}

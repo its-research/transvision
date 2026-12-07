@@ -1,0 +1,58 @@
+{
+  "at": "2026-10-27T08:08:16.947436+08:00",
+  "kind": "historical_production_environment_vs_preservation_registration_role_audit",
+  "source_bindings": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/inputs.json",
+      "bytes": 11364,
+      "sha256": "af2723523185e8474a93d9e4d425be2b8bf3c5646a4d2c72431f642073b0eb2e"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-thirteen-run-preserved-output-archive-v1-20261002/independent-readback-receipt.json",
+      "bytes": 15600,
+      "sha256": "8f5ffda827032f2ebdec3ca6d5ebabf1bdf03d92c69886bec420b6ea6cb90df4"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/frozen-plan.json",
+      "bytes": 5662,
+      "sha256": "8b8874d43e5a6901c2288bbee780f96862b35412b9573225a0f89adf1e01ef4a"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M3-seed-2027/receipt.json",
+      "bytes": 3906,
+      "sha256": "43644534b769ae3fd69a8290a6fcaea43df1b5b981a5c55290fc8f48eb809986"
+    }
+  ],
+  "ClearML_registration_live_readback": {
+    "task_id": "403f1e4479d7472aaadbdd38e64d957b",
+    "name": "RBF Stage1 preserved 13-run first/replay output archive dfe75327d46349f8",
+    "status": "completed",
+    "task_type": "data_processing",
+    "script_entry_point": "archive_and_register.py",
+    "script_requirements_present": false,
+    "container_metadata_present": false,
+    "artifact_keys": [
+      "continuation-source",
+      "continuation-source-freeze",
+      "manifest",
+      "preserved-output-archive",
+      "source-freeze"
+    ]
+  },
+  "registration_receipt_models_executed": false,
+  "original_plan_runtime_fields": {
+    "torch_version": "2.9.1+cu128",
+    "device": "cpu",
+    "cpu_threads": 1
+  },
+  "original_plan_cpu_threads_not_measured_BLAS_pool": true,
+  "original_M3_producer_task_ID_identified_from_these_records": false,
+  "original_producer_NumPy_or_BLAS_binary_proven": false,
+  "archiver_or_metric_environment_substituted_for_producer": false,
+  "original_strict_M3_gate_preserved": true,
+  "read_only_ClearML_and_local_sources": true,
+  "112_contacted": false,
+  "model_CI_or_replay_executed": false,
+  "full_A_K_complete": false,
+  "scope": "Bounded role/source audit of linked registration and originalplan+receipt; not global proof that producer environment evidence cannot exist elsewhere."
+}

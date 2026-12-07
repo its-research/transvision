@@ -1,0 +1,83 @@
+for selection in audit['allocation_trace']:
+    training = selection['allocation_training']
+    assert training['feature_recipe'] == numeric.FEATURE_RECIPE and training['target_recipe'] == numeric.TARGET_RECIPE
+    assert training['labels_are_model_not_true_risk'] and not training['future_or_gt_inputs']
+    assert training['behavior'] == 'weighted_eta_deterministic'
+    context = training['causal_search_context']
+    assert context['decision_us'] == clock and context['remaining'] == remaining
+    assert context['global_prefix_count'] == prefix_total and context['global_frontier_count'] == frontier_total
+    assert context['scope_by_component'] == {str(c): scopes[c] for c in live}
+    assert set(context['components']) == {str(c) for c in live}
+    for c in live:
+        expected = dict(nodes=states[c]['nodes'], prefix_count=states[c]['prefix_count'],
+                        frontier_count=len(states[c]['frontier']), members=memberships[c],
+                        loss_weight=len(scopes[c]) / len(indices) if indices else 0.,
+                        proposal_handles=proposals[c], completion_bases=sorted(bases[c]))
+        assert context['components'][str(c)] == expected, 'current all-live search context mismatch'
+    candidates = eligible(states, trees, scopes, blocked)
+    records = training['candidates']
+    assert [r['component'] for r in records] == candidates and remaining > 0, 'teacher omitted or added eligible candidate'
+    chosen = min(candidates, key=lambda c: (-len(scopes[c]) / len(indices) * numeric.mass(states[c], trees[c])[-1], c))
+    assert selection['component'] == chosen, 'teacher behavior priority changed'
+    checked, after_states = {}, {}
+    for record in records:
+        c = record['component']
+        before = witness(record['probe_witness']['before_sha256'])
+        assert before == states[c], 'probe before-state discontinuity'
+        result = numeric.verify_candidate(record, context, config, witness)
+        maximum = max(maximum, result['max_abs_error'])
+        checked[c] = result
+        after_states[c] = witness(record['probe_witness']['after_sha256'])
+        labels += 1
+    done = checked[chosen]['charged_steps']
+    assert done == selection['charged_search_steps'] and 0 <= done <= remaining
+    maximum = max(maximum, numeric.close(selection['weighted_eta_before'],
+                                        len(scopes[chosen]) / len(indices) * numeric.mass(states[chosen], trees[chosen])[-1]))
+    old = states[chosen]
+    value = after_states[chosen]
+    assert value['prefixes'] == full_prefixes[chosen][:value['prefix_count']], 'selected actual operation lacks immutable committed prefix binding'
+    prefix_total += value['prefix_count'] - old['prefix_count']
+    frontier_total += len(value['frontier']) - len(old['frontier'])
+    states[chosen], trees[chosen] = value, numeric.snapshot(value)
+    maximum = max(maximum, numeric.close(selection['eta_after'], numeric.mass(value, trees[chosen])[-1]))
+    record = next(r for r in records if r['component'] == chosen)
+    assert selection['work_kind'] == record['operation']['kind']
+    h = record['operation']['base']
+    if h is not None:
+        proposals[chosen].remove(h)
+        proposed[chosen] += done
+    else:
+        spent[chosen] += done
+    remaining -= done
+    if not done:
+        blocked.add(chosen)
+    selected_steps += done
+    selections += 1
+assert remaining == 0 or not eligible(states, trees, scopes, blocked), 'allocation stopped with available work'
+assert audit['search_steps'] == config['state']['expansion_budget'] - remaining
+assert audit['total_frontier'] == frontier_total
+for c in live:
+    value, tree, s = states[c], trees[c], summaries[c]
+    assert sorted(r['handle'] for r in s['active']) == value['active']
+    assert [r['handle'] for r in s['frontier']] == value['frontier']
+    assert s['expansions'] == spent[c] and s['proposal_steps'] == proposed[c]
+    # Final action decoding can materialize only its chosen legal path.
+    full = dict(value, prefixes=full_prefixes[c][:s['prefix_nodes']], prefix_count=s['prefix_nodes'])
+    final_tree = numeric.snapshot(full)
+    output = s['output_handle']
+    choices = numeric.path_choices(final_tree, output)
+    assert len(choices) == value['nodes'] and final_tree.p[output][7] == s['output_sha256']
+    children = {(r[1], r[3]): r[0] for r in value['prefixes'] if r[0]}
+    count, h = value['prefix_count'], 0
+    for p in choices:
+        if (h, p) not in children:
+            r = full['prefixes'][count]
+            assert r[0] == count and r[1] == h and r[3] == p
+            children[h, p] = count
+            count += 1
+        h = children[h, p]
+    assert h == output and count == full['prefix_count'], 'unaccounted final action branches'
+    assert s['decision']['action_materialization_prefixes'] == count - value['prefix_count']
+    previous[c] = dict(full, output=output)
+assert audit['total_prefix_nodes'] == sum(v['prefix_count'] for v in previous.values())
+assert audit['priority_feature_rows'] == sum(len(s['allocation_training']['candidates']) for s in audit['allocation_trace'])

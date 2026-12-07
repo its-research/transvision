@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-10-21T19:00:03.845400+08:00",
+  "scope": "Remaining seed official_test original cache transport preparation only",
+  "seeds": [
+    {
+      "seed": 1337,
+      "receipt": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/A100-scorer-cache-package-seed1337-20261021.json",
+      "receipt_sha256": "f293ab2bee24e7e8dea95faa7a2a44e10ca2db2670a1e3c07ade0419b3c9229f",
+      "archive": {
+        "path": "/Volumes/Data/test/recover-before-fuse/v2v1337-A100-scorer-cache-20261021/official-test-cache.tar.gz",
+        "bytes": 104243813,
+        "sha256": "795665dc496d53cd1f0181a8974155fa9457635b6cbabc396282a8d585a2cf15"
+      },
+      "members": 7973,
+      "sequences": 9,
+      "source_detections": 235801,
+      "checkpoint_sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b",
+      "all_original_and_archive_member_bytes_verified": true
+    },
+    {
+      "seed": 3407,
+      "receipt": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/A100-scorer-cache-package-seed3407-20261021.json",
+      "receipt_sha256": "e57b9453e4e9d616dcc3a784c36ede705d339524a1b1fdc3f567e81c0b88b325",
+      "archive": {
+        "path": "/Volumes/Data/test/recover-before-fuse/v2v3407-A100-scorer-cache-20261021/official-test-cache.tar.gz",
+        "bytes": 92902688,
+        "sha256": "fb3a6803b43152e50c19f5890a098616b23f507d59b249d9e33f66a86aca34c2"
+      },
+      "members": 7973,
+      "sequences": 9,
+      "source_detections": 229832,
+      "checkpoint_sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3",
+      "all_original_and_archive_member_bytes_verified": true
+    }
+  ],
+  "total_archive_bytes": 197146501,
+  "total_member_files": 15946,
+  "GPU_tasks_created": false,
+  "scientific_acceptance": false,
+  "teacher_modified": false,
+  "existing_scorer_sources_unchanged": true,
+  "remaining_before_dispatch": [
+    "Seed-specific scorer and independent verifier binding: existing dispatched source explicitly pins seed2027; do not directly reuse it with another seed",
+    "Full source and metadata payload byte readback for each seed",
+    "Fresh resource and physical GPU intersection admission after existing tasks release resources",
+    "Applicable execution authorization and no automatic retry of failures"
+  ],
+  "next_action": "Prepare separate seed-bound entries and payloads without modifying dispatched seed2027 sources; qualify numerical outputs independently at original1e-4 after admitted execution."
+}

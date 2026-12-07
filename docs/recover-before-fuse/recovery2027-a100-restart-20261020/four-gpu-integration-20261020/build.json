@@ -1,0 +1,37 @@
+{
+  "parent_sha256": "1ba5db804588d18662a36bd7af20c2074d5875e1dcc283373bba801426409bf4",
+  "bootstrap_sha256": "678aae07de04d13db059f5fae8cf78926f60a23e2f12458b860d53b5019679c6",
+  "syntax_valid": true,
+  "changes": [
+    [
+      "for sequence in seqs:",
+      "for sequence in seqs[:1]:"
+    ],
+    [
+      "selected=[e for e in events if e['sequence_id']==sequence];",
+      "selected=[e for e in events if e['sequence_id']==sequence][:6];"
+    ],
+    [
+      "if receipt is not None:assert committed==len(selected) and comparison['full_original_factor_row_numeric_parity']",
+      "if receipt is not None:assert committed==len(selected)==6 and comparison['committed_rows']>0 and comparison['committed_original_factor_rows_numerically_verified']"
+    ],
+    [
+      "len(report['sequences'])==len(seqs)",
+      "len(report['sequences'])==1"
+    ],
+    [
+      "'all_46_sequences_7445_events_completed':complete",
+      "'all_46_sequences_7445_events_completed':False,'four_GPU_six_event_prefix_integration_completed':complete"
+    ],
+    [
+      "'rbf_final_refit_recovery_off_bound_full_train_candidate_v1'",
+      "'rbf_four_gpu_real_prefix_integration_v1'"
+    ],
+    [
+      "'scope':'full paired train, same final checkpoint and limits; event-boundary irreversible historical support; bound allocator only, independent recovery-off forest/state/metrics pending'",
+      "'scope':'integration only: first six real events of first sequence assigned to each rank; same frozen source/model/configuration/tolerance; not full replay or scientific acceptance'"
+    ]
+  ],
+  "input_model_budget_tolerances_unchanged": true,
+  "not_full_scientific_acceptance": true
+}

@@ -1,0 +1,68 @@
+{
+  "GT_manifest_sha256": "5f41ee10f1dd90c49187444ba9ed6825097b55bc7b697c0f8cbc7d31db34de24",
+  "projection": {
+    "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-official-test-v10-seed1337-independent-readback-20261005T054719904092Z/projection-frames",
+    "sha256": "5662c02a999eac83e8523f4cd0f483721fd49b2f5cfd19ea8bdf7471af42d61a"
+  },
+  "nominal_schedule": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/official_test-seed1337-delay0us-candidate.jsonl",
+    "sha256": "05689615a6705aaca38f057de22cf99a4857261cda1927560fd5664b1695a586"
+  },
+  "author_dataset_sources": {
+    "source_commit": "d3b9949499c8e68ea33060873bd1cb95b6d4d323",
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/eddyhkchiu/DMSTrack/d3b9949499c8e68ea33060873bd1cb95b6d4d323/V2V4Real/opencood/data_utils/datasets/basedataset.py",
+        "sha256": "d788e865ee0b2952ac917eb8a4f77f68181b68f38c87de0b43bbea8e4896f291",
+        "path": "/private/tmp/rbf-native-sequence-mapping-author-source-20261011/basedataset.py"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/eddyhkchiu/DMSTrack/d3b9949499c8e68ea33060873bd1cb95b6d4d323/V2V4Real/opencood/data_utils/datasets/late_fusion_dataset.py",
+        "sha256": "69a054c2722e5edd75aa16a59a4f9e0efc0b6a1ec1b36ce534d9a49d33bfc11b",
+        "path": "/private/tmp/rbf-native-sequence-mapping-author-source-20261011/late_fusion_dataset.py"
+      }
+    ],
+    "deployed": false
+  },
+  "author_exporter_sha256": "1a3c3b6c9afda4d66edcda9a9df790114376e39933fd960abb0551703cf623e5",
+  "native_seqmap_sha256": "840783eed9ab01cdd359015b03ef9b9ba0f867a1ab78882e7dd2d8323f8d1c5f",
+  "sequence_mapping_basis": "fixed_author_sorted_scenario_folders_and_scenario_index_export_not_length_only_inference",
+  "frame_mapping_basis": "fixed_author_sorted_yaml_timestamps_and_verified_source_ordinals",
+  "scene_to_native_sequence": {
+    "testoutput_CAV_data_2022-03-15-09-54-40_0": "0000",
+    "testoutput_CAV_data_2022-03-15-10-29-43_3": "0001",
+    "testoutput_CAV_data_2022-03-15-10-29-43_4": "0002",
+    "testoutput_CAV_data_2022-03-17-10-50-46_0": "0003",
+    "testoutput_CAV_data_2022-03-17-10-50-46_1": "0004",
+    "testoutput_CAV_data_2022-03-17-11-02-23_1": "0005",
+    "testoutput_CAV_data_2022-03-17-11-02-23_2": "0006",
+    "testoutput_CAV_data_2022-03-17-11-51-42_0": "0007",
+    "testoutput_CAV_data_2022-03-21-09-35-07_7": "0008"
+  },
+  "sequence_lengths": [
+    147,
+    114,
+    144,
+    198,
+    180,
+    310,
+    304,
+    221,
+    375
+  ],
+  "frames": 1993,
+  "sidecars": {
+    "frame_mapping.jsonl": {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-official-test-evaluation-sidecars-20261011/frame_mapping.jsonl",
+      "sha256": "318af260e5d0d2fb21618b13ffca2526d4ff6b4b5bb46440b93f32d527635c5e"
+    },
+    "world_to_ego.jsonl": {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-official-test-evaluation-sidecars-20261011/world_to_ego.jsonl",
+      "sha256": "ad63248af6d3b1b0375e8f8b129f7e836a1abfe87efd576a7fcb0bd2c2ed3adb"
+    }
+  },
+  "builder_sha256": "64bf0a67de5be2c3ea809491ac6252babf1c35c18cc9e9bc99d9d5ba087487f8",
+  "test_used_for_selection": false,
+  "real_predictions_bound": false,
+  "native_metrics_completed": false
+}

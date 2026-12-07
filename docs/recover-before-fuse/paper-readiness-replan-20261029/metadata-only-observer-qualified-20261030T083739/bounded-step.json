@@ -1,0 +1,31 @@
+{
+  "kind": "bounded_goal_step_evidence_v1",
+  "at": "2026-10-30T08:37:39.719721+08:00",
+  "classification": "progress_remove_monitor_database_scans_and_verified_live_advancement",
+  "reason": "原观察器会在缺少分母时自动逐表COUNT导致60秒超时；新增仅元数据观察器0.33秒返回，原完整收集/数值验收逻辑AST不变。实测0005已47405状态/组件105，rank2来源29246488603字节，现有进程活跃。",
+  "new_numeric_acceptance": false,
+  "new_numeric_run_started": false,
+  "new_source_transfer_started": false,
+  "new_qualified_sequences": 0,
+  "goal_complete": false,
+  "existing_remote_task_start_stop_restart_calls": 0,
+  "new_local_numerical_work": false,
+  "new_remote_numerical_work": false,
+  "completed_actions": [
+    "准备并实测不自动扫描数据库的只读观察器",
+    "核对完整收集和验收分支AST保持不变",
+    "刷新0005真实状态增长和rank2来源传输"
+  ],
+  "new_evidence": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/metadata-only-observer-qualified-20261030T083739/observer-scope-and-actual-result.json",
+      "bytes": 2114,
+      "sha256": "6f0e7fab3c446f16bec5aec0cccf9209cde71d7de12827033e230709f6c16a17"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/current-local-critical-observation-20261030T083658991830.json",
+      "bytes": 4101,
+      "sha256": "ffaaf63c86d58b0b209adbd6dda4ecaf3ac973272ca70c4da3fbfb38c40bce31"
+    }
+  ]
+}

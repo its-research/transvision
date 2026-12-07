@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-10-18T17:17:15.549997+00:00",
+  "state": {
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 137,
+    "Error": "",
+    "StartedAt": "2026-10-18T13:13:22.374176658Z",
+    "FinishedAt": "2026-10-18T17:13:22.485133836Z"
+  },
+  "limits": {
+    "CpusetCpus": "0",
+    "NanoCpus": 1000000000,
+    "Memory": 2147483648,
+    "MemorySwap": 2147483648
+  },
+  "CUDA": [
+    "CUDA_VISIBLE_DEVICES=",
+    "NVIDIA_VISIBLE_DEVICES=void"
+  ],
+  "disk_free": 50073239552,
+  "files": {
+    "supervision/guard/terminal.json": "{\n  \"policy_sha256\": \"e3f13616dda7c76b0f09090a40719953be084fc3984c99111279d9c75b19f18a\",\n  \"container_id\": \"cbec522542a96daac3b82cd86f56a596155bc8842075b37aed0b76af26281806\",\n  \"wall_seconds\": 14400,\n  \"deadline_unix\": 1792343602.374176,\n  \"scientific_acceptance\": false,\n  \"experiment_restarted\": false,\n  \"output_files_deleted_by_guard\": false,\n  \"action\": \"stopped_at_original_wall\",\n  \"checked_at\": \"2026-10-18T17:13:22.516419+00:00\",\n  \"final_state\": {\n    \"Status\": \"exited\",\n    \"Running\": false,\n    \"Paused\": false,\n    \"Restarting\": false,\n    \"OOMKilled\": false,\n    \"Dead\": false,\n    \"Pid\": 0,\n    \"ExitCode\": 137,\n    \"Error\": \"\",\n    \"StartedAt\": \"2026-10-18T13:13:22.374176658Z\",\n    \"FinishedAt\": \"2026-10-18T17:13:22.485133836Z\"\n  }\n}",
+    "supervision/supervisor-terminal.json": "{\n  \"scientific_acceptance\": false,\n  \"request_started\": true,\n  \"status\": \"container_terminal\",\n  \"outcome\": \"deadline_reached\",\n  \"container_id\": \"cbec522542a96daac3b82cd86f56a596155bc8842075b37aed0b76af26281806\",\n  \"final_state\": {\n    \"Status\": \"exited\",\n    \"Running\": false,\n    \"Paused\": false,\n    \"Restarting\": false,\n    \"OOMKilled\": false,\n    \"Dead\": false,\n    \"Pid\": 0,\n    \"ExitCode\": 137,\n    \"Error\": \"\",\n    \"StartedAt\": \"2026-10-18T13:13:22.374176658Z\",\n    \"FinishedAt\": \"2026-10-18T17:13:22.485133836Z\"\n  },\n  \"guard_PID\": 1226693,\n  \"checked_at\": \"2026-10-18T17:13:22.516448+00:00\"\n}"
+  },
+  "stage_logs": [
+    "{\"stage\": \"original_gzip_index_begin\", \"decoded_archive_bytes\": 121624934400, \"observed_at\": 1792329202.6521122, \"memory_current_bytes\": 17522688}",
+    "{\"decoded_archive_bytes\": 121624934400, \"index_points\": 7241, \"index_spacing_bytes\": 16777216, \"decoder_buffer_bytes\": 67108864, \"CRC_checks_enabled\": true, \"automatic_index_rebuild_disabled\": true, \"completed_scan_binding_sha256\": \"765a8bb49da9174a97a2d806616643bc8064b213b4adb6dbd9b6d34e5d611b30\", \"whole_process_memory_qualified\": false, \"real_large_SQLite_qualified\": false, \"random_read_buffered_prefetch_bypassed\": true, \"real_large_database_qualified\": false, \"stage\": \"original_gzip_index_complete\", \"observed_at\": 1792330574.174314, \"memory_current_bytes\": 323739648}",
+    "{\"stage\": \"original_member_full_SHA_begin\", \"bytes\": 70185304064, \"observed_at\": 1792330574.1765318, \"memory_current_bytes\": 323739648}",
+    "{\"stage\": \"original_member_full_SHA_complete\", \"sha256\": \"39440f7fe89882b6180e30a72d6262f32972779bd0990b8937f2c2e278213e3f\", \"observed_at\": 1792331527.2966866, \"memory_current_bytes\": 441180160}"
+  ],
+  "latest_logs": [
+    "{\"stage\": \"range_transport_activity\", \"bytes_received\": 994289423775, \"acceptance_proven\": false, \"observed_at\": 1792343572.6028318, \"memory_current_bytes\": 882552832}",
+    "{\"stage\": \"range_transport_activity\", \"bytes_received\": 995363165599, \"acceptance_proven\": false, \"observed_at\": 1792343585.9030077, \"memory_current_bytes\": 882991104}",
+    "{\"stage\": \"range_transport_activity\", \"bytes_received\": 996436907423, \"acceptance_proven\": false, \"observed_at\": 1792343599.899984, \"memory_current_bytes\": 882749440}"
+  ],
+  "outputs": {
+    "qualified/selected-source-pages.cache": 415051696
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "synthetic_equivalence_passed_cache_increase_not_admitted_as_remedy",
+  "profile_sha256": "5e6ded0cff69f2da33b8e80e80567a01cafafa94d003557ef5959cde581af10e",
+  "database_bytes": 169119744,
+  "tables": 240,
+  "rows_per_pass": 122880,
+  "full_row_passes_per_run": 2,
+  "cold_ABBA_runs": 4,
+  "baseline_mean_seconds": 9.944211438763887,
+  "candidate_mean_seconds": 9.856271328404546,
+  "verified_range_bytes_each_run": [
+    3387041555
+  ],
+  "verified_fetches_each_run": [
+    209
+  ],
+  "memory_peak_bytes": 1214705664,
+  "resource_contract": {
+    "CPU_affinity": [
+      2
+    ],
+    "CPU_quota": 1,
+    "RAM_bytes": 2147483648,
+    "swap_bytes": 0,
+    "wall_seconds": 240,
+    "network_disabled": true,
+    "CUDA_disabled": true
+  },
+  "original_member_retried": false,
+  "production_sources_changed": false,
+  "scientific_acceptance": false,
+  "inference": "This synthetic many-table case shows identical range traffic and only a small wall-time difference. It does not support treating the 128KiB SQLite cache as the demonstrated cause of the real four-hour timeout.",
+  "limitations": [
+    "Synthetic regular two-column tables lack the original witness payloads, indexes and 70GB page layout.",
+    "In-memory ranges do not measure actual network latency.",
+    "No reliable real-run ETA can be derived."
+  ],
+  "next_action": "Measure indexed/schema-heavy synthetic access and original retained log phase costs before preparing any real retry candidate.",
+  "evidence_files": {
+    "output/profile.json": "5e6ded0cff69f2da33b8e80e80567a01cafafa94d003557ef5959cde581af10e",
+    "output/terminal.json": "37fa24045bdca260b1c67b837ea8adf60ca7628c27a492b5a55b131002e1f06c",
+    "supervision/supervisor-terminal.json": "79cbfb1ba02139bdab88fc451cc850af227c935bca24b6e4f73d0f8a2d48882a",
+    "supervision/guard/terminal.json": "2ed624495539e38425b238da0a7a3ee5688fbc270bcaf8644616906a2ef6aa63",
+    "supervision/input-admission.json": "7dc9fc0050751d91e45761220d5c43e8fb3145ac47a5408f4d2e785371e0975e"
+  }
+}

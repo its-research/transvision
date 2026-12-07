@@ -1,0 +1,209 @@
+{
+  "at": "2026-10-31T18:24:04.546693+08:00",
+  "actual_started": "2026-10-31T17:39:24.642928+08:00",
+  "before": {
+    "at": "2026-10-31T18:23:59.495028+08:00",
+    "monotonic": 37637.275534541,
+    "processes": [
+      {
+        "PID": 17833,
+        "created": 1793439564.607865,
+        "CPU_seconds": 9.64968064,
+        "RSS_bytes": 10338304,
+        "status": "sleeping"
+      },
+      {
+        "PID": 18584,
+        "created": 1793439720.248773,
+        "CPU_seconds": 1308.968701952,
+        "RSS_bytes": 234225664,
+        "status": "running"
+      }
+    ]
+  },
+  "after": {
+    "at": "2026-10-31T18:24:04.511827+08:00",
+    "monotonic": 37642.292238791,
+    "processes": [
+      {
+        "PID": 17833,
+        "created": 1793439564.607865,
+        "CPU_seconds": 9.64968064,
+        "RSS_bytes": 10338304,
+        "status": "sleeping"
+      },
+      {
+        "PID": 18584,
+        "created": 1793439720.248773,
+        "CPU_seconds": 1312.30971904,
+        "RSS_bytes": 234242048,
+        "status": "running"
+      }
+    ]
+  },
+  "files": [
+    {
+      "name": "actual-start.json",
+      "bytes": 2927,
+      "mtime": "2026-10-31T17:39:24.643140+08:00",
+      "value": {
+        "at": "2026-10-31T17:39:24.642928+08:00",
+        "PID": 17833,
+        "entry_sha256": "3722c5e7e834c70e02232000a382d2f7e680c01eb2a1b0f3a36dc54c4c23bb81",
+        "scope": "local_lossless_storage_only",
+        "source_original_stat_identities": {
+          "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/audit.jsonl": [
+            16777244,
+            7577667,
+            1093564638,
+            1793383135233140805,
+            1793383135233140805
+          ],
+          "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/plan.json": [
+            16777244,
+            7577672,
+            18646,
+            1793383143236284602,
+            1793383143236284602
+          ],
+          "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/predictions.jsonl": [
+            16777244,
+            7577673,
+            60004254,
+            1793383143728678422,
+            1793383143728678422
+          ],
+          "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/receipt.json": [
+            16777244,
+            7577674,
+            843,
+            1793383143858035561,
+            1793383143858035561
+          ],
+          "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/resources.json": [
+            16777244,
+            7577675,
+            53709,
+            1793383143877527269,
+            1793383143877527269
+          ],
+          "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/sequence-0.sqlite": [
+            16777244,
+            7577676,
+            21098000384,
+            1793383554860226804,
+            1793383554860226804
+          ],
+          "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/timings.json": [
+            16777244,
+            7577734,
+            7659,
+            1793383691841272206,
+            1793383691841272206
+          ]
+        },
+        "output_root": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-six-lossless-storage-preparation-20261031/sequence0001/attempt-once",
+        "numeric_execution": false,
+        "automatic_retry": false
+      }
+    },
+    {
+      "name": "lossless-compaction-start.json",
+      "bytes": 896,
+      "mtime": "2026-10-31T17:42:00.248467+08:00",
+      "value": {
+        "at": "2026-10-31T17:42:00.248332+08:00",
+        "args": [
+          "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/tools/event_track_v2x/compact_teacher_database.py",
+          "--source",
+          "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/sequence-0.sqlite",
+          "--source-sha256",
+          "432194dc173e0209216056090b0cb2d4f777b2cac0d41e35e9cfe405d33dfbc5",
+          "--destination",
+          "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-six-lossless-storage-preparation-20261031/sequence0001/attempt-once/sequence0001.compact.sqlite",
+          "--max-output-bytes",
+          "42196000768",
+          "--min-free-bytes",
+          "8589934592"
+        ]
+      }
+    },
+    {
+      "name": "lossless-compaction.stderr.log",
+      "bytes": 0,
+      "mtime": "2026-10-31T17:42:00.248546+08:00"
+    },
+    {
+      "name": "lossless-compaction.stdout.log",
+      "bytes": 62497,
+      "mtime": "2026-10-31T18:23:58.105745+08:00",
+      "tail": "t_bytes\": 1678979072}\n{\"stage\": \"compact_witnesses\", \"rows\": 18700, \"output_bytes\": 1679929344}\n{\"stage\": \"compact_witnesses\", \"rows\": 18800, \"output_bytes\": 1680982016}\n{\"stage\": \"compact_witnesses\", \"rows\": 18900, \"output_bytes\": 1681989632}\n{\"stage\": \"compact_witnesses\", \"rows\": 19000, \"output_bytes\": 1682976768}\n{\"stage\": \"compact_witnesses\", \"rows\": 19100, \"output_bytes\": 1684033536}\n{\"stage\": \"compact_witnesses\", \"rows\": 19200, \"output_bytes\": 1685057536}\n{\"stage\": \"compact_witnesses\", \"rows\": 19300, \"output_bytes\": 1686175744}\n{\"stage\": \"compact_witnesses\", \"rows\": 19400, \"output_bytes\": 1687207936}\n{\"stage\": \"compact_witnesses\", \"rows\": 19500, \"output_bytes\": 1688424448}\n{\"stage\": \"compact_witnesses\", \"rows\": 19600, \"output_bytes\": 1689911296}\n{\"stage\": \"compact_witnesses\", \"rows\": 19700, \"output_bytes\": 1690685440}\n{\"stage\": \"compact_witnesses\", \"rows\": 19800, \"output_bytes\": 1691435008}\n{\"stage\": \"compact_witnesses\", \"rows\": 19900, \"output_bytes\": 1692004352}\n{\"stage\": \"compact_witnesses\", \"rows\": 20000, \"output_bytes\": 1692852224}\n{\"stage\": \"compact_witnesses\", \"rows\": 20100, \"output_bytes\": 1693765632}\n{\"stage\": \"compact_witnesses\", \"rows\": 20200, \"output_bytes\": 1694539776}\n{\"stage\": \"compact_witnesses\", \"rows\": 20300, \"output_bytes\": 1695748096}\n{\"stage\": \"compact_witnesses\", \"rows\": 20400, \"output_bytes\": 1697062912}\n{\"stage\": \"compact_witnesses\", \"rows\": 20500, \"output_bytes\": 1698439168}\n{\"stage\": \"compact_witnesses\", \"rows\": 20600, \"output_bytes\": 1699852288}\n{\"stage\": \"compact_witnesses\", \"rows\": 20700, \"output_bytes\": 1701273600}\n{\"stage\": \"compact_witnesses\", \"rows\": 20800, \"output_bytes\": 1702768640}\n{\"stage\": \"compact_witnesses\", \"rows\": 20900, \"output_bytes\": 1704259584}\n{\"stage\": \"compact_witnesses\", \"rows\": 21000, \"output_bytes\": 1706041344}\n{\"stage\": \"compact_witnesses\", \"rows\": 21100, \"output_bytes\": 1707692032}\n{\"stage\": \"compact_witnesses\", \"rows\": 21200, \"output_bytes\": 1709404160}\n{\"stage\": \"compact_witnesses\", \"rows\": 21300, \"output_bytes\": 1711222784}\n{\"stage\": \"compact_witnesses\", \"rows\": 21400, \"output_bytes\": 1712934912}\n{\"stage\": \"compact_witnesses\", \"rows\": 21500, \"output_bytes\": 1714589696}\n{\"stage\": \"compact_witnesses\", \"rows\": 21600, \"output_bytes\": 1716334592}\n{\"stage\": \"compact_witnesses\", \"rows\": 21700, \"output_bytes\": 1718063104}\n{\"stage\": \"compact_witnesses\", \"rows\": 21800, \"output_bytes\": 1719902208}\n{\"stage\": \"compact_witnesses\", \"rows\": 21900, \"output_bytes\": 1721745408}\n{\"stage\": \"compact_witnesses\", \"rows\": 22000, \"output_bytes\": 1723555840}\n{\"stage\": \"compact_witnesses\", \"rows\": 22100, \"output_bytes\": 1725562880}\n{\"stage\": \"compact_witnesses\", \"rows\": 22200, \"output_bytes\": 1727434752}\n{\"stage\": \"compact_witnesses\", \"rows\": 22300, \"output_bytes\": 1729519616}\n{\"stage\": \"compact_witnesses\", \"rows\": 22400, \"output_bytes\": 1731739648}\n{\"stage\": \"compact_witnesses\", \"rows\": 22500, \"output_bytes\": 1733869568}\n{\"stage\": \"compact_witnesses\", \"rows\": 22600, \"output_bytes\": 1735979008}\n{\"stage\": \"compact_witnesses\", \"rows\": 22700, \"output_bytes\": 1738080256}\n{\"stage\": \"compact_witnesses\", \"rows\": 22800, \"output_bytes\": 1740161024}\n{\"stage\": \"compact_witnesses\", \"rows\": 22900, \"output_bytes\": 1742061568}\n{\"stage\": \"compact_witnesses\", \"rows\": 23000, \"output_bytes\": 1743433728}\n{\"stage\": \"compact_witnesses\", \"rows\": 23100, \"output_bytes\": 1744822272}\n{\"stage\": \"compact_witnesses\", \"rows\": 23200, \"output_bytes\": 1746313216}\n{\"stage\": \"compact_witnesses\", \"rows\": 23300, \"output_bytes\": 1747820544}\n"
+    },
+    {
+      "name": "original7-source-full-SHA-readback.json",
+      "bytes": 3015,
+      "mtime": "2026-10-31T17:42:00.248297+08:00",
+      "value": {
+        "at": "2026-10-31T17:42:00.247921+08:00",
+        "files": [
+          {
+            "archive_member": "rank-1/0001/audit.jsonl",
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/audit.jsonl",
+            "bytes": 1093564638,
+            "sha256": "4946749f7775c43cb68a6f01d5bdf901049dca54c1e8c309aed9f58dfe011f3b"
+          },
+          {
+            "archive_member": "rank-1/0001/plan.json",
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/plan.json",
+            "bytes": 18646,
+            "sha256": "b8864f1f91de54449c23827650aa68f3ce32acef568384a220a5784500ffa517"
+          },
+          {
+            "archive_member": "rank-1/0001/predictions.jsonl",
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/predictions.jsonl",
+            "bytes": 60004254,
+            "sha256": "08d2a32a5e536a3614ae984944f9e8835da0edbb4e5bd30fe7302e30e9980dc3"
+          },
+          {
+            "archive_member": "rank-1/0001/receipt.json",
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/receipt.json",
+            "bytes": 843,
+            "sha256": "34b017c47e0213537270063b80c54a6ffc6a197fa16b57f0cc3f30d4ff39425a"
+          },
+          {
+            "archive_member": "rank-1/0001/resources.json",
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/resources.json",
+            "bytes": 53709,
+            "sha256": "dc57c8f810519c3b19598688cf38c621aff88de9349943e5d8450f4d6aada5b2"
+          },
+          {
+            "archive_member": "rank-1/0001/sequence-0.sqlite",
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/sequence-0.sqlite",
+            "bytes": 21098000384,
+            "sha256": "432194dc173e0209216056090b0cb2d4f777b2cac0d41e35e9cfe405d33dfbc5"
+          },
+          {
+            "archive_member": "rank-1/0001/timings.json",
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-local-rank1-source-materialization-20261031/attempt-once/original/rank-1/0001/timings.json",
+            "bytes": 7659,
+            "sha256": "8dcfee0ab04621597609177a1af5438fa94001b6da4c5b65f8d056d96adf0b74"
+          }
+        ],
+        "all7_SHA_equal": true
+      }
+    },
+    {
+      "name": "sequence0001.compact.sqlite",
+      "bytes": 1747820544,
+      "mtime": "2026-10-31T18:23:57.475718+08:00"
+    },
+    {
+      "name": "sequence0001.compact.sqlite-journal",
+      "bytes": 1038824,
+      "mtime": "2026-10-31T18:24:04.480299+08:00"
+    }
+  ],
+  "read_only": true,
+  "scope": "lossless_storage_only",
+  "wall_seconds": 2679.903766
+}

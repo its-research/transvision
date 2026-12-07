@@ -1,0 +1,25 @@
+{
+  "candidate": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/score_cache_CUDA_core_uuid_fixed_20261021.py",
+  "sha256": "fe9c908e4c9c909f61e75415d7c61c370c02c81c4da67c7d74284a0361ab81f1",
+  "checks": [
+    "unprefixed_CUDA_UUID",
+    "permuted_logical_device_order",
+    "prefixed_UUID",
+    "wrong_physical_GPU_rejected",
+    "duplicate_device_rejected",
+    "missing_device_rejected",
+    "duplicate_contract_rejected",
+    "text_byte_disagreement_rejected",
+    "malformed_text_rejected"
+  ],
+  "scoring_body_byte_identical": true,
+  "actual_GPU_execution_tested": false,
+  "root_cause_source": "https://raw.githubusercontent.com/pytorch/pytorch/v2.6.0/torch/csrc/cuda/Module.cpp",
+  "source_lines": [
+    895,
+    940
+  ],
+  "failed_task": "df06f22b33a641a288b49104b4df266a",
+  "remote_observed_raw_UUID_not_recorded": true,
+  "automatic_retry": false
+}

@@ -1,0 +1,262 @@
+{
+  "workers": [
+    {
+      "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "18abed2123c14d63ac411ec7ea6ba611",
+        "last_iteration": 0,
+        "name": "teacher3407-teacher3407-jumps-once-20261029-replace",
+        "running_time": 161204000
+      },
+      "queues": [
+        {
+          "id": "f599c282a8a848d1a0c8d47519a679c3",
+          "name": "GPU8-3090",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:41.347465+00:00",
+      "last_report_time": "2026-10-31T11:13:41.347465+00:00"
+    },
+    {
+      "id": "10.100.34.27-3090:gpu0,1,2,3",
+      "task": null,
+      "queues": [
+        {
+          "id": "a42b106a00ce4ac09a42454df7541e89",
+          "name": "GPU4-3090",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:25.714693+00:00",
+      "last_report_time": "2026-10-31T11:13:25.714693+00:00"
+    },
+    {
+      "id": "10.100.34.26-V100:gpu4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "3925e906ce484620a941e6ccedc4bdbd",
+          "name": "GPU4-V100",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:22.151696+00:00",
+      "last_report_time": "2026-10-31T11:13:22.151696+00:00"
+    },
+    {
+      "id": "10.100.34.27-3090:gpu4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "a42b106a00ce4ac09a42454df7541e89",
+          "name": "GPU4-3090",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:33.282641+00:00",
+      "last_report_time": "2026-10-31T11:13:33.282641+00:00"
+    },
+    {
+      "id": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "afc10238648c40808d68ea5b52c20c2a",
+          "name": "GPU8-V100",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:18.234190+00:00",
+      "last_report_time": "2026-10-31T11:13:18.234190+00:00"
+    },
+    {
+      "id": "10.100.35.121-L40S:gpu0,1,2",
+      "task": null,
+      "queues": [
+        {
+          "id": "8d0f8b54037249eeb0f1cc70cbfe73ab",
+          "name": "GPU3-L40S",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:22.722226+00:00",
+      "last_report_time": "2026-10-31T11:13:22.722226+00:00"
+    },
+    {
+      "id": "10.100.34.130-5090:gpu0,1,2,3",
+      "task": {
+        "id": "413f78b9f6214903b45e0b4ca00cc039",
+        "last_iteration": 16,
+        "name": "train_19cls_yolo26s-sem-960_datav3_20261027",
+        "running_time": 378268000
+      },
+      "queues": [
+        {
+          "id": "5a84454c072349069e7b61af38637c6d",
+          "name": "GPU4-5090",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:39.990952+00:00",
+      "last_report_time": "2026-10-31T11:13:39.990952+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 70,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 273781000
+      },
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "next_task": {
+            "id": "fdd46a65496440d592918546c23cd2c3",
+            "name": "ebike-fisheye-det-960-non-matmul-20261027"
+          },
+          "num_tasks": 1
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:18.621793+00:00",
+      "last_report_time": "2026-10-31T11:13:18.621793+00:00"
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "task": null,
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:32.110192+00:00",
+      "last_report_time": "2026-10-31T11:13:32.110192+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": null,
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:45.731132+00:00",
+      "last_report_time": "2026-10-31T11:13:45.731132+00:00"
+    },
+    {
+      "id": "clearml-services",
+      "task": null,
+      "queues": [
+        {
+          "id": "85707f0acbd04a4d95b49202474866b3",
+          "name": "services",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:31.499165+00:00",
+      "last_report_time": "2026-10-31T11:13:31.499165+00:00"
+    },
+    {
+      "id": "10.100.34.130-5090:gpu4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "5a84454c072349069e7b61af38637c6d",
+          "name": "GPU4-5090",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:27.818893+00:00",
+      "last_report_time": "2026-10-31T11:13:27.818893+00:00"
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:26.057480+00:00",
+      "last_report_time": "2026-10-31T11:13:26.057480+00:00"
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "9f096a047a6c426fae3650186aebd8ff",
+          "name": "GPU8-2080ti",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:29.165204+00:00",
+      "last_report_time": "2026-10-31T11:13:29.165204+00:00"
+    },
+    {
+      "id": "10.100.34.26-V100:gpu0,1,2,3",
+      "task": null,
+      "queues": [
+        {
+          "id": "3925e906ce484620a941e6ccedc4bdbd",
+          "name": "GPU4-V100",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:21.480994+00:00",
+      "last_report_time": "2026-10-31T11:13:21.480994+00:00"
+    },
+    {
+      "id": "10.100.35.121-L40S:gpu3,4,5",
+      "task": null,
+      "queues": [
+        {
+          "id": "8d0f8b54037249eeb0f1cc70cbfe73ab",
+          "name": "GPU3-L40S",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:25.254058+00:00",
+      "last_report_time": "2026-10-31T11:13:25.254058+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 79,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 361992000
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:44.750807+00:00",
+      "last_report_time": "2026-10-31T11:13:44.750807+00:00"
+    },
+    {
+      "id": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "e02ffdb014bd40469d9df9d24d5c0138",
+          "name": "GPU8-5090",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-31T11:13:17.094792+00:00",
+      "last_report_time": "2026-10-31T11:13:17.094792+00:00"
+    }
+  ]
+}

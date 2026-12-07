@@ -1,0 +1,107 @@
+{
+  "at": "2026-10-30T10:34:03.807793+08:00",
+  "mode": "baseline",
+  "phase": "numeric",
+  "frozen_result": {
+    "kind": "rbf_independent_exclusive_teacher_raw_probe_numeric_checks_v1_compact_storage_v2",
+    "database_sha256": "6fa8f386718155f26b7f5e1605633bd9f62cd7cd851285bbdc90830921ec04f9",
+    "events": 20,
+    "labels": 17307,
+    "actual_selected_operations": 2247,
+    "actual_selected_charged_steps": 4821,
+    "operation_kinds": {
+      "covered_history_suffix_proposal": 14401,
+      "recoverable_prefix_refinement": 2478,
+      "covered_frontier_completion_proposal": 428
+    },
+    "unique_raw_witnesses": 2429,
+    "max_abs_error": 1.7763568394002505e-15,
+    "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+    "all_18_features_and_signed_targets_independently_recomputed": true,
+    "all_probe_operations_and_charged_steps_reconstructed": true,
+    "actual_dataset_and_full_causal_trajectory_accepted": false,
+    "full_real_teacher_target_admission": false,
+    "learned_Stage2_complete": false,
+    "paper_performance_complete": false,
+    "formal_interval_certificate": false,
+    "atol": 1e-08,
+    "rtol": 1e-08,
+    "elapsed_seconds": 256.26679416699335
+  },
+  "full_original_oracle_returned": true,
+  "historical_differences": {
+    "elapsed_seconds": {
+      "actual": 256.26679416699335,
+      "historical": 371.33430169400526
+    },
+    "max_abs_error": {
+      "actual": 1.7763568394002505e-15,
+      "historical": 2.0816681711721685e-16
+    }
+  },
+  "timings": {
+    "legacy_payload": {
+      "calls": 51921,
+      "inclusive_wall_seconds": 32.349286279059015,
+      "inclusive_CPU_seconds": 13.399881000001091
+    },
+    "canonical": {
+      "calls": 51921,
+      "inclusive_wall_seconds": 14.62822663015686,
+      "inclusive_CPU_seconds": 13.069863000000328
+    },
+    "root_verify": {
+      "calls": 34614,
+      "inclusive_wall_seconds": 89.30346682004165,
+      "inclusive_CPU_seconds": 79.61920699999942
+    },
+    "snapshot": {
+      "calls": 34614,
+      "inclusive_wall_seconds": 105.29916807252448,
+      "inclusive_CPU_seconds": 93.77558499999967
+    },
+    "decision": {
+      "calls": 34614,
+      "inclusive_wall_seconds": 49.50506168452557,
+      "inclusive_CPU_seconds": 43.81421900000094
+    },
+    "operation_result": {
+      "calls": 17307,
+      "inclusive_wall_seconds": 25.61406241869554,
+      "inclusive_CPU_seconds": 22.51949400000086
+    }
+  },
+  "structural": {
+    "proof": {
+      "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+      "generated_method_source_sha256": "de37abc05b889d1564c18d4f3a1dcfa8125059271604cf382b992bccb33e3c2b",
+      "repeated_ancestor_parse_sites": 2,
+      "current_parse_sites": 1,
+      "added_per_tree_parse_map": 1,
+      "reverse_transform_full_AST_equals_original": true,
+      "original_assert_count": 12,
+      "candidate_assert_count": 12,
+      "all_numeric_expressions_and_traversal_statements_unchanged": true
+    },
+    "lexical_proof": {
+      "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+      "reverse_transform_full_AST_equals_original": true,
+      "original_assert_count": 12,
+      "candidate_assert_count": 12,
+      "original_globals_mutated": false,
+      "per_tree_checks_skipped": false,
+      "numeric_results_cached": false
+    },
+    "trees": {
+      "tree_verifications_started": 34614,
+      "tree_verifications_completed": 34614,
+      "prefix_rows": 11464004
+    },
+    "lexical_cache_enabled": false,
+    "phase": "numeric",
+    "lexical_cache_stats": null
+  },
+  "labels": 17307,
+  "wall_seconds": 256.41884545900393,
+  "CPU_seconds": 209.969109
+}

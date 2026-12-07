@@ -1,0 +1,23 @@
+{
+  "cases": [
+    "all five in original order",
+    "reject runtime_raw_cache203_context exception",
+    "reject structure exception",
+    "reject causal exception",
+    "reject fresh_state exception",
+    "reject conditional_action_search exception",
+    "reject runtime_raw_cache203_context coverage",
+    "reject structure coverage",
+    "reject causal coverage",
+    "reject fresh_state coverage",
+    "reject conditional_action_search coverage",
+    "unchanged frozen source imports and original tolerances"
+  ],
+  "passed": 12,
+  "source_sha256": {
+    "semantic_sequence_adapter_candidate.py": "1a49975ee0ae4aa864298c9900b20cd7688299a4603ed00dc49d40999dccabee",
+    "load_frozen_semantic_oracles_candidate.py": "7dec9a4daee80c180a48aa89a97e5bb789c3ed7b98d3bd68e45c772f06fc6f21"
+  },
+  "scope": "orchestration controls and frozen imports only; no real database semantics",
+  "real_semantic_database_audits": 0
+}

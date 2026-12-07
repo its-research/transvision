@@ -1,0 +1,105 @@
+{
+  "at": "2026-10-27T04:58:24.616799+08:00",
+  "authorization": {
+    "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/cuda-runtime-gate-package-20261024/ubuntu26-2-entry/cuda-host-transfer-fix/authorized-attempt-20261025/human-authorization.json",
+    "sha256": "227bdf7762d11e3eafb73d94d8065e902b778af6b784a482eb740b75f38d4302",
+    "one_retry_already_authorized": true,
+    "resource_admission_still_required": true,
+    "consumed_by_this_check": false
+  },
+  "contract": {
+    "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-runtime-restoration-20261024/ubuntu26-2-eight-card/memory-diagnostic-candidate/original-loader-memory-and-RNG-contract-audit-20261025.json",
+    "sha256": "e4f2eb780dc5a8fe674c05c039a3bc02f916608cfcb3460214e05382e3171c41",
+    "source_pins_full_SHA_reverified": 4,
+    "world_size": 8,
+    "per_rank_batch": 6,
+    "workers_per_rank": 24,
+    "prefetch": 2
+  },
+  "ClearML_readonly_workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "task": null,
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "cf529ba944c04448bb371e1b45a98a7c",
+        "last_iteration": 0,
+        "name": "teacher3407 full46 independent numeric A100 four CPU lanes 20261026",
+        "running_time": 24572000
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "9f096a047a6c426fae3650186aebd8ff",
+          "name": "GPU8-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "3485ee95b7bf4412b4cba8f957cf7629",
+        "last_iteration": 0,
+        "name": "sam3_infer_roadnet_zjk_fisheye2_20261026",
+        "running_time": 49180000
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "eight_card_A100_worker_null_task_is_not_physical_idle": true,
+  "A100_gpu0_3_reserved_by_teacher": "cf529ba944c04448bb371e1b45a98a7c",
+  "A100_gpu4_7_other_user_task": "3485ee95b7bf4412b4cba8f957cf7629",
+  "original_workload_sufficient_RAM_admitted": false,
+  "minimum_sufficient_RAM_known": false,
+  "no_worker_configuration_changed": true,
+  "probe_or_retry_submitted": false,
+  "next": "Preserve unused conditional retry authorization. Require genuinely nonoverlapping8GPU binding and a sufficient-memory contract or independently qualified allocation/layout optimization with original RNG/prefetch/192workers semantics. Do not infer400GB physical demand from summed RSS."
+}

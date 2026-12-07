@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-10-15T15:11:54.275054+00:00",
+  "task": "5cad8b74387e4fe0ac021b3685a54200",
+  "status": "completed",
+  "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+  "container_image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+  "resource_arguments": {
+    "--memory": "2g",
+    "--memory-swap": "2g",
+    "--cpus": "1"
+  },
+  "container_keys": [
+    "image",
+    "arguments",
+    "setup_shell_script"
+  ],
+  "execution_keys": [
+    "test_split",
+    "parameters",
+    "model_desc",
+    "model_labels",
+    "artifacts",
+    "queue"
+  ],
+  "source_sha256": "1f26f1e31fec070f8b47daa1929d575d4e59e677ec271d126e7c9a5ca5ed9264",
+  "historical_CPU_probe_only": true,
+  "process_namespace_sharing_qualified_by_this_probe": false,
+  "no_task_mutation": true
+}

@@ -1,0 +1,82 @@
+{
+  "checked_at_utc": "2026-10-08T04:10:07.393616+00:00",
+  "task_id": "bb9fb313fca94978973795cb3fd327e0",
+  "status": "queued",
+  "artifacts": [],
+  "new_task_output_empty": true,
+  "same_original_plan_script_docker": true,
+  "world_size": 8,
+  "queue": {
+    "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+    "name": "GPU8-A100",
+    "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+    "created": "2026-04-22 01:33:57.232000+00:00",
+    "tags": [
+      "force_workers:off"
+    ],
+    "system_tags": [],
+    "entries": [
+      {
+        "task": "bb9fb313fca94978973795cb3fd327e0",
+        "added": "2026-10-08 04:09:36.390000+00:00"
+      }
+    ],
+    "metadata": {}
+  },
+  "A100_workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "next_task": {
+            "id": "bb9fb313fca94978973795cb3fd327e0",
+            "name": "RBF seed2027 authorized exact-original 8xA100 rerun 20261008"
+          },
+          "num_tasks": 1
+        }
+      ],
+      "last_activity_time": "2026-10-08 04:09:51.730404+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "178d14e808504f8cabff65223939c38a",
+        "name": "RBF final-refit recovery-off bound full-train seed3407 09559aef272200a4",
+        "running_time": 270635000,
+        "last_iteration": 0
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-08 04:09:44.324598+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "2a57ddaf3ea64a65b832a7025f3b66ad",
+        "name": "RBF final-refit recovery-off bound full-train seed1337 d3a7475f14a53484",
+        "running_time": 270752000,
+        "last_iteration": 0
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-08 04:09:53.930256+00:00"
+    }
+  ],
+  "new_output_must_bind_new_task_id": true,
+  "old_registered_output_not_promoted": true,
+  "independent_full_readback_required": true,
+  "accepted": false
+}

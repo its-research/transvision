@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-10-16T00:38:47.129483+00:00",
+  "status": "three_cold_baseline_layer_timings_verified",
+  "source_profile_sha256": "f778ea7c4adb98f8a4cccd244f38fa005855f0c4b7ac4770ad82d478ecdd3269",
+  "baseline_mean_wall_seconds": 3.453005893776814,
+  "mean_inclusive_layer_timings": {
+    "range_read_calls": 1058,
+    "range_read_seconds": 0.5197264347225428,
+    "range_block_calls": 1134,
+    "range_block_seconds": 0.4440689270074169,
+    "fetch_calls": 45,
+    "fetch_seconds": 0.0908739718918999,
+    "SHA_calls": 45,
+    "SHA_seconds": 0.3517176043242216,
+    "gzip_seek_calls": 78,
+    "gzip_seek_seconds": 0.0010635598252216976,
+    "gzip_read_calls": 78,
+    "gzip_read_seconds": 3.1337863824640713
+  },
+  "derived_gzip_read_minus_nested_range_read_seconds": 2.6140599477415285,
+  "timer_semantics": "gzip_read includes range_read; range_read includes block lookup, SHA and fetch. Do not add inclusive times. The subtraction is an aggregate remainder, not a zlib-only profiler.",
+  "real_failed_run_index": {
+    "decoded_archive_bytes": 121624934400,
+    "index_points": 7241,
+    "spacing_bytes": 16777216,
+    "index_point_cap": 8194,
+    "source_log_sha256": "ee2c6510787d483ebd8ff6142c61bee8f8e93b1f9f265399847ce98af6feebae"
+  },
+  "limitations": [
+    "Synthetic in-memory fetch cannot estimate real network time.",
+    "Synthetic layout cannot prove original70GB hot path.",
+    "7241 registered index points leave limited room under existing8194 cap; do not blindly densify index."
+  ],
+  "next_measurement": "Rebalance compressed/decoded payload caches while retaining128MiB aggregate cap across indexed and many-table layouts.",
+  "real_input_retried": false,
+  "scientific_acceptance": false,
+  "real_retry_ready": false,
+  "ETA_seconds": null
+}

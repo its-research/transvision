@@ -1,0 +1,28 @@
+{
+  "original_sha256": "d5f07e3e54f3c80c823bdf4a52ac6845e80eba82f2b0c85553cb0c8db2569ec8",
+  "candidate_sha256": "28b22886b7d135f3e9eb975b1650d60eb1818d111d8f0903101c7d050aa67e31",
+  "scope": "only raw observation cache lifetime after completed output batch",
+  "frozen_deployed_sources_changed": false,
+  "batch": 64,
+  "all_rows": true,
+  "algorithm_budget_changed": false,
+  "GPU_numeric_qualified": false,
+  "remote_executed": false,
+  "approval_pending": true,
+  "software_fixture_check": {
+    "rows": 6,
+    "original_context_and_supervision_fields_exact": true,
+    "fixture_builders_extracted_without_test_functions": true,
+    "checker_sha256": "1fb3405e1393b6189ada5d6ba84199a7a8ba608eeef5767ea0cf468ac9ceed85",
+    "full_real_row_parity": false,
+    "GPU_parity": false
+  },
+  "remaining": [
+    "actual largest-shard memory with batch cache release",
+    "full CUDA output independent float64 audit",
+    "explicit authorization for changed producer execution"
+  ],
+  "CPU_fixture_logits_evidence": "batch-cache-release-CPU-logits-fixture.json",
+  "CPU_bitwise_logits_equal_cases": 54,
+  "actual_memory_probe_candidate": "probe_full_row_shard_memory_batch_cache_candidate.py"
+}

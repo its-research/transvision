@@ -76,6 +76,9 @@ class ExclusiveWitnessTeacher(ExclusiveCompletionTeacher):
         self._witness_peak_raw_encoding_bytes = max(self._witness_peak_raw_encoding_bytes, len(raw))
         return digest
 
+    def _probe_after_bound(self, kernel, scope, fallback):
+        return decision_bound(kernel, kernel._mass(), scope, fallback)['risk_bound']
+
     def _probe_uncached(self, record, state):
         # The original probe executor, bound calculation, budget and rollback
         # remain unchanged. Only raw SQL snapshots bracket the operation.
@@ -89,8 +92,8 @@ class ExclusiveWitnessTeacher(ExclusiveCompletionTeacher):
         try:
             done, limited = self._execute_allocation_work(kernel, operation, state['decision_us'],
                                                          state['prefix_count'], state['frontier_count'])
-            after_bound = decision_bound(kernel, kernel._mass(), state['scopes'][component],
-                                         state['contexts'][component]['fallback'])['risk_bound']
+            after_bound = self._probe_after_bound(kernel, state['scopes'][component],
+                                                 state['contexts'][component]['fallback'])
             target = state['weights'][component] * (record['model_bound_before'] - after_bound) / max(1, done)
             after = self._snapshot(kernel)
             result = dict(target=target, model_bound_after=after_bound,

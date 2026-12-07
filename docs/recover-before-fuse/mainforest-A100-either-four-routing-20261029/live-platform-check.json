@@ -1,0 +1,324 @@
+{
+  "at": "2026-10-29T08:03:07.804020+08:00",
+  "workers": [
+    {
+      "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "last_activity_time": "2026-10-29T00:02:38.284406+00:00",
+      "task": {
+        "id": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+        "last_iteration": 0,
+        "name": "teacher3407 repaired observable payload-cache remaining45 on3090 whole host",
+        "running_time": 35640000
+      },
+      "queues": [
+        {
+          "id": "f599c282a8a848d1a0c8d47519a679c3",
+          "name": "GPU8-3090",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "last_activity_time": "2026-10-29T00:02:49.341557+00:00",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 18,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 60748000
+      },
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_activity_time": "2026-10-29T00:02:44.034640+00:00",
+      "task": null,
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_activity_time": "2026-10-29T00:03:01.733289+00:00",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 37,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 148955000
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "teacher3407": {
+    "task_id": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+    "status": "in_progress",
+    "started": "2026-10-28 14:09:03.833000+00:00",
+    "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+    "artifacts": [
+      {
+        "name": "resource-admission",
+        "size": 1775,
+        "sha256": "b573a595b41acd3b7847ecdcea60f856883f401cd7c7f4cafb850d5d45fe6c94"
+      }
+    ],
+    "recent_structured_logs": [
+      {
+        "timestamp": 1793232251038,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0000",
+          "wall_seconds": 35580.427477939054,
+          "CPU_seconds": 35571.850000000006,
+          "RSS_bytes": 681775104,
+          "log_bytes": 1252,
+          "last_log_write_epoch": 1793231073.5244899
+        }
+      },
+      {
+        "timestamp": 1793232245962,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0004",
+          "wall_seconds": 35580.435831872746,
+          "CPU_seconds": 35571.52,
+          "RSS_bytes": 671240192,
+          "log_bytes": 1252,
+          "last_log_write_epoch": 1793231884.0404487
+        }
+      },
+      {
+        "timestamp": 1793232240897,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0001",
+          "wall_seconds": 35580.43853655644,
+          "CPU_seconds": 35570.56,
+          "RSS_bytes": 637181952,
+          "log_bytes": 1001,
+          "last_log_write_epoch": 1793225629.8127658
+        }
+      },
+      {
+        "timestamp": 1793232220759,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0002",
+          "wall_seconds": 35520.443785445765,
+          "CPU_seconds": 35507.32,
+          "RSS_bytes": 691937280,
+          "log_bytes": 1001,
+          "last_log_write_epoch": 1793222427.7969282
+        }
+      },
+      {
+        "timestamp": 1793232190630,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0000",
+          "wall_seconds": 35520.42677826993,
+          "CPU_seconds": 35511.85999999999,
+          "RSS_bytes": 682315776,
+          "log_bytes": 1252,
+          "last_log_write_epoch": 1793231073.5244899
+        }
+      },
+      {
+        "timestamp": 1793232185570,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0004",
+          "wall_seconds": 35520.4351513125,
+          "CPU_seconds": 35511.54,
+          "RSS_bytes": 671240192,
+          "log_bytes": 1252,
+          "last_log_write_epoch": 1793231884.0404487
+        }
+      },
+      {
+        "timestamp": 1793232180496,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0001",
+          "wall_seconds": 35520.43774110079,
+          "CPU_seconds": 35510.57,
+          "RSS_bytes": 637181952,
+          "log_bytes": 1001,
+          "last_log_write_epoch": 1793225629.8127658
+        }
+      },
+      {
+        "timestamp": 1793232160398,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0002",
+          "wall_seconds": 35460.4430365134,
+          "CPU_seconds": 35447.33,
+          "RSS_bytes": 691937280,
+          "log_bytes": 1001,
+          "last_log_write_epoch": 1793222427.7969282
+        }
+      },
+      {
+        "timestamp": 1793232130301,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0000",
+          "wall_seconds": 35460.426026454195,
+          "CPU_seconds": 35451.87,
+          "RSS_bytes": 682315776,
+          "log_bytes": 1252,
+          "last_log_write_epoch": 1793231073.5244899
+        }
+      },
+      {
+        "timestamp": 1793232125215,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0004",
+          "wall_seconds": 35460.43441577442,
+          "CPU_seconds": 35451.54,
+          "RSS_bytes": 671240192,
+          "log_bytes": 1252,
+          "last_log_write_epoch": 1793231884.0404487
+        }
+      },
+      {
+        "timestamp": 1793232120137,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0001",
+          "wall_seconds": 35460.436987716705,
+          "CPU_seconds": 35450.58,
+          "RSS_bytes": 637181952,
+          "log_bytes": 1001,
+          "last_log_write_epoch": 1793225629.8127658
+        }
+      },
+      {
+        "timestamp": 1793232100018,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0002",
+          "wall_seconds": 35400.44237397052,
+          "CPU_seconds": 35387.350000000006,
+          "RSS_bytes": 691937280,
+          "log_bytes": 1001,
+          "last_log_write_epoch": 1793222427.7969282
+        }
+      },
+      {
+        "timestamp": 1793232069909,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0004",
+          "wall_seconds": 35400.43375351466,
+          "CPU_seconds": 35391.560000000005,
+          "RSS_bytes": 671240192,
+          "log_bytes": 1252,
+          "last_log_write_epoch": 1793231884.0404487
+        }
+      },
+      {
+        "timestamp": 1793232069909,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0000",
+          "wall_seconds": 35400.42530096322,
+          "CPU_seconds": 35391.88,
+          "RSS_bytes": 682315776,
+          "log_bytes": 1252,
+          "last_log_write_epoch": 1793231073.5244899
+        }
+      },
+      {
+        "timestamp": 1793232064820,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0001",
+          "wall_seconds": 35400.43622667156,
+          "CPU_seconds": 35390.6,
+          "RSS_bytes": 637181952,
+          "log_bytes": 1001,
+          "last_log_write_epoch": 1793225629.8127658
+        }
+      },
+      {
+        "timestamp": 1793232039676,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0002",
+          "wall_seconds": 35340.44162472524,
+          "CPU_seconds": 35327.36,
+          "RSS_bytes": 691937280,
+          "log_bytes": 1001,
+          "last_log_write_epoch": 1793222427.7969282
+        }
+      },
+      {
+        "timestamp": 1793232009548,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0004",
+          "wall_seconds": 35340.43306574784,
+          "CPU_seconds": 35331.58,
+          "RSS_bytes": 671240192,
+          "log_bytes": 1252,
+          "last_log_write_epoch": 1793231884.0404487
+        }
+      },
+      {
+        "timestamp": 1793232009548,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0000",
+          "wall_seconds": 35340.42459849641,
+          "CPU_seconds": 35331.89,
+          "RSS_bytes": 682315776,
+          "log_bytes": 1252,
+          "last_log_write_epoch": 1793231073.5244899
+        }
+      },
+      {
+        "timestamp": 1793232004498,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0001",
+          "wall_seconds": 35340.43545504473,
+          "CPU_seconds": 35330.62,
+          "RSS_bytes": 637181952,
+          "log_bytes": 1001,
+          "last_log_write_epoch": 1793225629.8127658
+        }
+      },
+      {
+        "timestamp": 1793231979397,
+        "data": {
+          "phase": "sequence_independent_running",
+          "sequence": "0002",
+          "wall_seconds": 35280.44087150507,
+          "CPU_seconds": 35267.37,
+          "RSS_bytes": 691937280,
+          "log_bytes": 1001,
+          "last_log_write_epoch": 1793222427.7969282
+        }
+      }
+    ]
+  },
+  "task_mutations": false
+}

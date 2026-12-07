@@ -1,0 +1,37 @@
+{
+  "at": "2026-10-29T20:48:56.113921+08:00",
+  "ssh_returncode": 0,
+  "stderr": "",
+  "query_sha256": "4b0d9eed2051ff926c2d663992432b856674ac563f229488fe5be84cbaf23aa8",
+  "historical_session_PID": 280456,
+  "session_identity_inferred_from_unique_overlap_with_source_start": true,
+  "read_only": true,
+  "observation": {
+    "returncode": 0,
+    "rows": [
+      {
+        "__REALTIME_TIMESTAMP": "1793267560617429",
+        "_SYSTEMD_UNIT": "ssh.service",
+        "_PID": "280456",
+        "SYSLOG_IDENTIFIER": "sshd",
+        "MESSAGE": "Accepted publickey for lbin from 2.0.0.2 port 51323 ssh2: RSA SHA256:xIsJ85AIItDmEz/xyMh0zo0fwYjyCyAZ0sSh+9O/7Ek"
+      },
+      {
+        "__REALTIME_TIMESTAMP": "1793267560618129",
+        "_SYSTEMD_UNIT": "ssh.service",
+        "_PID": "280456",
+        "SYSLOG_IDENTIFIER": "sshd",
+        "MESSAGE": "pam_unix(sshd:session): session opened for user lbin(uid=1000) by lbin(uid=0)"
+      },
+      {
+        "__REALTIME_TIMESTAMP": "1793275673343581",
+        "_SYSTEMD_UNIT": "session-1757.scope",
+        "_PID": "280456",
+        "SYSLOG_IDENTIFIER": "sshd",
+        "MESSAGE": "pam_unix(sshd:session): session closed for user lbin"
+      }
+    ],
+    "stderr": "",
+    "read_only": true
+  }
+}

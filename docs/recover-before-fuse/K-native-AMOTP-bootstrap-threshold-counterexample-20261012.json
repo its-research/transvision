@@ -1,0 +1,51 @@
+{
+  "source": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-vehicle-coordinate-evaluator-code-v1-20261005/fixed-native-reference/AB3DMOT/scripts/KITTI/evaluate.py",
+  "source_sha256": "a009b926cffbc396c9a131392b47623e32aacc268acc3d4c3c99b3b9e64d39de",
+  "exact_original_threshold_function_executed": true,
+  "synthetic_threshold_semantics_only": true,
+  "original_two_sequence_cohort": {
+    "matched_scores": [
+      0.9,
+      0.8,
+      0.2
+    ],
+    "num_gt": 3,
+    "thresholds": [
+      0.8,
+      0.2
+    ],
+    "recalls": [
+      0.025,
+      0.05
+    ]
+  },
+  "paired_cluster_draw_first_sequence_twice": {
+    "matched_scores": [
+      0.9,
+      0.8,
+      0.9,
+      0.8
+    ],
+    "num_gt": 4,
+    "thresholds": [
+      0.9,
+      0.8,
+      0.8
+    ],
+    "recalls": [
+      0.025,
+      0.05,
+      0.07500000000000001
+    ]
+  },
+  "sample_changes_native_thresholds": true,
+  "required_statistics_contract": [
+    "Shared whole-sequence multiplicities for each paired model draw",
+    "Rebuild matched-score population and num_gt per draw",
+    "Recompute native thresholds and matching at those thresholds",
+    "Preserve no-TP and missing-recall zero semantics and original averaging denominator"
+  ],
+  "fixed_cohort_summary_average_sufficient": false,
+  "formal_bootstrap_executed": false,
+  "full_K_acceptance": false
+}

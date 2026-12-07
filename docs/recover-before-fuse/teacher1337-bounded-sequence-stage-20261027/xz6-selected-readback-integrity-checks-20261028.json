@@ -1,0 +1,25 @@
+{
+  "entry_sha256": "73b502581b1a64cd905c60463bdc1f9f8e31b21bdadf438f5e928b111b159745",
+  "decoder_sha256": "98b680e116d7aa76ecb08d514584bff12a478e7c3145f3c1720b11ee04ca586e",
+  "checks_passed": 13,
+  "checks": [
+    "all seven original full SHA and exact bytes, including empty file",
+    "fragmented encoded reads preserve all seven original files",
+    "one checked empty XZ frame accepted with exact EOF",
+    "truncated checked end marker",
+    "missing XZ footer",
+    "CRC or encoded corruption",
+    "trailing encoded byte",
+    "concatenated empty XZ frame",
+    "concatenated nonempty XZ frame",
+    "unchecked XZ frame",
+    "extra decoded byte",
+    "short decoded payload",
+    "valid XZ with changed original plaintext SHA"
+  ],
+  "network_contacted": false,
+  "large_source_transfer_started": false,
+  "numerical_execution": false,
+  "scientific_acceptance": false,
+  "live_transfer_changed": false
+}

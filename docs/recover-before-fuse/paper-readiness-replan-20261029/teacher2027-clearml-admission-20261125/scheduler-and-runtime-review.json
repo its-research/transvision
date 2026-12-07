@@ -1,0 +1,142 @@
+{
+  "kind": "read_only_scheduler_candidate_and_historical_metadata_audit_not_fresh_runtime_admission",
+  "observed_at_utc": "2026-11-25T06:16:24.948092+00:00",
+  "summary_at_utc": "2026-11-25T06:19:38.853117+00:00",
+  "workers_count": 15,
+  "queues_count": 19,
+  "candidate": {
+    "worker": "10.100.34.130-5090:gpu0,1,2,3",
+    "ip": "10.100.34.130",
+    "queue_id": "5a84454c072349069e7b61af38637c6d",
+    "queue_name": "GPU4-5090",
+    "own_task": null,
+    "four_card_queue_entries": [],
+    "eight_card_overlap_worker_task": null,
+    "rear_four_worker_task": "663ee16c68c6493c8ba58ba3a5a986ac",
+    "no_overlap_by_current_worker_physical_index_masks": true,
+    "historically_bound_front_UUIDs": [
+      "GPU-73610fa7-ec8a-28ec-3972-9b7a306c43ef",
+      "GPU-6cd7fde3-f7ae-028b-4698-256c00f14121",
+      "GPU-50f902da-8571-f0df-2285-ff44d6338a48",
+      "GPU-78c7a968-0751-00c9-ffa8-9a7be347306d"
+    ],
+    "historically_bound_rear_UUIDs": [
+      "GPU-70f01ad9-8d06-c427-2d90-c68e6d82c0e0",
+      "GPU-e34cab2c-2030-08db-43b6-743630203048",
+      "GPU-01f8fd8f-596a-f565-50d6-6aa8ac344153",
+      "GPU-5a40cfa6-2067-4ff9-a79a-ef5664ba80f6"
+    ],
+    "historical_UUID_sets_intersection": [],
+    "UUID_binding_historical_sources": [
+      "657e47a063154fcaa4ac05d3780868d7-resource-inventory",
+      "b0a96c6373df4c23b24b44506d071487-runtime-admission-result"
+    ],
+    "fresh_physical_UUID_and_compute_process_observation_required": true,
+    "teacher2027_runtime_and_capacity_admitted": false
+  },
+  "A100": {
+    "gpu0_3_task": "14924d7edee047239564758315bda397",
+    "gpu4_7_task": "7edb56d6827e4bf2af34e7e8db2c9e1d",
+    "four_card_queue_entries": [],
+    "available": false
+  },
+  "other_resources": {
+    "2080ti": "both groups busy",
+    "V100": "both apparent idle four-card workers overlap in_progress eight-card task d74d1c6957a0480fba7188a72747a984",
+    "3090": "no live worker; GPU4-3090 now contains unrelated queued task8fe0d367f72f46679881af6f2e4902e0",
+    "L40S": "two idle three-GPU workers, not a four-card worker",
+    "services": "idle172.18.0.9, no evidence of A100 source mount"
+  },
+  "duplicate_check": {
+    "teacher2027_named_task_count": 22,
+    "direct_children_count": 3,
+    "created_queued_in_progress_found": [],
+    "page_limit": 100,
+    "scope": "two known projects and direct children of production/oracle; no assertion about arbitrary unlinked aliases elsewhere"
+  },
+  "historical_capacity_and_mount": {
+    "task": "9066962d26bb4b3d84cb1fb60594baa5",
+    "observed_at_utc": "2026-11-10T01:56:03.268608+00:00",
+    "mountpoint": "/clearml_agent_cache",
+    "filesystem": "ext4",
+    "free_bytes_then": 33071219122176,
+    "total_bytes_then": 35859278028800,
+    "host_source_from_separate_existing_log_evidence": "/home/ai-admin/.clearml/cache",
+    "new_cross_host_required_bytes_excluding_reserve": 1867062020484,
+    "historical_free_exceeds_current_proposed_threshold": true,
+    "current_free_unproven": true,
+    "actual_XFS_requirement_met_by_historical_evidence": false,
+    "conclusion": "Large historical free space is promising but filesystem is ext4. Do not transfer557GB or treat old free space as current admission. Metadata-only new probe must verify actual filesystem and fail before large downloads if XFS is required."
+  },
+  "isolation_history": {
+    "task": "9066962d26bb4b3d84cb1fb60594baa5",
+    "status": "synthetic_child_isolation_passed",
+    "extra_privileges_requested": false,
+    "landlock_abi": 4,
+    "network_denied_in_synthetic_child": true,
+    "read_only_inputs_enforced_in_synthetic_child": true,
+    "actual_teacher_namespace_qualified": false,
+    "real_sequence_admitted": false
+  },
+  "runtime_boundary": {
+    "frozen_image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "historical_cpu_packages": {
+      "python": "3.12.3",
+      "packages": {
+        "numpy": "1.26.4",
+        "scipy": "1.14.1",
+        "torch": "2.6.0",
+        "clearml": "2.1.5"
+      },
+      "machine": "x86_64",
+      "kernel": "6.8.0-107-generic",
+      "executable": "/usr/bin/python3.12"
+    },
+    "frozen_image_CUDA_prior_admission": "b6ee33ad7f5946529d7ae70ba191476d failed",
+    "different_cu128_image_admission": "b0a96c6373df4c23b24b44506d071487 passed V2V selected-row gate only; cannot transfer to frozen original image or teacher2027",
+    "no_image_or_tolerance_change_performed": true
+  },
+  "existing_readonly_probe_templates": [
+    {
+      "id": "9066962d26bb4b3d84cb1fb60594baa5",
+      "name": "teacher1337 5090 four-card resource and synthetic isolation once 20261110",
+      "container": {
+        "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+        "setup_shell_script": "",
+        "arguments": "-e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility"
+      },
+      "script": {
+        "entry_point": "four_gpu_route_entry_5090.py",
+        "requirements": {
+          "pip": "clearml==2.1.5"
+        },
+        "working_dir": "."
+      }
+    },
+    {
+      "id": "657e47a063154fcaa4ac05d3780868d7",
+      "name": "RBF 5090 authorized route readonly resource inventory 20261028",
+      "container": {
+        "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+        "arguments": "--shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1",
+        "setup_shell_script": ""
+      },
+      "script": {
+        "entry_point": "readonly_resource_probe.py",
+        "requirements": {
+          "pip": "clearml==2.1.2"
+        },
+        "working_dir": "."
+      }
+    }
+  ],
+  "template_parameter_privilege_review": {
+    "docker_socket_mount_present": false,
+    "privileged_flag_present": false,
+    "added_host_admin_capabilities_present": false,
+    "comment": "Reviewed registered template arguments; effective future mounts still require actual probe. No schema/runner scientific acceptance implied."
+  },
+  "task_mutations": false,
+  "SSH_or_Docker_actions": false,
+  "large_artifact_transfer": false
+}

@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-27T06:17:15.875548+08:00",
+  "kind": "source contract mismatch localization; no admission or retry",
+  "frozen_input_source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-official-test-vehicle-GT-native-identity-fix-v3-20261005/source-snapshot/v2v4real_inputs.py",
+    "sha256": "fe1f93d037d40706936711a2be8c8f4d6446ebe2527ee1e2f11fb4835e7c9133",
+    "matrix_rigid_ATOL": 1e-05,
+    "matrix_values_preserved": true
+  },
+  "fixed_author_transform": {
+    "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-vehicle-gt-calibration-raw-cache-code-v1-20261005/fixed-reference/rbf-vehicle-gt-oracle-pinned-20261005/transformation_utils.py",
+    "sha256": "09a5b0f3ce37a95d9d084de2edb5ea2c72263da0cbe965344416e0cb04a89741",
+    "matrix_route": "x1_to_x2(np.eye4, original_source_to_world): inv(x2) dot x1; no orthogonalization"
+  },
+  "current_evaluator": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/tools/event_track_v2x/evaluate_v2v4real_native_vehicle.py",
+    "sha256": "062a896f1597c3257eafb321bcb625df2144690b52cdd92febf08252269ea7da",
+    "generic_orthogonality_and_determinant_ATOL": 1e-06,
+    "homogeneous_row_ATOL": 1e-10,
+    "modified": false
+  },
+  "inference": "Original finite-precision calibration input and later generic strict rigid predicate have different representation contracts. Exact literal original-source attestation may need a distinct explicitly bound route; numeric state/factor/corner tolerances cannot be changed to hide mismatch.",
+  "prior_GT_corner_oracle_qualified": true,
+  "extra_float32_roundtrip_negative_result_retained": true,
+  "1993_frame_author_transform_comparison_complete": false,
+  "corrected_real_control_authorization": "awaiting_user_reply",
+  "native_converter_integrated": false,
+  "native_metrics_complete": false,
+  "full_A_K_complete": false
+}

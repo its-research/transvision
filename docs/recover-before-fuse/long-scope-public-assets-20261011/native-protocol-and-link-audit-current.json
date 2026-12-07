@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-10-11T06:35:43.585318+00:00",
+  "source_url": "https://arxiv.org/html/2604.09206v1",
+  "complete_HTML_sha256": "3d90c6fdb4ce31fce61ec0d37faffc0fee37b6754832939825c025d8aadb0e33",
+  "asset_like_links": [
+    "https://github.com/arXiv/html_feedback/issues",
+    "https://github.com/brucemiller/LaTeXML/issues",
+    "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML"
+  ],
+  "author_model_assets_qualified": false,
+  "paper_native_protocol": {
+    "dataset": "V2X-Seq official splits/challenge protocol",
+    "class": "car",
+    "native_range_m": 150,
+    "backbone": "ResNet50 ImageNet pretrained",
+    "static_queries": 900,
+    "additional_GQG_queries_max": 40,
+    "CAA_refinement_layers": 4,
+    "single_agent_epochs": 48,
+    "cooperative_epochs": 24,
+    "optimizer": "AdamW",
+    "batch_total": 16,
+    "weight_decay": 0.01,
+    "learning_rate": 0.0002,
+    "learning_rate_schedule": "cosine",
+    "image_resize": [
+      960,
+      540
+    ],
+    "hardware": "four3090"
+  },
+  "source_claim_not_execution_evidence": true,
+  "RBF_50m_compatibility": "different ROI; native150m and unified50m adaptation must be separately labeled",
+  "no_paper_numbers_used_as_reproduced_metrics": true,
+  "still_missing": [
+    "author implementation binding",
+    "actual pretrained/final weights",
+    "full native environment and predictions",
+    "independent native metrics"
+  ],
+  "full_J_complete": false
+}

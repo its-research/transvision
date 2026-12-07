@@ -1,0 +1,121 @@
+{
+  "checked_at": "2026-10-20T14:54:59.640771+00:00",
+  "workers": [
+    {
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "ip": "10.100.34.18",
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "last_activity_time": "2026-10-20T14:54:53.408741+00:00",
+      "last_report_time": "2026-10-20T14:54:53.408741+00:00",
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "num_tasks": 0
+        }
+      ],
+      "register_time": "2026-10-20T02:07:46.009282+00:00",
+      "register_timeout": 600,
+      "system_tags": [],
+      "tags": [],
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      }
+    },
+    {
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "ip": "10.100.34.18",
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu0,1,2,3",
+      "last_activity_time": "2026-10-20T14:54:38.637820+00:00",
+      "last_report_time": "2026-10-20T14:54:38.637820+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "register_time": "2026-10-20T05:05:07.042822+00:00",
+      "register_timeout": 600,
+      "system_tags": [],
+      "tags": [],
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      }
+    },
+    {
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "ip": "10.100.34.18",
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu4,5,6,7",
+      "last_activity_time": "2026-10-20T14:54:56.389135+00:00",
+      "last_report_time": "2026-10-20T14:54:56.389135+00:00",
+      "project": {
+        "id": "8b764cc64f514cf3bafabc4db763c038",
+        "name": "Thesis/Recover-Before-Fuse/Inference"
+      },
+      "queue": {
+        "id": "9350f33af13a448da8339eb7bea52fdf",
+        "name": "GPU4-A100",
+        "num_tasks": 0
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "register_time": "2026-10-20T05:05:17.940674+00:00",
+      "register_timeout": 600,
+      "system_tags": [],
+      "tags": [],
+      "task": {
+        "id": "03225babc6c34e45b56f202190ddfcb0",
+        "last_iteration": 0,
+        "name": "RBF seed2027 full46 recovery-off bound four-A100 verified112 threads8 20261020",
+        "running_time": 30718000
+      },
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": "03225babc6c34e45b56f202190ddfcb0",
+      "status": "in_progress",
+      "last_worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_worker_report": "2026-10-20 14:54:56.389000+00:00",
+      "status_message": ""
+    },
+    {
+      "id": "7d91e6f76fbe42afaf9f5b940ec20eac",
+      "status": "created",
+      "last_worker": null,
+      "last_worker_report": null,
+      "status_message": null
+    },
+    {
+      "id": "217cfecdacb8451b9dd3d4f8861a461d",
+      "status": "in_progress",
+      "last_worker": "10.100.35.121-L40S:gpu3,4,5",
+      "last_worker_report": "2026-10-20 14:35:57.234000+00:00",
+      "status_message": "launch by agent"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "container_state": {
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 1,
+    "Error": "",
+    "StartedAt": "2026-10-15T09:14:10.871745996Z",
+    "FinishedAt": "2026-10-15T09:14:11.119438761Z"
+  },
+  "failure_log_tail": "    self.name = mkdtemp(suffix, prefix, dir)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/tempfile.py\", line 512, in mkdtemp\n    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)\n                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/tempfile.py\", line 265, in _sanitize_params\n    dir = gettempdir()\n          ^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/tempfile.py\", line 454, in gettempdir\n    return _os.fsdecode(_gettempdir())\n                        ^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/tempfile.py\", line 447, in _gettempdir\n    tempdir = _get_default_tempdir()\n              ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/tempfile.py\", line 362, in _get_default_tempdir\n    raise FileNotFoundError(_errno.ENOENT,\nFileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/workspace']\n\n----------------------------------------------------------------------\nRan 3 tests in 0.009s\n\nFAILED (errors=3)\nTraceback (most recent call last):\n  File \"/job/job.py\", line 53, in <module>\n    result=profile()\n           ^^^^^^^^^\n  File \"/job/docs/recover-before-fuse/teacher-compact-storage-20261014/check_unbuffered_storage_entry_candidate.py\", line 26, in run_controls\n    assert result.wasSuccessful()\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

@@ -1,0 +1,90 @@
+{
+  "kind": "teacher3407_remaining19_supervision_synthetic_controls_v1",
+  "at": "2026-10-29T23:59:43.029527+08:00",
+  "entry": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/supervise_first19_once.py",
+    "bytes": 17775,
+    "sha256": "f025cd724b9b706ffb08f8160715789b85f112da4c9079ca39bce6ef1c47fd0c"
+  },
+  "control_source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/check_supervision_controls.py",
+    "bytes": 7077,
+    "sha256": "6833aa3a975585297fd5e57b5d3577de4adcd0f2da9742e9e51e98418c4bc7a0"
+  },
+  "checks": [
+    {
+      "name": "exclusive_claim_rejects_duplicate",
+      "passed": true
+    },
+    {
+      "name": "global_existing_attempt_rejected",
+      "passed": true
+    },
+    {
+      "name": "different_sequence_not_rejected",
+      "passed": true
+    },
+    {
+      "name": "global_existing_dispatch_rejected",
+      "passed": true
+    },
+    {
+      "name": "global_existing_claim_rejected",
+      "passed": true
+    },
+    {
+      "name": "existing_output_directory_rejected",
+      "passed": true
+    },
+    {
+      "name": "malformed_attempt_record_fails_closed",
+      "passed": true
+    },
+    {
+      "name": "wait4_success_CPU_and_separate_session",
+      "passed": true
+    },
+    {
+      "name": "wait4_nonzero_exit_preserved",
+      "passed": true
+    },
+    {
+      "name": "wait4_signal_preserved",
+      "passed": true
+    },
+    {
+      "name": "numeric_or_admission_failed_preserved_stops_before_next_sequence",
+      "passed": true
+    },
+    {
+      "name": "collection_failed_preserved_stops_before_next_sequence",
+      "passed": true
+    },
+    {
+      "name": "serial_success_advances_once",
+      "passed": true
+    },
+    {
+      "name": "actual_launch_function_rejects_consumed_batch_claim",
+      "passed": true
+    },
+    {
+      "name": "direct_supervise_without_launch_claim_rejected",
+      "passed": true
+    },
+    {
+      "name": "actual_unit_numeric_schema_and_collector_failure_preserved",
+      "passed": true
+    },
+    {
+      "name": "actual_unit_second_execution_rejected",
+      "passed": true
+    }
+  ],
+  "passed": 17,
+  "synthetic_temp_children_only": true,
+  "model_or_oracle_loaded": false,
+  "real_sequence_execution": false,
+  "numerical_acceptance": false,
+  "temporary_children_reaped": true
+}

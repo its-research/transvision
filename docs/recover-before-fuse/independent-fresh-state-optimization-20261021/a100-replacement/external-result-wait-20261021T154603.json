@@ -1,0 +1,90 @@
+{
+  "checked_at": "2026-10-21T15:46:03.887890+08:00",
+  "tasks": [
+    {
+      "task": "dd343428c89e4f80acf68b3c501043ff",
+      "status": "in_progress",
+      "artifacts": [
+        "full-output-input-admission",
+        "full-output-job",
+        "optimized-bundle"
+      ],
+      "latest_progress": [
+        {
+          "stage": "fresh_state:0060:events",
+          "completed": 0,
+          "unit": "verified_events",
+          "rank": 2,
+          "timestamp": 1792568750128
+        },
+        {
+          "stage": "fresh_state:0060:states",
+          "completed": 88354,
+          "unit": "verified_states",
+          "rank": 2,
+          "timestamp": 1792568750128
+        },
+        {
+          "stage": "optimized_fresh_chunk",
+          "states": 88354,
+          "total_states": 88354,
+          "workers": 8,
+          "wall_seconds": 354.9144673757255,
+          "cpu_seconds": 2677.842044308,
+          "timestamp": 1792568750128
+        }
+      ]
+    },
+    {
+      "task": "2642a57055da45d19d817b131d84fac1",
+      "status": "in_progress",
+      "artifacts": [
+        "replay-rank0-sequence0000",
+        "replay-rank0-sequence0000-byte-readback",
+        "replay-rank0-sequence0000-storage",
+        "replay-rank3-sequence0004",
+        "replay-rank3-sequence0004-byte-readback",
+        "replay-rank3-sequence0004-storage",
+        "resource-before-inputs",
+        "resource-inputs-verified"
+      ],
+      "latest_progress": [
+        {
+          "completed": 126,
+          "elapsed_seconds": 58923.334984235,
+          "estimated_finish_utc": "2026-10-22T02:06:13.586775+00:00",
+          "eta_method": "conservative_cumulative_recent_window_rate",
+          "eta_seconds": 66061.37774935085,
+          "eta_status": "estimated",
+          "experiment_acceptance_proven": false,
+          "kind": "rbf_experiment_progress_v1",
+          "progress_percent": 68.85245901639344,
+          "recent_units_per_second": 0.0008628339574791884,
+          "stage": "paper_replay_events",
+          "total": 183,
+          "units_per_second": 0.0021383718357712005,
+          "timestamp": 1792568716390
+        },
+        {
+          "completed": 43,
+          "elapsed_seconds": 4543.194872282911,
+          "estimated_finish_utc": "2026-10-21T13:14:55.074989+00:00",
+          "eta_method": "conservative_cumulative_recent_window_rate",
+          "eta_seconds": 19771.245032533385,
+          "eta_status": "estimated",
+          "experiment_acceptance_proven": false,
+          "kind": "rbf_experiment_progress_v1",
+          "progress_percent": 30.06993006993007,
+          "recent_units_per_second": 0.005057850420418695,
+          "stage": "paper_replay_events",
+          "total": 143,
+          "units_per_second": 0.009464705170877453,
+          "timestamp": 1792568726508
+        }
+      ]
+    }
+  ],
+  "resumed_wait_turns": 3,
+  "blocker": "Terminal complete artifacts not published; downstream final collection and qualification require those external results.",
+  "remote_tasks_modified": false
+}

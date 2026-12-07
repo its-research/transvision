@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-10-21T20:51:35.029879+08:00",
+  "task": "996c46f977f744eb9280f27d927c9715",
+  "status": "failed",
+  "artifacts": [],
+  "traces": [
+    {
+      "timestamp": 1792586996696,
+      "traceback": "Traceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/preserve_teacher.py\", line 166, in <module>\n    main()\n  File \"/root/.clearml/venvs-builds/code/preserve_teacher.py\", line 67, in main\n    assert len(matches) == 1, [p.name for p in matches]\n           ^^^^^^^^^^^^^^^^^\nAssertionError: ['2475246', '2476511']\n"
+    }
+  ],
+  "failure_before_any_signal": true,
+  "old_teacher_stop_submitted": false,
+  "replacement_submitted": false,
+  "states": {
+    "teacher": {
+      "task": "2642a57055da45d19d817b131d84fac1",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "artifacts": [
+        "replay-rank0-sequence0000",
+        "replay-rank0-sequence0000-byte-readback",
+        "replay-rank0-sequence0000-storage",
+        "replay-rank3-sequence0004",
+        "replay-rank3-sequence0004-byte-readback",
+        "replay-rank3-sequence0004-storage",
+        "resource-before-inputs",
+        "resource-inputs-verified"
+      ]
+    },
+    "scorer": {
+      "task": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "artifacts": [
+        "cache-archive",
+        "dependency-admission",
+        "qualification-plan",
+        "resource-admission",
+        "runtime-dependencies",
+        "sealed-source-import-admission",
+        "source-metadata"
+      ]
+    }
+  }
+}

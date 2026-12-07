@@ -1,0 +1,268 @@
+{
+  "binding": {
+    "automatic_retry": false,
+    "database": "/production-db.sqlite",
+    "database_sha256": "dc2e3111c97d1e393771bab7121f91ba4b1733beaf155440ee860f20c0afbd01",
+    "entry_sha256": "0b2e725a8db4d54b529fa90de30af63db085a498f48de2a3cbe5f2bf45026d9d",
+    "kind": "fresh_state",
+    "manifest_sha256": "c7b1bcb9d9a7b4ad12992efb3a608c9fe9545ee43630df3cdd978518930bbc0b",
+    "prior_ci_review_sha256": "6d59a05af7400b27152552cecaa8d15d6d4793ae0a5a9e79f3e8c8a5fdc29482",
+    "readback_sha256": "cccb8dfcdf2f9b77ec61174ce509022db82acf02827b8f3355cc1ce781ab9cb9",
+    "reference_sha256": "ecf0af988ac77bc7d200d4e47b3d7e02bd676bbc911ea5f4a4b3aa8ffcc6cc10",
+    "revised_oracle_sha256": "bf98a907bb6ce95a705da3a29ac996dd46ccea99428e5ca667e8d6abb249f51a",
+    "unit": 35
+  },
+  "parallel_execution": {
+    "CPU_seconds": 42119.172571435,
+    "blas_inspector_module": "runtime_readonly",
+    "database_sha256": "dc2e3111c97d1e393771bab7121f91ba4b1733beaf155440ee860f20c0afbd01",
+    "formal_same_resource_measurement": false,
+    "full_tracker_accepted": false,
+    "independent_row_coverage": {
+      "component_count": 116,
+      "events": 375,
+      "events_by_rank": [
+        94,
+        94,
+        94,
+        93
+      ],
+      "predictions": 270901,
+      "predictions_by_rank": [
+        67638,
+        67834,
+        68018,
+        67411
+      ],
+      "sequence": "testoutput_CAV_data_2022-03-21-09-35-07_7",
+      "states": 88702,
+      "states_by_rank": [
+        22183,
+        22246,
+        22067,
+        22206
+      ]
+    },
+    "kind": "V2V_fresh_state_multicore_execution_candidate_v1",
+    "oracle_sha256": "bf98a907bb6ce95a705da3a29ac996dd46ccea99428e5ca667e8d6abb249f51a",
+    "original_oracle_file_modified": false,
+    "per_process_blas_threads": 1,
+    "per_process_blas_threads_verified": true,
+    "process_ids": [
+      9,
+      12,
+      13,
+      14
+    ],
+    "rank_coverage_complete": true,
+    "selector": "state_handle_mod_and_event_ordinal_mod",
+    "shards": [
+      {
+        "BLAS": [
+          {
+            "RTLD_NOLOAD": true,
+            "interfaces": [
+              {
+                "symbol": "openblas_get_num_threads64_",
+                "threads": 1
+              },
+              {
+                "symbol": "openblas_get_num_threads_64_",
+                "threads": 1
+              }
+            ],
+            "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+            "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5"
+          }
+        ],
+        "blas_inspector_module": "runtime_readonly",
+        "blas_inspector_sha256": "ae6c868b916acdee0c64ce2a41bbc8323bad1214cff182c267790914f4c3492a",
+        "cpu_seconds": 10667.293486683,
+        "numpy_version": "1.26.4",
+        "oracle_sha256": "bf98a907bb6ce95a705da3a29ac996dd46ccea99428e5ca667e8d6abb249f51a",
+        "pid": 9,
+        "rank": 0,
+        "result": {
+          "atol": 1e-08,
+          "database_sha256": "dc2e3111c97d1e393771bab7121f91ba4b1733beaf155440ee860f20c0afbd01",
+          "events": 94,
+          "identity_search_and_partition_bound_acceptance": false,
+          "max_abs_error": 4.956746124662459e-11,
+          "paper_performance_complete": false,
+          "predictions": 67638,
+          "rtol": 1e-08,
+          "sequence": "testoutput_CAV_data_2022-03-21-09-35-07_7",
+          "states": 22183,
+          "stored_states_and_chosen_outputs_checked": true
+        },
+        "shard_only": true,
+        "thread_environment": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "wall_seconds": 10686.230529570006,
+        "workers": 4
+      },
+      {
+        "BLAS": [
+          {
+            "RTLD_NOLOAD": true,
+            "interfaces": [
+              {
+                "symbol": "openblas_get_num_threads64_",
+                "threads": 1
+              },
+              {
+                "symbol": "openblas_get_num_threads_64_",
+                "threads": 1
+              }
+            ],
+            "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+            "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5"
+          }
+        ],
+        "blas_inspector_module": "runtime_readonly",
+        "blas_inspector_sha256": "ae6c868b916acdee0c64ce2a41bbc8323bad1214cff182c267790914f4c3492a",
+        "cpu_seconds": 10423.030439852,
+        "numpy_version": "1.26.4",
+        "oracle_sha256": "bf98a907bb6ce95a705da3a29ac996dd46ccea99428e5ca667e8d6abb249f51a",
+        "pid": 13,
+        "rank": 1,
+        "result": {
+          "atol": 1e-08,
+          "database_sha256": "dc2e3111c97d1e393771bab7121f91ba4b1733beaf155440ee860f20c0afbd01",
+          "events": 94,
+          "identity_search_and_partition_bound_acceptance": false,
+          "max_abs_error": 5.275069270282984e-11,
+          "paper_performance_complete": false,
+          "predictions": 67834,
+          "rtol": 1e-08,
+          "sequence": "testoutput_CAV_data_2022-03-21-09-35-07_7",
+          "states": 22246,
+          "stored_states_and_chosen_outputs_checked": true
+        },
+        "shard_only": true,
+        "thread_environment": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "wall_seconds": 10442.189327262997,
+        "workers": 4
+      },
+      {
+        "BLAS": [
+          {
+            "RTLD_NOLOAD": true,
+            "interfaces": [
+              {
+                "symbol": "openblas_get_num_threads64_",
+                "threads": 1
+              },
+              {
+                "symbol": "openblas_get_num_threads_64_",
+                "threads": 1
+              }
+            ],
+            "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+            "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5"
+          }
+        ],
+        "blas_inspector_module": "runtime_readonly",
+        "blas_inspector_sha256": "ae6c868b916acdee0c64ce2a41bbc8323bad1214cff182c267790914f4c3492a",
+        "cpu_seconds": 10294.024495188,
+        "numpy_version": "1.26.4",
+        "oracle_sha256": "bf98a907bb6ce95a705da3a29ac996dd46ccea99428e5ca667e8d6abb249f51a",
+        "pid": 14,
+        "rank": 2,
+        "result": {
+          "atol": 1e-08,
+          "database_sha256": "dc2e3111c97d1e393771bab7121f91ba4b1733beaf155440ee860f20c0afbd01",
+          "events": 94,
+          "identity_search_and_partition_bound_acceptance": false,
+          "max_abs_error": 5.502442945726216e-11,
+          "paper_performance_complete": false,
+          "predictions": 68018,
+          "rtol": 1e-08,
+          "sequence": "testoutput_CAV_data_2022-03-21-09-35-07_7",
+          "states": 22067,
+          "stored_states_and_chosen_outputs_checked": true
+        },
+        "shard_only": true,
+        "thread_environment": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "wall_seconds": 10310.63267980999,
+        "workers": 4
+      },
+      {
+        "BLAS": [
+          {
+            "RTLD_NOLOAD": true,
+            "interfaces": [
+              {
+                "symbol": "openblas_get_num_threads64_",
+                "threads": 1
+              },
+              {
+                "symbol": "openblas_get_num_threads_64_",
+                "threads": 1
+              }
+            ],
+            "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+            "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5"
+          }
+        ],
+        "blas_inspector_module": "runtime_readonly",
+        "blas_inspector_sha256": "ae6c868b916acdee0c64ce2a41bbc8323bad1214cff182c267790914f4c3492a",
+        "cpu_seconds": 10734.824149712,
+        "numpy_version": "1.26.4",
+        "oracle_sha256": "bf98a907bb6ce95a705da3a29ac996dd46ccea99428e5ca667e8d6abb249f51a",
+        "pid": 12,
+        "rank": 3,
+        "result": {
+          "atol": 1e-08,
+          "database_sha256": "dc2e3111c97d1e393771bab7121f91ba4b1733beaf155440ee860f20c0afbd01",
+          "events": 93,
+          "identity_search_and_partition_bound_acceptance": false,
+          "max_abs_error": 5.820766091346741e-11,
+          "paper_performance_complete": false,
+          "predictions": 67411,
+          "rtol": 1e-08,
+          "sequence": "testoutput_CAV_data_2022-03-21-09-35-07_7",
+          "states": 22206,
+          "stored_states_and_chosen_outputs_checked": true
+        },
+        "shard_only": true,
+        "thread_environment": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "wall_seconds": 10754.290651368996,
+        "workers": 4
+      }
+    ],
+    "source_sha256": "9f552441dd210e3193aed8d57d02dcf10114aa165498869e1aad6ac0dbc53b58",
+    "start_method": "spawn",
+    "wall_seconds": 10760.935545340995,
+    "workers": 4,
+    "workers_used": 4
+  },
+  "result": {
+    "atol": 1e-08,
+    "database_sha256": "dc2e3111c97d1e393771bab7121f91ba4b1733beaf155440ee860f20c0afbd01",
+    "events": 375,
+    "identity_search_and_partition_bound_acceptance": false,
+    "max_abs_error": 5.820766091346741e-11,
+    "paper_performance_complete": false,
+    "predictions": 270901,
+    "rtol": 1e-08,
+    "sequence": "testoutput_CAV_data_2022-03-21-09-35-07_7",
+    "states": 88702,
+    "stored_states_and_chosen_outputs_checked": true
+  }
+}

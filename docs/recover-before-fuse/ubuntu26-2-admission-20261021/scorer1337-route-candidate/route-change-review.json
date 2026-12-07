@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-10-21T14:14:34.628816+00:00",
+  "authority": "User: ubuntu26-2也利用起来；是clearml运行环境",
+  "scope": "seed1337 complete scorer hardware route candidate only; no tracker",
+  "source_changes": [
+    {
+      "file": "score_complete_cache_CUDA.py",
+      "original_sha256": "371284ef28a5dd43f445e097e47f440fc1b7e8c41f71e57072398ee5aeeaafc7",
+      "candidate_sha256": "e58f4fc3e293b2e7e4b4e190d5cc4992fbd7e83068f928aa3e0d386a8b67f46f",
+      "exact_allowed_replacements": [
+        [
+          "torch.cuda.get_device_capability(rank)==(8,0)",
+          "torch.cuda.get_device_capability(rank)==tuple(plan['hardware_contract']['compute_capability'])"
+        ],
+        [
+          "assert 'sm_80' in torch.cuda.get_arch_list()",
+          "assert plan['hardware_contract']['native_architecture'] in torch.cuda.get_arch_list()"
+        ]
+      ],
+      "reverse_AST_identical": true
+    },
+    {
+      "file": "verify_complete_cache_CUDA.py",
+      "original_sha256": "ad9f0800a41dd4a017351432fcae8142735adaf02fd3c820c5e576b52b3a4db2",
+      "candidate_sha256": "ad9e0411b56a39ebf5fb655a7c83387808ac7838c7e0878031c0185e82eb5489",
+      "exact_allowed_replacements": [
+        [
+          "'sm_80' in receipt['native_architectures']",
+          "plan['hardware_contract']['native_architecture'] in receipt['native_architectures']"
+        ]
+      ],
+      "reverse_AST_identical": true
+    }
+  ],
+  "original_models_inputs_budget_and_numeric_tolerance_unchanged": true,
+  "numerical_code_change": false,
+  "hardware_contract_populated": false,
+  "requires_actual_probe": true,
+  "source_payload_repackaged": false,
+  "resource_admitted": false,
+  "dispatch_ready": false,
+  "task_created": false,
+  "pending": [
+    "Read resource probe full bytes and exact hardware",
+    "Freeze capability and supported native architecture, exact physical UUIDs",
+    "Establish full workload VRAM RAM disk and CPU admission; no inference from idle worker alone",
+    "Prepare bootstrap for exact selected four-card worker and bind new plan/payload hashes",
+    "Verify all inputs and independent verifier source binding before launch",
+    "No new failed-task retry without authority"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "checked_at": "2026-10-20T23:45:23.423158+00:00",
+  "task_id": "3ff5cfcce4d6455cb39526dcce57bd95",
+  "status": "failed",
+  "registered_requirements": {
+    "pip": "clearml==2.1.2\nnumpy==1.26.4\nscipy==1.14.1\ncryptography==46.0.3\ncffi==2.1.1\npycparser==3.0"
+  },
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "--shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1",
+    "setup_shell_script": ""
+  },
+  "filtered_install_evidence": [
+    {
+      "timestamp": 1792539822820,
+      "evidence": "pip installation command",
+      "known_packages": [
+        "clearml"
+      ],
+      "contains_index_option": false
+    },
+    {
+      "timestamp": 1792539843183,
+      "evidence": "successful pip install",
+      "known_packages": []
+    },
+    {
+      "timestamp": 1792539843183,
+      "evidence": "pip installation command",
+      "known_packages": [],
+      "contains_index_option": false
+    },
+    {
+      "timestamp": 1792539848444,
+      "evidence": "successful pip install",
+      "known_packages": [
+        "clearml"
+      ]
+    },
+    {
+      "timestamp": 1792539848444,
+      "evidence": "pip installation command",
+      "known_packages": [],
+      "contains_index_option": false
+    },
+    {
+      "timestamp": 1792539848444,
+      "evidence": "bootstrap launch command observed"
+    },
+    {
+      "timestamp": 1792539868422,
+      "evidence": "cryptography mention",
+      "is_missing_module_error": false
+    },
+    {
+      "timestamp": 1792539868422,
+      "evidence": "cryptography mention",
+      "is_missing_module_error": true
+    }
+  ],
+  "all_console_lines_scanned": 462,
+  "no_raw_agent_config_saved": true,
+  "no_new_retry_submitted": true
+}

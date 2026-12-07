@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-09T10:53:23.678805+08:00",
+  "purpose": "teacher1337 idle four-A100 read-only resource/runtime observation",
+  "source_SHA256": "b280469755c2aad1e633a47e035ffe775e484456846ae6889c5facacede8a3e2",
+  "source_bytes": 4661,
+  "api": "http://10.100.35.118:8008",
+  "files": "http://10.100.34.118:8081",
+  "queue": "9350f33af13a448da8339eb7bea52fdf",
+  "allowed_workers": [
+    "10.100.34.18-A100:gpu0,1,2,3",
+    "10.100.34.18-A100:gpu4,5,6,7"
+  ],
+  "preferred_current_worker": "10.100.34.18-A100:gpu4,5,6,7",
+  "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+  "maximum_attempts": 1,
+  "automatic_retry": false,
+  "explicit_publication_approval_pending": true,
+  "scientific_execution": false
+}

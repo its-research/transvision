@@ -1,0 +1,123 @@
+{
+  "checked_at": "2026-10-11T05:33:07.254340+00:00",
+  "validator_path": "/Users/lbin/transvision/tools/event_track_v2x/verify_v2v4real_identity_checkpoint_native_v2.py",
+  "validator_sha256": "df14664b51a9fd217d331ab2d1bbb79114a969cf4963a232e5058870f65e3797",
+  "validator_modified": false,
+  "source_validation": "per-file SHA from produced training plan; no fixed source count of 27",
+  "required_evidence": [
+    "registered receipt and checkpoint archive full bytes/SHA",
+    "all ten selection epochs and earliest minimum holdout epoch",
+    "full-train refit history and actual weights",
+    "all 32 sequences independent NumPy float64 per-row forward comparison at unchanged atol=rtol=1e-4",
+    "frozen row admission absolute data path and source-root bindings preserved"
+  ],
+  "checkpoint_available": true,
+  "independent_acceptance_started": true,
+  "scientific_acceptance": false,
+  "SSH112_import_preflight": {
+    "proof": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/checkpoint-verifier-SSH112-py38-preflight.json",
+    "sha256": "c756bbf19859e3ebc1a9fd64803bad06396d58eb6b54da97cea4d5e1d4cf80c4",
+    "python": "/home/lbin/miniconda3/envs/py38/bin/python",
+    "numpy": "1.24.4",
+    "scipy": "1.10.1",
+    "CPU_affinity": [
+      0
+    ],
+    "address_space_limit_bytes": 2147483648,
+    "CUDA_disabled": true,
+    "existing_environment_unchanged": true
+  },
+  "remaining_runtime_gates": [
+    "Explicit full GPU/host-memory/warmup/thread resource admission",
+    "Complete train and test replay plus independent outputs",
+    "Complete native teacher targets and learned-priority qualification"
+  ],
+  "relocation_candidate": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/verify_native_checkpoint_relocated.py",
+    "sha256": "149acd5fd5b8e029dde40fa944d4e2b0f50d17b965f332885f11fc18748e5e26",
+    "binding_tests": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/relocated-checker-binding-tests.json",
+    "negative_cases_rejected": 18,
+    "original_verifier_preserved": true,
+    "numerical_loop_and_failure_logic_unchanged": true,
+    "SSH112_import_passed": true
+  },
+  "staged_inputs": {
+    "1337": "/home/lbin/rbf-independent-native-20261011/seed1337-input-1fbc7d3cef6f",
+    "2027": "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563",
+    "3407": "/home/lbin/rbf-independent-native-20261011/seed3407-input-1dee2f35c2bf"
+  },
+  "complete_input_loading_preflight": {
+    "checked_at": "2026-10-11T03:08:59.318575+00:00",
+    "CPU_affinity": [
+      0
+    ],
+    "address_space_limit_bytes": 2147483648,
+    "CUDA_disabled": true,
+    "scientific_acceptance": false,
+    "jobs": [
+      {
+        "seed": 1337,
+        "sequences": 32,
+        "rows_loaded": 801957,
+        "maximum_one_sequence_array_bytes": 283905440,
+        "all_original_shard_SHA_verified": true
+      },
+      {
+        "seed": 2027,
+        "sequences": 32,
+        "rows_loaded": 789401,
+        "maximum_one_sequence_array_bytes": 271880320,
+        "all_original_shard_SHA_verified": true
+      },
+      {
+        "seed": 3407,
+        "sequences": 32,
+        "rows_loaded": 773396,
+        "maximum_one_sequence_array_bytes": 255204000,
+        "all_original_shard_SHA_verified": true
+      }
+    ],
+    "peak_RSS_KiB": 327400
+  },
+  "availability_scope": "Three native checkpoints independently qualified on complete CPU and CUDA training rows; resource admission, tracking replay, branch-state and teacher outputs remain separate gates",
+  "current_seed_evidence": {
+    "1337": {
+      "qualification": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed1337-checkpoint-independent-qualification.json",
+        "sha256": "b40a54b38d48f9cf8d8268b8a48e60de3a74420b73d54d1da688018a6e8da78c"
+      }
+    },
+    "2027": {
+      "qualification": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed2027-checkpoint-independent-qualification.json",
+        "sha256": "1895ff13f7028c67a096cf185233952d419b0378d35ab077fd36be52ad64f186"
+      }
+    },
+    "3407": {
+      "qualification": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/seed3407-checkpoint-independent-qualification.json",
+        "sha256": "4b9a9a9c90d9af17e8d525a17b557e7dfb6932133a8e7ed785923d9d9e4ee5b3"
+      }
+    }
+  },
+  "seed1337_checkpoint_independently_qualified": true,
+  "qualification_scope": "All 32 training sequences per seed, original rows, selection and full-refit metadata; not tracking output acceptance",
+  "three_seed_matrix": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-native-training-3090-dependency-candidate-20261011/native-three-seed-qualification-current.json",
+    "sha256": "da3c2a02dc8d8ca259a0d226e4d770e8845b7cc9fc3ddbbba7b7922828ab76f6"
+  },
+  "historical_runtime_gates": [
+    "Actual CUDA environment import and numerical model compatibility",
+    "Explicit full GPU/host-memory/warmup/thread resource admission",
+    "Complete train and test replay plus independent outputs",
+    "Complete native teacher targets and learned-priority qualification"
+  ],
+  "full_training_row_CUDA_qualification": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/native-three-seed-full-CUDA-qualification-current.json",
+    "sha256": "c3e185bb0181e708b1b7ff02b38d79de1de1081400667c55bec03217f406a858",
+    "all_three_seed_readback_hashes_reverified": true,
+    "rows": 2364754,
+    "scope": "32 training sequences per seed; excludes forest replay and branch-state"
+  },
+  "gate_reconciled_at": "2026-10-12T01:38:01.631288+00:00"
+}

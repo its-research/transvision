@@ -1,0 +1,118 @@
+"""Two finite frozen-oracle branches, at identical saved causal inputs/time."""
+from pathlib import Path
+import datetime
+import hashlib
+import importlib.util
+import json
+import platform
+import sqlite3
+import sys
+import time
+sys.dont_write_bytecode = True
+BASE = Path('/Volumes/Data/test/recover-before-fuse')
+WITNESS = BASE / 'protocol-eligible-real-train-witness-0001-135-20261025'
+REPORT = WITNESS / 'independent-frontier-to-output-witness.json'
+ORACLE = BASE / 'source-freezes/rbf-independent-fresh-branch-state-v3-normalized-admission-20261001/oracle.py'
+ORACLE_SHA = '46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58'
+DB = BASE / 'artifacts/rbf-final-refit-full-train-forest-independent-byte-factor-v1-20261004/rbf/seed1337/rank1-unpack/rank-1/0001/sequence-0.sqlite'
+DB_SHA = 'fb1de7ac2cf1eecb1160deeef9d1a9f01098ecba9c69a2292ae87320e9d121aa'
+
+def sha(p):
+    h = hashlib.sha256()
+    with p.open('rb') as f:
+        for b in iter(lambda: f.read(8 * 1024 ** 2), b''):
+            h.update(b)
+    return h.hexdigest()
+
+def dump(path, value):
+    with path.open('x') as f:
+        json.dump(value, f, indent=2, allow_nan=False)
+        f.write('\n')
+
+def serial(rows):
+    return [{k: v.tolist() if hasattr(v, 'tolist') else v for k, v in row.items()} for row in rows]
+
+def main():
+    assert not sys.flags.optimize
+    out = WITNESS / 'same-state-branch-comparison'
+    assert not out.exists()
+    assert sha(REPORT) == 'e5ed949a3fde262be5de054ebc19e9a6e2bdf2e5a9826b59ecf3265e6824a787'
+    assert sha(ORACLE) == ORACLE_SHA and sha(DB) == DB_SHA
+    witness = json.loads(REPORT.read_bytes())
+    spec = importlib.util.spec_from_file_location('frozen_witness_fresh_oracle', ORACLE)
+    oracle = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(oracle)
+    assert oracle.ATOL == oracle.RTOL == 1e-08
+    db = sqlite3.connect(DB.as_uri() + '?mode=ro&immutable=1', uri=True)
+    db.execute('PRAGMA query_only=ON')
+    meta = {k: json.loads(v) for k, v in db.execute('SELECT k,v FROM meta')}
+    config, sequence = (meta['config']['state'], meta['sequence_id'])
+    saved = []
+    for ordinal in (134, 135):
+        raw = db.execute('SELECT prediction,audit FROM events WHERE ordinal=?', (ordinal,)).fetchone()
+        saved.append((json.loads(raw[0]), json.loads(raw[1])))
+    before, current = saved
+    prediction, audit = current
+    old = next((c for c in before[1]['components'] if c['component'] == 110))
+    component = next((c for c in audit['components'] if c['component'] == 110))
+    reference = prediction['box_reference_timestamp_us']
+    decision = prediction['decision_timestamp_us']
+    assert decision == witness['current_decision_us'] and component['output_handle'] == witness['selected_current_handle']
+    assert audit['rescored_rows'] == [] and (not component['expired_output_only'])
+    kernel = oracle.Kernel(db, 110)
+    selected_groups, selected_labels = kernel.groups(component['output_handle'])
+    fallback_groups, fallback_labels = kernel.groups(component['fallback_handle'])
+    _, old_labels = kernel.groups(old['output_handle'])
+    assert fallback_labels[:old['nodes']] == old_labels
+    assert len(selected_labels) == len(fallback_labels) == component['nodes']
+    cursor = component['fallback_handle']
+    appended = 0
+    while True:
+        row = db.execute('SELECT parent,depth,choice FROM pc110_prefixes WHERE h=?', (cursor,)).fetchone()
+        assert row is not None
+        if row[1] == old['nodes']:
+            assert cursor == old['output_handle']
+            break
+        assert row[1] > old['nodes'] and row[2] == -1
+        cursor = row[0]
+        appended += 1
+    assert appended == component['nodes'] - old['nodes']
+    for groups in (selected_groups, fallback_groups):
+        assert all((row['node']['information_us'] <= row['node']['arrival_us'] <= decision for rows in groups.values() for row in rows))
+    wall, cpu = (time.monotonic(), time.process_time())
+    selected = kernel.outputs(component['output_handle'], reference, config, sequence, decision)
+    fallback = kernel.outputs(component['fallback_handle'], reference, config, sequence, decision)
+    elapsed, cpu_seconds = (time.monotonic() - wall, time.process_time() - cpu)
+    actual = {p['track_id']: p for p in prediction['predictions']}
+    maximum = 0.0
+    for row in selected:
+        got = actual[row['track_id']]
+        assert got['class_label'] == row['class_label']
+        for key in ('mean', 'covariance', 'score'):
+            maximum = max(maximum, oracle.close(got[key], row[key]))
+    selected_by_id, fallback_by_id = ({p['track_id']: p for p in rows} for rows in (selected, fallback))
+    differences = []
+    for identity in sorted(set(selected_by_id) & set(fallback_by_id)):
+        a, b = (selected_by_id[identity], fallback_by_id[identity])
+        values, within = ({}, True)
+        for key in ('mean', 'covariance', 'score'):
+            left, right = (oracle.np.asarray(a[key]), oracle.np.asarray(b[key]))
+            values[key] = float(oracle.np.max(oracle.np.abs(left - right)))
+            within = within and bool(oracle.np.allclose(left, right, atol=1e-08, rtol=1e-08))
+        differences.append(dict(track_id=identity, max_absolute_difference=values, same_class=a['class_label'] == b['class_label'], within_original_tolerance=within))
+    target_ids = sorted({r['recovered_root_track_id'] for r in witness['changed_old_identity_assignments'] if r['recovered_identity_present_in_current_emission'] and r['recovered_root_track_id'] == '0001:57985a044e800cfaa2f88797'})
+    linked = [r for r in differences if r['track_id'] in target_ids]
+    assert len(target_ids) == 1 and target_ids[0] in selected_by_id
+    target_added = target_ids[0] not in fallback_by_id
+    target_changed = target_added or any((not r['within_original_tolerance'] for r in linked))
+    assert db.total_changes == 0
+    db.close()
+    assert sha(DB) == DB_SHA and sha(ORACLE) == ORACLE_SHA and ('torch' not in sys.modules)
+    out.mkdir()
+    dump(out / 'selected-fresh-outputs.json', serial(selected))
+    dump(out / 'old-output-extension-fresh-outputs.json', serial(fallback))
+    result = dict(at=datetime.datetime.now().astimezone().isoformat(), reader_sha256=sha(Path(__file__)), witness_sha256=sha(REPORT), database_sha256=DB_SHA, oracle_sha256=ORACLE_SHA, sequence=sequence, component=110, event_ordinal=135, reference_us=reference, decision_us=decision, selected_handle=component['output_handle'], control_handle=component['fallback_handle'], control='Original saved fallback, verified as exact previous output plus births for new observations', observations_per_branch=component['nodes'], selected_outputs=len(selected), control_outputs=len(fallback), selected_output_matches_original_emission_at_original_tolerance=True, max_selected_to_stored_absolute_error=maximum, atol=1e-08, rtol=1e-08, selected_only_track_ids=sorted(set(selected_by_id) - set(fallback_by_id)), control_only_track_ids=sorted(set(fallback_by_id) - set(selected_by_id)), common_identity_state_comparisons=differences, recovered_target_ids=target_ids, recovered_target_added_in_current_emission=target_added, recovered_target_current_state_differs_under_original_tolerance=target_changed, recovered_target_state_comparisons=linked, numpy_version=oracle.np.__version__, platform=platform.platform(), wall_seconds_for_two_branches=elapsed, process_CPU_seconds_for_two_branches=cpu_seconds, benchmark_or_same_resource_claim=False, full_replay_repeated=False, neural_model_repeated=False, original_database_unchanged=True, teacher_modified=False, limitations=['Same-input, same-time conditional branch output comparison; not an executed alternative replay trajectory.', 'No ground-truth identity correctness, FP/FN, metric benefit or general recovery advantage follows.', 'One selected supplied train witness; no prevalence estimate and no full F/A-K acceptance.'], full_F_accepted=False, full_A_K_accepted=False)
+    dump(out / 'independent-same-state-output-comparison.json', result)
+    print(json.dumps(dict(report=str(out / 'independent-same-state-output-comparison.json'), sha256=sha(out / 'independent-same-state-output-comparison.json'), stored_error=maximum, selected_outputs=len(selected), control_outputs=len(fallback), recovered_target_output_differs=target_changed, target_comparison=linked)))
+if __name__ == '__main__':
+    main()

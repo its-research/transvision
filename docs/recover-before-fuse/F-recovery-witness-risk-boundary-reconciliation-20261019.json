@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-10-19T08:21:32.531429+00:00",
+  "evidence": {
+    "docs/recover-before-fuse/recovery-causal-witness-reproducible-20261012.json": "d7e69d17c0a735669670fc6a8890f65443b0792a543d3fea0e543707ea547767",
+    "docs/recover-before-fuse/recovery-witness-independent-legal-risk-20261012.json": "8748fbebe2afe761b6738c17f3da7be72730401d5dd024414f267e5e467cf142"
+  },
+  "scope": "Existing five-node synthetic causal witness and independently enumerated model-risk evidence reconciliation; no fresh tracker run",
+  "previous_frontier_only_history_present": true,
+  "past_rows_and_predictions_unchanged": true,
+  "legal_histories": 11,
+  "risk_comparison": [
+    {
+      "iteration": 0,
+      "recoverable_minus_beam_model_risk": "0.1999999991755011256309580364",
+      "recoverable_legal_regret": "0.59999999546538719769137005055738763910957820200235407005793763246504100280735083"
+    },
+    {
+      "iteration": 1,
+      "recoverable_minus_beam_model_risk": "0.1999999991755011256309580364",
+      "recoverable_legal_regret": "0.59999999546538719769137005055738763910957820200235407005793763246504100280735083"
+    },
+    {
+      "iteration": 2,
+      "recoverable_minus_beam_model_risk": "-0.3999999962898860720604120141",
+      "recoverable_legal_regret": "0E-88"
+    }
+  ],
+  "finding": "Recovery reaches an optimal legal model action in the final recorded iteration, but its earlier actions have higher model risk than beam. This witness does not establish superiority at every compute budget or a general monotonic-improvement guarantee.",
+  "does_not_establish": [
+    "real-data identity metric improvement",
+    "same-resource superiority",
+    "complete F boundary-case coverage",
+    "complete learned allocation qualification"
+  ],
+  "new_scientific_acceptance": false
+}

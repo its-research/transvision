@@ -1,0 +1,154 @@
+{
+  "checked_at": "2026-10-20T00:53:20.273945+00:00",
+  "container_id": "f126bb5216fff80be2c90980f6ec9bddf190493306a6fdf66789c1dfdb09a3e1",
+  "state": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 1305435,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-10-19T06:38:32.168284041Z",
+    "FinishedAt": "0001-01-01T00:00:00Z"
+  },
+  "scientific_acceptance": false,
+  "eta_head": {
+    "attempt_id": "rbf-recovery2027-paired-replay-v2-20261019",
+    "sequence": 2663,
+    "sha256": "34f29c26f4b6ad8e175562c54e93d3fd2708db5c1b819caf5c2a34e430b12fcc"
+  },
+  "latest_eta": {
+    "actual_event_state": {
+      "arm": "threaded",
+      "completed_events": 313,
+      "event_id": "original-paired-train-v1:0002:000730",
+      "event_index": 313,
+      "event_seconds": null,
+      "observation": "process heartbeat only; event completion unchanged",
+      "stage": "event_begin"
+    },
+    "completed": 313,
+    "elapsed_seconds": 65643.73232562933,
+    "eta_method": "unknown; no extrapolation from early events",
+    "eta_scope": "this stage only; excludes subsequent stages and acceptance",
+    "eta_seconds": null,
+    "eta_unknown_reason": "heterogeneous event costs; early events cannot predict slow historical search",
+    "observed_at": 1792457557.2677376,
+    "outcome": null,
+    "rate_window_seconds": 60.001859745010734,
+    "recent_rate_per_second": 0.0,
+    "scientific_acceptance": false,
+    "seconds_since_actual_progress": 35685.8203248661,
+    "stage": "paired_real_replay",
+    "total": 452,
+    "unit": "paired_events"
+  },
+  "eta_assessment": {
+    "extension_evidence_satisfied": true,
+    "reason": "fresh_complete_ETA_log_unknown_allowed",
+    "scientific_acceptance": false,
+    "runtime_action_taken": false
+  },
+  "latest_actual_transitions": [
+    {
+      "observed_at": 1792421861.6603315,
+      "event": {
+        "arm": "threaded",
+        "completed_events": 312,
+        "event_id": "original-paired-train-v1:0002:000729",
+        "event_index": 312,
+        "event_seconds": null,
+        "observation": "actual event entry",
+        "stage": "event_begin"
+      }
+    },
+    {
+      "observed_at": 1792421871.4276023,
+      "event": {
+        "arm": "threaded",
+        "completed_events": 312,
+        "event_id": "original-paired-train-v1:0002:000729",
+        "event_index": 312,
+        "event_seconds": 9.766361969523132,
+        "observation": "actual event returned",
+        "stage": "event_end"
+      }
+    },
+    {
+      "observed_at": 1792421871.4474125,
+      "event": {
+        "arm": "threaded",
+        "completed_events": 313,
+        "event_id": "original-paired-train-v1:0002:000729",
+        "event_index": 312,
+        "event_seconds": 9.766361969523132,
+        "observation": "prediction bytes and full audit equal",
+        "stage": "paired_event_verified"
+      }
+    },
+    {
+      "observed_at": 1792421871.4488142,
+      "event": {
+        "arm": "baseline",
+        "completed_events": 313,
+        "event_id": "original-paired-train-v1:0002:000730",
+        "event_index": 313,
+        "event_seconds": null,
+        "observation": "actual event entry",
+        "stage": "event_begin"
+      }
+    },
+    {
+      "observed_at": 1792444925.2328935,
+      "event": {
+        "arm": "baseline",
+        "completed_events": 313,
+        "event_id": "original-paired-train-v1:0002:000730",
+        "event_index": 313,
+        "event_seconds": 23053.782741646282,
+        "observation": "actual event returned",
+        "stage": "event_end"
+      }
+    },
+    {
+      "observed_at": 1792444925.2339728,
+      "event": {
+        "arm": "threaded",
+        "completed_events": 313,
+        "event_id": "original-paired-train-v1:0002:000730",
+        "event_index": 313,
+        "event_seconds": null,
+        "observation": "actual event entry",
+        "stage": "event_begin"
+      }
+    }
+  ],
+  "seconds_since_actual_transition": 12675.092516899109,
+  "progress_boundary": "A returned single arm is actual progress, not a verified pair or terminal acceptance",
+  "paired_events": 313,
+  "expected_events": 452,
+  "search_steps": 12456,
+  "nonzero_search_events": 5,
+  "last_pair": {
+    "event_index": 312,
+    "baseline_seconds": 9.800165850669146,
+    "threaded_seconds": 9.766361969523132,
+    "prediction_sha256": "88d00ee396bcffb24186cda272509455c0fcd44524860750a734341689f1aac6",
+    "action_search_steps": 0
+  },
+  "prefix_timing_seconds": {
+    "baseline_seconds": 14970.973949588835,
+    "threaded_seconds": 14978.146192553453
+  },
+  "prefix_timing_scope": "single CPU correctness run, not full replay speedup or four-core qualification",
+  "process_status": [
+    "State:\tR (running)",
+    "VmHWM:\t  819092 kB",
+    "VmRSS:\t  819092 kB",
+    "Threads:\t2",
+    "Cpus_allowed_list:\t0"
+  ]
+}

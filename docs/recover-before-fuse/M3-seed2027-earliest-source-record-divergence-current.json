@@ -1,0 +1,81 @@
+{
+  "checked_at": "2026-10-11T11:10:19.675637+00:00",
+  "sequence_id": "0003",
+  "frame_id": "000870",
+  "source_record_differences": [
+    {
+      "record_index": 0,
+      "side": "vehicle-side",
+      "frame_id": "000870",
+      "raw_index": 0,
+      "first_yaw_hex": "-0x1.5ba8840d40e7ep+1",
+      "replay_yaw_hex": "-0x1.5ba8840d40e7fp+1",
+      "absolute_difference": 4.440892098500626e-16
+    },
+    {
+      "record_index": 1,
+      "side": "vehicle-side",
+      "frame_id": "000870",
+      "raw_index": 1,
+      "first_yaw_hex": "0x1.3805d97ce74a9p+0",
+      "replay_yaw_hex": "0x1.3805d97ce74aap+0",
+      "absolute_difference": 2.220446049250313e-16
+    },
+    {
+      "record_index": 13,
+      "side": "vehicle-side",
+      "frame_id": "000870",
+      "raw_index": 13,
+      "first_yaw_hex": "-0x1.64ddb33a730bcp-1",
+      "replay_yaw_hex": "-0x1.64ddb33a730bbp-1",
+      "absolute_difference": 1.1102230246251565e-16
+    },
+    {
+      "record_index": 15,
+      "side": "vehicle-side",
+      "frame_id": "000870",
+      "raw_index": 15,
+      "first_yaw_hex": "-0x1.32f673c5f394dp-2",
+      "replay_yaw_hex": "-0x1.32f673c5f394cp-2",
+      "absolute_difference": 5.551115123125783e-17
+    },
+    {
+      "record_index": 20,
+      "side": "vehicle-side",
+      "frame_id": "000870",
+      "raw_index": 20,
+      "first_yaw_hex": "-0x1.aa1ab2870894fp-1",
+      "replay_yaw_hex": "-0x1.aa1ab28708950p-1",
+      "absolute_difference": 1.1102230246251565e-16
+    }
+  ],
+  "bound_input_identity_comparison": {
+    "source_cache_sha256": {
+      "equal": true,
+      "first": [
+        "1f8e91c306de0d0e11fe38c4c304920a33edb7f5855fa746ba9c683138760447",
+        "5349fbc11d7545b2a557928c867e7507e43e4422fda00ee8000a00b1fdd733a1"
+      ],
+      "replay": [
+        "1f8e91c306de0d0e11fe38c4c304920a33edb7f5855fa746ba9c683138760447",
+        "5349fbc11d7545b2a557928c867e7507e43e4422fda00ee8000a00b1fdd733a1"
+      ]
+    },
+    "association_frame_sha256": {
+      "equal": true,
+      "first": "21ad23962c27535329157eb0efe7b28e53fd28bd4b6f5cfe5b1a1841bc83642a",
+      "replay": "21ad23962c27535329157eb0efe7b28e53fd28bd4b6f5cfe5b1a1841bc83642a"
+    },
+    "plan_sha256": {
+      "equal": true,
+      "first": "8b8874d43e5a6901c2288bbee780f96862b35412b9573225a0f89adf1e01ef4a",
+      "replay": "8b8874d43e5a6901c2288bbee780f96862b35412b9573225a0f89adf1e01ef4a"
+    }
+  },
+  "divergence_already_present_before_component_and_temporal_propagation": true,
+  "specific_floating_point_operation_root_cause_proven": false,
+  "byte_parity_failure_preserved": true,
+  "tolerance_changed": false,
+  "experiment_restarted": false,
+  "next_required": "Trace the frozen source-record yaw construction and runtime provenance; do not infer numerical library cause solely from one-ULP discrepancies."
+}

@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-10-15T05:28:25.875786+00:00",
+  "kind": "native_replay_existing_gate_scope_reconciliation",
+  "historical_reconciliation_sha256": "e05552e254958d86eed0d05c64cd5c24438ff483320d63a9a26924835674112f",
+  "superseded_old_configure_approval_pending": true,
+  "configure_request_current_sha256": "667d0d436634feb5d45cef2f2799d58fe0050ae0935c1c3f7098892b889f25ec",
+  "historical_reconciliation_request_sha256": "496e4a3e7e210d92fabab9fa2a3b73ef421f3c278c81215aa3079c0fa9db87cb",
+  "configure_user_authorization_record": "用户批准限定配置探针",
+  "configure_approval_pending": false,
+  "configure_probe_passed": true,
+  "configure_readiness_sha256": "3b27bcda2d6764302da351d32ea4ccff2c9f44e78512e2849be56db50ec87cf5",
+  "configure_result_sha256": "bebefc449fa4cb3791bf50d6ee4e70f3e449ab135f6a8e13a53ac694f662ecbd",
+  "configure_scope": "exact configure functions only; full replay dependency qualification remains separate",
+  "full_module_dependency_qualified": false,
+  "measurement_entry_probe_readiness": {
+    "approval_pending": true,
+    "launcher_sha256": "eea8dd413075bbcd11d91ff3596430aa3a624659ace84f66809632c36d4ff739",
+    "request_sha256": "a841f0f3406aeaea6c7d6d4b903975b1b62c12f8ec6bd209c4f64234af5acbfc",
+    "syntax_valid": true,
+    "remote_execution": false,
+    "no_experiment_replay": true,
+    "runtime_contract_enforced_locally": {
+      "torch_threads": 1,
+      "torch_interop_threads": 1,
+      "TF32": false,
+      "min_samples": 2,
+      "completed_events": 0
+    },
+    "local_review": "Added explicit thread/TF32 enforcement missing from the initial pending launcher; remote execution remains pending."
+  },
+  "measurement_entry_probe_readiness_sha256": "a84a8d6cace455b5d6ea61f7a4e74c6ec3a4b691da8bd941154052d6d8457d5e",
+  "original_source_probe_approval_pending": true,
+  "original_source_probe_request_sha256": "892ead19ccfaa4e656df34d2a445b2bb2c0d7a95c671e4f036e45507328869f8",
+  "fresh_host_resource_admission_performed": false,
+  "full_GPU_replay_admitted": false,
+  "new_experiment_launched": false,
+  "record_scope": "local exact primary record revalidation; accepted CPU/CUDA training rows and configure-only probe do not establish branch-state or full module qualification"
+}

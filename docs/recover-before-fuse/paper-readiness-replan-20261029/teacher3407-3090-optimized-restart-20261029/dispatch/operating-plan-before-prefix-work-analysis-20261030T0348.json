@@ -1,0 +1,1570 @@
+{
+  "kind": "recover_before_fuse_publication_operating_plan_v1",
+  "at": "2026-10-30T03:36:17.857988+08:00",
+  "scope_packages": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K"
+  ],
+  "goal_complete": false,
+  "publication_evidence_ready": false,
+  "purpose": "压缩运营队列与重复准备，将新增数值覆盖、当前阻碍、完整论文依赖区分；不缩减原A–K。",
+  "goal_levels": [
+    {
+      "id": "L1",
+      "title": "完整方法",
+      "packages": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "exit_gates": [
+        "每条数据集/种子/支持域链的原输入、模型、完整回放、teacher与学习式优先级独立合格",
+        "机制诊断、精确恢复及合法状态/动作成立；准备、来源或局部序列不替代整链验收"
+      ]
+    },
+    {
+      "id": "L2",
+      "title": "公平全集证据",
+      "packages": [
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "exit_gates": [
+        "I0仅在train完成资源选择并冻结，随后执行两个数据集全部主表和消融",
+        "同势Top-K、强单端、同资源MHT与完整恢复方法公平比较；公开方法遵循各自原生协议",
+        "I1冻结后至少3次隔离重复，成本包含全部相关cache、因子、frontier、状态、模型与重算"
+      ]
+    },
+    {
+      "id": "L3",
+      "title": "可复现论文",
+      "packages": [
+        "K"
+      ],
+      "exit_gates": [
+        "全指标、逐序列与三种子统计、配对bootstrap、正负案例、来源/执行/产物一体追溯齐备",
+        "明确探索性与已知重叠；不掩盖失败、不承诺实验完成必定发表；原A–K全部完成条件逐项闭合"
+      ]
+    }
+  ],
+  "release_unit": [
+    "dataset",
+    "seed",
+    "support_domain"
+  ],
+  "dependency_stages": [
+    {
+      "id": "I0",
+      "package": "I",
+      "name": "train资源选择与配置冻结",
+      "depends_on": [
+        "qualified_cohort_D",
+        "applicable_B_C_E_F"
+      ],
+      "before": [
+        "G",
+        "H"
+      ],
+      "selection_split": "train_only",
+      "gate": "原宽度/展开/动作支持组合与全部正式配置、预算、模型冻结"
+    },
+    {
+      "id": "I1",
+      "package": "I",
+      "name": "冻结后的正式隔离成本",
+      "depends_on": [
+        "I0",
+        "G_H_frozen_configurations"
+      ],
+      "before": [
+        "K_final"
+      ],
+      "minimum_repeats": 3,
+      "gate": "同硬件、线程和预热规则；全成本、均值与样本标准差，不将共享机器观察时间作为正式成本"
+    }
+  ],
+  "shortest_dependency_path": "A及适用B/C → D按数据集/种子/支持域完整链 → I0 train选择冻结 → G/H全集 → I1正式隔离成本及K统计/论文；E/F与J按各自依赖并行。",
+  "current_snapshot": {
+    "observed_at": "2026-10-29T20:17:23.468596+08:00",
+    "teacher1337": {
+      "full_sequences": 10,
+      "total_sequences": 46,
+      "remaining": 36
+    },
+    "teacher3407": {
+      "five_scope_sequences": 34,
+      "five_scope_events": 4849,
+      "complete_six_scope_sequences": 1,
+      "total_sequences": 46,
+      "new_five_scope_sequences_this_step": 0,
+      "new_complete_six_scope_sequences_this_step": 0,
+      "active_task_id": "18abed2123c14d63ac411ec7ea6ba611",
+      "parallel_sequences": 8,
+      "current_progress_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/attempt-observation-20261030T032852915105.summary.json",
+        "bytes": 25782,
+        "sha256": "1ad663e45cb7d4cfdd2a4b086b14bd151e1ac932155c545ee3e4aeb0a547bf41"
+      },
+      "remaining_five_scope_sequences": 12,
+      "local0008_readonly_stack_diagnosis": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0008-readonly-stack-assessment-20261030T012414.json",
+        "bytes": 1460,
+        "sha256": "edba383088bb86292f4e33f340862d6d41e588c56fda0e92d440b84c33e1f5cd"
+      },
+      "local0008_state_phase": {
+        "stored_state_total": 76488,
+        "events_total": 196,
+        "phase_only_not_sequence_completion": true,
+        "still_requires_output_and_action_checks": false,
+        "count_evidence": {
+          "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0008-state-count-denominator-20261030T014727.json",
+          "bytes": 7782,
+          "sha256": "c323bfbc2ed0a755e0df24568004f884b6bb35d59e9c11f641ddc06682d2b9cd"
+        },
+        "completed_all_five_checks_and_full_SHA": true,
+        "final_states": 76488,
+        "final_events": 196,
+        "final_predictions": 68003,
+        "final_max_abs_error": 9.549694368615746e-12,
+        "actual_wall_seconds": 3126.9193357089534,
+        "actual_CPU_seconds": 19790.431769,
+        "complete_evidence": {
+          "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0008/complete-five-scope-readback.json",
+          "bytes": 11344,
+          "sha256": "78ec782420822db57f8e93ab0b4565b026f91fc1fcb2cd4f9b486c9ebca92e05"
+        },
+        "historical_state_phase_observation": {
+          "last_logged_completed_states": 64301,
+          "last_logged_component": 100,
+          "last_logged_at": "2026-10-30T01:44:04.853072+08:00",
+          "count_evidence": {
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0008-state-count-denominator-20261030T014727.json",
+            "bytes": 7782,
+            "sha256": "c323bfbc2ed0a755e0df24568004f884b6bb35d59e9c11f641ddc06682d2b9cd"
+          },
+          "latest_progress": {
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/five-scope-progress-20261030T014829331119.json",
+            "bytes": 156327,
+            "sha256": "2cfc2429362eb185668f65c1cd3f9622cc45f646d0ede3ccf922f3a677590aab"
+          }
+        },
+        "status": "all_five_checks_and_complete_SHA_collected",
+        "full_six_scope_qualified": false
+      },
+      "target_trajectory_phase_counts": {
+        "0000": {
+          "numeric": {
+            "completed": 75292,
+            "expected": 133758,
+            "started": 75293,
+            "phase_only_not_whole_sequence_acceptance": true
+          },
+          "trajectory": {
+            "completed": 0,
+            "expected": 133758,
+            "started": 0,
+            "phase_only_not_whole_sequence_acceptance": true
+          }
+        },
+        "0004": {
+          "numeric": {
+            "completed": 105158,
+            "expected": 161329,
+            "started": 105158,
+            "phase_only_not_whole_sequence_acceptance": true
+          },
+          "trajectory": {
+            "completed": 0,
+            "expected": 161329,
+            "started": 0,
+            "phase_only_not_whole_sequence_acceptance": true
+          }
+        },
+        "0002": {
+          "numeric": {
+            "completed": 55232,
+            "expected": 167073,
+            "started": 55232,
+            "phase_only_not_whole_sequence_acceptance": true
+          },
+          "trajectory": {
+            "completed": 0,
+            "expected": 167073,
+            "started": 0,
+            "phase_only_not_whole_sequence_acceptance": true
+          }
+        },
+        "0008": {
+          "numeric": {
+            "completed": 54027,
+            "expected": 110033,
+            "started": 54027,
+            "phase_only_not_whole_sequence_acceptance": true
+          },
+          "trajectory": {
+            "completed": 0,
+            "expected": 110033,
+            "started": 0,
+            "phase_only_not_whole_sequence_acceptance": true
+          }
+        },
+        "0010": {
+          "numeric": {
+            "completed": 72234,
+            "expected": 74974,
+            "started": 72235,
+            "phase_only_not_whole_sequence_acceptance": true
+          },
+          "trajectory": {
+            "completed": 0,
+            "expected": 74974,
+            "started": 0,
+            "phase_only_not_whole_sequence_acceptance": true
+          }
+        },
+        "0016": {
+          "numeric": {
+            "completed": 129789,
+            "expected": 179117,
+            "started": 129789,
+            "phase_only_not_whole_sequence_acceptance": true
+          },
+          "trajectory": {
+            "completed": 0,
+            "expected": 179117,
+            "started": 0,
+            "phase_only_not_whole_sequence_acceptance": true
+          }
+        },
+        "0005": {
+          "numeric": {
+            "completed": 75588,
+            "expected": 93970,
+            "started": 75588,
+            "phase_only_not_whole_sequence_acceptance": true
+          },
+          "trajectory": {
+            "completed": 0,
+            "expected": 93970,
+            "started": 0,
+            "phase_only_not_whole_sequence_acceptance": true
+          }
+        },
+        "0001": {
+          "numeric": {
+            "completed": 94387,
+            "expected": 153593,
+            "started": 94387,
+            "phase_only_not_whole_sequence_acceptance": true
+          },
+          "trajectory": {
+            "completed": 0,
+            "expected": 153593,
+            "started": 0,
+            "phase_only_not_whole_sequence_acceptance": true
+          }
+        }
+      },
+      "target_trajectory_phase_count_time": "2026-10-30T02:10:13.449846+08:00",
+      "phase_label_totals_not_whole_sequence_acceptance": true,
+      "local0066_state_phase": {
+        "stored_state_total": 97751,
+        "last_logged_completed_states": 12602,
+        "last_count_at": "2026-10-30T02:03:52.696546+08:00",
+        "events_total": 197,
+        "state_phase_only_not_full_acceptance": true,
+        "source_inventory": {
+          "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0066-state-count-denominator-20261030T020926.json",
+          "bytes": 8550,
+          "sha256": "4961cb533ef256b4b05fdf1981aa58b16c4ac2e9799b56acecbb76c5a8bf89ad"
+        }
+      },
+      "SQL_hotspot_candidate_coverage_review": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/fresh-SQL-row-cache-reuse-20261030/source-hotspot-coverage-review-20261030T0244.json",
+        "bytes": 1326,
+        "sha256": "854c010fc8516bc20e671828823c6b8fef0632a0d44632b645971aeb2bd718fb"
+      },
+      "incremental_registered_report_preservation": {
+        "entry": {
+          "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/collect_registered_reports_once.py",
+          "bytes": 8010,
+          "sha256": "25764b738c17bc70d547963dd26d5531a2603cd6ec98a8456f6c51f66bd94a79"
+        },
+        "software_controls": {
+          "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/incremental-preservation-software-controls-20261030T0300.json",
+          "bytes": 427,
+          "sha256": "a0a32132480ad2e13671756cdb5b218dcf8096463140a99286e6cf6103c18a18"
+        },
+        "actual_platform_snapshot": {
+          "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/incremental-report-readback/snapshot-20261030T030125714859.json",
+          "bytes": 685,
+          "sha256": "d7e07a190e7b329d59279e0e8189026e88e3cd7c3a276ccf71baaa2f218ca342"
+        },
+        "current_registered_sequence_artifacts_preserved": 0,
+        "does_not_replace_completed45_collection_or_full46_source_join": true,
+        "scientific_coverage_added": 0
+      },
+      "local0066_recent_SQL_BLAS_sample": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0066-readonly-stack-assessment-20261030T0314.json",
+        "bytes": 1089,
+        "sha256": "4694aac5791adbb15e388cfaf10f3b2ea21ac355c521f7efbc9f859a80133cc7"
+      },
+      "raw_SQL_cache_complete_analytic_software_control": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/fresh-SQL-row-cache-reuse-20261030/analytic-state-output-controls-20261030T031352.json",
+        "bytes": 2498,
+        "sha256": "d993c90f1bac03e34b3ac689b23ca9a20116106132b845c66a05d5b849648210"
+      },
+      "local0066_final_five_scope": {
+        "completed_all_five_checks_and_full_SHA": true,
+        "final_states": 97751,
+        "final_events": 197,
+        "final_predictions": 70647,
+        "final_max_abs_error": 1.000444171950221e-11,
+        "actual_attempt_wall_seconds": 5249.920074167079,
+        "actual_attempt_CPU_seconds": 28289.564951,
+        "fresh_state_scope_wall_seconds": 4923.1819156249985,
+        "complete_evidence": {
+          "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0066/complete-five-scope-readback.json",
+          "bytes": 11388,
+          "sha256": "042d01b7beaba784efa7c618b917f5aa0ef99dae9d5132aea840971d64cd70e1"
+        },
+        "historical_component_progress": {
+          "latest_production": {
+            "at": "2026-10-30T02:47:05.317749+08:00",
+            "sequence_id": "0066",
+            "stage": "fresh_state",
+            "wall_seconds": 2965.320060207974,
+            "CPU_seconds": 15180.979319,
+            "progress": {
+              "sequence": "0066",
+              "component": 134,
+              "states": 74941,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 9.419715008007756e-12
+            }
+          },
+          "reporting_granularity": {
+            "inventory": {
+              "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0066-state-count-denominator-20261030T020926.json",
+              "bytes": 8550,
+              "sha256": "4961cb533ef256b4b05fdf1981aa58b16c4ac2e9799b56acecbb76c5a8bf89ad"
+            },
+            "database_SHA_bound_to_original_manifest": true,
+            "inventory_not_new_full_database_SHA_readback": true,
+            "progress_report_granularity": "after_each_whole_component",
+            "last_completed_component": 134,
+            "completed_states": 74941,
+            "total_states": 97751,
+            "remaining_components": [
+              {
+                "component": 135,
+                "states": 22634
+              },
+              {
+                "component": 136,
+                "states": 52
+              },
+              {
+                "component": 137,
+                "states": 3
+              },
+              {
+                "component": 138,
+                "states": 1
+              },
+              {
+                "component": 139,
+                "states": 1
+              },
+              {
+                "component": 140,
+                "states": 1
+              },
+              {
+                "component": 141,
+                "states": 1
+              },
+              {
+                "component": 142,
+                "states": 1
+              },
+              {
+                "component": 143,
+                "states": 18
+              },
+              {
+                "component": 144,
+                "states": 98
+              }
+            ],
+            "next_component_inferred_from_order": {
+              "component": 135,
+              "states": 22634
+            },
+            "within_component_completed_states_unknown": true,
+            "no_new_scientific_acceptance_from_inventory": true
+          },
+          "completed_component129_timing": {
+            "states": 14930,
+            "wall_seconds": 851.1927569169784,
+            "CPU_seconds": 5074.582947999999,
+            "equivalent_cores": 5.96173182485733,
+            "max_abs_error": 9.419715008007756e-12
+          },
+          "observer_controls": {
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/component-reporting-controls-and-observed129-20261030T0243.json",
+            "bytes": 2379,
+            "sha256": "0e9577466cdba7128c3579a876554d6196f06cfaa664c22fd4617f3c9a048a96"
+          },
+          "completed_component133_timing": {
+            "states": 10557,
+            "wall_seconds": 460.53841466701124,
+            "CPU_seconds": 1451.6806190000007
+          }
+        }
+      },
+      "current_local_first19_active": [
+        {
+          "sequence_id": "0000",
+          "started": "2026-10-30T03:25:10.363105+08:00",
+          "dispatch": {
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0000-dispatch.json",
+            "bytes": 1592,
+            "sha256": "3a83d5b9cfcd24fde4139d54c834bb29ba20f5f40f6b7350281de0a9de3d3fa4"
+          },
+          "phase": "fresh_state",
+          "wall_seconds": 537.730705,
+          "numeric_started": "2026-10-30T03:25:37.582479+08:00",
+          "numeric_wall_seconds": 510.511331,
+          "completed_scopes": [
+            "runtime_raw_cache203_context",
+            "structure",
+            "causal"
+          ],
+          "latest_progress": {
+            "at": "2026-10-30T03:32:24.231791+08:00",
+            "sequence_id": "0000",
+            "stage": "fresh_state",
+            "wall_seconds": 429.23382808396127,
+            "CPU_seconds": 2338.652514,
+            "progress": {
+              "sequence": "0000",
+              "component": 76,
+              "states": 17315,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 7.140066315969307e-12
+            }
+          },
+          "process": {
+            "pid": 29255,
+            "command_matches": true,
+            "returncode": 0,
+            "output": "29255 08:58  53:02.36 418400 Rs   /Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/native-loader-macos-venv/bin/python -B -u /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/run_remaining_five_scope_sequence_once.py --sequence 0000 --output /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0000"
+          },
+          "collection_process": null,
+          "supervisor_confirmed_live": true,
+          "CPU_growth_not_sufficient_as_numeric_progress": true,
+          "component_reporting": {
+            "inventory": {
+              "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0000-state-count-denominator-20261030T033201.json",
+              "bytes": 6507,
+              "sha256": "9743df486bcdbab5aeb76805d4e5dcecf27d807bcd96a0cb485c396f68ee7b3d"
+            },
+            "database_SHA_bound_to_original_manifest": true,
+            "inventory_not_new_full_database_SHA_readback": true,
+            "progress_report_granularity": "after_each_whole_component",
+            "last_completed_component": 76,
+            "completed_states": 17315,
+            "total_states": 57966,
+            "remaining_components": [
+              {
+                "component": 77,
+                "states": 8442
+              },
+              {
+                "component": 78,
+                "states": 1
+              },
+              {
+                "component": 79,
+                "states": 13965
+              },
+              {
+                "component": 80,
+                "states": 1
+              },
+              {
+                "component": 81,
+                "states": 1
+              },
+              {
+                "component": 82,
+                "states": 76
+              },
+              {
+                "component": 83,
+                "states": 1
+              },
+              {
+                "component": 84,
+                "states": 1
+              },
+              {
+                "component": 85,
+                "states": 1
+              },
+              {
+                "component": 86,
+                "states": 1
+              },
+              {
+                "component": 87,
+                "states": 1
+              },
+              {
+                "component": 88,
+                "states": 144
+              },
+              {
+                "component": 89,
+                "states": 1
+              },
+              {
+                "component": 90,
+                "states": 1
+              },
+              {
+                "component": 91,
+                "states": 13
+              },
+              {
+                "component": 92,
+                "states": 10275
+              },
+              {
+                "component": 93,
+                "states": 1
+              },
+              {
+                "component": 94,
+                "states": 1
+              },
+              {
+                "component": 95,
+                "states": 1
+              },
+              {
+                "component": 96,
+                "states": 4
+              },
+              {
+                "component": 97,
+                "states": 1
+              },
+              {
+                "component": 98,
+                "states": 29
+              },
+              {
+                "component": 99,
+                "states": 1
+              },
+              {
+                "component": 100,
+                "states": 1
+              },
+              {
+                "component": 101,
+                "states": 51
+              },
+              {
+                "component": 102,
+                "states": 1
+              },
+              {
+                "component": 103,
+                "states": 1
+              },
+              {
+                "component": 104,
+                "states": 10
+              },
+              {
+                "component": 105,
+                "states": 7624
+              }
+            ],
+            "next_component_inferred_from_order": {
+              "component": 77,
+              "states": 8442
+            },
+            "within_component_completed_states_unknown": true,
+            "no_new_scientific_acceptance_from_inventory": true
+          }
+        }
+      ],
+      "local0000_state_inventory": {
+        "count_source": {
+          "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0000-state-count-denominator-20261030T033201.json",
+          "bytes": 6507,
+          "sha256": "9743df486bcdbab5aeb76805d4e5dcecf27d807bcd96a0cb485c396f68ee7b3d"
+        },
+        "total_states": 57966,
+        "total_events": 195,
+        "total_components": 105,
+        "latest_production": {
+          "at": "2026-10-30T03:32:24.231791+08:00",
+          "sequence_id": "0000",
+          "stage": "fresh_state",
+          "wall_seconds": 429.23382808396127,
+          "CPU_seconds": 2338.652514,
+          "progress": {
+            "sequence": "0000",
+            "component": 76,
+            "states": 17315,
+            "events": 0,
+            "predictions": 0,
+            "max_abs_error": 7.140066315969307e-12
+          }
+        },
+        "component_reporting": {
+          "inventory": {
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0000-state-count-denominator-20261030T033201.json",
+            "bytes": 6507,
+            "sha256": "9743df486bcdbab5aeb76805d4e5dcecf27d807bcd96a0cb485c396f68ee7b3d"
+          },
+          "database_SHA_bound_to_original_manifest": true,
+          "inventory_not_new_full_database_SHA_readback": true,
+          "progress_report_granularity": "after_each_whole_component",
+          "last_completed_component": 76,
+          "completed_states": 17315,
+          "total_states": 57966,
+          "remaining_components": [
+            {
+              "component": 77,
+              "states": 8442
+            },
+            {
+              "component": 78,
+              "states": 1
+            },
+            {
+              "component": 79,
+              "states": 13965
+            },
+            {
+              "component": 80,
+              "states": 1
+            },
+            {
+              "component": 81,
+              "states": 1
+            },
+            {
+              "component": 82,
+              "states": 76
+            },
+            {
+              "component": 83,
+              "states": 1
+            },
+            {
+              "component": 84,
+              "states": 1
+            },
+            {
+              "component": 85,
+              "states": 1
+            },
+            {
+              "component": 86,
+              "states": 1
+            },
+            {
+              "component": 87,
+              "states": 1
+            },
+            {
+              "component": 88,
+              "states": 144
+            },
+            {
+              "component": 89,
+              "states": 1
+            },
+            {
+              "component": 90,
+              "states": 1
+            },
+            {
+              "component": 91,
+              "states": 13
+            },
+            {
+              "component": 92,
+              "states": 10275
+            },
+            {
+              "component": 93,
+              "states": 1
+            },
+            {
+              "component": 94,
+              "states": 1
+            },
+            {
+              "component": 95,
+              "states": 1
+            },
+            {
+              "component": 96,
+              "states": 4
+            },
+            {
+              "component": 97,
+              "states": 1
+            },
+            {
+              "component": 98,
+              "states": 29
+            },
+            {
+              "component": 99,
+              "states": 1
+            },
+            {
+              "component": 100,
+              "states": 1
+            },
+            {
+              "component": 101,
+              "states": 51
+            },
+            {
+              "component": 102,
+              "states": 1
+            },
+            {
+              "component": 103,
+              "states": 1
+            },
+            {
+              "component": 104,
+              "states": 10
+            },
+            {
+              "component": 105,
+              "states": 7624
+            }
+          ],
+          "next_component_inferred_from_order": {
+            "component": 77,
+            "states": 8442
+          },
+          "within_component_completed_states_unknown": true,
+          "no_new_scientific_acceptance_from_inventory": true
+        },
+        "not_whole_sequence_completion": true
+      },
+      "read_only_count_once_observer_controls": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/readonly-count-once-controls-20261030T0335.json",
+        "bytes": 581,
+        "sha256": "83e38a7d310c2ad3abd96f64f9e53d6525e511c891a78eed532b8f1a73d44493"
+      }
+    },
+    "mainforest2027": {
+      "full_sequences": 6,
+      "total_sequences": 46,
+      "remaining": 40
+    },
+    "V2V": {
+      "qualified_units": 5,
+      "total_units": 81
+    },
+    "source_batches": {
+      "complete_SHA_groups": 3,
+      "total_groups": 5,
+      "rank7": "completed_full_archive_and35_selected_original_file_SHA_readback",
+      "unused_ranks": [
+        2
+      ],
+      "rank7_latest_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-observed-retry-once-20261029/complete-source-readback.json",
+        "bytes": 29736,
+        "sha256": "bd70bfb46ba55ed9e456ff7de6bf685c800cc0ae6b7caa6361d30f0d85fc96f0"
+      },
+      "rank7_remote_terminal_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/retry-preparation/retry-observation-20261030T011524359946.json",
+        "bytes": 3901,
+        "sha256": "3fe87d881c22eccc2b8d56404662f15fb369762e31077f36e156b78cbe800e9a"
+      },
+      "next_unused_rank": 2,
+      "rank4": "first_authorized_source_read_running",
+      "rank4_latest_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/rank7-qualified-source-handoff-20261030/rank4-source-observation-20261030T013533.json",
+        "bytes": 1663,
+        "sha256": "27f4fcd37d829967390a045ac3c58009d0dfeac7d38fa0334fc03e37b4609cdf"
+      }
+    },
+    "ETA": "未知；不得将局部耗时外推为整篇论文时间",
+    "teacher3407_local_optimization": {
+      "qualified": true,
+      "events": 20,
+      "labels": 17307,
+      "baseline_wall_seconds": 546.6347175000119,
+      "candidate_wall_seconds": 383.92760366701987,
+      "wall_reduction_fraction": 0.29765236020339025,
+      "Linux_qualification_complete": true,
+      "full45_replacement_started": true,
+      "package_published_and_full_SHA_readback": true,
+      "Linux_qualification_task_id": "7e68c2d8dffe44dea5e14537a0c9f391",
+      "Linux_progress": {
+        "task_id": "7e68c2d8dffe44dea5e14537a0c9f391",
+        "status": "completed",
+        "actual_entry_and_factors_qualified": true,
+        "full_independent_readback": true,
+        "receipt": {
+          "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/linux-qualification-readback.json",
+          "bytes": 2001,
+          "sha256": "dcd158895b64625e978217a5b6a742fbbeeb577e5630af13c0f83f9f145eef82"
+        },
+        "baseline_two_phase_wall_seconds": 1472.9882181836292,
+        "candidate_two_phase_wall_seconds": 1041.489470610395,
+        "same_resource_three_repeat_cost_proof": false,
+        "full45_started": true,
+        "old_task_stop_requested": true,
+        "scientific_acceptance_added": 0
+      },
+      "new_task_id": "18abed2123c14d63ac411ec7ea6ba611",
+      "full_independent_readback": true
+    },
+    "observations_updated_at": "2026-10-30T00:15:57.505776+08:00",
+    "priority_actual_consumer": {
+      "state": "software_implemented_and_independently_reviewed_waiting_complete_inputs_and_Linux",
+      "implementation_at": "2026-10-29T21:11:41.941000+08:00",
+      "review_at": "2026-10-29T21:12:54.362614+08:00",
+      "offline_controls_passed": 49,
+      "original_condition_count": 48,
+      "fit_priority_changed_admission_calls": 1,
+      "remaining_fit_training_selection_and_export_AST_unchanged": true,
+      "producer_assignments": [
+        11,
+        35
+      ],
+      "producer_and_consumer_source_namespaces_separate": true,
+      "complete_real46_positive_consumption": false,
+      "Linux_runtime_admitted": false,
+      "training_manifest_created": false,
+      "priority_training_admitted": false,
+      "model_executed": false,
+      "new_scientific_acceptance": 0,
+      "remaining_inputs": [
+        "Complete real46 target/trajectory/factor and original five-scope per-database evidence",
+        "Mapped original46 production plan and serialization/transport metadata plus cache manifest in immutable catalog",
+        "Real optimized task submission/terminal collection if using3090_jumps_once",
+        "Qualified exact Linux consumer runtime and actual one-execution authority"
+      ]
+    },
+    "acceptance_count_reference_time": "2026-10-30T00:58:46.354832+08:00",
+    "half_hour_monitor_deleted_per_direct_user_request": true,
+    "priority_actual_consumer_v2": {
+      "state": "source_byte_portable_GPU_visible_candidate_software_qualified",
+      "evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer-cross0056-gpu-visible-20261030/candidate-preparation.json",
+        "bytes": 4763,
+        "sha256": "e0e9b592160febeb6c224773db5c83293325b3faad8231be18049ef89cc238b1"
+      },
+      "controls_per_python_version": 50,
+      "python_versions": [
+        "3.12",
+        "3.14"
+      ],
+      "real0056_consumption": true,
+      "full46_consumption": false,
+      "Linux_runtime_admitted": false,
+      "training_manifest_created": false,
+      "training_started": false
+    },
+    "teacher3407_next_optimization": {
+      "kind": "lexical_JSON_decode_cache_only",
+      "candidate_prepared": true,
+      "synthetic_tree_fields_equal": true,
+      "normal_and_exception_scope_restore_passed": true,
+      "all_original12_checks_retained": true,
+      "real_full0087_parity": false,
+      "end_to_end_speedup_proven": false,
+      "live_deployment": false,
+      "next": "Bind complete candidate entry/collector; compare full0087 labels/trajectory/factors and same-resource time/cache memory before any replacement."
+    },
+    "stage1_statistics": {
+      "original_configs": 13,
+      "paired_common_sequences": 21,
+      "per_sequence_metric_rows": 273,
+      "scalar_readback_checks": 1092,
+      "full_K_accepted": false,
+      "gaps": [
+        "Qualified complete final-method predictions and both datasets under original protocol.",
+        "M3 seed2027 reproducibility qualification before qualified M3 inference.",
+        "Protocol-matched native V2V metrics, all formal comparisons and resource-cost evidence."
+      ],
+      "existing_seen_SPD_stage1_shared_bootstrap_component_qualified": true,
+      "final_method_two_dataset_confidence_intervals_complete": false,
+      "original_pooled_count_estimand_resolved": true,
+      "old_stage1_bootstrap_rerun_needed": false,
+      "reused_comparisons": [
+        "M1-minus-M0",
+        "M2-minus-M0",
+        "M4-minus-M0"
+      ],
+      "stored_nuscenes_values_current_SHA_and_finite_checked": 1950000,
+      "current_source_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/existing-stage1-statistics-reconciled-20261030T014315.json",
+        "bytes": 25121,
+        "sha256": "00a0699ab5e221f3645170d3e891140b21c0e061d6042b20e458348593ff1c0a"
+      },
+      "previous_file_level_readiness_gaps_superseded_by_existing_full_statistics_chain": true
+    },
+    "OpenBLAS_idle_wait_candidate": {
+      "synthetic_byte_equal": true,
+      "threads_unchanged": [
+        10,
+        10
+      ],
+      "baseline_work_wall": 1.314857583027333,
+      "candidate_work_wall": 0.3017370000015944,
+      "baseline_process_wall": 1.9990501669235528,
+      "candidate_process_wall": 0.44348599994555116,
+      "real_sequence_qualified": false,
+      "live_jobs_changed": false,
+      "full0087_entry_prepared": true,
+      "entry_sha256": "c4323a55dca5014d636dfefd84d941c4d9755168818eec22a900c20f45e3bc85",
+      "specific_once_approval_received": false,
+      "real_sequence_executed": false
+    },
+    "V2V_pose": {
+      "source_identity_frames": 1993,
+      "source_identity_exactly_reproduced": true,
+      "original_source_negative_controls_passed": 9,
+      "unchanged_generic_rigid_rejections": 354,
+      "source_identity_or_inverse_diagnostic_rerun_needed": false,
+      "actual_oneway_conversion_full_cohort_qualified": false,
+      "native_complete_prediction_cohort_qualified": false,
+      "new_numerical_or_metric_execution": false,
+      "evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/v2v-pose-contract-audit/existing-pose-gates-current-readback-20261030T021628.json",
+        "bytes": 3812,
+        "sha256": "4537c874f38560052310433ff0c155a235f0f6af93a09f35600ff4549adfc5e2"
+      }
+    }
+  },
+  "evidence_refs": {
+    "live": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T200944.json",
+      "bytes": 322739,
+      "sha256": "b14fd90d8a58667bf0499ab255bd7c94a8876e70520c0c72076ac3eafef243b8"
+    },
+    "five_scope": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/five-scope-progress-20261030T005709098031.json",
+      "bytes": 151801,
+      "sha256": "b772a53fd32bc41d005cbcda5cef12406687b7e0e3f3a5f815130a75d54d7e50"
+    },
+    "local_interruption": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/progress-optimization-20261029T2014/local-process-interruption-observation.json",
+      "bytes": 9713,
+      "sha256": "d7198740ff256aaead4ca1f743eb1e1f3d54bd44aa194d5a211d758c42405849"
+    },
+    "rank7_remote_terminal": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/progress-optimization-20261029T2014/rank7-remote-reader-readonly-supplement.json",
+      "bytes": 3632,
+      "sha256": "f232a6b0fe774714e6419d208236f5d3a47cb11389c474ba18a48a06e57e81e8"
+    },
+    "teacher3407_local_optimization_qualified": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/local-optimization-qualified-and-publication-pending.json",
+      "bytes": 800,
+      "sha256": "3e70987465b4c667bb0b846aa74fa1742a47d09d0a5099268d17c7f93188e48a"
+    },
+    "teacher3407_optimized_package": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/optimized-package-readback.json",
+      "bytes": 3310,
+      "sha256": "b69831dd6ce3c95880e559702fbf718922a37e72fc2b21008da2ecc26b546c28"
+    },
+    "teacher3407_0056_interruption_resolution": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/interruption-resolution.json",
+      "bytes": 5287,
+      "sha256": "b2cce2dc2acc5c5e672fac8105d562a7f5d0fc2131e81a839174d5c8f68f5ecc"
+    },
+    "teacher1337_rank7_cause_review": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/rank7-cause-review.json",
+      "bytes": 6403,
+      "sha256": "e517f22caf3b569dc868c97c9bdf378c64648c880863efcb8e5a23f4370f642d"
+    },
+    "teacher3090_current_internal_progress": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/attempt-observation-20261030T005736730948.summary.json",
+      "bytes": 21415,
+      "sha256": "01090f6ae4eb08427fc5191fec70f994ee133e70062d7e717647ef0b95cd8068"
+    },
+    "teacher3407_optimized_linux_dispatch": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/linux-qualification-readback.json",
+      "bytes": 2001,
+      "sha256": "dcd158895b64625e978217a5b6a742fbbeeb577e5630af13c0f83f9f145eef82"
+    },
+    "current_resource_observation": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/switch-current-platform-observation.json",
+      "bytes": 2036,
+      "sha256": "6558843e5b366b539217c597910af05a703793188040b0be44ee10da0c1ad778"
+    },
+    "teacher3407_optimized_linux_dispatch_registration": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/replacement-execution-20261029T2236.json",
+      "bytes": 4908,
+      "sha256": "4b6509a8dbe020187966ef17c2cebbbf35f5396aab2e46ede4ac4d215a6eda59"
+    },
+    "priority_actual_source_aware_consumer": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer-implementation-20261029T211141.json",
+      "bytes": 5086,
+      "sha256": "a021b03725440ab2cc4f4be696f1668ee48ae29afdb84e014768a58682aa72e9"
+    },
+    "priority_actual_consumer_controls": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer-offline-controls-20261029T211141.json",
+      "bytes": 6482,
+      "sha256": "82133eea4d46e683309325f31ee3df964b9ba32a627a1fd0c566c7b7ed7e579a"
+    },
+    "priority_actual_consumer_independent_review": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/actual-consumer-independent-review.json",
+      "bytes": 8796,
+      "sha256": "8f2af8548bf0c8abb8ec756a8132ff82c6280b0c10048f351669e6c974187c9c"
+    },
+    "teacher3407_0056_remaining_two_ready": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/remaining-two-retry-preparation/release.json",
+      "bytes": 4750,
+      "sha256": "cdfd5c1d3e0ba739bf52972277b7a24016843788649e70e9720bd5d34a19e7b0"
+    },
+    "teacher3407_0056_remaining_two_controls": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/remaining-two-retry-preparation/controls-20261029T232440204152/controls.json",
+      "bytes": 263558,
+      "sha256": "03a79f75ec3bb7a6ce1f8c3ba35003f05b6218c984fd85b9cb87a39d27f64d91"
+    },
+    "teacher3407_0056_remaining_two_authorization": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/remaining-two-retry-preparation/human-authorization.json",
+      "bytes": 748,
+      "sha256": "2f2fe1a0aa73d35cac1e2dccae95a96eecd4be69dae466342ff6fb4ab055731a"
+    },
+    "teacher3407_0056_remaining_two_launch": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/remaining-two-retry-preparation/authorized-attempt/launch.json",
+      "bytes": 1190,
+      "sha256": "a5a1d6cd63f62aac303cdc2d5ab26d83a1c04d4e42fd38d48a10b3e44b7eeda0"
+    },
+    "teacher3407_0056_remaining_two_live": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/remaining-two-retry-preparation/startup-observation-20261029T233200180809.json",
+      "bytes": 19013,
+      "sha256": "c427d94dcebda5155115f5ddfc2c7b5c09609735b4bb2a2d128fee8048ad9dc6"
+    },
+    "GPU_permitted_policy": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/gpu-permitted-policy-20261029T2336/resource-policy.json",
+      "bytes": 820,
+      "sha256": "2d395aa26d4e462c5d1314a3a6e6538a07acac44ae052a920c9b0c0d6a348c0c"
+    },
+    "teacher3407_0056_collected_remaining_two": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/remaining-two-retry-preparation/authorized-attempt/complete-cross-attempt-five-scope-readback.json",
+      "bytes": 10753,
+      "sha256": "f00e0ee953f7effdeabd33d3ec57dcf1534a47f11f1523ef055ba265ec799d64"
+    },
+    "teacher3407_remaining19_plan": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/plan.json",
+      "bytes": 137782,
+      "sha256": "9e3befa9b59f377f21930ada6fb3b5dad4138efe13ef6ee1e8dd7825ab5ae4a2"
+    },
+    "teacher3407_remaining19_launch": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/launch.json",
+      "bytes": 1408,
+      "sha256": "d2bb5e8af4bf1157c9228e7d61b25092f75ba8e4c121bd13de48079f8e637cf4"
+    },
+    "current_A100_resource_observation": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/A100-availability-20261029T235203/A100-physical-admission-observation.json",
+      "bytes": 11482,
+      "sha256": "d47a9be89a11b1450a87e4ce80b291df17a0bb8cef6c60ac1e2c4ab8e0113ea2"
+    },
+    "0056_cross_attempt_reader_control": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/cross-attempt0056-reader/actual0056-readback-controls.json",
+      "bytes": 3815,
+      "sha256": "2e244cbb90f370666d6efe222cecea71149bbad707610d9604c5ee91a33de155"
+    },
+    "0056_portable_consumer_reader_integration": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/cross-attempt0056-reader/reader-integration-review.json",
+      "bytes": 2347,
+      "sha256": "f8214f788f1599a09d3fd80c020711c600fb347464561f9a15948640f63458bf"
+    },
+    "priority_consumer_cross0056_GPU_visible_v2": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer-cross0056-gpu-visible-20261030/candidate-preparation.json",
+      "bytes": 4763,
+      "sha256": "e0e9b592160febeb6c224773db5c83293325b3faad8231be18049ef89cc238b1"
+    },
+    "teacher3407_lexical_cache_candidate": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-jumps-lexical-cache-candidate-20261030/preparation-review.json",
+      "bytes": 2231,
+      "sha256": "a308f7d6b4723df3cd97149f96a15c3288ec2954de21b9a06f8d22348789877a"
+    },
+    "teacher3407_lexical_cache_scoped_controls": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-jumps-lexical-cache-candidate-20261030/scoped-installer-controls.json",
+      "bytes": 2301,
+      "sha256": "64668a6f9340f64f4adb86e5bd76f91c690ae7582aaf217546cd7b81afa76eeb"
+    },
+    "teacher3407_lexical_cache_full0087_pair_preparation": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-jumps-lexical-cache-candidate-20261030/full0087-control/preparation.json",
+      "bytes": 2690,
+      "sha256": "660b371c99224afe27b1c20c2c355ec90c4070e97dffffc5855addfcb6946195"
+    },
+    "teacher1337_rank7_qualified_source_handoff": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/rank7-qualified-source-handoff-20261030/handoff-check-20261030T005529001463.json",
+      "bytes": 1298,
+      "sha256": "b8acd10961b76d91f217d104a04e4082f69e8173275afcda4a2749d2b7bb4ecd"
+    },
+    "stage1_per_sequence_statistical_input_audit": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/stage1-sequence-statistics-input-audit-20261030T011327.json",
+      "bytes": 240875,
+      "sha256": "d4d8f2bf1bbaf5a2b11b5d3dc23d8f64dfa9af84b3be079ac95d0534eb8e4300"
+    },
+    "stage1_statistical_table_independent_readback": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/stage1-sequence-statistics-table-readback-20261030T011408.json",
+      "bytes": 550,
+      "sha256": "6401cb72e48a4f995b2d3d5287d3647b107aee917dc5997eaa02ae05a379eae5"
+    },
+    "rank7_current_qualified_handoff_check": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/rank7-qualified-source-handoff-20261030/handoff-check-20261030T011740485317.json",
+      "bytes": 1298,
+      "sha256": "22e7cf2db828fae0d29520d4614d96521e78b762f12a04f418e0e5d4a0bb813e"
+    },
+    "rank4_original_binding_and_storage_preflight": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/rank7-qualified-source-handoff-20261030/first-rank4-preflight-20261030T011911.json",
+      "bytes": 1085,
+      "sha256": "f9b3e004e61f7bbcaababefa3f349dd9f0bbc7cb71d1dd04c68dde94bd13e02e"
+    },
+    "rank7_complete_original_source_readback": {
+      "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-observed-retry-once-20261029/complete-source-readback.json",
+      "bytes": 29736,
+      "sha256": "bd70bfb46ba55ed9e456ff7de6bf685c800cc0ae6b7caa6361d30f0d85fc96f0"
+    },
+    "rank4_first_authorized_read_launch": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/rank7-qualified-source-handoff-20261030/first-rank4-supervisor-launch.json",
+      "bytes": 473,
+      "sha256": "bfa8d8dd3afd92c2e05e6213db1416a6fba3d8fcf110ffe433f4584124d50a05"
+    },
+    "teacher3407_0008_readonly_stack_diagnosis": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0008-readonly-stack-assessment-20261030T012414.json",
+      "bytes": 1460,
+      "sha256": "edba383088bb86292f4e33f340862d6d41e588c56fda0e92d440b84c33e1f5cd"
+    },
+    "OpenBLAS_idle_wait_synthetic_control": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/blas-idle-wait-control-20261030T012717/comparison.json",
+      "bytes": 4998,
+      "sha256": "c8015efe15f2c3a663ed236d799ceceb5f26f5bafff01ef5de822c7fca40d3d5"
+    },
+    "OpenBLAS_idle_wait_control_readback": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/blas-idle-wait-control-20261030T012717/independent-comparison-readback.json",
+      "bytes": 1107,
+      "sha256": "8c266d86a5425621afc018fb7b4eb31798a43419827b77a84b4c753343335994"
+    },
+    "teacher3407_idle_wait_full0087_preparation": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-idle-wait-full0087-control-20261030/preparation.json",
+      "bytes": 3531,
+      "sha256": "2381671e92be2d4e32dfb0aa5a6bf452c626f9e69f0f04407288ec261b739e16"
+    },
+    "teacher3407_idle_wait_missing_grant_controls": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-idle-wait-full0087-control-20261030/missing-specific-grant-rejection-controls.json",
+      "bytes": 289,
+      "sha256": "cdadbb583f5c0741de16fde7c1aedfed58fe6b4c1895f0b8e4730dcf42f9cd28"
+    },
+    "existing_complete_stage1_bootstrap_current_source_reconciliation": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/existing-stage1-statistics-reconciled-20261030T014315.json",
+      "bytes": 25121,
+      "sha256": "00a0699ab5e221f3645170d3e891140b21c0e061d6042b20e458348593ff1c0a"
+    },
+    "teacher3407_0008_exact_stored_state_denominator": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0008-state-count-denominator-20261030T014727.json",
+      "bytes": 7782,
+      "sha256": "c323bfbc2ed0a755e0df24568004f884b6bb35d59e9c11f641ddc06682d2b9cd"
+    },
+    "reused_original_raw_SQL_cache_software_review": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/fresh-SQL-row-cache-reuse-20261030/source-reuse-review-20261030T0159.json",
+      "bytes": 2041,
+      "sha256": "b7eaef84e1dc23fdf276b12877c9fb276a0bcca16e4e3781a68d4d4e5a7e9230"
+    },
+    "teacher3407_actual_phase_denominator_controls": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/source-bound-phase-denominator-controls-20261030T0205.json",
+      "bytes": 3302,
+      "sha256": "9a26543b4bce578693e686512c1a92aa7d9f12d3d3ce8ccbc4d0d6bfb13a0b66"
+    },
+    "teacher3407_actual_phase_coverage_with_source_totals": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/source-bound-phase-coverage-20261030T0202.json",
+      "bytes": 29347,
+      "sha256": "e20555564f317b6da04d17170dba23460fb2b7194c638da5155b8efb1524b16e"
+    },
+    "teacher3407_0066_exact_state_denominator": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0066-state-count-denominator-20261030T020926.json",
+      "bytes": 8550,
+      "sha256": "4961cb533ef256b4b05fdf1981aa58b16c4ac2e9799b56acecbb76c5a8bf89ad"
+    },
+    "A100_current_physical_binding_observation": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/A100-availability-20261030T020902.json",
+      "bytes": 1541,
+      "sha256": "415f82fbe5506ab1dd1f69b3a3854c953f6154eb2ecdfc1926d6a55ed7fcd214"
+    },
+    "V2V_existing_pose_contract_and_identity_current_readback": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/v2v-pose-contract-audit/existing-pose-gates-current-readback-20261030T021628.json",
+      "bytes": 3812,
+      "sha256": "4537c874f38560052310433ff0c155a235f0f6af93a09f35600ff4549adfc5e2"
+    }
+  },
+  "dynamic_observation_paths": {
+    "teacher3407_0087_report_control": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/launch-observation-current.json"
+  },
+  "operating_queue": [
+    {
+      "id": "teacher3407_optimized_replacement",
+      "category": "in_progress",
+      "state": "optimized8_all_sequences_internal_counts_advancing",
+      "authority": "direct user optimize then rerun, 2026-10-29",
+      "next": "02:02实际八路目标计数均推进；0010为71427/74974、0002为55114/167073，轨迹阶段均0。继续同任务，不将目标阶段比例当作全序列或全工作包完成；终态后按原收集器完整SHA及来源核验。",
+      "depends_on": [
+        "teacher3407_structure_control",
+        "Linux_runtime_admission",
+        "existing_results_preserved"
+      ],
+      "automatic_retry_after_new_failure": false,
+      "parallel_sequences": 8,
+      "current_progress_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/attempt-observation-20261030T005736730948.summary.json",
+        "bytes": 21415,
+        "sha256": "01090f6ae4eb08427fc5191fec70f994ee133e70062d7e717647ef0b95cd8068"
+      },
+      "task": "18abed2123c14d63ac411ec7ea6ba611",
+      "route": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7; existing sealed8 CPU sequence processes",
+      "execution_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/source-bound-phase-coverage-20261030T0202.json",
+        "bytes": 29347,
+        "sha256": "e20555564f317b6da04d17170dba23460fb2b7194c638da5155b8efb1524b16e"
+      }
+    },
+    {
+      "id": "teacher3407_optimized_overlay_publication",
+      "category": "completed",
+      "state": "completed_full_SHA_readback",
+      "next": "已完成一次发布和19成员完整SHA读回；不重复发布，不作为数值验收。",
+      "authority": "direct human specific publication approval received and consumed"
+    },
+    {
+      "id": "keep_teacher3407",
+      "category": "in_progress",
+      "state": "new_optimized8_running_predecessor_stopped",
+      "next": "00:57ClearML实测八路numeric仍增长；0002达52868标签，本次单调计算149分钟。仍只有9份启动/保留产物，无新完整目标报告；终态后完整SHA读回并按同源汇合。",
+      "authority": "direct optimization/replacement and specific publication approvals consumed exactly once",
+      "eta": "未知；各序列工作量不均且暂无新的目标完整序列",
+      "current_progress_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/attempt-observation-20261030T005736730948.summary.json",
+        "bytes": 21415,
+        "sha256": "01090f6ae4eb08427fc5191fec70f994ee133e70062d7e717647ef0b95cd8068"
+      },
+      "task": "18abed2123c14d63ac411ec7ea6ba611",
+      "route": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7; existing sealed8 CPU sequence processes"
+    },
+    {
+      "id": "teacher3407_structure_control",
+      "category": "completed",
+      "state": "qualified_local_complete0087_optimization",
+      "next": "已完成；不重复本地0087对照，仅作为下一Linux准入的来源及结果证据。",
+      "authority": "direct human report-repair once approved and consumed; no new approval required",
+      "attempt_observation": "launch-observation-current.json"
+    },
+    {
+      "id": "readonly_interruption_reconciliation",
+      "category": "resource_or_dependency_wait",
+      "state": "read_only_evidence_complete_causes_unresolved",
+      "next": "旧0056和旧rank7中断原因未证实，失败证据保留；新0056两项已完整合格，rank7获批重读仍在途。",
+      "authority": "read-only investigation within current task; no experiment retry authorized"
+    },
+    {
+      "id": "teacher3407_five_scope_supplement",
+      "category": "in_progress",
+      "state": "remaining19_serial_running_0066_after_collected0008",
+      "next": "0008原196事件五项及完整SHA通过，共33/46、4652事件；完整六项仍1/46。0066开始首次补验，逐项通过才继续，失败保留不重试。",
+      "authority": "direct human call_03357caec08e4dfdbf9d339508134dac approved exactly once and consumed",
+      "repair_prerequisite": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/three-preserved-scope-prerequisite-readback.json",
+        "bytes": 1964,
+        "sha256": "0d644f5cb8ae70ef3778af27ba85d181aebafc26663d038324a01a58b1789940"
+      },
+      "repair_controls": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/preserved-scope-reuse-controls.json",
+        "bytes": 796,
+        "sha256": "e682008923c7750efb169070a95eb620c3689221aa58b50596416c0bf11f12a5"
+      },
+      "remaining_two_release": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/remaining-two-retry-preparation/release.json",
+        "bytes": 4750,
+        "sha256": "cdfd5c1d3e0ba739bf52972277b7a24016843788649e70e9720bd5d34a19e7b0"
+      },
+      "remaining_two_controls": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/remaining-two-retry-preparation/controls-20261029T232440204152/controls.json",
+        "bytes": 263558,
+        "sha256": "03a79f75ec3bb7a6ce1f8c3ba35003f05b6218c984fd85b9cb87a39d27f64d91"
+      },
+      "execution_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/five-scope-progress-20261030T015820121626.json",
+        "bytes": 160927,
+        "sha256": "4795e463cb29758703fb71644c68b62dfd17faa322a92ab18c12e66d08c52ca7"
+      },
+      "authorization_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/plan.json",
+        "bytes": 137782,
+        "sha256": "9e3befa9b59f377f21930ada6fb3b5dad4138efe13ef6ee1e8dd7825ab5ae4a2"
+      },
+      "launch_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/launch.json",
+        "bytes": 1408,
+        "sha256": "d2bb5e8af4bf1157c9228e7d61b25092f75ba8e4c121bd13de48079f8e637cf4"
+      },
+      "current_attempt_complete": false,
+      "remaining_five_scope_sequences": 13,
+      "numerical_run_started_this_step": false,
+      "current_diagnostic_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0008-readonly-stack-assessment-20261030T012414.json",
+        "bytes": 1460,
+        "sha256": "edba383088bb86292f4e33f340862d6d41e588c56fda0e92d440b84c33e1f5cd"
+      }
+    },
+    {
+      "id": "source_remaining23",
+      "category": "in_progress",
+      "state": "rank7_complete_rank4_first_authorized_source_read_running",
+      "next": "rank7原归档50,562,495,004字节和35文件60,056,813,065字节完整SHA通过；rank4于01:22:40开始首次来源读取。来源不等于数值验收；rank4完整通过后才准入未使用的rank2。",
+      "authority": "direct human approval call_2fb33379ef84428aac2c99ae20755710 received and single rank7 attempt started",
+      "execution_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/rank7-qualified-source-handoff-20261030/first-rank4-live-20261030T0123.json",
+        "bytes": 1686,
+        "sha256": "2d2cfcaea36be6650b6e5d4c2898b13b623816072f8fa82c69229a6481a0b43b"
+      },
+      "authorization_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/retry-preparation/human-authorization.json",
+        "bytes": 1373,
+        "sha256": "1ced9c9f3db361023ba2ddb300cb9ef1ccff0636849c50e9406bc0e02bb59cd0"
+      },
+      "entry_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/retry-preparation/read_rank7_observed_retry_once.py",
+        "bytes": 16462,
+        "sha256": "cc20fb40956f040c44b5f5000d2fbd482fd403c7e0b7185aed94e141af9b04c7"
+      }
+    },
+    {
+      "id": "mainforest2027",
+      "category": "resource_or_dependency_wait",
+      "state": "waiting_physical_A100",
+      "next": "03:28ClearML刷新：八卡任务已到iteration39，后四卡任务到52，仍分别绑定0–7及4–7；无可确认空闲四卡组，不入队或抢占，原完整一次授权仍未使用。",
+      "authority": "split-storage full retry once unused",
+      "resource_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/A100-availability-20261030T032846.json",
+        "bytes": 1518,
+        "sha256": "7ef91f34c1f1fe10717b24e707a13bbbc00f56a427d594aaf73bef09aff32ee5"
+      }
+    },
+    {
+      "id": "teacher1337_remaining36",
+      "category": "resource_or_dependency_wait",
+      "state": "source_and_numeric_gates",
+      "next": "复用10份完整数值证据；其余36按来源与具体一次授权逐序列推进。来源通过不增加数值合格数。"
+    },
+    {
+      "id": "priority_linux",
+      "category": "resource_or_dependency_wait",
+      "state": "actual_consumer_49_controls_reviewed_waiting_complete_teacher_and_exact_Linux",
+      "next": "新版本消费入口已支持0056跨尝试回执、允许GPU可见性；冻结fit源码字节绑定，同解释器AST逆向逐节点相等；Python3.12/3.14各50项软件控制通过。仍需完整46目标/轨迹/因子及五项证据、31份0056映射文件、实际Linux准入和该入口/manifest绑定的一次训练授权；不启动训练。",
+      "implementation_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer-implementation-20261029T211141.json",
+        "bytes": 5086,
+        "sha256": "a021b03725440ab2cc4f4be696f1668ee48ae29afdb84e014768a58682aa72e9"
+      },
+      "independent_review_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/actual-consumer-independent-review.json",
+        "bytes": 8796,
+        "sha256": "8f2af8548bf0c8abb8ec756a8132ff82c6280b0c10048f351669e6c974187c9c"
+      }
+    },
+    {
+      "id": "teacher3407_complete_six_scope_join",
+      "category": "resource_or_dependency_wait",
+      "state": "waiting_target_and_five_scope_same_sequence",
+      "next": "逐序列连接目标/轨迹、五项、原因子和来源；完整46及混合来源消费准入均通过后才放行该训练链。"
+    },
+    {
+      "id": "SparseCoop_native_integration",
+      "category": "needs_authorization",
+      "state": "new_package_publication_pending",
+      "next": "保留已有CPU流水线对照；等待新的完整集成包具体发布授权，再执行原Linux准入及未使用的一次八卡资格。",
+      "authority": "new package publication pending; original eight-rank once unused"
+    },
+    {
+      "id": "V2V_unit5",
+      "category": "needs_authorization",
+      "state": "transaction272_diagnostic_pending",
+      "next": "等待既有具体发布及事件272单事务诊断批准；保留原逻辑预算和失败结果，不跳过失败事务。"
+    },
+    {
+      "id": "M3_2027",
+      "category": "needs_authorization",
+      "state": "single_BLAS_retry_pending",
+      "next": "等待单线程BLAS候选专项一次批准，保持原21序列3316帧逐字节标准。"
+    },
+    {
+      "id": "0010_source_bound_parser_retry",
+      "category": "needs_authorization",
+      "state": "parser_retry_pending",
+      "next": "等待已提出的0010解析缓存修正版暂存及一次完整重跑批准；保留原4小时上限和失败证据。"
+    },
+    {
+      "id": "V2V_pose",
+      "category": "resource_or_dependency_wait",
+      "state": "native_pose_contract_unresolved",
+      "next": "1993帧合成控制、独立逐对象读回和一次执行编排已准备；17+10项软件检查和8项授权拒绝检查通过。等待本次全帧转换控制专项授权，原矩阵/刚体门槛/容差、正式预测全集资格均保留；不运行指标、不动现有任务。",
+      "source_evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/v2v-pose-contract-audit/existing-pose-gates-current-readback-20261030T021628.json",
+        "bytes": 3812,
+        "sha256": "4537c874f38560052310433ff0c155a235f0f6af93a09f35600ff4549adfc5e2"
+      },
+      "fixture_candidate_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/v2v-source-matrix-fixture-conversion-candidate-20261030/full-fixture-readback-preparation-step.json",
+        "bytes": 4342,
+        "sha256": "577b0425fa0f5eb31b9c0b507375fbfab836df911bc4fddae32c3b8884fc194e"
+      },
+      "fixture_control_authorization": "specific once control requested; no answer received"
+    },
+    {
+      "id": "MHT_and_DMSTrack_cost",
+      "category": "resource_or_dependency_wait",
+      "state": "contract_and_formal_isolation_gate",
+      "next": "保留原MHT合同决策和失败预热重跑门槛；I0冻结后才做I1至少3次隔离成本测量。"
+    },
+    {
+      "id": "Long_SCOPE",
+      "category": "resource_or_dependency_wait",
+      "state": "external_asset_missing",
+      "next": "保持作者实现/checkpoint缺口明确；仅有文献不填原生结果，补可核验原资产后再准入。"
+    },
+    {
+      "id": "teacher3407_lexical_cache_full0087_control",
+      "category": "needs_authorization",
+      "state": "local_full0087_pair_entry_and_collector_prepared",
+      "route": "Mac external disk; local one paired control only",
+      "authority": "new scope-bound once approval requested; prior report-repair once was consumed",
+      "next": "新入口/监督器/独立读回器已准备，7成员SHA通过。待本机新候选对照专项一次授权和资源准入后，比当前合格per-tree版与lexical-cache版的完整20事件/每阶段17307标签；保留1e-8、原442因子资格，失败无重试，未授权前不运行。",
+      "execution_started": false,
+      "source_publication": false,
+      "automatic_retry_after_new_failure": false,
+      "preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-jumps-lexical-cache-candidate-20261030/full0087-control/preparation.json",
+        "bytes": 2690,
+        "sha256": "660b371c99224afe27b1c20c2c355ec90c4070e97dffffc5855addfcb6946195"
+      }
+    },
+    {
+      "id": "teacher3407_idle_wait_full0087_control",
+      "category": "needs_authorization",
+      "state": "full_source_bound_pair_entry_and_independent_reader_prepared",
+      "next": "Await specific once-only idle-wait full0087 pair approval; old report-fix grant consumed and unapproved lexical cache pair remains separate. Resource preflight before execution; preserve current serial audit and3090 tasks.",
+      "execution_preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-idle-wait-full0087-control-20261030/preparation.json",
+        "bytes": 3531,
+        "sha256": "2381671e92be2d4e32dfb0aa5a6bf452c626f9e69f0f04407288ec261b739e16"
+      },
+      "source_and_missing_grant_controls": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-idle-wait-full0087-control-20261030/missing-specific-grant-rejection-controls.json",
+        "bytes": 289,
+        "sha256": "cdadbb583f5c0741de16fde7c1aedfed58fe6b4c1895f0b8e4730dcf42f9cd28"
+      },
+      "expected_events": 20,
+      "labels_each_phase": 17307,
+      "candidate_only_environment_change": {
+        "OPENBLAS_THREAD_TIMEOUT": "4"
+      },
+      "thread_count_caps_added": false,
+      "GPU_mask_added": false,
+      "original_ATOL_RTOL": [
+        1e-08,
+        1e-08
+      ],
+      "live_task_changes": false,
+      "automatic_retry": false
+    },
+    {
+      "id": "teacher3407_full0087_fresh_SQL_pair_once",
+      "category": "needs_authorization",
+      "state": "complete_real_input_pair_and_independent_reader_prepared",
+      "next": "等待完整fresh_state/所选输出配对对照专项一次批准；原版与缓存版各完整2773状态/20事件/1261输出，原1e-8、同一冻结环境、默认线程/GPU可见性，不动活任务；通过后仍不自动切换。",
+      "preparation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/fresh-SQL-row-cache-reuse-20261030/full0087-pair-preparation.json",
+        "bytes": 4690,
+        "sha256": "903bfe5cd29dcadcc79722c667ea4e34b8b32329019ac9a31d32818083d63684"
+      },
+      "software_controls": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/fresh-SQL-row-cache-reuse-20261030/full0087-pair-software-controls-20261030T0325.json",
+        "bytes": 893,
+        "sha256": "88c06921f68861dbf9c8311c6ba7245910365221e7908296cb46485151bfa52d"
+      },
+      "execution_started": false,
+      "not_covered_by_target_trajectory_control_scope": true,
+      "live_task_switch_authorized": false
+    }
+  ],
+  "execution_history_ids": [
+    "keep_0010",
+    "prefix_JSON_control",
+    "per_tree_jumps_control",
+    "F_fixed0002_support"
+  ],
+  "immutable_constraints": [
+    "原语义ATOL/RTOL=1e-8、因子1e-4、专项逐字节门槛、原输入和预算不变",
+    "保留活进程、脏工作树、历史失败及原数据；不自动commit/push",
+    "新失败不自动重试，具体发布/跨主机传输/一次执行授权分别保留；既有明确授权不重复询问",
+    "A100只走ClearML，112不新增CPU/RAM/线程/affinity限制；按4卡/8卡物理交集准入",
+    "平台completed、CPU增长、来源SHA或准备成功均不替代独立数值验收",
+    "正式资源/成本先选择冻结后测量；单序列、单schedule和探针不外推全A–K"
+  ],
+  "management_rules": [
+    "当前执行队列只有四类；历史成功控制和已失败尝试单列保存，不反复列作活项",
+    "每次优先完整收集当前尝试的数值与终态，再新增优化；没有证据不标通过或运行",
+    "同一不变来源和已合格报告复用；合同要求的发布、传输、执行及收集SHA仍完整核验，日常状态巡检不重复读取多GB旧文件",
+    "既有控制通过且未改动时不重跑；优化需完整结果一致和端到端改善，观察提速不当正式隔离成本",
+    "原48条件实际consumer已完成49项软件控制及独立审查；只在真实完整teacher与来源齐备后验证正向消费和Linux，不再增建同义readiness层；软件准备计0个新科学验收",
+    "每条已合格数据集/种子/支持域链独立放行下一依赖，不等待其他无依赖链；不改变该链的全集门槛",
+    "每轮报告真实开始时间、墙钟、当前阶段、生产证据时间、CPU累计/增量和未知ETA；队列/创建时间不冒充计算时间",
+    "不默认禁用GPU；后续入口允许使用通过物理交集及运行环境准入的GPU，保持独立重算、原输入/模型/预算和原容差。CPU实现不能因解除屏蔽就称为GPU计算，现有封版尝试如需切换须先完成完整一致性验证并保留已有结果。"
+  ],
+  "resource_policy": {
+    "at": "2026-10-29T23:37:49.032023+08:00",
+    "authority": "direct user: 不要禁止GPU",
+    "default_GPU_disabled": false,
+    "GPU_permitted": true,
+    "GPU_use_required_for_CPU_only_code": false,
+    "new_candidate_default": "Do not mask CUDA_VISIBLE_DEVICES/NVIDIA_VISIBLE_DEVICES by default; bind only physically admitted GPUs",
+    "existing_frozen_attempts": "Keep their true frozen environment and receipts; do not retroactively relabel or silently restart",
+    "GPU_numerical_gate": "Independent complete recomputation and unchanged original tolerances; original inputs/model/budget",
+    "live_0056_entry_masks_CUDA": false,
+    "live_0056_algorithm": "frozen NumPy CPU oracle; no automatic GPU offload",
+    "live_3090_entry_masks_CUDA": true,
+    "live_3090_changed_this_step": false,
+    "new_numeric_run_started": false
+  }
+}

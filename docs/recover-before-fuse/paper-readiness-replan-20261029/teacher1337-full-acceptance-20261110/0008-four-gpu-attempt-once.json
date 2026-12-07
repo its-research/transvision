@@ -1,0 +1,136 @@
+{
+  "at": "2026-11-10T11:45:36.644726+08:00",
+  "stage": "submitted",
+  "task_id": "5c26a913590b41f88e5088804de59f3e",
+  "entry_SHA256": "6da98c6ee900d5a4cd5db874b3bf0eceb675bc2ba936c2cab92a7177b2eaf185",
+  "plan_SHA256": "03dca801f46cba15c240cf067fb2e57253414bd5a51fc442edc69cbb51f79aae",
+  "plan": {
+    "sequence": "0008",
+    "seed": 1337,
+    "prior_index24": {
+      "index_path": "/home/lbin/rbf-teacher1337-full-acceptance-20261110/index24-output/original1337-twentyfour-targets-twentyfour-factors-current-source-join-20261110.json",
+      "index_SHA256": "1737dab465abd129da3a4a67f88118bc7be26148c5c9922f5dc065d050ee0b23",
+      "external_preservation_SHA256": "797a67220105e3eec0bc41d1c18e235d8e81b776c119c40dab55d1a32c1b18e4",
+      "qualified_sequences": 24
+    },
+    "real_index24_external_closure_verified_on112": true,
+    "source_binding": {
+      "manifest_SHA256": "3d60a6ea32b8c5ec771fa080d8a6a5f2da53c10e2867a959e18e74bf9f3de685",
+      "contract_SHA256": "1a02c2b942c6b722b0376fb2b0d1552691ae94c85434f655d4d4b80179fe8c46",
+      "original_runner_SHA256": "667a284015c9476ff97e66543529565a6b4e2aa35a5b985a625f2a402b99627c",
+      "ordered_overlay_SHA256": "3828fcd73981a72bdfd034d7db4de3cdf9b96dbfa9c91f0450c5a346c2c5bc55",
+      "original_driver_call_reverse_AST_equal": true
+    },
+    "preparation_SHA256": "1dfd7cf4295551b0a0d846377a3e4ed1b9b8972c71909a06d07613fa507c2eaa",
+    "synthetic_controls_SHA256": "49f7f07f64d27930b8532610cb12e2ed0ae81145e120079254c0530bc42b1072",
+    "automatic_retry": false,
+    "original_six_and_factor_assertions_unchanged": true,
+    "user_instruction": "\u7ee7\u7eed\u5b8c\u6210teacher1337\u7684\u5168\u90e8\u9a8c\u6536\uff0c\u5148\u6536\u53e30094\u5e76\u66f4\u65b0\u5408\u683c\u7d22\u5f15\uff0c\u518d\u63a8\u8fdb\u5269\u4f5922\u4e2a\u5e8f\u5217\u3002",
+    "resource_reply": "\u67e5\u627eclearml\u4e0a\u7a7a\u95f2\u56db\u5361"
+  },
+  "admission": {
+    "at_utc": "2026-11-10T03:45:36.644602+00:00",
+    "candidates": [
+      "ubuntu26-2:gpu0,1,2,3"
+    ],
+    "workers": [
+      {
+        "id": "ubuntu26-2:gpu0,1,2,3",
+        "last_activity_time": "2026-11-10T03:45:31.669877+00:00",
+        "task": null,
+        "queues": [
+          {
+            "id": "fba9d89ec29e485a9f35df12dd7639ad",
+            "name": "GPU4-2080ti",
+            "num_tasks": 0
+          }
+        ]
+      },
+      {
+        "id": "ubuntu26-2:gpu4,5,6,7",
+        "last_activity_time": "2026-11-10T03:45:33.602649+00:00",
+        "task": {
+          "id": "4c1df34213a244ccbe0d16c5325d6dcc",
+          "last_iteration": 0,
+          "name": "teacher1337 original0001 Linux four-card lossless storage once 20261110",
+          "running_time": 299000
+        },
+        "queues": [
+          {
+            "id": "fba9d89ec29e485a9f35df12dd7639ad",
+            "name": "GPU4-2080ti",
+            "num_tasks": 0
+          }
+        ]
+      },
+      {
+        "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+        "last_activity_time": "2026-11-10T03:45:26.469490+00:00",
+        "task": null,
+        "queues": [
+          {
+            "id": "9f096a047a6c426fae3650186aebd8ff",
+            "name": "GPU8-2080ti",
+            "num_tasks": 0
+          }
+        ]
+      }
+    ]
+  },
+  "automatic_retry": false,
+  "enqueue_admission": {
+    "at_utc": "2026-11-10T03:45:36.915469+00:00",
+    "candidates": [
+      "ubuntu26-2:gpu0,1,2,3"
+    ],
+    "workers": [
+      {
+        "id": "ubuntu26-2:gpu0,1,2,3",
+        "last_activity_time": "2026-11-10T03:45:31.669877+00:00",
+        "task": null,
+        "queues": [
+          {
+            "id": "fba9d89ec29e485a9f35df12dd7639ad",
+            "name": "GPU4-2080ti",
+            "num_tasks": 0
+          }
+        ]
+      },
+      {
+        "id": "ubuntu26-2:gpu4,5,6,7",
+        "last_activity_time": "2026-11-10T03:45:33.602649+00:00",
+        "task": {
+          "id": "4c1df34213a244ccbe0d16c5325d6dcc",
+          "last_iteration": 0,
+          "name": "teacher1337 original0001 Linux four-card lossless storage once 20261110",
+          "running_time": 299000
+        },
+        "queues": [
+          {
+            "id": "fba9d89ec29e485a9f35df12dd7639ad",
+            "name": "GPU4-2080ti",
+            "num_tasks": 0
+          }
+        ]
+      },
+      {
+        "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+        "last_activity_time": "2026-11-10T03:45:26.469490+00:00",
+        "task": null,
+        "queues": [
+          {
+            "id": "9f096a047a6c426fae3650186aebd8ff",
+            "name": "GPU8-2080ti",
+            "num_tasks": 0
+          }
+        ]
+      }
+    ]
+  },
+  "host_output": "/root/.clearml/cache/rbf1337-0008-output-5c26a913590b41f88e5088804de59f3e",
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "-e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -v /root/.clearml/cache/rbf1337-0008-output-5c26a913590b41f88e5088804de59f3e:/output",
+    "setup_shell_script": ""
+  }
+}

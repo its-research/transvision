@@ -1,0 +1,92 @@
+{
+  "analyzed_at": "2026-10-19T09:08:27.587950+00:00",
+  "observation_at": "2026-10-19T09:06:15.504498+00:00",
+  "task_id": "7c9beb09c18e48999fd94e0047c81b74",
+  "source_sha256": "5488c96b1bf8083ee7f8b673e91b91afb05fa8f4b9f4262df5066f44b3c4b4f7",
+  "scope": "complete verified pairs visible in bounded ClearML log window only",
+  "candidate": "history projection only; native adapter disabled",
+  "all_visible": {
+    "pairs": 67,
+    "event_index_min": 65,
+    "event_index_max": 131,
+    "baseline_seconds": 2505.736037378665,
+    "projection_seconds": 1958.1719154333696,
+    "ratio_of_summed_times": 1.2796302600551352,
+    "median_paired_ratio": 1.0075260083434172,
+    "observed_seconds_saved": 547.5641219452955
+  },
+  "groups": [
+    {
+      "baseline_duration": "at_least_30_seconds",
+      "pairs": 25,
+      "event_index_min": 65,
+      "event_index_max": 89,
+      "baseline_seconds": 2231.2954840795137,
+      "projection_seconds": 1691.5690279207192,
+      "ratio_of_summed_times": 1.3190685377008986,
+      "median_paired_ratio": 0.988874821850025,
+      "observed_seconds_saved": 539.7264561587945
+    },
+    {
+      "baseline_duration": "under_30_seconds",
+      "pairs": 42,
+      "event_index_min": 90,
+      "event_index_max": 131,
+      "baseline_seconds": 274.44055329915136,
+      "projection_seconds": 266.60288751265034,
+      "ratio_of_summed_times": 1.0293982779392408,
+      "median_paired_ratio": 1.02785976791404,
+      "observed_seconds_saved": 7.83766578650102
+    }
+  ],
+  "full_replay_speedup_qualified": false,
+  "thread_count_selection_qualified": false,
+  "limitations": [
+    "Bounded completed-pair window excludes current unfinished events and may omit earlier slow events",
+    "Fixed baseline-first order and shared host; not isolated randomized resource benchmark",
+    "Projection-only candidate; no inference about combined native-thread performance"
+  ],
+  "decision": "Do not select production thread count or claim speedup from this window; retain full paired consistency gate and terminal hotspot timing requirement",
+  "largest_observed_savings": [
+    {
+      "event_index": 83,
+      "event_id": "original-paired-train-v1:0002:000499",
+      "baseline_seconds": 446.4970799665898,
+      "projection_seconds": 156.06539956573397,
+      "observed_ratio": 2.8609613739432835,
+      "seconds_saved": 290.43168040085584
+    },
+    {
+      "event_index": 79,
+      "event_id": "original-paired-train-v1:0002:000495",
+      "baseline_seconds": 399.3237341940403,
+      "projection_seconds": 135.33622420905158,
+      "observed_ratio": 2.950604958338513,
+      "seconds_saved": 263.9875099849887
+    },
+    {
+      "event_index": 130,
+      "event_id": "original-paired-train-v1:0002:000547",
+      "baseline_seconds": 6.515281648375094,
+      "projection_seconds": 6.002575407270342,
+      "observed_ratio": 1.085414377382708,
+      "seconds_saved": 0.5127062411047518
+    },
+    {
+      "event_index": 95,
+      "event_id": "original-paired-train-v1:0002:000511",
+      "baseline_seconds": 4.216277001425624,
+      "projection_seconds": 3.7911450932733715,
+      "observed_ratio": 1.1121381265271446,
+      "seconds_saved": 0.42513190815225244
+    },
+    {
+      "event_index": 99,
+      "event_id": "original-paired-train-v1:0002:000515",
+      "baseline_seconds": 5.367824582848698,
+      "projection_seconds": 4.955610590055585,
+      "observed_ratio": 1.0831812720757967,
+      "seconds_saved": 0.412213992793113
+    }
+  ]
+}

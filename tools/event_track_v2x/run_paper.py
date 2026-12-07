@@ -2,6 +2,7 @@
 """Explicit protocol, immutable configuration, preflight and paper replay
 CLI."""
 import argparse
+from contextlib import nullcontext
 import importlib.util
 import json
 import sys
@@ -60,8 +61,11 @@ def main():
     run.add_argument('--device', default='cpu')
     run.add_argument('--resource-contract')
     run.add_argument('--resource-contract-sha256')
+    run.add_argument('--cpu-resource', action='store_true')
     run.add_argument('--nominal-admission')
     run.add_argument('--nominal-admission-sha256')
+    run.add_argument('--v2v-ci-reference')
+    run.add_argument('--v2v-ci-reference-sha256')
     run.add_argument('--fixture', action='store_true')
     run.add_argument('--evaluation-protocol', choices=['v2v4real-official-benchmark-vehicle-v1'],
                      help='Explicit opt-in; omitted preserves historical car protocol hashes')
@@ -88,18 +92,34 @@ def main():
     from transvision.models.event_track_v2x.paper_native_cache import NativePaperCache
     from transvision.models.event_track_v2x.paper_protocol import PaperProtocol
     protocol = PaperProtocol(a.dataset, a.split, evaluation_class='vehicle' if a.evaluation_protocol else 'car')
+    if bool(a.v2v_ci_reference) != bool(a.v2v_ci_reference_sha256):
+        raise ValueError('V2V CI reference and hash must be supplied together')
+    ci_reference = nullcontext()
+    if a.v2v_ci_reference:
+        if a.dataset != 'v2v4real':
+            raise ValueError('CI reference is only supported for V2V')
+        from transvision.models.event_track_v2x.paper_v2v_ci_reference import positive_size_ci
+
+        ci_reference = positive_size_ci(Path(a.v2v_ci_reference), a.v2v_ci_reference_sha256)
     for name in ('schedule', 'configuration'):
         if sha_file(getattr(a, name)) != getattr(a, name + '_sha256'):
             raise ValueError(name + ' binding differs')
     configuration = json.loads(Path(a.configuration).read_text())
     resource_contract, hardware = None, None
+    cpu_resource = None
+    if a.cpu_resource:
+        if a.device != 'cpu' or a.resource_contract or a.resource_contract_sha256:
+            raise ValueError('CPU resource mode requires CPU replay without a GPU contract')
+        from transvision.models.event_track_v2x.paper_cpu_resources import configure as configure_cpu
+
+        cpu_resource = configure_cpu()
     if bool(a.resource_contract) != bool(a.resource_contract_sha256):
         raise ValueError('GPU resource contract and hash must be supplied together')
     if a.resource_contract:
         from transvision.models.event_track_v2x.paper_gpu_resources import load_contract, configure
         resource_contract = load_contract(a.resource_contract, a.resource_contract_sha256, a.device)
         hardware = configure(resource_contract)
-    from transvision.models.event_track_v2x.paper_runtime_selection import runtime, allocation_configuration
+    from transvision.models.event_track_v2x.paper_runtime_selection import RECOVERY_OFF, runtime, allocation_configuration
     replay = runtime(configuration).replay
     events = [json.loads(line) for line in Path(a.schedule).read_text().splitlines() if line.strip()]
     cache = (VerifiedForestCache if a.dataset == 'spd' else NativePaperCache)(a.cache, a.cache_sha256)
@@ -150,21 +170,34 @@ def main():
                 a.priority_sha256,
                 binding=training_binding(allocation_configuration(configuration), scorer.signature, frozen_cache_identity(cache)),
                 require_full_train=not a.fixture)
+            if a.dataset == 'v2v4real' and configuration.get('backend') == RECOVERY_OFF and not a.fixture:
+                native = priority_manifest.get('native_restricted_teacher', {})
+                if (not a.v2v_ci_reference_sha256 or native.get('ci_source_sha256') != a.v2v_ci_reference_sha256
+                        or native.get('seed') != checkpoint['seed'] or priority_manifest['seed'] != checkpoint['seed']
+                        or native.get('delay_us') != nominal_binding['schedule']['remote_delay_us']):
+                    raise ValueError('V2V restricted priority differs from the identity seed, delay or CI reference')
             binding['priority_sha256'] = a.priority_sha256
     if protocol.evaluation_class == 'vehicle':
         from transvision.models.event_track_v2x.paper_evaluation_policy import vehicle_binding
         binding.update(vehicle_binding())
     if nominal_binding is not None:
         binding['nominal_schedule_binding'] = nominal_binding
+    if a.v2v_ci_reference:
+        binding['v2v_ci_reference_sha256'] = a.v2v_ci_reference_sha256
+    if cpu_resource is not None:
+        binding['CPU_resource_runtime'] = cpu_resource
     arguments = dict(protocol=protocol, configuration=configuration, scorer=scorer, model_binding=binding, allocation_policy=policy, fixture=a.fixture)
-    if resource_contract is not None:
-        from transvision.models.event_track_v2x.paper_gpu_resources import measured_replay
-        result = measured_replay(replay, cache, events, a.output, contract=resource_contract,
-                                 contract_sha256=a.resource_contract_sha256, hardware=hardware,
-                                 setup_seconds=time.monotonic()-setup_started, **arguments)
-        load_contract(a.resource_contract, a.resource_contract_sha256, a.device)
-    else:
-        result = replay(cache, events, a.output, **arguments)
+    with ci_reference as counts:
+        if resource_contract is not None:
+            from transvision.models.event_track_v2x.paper_gpu_resources import measured_replay
+            result = measured_replay(replay, cache, events, a.output, contract=resource_contract,
+                                     contract_sha256=a.resource_contract_sha256, hardware=hardware,
+                                     setup_seconds=time.monotonic()-setup_started, **arguments)
+            load_contract(a.resource_contract, a.resource_contract_sha256, a.device)
+        else:
+            result = replay(cache, events, a.output, **arguments)
+    if counts is not None:
+        print(json.dumps(dict(kind='v2v_ci_reference_replay_v1', sha256=a.v2v_ci_reference_sha256, **counts)))
     print(json.dumps(result, sort_keys=True))
     return 0
 

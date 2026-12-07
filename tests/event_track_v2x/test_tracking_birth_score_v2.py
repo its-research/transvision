@@ -130,11 +130,15 @@ def test_future_source_never_births_and_inputs_remain_frozen():
         torch.testing.assert_close(value, item.model.state_dict()[key], rtol=0, atol=0)
 
 
-def test_copied_prebirth_arithmetic_is_ast_identical_after_removing_birth_sidecars():
+def test_copied_paired_prebirth_arithmetic_is_ast_identical_after_removing_birth_sidecars():
     def prefix(func):
         node = ast.parse(textwrap.dedent(inspect.getsource(func))).body[0]
+        # Native M1 also admits missing road input. Compare the arithmetic
+        # after source selection in the paired domain shared by M0 and M4.
+        start = next(i for i, stmt in enumerate(node.body)
+                     if isinstance(stmt, ast.Assign) and ast.unparse(stmt) == 'vi, ii = selections')
         statements = []
-        for stmt in node.body:
+        for stmt in node.body[start:]:
             if isinstance(stmt, ast.For) and isinstance(stmt.target, ast.Tuple) and ast.unparse(stmt.target) == '(j, (mean, cov, score, cls))':
                 break
             if isinstance(stmt, ast.Assign) and any(isinstance(t, ast.Name) and t.id == 'birth_scores' for t in stmt.targets):
@@ -143,6 +147,10 @@ def test_copied_prebirth_arithmetic_is_ast_identical_after_removing_birth_sideca
                 continue
             statements.append(stmt)
         class StripBirth(ast.NodeTransformer):
+            def visit_IfExp(self, node):
+                if ast.unparse(node.test) == 'not absent':
+                    return self.visit(node.body)
+                return self.generic_visit(node)
             def visit_Expr(self, node):
                 if isinstance(node.value, ast.Call) and isinstance(node.value.func, ast.Attribute) and isinstance(node.value.func.value, ast.Name) and node.value.func.value.id == 'birth_scores':
                     return None

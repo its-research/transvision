@@ -1,0 +1,112 @@
+{
+  "checked_at": "2026-10-19T08:09:18.363297+00:00",
+  "purpose": "Determine whether existing evidence can select formal four-rank thread counts",
+  "source_evidence": {
+    "threaded_factors.py": "1fa3489bf51c591c43367eeb183a27bf9fb2b0ee05404e99d764ebb2b54fb2ed",
+    "restricted_children.cpp": "8ea57274e35c7874a9988830d4adde74ad78575f8c46249149f973dbee94f7e2",
+    "paired_combined_real_replay.py": "8e6474551fdfbcab0a3961aba89d2a625b1ff117131b5b6b118a1f2fd94037a7",
+    "local-thread-range-validation.json": "36be1ab4466270e1563f8db885bfe0ed5d88d0bd1cc17c88cdac657fd90d4048",
+    "combined-synthetic-readback/combined-runtime-validation.json": "11b3843e4bf5308ab279afbe5470138ea461ca652d696dc3b9fd460623b04675"
+  },
+  "findings": [
+    {
+      "fact": "Native worker count is min(requested threads, parent count), and threads are created and joined for each children call",
+      "source": "restricted_children.cpp",
+      "implication": "Requested thread count alone does not prove sustained CPU utilization; small calls may be dominated by thread startup."
+    },
+    {
+      "fact": "Root conversion, collision-mask construction, ctypes input construction and output tuple materialization remain Python work",
+      "source": "threaded_factors.py",
+      "implication": "Increasing native threads cannot accelerate all event work."
+    },
+    {
+      "fact": "Current combined real paired validation uses four threads and identical cached reference factors",
+      "source": "paired_combined_real_replay.py",
+      "implication": "Successful parity will qualify that candidate path, not demonstrate optimal threads or complete GPU-forward throughput."
+    },
+    {
+      "fact": "Existing Linux combined synthetic report has parity coverage across thread counts but no grouped per-thread duration samples",
+      "source": "combined-synthetic-readback/combined-runtime-validation.json",
+      "implication": "Do not select a thread count from the synthetic pass count."
+    }
+  ],
+  "existing_local_isolated_benchmark": {
+    "frozen": {
+      "seconds": [
+        0.2700614579953253,
+        0.26998470904072747,
+        0.27104145899647847
+      ],
+      "median_seconds": 0.2700614579953253,
+      "native_workers": 0
+    },
+    "1_threads": {
+      "seconds": [
+        0.0016322909505106509,
+        0.001675790990702808,
+        0.0016560829826630652
+      ],
+      "median_seconds": 0.0016560829826630652,
+      "native_workers": 1
+    },
+    "2_threads": {
+      "seconds": [
+        0.0015922909951768816,
+        0.0016888329992070794,
+        0.0016189159941859543
+      ],
+      "median_seconds": 0.0016189159941859543,
+      "native_workers": 2
+    },
+    "4_threads": {
+      "seconds": [
+        0.0015636669704690576,
+        0.0015795829822309315,
+        0.0015222079819068313
+      ],
+      "median_seconds": 0.0015636669704690576,
+      "native_workers": 4
+    },
+    "8_threads": {
+      "seconds": [
+        0.0015636669704690576,
+        0.0015656669856980443,
+        0.0016151670133695006
+      ],
+      "median_seconds": 0.0015656669856980443,
+      "native_workers": 8
+    },
+    "16_threads": {
+      "seconds": [
+        0.0016243749996647239,
+        0.0016207089647650719,
+        0.0015952499816194177
+      ],
+      "median_seconds": 0.0016207089647650719,
+      "native_workers": 16
+    },
+    "32_threads": {
+      "seconds": [
+        0.001665084040723741,
+        0.0016514589660800993,
+        0.0017346660024486482
+      ],
+      "median_seconds": 0.001665084040723741,
+      "native_workers": 32
+    },
+    "64_threads": {
+      "seconds": [
+        0.0019304169691167772,
+        0.0018827079911716282,
+        0.0019714160007424653
+      ],
+      "median_seconds": 0.0019304169691167772,
+      "native_workers": 64
+    }
+  },
+  "local_benchmark_scope": "macOS synthetic isolated children call; cannot establish Linux real-event or four-rank optimum",
+  "decision": "No thread count selected. Preserve active validation source; require representative real workload timing and four-rank contention measurement before freezing performance selection. Do not default to maximum threads or interpret validation threads=4 as a resource ceiling.",
+  "formal_restart_authorized_after_validation": true,
+  "new_CPU_or_RAM_limits": false,
+  "production_changed": false
+}

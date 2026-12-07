@@ -1,0 +1,168 @@
+{
+  "kind": "approved_teacher3407_local0087_report_repair_candidate_materialization_v1",
+  "at": "2026-10-29T20:12:32.563492+08:00",
+  "original_review": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-jumps-once-full0087-control/report-contract-repair/final-reviewable-repair.json",
+    "bytes": 1706,
+    "sha256": "b53aee53edb40d06e92e3c9fe42f28a71ef9c38befbbade5a55cbc4b7ed56061"
+  },
+  "generated": [
+    {
+      "original": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-jumps-once-full0087-control/compare_once.py",
+        "bytes": 16826,
+        "sha256": "9312fbd6c9500746e2dedb24c546be9e3ec339525bfae2efe3884a2e461214b2"
+      },
+      "patch": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-jumps-once-full0087-control/report-contract-repair/final-entry-repair.patch",
+        "bytes": 4688,
+        "sha256": "1b2b5af23ba046c4ee7e3c5ef2917ffe6d29181b4989fe624f1a61dd7fe8cce3"
+      },
+      "candidate": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-jumps-once-full0087-control/report-contract-repair/compare_once.py",
+        "bytes": 17855,
+        "sha256": "81e6420286945664bba9f841147c6fa96de86f12445455c0354097145d0bedae"
+      },
+      "syntax_compile_passed": true
+    },
+    {
+      "original": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-jumps-once-full0087-control/independent_readback.py",
+        "bytes": 8064,
+        "sha256": "6ea37c58044a21558a22c92a4cb299c2f80e10e46f341d4975c359547d7c2669"
+      },
+      "patch": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-jumps-once-full0087-control/report-contract-repair/final-readback-repair.patch",
+        "bytes": 3067,
+        "sha256": "5469748065ab5049659ef272b90fac8d5206f91ae50a5d3614d88f635cdb267d"
+      },
+      "candidate": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-jumps-once-full0087-control/report-contract-repair/independent_readback.py",
+        "bytes": 8550,
+        "sha256": "46e0c6cf383e6d9fad9eb0727569cf8c8bd28e39a46ef89ae45c5ea019fb78ce"
+      },
+      "syntax_compile_passed": true
+    }
+  ],
+  "summary_policy": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-jumps-once-full0087-control/report-contract-repair/summary_contract.py",
+    "bytes": 1629,
+    "sha256": "82ba3253ffd33ead3b80389b208debdfb4c4f787336ead4a74e3876c2df6175f"
+  },
+  "original_reference": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher3407-full0087-reference-complete-observation-20261028T0935/readback/output/independent-targets.json",
+    "bytes": 9833,
+    "sha256": "e9da0d0696c9034ab5cbb06883f5e19c7ce3d8821a1e89c54e9a3aa17a514de3"
+  },
+  "controls": [
+    {
+      "name": "unchanged_real_summary",
+      "expected_accept": true,
+      "actual_accept": true,
+      "passed": true,
+      "rejection_type": null
+    },
+    {
+      "name": "elapsed_diagnostic",
+      "expected_accept": true,
+      "actual_accept": true,
+      "passed": true,
+      "rejection_type": null
+    },
+    {
+      "name": "max_error_diagnostic",
+      "expected_accept": true,
+      "actual_accept": true,
+      "passed": true,
+      "rejection_type": null
+    },
+    {
+      "name": "both_diagnostics",
+      "expected_accept": true,
+      "actual_accept": true,
+      "passed": true,
+      "rejection_type": null
+    },
+    {
+      "name": "events_changed",
+      "expected_accept": false,
+      "actual_accept": false,
+      "passed": true,
+      "rejection_type": "AssertionError"
+    },
+    {
+      "name": "labels_changed",
+      "expected_accept": false,
+      "actual_accept": false,
+      "passed": true,
+      "rejection_type": "AssertionError"
+    },
+    {
+      "name": "ATOL_changed",
+      "expected_accept": false,
+      "actual_accept": false,
+      "passed": true,
+      "rejection_type": "AssertionError"
+    },
+    {
+      "name": "RTOL_changed",
+      "expected_accept": false,
+      "actual_accept": false,
+      "passed": true,
+      "rejection_type": "AssertionError"
+    },
+    {
+      "name": "extra_semantic_field",
+      "expected_accept": false,
+      "actual_accept": false,
+      "passed": true,
+      "rejection_type": "AssertionError"
+    },
+    {
+      "name": "missing_original_field",
+      "expected_accept": false,
+      "actual_accept": false,
+      "passed": true,
+      "rejection_type": "KeyError"
+    },
+    {
+      "name": "nonfinite_nan",
+      "expected_accept": false,
+      "actual_accept": false,
+      "passed": true,
+      "rejection_type": "AssertionError"
+    },
+    {
+      "name": "nonfinite_inf",
+      "expected_accept": false,
+      "actual_accept": false,
+      "passed": true,
+      "rejection_type": "AssertionError"
+    },
+    {
+      "name": "negative_error",
+      "expected_accept": false,
+      "actual_accept": false,
+      "passed": true,
+      "rejection_type": "AssertionError"
+    }
+  ],
+  "controls_passed": 13,
+  "control_scope": "pure report-policy tests only; original saved summary used as fixture; no numeric oracles imported or executed",
+  "strict_same_host_label_and_nonelapsed_summary_checks_present": true,
+  "original_parent_entries_unchanged": true,
+  "original_numeric_sources_modified": false,
+  "original_inputs_modified": false,
+  "tolerances_modified": false,
+  "numeric_execution": false,
+  "remote_execution": false,
+  "network_publication": false,
+  "authorization_created": false,
+  "consumption_marker_created": false,
+  "live_tasks_modified": false,
+  "remaining_before_execution": [
+    "Record the direct human once-only approval bound to the generated entry SHA and one new external output path.",
+    "Run the original resource and input preflight in the entry.",
+    "Run the paired numerical control once and then the independent readback; do not retry a new failure."
+  ]
+}

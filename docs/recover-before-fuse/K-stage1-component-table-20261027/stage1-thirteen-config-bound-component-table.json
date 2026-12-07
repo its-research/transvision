@@ -1,0 +1,1111 @@
+{
+  "at": "2026-10-27T06:31:56.975298+08:00",
+  "entry_sha256": "c51a0596f1ac04c23bd402c26cc229e6e2a026f1c37ef0be5f8df7e7b9017197",
+  "source_revalidation_sha256": "81fa04a17056ede1637136a7390979cd1d59c8c0b17612c6f7fd7da0e8c5b998",
+  "dataset_scope": "SPD official_validation seen/exploratory; car only; complete21sequences3316frames per run",
+  "protocol": {
+    "box_state": "world gravity xyz physical length width height yaw vx vy; upright heading projection",
+    "evaluated_classes": [
+      "car"
+    ],
+    "expected_frames": 3316,
+    "expected_sequences": 21,
+    "input_candidate_selection": "unchanged all-class raw_score>=0.05 top64; car-only metrics",
+    "kind": "spd_native_source_ablation_car_protocol_v1",
+    "nuscenes": {
+      "engine": "nuscenes.eval.tracking.evaluate.TrackingEval.evaluate",
+      "excluded_headline_metrics": {
+        "lgd": "engine hardcodes 0.5s frame period",
+        "tid": "engine hardcodes 0.5s frame period"
+      },
+      "matching": "global XY center distance strictly less than 2m",
+      "min_recall": 0.1,
+      "mota_threshold": "standard engine maximum MOTA across recall thresholds; not model selection",
+      "recall_thresholds": 40,
+      "scores": "mean score per sequence/track computed only in evaluator",
+      "version": "1.2.0"
+    },
+    "primary_class": "car",
+    "qualification": "official metric engines with source-pinned SPD adapter; not OOF or leaderboard parity",
+    "reporting_scope": "car_only",
+    "roi": {
+      "bike_rack_filter": "not_applicable; no bike-rack category in SPD labels",
+      "class_range_m": {
+        "car": 50.0
+      },
+      "point_count_filter": "not_available_in_raw_spd_labels; no synthetic point counts or point filtering",
+      "source": "CoopTrack 29f1c52 projects/configs_spd_coop/cooptrack/tiny_track_r50_stream_bs8_48epoch_3cls.py",
+      "type": "strict_global_xy_distance_from_vehicle_ego_origin"
+    },
+    "source_ablation_reference": "vehicle clock, box reference time and ego pose for all conditions; infrastructure-only is not autonomous infrastructure tracking",
+    "split": "official_validation",
+    "split_sha256": "4453e56e371b9787f9847845b43ed81e2fcfd18eb6a7f49492ca152c4df054d3",
+    "supplementary_classes": [],
+    "temporal_policy": "native timestamp ordering; no resampling, absent-frame insertion, or box interpolation",
+    "trackeval": {
+      "hota_alphas": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+      ],
+      "identity_iou_threshold": 0.5,
+      "prediction_score_threshold": "none beyond frozen tracker output",
+      "sequence_aggregation": "official metric combine_sequences; not arithmetic sequence mean",
+      "similarity": "upright oriented BEV rectangle IoU in world XY",
+      "version": "1.0.0"
+    }
+  },
+  "metric_definitions": {
+    "HOTA": {
+      "unit": "raw fraction",
+      "higher_is_better": true,
+      "display_percent_conversion_applied": false
+    },
+    "AssA": {
+      "unit": "raw fraction",
+      "higher_is_better": true,
+      "display_percent_conversion_applied": false
+    },
+    "DetA": {
+      "unit": "raw fraction",
+      "higher_is_better": true,
+      "display_percent_conversion_applied": false
+    },
+    "IDF1": {
+      "unit": "raw fraction",
+      "higher_is_better": true,
+      "display_percent_conversion_applied": false
+    },
+    "AMOTA": {
+      "unit": "raw fraction",
+      "higher_is_better": true,
+      "display_percent_conversion_applied": false
+    },
+    "AMOTP_m": {
+      "unit": "meters",
+      "higher_is_better": false,
+      "engine": "nuScenes center-distance adapter",
+      "V2V_native_AMOTP_fraction": false
+    },
+    "nusc_FP": {
+      "unit": "count at standard nuScenes maximum-MOTA recall threshold",
+      "higher_is_better": false,
+      "not_TrackEval_thresholdless_output_count": true
+    },
+    "nusc_FN": {
+      "unit": "count at standard nuScenes maximum-MOTA recall threshold",
+      "higher_is_better": false,
+      "not_TrackEval_thresholdless_output_count": true
+    },
+    "nusc_IDS": {
+      "unit": "count at standard nuScenes maximum-MOTA recall threshold",
+      "higher_is_better": false,
+      "not_TrackEval_thresholdless_output_count": true
+    },
+    "nusc_Frag": {
+      "unit": "count at standard nuScenes maximum-MOTA recall threshold",
+      "higher_is_better": false,
+      "not_TrackEval_thresholdless_output_count": true
+    }
+  },
+  "rows": [
+    {
+      "run_id": "M0-seed-1337",
+      "method": "M0",
+      "seed": 1337,
+      "seed_interpretation": "original frozen model seed",
+      "sequences": 21,
+      "frames": 3316,
+      "values_original_raw_units": {
+        "HOTA": 0.20131048152960895,
+        "AssA": 0.2782494367310369,
+        "DetA": 0.1495437528861582,
+        "IDF1": 0.17619016350384137,
+        "AMOTA": 0.3355373535097164,
+        "AMOTP_m": 1.3117047914616446,
+        "nusc_FP": 5924.0,
+        "nusc_FN": 13806.0,
+        "nusc_IDS": 98.0,
+        "nusc_Frag": 334.0
+      },
+      "original_report_sha256": "b239b8bda323549c936e6a7b7552a0ba1990b92c28bb00295c27e9ee9616ab9a",
+      "original_prediction_stream_sha256": "e016d10555280bd12dd30025c5f319cc33a6de33adf30ee99270edcc2c4f0617",
+      "independent_engine_receipt_sha256": "fb72037122332deaf55e7a94c5a22c5fc60540eab05825960a5861814db1cc13",
+      "independent_metric_max_abs_difference": 1.837419105754634e-13,
+      "strict_replay_pass": true,
+      "historical_descriptive_only": false,
+      "full_method_or_paper_accepted": false
+    },
+    {
+      "run_id": "M0-seed-2027",
+      "method": "M0",
+      "seed": 2027,
+      "seed_interpretation": "original frozen model seed",
+      "sequences": 21,
+      "frames": 3316,
+      "values_original_raw_units": {
+        "HOTA": 0.2024253842350663,
+        "AssA": 0.2813913619539147,
+        "DetA": 0.14949054064455208,
+        "IDF1": 0.17580864649848216,
+        "AMOTA": 0.33640513519323406,
+        "AMOTP_m": 1.3114773820818735,
+        "nusc_FP": 5547.0,
+        "nusc_FN": 13885.0,
+        "nusc_IDS": 70.0,
+        "nusc_Frag": 350.0
+      },
+      "original_report_sha256": "3d19d7ad14a2388fadb5925015b21bd06ee43c306cc6e398e0590073d772f010",
+      "original_prediction_stream_sha256": "83defe2b1250dc0b945f26e7306e95d1a75e477b12196bf9cdc6712a94c07b84",
+      "independent_engine_receipt_sha256": "f003e7604e1ac45f16098ac65309fbdb2f8a71839b4ed3ba07453475f2072ed5",
+      "independent_metric_max_abs_difference": 2.2026824808563106e-13,
+      "strict_replay_pass": true,
+      "historical_descriptive_only": false,
+      "full_method_or_paper_accepted": false
+    },
+    {
+      "run_id": "M0-seed-3407",
+      "method": "M0",
+      "seed": 3407,
+      "seed_interpretation": "original frozen model seed",
+      "sequences": 21,
+      "frames": 3316,
+      "values_original_raw_units": {
+        "HOTA": 0.201786439170882,
+        "AssA": 0.27912530528834884,
+        "DetA": 0.14961120972124817,
+        "IDF1": 0.17663022205985962,
+        "AMOTA": 0.3221987797300874,
+        "AMOTP_m": 1.3117634514923053,
+        "nusc_FP": 5881.0,
+        "nusc_FN": 13891.0,
+        "nusc_IDS": 82.0,
+        "nusc_Frag": 339.0
+      },
+      "original_report_sha256": "d413e0faf9acb269a0d5e7a6b26dae3e0e73425ed0ec9f6855549183e502c3dc",
+      "original_prediction_stream_sha256": "71589c4eee485bd065913d0e45bef819af8869e437d16022baa937092a63a9d7",
+      "independent_engine_receipt_sha256": "b9ab41793b215c79c169f74a8ba49ebcae6b9b189c632bad69f27934764fc20c",
+      "independent_metric_max_abs_difference": 1.652011860642233e-13,
+      "strict_replay_pass": true,
+      "historical_descriptive_only": false,
+      "full_method_or_paper_accepted": false
+    },
+    {
+      "run_id": "M1-all-unmatched",
+      "method": "M1",
+      "seed": null,
+      "seed_interpretation": "deterministic forced all-unmatched; loaded1337 is not an additional random run",
+      "sequences": 21,
+      "frames": 3316,
+      "values_original_raw_units": {
+        "HOTA": 0.19785770330155572,
+        "AssA": 0.27690176768100505,
+        "DetA": 0.1450604324543303,
+        "IDF1": 0.17182842419037034,
+        "AMOTA": 0.32684449503906426,
+        "AMOTP_m": 1.3088929329811634,
+        "nusc_FP": 4736.0,
+        "nusc_FN": 14740.0,
+        "nusc_IDS": 71.0,
+        "nusc_Frag": 325.0
+      },
+      "original_report_sha256": "656c1381b1f69012ca227e9b4d7fbf754326f5b1f393c26596fef81379dfadfc",
+      "original_prediction_stream_sha256": "d05168def0989fe1e4dcde8cb0378e94fb336df9f128510250ed6dbe2a439a20",
+      "independent_engine_receipt_sha256": "09a628dc12926599af806291dfbc97f8802ec5c2a6b4c3bdf72625b00eadec9e",
+      "independent_metric_max_abs_difference": 1.9340085088970227e-13,
+      "strict_replay_pass": true,
+      "historical_descriptive_only": false,
+      "full_method_or_paper_accepted": false
+    },
+    {
+      "run_id": "M2-seed-1337",
+      "method": "M2",
+      "seed": 1337,
+      "seed_interpretation": "original frozen model seed",
+      "sequences": 21,
+      "frames": 3316,
+      "values_original_raw_units": {
+        "HOTA": 0.20154606855537963,
+        "AssA": 0.2805131640548114,
+        "DetA": 0.14861306892969503,
+        "IDF1": 0.17683054942746088,
+        "AMOTA": 0.3315205577316972,
+        "AMOTP_m": 1.3089113968984551,
+        "nusc_FP": 5346.0,
+        "nusc_FN": 14386.0,
+        "nusc_IDS": 82.0,
+        "nusc_Frag": 324.0
+      },
+      "original_report_sha256": "70bf7c47486e8ef5850b6c71afeb5fdfed4e4c2ff57bf30d118270adef29bf20",
+      "original_prediction_stream_sha256": "800d8c20f84e2b99a967cdd217422cf45e3efe21d115b36cf56e1189d03d02b0",
+      "independent_engine_receipt_sha256": "fd89cace086db7116674b954382239fa8e04cb6f354d05e1c050615b1b85bd25",
+      "independent_metric_max_abs_difference": 1.652011860642233e-13,
+      "strict_replay_pass": true,
+      "historical_descriptive_only": false,
+      "full_method_or_paper_accepted": false
+    },
+    {
+      "run_id": "M2-seed-2027",
+      "method": "M2",
+      "seed": 2027,
+      "seed_interpretation": "original frozen model seed",
+      "sequences": 21,
+      "frames": 3316,
+      "values_original_raw_units": {
+        "HOTA": 0.20256817618053402,
+        "AssA": 0.2829821080174108,
+        "DetA": 0.14869271585797758,
+        "IDF1": 0.1751492302858938,
+        "AMOTA": 0.3278651105892605,
+        "AMOTP_m": 1.306365589059494,
+        "nusc_FP": 5488.0,
+        "nusc_FN": 13798.0,
+        "nusc_IDS": 94.0,
+        "nusc_Frag": 343.0
+      },
+      "original_report_sha256": "a16e731111e6eccd1162daf46710030dcbe83d29f729ab42a2ec7037da0b7dcc",
+      "original_prediction_stream_sha256": "a5209dd983a76c4efbc2aec7b642b9170287ff3ce5907ba7cf6f8df75528cd1c",
+      "independent_engine_receipt_sha256": "b048bf2625c10b7aa3155d90279906b524b4f9570a7493f88fb403ec7d637d5c",
+      "independent_metric_max_abs_difference": 1.836308882730009e-13,
+      "strict_replay_pass": true,
+      "historical_descriptive_only": false,
+      "full_method_or_paper_accepted": false
+    },
+    {
+      "run_id": "M2-seed-3407",
+      "method": "M2",
+      "seed": 3407,
+      "seed_interpretation": "original frozen model seed",
+      "sequences": 21,
+      "frames": 3316,
+      "values_original_raw_units": {
+        "HOTA": 0.20094361463871502,
+        "AssA": 0.2791889436485863,
+        "DetA": 0.14839804559472566,
+        "IDF1": 0.1746916400182732,
+        "AMOTA": 0.3255884939040493,
+        "AMOTP_m": 1.3177043297977888,
+        "nusc_FP": 5484.0,
+        "nusc_FN": 14284.0,
+        "nusc_IDS": 88.0,
+        "nusc_Frag": 335.0
+      },
+      "original_report_sha256": "79d5c34e41b9885821a9765436a95cc4448c9d6384fc9734ce08e7eb33144be6",
+      "original_prediction_stream_sha256": "9c11e6e641ef15e4471577bef104d0e91cf90fb4b328e51f83e6f5d35164c751",
+      "independent_engine_receipt_sha256": "01d0f0b0d7141101280789a9db1bb2a55eb5df4ebb93a549ee231759bf0262dd",
+      "independent_metric_max_abs_difference": 1.7341683644644945e-13,
+      "strict_replay_pass": true,
+      "historical_descriptive_only": false,
+      "full_method_or_paper_accepted": false
+    },
+    {
+      "run_id": "M3-seed-1337",
+      "method": "M3",
+      "seed": 1337,
+      "seed_interpretation": "original frozen model seed",
+      "sequences": 21,
+      "frames": 3316,
+      "values_original_raw_units": {
+        "HOTA": 0.19595919178502533,
+        "AssA": 0.2767423361906355,
+        "DetA": 0.14227481429254296,
+        "IDF1": 0.1700747816250864,
+        "AMOTA": 0.30655124645942083,
+        "AMOTP_m": 1.313082501475827,
+        "nusc_FP": 3023.0,
+        "nusc_FN": 17028.0,
+        "nusc_IDS": 48.0,
+        "nusc_Frag": 245.0
+      },
+      "original_report_sha256": "a987aabfd4ebd20f66eec669526d1a65533f590b008de3b8a146138015244a6b",
+      "original_prediction_stream_sha256": "aa5074ab213c93fc5c8555e0135890ee96900e9066cd615016e91c83bd650f5e",
+      "independent_engine_receipt_sha256": "5c49b18fa292416c1886358d9138c519cc59a7e56f330f51bc3e289fc539b38b",
+      "independent_metric_max_abs_difference": 1.652011860642233e-13,
+      "strict_replay_pass": true,
+      "historical_descriptive_only": false,
+      "full_method_or_paper_accepted": false
+    },
+    {
+      "run_id": "M3-seed-2027",
+      "method": "M3",
+      "seed": 2027,
+      "seed_interpretation": "original frozen model seed",
+      "sequences": 21,
+      "frames": 3316,
+      "values_original_raw_units": {
+        "HOTA": 0.19676969255146762,
+        "AssA": 0.2780489835594887,
+        "DetA": 0.1426058886060504,
+        "IDF1": 0.17143288501943812,
+        "AMOTA": 0.2969895310540133,
+        "AMOTP_m": 1.3136624834704946,
+        "nusc_FP": 5233.0,
+        "nusc_FN": 15108.0,
+        "nusc_IDS": 74.0,
+        "nusc_Frag": 317.0
+      },
+      "original_report_sha256": "4547b3abea2a7a3d00185b28ae9839406b401de467ba299497e82a4d5a6c934b",
+      "original_prediction_stream_sha256": "c6d7b046b65f45d76197c4a37e2af30f2161844066f0c959b7c2955941a1cc0f",
+      "independent_engine_receipt_sha256": "d2c79998b272bf15528cef7430344ad41506eda531b504cc2c36a2c429acc0c5",
+      "independent_metric_max_abs_difference": 1.652011860642233e-13,
+      "strict_replay_pass": false,
+      "historical_descriptive_only": true,
+      "full_method_or_paper_accepted": false
+    },
+    {
+      "run_id": "M3-seed-3407",
+      "method": "M3",
+      "seed": 3407,
+      "seed_interpretation": "original frozen model seed",
+      "sequences": 21,
+      "frames": 3316,
+      "values_original_raw_units": {
+        "HOTA": 0.19665913113465572,
+        "AssA": 0.27713106001074367,
+        "DetA": 0.14301271537351337,
+        "IDF1": 0.17167435952258178,
+        "AMOTA": 0.3023576257116486,
+        "AMOTP_m": 1.3163237212901902,
+        "nusc_FP": 4997.0,
+        "nusc_FN": 15272.0,
+        "nusc_IDS": 78.0,
+        "nusc_Frag": 304.0
+      },
+      "original_report_sha256": "61546de789de0db131b0dc4933d6dad8351e6c9b746daae3be660b2ca87fe08e",
+      "original_prediction_stream_sha256": "c574a7751d3e381326817732cdff2b0ae8908ec77e80c18461bc79a7bdcbd572",
+      "independent_engine_receipt_sha256": "6b98182a3ff6ba682da6b3f18cebb415d61c2942c84630d145aca0e56f3df1ae",
+      "independent_metric_max_abs_difference": 1.652011860642233e-13,
+      "strict_replay_pass": true,
+      "historical_descriptive_only": false,
+      "full_method_or_paper_accepted": false
+    },
+    {
+      "run_id": "M4-seed-1337",
+      "method": "M4",
+      "seed": 1337,
+      "seed_interpretation": "original frozen model seed",
+      "sequences": 21,
+      "frames": 3316,
+      "values_original_raw_units": {
+        "HOTA": 0.1651085757104621,
+        "AssA": 0.23586237092960194,
+        "DetA": 0.11930418919839655,
+        "IDF1": 0.12891712167243832,
+        "AMOTA": 0.25658280448737314,
+        "AMOTP_m": 1.3095303529148392,
+        "nusc_FP": 4312.0,
+        "nusc_FN": 16110.0,
+        "nusc_IDS": 73.0,
+        "nusc_Frag": 273.0
+      },
+      "original_report_sha256": "aebd3d5c59ac0d3bd2173677754ee69f5d688202fbc3bc7c643b104231baadba",
+      "original_prediction_stream_sha256": "d7139a3d8da4fe98eed8a6e49ca74efe517e8c424cb55f02bc8de5496ac4f593",
+      "independent_engine_receipt_sha256": "6fd52ca291b364c6995fc8d54f3323ce618d5e4ae2911bc97e861f5be4875cb9",
+      "independent_metric_max_abs_difference": 2.134958876354176e-13,
+      "strict_replay_pass": true,
+      "historical_descriptive_only": false,
+      "full_method_or_paper_accepted": false
+    },
+    {
+      "run_id": "M4-seed-2027",
+      "method": "M4",
+      "seed": 2027,
+      "seed_interpretation": "original frozen model seed",
+      "sequences": 21,
+      "frames": 3316,
+      "values_original_raw_units": {
+        "HOTA": 0.16647053826811478,
+        "AssA": 0.23977447060101817,
+        "DetA": 0.11933934639462909,
+        "IDF1": 0.13208366428382315,
+        "AMOTA": 0.26253770500559115,
+        "AMOTP_m": 1.3095134763942693,
+        "nusc_FP": 4612.0,
+        "nusc_FN": 15520.0,
+        "nusc_IDS": 74.0,
+        "nusc_Frag": 287.0
+      },
+      "original_report_sha256": "996f377c635f0ef8fba1978bc0d8a633f0d96a13de0f32debeb02e3df125a43b",
+      "original_prediction_stream_sha256": "d77619261115458c795384e6ea44ca2a77459c1daec7e8372108674d1a58c665",
+      "independent_engine_receipt_sha256": "9bd2014cc421e92193970ad7f098a9469c21e35957cc0640e21c767f43cb12f8",
+      "independent_metric_max_abs_difference": 2.0961010704922955e-13,
+      "strict_replay_pass": true,
+      "historical_descriptive_only": false,
+      "full_method_or_paper_accepted": false
+    },
+    {
+      "run_id": "M4-seed-3407",
+      "method": "M4",
+      "seed": 3407,
+      "seed_interpretation": "original frozen model seed",
+      "sequences": 21,
+      "frames": 3316,
+      "values_original_raw_units": {
+        "HOTA": 0.16780719715815737,
+        "AssA": 0.23613815242657227,
+        "DetA": 0.12324643615425022,
+        "IDF1": 0.13526159081242026,
+        "AMOTA": 0.26206314281373266,
+        "AMOTP_m": 1.3101059726710278,
+        "nusc_FP": 4806.0,
+        "nusc_FN": 15592.0,
+        "nusc_IDS": 77.0,
+        "nusc_Frag": 284.0
+      },
+      "original_report_sha256": "2d19029b9e1dfd210821ed61caadcc829f5b0628e461e8d0f199cb26ad8c1ca2",
+      "original_prediction_stream_sha256": "45b288ddfeabb5d20ce5b54e8a28d35a03106d1f0fefea68b2fc1d0aecae96c2",
+      "independent_engine_receipt_sha256": "030155dd105f73addc64d46f97e3ed1f3c79bc257137587586e484b7559d6bf9",
+      "independent_metric_max_abs_difference": 1.8673951274195133e-13,
+      "strict_replay_pass": true,
+      "historical_descriptive_only": false,
+      "full_method_or_paper_accepted": false
+    }
+  ],
+  "method_descriptive_summaries": [
+    {
+      "method": "M0",
+      "runs": 3,
+      "seeds": [
+        1337,
+        2027,
+        3407
+      ],
+      "metrics_descriptive_only": {
+        "HOTA": {
+          "mean": 0.2018407683118524,
+          "sample_standard_deviation": 0.000559433420817861
+        },
+        "AssA": {
+          "mean": 0.2795887013244335,
+          "sample_standard_deviation": 0.0016214115582519712
+        },
+        "DetA": {
+          "mean": 0.14954850108398615,
+          "sample_standard_deviation": 6.047450334340361e-05
+        },
+        "IDF1": {
+          "mean": 0.17620967735406104,
+          "sample_standard_deviation": 0.00041113524967578566
+        },
+        "AMOTA": {
+          "mean": 0.33138042281101265,
+          "sample_standard_deviation": 0.00796336540111582
+        },
+        "AMOTP_m": {
+          "mean": 1.311648541678608,
+          "sample_standard_deviation": 0.000151102466773296
+        },
+        "nusc_FP": {
+          "mean": 5784.0,
+          "sample_standard_deviation": 206.37102509800158
+        },
+        "nusc_FN": {
+          "mean": 13860.666666666666,
+          "sample_standard_deviation": 47.43767841424508
+        },
+        "nusc_IDS": {
+          "mean": 83.33333333333333,
+          "sample_standard_deviation": 14.047538337136984
+        },
+        "nusc_Frag": {
+          "mean": 341.0,
+          "sample_standard_deviation": 8.18535277187245
+        }
+      },
+      "sample_SD_denominator": "n-1",
+      "sample_SD_undefined_single_deterministic_run": false,
+      "all_included_runs_strict_replay_pass": true,
+      "eligible_for_M3_qualified_paired_inference": null,
+      "descriptive_summary_not_a_bootstrap_interval": true,
+      "SPD_seen_val_exploratory": true,
+      "full_method_comparison_accepted": false
+    },
+    {
+      "method": "M1",
+      "runs": 1,
+      "seeds": [
+        null
+      ],
+      "metrics_descriptive_only": {
+        "HOTA": {
+          "mean": 0.19785770330155572,
+          "sample_standard_deviation": null
+        },
+        "AssA": {
+          "mean": 0.27690176768100505,
+          "sample_standard_deviation": null
+        },
+        "DetA": {
+          "mean": 0.1450604324543303,
+          "sample_standard_deviation": null
+        },
+        "IDF1": {
+          "mean": 0.17182842419037034,
+          "sample_standard_deviation": null
+        },
+        "AMOTA": {
+          "mean": 0.32684449503906426,
+          "sample_standard_deviation": null
+        },
+        "AMOTP_m": {
+          "mean": 1.3088929329811634,
+          "sample_standard_deviation": null
+        },
+        "nusc_FP": {
+          "mean": 4736.0,
+          "sample_standard_deviation": null
+        },
+        "nusc_FN": {
+          "mean": 14740.0,
+          "sample_standard_deviation": null
+        },
+        "nusc_IDS": {
+          "mean": 71.0,
+          "sample_standard_deviation": null
+        },
+        "nusc_Frag": {
+          "mean": 325.0,
+          "sample_standard_deviation": null
+        }
+      },
+      "sample_SD_denominator": null,
+      "sample_SD_undefined_single_deterministic_run": true,
+      "all_included_runs_strict_replay_pass": true,
+      "eligible_for_M3_qualified_paired_inference": null,
+      "descriptive_summary_not_a_bootstrap_interval": true,
+      "SPD_seen_val_exploratory": true,
+      "full_method_comparison_accepted": false
+    },
+    {
+      "method": "M2",
+      "runs": 3,
+      "seeds": [
+        1337,
+        2027,
+        3407
+      ],
+      "metrics_descriptive_only": {
+        "HOTA": {
+          "mean": 0.20168595312487622,
+          "sample_standard_deviation": 0.0008212647687419508
+        },
+        "AssA": {
+          "mean": 0.28089473857360286,
+          "sample_standard_deviation": 0.0019251554008113477
+        },
+        "DetA": {
+          "mean": 0.1485679434607994,
+          "sample_standard_deviation": 0.0001524298919783279
+        },
+        "IDF1": {
+          "mean": 0.17555713991054264,
+          "sample_standard_deviation": 0.001126288622684592
+        },
+        "AMOTA": {
+          "mean": 0.328324720741669,
+          "sample_standard_deviation": 0.0029926203289040595
+        },
+        "AMOTP_m": {
+          "mean": 1.3109937719185794,
+          "sample_standard_deviation": 0.005949283543074269
+        },
+        "nusc_FP": {
+          "mean": 5439.333333333333,
+          "sample_standard_deviation": 80.8537774833887
+        },
+        "nusc_FN": {
+          "mean": 14156.0,
+          "sample_standard_deviation": 314.2037555472563
+        },
+        "nusc_IDS": {
+          "mean": 88.0,
+          "sample_standard_deviation": 6.0
+        },
+        "nusc_Frag": {
+          "mean": 334.0,
+          "sample_standard_deviation": 9.539392014169456
+        }
+      },
+      "sample_SD_denominator": "n-1",
+      "sample_SD_undefined_single_deterministic_run": false,
+      "all_included_runs_strict_replay_pass": true,
+      "eligible_for_M3_qualified_paired_inference": null,
+      "descriptive_summary_not_a_bootstrap_interval": true,
+      "SPD_seen_val_exploratory": true,
+      "full_method_comparison_accepted": false
+    },
+    {
+      "method": "M3",
+      "runs": 3,
+      "seeds": [
+        1337,
+        2027,
+        3407
+      ],
+      "metrics_descriptive_only": {
+        "HOTA": {
+          "mean": 0.1964626718237162,
+          "sample_standard_deviation": 0.00043951685831376423
+        },
+        "AssA": {
+          "mean": 0.2773074599202893,
+          "sample_standard_deviation": 0.0006709467435635538
+        },
+        "DetA": {
+          "mean": 0.14263113942403557,
+          "sample_standard_deviation": 0.00036959803054266346
+        },
+        "IDF1": {
+          "mean": 0.17106067538903544,
+          "sample_standard_deviation": 0.000862303525020227
+        },
+        "AMOTA": {
+          "mean": 0.3019661344083609,
+          "sample_standard_deviation": 0.004792864430996796
+        },
+        "AMOTP_m": {
+          "mean": 1.3143562354121705,
+          "sample_standard_deviation": 0.001728393846520381
+        },
+        "nusc_FP": {
+          "mean": 4417.666666666667,
+          "sample_standard_deviation": 1213.5671935798748
+        },
+        "nusc_FN": {
+          "mean": 15802.666666666666,
+          "sample_standard_deviation": 1064.3332811358166
+        },
+        "nusc_IDS": {
+          "mean": 66.66666666666667,
+          "sample_standard_deviation": 16.289055630494154
+        },
+        "nusc_Frag": {
+          "mean": 288.6666666666667,
+          "sample_standard_deviation": 38.37099599089569
+        }
+      },
+      "sample_SD_denominator": "n-1",
+      "sample_SD_undefined_single_deterministic_run": false,
+      "all_included_runs_strict_replay_pass": false,
+      "eligible_for_M3_qualified_paired_inference": false,
+      "descriptive_summary_not_a_bootstrap_interval": true,
+      "SPD_seen_val_exploratory": true,
+      "full_method_comparison_accepted": false
+    },
+    {
+      "method": "M4",
+      "runs": 3,
+      "seeds": [
+        1337,
+        2027,
+        3407
+      ],
+      "metrics_descriptive_only": {
+        "HOTA": {
+          "mean": 0.16646210371224476,
+          "sample_standard_deviation": 0.0013493304953901214
+        },
+        "AssA": {
+          "mean": 0.23725833131906413,
+          "sample_standard_deviation": 0.002183399075561304
+        },
+        "DetA": {
+          "mean": 0.1206299905824253,
+          "sample_standard_deviation": 0.0022659765179395535
+        },
+        "IDF1": {
+          "mean": 0.1320874589228939,
+          "sample_standard_deviation": 0.0031722362721761494
+        },
+        "AMOTA": {
+          "mean": 0.260394550768899,
+          "sample_standard_deviation": 0.00330958601709186
+        },
+        "AMOTP_m": {
+          "mean": 1.3097166006600454,
+          "sample_standard_deviation": 0.00033731161622300125
+        },
+        "nusc_FP": {
+          "mean": 4576.666666666667,
+          "sample_standard_deviation": 248.88819444347564
+        },
+        "nusc_FN": {
+          "mean": 15740.666666666666,
+          "sample_standard_deviation": 321.8716100145108
+        },
+        "nusc_IDS": {
+          "mean": 74.66666666666667,
+          "sample_standard_deviation": 2.0816659994661326
+        },
+        "nusc_Frag": {
+          "mean": 281.3333333333333,
+          "sample_standard_deviation": 7.371114795831994
+        }
+      },
+      "sample_SD_denominator": "n-1",
+      "sample_SD_undefined_single_deterministic_run": false,
+      "all_included_runs_strict_replay_pass": true,
+      "eligible_for_M3_qualified_paired_inference": null,
+      "descriptive_summary_not_a_bootstrap_interval": true,
+      "SPD_seen_val_exploratory": true,
+      "full_method_comparison_accepted": false
+    }
+  ],
+  "source_file_readback": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M0-seed-1337/report.json",
+      "bytes": 5936,
+      "sha256": "b239b8bda323549c936e6a7b7552a0ba1990b92c28bb00295c27e9ee9616ab9a"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M0-seed-1337/metrics.json",
+      "bytes": 93644,
+      "sha256": "d92ce2d725e6beb7ca854adfed9d0f7b6a70ceba80855591957c2e6f72baccfd"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M0-seed-1337/runtime.json",
+      "bytes": 23546,
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M0-seed-1337/receipt.json",
+      "bytes": 3906,
+      "sha256": "2219eac2f566f6c4b9603db7eefe0c010da49b9ac291e56aa785551470086c32"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-independent-actual-metric-engines-20261006T173323145100Z/M0-seed-1337/actual-engine-receipt.json",
+      "bytes": 202817,
+      "sha256": "fb72037122332deaf55e7a94c5a22c5fc60540eab05825960a5861814db1cc13"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M0-seed-2027/report.json",
+      "bytes": 5935,
+      "sha256": "3d19d7ad14a2388fadb5925015b21bd06ee43c306cc6e398e0590073d772f010"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M0-seed-2027/metrics.json",
+      "bytes": 93428,
+      "sha256": "39e0f7cf04ab7cd9b838edd8baea545611ad3d02856a60fc716c7baf3b313398"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M0-seed-2027/runtime.json",
+      "bytes": 23546,
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M0-seed-2027/receipt.json",
+      "bytes": 3906,
+      "sha256": "5c42772fb13a3e7263052490fa10e54681ed69f8e5b1ba4ed2eb3a6a4af21451"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-independent-actual-metric-engines-20261006T173323145100Z/M0-seed-2027/actual-engine-receipt.json",
+      "bytes": 202606,
+      "sha256": "f003e7604e1ac45f16098ac65309fbdb2f8a71839b4ed3ba07453475f2072ed5"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M0-seed-3407/report.json",
+      "bytes": 5937,
+      "sha256": "d413e0faf9acb269a0d5e7a6b26dae3e0e73425ed0ec9f6855549183e502c3dc"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M0-seed-3407/metrics.json",
+      "bytes": 93433,
+      "sha256": "b9fe115f175b191532d4604452b052bcda0d7a51cbb70475629cf38f505779ed"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M0-seed-3407/runtime.json",
+      "bytes": 23546,
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M0-seed-3407/receipt.json",
+      "bytes": 3906,
+      "sha256": "6dc1d3851ed69f294316317bc7d6ccb88f01484024199e1c853d9f12ca5ba9f9"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-independent-actual-metric-engines-20261006T173323145100Z/M0-seed-3407/actual-engine-receipt.json",
+      "bytes": 202601,
+      "sha256": "b9ab41793b215c79c169f74a8ba49ebcae6b9b189c632bad69f27934764fc20c"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M1-all-unmatched/report.json",
+      "bytes": 5936,
+      "sha256": "656c1381b1f69012ca227e9b4d7fbf754326f5b1f393c26596fef81379dfadfc"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M1-all-unmatched/metrics.json",
+      "bytes": 93237,
+      "sha256": "089882d488d1d41a9d884bc038a85dfcf53847434c31467d71839fcd1e23b278"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M1-all-unmatched/runtime.json",
+      "bytes": 23546,
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M1-all-unmatched/receipt.json",
+      "bytes": 3909,
+      "sha256": "9d216961b45e9ffa802cda6f2ead9fce0797c7d4b55d680723fe73f7f10db73f"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-independent-actual-metric-engines-20261006T173323145100Z/M1-all-unmatched/actual-engine-receipt.json",
+      "bytes": 202418,
+      "sha256": "09a628dc12926599af806291dfbc97f8802ec5c2a6b4c3bdf72625b00eadec9e"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M2-seed-1337/report.json",
+      "bytes": 5938,
+      "sha256": "70bf7c47486e8ef5850b6c71afeb5fdfed4e4c2ff57bf30d118270adef29bf20"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M2-seed-1337/metrics.json",
+      "bytes": 93299,
+      "sha256": "e15609122502c7a5eaad2f685fa24006590de2d0474f34357632974a1e2ed099"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M2-seed-1337/runtime.json",
+      "bytes": 23546,
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M2-seed-1337/receipt.json",
+      "bytes": 3906,
+      "sha256": "d6b35c200918f6d0aa40f9d52dddb41cab116695d80212a29936ebed0824cc96"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-independent-actual-metric-engines-20261006T173323145100Z/M2-seed-1337/actual-engine-receipt.json",
+      "bytes": 202480,
+      "sha256": "fd89cace086db7116674b954382239fa8e04cb6f354d05e1c050615b1b85bd25"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M2-seed-2027/report.json",
+      "bytes": 5936,
+      "sha256": "a16e731111e6eccd1162daf46710030dcbe83d29f729ab42a2ec7037da0b7dcc"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M2-seed-2027/metrics.json",
+      "bytes": 93493,
+      "sha256": "ed31db5f07715cf22947961dcf0cea652feda4a9f4fcc458475075e2a049361f"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M2-seed-2027/runtime.json",
+      "bytes": 23546,
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M2-seed-2027/receipt.json",
+      "bytes": 3906,
+      "sha256": "e26da0291945861ed49de1826fd10d1f85b33016669b9bbc3e7dc6d379fe2146"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-independent-actual-metric-engines-20261006T173323145100Z/M2-seed-2027/actual-engine-receipt.json",
+      "bytes": 202691,
+      "sha256": "b048bf2625c10b7aa3155d90279906b524b4f9570a7493f88fb403ec7d637d5c"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M2-seed-3407/report.json",
+      "bytes": 5937,
+      "sha256": "79d5c34e41b9885821a9765436a95cc4448c9d6384fc9734ce08e7eb33144be6"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M2-seed-3407/metrics.json",
+      "bytes": 93143,
+      "sha256": "8596ba7bdbe65bd96684ea05c073687bbae08a9be029ed5d7a1e0a3e4fa154cd"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M2-seed-3407/runtime.json",
+      "bytes": 23546,
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M2-seed-3407/receipt.json",
+      "bytes": 3906,
+      "sha256": "e2a9a07b3929b22c8bba54ad4aba0fe5de2bd3b27c6f8e96caea51cb4d982806"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-independent-actual-metric-engines-20261006T173323145100Z/M2-seed-3407/actual-engine-receipt.json",
+      "bytes": 202333,
+      "sha256": "01d0f0b0d7141101280789a9db1bb2a55eb5df4ebb93a549ee231759bf0262dd"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M3-seed-1337/report.json",
+      "bytes": 5936,
+      "sha256": "a987aabfd4ebd20f66eec669526d1a65533f590b008de3b8a146138015244a6b"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M3-seed-1337/metrics.json",
+      "bytes": 93421,
+      "sha256": "10a518ebdbed4c833163c5d733fc85768b76613b3c2dc1ad301d401b1cb0245a"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M3-seed-1337/runtime.json",
+      "bytes": 23546,
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M3-seed-1337/receipt.json",
+      "bytes": 3906,
+      "sha256": "267df88472b6c232070b8d1fbb2cb0f456dbfd2b1faeb82be87615008e2757fb"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-independent-actual-metric-engines-20261006T173323145100Z/M3-seed-1337/actual-engine-receipt.json",
+      "bytes": 202591,
+      "sha256": "5c49b18fa292416c1886358d9138c519cc59a7e56f330f51bc3e289fc539b38b"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M3-seed-2027/report.json",
+      "bytes": 5935,
+      "sha256": "4547b3abea2a7a3d00185b28ae9839406b401de467ba299497e82a4d5a6c934b"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M3-seed-2027/metrics.json",
+      "bytes": 93338,
+      "sha256": "10e403d9e3854a6bc9d23d7e69973b4c0aef9abca8108d85b96bb03feb92687c"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M3-seed-2027/runtime.json",
+      "bytes": 23546,
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M3-seed-2027/receipt.json",
+      "bytes": 3906,
+      "sha256": "43644534b769ae3fd69a8290a6fcaea43df1b5b981a5c55290fc8f48eb809986"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-independent-actual-metric-engines-20261006T173323145100Z/M3-seed-2027/actual-engine-receipt.json",
+      "bytes": 202505,
+      "sha256": "d2c79998b272bf15528cef7430344ad41506eda531b504cc2c36a2c429acc0c5"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M3-seed-3407/report.json",
+      "bytes": 5938,
+      "sha256": "61546de789de0db131b0dc4933d6dad8351e6c9b746daae3be660b2ca87fe08e"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M3-seed-3407/metrics.json",
+      "bytes": 93191,
+      "sha256": "9528cab16b1e9d528cc4d4b065b0e623a13178dbaf9a0d82d285de1650bd000d"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/mechanism/M3-seed-3407/runtime.json",
+      "bytes": 23546,
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M3-seed-3407/receipt.json",
+      "bytes": 3906,
+      "sha256": "1b1ac660267dcdd2cd05eec87efa4801cab0bb3c9b9eb03349170a76efae3c9f"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-independent-actual-metric-engines-20261006T173323145100Z/M3-seed-3407/actual-engine-receipt.json",
+      "bytes": 202349,
+      "sha256": "6b98182a3ff6ba682da6b3f18cebb415d61c2942c84630d145aca0e56f3df1ae"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/birth/M4-seed-1337/report.json",
+      "bytes": 5937,
+      "sha256": "aebd3d5c59ac0d3bd2173677754ee69f5d688202fbc3bc7c643b104231baadba"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/birth/M4-seed-1337/metrics.json",
+      "bytes": 93182,
+      "sha256": "779b75e5d78d5e3b58a2b434cd86adf66c1dd49ab0b90b5523b652f3e0f99882"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/birth/M4-seed-1337/runtime.json",
+      "bytes": 23546,
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/birth/first/M4-seed-1337/receipt.json",
+      "bytes": 3945,
+      "sha256": "5b5be427e95d815bc427987c036f3161646d9baa37f5230121c16a5c921f6285"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-independent-actual-metric-engines-20261006T173323145100Z/M4-seed-1337/actual-engine-receipt.json",
+      "bytes": 202363,
+      "sha256": "6fd52ca291b364c6995fc8d54f3323ce618d5e4ae2911bc97e861f5be4875cb9"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/birth/M4-seed-2027/report.json",
+      "bytes": 5939,
+      "sha256": "996f377c635f0ef8fba1978bc0d8a633f0d96a13de0f32debeb02e3df125a43b"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/birth/M4-seed-2027/metrics.json",
+      "bytes": 93415,
+      "sha256": "4406afe44c095b269664da510c1502c1eb0cd2e4d8023289648ab7d0b0a2c3b6"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/birth/M4-seed-2027/runtime.json",
+      "bytes": 23546,
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/birth/first/M4-seed-2027/receipt.json",
+      "bytes": 3945,
+      "sha256": "efc85302b14b08e3468b34d023ebfcd4db7e09fb48404fd14f2e2f97132ba8e1"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-independent-actual-metric-engines-20261006T173323145100Z/M4-seed-2027/actual-engine-receipt.json",
+      "bytes": 202594,
+      "sha256": "9bd2014cc421e92193970ad7f098a9469c21e35957cc0640e21c767f43cb12f8"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/birth/M4-seed-3407/report.json",
+      "bytes": 5938,
+      "sha256": "2d19029b9e1dfd210821ed61caadcc829f5b0628e461e8d0f199cb26ad8c1ca2"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/birth/M4-seed-3407/metrics.json",
+      "bytes": 93113,
+      "sha256": "56e48b3e0e82c883116e0c819c0e435cd189fb56eb47c9ac65ec33717686f74c"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/metric-original-readback-v2/birth/M4-seed-3407/runtime.json",
+      "bytes": 23546,
+      "sha256": "dda22d8125a804984943030eda83cf0bd9f37cfeda2af42cdb0d4ad88492dd51"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/birth/first/M4-seed-3407/receipt.json",
+      "bytes": 3945,
+      "sha256": "3435aba38bc6e162ba2fdac09d6cc1e113b23f5b083eed286e25bd574501da37"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-independent-actual-metric-engines-20261006T173323145100Z/M4-seed-3407/actual-engine-receipt.json",
+      "bytes": 202284,
+      "sha256": "030155dd105f73addc64d46f97e3ed1f3c79bc257137587586e484b7559d6bf9"
+    }
+  ],
+  "excluded_time_metrics": {
+    "TID": "original engine hardcodes0.5s period; not valid SPD seconds",
+    "LGD": "original engine hardcodes0.5s period; not valid SPD seconds"
+  },
+  "M3_seed2027_strict_failure_preserved": true,
+  "M3_qualified_statistical_inference": false,
+  "confidence_intervals_recomputed": false,
+  "metric_engines_rerun": false,
+  "models_or_trackers_rerun": false,
+  "sequence_aggregates_replaced_with_sequence_arithmetic_mean": false,
+  "full_E_accepted": false,
+  "full_K_accepted": false,
+  "full_A_K_complete": false,
+  "publication_performed": false
+}

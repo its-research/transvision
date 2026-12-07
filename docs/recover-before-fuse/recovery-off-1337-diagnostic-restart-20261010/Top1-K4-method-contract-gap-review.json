@@ -1,0 +1,80 @@
+{
+  "contract_path": "/Users/lbin/thesis/tracking/recover-before-fuse/experiments.md",
+  "contract_sha256": "16236bc58ef4008668f89e9930d1789d22f4c7ce3afdc863e59588cd2707abcd",
+  "existing_state_components": [
+    {
+      "seed": 2027,
+      "K": 4,
+      "model_binding_scope": {
+        "training_byte_proof_sha256": "077e7519cfa1464eff1f3b67d40c3835f7ac4a43b52011d5c6a84d6e030f1720",
+        "rows": 225177
+      },
+      "complete_online_method_accepted": false,
+      "same_resource_performance_accepted": false,
+      "paper_performance_complete": false
+    },
+    {
+      "seed": 1337,
+      "K": 4,
+      "model_binding_scope": {
+        "training_byte_proof_sha256": "3c7018792640eb22231517cbc21dee3d304de4cf74f2b7c5fb8f313fd2c23a73",
+        "rows": 229212
+      },
+      "complete_online_method_accepted": false,
+      "same_resource_performance_accepted": false,
+      "paper_performance_complete": false
+    },
+    {
+      "seed": 3407,
+      "K": 1,
+      "model_binding_scope": {
+        "training_byte_proof_sha256": "c830a7bb8637b427746229dea3d36c6c658dd6a21f92ee284b6f01235bb527a4",
+        "rows": 223355
+      },
+      "complete_online_method_accepted": false,
+      "same_resource_performance_accepted": false,
+      "paper_performance_complete": false
+    },
+    {
+      "seed": 3407,
+      "K": 4,
+      "model_binding_scope": {
+        "training_byte_proof_sha256": "c830a7bb8637b427746229dea3d36c6c658dd6a21f92ee284b6f01235bb527a4",
+        "rows": 223355
+      },
+      "complete_online_method_accepted": false,
+      "same_resource_performance_accepted": false,
+      "paper_performance_complete": false
+    },
+    {
+      "seed": 1337,
+      "K": 1,
+      "model_binding_scope": {
+        "training_byte_proof_sha256": "3c7018792640eb22231517cbc21dee3d304de4cf74f2b7c5fb8f313fd2c23a73",
+        "rows": 229212
+      },
+      "complete_online_method_accepted": false,
+      "same_resource_performance_accepted": false,
+      "paper_performance_complete": false
+    },
+    {
+      "seed": 2027,
+      "K": 1,
+      "model_binding_scope": {
+        "training_byte_proof_sha256": "077e7519cfa1464eff1f3b67d40c3835f7ac4a43b52011d5c6a84d6e030f1720",
+        "rows": 225177
+      },
+      "complete_online_method_accepted": false,
+      "same_resource_performance_accepted": false,
+      "paper_performance_complete": false
+    }
+  ],
+  "remaining_method_requirements": [
+    "qualified official_test/SPD exploratory protocol outputs with frozen dataset-specific models and 9D inputs",
+    "independent native evaluator metrics for all sequences and three seeds",
+    "same hardware batch threads and total cache/factor/frontier/state/forward/recovery cost",
+    "full main method and strong single-side same-potential TopK same-resource MHT comparisons"
+  ],
+  "component_union_does_not_prove_remaining_requirements": true,
+  "A_K_complete": false
+}

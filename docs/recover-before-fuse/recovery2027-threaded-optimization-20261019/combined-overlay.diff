@@ -1,0 +1,29 @@
+--- frozen/recovery_off_tracking.py
++++ combined/recovery_off_tracking.py
+@@ -69,15 +69,8 @@
+         return True
+ 
+     def kernel_choice(self, kernel, handle, root):
+-        depth = kernel._prefix(handle).depth
+-        for indices, variants in self.clauses:
+-            if depth not in indices:
+-                continue
+-            projected = [(j, kernel._prefix(kernel.ancestor(handle, i + 1)).root)
+-                         for j, i in enumerate(indices) if i < depth]
+-            projected.append((indices.index(depth), root))
+-            return any(all(v[j] == value for j, value in projected) for v in variants)
+-        return True
++        from .kernel_projection_candidate import projected_kernel_choice
++        return projected_kernel_choice(self, kernel, handle, root)
+ 
+     def payload(self):
+         return dict(recipe='previous_commit_active_union_output_root_classes_v1',
+@@ -154,6 +147,8 @@
+             factors = RestrictedFactors(ForestFactors(
+                 tuple(self._observation(i).node for i in range(self.n)),
+                 tuple(self._row(i) for i in range(self.n))), self.restriction)
++            from .threaded_action_adapter import wrap_action_factors
++            factors = wrap_action_factors(factors)
+             paths = tuple(tuple(self._prefix(self.ancestor(h, i + 1)).choice
+                                 for i in range(self.n)) for h in active)
+             action, audit = conditional_action(

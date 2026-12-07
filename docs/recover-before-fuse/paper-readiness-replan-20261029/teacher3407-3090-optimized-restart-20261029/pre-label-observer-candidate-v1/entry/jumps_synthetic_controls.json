@@ -1,0 +1,285 @@
+{
+  "at": "2026-10-29T12:24:16.306470+08:00",
+  "candidate_sha256": "ea4c0b597f5ce49b36c9d331f12338f8049236acdb6f621f0e85f85fd41a8956",
+  "control_sha256": "b90552e8b0bc8694a73f14435016f64c8dc163e73304498c8d442889e30da069",
+  "binding_helper_sha256": "ac4eada813a4c53484531db8321af9abfcfa72ac688a7b6d3628be5e4f49e84e",
+  "frozen_trajectory_sha256": "37ddf0a7437064d41f6df36a0879eb67b19a430e306c2fb1c8d6e48827c894a9",
+  "cases": [
+    {
+      "key": "initial-late",
+      "events": 6,
+      "labels": 11,
+      "all_frozen_results_equal": true,
+      "stats": {
+        "verification_calls": 45,
+        "prefix_rows_submitted_for_per_tree_parse": 401,
+        "full_tree_verifications_completed": 45,
+        "transformation": {
+          "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+          "generated_method_source_sha256": "de37abc05b889d1564c18d4f3a1dcfa8125059271604cf382b992bccb33e3c2b",
+          "repeated_ancestor_parse_sites": 2,
+          "current_parse_sites": 1,
+          "added_per_tree_parse_map": 1,
+          "reverse_transform_full_AST_equals_original": true,
+          "original_assert_count": 12,
+          "candidate_assert_count": 12,
+          "all_numeric_expressions_and_traversal_statements_unchanged": true
+        },
+        "numeric_results_cached": false,
+        "tree_validation_cached": false
+      }
+    },
+    {
+      "key": "initial-disconnected",
+      "events": 6,
+      "labels": 16,
+      "all_frozen_results_equal": true,
+      "stats": {
+        "verification_calls": 68,
+        "prefix_rows_submitted_for_per_tree_parse": 286,
+        "full_tree_verifications_completed": 68,
+        "transformation": {
+          "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+          "generated_method_source_sha256": "de37abc05b889d1564c18d4f3a1dcfa8125059271604cf382b992bccb33e3c2b",
+          "repeated_ancestor_parse_sites": 2,
+          "current_parse_sites": 1,
+          "added_per_tree_parse_map": 1,
+          "reverse_transform_full_AST_equals_original": true,
+          "original_assert_count": 12,
+          "candidate_assert_count": 12,
+          "all_numeric_expressions_and_traversal_statements_unchanged": true
+        },
+        "numeric_results_cached": false,
+        "tree_validation_cached": false
+      }
+    },
+    {
+      "key": "initial-merge-archived",
+      "events": 6,
+      "labels": 21,
+      "all_frozen_results_equal": true,
+      "stats": {
+        "verification_calls": 77,
+        "prefix_rows_submitted_for_per_tree_parse": 423,
+        "full_tree_verifications_completed": 77,
+        "transformation": {
+          "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+          "generated_method_source_sha256": "de37abc05b889d1564c18d4f3a1dcfa8125059271604cf382b992bccb33e3c2b",
+          "repeated_ancestor_parse_sites": 2,
+          "current_parse_sites": 1,
+          "added_per_tree_parse_map": 1,
+          "reverse_transform_full_AST_equals_original": true,
+          "original_assert_count": 12,
+          "candidate_assert_count": 12,
+          "all_numeric_expressions_and_traversal_statements_unchanged": true
+        },
+        "numeric_results_cached": false,
+        "tree_validation_cached": false
+      }
+    }
+  ],
+  "negative_trajectory_cases": [
+    "archived_prefix_count",
+    "global_cap_count",
+    "missing_candidate",
+    "causal_loss_window",
+    "initial_state_discontinuity"
+  ],
+  "negative_tree_cases": [
+    "root_digest",
+    "root_jump",
+    "nonroot_jump",
+    "jump_noninteger",
+    "jump_malformed_json",
+    "prefix_digest",
+    "parent",
+    "depth",
+    "choice",
+    "previous",
+    "duplicate_explicit",
+    "overlapping_frontier"
+  ],
+  "binding_controls": [
+    "changed_verify_rejected",
+    "changed_tolerance_rejected",
+    "restored_after_exception"
+  ],
+  "large_synthetic_timing": [
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_seconds": 0.38243850000435486,
+        "CPU_seconds": 0.38243399999999994,
+        "digest": "74a47650057846e492891120a00d58dd25194884c5d15e8e7e63ccba649471c4",
+        "mass": [
+          [
+            2000
+          ],
+          [
+            0.0
+          ],
+          0.0,
+          7.105427357601002e-15,
+          0.0
+        ],
+        "stats": null
+      },
+      "candidate": {
+        "wall_seconds": 0.13760316697880626,
+        "CPU_seconds": 0.137521,
+        "digest": "74a47650057846e492891120a00d58dd25194884c5d15e8e7e63ccba649471c4",
+        "mass": [
+          [
+            2000
+          ],
+          [
+            0.0
+          ],
+          0.0,
+          7.105427357601002e-15,
+          0.0
+        ],
+        "stats": {
+          "verification_calls": 10,
+          "prefix_rows_submitted_for_per_tree_parse": 20010,
+          "full_tree_verifications_completed": 10,
+          "transformation": {
+            "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+            "generated_method_source_sha256": "de37abc05b889d1564c18d4f3a1dcfa8125059271604cf382b992bccb33e3c2b",
+            "repeated_ancestor_parse_sites": 2,
+            "current_parse_sites": 1,
+            "added_per_tree_parse_map": 1,
+            "reverse_transform_full_AST_equals_original": true,
+            "original_assert_count": 12,
+            "candidate_assert_count": 12,
+            "all_numeric_expressions_and_traversal_statements_unchanged": true
+          },
+          "numeric_results_cached": false,
+          "tree_validation_cached": false
+        }
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_seconds": 0.13627237500622869,
+        "CPU_seconds": 0.1362730000000001,
+        "digest": "74a47650057846e492891120a00d58dd25194884c5d15e8e7e63ccba649471c4",
+        "mass": [
+          [
+            2000
+          ],
+          [
+            0.0
+          ],
+          0.0,
+          7.105427357601002e-15,
+          0.0
+        ],
+        "stats": {
+          "verification_calls": 10,
+          "prefix_rows_submitted_for_per_tree_parse": 20010,
+          "full_tree_verifications_completed": 10,
+          "transformation": {
+            "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+            "generated_method_source_sha256": "de37abc05b889d1564c18d4f3a1dcfa8125059271604cf382b992bccb33e3c2b",
+            "repeated_ancestor_parse_sites": 2,
+            "current_parse_sites": 1,
+            "added_per_tree_parse_map": 1,
+            "reverse_transform_full_AST_equals_original": true,
+            "original_assert_count": 12,
+            "candidate_assert_count": 12,
+            "all_numeric_expressions_and_traversal_statements_unchanged": true
+          },
+          "numeric_results_cached": false,
+          "tree_validation_cached": false
+        }
+      },
+      "baseline": {
+        "wall_seconds": 0.385867208999116,
+        "CPU_seconds": 0.385856,
+        "digest": "74a47650057846e492891120a00d58dd25194884c5d15e8e7e63ccba649471c4",
+        "mass": [
+          [
+            2000
+          ],
+          [
+            0.0
+          ],
+          0.0,
+          7.105427357601002e-15,
+          0.0
+        ],
+        "stats": null
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_seconds": 0.37540045799687505,
+        "CPU_seconds": 0.375394,
+        "digest": "74a47650057846e492891120a00d58dd25194884c5d15e8e7e63ccba649471c4",
+        "mass": [
+          [
+            2000
+          ],
+          [
+            0.0
+          ],
+          0.0,
+          7.105427357601002e-15,
+          0.0
+        ],
+        "stats": null
+      },
+      "candidate": {
+        "wall_seconds": 0.132413458020892,
+        "CPU_seconds": 0.1324139999999998,
+        "digest": "74a47650057846e492891120a00d58dd25194884c5d15e8e7e63ccba649471c4",
+        "mass": [
+          [
+            2000
+          ],
+          [
+            0.0
+          ],
+          0.0,
+          7.105427357601002e-15,
+          0.0
+        ],
+        "stats": {
+          "verification_calls": 10,
+          "prefix_rows_submitted_for_per_tree_parse": 20010,
+          "full_tree_verifications_completed": 10,
+          "transformation": {
+            "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+            "generated_method_source_sha256": "de37abc05b889d1564c18d4f3a1dcfa8125059271604cf382b992bccb33e3c2b",
+            "repeated_ancestor_parse_sites": 2,
+            "current_parse_sites": 1,
+            "added_per_tree_parse_map": 1,
+            "reverse_transform_full_AST_equals_original": true,
+            "original_assert_count": 12,
+            "candidate_assert_count": 12,
+            "all_numeric_expressions_and_traversal_statements_unchanged": true
+          },
+          "numeric_results_cached": false,
+          "tree_validation_cached": false
+        }
+      }
+    }
+  ],
+  "all_synthetic_complete_results_equal": true,
+  "independent_arithmetic_and_asserts_preserved": true,
+  "real_sequences_executed": false,
+  "full0010_repair_proven": false,
+  "numerical_scientific_acceptance": false
+}

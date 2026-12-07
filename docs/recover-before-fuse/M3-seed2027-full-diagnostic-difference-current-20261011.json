@@ -1,0 +1,156 @@
+{
+  "checked_at": "2026-10-11T06:34:29.723977+00:00",
+  "input_full_SHA_verified": {
+    "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M3-seed-2027/diagnostics.jsonl.gz": "798f895a5e30ff2f752353c46770d5e1c1f3889e501d2a2e41982210cd6e9469",
+    "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/replay/M3-seed-2027/diagnostics.jsonl.gz": "bb5da7c20ca051134e63ecbfefe7a9657222507eacbe17be7fd8e16acb81f951"
+  },
+  "frames": 3316,
+  "first_nodes": 124061,
+  "frames_with_non_commit_difference": 2,
+  "difference_counts": {
+    "/nodes/*/components/*/mean/*": 15,
+    "/nodes/*/mean/*": 1,
+    "/source_records/*/mean/*": 5,
+    "/temporal_assignments/*/prior_state/mean/*": 1
+  },
+  "maximum_absolute_numeric_errors": {
+    "/nodes/*/components/*/mean/*": 4.440892098500626e-16,
+    "/nodes/*/mean/*": 4.440892098500626e-16,
+    "/source_records/*/mean/*": 4.440892098500626e-16,
+    "/temporal_assignments/*/prior_state/mean/*": 4.440892098500626e-16
+  },
+  "first_different_frames": [
+    {
+      "sequence_id": "0003",
+      "frame_id": "000870",
+      "different_leaf_values": 21
+    },
+    {
+      "sequence_id": "0003",
+      "frame_id": "000872",
+      "different_leaf_values": 1
+    }
+  ],
+  "original_strict_failure_preserved": true,
+  "full_original_history_CPU_dispatch_proven": false,
+  "numeric_diagnosis_does_not_override_byte_parity": true,
+  "full_E_acceptance": false,
+  "auditor_source": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/audit_M3_seed2027_full_diagnostic_difference.py",
+    "sha256": "ad66c78d2f5b39311f16534633ae4ebb7eb1367e7c2ad65c9ad5399fe95c97d2"
+  },
+  "exact_difference_leaves": [
+    {
+      "field": "0003/000870/nodes/0/components/0/mean/6",
+      "first_hex": "-0x1.5ba8840d40e7ep+1",
+      "replay_hex": "-0x1.5ba8840d40e7fp+1"
+    },
+    {
+      "field": "0003/000870/nodes/0/components/1/mean/6",
+      "first_hex": "-0x1.5ba8840d40e7ep+1",
+      "replay_hex": "-0x1.5ba8840d40e7fp+1"
+    },
+    {
+      "field": "0003/000870/nodes/0/components/2/mean/6",
+      "first_hex": "-0x1.5ba8840d40e7ep+1",
+      "replay_hex": "-0x1.5ba8840d40e7fp+1"
+    },
+    {
+      "field": "0003/000870/nodes/0/mean/6",
+      "first_hex": "-0x1.5ba8840d40e7ep+1",
+      "replay_hex": "-0x1.5ba8840d40e7fp+1"
+    },
+    {
+      "field": "0003/000870/nodes/1/components/0/mean/6",
+      "first_hex": "0x1.3805d97ce74a9p+0",
+      "replay_hex": "0x1.3805d97ce74aap+0"
+    },
+    {
+      "field": "0003/000870/nodes/1/components/1/mean/6",
+      "first_hex": "0x1.3805d97ce74a9p+0",
+      "replay_hex": "0x1.3805d97ce74aap+0"
+    },
+    {
+      "field": "0003/000870/nodes/1/components/2/mean/6",
+      "first_hex": "0x1.3805d97ce74a9p+0",
+      "replay_hex": "0x1.3805d97ce74aap+0"
+    },
+    {
+      "field": "0003/000870/nodes/13/components/0/mean/6",
+      "first_hex": "-0x1.64ddb33a730bcp-1",
+      "replay_hex": "-0x1.64ddb33a730bbp-1"
+    },
+    {
+      "field": "0003/000870/nodes/13/components/1/mean/6",
+      "first_hex": "-0x1.64ddb33a730bcp-1",
+      "replay_hex": "-0x1.64ddb33a730bbp-1"
+    },
+    {
+      "field": "0003/000870/nodes/13/components/2/mean/6",
+      "first_hex": "-0x1.64ddb33a730bcp-1",
+      "replay_hex": "-0x1.64ddb33a730bbp-1"
+    },
+    {
+      "field": "0003/000870/nodes/15/components/0/mean/6",
+      "first_hex": "-0x1.32f673c5f394dp-2",
+      "replay_hex": "-0x1.32f673c5f394cp-2"
+    },
+    {
+      "field": "0003/000870/nodes/15/components/1/mean/6",
+      "first_hex": "-0x1.32f673c5f394dp-2",
+      "replay_hex": "-0x1.32f673c5f394cp-2"
+    },
+    {
+      "field": "0003/000870/nodes/15/components/2/mean/6",
+      "first_hex": "-0x1.32f673c5f394dp-2",
+      "replay_hex": "-0x1.32f673c5f394cp-2"
+    },
+    {
+      "field": "0003/000870/nodes/20/components/0/mean/6",
+      "first_hex": "-0x1.aa1ab2870894fp-1",
+      "replay_hex": "-0x1.aa1ab28708950p-1"
+    },
+    {
+      "field": "0003/000870/nodes/20/components/1/mean/6",
+      "first_hex": "-0x1.aa1ab2870894fp-1",
+      "replay_hex": "-0x1.aa1ab28708950p-1"
+    },
+    {
+      "field": "0003/000870/nodes/20/components/2/mean/6",
+      "first_hex": "-0x1.aa1ab2870894fp-1",
+      "replay_hex": "-0x1.aa1ab28708950p-1"
+    },
+    {
+      "field": "0003/000870/source_records/0/mean/6",
+      "first_hex": "-0x1.5ba8840d40e7ep+1",
+      "replay_hex": "-0x1.5ba8840d40e7fp+1"
+    },
+    {
+      "field": "0003/000870/source_records/1/mean/6",
+      "first_hex": "0x1.3805d97ce74a9p+0",
+      "replay_hex": "0x1.3805d97ce74aap+0"
+    },
+    {
+      "field": "0003/000870/source_records/13/mean/6",
+      "first_hex": "-0x1.64ddb33a730bcp-1",
+      "replay_hex": "-0x1.64ddb33a730bbp-1"
+    },
+    {
+      "field": "0003/000870/source_records/15/mean/6",
+      "first_hex": "-0x1.32f673c5f394dp-2",
+      "replay_hex": "-0x1.32f673c5f394cp-2"
+    },
+    {
+      "field": "0003/000870/source_records/20/mean/6",
+      "first_hex": "-0x1.aa1ab2870894fp-1",
+      "replay_hex": "-0x1.aa1ab28708950p-1"
+    },
+    {
+      "field": "0003/000872/temporal_assignments/0/prior_state/mean/6",
+      "first_hex": "-0x1.5ba8840d40e7ep+1",
+      "replay_hex": "-0x1.5ba8840d40e7fp+1"
+    }
+  ],
+  "all_numeric_differences_only_yaw_component6": true,
+  "all_lifecycle_and_temporal_assignment_discrete_fields_equal": true
+}

@@ -53,9 +53,11 @@ class MechanismDiagnosticTrackerV2:
         self.seen = set()
 
     def step(self, vehicle, infrastructure):
-        if not all(isinstance(f, DetectionCacheV2) for f in [vehicle, infrastructure]):
+        absent = infrastructure is None and self.mode == 'M1'
+        if not isinstance(vehicle, DetectionCacheV2) or (not absent and not isinstance(infrastructure, DetectionCacheV2)):
             raise TypeError('V2 tracker cannot silently consume V1/raw-cache inputs')
-        vm, im = vehicle.metadata, infrastructure.metadata
+        vm = vehicle.metadata
+        im = infrastructure.metadata if not absent else dict(vm, side='infrastructure-side', frame_id=None)
         if (vm['side'] != 'vehicle-side' or im['side'] != 'infrastructure-side'
                 or vm['sequence_id'] != self.sequence_id or im['sequence_id'] != self.sequence_id
                 or vm['dataset_sha256'] != im['dataset_sha256'] or vm['dataset_split'] != im['dataset_split']):
@@ -67,7 +69,7 @@ class MechanismDiagnosticTrackerV2:
         if identity in self.seen:
             raise ValueError('duplicate pair')
         deadline = target + self.config.deadline_us
-        available = [f.available_at(deadline) for f in [vehicle, infrastructure]]
+        available = [f is not None and f.available_at(deadline) for f in [vehicle, infrastructure]]
         pair_delta = (im['box_reference_timestamp_us'] - target)/1e6
         selections, features = [], []
         for f, allowed in zip([vehicle, infrastructure], available):
@@ -88,7 +90,7 @@ class MechanismDiagnosticTrackerV2:
             hypotheses = association_hypotheses(*[x[0].cpu().numpy() for x in logits],
                 vehicle.class_indices[vi], infrastructure.class_indices[ii], self.config.top_h)
         vs, vc = physical_world(vehicle, vi, target)
-        ins, inc = physical_world(infrastructure, ii, target)
+        ins, inc = physical_world(infrastructure, ii, target) if not absent else (np.empty((0, 9)), np.empty((0, 9, 9)))
         nodes = []
         node_records = []
         events = []
@@ -236,9 +238,9 @@ class MechanismDiagnosticTrackerV2:
         result = {'sequence_id': self.sequence_id, 'frame_id': vm['frame_id'],
             'box_reference_timestamp_us': target, 'decision_timestamp_us': deadline,
             'coordinate_frame': 'world', 'state_layout': 'gravity_xyz_length_width_height_yaw_vxy',
-            'source_cache_sha256': [vehicle.digest(), infrastructure.digest()],
+            'source_cache_sha256': [vehicle.digest(), infrastructure.digest() if not absent else None],
             'source_available': available,
-            'source_information_timestamp_us': [vehicle.information_timestamp_us, infrastructure.information_timestamp_us],
+            'source_information_timestamp_us': [vehicle.information_timestamp_us, infrastructure.information_timestamp_us if not absent else None],
             'selected_detections': [len(vi), len(ii)], 'predictions': predictions,
             'previous_commit_sha256': self.commit_hash}
         result['commit_sha256'] = hashlib.sha256(canonical(result)).hexdigest()

@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-10-11T05:04:23.025690+00:00",
+  "task_id": "63172afc57e44d2fa75ab3906b4ad264",
+  "status": "in_progress",
+  "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+  "artifacts": [],
+  "recent_logs": [
+    {
+      "timestamp": 1791695007007,
+      "message": "libs = false\nagent.default_python = 3.12\nagent.cuda_version = 126\nagent.cudnn_version = 96\nenvironment.CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL = ****\n\nExecuting task id [63172afc57e44d2fa75ab3906b4ad264]:\nrepository = \nbranch = \nversion_num = \ntag = \ndocker_cmd = gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb --shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1\nentry_point = bootstrap.py\nworking_dir = .\n\n\n\nRunning task id [63172afc57e44d2fa75ab3906b4ad264]:\n[.]$ /usr/bin/python3.12 -u bootstrap.py\nNo freeze information available\nEnvironment setup completed successfully\n\nStarting Task Execution:\n\n"
+    },
+    {
+      "timestamp": 1791695011866,
+      "message": "ClearML results page: http://10.100.34.118:8080/projects/8b764cc64f514cf3bafabc4db763c038/experiments/63172afc57e44d2fa75ab3906b4ad264/output/log\n{\"phase\": \"registered_input_transfer\", \"role\": \"source\", \"completed_bytes\": 445539, \"total_bytes\": 445539, \"ETA_seconds\": 0.0}\n{\"phase\": \"registered_input_transfer\", \"role\": \"events-seed2027\", \"completed_bytes\": 95129, \"total_bytes\": 3308460, \"ETA_seconds\": 3.8441809723536795}\n{\"phase\": \"registered_input_transfer\", \"role\": \"checkpoint\", \"completed_bytes\": 6391, \"total_bytes\": 6391, \"ETA_seconds\": 0.0}\n"
+    },
+    {
+      "timestamp": 1791695016922,
+      "message": "{\"phase\": \"registered_input_transfer\", \"role\": \"identity-training\", \"completed_bytes\": 965863, \"total_bytes\": 965863, \"ETA_seconds\": 0.0}\n{\"phase\": \"registered_input_transfer\", \"role\": \"cache-v2\", \"completed_bytes\": 1048576, \"total_bytes\": 2998909715, \"ETA_seconds\": 1041.3185142557556}\n"
+    }
+  ],
+  "replay_started_proven": false
+}

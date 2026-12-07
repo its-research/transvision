@@ -1,0 +1,78 @@
+{
+  "at": "2026-11-25T15:05:44+08:00",
+  "goal_remains_paused": true,
+  "batches": [
+    {
+      "parent": "28732877488d49f1826393189f893987",
+      "original": "original-pair.py",
+      "queue": "5a84454c072349069e7b61af38637c6d",
+      "worker": "10.100.34.130-5090:gpu0,1,2,3",
+      "units": [
+        14,
+        41
+      ],
+      "label": "pair",
+      "task": "9ff689b7ff834522b502f16eb06acee9",
+      "script": "cpu4-pair14-41.py",
+      "source_sha256": "b8531ee39f7a196ed7718dd68d8387138e87c460f09790acc05cda7f839d0d11",
+      "original_source_sha256": "d34b3af15814b2f9bf294307fa74a95a10b42b7a86c781879677eb4b32affedb",
+      "qualification_ref": {
+        "task": "f7a17ab3dc4847189c1829f815079da3",
+        "key": "cpu4-full-unit0-qualification",
+        "bytes": 12350,
+        "sha256": "559df318a1feb747c86483e3d1bff970ce11c4ce40e0004e188b3bf5d71dbb98"
+      },
+      "original_artifact_keys": []
+    },
+    {
+      "parent": "663ee16c68c6493c8ba58ba3a5a986ac",
+      "original": "original-worker.py",
+      "queue": "5a84454c072349069e7b61af38637c6d",
+      "worker": "10.100.34.130-5090:gpu4,5,6,7",
+      "units": [
+        50,
+        59,
+        68
+      ],
+      "label": "5090",
+      "task": "b51bb4f6677c4b64834ceca25ed6d6b9",
+      "script": "cpu4-5090-50-59-68.py",
+      "source_sha256": "9e3382d631117a74d6e3403593f714982a5584a682401d612439a1c5c175cd27",
+      "original_source_sha256": "6323d40ac625f1de6c2ef80a0b20949106d79bc0232bc8e10c54e28990d27ee2",
+      "qualification_ref": {
+        "task": "f7a17ab3dc4847189c1829f815079da3",
+        "key": "cpu4-full-unit0-qualification",
+        "bytes": 12350,
+        "sha256": "559df318a1feb747c86483e3d1bff970ce11c4ce40e0004e188b3bf5d71dbb98"
+      },
+      "original_artifact_keys": [
+        "unit53-fresh_state-log",
+        "unit53-independent-fresh_state"
+      ]
+    },
+    {
+      "parent": "14924d7edee047239564758315bda397",
+      "original": "original-a100.py",
+      "queue": "9350f33af13a448da8339eb7bea52fdf",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "units": [
+        5,
+        23,
+        32,
+        77
+      ],
+      "label": "a100",
+      "task": "b40ecd54ae024640a8c13eb451573ce0",
+      "script": "cpu4-a100-5-23-32-77.py",
+      "source_sha256": "35cdac91676106196e53202a15aee771f1ea54d9b35737e1919f84cfa17f8cf2",
+      "original_source_sha256": "0b6e0f66aa518aa78c0049e09840a965c443b4e7a2ae3bb4e259c4af21b8ba28",
+      "qualification_ref": {
+        "task": "f7a17ab3dc4847189c1829f815079da3",
+        "key": "cpu4-full-unit0-qualification",
+        "bytes": 12350,
+        "sha256": "559df318a1feb747c86483e3d1bff970ce11c4ce40e0004e188b3bf5d71dbb98"
+      },
+      "original_artifact_keys": []
+    }
+  ]
+}

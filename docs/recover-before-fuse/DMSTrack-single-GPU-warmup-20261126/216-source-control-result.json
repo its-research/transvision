@@ -1,0 +1,53 @@
+{
+  "receipt": {
+    "started_at_utc": "2026-11-26T04:58:41.301318+00:00",
+    "scope": "two approved sources; SHA, syntax, eight synthetic controls once",
+    "model_or_GPU_execution": false,
+    "teacher2027_started": false,
+    "automatic_retry": false,
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "files": {
+      "memory_observer.py": {
+        "bytes": 7177,
+        "transport_sha256": "c3ec2720d3fc17caf6324767018d6a53fea9a2df46a74fe7df625dec67767670",
+        "stored_sha256": "c3ec2720d3fc17caf6324767018d6a53fea9a2df46a74fe7df625dec67767670",
+        "second_source_stream_sha256_match": true
+      },
+      "check_memory_observer.py": {
+        "bytes": 3850,
+        "transport_sha256": "1db398247dee8900ad3ee775270eddcfc8e57b0124d9763ce350b48bc02ee7ed",
+        "stored_sha256": "1db398247dee8900ad3ee775270eddcfc8e57b0124d9763ce350b48bc02ee7ed",
+        "second_source_stream_sha256_match": true
+      }
+    },
+    "python37_grammar_and_current_interpreter_compile_passed": true,
+    "original_python37_runtime_tested": false,
+    "synthetic_returncode": 0,
+    "eight_controls_passed": true,
+    "status": "passed_synthetic_only",
+    "finished_at_utc": "2026-11-26T04:58:41.440926+00:00"
+  },
+  "artifacts": {
+    "check_memory_observer.py": {
+      "bytes": 3850,
+      "sha256": "1db398247dee8900ad3ee775270eddcfc8e57b0124d9763ce350b48bc02ee7ed"
+    },
+    "memory_observer.py": {
+      "bytes": 7177,
+      "sha256": "c3ec2720d3fc17caf6324767018d6a53fea9a2df46a74fe7df625dec67767670"
+    },
+    "result.json": {
+      "bytes": 1166,
+      "sha256": "7de0286a9886b651c8f7a025d54b26a844a5c71052666961bdb35faba0be2182"
+    },
+    "started.json": {
+      "bytes": 312,
+      "sha256": "1f7cf9bfa90b4d485bfdb60cf739ff8531de3020ed692a2a62e54dd967d3f3fd"
+    },
+    "synthetic-controls.log": {
+      "bytes": 858,
+      "sha256": "37b3038c7ef08fafe349a3d7f69c9b3bd9fd55f6e51ce76fbf351c06ecb167e0"
+    }
+  },
+  "log": "test_cgroup_categories_remain_separate (__main__.Controls.test_cgroup_categories_remain_separate) ... ok\ntest_foreign_loader_not_overwritten (__main__.Controls.test_foreign_loader_not_overwritten) ... ok\ntest_frame_and_core_order (__main__.Controls.test_frame_and_core_order) ... ok\ntest_loader_identity_arguments_and_return (__main__.Controls.test_loader_identity_arguments_and_return) ... ok\ntest_original_exception_and_restore (__main__.Controls.test_original_exception_and_restore) ... ok\ntest_process_units (__main__.Controls.test_process_units) ... ok\ntest_unknown_cgroup_not_unlimited (__main__.Controls.test_unknown_cgroup_not_unlimited) ... ok\ntest_worker_closes_and_records_terminal (__main__.Controls.test_worker_closes_and_records_terminal) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.003s\n\nOK\n"
+}

@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-10-15T01:54:22.863166+00:00",
+  "old_reader_sha256": "e5527f36eccb02ac92236290db5a674db08c28ccabe3a0519d313f5fcdf7ea50",
+  "new_reader_sha256": "56d315746ef08186622898e7bf19723951a87b73c89cfcb1c1f6719cbdf84b10",
+  "numeric_contract_sha256": "64853d34dc2efb1b13f15b6ee621e2ce1e1469f275a6acc70264b36b50a237d5",
+  "payload_files": 10,
+  "test": "test_compact_reader_failure_retention.py: passed",
+  "behavior": "consumer failure preserves decoded scratch; success removes only own scratch; previously retained failure untouched",
+  "deployed": false,
+  "scientific_acceptance": false,
+  "historical_qualification_records": "retained under original hashes; not claimed to qualify changed reader",
+  "adapter_regression": {
+    "checked_at": "2026-10-15T01:55:07.986178+00:00",
+    "runtime": "/Users/lbin/.local/share/recover-before-fuse/calibration-venv/bin/python",
+    "tests_passed": 2,
+    "test_file": "tests/event_track_v2x/test_compact_teacher_oracle_adapter.py",
+    "tensor_execution_prohibited": true,
+    "scope": "frozen trajectory fixture and path/hash/read-only restoration; not full real sequence numerical acceptance",
+    "earlier_environment_failures": [
+      "default python missing cryptography",
+      "clearml venv missing scipy"
+    ]
+  }
+}

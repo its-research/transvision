@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-10-11T13:52:27.874702+00:00",
+  "scope": "Two accepted main train streams only; strict car 50m ROI and XY<2m geometric diagnostic",
+  "seeds": [
+    1337,
+    3407
+  ],
+  "missing_seed": 2027,
+  "same_GT_frame_pose_and_ROI_coverage_verified_events": 7445,
+  "counts": {
+    "1337": {
+      "matched_prediction_rows": 48687,
+      "unmatched_prediction_rows": 493028,
+      "unmatched_GT_rows": 9532
+    },
+    "3407": {
+      "matched_prediction_rows": 49155,
+      "unmatched_prediction_rows": 536631,
+      "unmatched_GT_rows": 9064
+    }
+  },
+  "evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/SPD-seed1337-full-train-GT-assignment-diagnostic-current.json",
+      "sha256": "c70e6fa7a02486e5bb118baac8a8b94916c21fe28fd241208c421c5c227abb36"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/SPD-seed1337-full-train-GT-optimality-certificate-current.json",
+      "sha256": "8615ab3e9a3959b1077ad3337e2fde6febf71d7fd07952894b3bb2bb664c7501"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/SPD-seed3407-full-train-GT-assignment-diagnostic-current.json",
+      "sha256": "b8be30dc8be87267d41e0d892a46f527b9fb487fb04ab134fc2932d3330e7752"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/SPD-seed3407-full-train-GT-optimality-certificate-current.json",
+      "sha256": "bee26b73054c0a9bc79d00846418339f65a2d1ee4ba31230c9e16df6d3d37bb9"
+    }
+  ],
+  "quality_risk_observation": "Large unmatched prediction counts are retained as a diagnostic risk signal. They are not formal FP counts; no overall quality or recovery benefit claim is admitted.",
+  "formal_metric_cohort": "21 sequence/3316 frame exploratory seen val, distinct from this train cohort",
+  "formal_metrics_accepted": false,
+  "three_seed_statistics_accepted": false,
+  "recovery_off_comparison_accepted": false,
+  "recovery_advantage_proven": false
+}

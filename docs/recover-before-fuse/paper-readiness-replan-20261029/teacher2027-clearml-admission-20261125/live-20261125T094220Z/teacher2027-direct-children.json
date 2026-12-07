@@ -1,0 +1,458 @@
+{
+  "started_at_utc": "2026-11-25T09:42:26.489189+00:00",
+  "finished_at_utc": "2026-11-25T09:42:26.568645+00:00",
+  "endpoint": "tasks.get_all",
+  "request": {
+    "parent": [
+      "ee2b5167a542488e91292b7c68c47b8c",
+      "98b1b028defb433a947781c9b0b0c59f"
+    ],
+    "page_size": 100,
+    "order_by": [
+      "-created"
+    ],
+    "only_fields": [
+      "id",
+      "name",
+      "status",
+      "status_reason",
+      "project",
+      "parent",
+      "created",
+      "started",
+      "completed",
+      "last_update",
+      "last_worker",
+      "last_worker_report",
+      "container",
+      "execution.queue",
+      "execution.artifacts"
+    ]
+  },
+  "data": {
+    "tasks": [
+      {
+        "completed": "2026-11-12T06:15:37.354000+00:00",
+        "container": {
+          "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+          "arguments": "-e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility",
+          "setup_shell_script": ""
+        },
+        "created": "2026-11-11T03:29:48.214000+00:00",
+        "execution": {
+          "artifacts": [
+            {
+              "key": "proof-0000",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/proof-0000/0000-proof.json",
+              "hash": "b7ea865f01edc3cca1edcb1b953fa08aee02b189633c9079c09c94e858da8f15",
+              "content_size": 4072,
+              "timestamp": 1794380494,
+              "type_data": {
+                "preview": "0000-proof.json - 4.07 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            },
+            {
+              "key": "proof-0001",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/proof-0001/0001-proof.json",
+              "hash": "f298c1c293426b8f00cf366ddf877c24499fd054d00e32636328107633aca749",
+              "content_size": 4062,
+              "timestamp": 1794390172,
+              "type_data": {
+                "preview": "0001-proof.json - 4.06 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            },
+            {
+              "key": "proof-0002",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/proof-0002/0002-proof.json",
+              "hash": "3e534c80949310958287f5f1c6c47528b011f41abe6ef2f8ca6ebc14d29dc6b4",
+              "content_size": 3579,
+              "timestamp": 1794431346,
+              "type_data": {
+                "preview": "0002-proof.json - 3.58 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            },
+            {
+              "key": "proof-0004",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/proof-0004/0004-proof.json",
+              "hash": "9939fcfa5c95448860d5aa4fc7b0d29c4c098a293b74a8a201e8f296f616d3ce",
+              "content_size": 5062,
+              "timestamp": 1794439789,
+              "type_data": {
+                "preview": "0004-proof.json - 5.06 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            },
+            {
+              "key": "proof-0005",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/proof-0005/0005-proof.json",
+              "hash": "854d13ee0a3d9377de228075013c5e956753e919b6e88075b2ee96e0437ff55c",
+              "content_size": 5057,
+              "timestamp": 1794445679,
+              "type_data": {
+                "preview": "0005-proof.json - 5.06 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            },
+            {
+              "key": "proof-0008",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/proof-0008/0008-proof.json",
+              "hash": "2194ce72ca97660d33741055fac06c60782b8b64d63632b4cc20f66e2146957e",
+              "content_size": 5055,
+              "timestamp": 1794451870,
+              "type_data": {
+                "preview": "0008-proof.json - 5.05 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            },
+            {
+              "key": "proof-0010",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/proof-0010/0010-proof.json",
+              "hash": "2703f288e0d78456e81b1f2774af888c34fa83443dd8141beab7c396c49906e5",
+              "content_size": 5061,
+              "timestamp": 1794452704,
+              "type_data": {
+                "preview": "0010-proof.json - 5.06 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            },
+            {
+              "key": "proof-0016",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/proof-0016/0016-proof.json",
+              "hash": "27cfa7caa1dd5dfcaf919dafbbf5961f35f7d47785b17137592424b3e182fa88",
+              "content_size": 5547,
+              "timestamp": 1794455964,
+              "type_data": {
+                "preview": "0016-proof.json - 5.55 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            },
+            {
+              "key": "proof-0018",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/proof-0018/0018-proof.json",
+              "hash": "765c3608f3dd878fef96026f839ea591b060950d09e3267bdd01bdefc4b18a27",
+              "content_size": 5548,
+              "timestamp": 1794460520,
+              "type_data": {
+                "preview": "0018-proof.json - 5.55 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            },
+            {
+              "key": "proof-0025",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/proof-0025/0025-proof.json",
+              "hash": "c8a37dcadb8cf44ae99335caa7d8020f6a1fd24224cbe907d6336ab19df3e2f6",
+              "content_size": 5547,
+              "timestamp": 1794462051,
+              "type_data": {
+                "preview": "0025-proof.json - 5.55 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            },
+            {
+              "key": "proof-0033",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/proof-0033/0033-proof.json",
+              "hash": "c01224ae08b92f37d264bf6e0defd6102087c13bb09f5b72904838af6e604a8c",
+              "content_size": 5547,
+              "timestamp": 1794464123,
+              "type_data": {
+                "preview": "0033-proof.json - 5.55 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            },
+            {
+              "key": "seal-report",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/seal-report/seal-report.json",
+              "hash": "bf5011412f415233087792a661e0ac0228b817082f884c48c7d5359548579400",
+              "content_size": 62136,
+              "timestamp": 1794464123,
+              "type_data": {
+                "preview": "seal-report.json - 62.14 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            },
+            {
+              "key": "sequence-0000",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/sequence-0000/0000.tar.gz",
+              "hash": "00cddb6a089f61807d882a662341399ac4cbc913335586d1f1eacafa4b811959",
+              "content_size": 28137842466,
+              "timestamp": 1794380494,
+              "type_data": {
+                "preview": "0000.tar.gz - 28.14 GB\n",
+                "content_type": "application/x-tar"
+              },
+              "display_data": []
+            },
+            {
+              "key": "sequence-0001",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/sequence-0001/0001.tar.gz",
+              "hash": "78ee4fd625ec09af4b15de8c0196533bcb7119e9cfecf90381124dddc9f0a4f4",
+              "content_size": 27037014604,
+              "timestamp": 1794390171,
+              "type_data": {
+                "preview": "0001.tar.gz - 27.04 GB\n",
+                "content_type": "application/x-tar"
+              },
+              "display_data": []
+            },
+            {
+              "key": "sequence-0002",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/sequence-0002/0002.tar.gz",
+              "hash": "a13b850aaeb6f7d9fc6163e85ac64e6db9af06c275160e1709df150fe406befe",
+              "content_size": 103888441253,
+              "timestamp": 1794431346,
+              "type_data": {
+                "preview": "0002.tar.gz - 103.89 GB\n",
+                "content_type": "application/x-tar"
+              },
+              "display_data": []
+            },
+            {
+              "key": "sequence-0004",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/sequence-0004/0004.tar.gz",
+              "hash": "ee4d653b8c42b6f1c62761f13928e5bf49ff139a1e2407a8855bcfaf0c62f863",
+              "content_size": 24134877274,
+              "timestamp": 1794439789,
+              "type_data": {
+                "preview": "0004.tar.gz - 24.13 GB\n",
+                "content_type": "application/x-tar"
+              },
+              "display_data": []
+            },
+            {
+              "key": "sequence-0005",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/sequence-0005/0005.tar.gz",
+              "hash": "dd47ca82c2a72dba7c78f220928488badabf6d2ae5683d2293388ba6d1a81844",
+              "content_size": 14533720610,
+              "timestamp": 1794445679,
+              "type_data": {
+                "preview": "0005.tar.gz - 14.53 GB\n",
+                "content_type": "application/x-tar"
+              },
+              "display_data": []
+            },
+            {
+              "key": "sequence-0008",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/sequence-0008/0008.tar.gz",
+              "hash": "c8802db50b9c9fe7e8eaa9abdae4a6fa0ad7813ba68b6e5935ab56e745332cd3",
+              "content_size": 14224944450,
+              "timestamp": 1794451869,
+              "type_data": {
+                "preview": "0008.tar.gz - 14.22 GB\n",
+                "content_type": "application/x-tar"
+              },
+              "display_data": []
+            },
+            {
+              "key": "sequence-0010",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/sequence-0010/0010.tar.gz",
+              "hash": "ff9669aa9d8d5354280d3999b11f67eac537d53188aa05cf3b83d55b7720e231",
+              "content_size": 5556464054,
+              "timestamp": 1794452704,
+              "type_data": {
+                "preview": "0010.tar.gz - 5.56 GB\n",
+                "content_type": "application/x-tar"
+              },
+              "display_data": []
+            },
+            {
+              "key": "sequence-0016",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/sequence-0016/0016.tar.gz",
+              "hash": "3c3150a1258e7e40fc9c18116822bd1eb479ab36418029bcdfa664581e6b5024",
+              "content_size": 8651966840,
+              "timestamp": 1794455964,
+              "type_data": {
+                "preview": "0016.tar.gz - 8.65 GB\n",
+                "content_type": "application/x-tar"
+              },
+              "display_data": []
+            },
+            {
+              "key": "sequence-0018",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/sequence-0018/0018.tar.gz",
+              "hash": "f65e4e35eb82e14b842cc80981f7de24379a4cced688b220c33882ec2ecdec3a",
+              "content_size": 12921864605,
+              "timestamp": 1794460520,
+              "type_data": {
+                "preview": "0018.tar.gz - 12.92 GB\n",
+                "content_type": "application/x-tar"
+              },
+              "display_data": []
+            },
+            {
+              "key": "sequence-0025",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/sequence-0025/0025.tar.gz",
+              "hash": "6dc80fb0866f6ee89f241b0b274f89d4b84bdc443687778aad105afd9a4631c7",
+              "content_size": 7197871981,
+              "timestamp": 1794462051,
+              "type_data": {
+                "preview": "0025.tar.gz - 7.2 GB\n",
+                "content_type": "application/x-tar"
+              },
+              "display_data": []
+            },
+            {
+              "key": "sequence-0033",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20original11%20early%20seal%20once.637574c1d1c04e148462509b44f17d08/artifacts/sequence-0033/0033.tar.gz",
+              "hash": "bb8ece29a67473131f97a606b1b80321447fb04e39ed39bbe66e038ad74947e3",
+              "content_size": 7373209788,
+              "timestamp": 1794464122,
+              "type_data": {
+                "preview": "0033.tar.gz - 7.37 GB\n",
+                "content_type": "application/x-tar"
+              },
+              "display_data": []
+            }
+          ],
+          "queue": "b4848a934ecc4aa6b48a80e6fc8ec602"
+        },
+        "id": "637574c1d1c04e148462509b44f17d08",
+        "last_update": "2026-11-12T06:15:37.357000+00:00",
+        "last_worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "last_worker_report": "2026-11-12T06:15:07.532000+00:00",
+        "name": "teacher2027 original11 early seal once",
+        "parent": "ee2b5167a542488e91292b7c68c47b8c",
+        "project": "554cc570cfe54f82acbc0577e4f74212",
+        "started": "2026-11-11T03:29:51.714000+00:00",
+        "status": "completed",
+        "status_reason": "worker execution done"
+      },
+      {
+        "completed": "2026-11-11T03:24:24.665000+00:00",
+        "container": {
+          "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+          "arguments": "-e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility",
+          "setup_shell_script": ""
+        },
+        "created": "2026-11-11T03:23:39.616000+00:00",
+        "execution": {
+          "artifacts": [
+            {
+              "key": "admission-report",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%203090_resource%20admission%20once.249169246b02429db8158c97d50f08c5/artifacts/admission-report/admission-report.json",
+              "hash": "a7147a451dd73010441c727ae754fd8d6394b2588bc67a3bb416fa79e457baaa",
+              "content_size": 22088,
+              "timestamp": 1794367818,
+              "type_data": {
+                "preview": "admission-report.json - 22.09 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            }
+          ],
+          "queue": "f599c282a8a848d1a0c8d47519a679c3"
+        },
+        "id": "249169246b02429db8158c97d50f08c5",
+        "last_update": "2026-11-11T03:24:24.667000+00:00",
+        "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "last_worker_report": "2026-11-11T03:23:59.229000+00:00",
+        "name": "teacher2027 3090_resource admission once",
+        "parent": "ee2b5167a542488e91292b7c68c47b8c",
+        "project": "554cc570cfe54f82acbc0577e4f74212",
+        "started": "2026-11-11T03:23:43.915000+00:00",
+        "status": "completed",
+        "status_reason": "worker execution done"
+      },
+      {
+        "completed": "2026-11-11T03:24:39.814000+00:00",
+        "container": {
+          "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+          "arguments": "-e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility",
+          "setup_shell_script": ""
+        },
+        "created": "2026-11-11T03:23:38.503000+00:00",
+        "execution": {
+          "artifacts": [
+            {
+              "key": "admission-report",
+              "type": "custom",
+              "mode": "output",
+              "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/teacher2027%20seal_visibility%20admission%20once.1231cf8289dd4b77ac7bac0a442560c6/artifacts/admission-report/admission-report.json",
+              "hash": "02f22ddd4c49fab2ab621add793ddf53f8bc626d1f98cc14b73937bc7de5c8b9",
+              "content_size": 56710,
+              "timestamp": 1794367464,
+              "type_data": {
+                "preview": "admission-report.json - 56.71 KB\n",
+                "content_type": "application/json"
+              },
+              "display_data": []
+            }
+          ],
+          "queue": "b4848a934ecc4aa6b48a80e6fc8ec602"
+        },
+        "id": "1231cf8289dd4b77ac7bac0a442560c6",
+        "last_update": "2026-11-11T03:24:39.817000+00:00",
+        "last_worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "last_worker_report": "2026-11-11T03:24:30.416000+00:00",
+        "name": "teacher2027 seal_visibility admission once",
+        "parent": "ee2b5167a542488e91292b7c68c47b8c",
+        "project": "554cc570cfe54f82acbc0577e4f74212",
+        "started": "2026-11-11T03:23:43.980000+00:00",
+        "status": "completed",
+        "status_reason": "worker execution done"
+      }
+    ]
+  }
+}

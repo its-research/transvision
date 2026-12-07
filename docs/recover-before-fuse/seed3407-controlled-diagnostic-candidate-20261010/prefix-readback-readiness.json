@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-10-11T01:33:23.038801+00:00",
+  "running_task_id": "4b153c2d129e4ea1bf2fd78f8e528623",
+  "running_task_modified": false,
+  "historical_failure_archive_readback": {
+    "kind": "independent_visible_prefix_event_factor_diagnostic_v1",
+    "archive_sha256": "420502e3f1d596cb815200fd4c740222a78413c0a50de6a800d2db6a72e6eb4f",
+    "rank": 0,
+    "sequence": "0000",
+    "events_visible": 103,
+    "expected_prefix_events": 104,
+    "target_event103_visible": false,
+    "observation_rows": 4940,
+    "factor_values": 43420,
+    "max_absolute_factor_difference": 8.5628910539981e-06,
+    "atol": 0.0001,
+    "rtol": 0.0001,
+    "visible_event_prediction_audit_chains_verified": true,
+    "registered_reference_bytes_verified": true,
+    "database_bytes_unchanged": true,
+    "recorded_configuration_model_and_schedule_bound": true,
+    "original_schedule_events": 195,
+    "sqlite_mode": "immutable diagnostic, no journal recovery",
+    "sqlite_sidecars": {
+      "-journal": 562760
+    },
+    "transaction_recovery_semantics_verified": false,
+    "trailing_prediction_lines": 0,
+    "trailing_audit_lines": 0,
+    "independent_branch_state_and_action_acceptance": false,
+    "scientific_acceptance": false
+  },
+  "new_task_artifact_readback_pending": true,
+  "report_assertion_is_not_SIGSEGV_evidence": true,
+  "ready_check": "independent registered-reference factor values and visible event/prediction/audit chains",
+  "remaining_checks": [
+    "new registered artifacts complete size/SHA readback",
+    "target event103 committed vs native crash vs reporting AssertionError",
+    "SQLite hot journal transaction boundary if present",
+    "independent branch state and legal action verification before any full-method acceptance"
+  ],
+  "scientific_acceptance": false,
+  "negative_control": "prefix-reader-negative-control.json",
+  "disposable_copy_SQLite_observation": "historical-rank0-copy-journal-recovery-diagnostic.json"
+}

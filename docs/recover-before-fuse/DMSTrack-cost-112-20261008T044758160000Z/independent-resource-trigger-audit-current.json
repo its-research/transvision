@@ -1,0 +1,135 @@
+{
+  "checked_at_utc": "2026-10-11T14:05:48.326390+00:00",
+  "scope": "independent replay of preserved resource samples; no experiment retry",
+  "samples_sha256": "f7749e81a2e00449a8696de693df1bdbb04e61410474233023ac3a728e1bf67c",
+  "guard_source_sha256": "a6dad8692d39889578fbb02b34c6068dfe0d35f6877cd31261582dac1c13874e",
+  "sample_count": 69,
+  "elapsed_sample_span_seconds": 71.60170149803162,
+  "first_violation": {
+    "sample_index": 68,
+    "violations": [
+      "owned_cgroup_hard_limit_or_OOM_event"
+    ]
+  },
+  "last_observation": {
+    "monotonic_seconds": 5884415.183844858,
+    "active_phases": [
+      "warmup"
+    ],
+    "CPU": {
+      "cgroup_accounted_current_bytes": 6442192896,
+      "cgroup_accounted_peak_bytes": 6442450944,
+      "cgroup_hard_cap_bytes": 6442450944,
+      "memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 5,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "memory_stat_current_snapshot": {
+        "anon": 4409683968,
+        "file": 2004942848,
+        "kernel": 26996736,
+        "kernel_stack": 163840,
+        "pagetables": 17510400,
+        "sec_pagetables": 0,
+        "percpu": 0,
+        "sock": 0,
+        "vmalloc": 12288,
+        "shmem": 12619776,
+        "zswap": 0,
+        "zswapped": 0,
+        "file_mapped": 198000640,
+        "file_dirty": 2187264,
+        "file_writeback": 0,
+        "swapcached": 0,
+        "anon_thp": 88080384,
+        "file_thp": 0,
+        "shmem_thp": 0,
+        "inactive_anon": 0,
+        "active_anon": 4422291456,
+        "inactive_file": 1721692160,
+        "active_file": 270626816,
+        "unevictable": 0,
+        "slab_reclaimable": 6214904,
+        "slab_unreclaimable": 991712,
+        "slab": 7206616,
+        "workingset_refault_anon": 0,
+        "workingset_refault_file": 8,
+        "workingset_activate_anon": 0,
+        "workingset_activate_file": 0,
+        "workingset_restore_anon": 0,
+        "workingset_restore_file": 0,
+        "workingset_nodereclaim": 0,
+        "pgdemote_kswapd": 0,
+        "pgdemote_direct": 0,
+        "pgdemote_khugepaged": 0,
+        "pgdemote_proactive": 0,
+        "pgpromote_success": 0,
+        "pgscan": 141919,
+        "pgsteal": 140729,
+        "pswpin": 0,
+        "pswpout": 0,
+        "pgscan_kswapd": 135935,
+        "pgscan_direct": 5600,
+        "pgscan_khugepaged": 384,
+        "pgscan_proactive": 0,
+        "pgsteal_kswapd": 134745,
+        "pgsteal_direct": 5600,
+        "pgsteal_khugepaged": 384,
+        "pgsteal_proactive": 0,
+        "pgfault": 2099796,
+        "pgmajfault": 3587,
+        "pgrefill": 2490,
+        "pgactivate": 400,
+        "pgdeactivate": 0,
+        "pglazyfree": 0,
+        "pglazyfreed": 0,
+        "swpin_zero": 0,
+        "swpout_zero": 0,
+        "zswpin": 0,
+        "zswpout": 0,
+        "zswpwb": 0,
+        "thp_fault_alloc": 884,
+        "thp_collapse_alloc": 31,
+        "thp_swpout": 0,
+        "thp_swpout_fallback": 0,
+        "numa_pages_migrated": 0,
+        "numa_pte_updates": 0,
+        "numa_hint_faults": 0
+      },
+      "current_categories_not_peak_decomposition": true,
+      "shared_file_page_accounting_not_process_RSS": true
+    },
+    "process": {
+      "process_RSS_bytes": 5468880896,
+      "process_RSS_high_water_bytes": 5475692544
+    },
+    "GPU": {
+      "owned_GPU_processes": [
+        {
+          "PID": 92668,
+          "GPU_resident_bytes": 3049259008
+        }
+      ],
+      "other_same_GPU_processes": [],
+      "GPU_process_resident_observation_is_sampled": true,
+      "CUDA_context_included_in_resident_counter": true
+    },
+    "GPU_free_reserve": {
+      "GPU_UUID": "GPU-68c03b8c-acc3-421c-0e7a-8da0bb9ad3fa",
+      "free_bytes": 9355395072,
+      "required_reserve_bytes": 2147483648
+    }
+  },
+  "trigger_proven": "nonzero memory.events max counter; neither oom nor oom_kill counter is nonzero",
+  "sampled_GPU_peak_bytes": 3049259008,
+  "cgroup_peak_equals_frozen_cap": true,
+  "current_memory_categories_are_not_peak_decomposition": true,
+  "formal_cost_accepted": false,
+  "algorithmic_memory_root_cause_proven": false,
+  "next_step": "Inspect original loading and cache lifetime under the frozen cap; do not relax guard or retry without authorization."
+}

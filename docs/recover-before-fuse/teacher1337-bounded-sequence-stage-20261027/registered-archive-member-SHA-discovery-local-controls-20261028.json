@@ -1,0 +1,37 @@
+{
+  "at": "2026-10-28T08:27:39.094310+08:00",
+  "scope": "local source-integrity controls only",
+  "checks_passed": 17,
+  "checks": [
+    "all28_missing_member_hashes_equal_independent_fixture_bytes",
+    "existing_hash_retained_and_missing_hashes_established",
+    "wrong_whole_registered_SHA_rejected",
+    "wrong_whole_registered_size_rejected",
+    "contradictory_known_member_SHA_rejected",
+    "truncated_gzip_rejected",
+    "gzip_footer_CRC_rejected",
+    "duplicate_tar_member_rejected",
+    "path_escape_rejected",
+    "symlink_rejected",
+    "wrong_total_unpacked_bytes_rejected",
+    "wrong_directory_and_file_count_rejected",
+    "wrong_member_size_rejected",
+    "incomplete_seven_file_sequence_rejected",
+    "mixed_rank_inventory_rejected",
+    "malformed_existing_hash_rejected",
+    "hidden_member_after_tar_padding_rejected"
+  ],
+  "fixture_original_file_bytes_independently_hashed": true,
+  "requires_actual_registered_archive_SHA_and_platform_binding": true,
+  "source_code_pins": {
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/discover_registered_archive_member_SHA.py": "00ef0b175e1d52271fa8a1e1acf7c1680cab8208b06df1e6d2bd7857bfd49b20",
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/check_registered_archive_member_SHA_discovery.py": "29bff775d02fa2b9fcf10305caceb819c6cfc62f621607197806011028d95ed9",
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/stream_original_archive_selected_sequence_wire.py": "df78358ee5308e837db24d558646230a0c2e28ab3a3eb0f2858aeb1611b328c5",
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/original_source_member_wire.py": "a9a580dcab46fb38da014e6274c8ee9f3aae39ed34d01471ed67e43ad3b1abbd"
+  },
+  "real_source_archive_scanned": false,
+  "numeric_execution": false,
+  "teacher_modified": false,
+  "source_deleted": false,
+  "full_A_K_complete": false
+}

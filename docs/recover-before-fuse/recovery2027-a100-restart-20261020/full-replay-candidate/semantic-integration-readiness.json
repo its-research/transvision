@@ -1,0 +1,285 @@
+{
+  "checked_at": "2026-10-20T08:20:20.069903+00:00",
+  "task_id": "03225babc6c34e45b56f202190ddfcb0",
+  "scope": "static adapter compatibility audit only",
+  "source_sha256": {
+    "aggregate_rank_receipts_candidate.py": "cc3db5c912c3471e8efde2fbd7e2b6a9af44013133bb6362de84156080a0b536",
+    "aggregate_semantic_rank_receipts_candidate.py": "305074391c8a5403f8134d7fe4f385fd4af862ea1ccdcbd3ac6f0c384189a3b3"
+  },
+  "direct_reuse_ready": false,
+  "blockers": [
+    "existing aggregate requires world_size == 8; current replay uses 4",
+    "existing aggregate expects original final_refit_model_sha256 plan and storage/released receipt schema; new collector has a different manifest/download receipt schema"
+  ],
+  "required_work": [
+    "bind canonical submitted four-rank plan and frozen model identity explicitly",
+    "map complete rank archive and database hashes to qualified five-oracle per-sequence outputs",
+    "require full 46-sequence 7445-event coverage and retain original tolerance",
+    "validate rejection of missing rank/sequence, wrong model and artifact bindings before actual use",
+    "requalify CacheAdmission and oracle applicability for submitted recovery-off configuration; historical input-only container failed before admission"
+  ],
+  "factor_only_verifier_is_semantic_acceptance": false,
+  "real_semantic_validation_executed": false,
+  "scientific_acceptance": false,
+  "sequence_adapter": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/semantic_sequence_adapter_candidate.py",
+    "sha256": "1a49975ee0ae4aa864298c9900b20cd7688299a4603ed00dc49d40999dccabee",
+    "rank_count_independent": true,
+    "required_oracles": [
+      "runtime_raw_cache203_context",
+      "structure",
+      "causal",
+      "fresh_state",
+      "conditional_action_search"
+    ],
+    "required_binding": [
+      "database SHA before and after all five oracles",
+      "sequence event and node counts from independently qualified inputs",
+      "CacheAdmission for matching frozen seed2027 checkpoint"
+    ],
+    "scope": "static interface review; does not establish current recovery-off runtime applicability or execute oracles"
+  },
+  "factor_report_database_binding": {
+    "verifier_sha256": "0c0466b69978677cd3dcfef676f91f42ebf8bbde1b420164c983775a004f447d",
+    "fields": [
+      "database_sha256",
+      "database_bytes",
+      "archive_sha256"
+    ],
+    "database_hash_checked_before_and_after": true,
+    "syntax_check_passed": true,
+    "real_full_artifact_verification_executed": false,
+    "report_identity_fields": [
+      "task_id",
+      "world_size",
+      "plan_sha256",
+      "checkpoint",
+      "verifier_sha256"
+    ],
+    "archive_path_controls": {
+      "valid_member_passed": true,
+      "duplicate_and_normalized_alias_rejected": true,
+      "traversal_absolute_and_symlink_rejected": true,
+      "real_artifact_test": false
+    }
+  },
+  "four_rank_join_candidate": {
+    "checked_at": "2026-10-20T13:33:41.328611+00:00",
+    "files": {
+      "join_semantic_reports.py": "c731db425a2dc96f6539f4028e2d2adfee22bb40e01d58b13f38f6cfb7da31c6",
+      "check_semantic_join.py": "6c1fc11653cf5189dd2d3f38d7e11002d04c72c46ce6a83a1436fa7fbc869f19"
+    },
+    "synthetic_positive_passed": true,
+    "negative_controls_passed": [
+      "missing_sequence",
+      "wrong_database",
+      "wrong_rank",
+      "wrong_checkpoint",
+      "wrong_plan",
+      "wrong_task",
+      "incomplete_oracle",
+      "wrong_rows",
+      "unrestricted_structure",
+      "unrestricted_action",
+      "wrong_structure_database",
+      "wrong_action_database",
+      "relaxed_restricted_tolerance",
+      "missing_restriction_proof",
+      "promoted_original_support",
+      "promoted_original_regret"
+    ],
+    "scope": "recovery-off restricted report kind, original tolerances, database identity and full coverage checks only; actual frozen oracle execution and upstream admission remain required",
+    "real_semantic_acceptance": false
+  },
+  "structure_oracle_static_gates": {
+    "source_sha256": "9db8a185698163081b18ac0beb7bf40ec408dfde8b5ac95c1d8786170797e939",
+    "residual_partition_version": 1,
+    "candidate_protocol": "rbf-all-class-top64-v1",
+    "submitted_configuration_matches_these_two_gates": true,
+    "remaining": "actual database schema, recovery-off pruning/provenance and all five oracle runtime checks remain unverified",
+    "scientific_acceptance": false
+  },
+  "recovery_off_oracle_applicability_review": {
+    "checked_at": "2026-10-20T13:32:23.607954+00:00",
+    "scope": "static source inspection; no real database audit or failed task retry",
+    "producer_schema": "persistent_exclusive_event_boundary_recovery_off_v1",
+    "original_structure_oracle_directly_applicable": false,
+    "reason": "Original structure oracle schema allowlist excludes recovery-off and proves unrestricted fixed support; recovery-off requires history-restriction-intersect-prefix-minus-retained coverage and restricted action search.",
+    "required_structure_entry": "recovery_off_structure_oracle.verify_database",
+    "required_action_entry": "recovery_off_action_oracle.verify_database",
+    "unchanged_entries": "CacheAdmission/raw-cache context, causal, fresh state only through hash-bound recovery_off_final_binding.load_unchanged_oracles",
+    "source_sha256": {
+      "tools/event_track_v2x/recovery_off_final_binding.py": "e42acfd968b6761c7f8f6fc5237c6368bce821a97a7deeca2f4366e5ce79bec3",
+      "tools/event_track_v2x/recovery_off_structure_oracle.py": "b479a68567d2f497de819adf9e4d9e1c69742b540909b93f2cf942b91a756e67",
+      "tools/event_track_v2x/recovery_off_action_oracle.py": "0863e11472b5345ccc57c41cb9cb7a189c7e4e349b67c9c3460b720368778a02",
+      "tests/event_track_v2x/test_recovery_off_full_oracle_integration.py": "96e6875075f505dfc6b2aaece1d2cfab70daddaa03f60e1d35c56e8a1737c1ca"
+    },
+    "restricted_arithmetic_atol": 1e-08,
+    "restricted_arithmetic_rtol": 1e-08,
+    "factor_forward_tolerance_changed": false,
+    "required_next_evidence": [
+      "Match frozen qualified reader source hashes and current submitted producer/configuration.",
+      "Bind current checkpoint/raw cache admissions and full terminal database bytes.",
+      "Run all five matching oracles over all 46 sequences; retain failures and original tolerances."
+    ],
+    "current_full_replay_semantic_acceptance": false,
+    "qualified_specialized_oracle_source_readback": {
+      "checked_at": "2026-10-20T13:32:55.998154+00:00",
+      "entries": {
+        "recovery_off_structure_oracle.py": {
+          "frozen_path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery-off-1337-diagnostic-restart-20261010/independent-reader-v2/recovery_off_structure_oracle.py",
+          "qualified_sha256": "b479a68567d2f497de819adf9e4d9e1c69742b540909b93f2cf942b91a756e67",
+          "actual_sha256": "b479a68567d2f497de819adf9e4d9e1c69742b540909b93f2cf942b91a756e67",
+          "matches_qualification": true,
+          "workspace_same_bytes": true
+        },
+        "recovery_off_action_oracle.py": {
+          "frozen_path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery-off-1337-diagnostic-restart-20261010/independent-reader-v2/recovery_off_action_oracle.py",
+          "qualified_sha256": "0863e11472b5345ccc57c41cb9cb7a189c7e4e349b67c9c3460b720368778a02",
+          "actual_sha256": "0863e11472b5345ccc57c41cb9cb7a189c7e4e349b67c9c3460b720368778a02",
+          "matches_qualification": true,
+          "workspace_same_bytes": true
+        }
+      },
+      "qualification_scope": "historical software gate only; current replay runtime and full database qualification remain required",
+      "legacy_binding_directly_reusable": false,
+      "legacy_binding_reason": "Legacy entry requires old dispatch journal Task ID, reader byte receipt source SHA and artifact naming; current four-rank canonical plan and terminal manifests require an explicit new binding."
+    }
+  },
+  "restricted_oracle_loader": {
+    "checked_at": "2026-10-20T13:34:58.629231+00:00",
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-a100-restart-20261020/full-replay-candidate/load_recovery_off_oracles.py",
+    "sha256": "94b5132036ea7435c6e57ae0087c140db3113c0422726349223e7dfe3c05f45d",
+    "full_historical_source_gate_passed": true,
+    "all_five_functions_loaded": true,
+    "wrong_structure_source_hash_rejected": true,
+    "driver_source_freeze_sha256": "30e803255f97d242c8a2e4a3944f96c857da0de6e707657bddf306d9a0e33393",
+    "software_qualification_sha256": "d47830ad9d95f006c369af4fd0d7234ef99dbd2ae05becc132054eeb4190392d",
+    "current_cache_admission_executed": false,
+    "current_runtime_admitted": false,
+    "real_database_audits_executed": false,
+    "scientific_acceptance": false
+  },
+  "current_plan_local_input_admission": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-a100-restart-20261020/full-replay-candidate/local-cache-admission-current-plan.json",
+    "sha256": "62600817abc836ad4e6dbc03e434b2e8e52bac5456f4c2cb2d16a35e008cb17c",
+    "local_CacheAdmission_passed": true,
+    "current_plan_checkpoint_cache_schedule_model_identity_matches": true,
+    "scope": "16338 metadata frames; 46 sequences, 7445 scheduled events; reuses qualified numeric input proofs; no current database semantic acceptance",
+    "runtime_source_equivalence_accepted": false,
+    "remote_environment_qualified": false
+  },
+  "per_database_binding_candidate": {
+    "checked_at": "2026-10-20T13:37:10.831105+00:00",
+    "files": {
+      "bind_semantic_database.py": "c2a995f84c399839cfc6f72cdc5f457b4ce148d8a002ee614c79df03da759792",
+      "check_semantic_database_binding.py": "23605774087dab7448f91694f6089b993b3102355c17666c3a09d5e73401799c"
+    },
+    "synthetic_positive_passed": true,
+    "rehashed_semantic_mutations_rejected": [
+      "wrong_schema",
+      "wrong_sequence",
+      "changed_budget",
+      "changed_support_policy",
+      "enabled_recovery",
+      "promoted_risk",
+      "wrong_audit_event"
+    ],
+    "scope": "per-database byte/configuration/event/rank identity only; terminal report qualification, current runtime applicability and all five oracles still required",
+    "real_database_acceptance": false
+  },
+  "current_sequence_entry": {
+    "checked_at": "2026-10-20T13:38:24.807720+00:00",
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-a100-restart-20261020/full-replay-candidate/verify_semantic_sequence.py",
+    "sha256": "f6430e026d77dbc039460a3c2e5b8ff901753bf55ca4be25dc016c15e1a0a8e7",
+    "syntax_passed": true,
+    "binds_database_before_and_after": true,
+    "uses_hash_pinned_generic_adapter_and_qualified_restricted_oracles": true,
+    "real_database_execution": false,
+    "environment_admission_granted": false,
+    "runtime_applicability_proven": false,
+    "full_scientific_acceptance": false,
+    "small_fixture_integration": {
+      "checked_at": "2026-10-20T13:49:13.930391+00:00",
+      "test_path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-a100-restart-20261020/full-replay-candidate/check_semantic_sequence_integration.py",
+      "test_sha256": "0ca414322776186e29fc78286541795511f0f84e31d93f3082226a4d4d2f2c4f",
+      "all_five_actual_frozen_oracle_calls_passed": true,
+      "events": 3,
+      "nodes": 4,
+      "fixture_producer": "rbf-recovery-off-original-source-bound-candidate-v3-20261005",
+      "admission_envelope": "explicitly synthetic 46-sequence envelope; only sequence0003 has actual tiny data",
+      "python": "/Volumes/Data/test/recover-before-fuse/runtimes/batched-row-CPU-parity-torch260-v1/bin/python",
+      "appended_existing_dependency_paths": [
+        "/Volumes/Data/test/recover-before-fuse/runtimes/teacher-L40-continuation-software-tests-20261008T0010/lib/python3.12/site-packages",
+        "/Users/lbin/.local/share/clearml/venv/lib/python3.12/site-packages"
+      ],
+      "environment": {
+        "TMPDIR": "/private/tmp",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "CUDA_VISIBLE_DEVICES": ""
+      },
+      "preflight_failures_preserved": [
+        "pytest unavailable in numeric runtime",
+        "cryptography unavailable before adding installed dependency path",
+        "default macOS temporary path rejected by create-once no-symlink cache rule; passed with canonical /private/tmp"
+      ],
+      "real_cohort_input_envelope_used": false,
+      "current_runtime_qualified": false,
+      "scientific_acceptance": false,
+      "log_path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-a100-restart-20261020/full-replay-candidate/semantic-sequence-small-fixture-check.log",
+      "log_sha256": "6db6b8615494cdfb580c4217edae4bce0f0aa49b2d18efb36a69e9f39ad6f512",
+      "small_fixture_all_five_real_oracle_calls_passed": true
+    },
+    "rechecks_oracle_and_adapter_sources_after": true,
+    "input_rows_bound_to_independent_cache_proof": true
+  },
+  "full_semantic_entry_candidate": {
+    "checked_at": "2026-10-20T14:08:53.719129+00:00",
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-a100-restart-20261020/full-replay-candidate/verify_semantic_outputs.py",
+    "sha256": "c3385553c0ca871ca5bca1845722f42b201de7d560541a907245dd78add700dc",
+    "syntax_passed": true,
+    "requires_complete_terminal_readback_and_full_factor_report": true,
+    "sequential_rank_extraction": true,
+    "failed_scratch_and_reports_preserved": true,
+    "successful_new_scratch_only_removed": true,
+    "real_full_cohort_execution": false,
+    "environment_admission_granted": false,
+    "full_scientific_acceptance": false,
+    "remaining_software_validation": "Actual terminal archives and real full-cohort execution remain untested; orchestration and per-sequence actual-oracle fixture checks passed separately.",
+    "synthetic_driver_controls": {
+      "test_path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-a100-restart-20261020/full-replay-candidate/check_semantic_outputs_driver.py",
+      "test_sha256": "1cf296fda546d93676de5cadc4029de4cfae700b906b78e7396eb9dbeb4313e9",
+      "passed": [
+        "positive",
+        "CUDA_visible",
+        "wrong_plan",
+        "missing_rank",
+        "low_disk",
+        "interrupted_oracle"
+      ],
+      "semantic_calls_stubbed": true,
+      "test_disk_capacity_stubbed": true,
+      "interrupted_reports_and_scratch_preserved": true,
+      "real_cohort_acceptance": false
+    },
+    "storage_route_status": {
+      "checked_at": "2026-10-20T13:57:42.946330+00:00",
+      "SSH112_evidence_path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-a100-restart-20261020/full-replay-candidate/ssh112-storage-readonly-20261020.json",
+      "SSH112_evidence_sha256": "02f7f414b66a6ad5da2b6f384956519b74829bbde5d5849a6df8dbd5e23ae1bd",
+      "SSH112_root_free_bytes": 57218490368,
+      "SSH112_Volumes_Data_exists": false,
+      "Mac_external_path_is_not_SSH112_mount": true,
+      "current_candidate_direct_SSH112_route_ready": false,
+      "required_peak_formula": "all registered compressed rank archives + receipt/source/input readback bytes + largest single-rank uncompressed tar file bytes + existing 8GiB extraction reserve; account for existing occupied files without double-counting",
+      "exact_required_bytes": null,
+      "reason_exact_unknown": "Current task has not registered final rank archives; compressed sizes and full-rank tar headers unavailable.",
+      "new_storage_or_execution_authority_granted": false,
+      "no_new_memory_or_CPU_hard_caps_added": true,
+      "large_files_remain_on_Mac_external_until_qualified_remote_route": true
+    },
+    "requires_explicit_CUDA_disable_before_loading": true,
+    "new_CPU_or_memory_hard_caps_added": false
+  }
+}

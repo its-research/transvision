@@ -1,0 +1,71 @@
+{
+  "kind": "full0087_fresh_SQL_pair_result_v1",
+  "at": "2026-11-02T03:22:52.897228+08:00",
+  "reports_exact": true,
+  "expected": {
+    "sequence": "0087",
+    "states": 2773,
+    "events": 20,
+    "predictions": 1261
+  },
+  "measured": {
+    "baseline": {
+      "wall_seconds": 6.733214532025158,
+      "CPU_seconds": 59.713750293000004,
+      "cache_proof": null
+    },
+    "candidate": {
+      "wall_seconds": 3.8415766350226477,
+      "CPU_seconds": 34.022320289,
+      "cache_proof": {
+        "original_source_SHA": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58",
+        "reused_cache_source_SHA": "c1c332bc7a7c0d9b1e136a9c57a4045eff7de9048a5c4915c5b16251bb30e9f4",
+        "original_groups_and_outputs_code_objects_unchanged": true,
+        "cached_data": "immutable prefix rows and potential existence rows only",
+        "cached_numeric_results": false,
+        "cached_groups_or_validation_results": false,
+        "parallel_worker_policy_imported": false,
+        "environment_policy_imported": false,
+        "connection_cache_stats": [
+          {
+            "raw_SQL_queries": 3884,
+            "hits": 571342,
+            "misses": 3884,
+            "maxsize": 32768,
+            "currsize": 3884
+          }
+        ],
+        "module_restored": true
+      }
+    }
+  },
+  "observed_candidate_faster": true,
+  "configured_thread_pools": [
+    {
+      "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+      "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+      "configured_threads": 16,
+      "RTLD_NOLOAD": true
+    }
+  ],
+  "thread_settings_unchanged": true,
+  "GPU_mask_added": false,
+  "CPU_RAM_affinity_caps_added": false,
+  "process_lifetime_peak_RSS_bytes_not_arm_peak": 185548800,
+  "benchmark_environment": "Linux_observed_inherited_resources_not_formal_three_repeat_resource_measurement",
+  "history_max_abs_error_is_diagnostic_not_added_tolerance_gate": true,
+  "scientific_acceptance": false,
+  "live_task_switch_authorized": false,
+  "entry_sha256": "3a48a1b881228dcb0cfabae38bcff845ba647af1b8edb7a014cc2462a4c03e7a",
+  "preparation_sha256": "e7fcde778f0200e39f307b6521b0a572a3bb2d288229c79d7f9df56b10e1af0d",
+  "reports": {
+    "baseline": {
+      "path": "/Volumes/Data/test/recover-before-fuse/teacher3407-SQL0087-Linux-output-20261101/once/baseline-report.json",
+      "sha256": "e496dee6097c0cfcd7128fa255b07fd463663973ee800f0dac724b46a9e6288d"
+    },
+    "candidate": {
+      "path": "/Volumes/Data/test/recover-before-fuse/teacher3407-SQL0087-Linux-output-20261101/once/candidate-report.json",
+      "sha256": "e496dee6097c0cfcd7128fa255b07fd463663973ee800f0dac724b46a9e6288d"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+  "user": "1000:1000",
+  "group_add": [
+    "984"
+  ],
+  "network_mode": "bridge",
+  "mounts": [
+    {
+      "source": "/var/run/docker.sock",
+      "destination": "/var/run/docker.sock",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/clearml.conf",
+      "destination": "/clearml-config",
+      "readonly": true
+    },
+    {
+      "source": "/usr/bin/docker",
+      "destination": "/usr/local/bin/docker",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-clearml-sdk215-site-20261104",
+      "destination": "/sdk",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-teacher1337-full-acceptance-20261110",
+      "destination": "/home/lbin/rbf-teacher1337-full-acceptance-20261110",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-original1337-retry0010-jumps-once-20261029",
+      "destination": "/home/lbin/rbf-original1337-retry0010-jumps-once-20261029",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-original1337-0010-factor-origin-repair-once-20261101",
+      "destination": "/home/lbin/rbf-original1337-0010-factor-origin-repair-once-20261101",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-teacher1337-sequence0032-original-prepared-20261027T2253/namespace",
+      "destination": "/home/lbin/rbf-teacher1337-sequence0032-original-prepared-20261027T2253/namespace",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-approved0094-Linux-collection-preparation-20261106",
+      "destination": "/home/lbin/rbf-approved0094-Linux-collection-preparation-20261106",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-0010-source7-composite-condition-candidate-20261101",
+      "destination": "/home/lbin/rbf-0010-source7-composite-condition-candidate-20261101",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-teacher-rank6-compact-20261015/collected/rank-6/0010/sequence-0.compact.sqlite.gz",
+      "destination": "/home/lbin/rbf-teacher-rank6-compact-20261015/collected/rank-6/0010/sequence-0.compact.sqlite.gz",
+      "readonly": true
+    },
+    {
+      "source": "/home/lbin/rbf-teacher1337-full-acceptance-20261110/0010-composite-collection-container-output",
+      "destination": "/home/lbin/rbf-teacher1337-full-acceptance-20261110/0010-composite-collection-container-output",
+      "readonly": false
+    }
+  ],
+  "environment": {
+    "PYTHONPATH": "/sdk",
+    "CLEARML_CONFIG_FILE": "/clearml-config",
+    "CLEARML_FILES_HOST": "http://10.100.34.118:8081",
+    "TMPDIR": "/home/lbin/rbf-teacher1337-full-acceptance-20261110/0010-composite-collection-container-output/tmp",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "collector_SHA256": "2465487df0086fba82ac11f9a935459a93ca6775199fc54715dc7590b5031811",
+  "container_name": "rbf0010-composite-collection-20261110",
+  "args": [
+    "/home/lbin/rbf-teacher1337-full-acceptance-20261110/collect_0010_composite.py",
+    "--output",
+    "/home/lbin/rbf-teacher1337-full-acceptance-20261110/0010-composite-collection-container-output/collection-once"
+  ],
+  "original_failed_attempt_preserved": true,
+  "numerical_reexecution": false,
+  "automatic_retry": false
+}

@@ -1,0 +1,48 @@
+--- original/join_mixed_teacher_numeric.py
++++ candidate/join_mixed_teacher_numeric.py
+@@ -3,6 +3,7 @@
+ import argparse,hashlib,json,math,datetime
+ from run_mixed_teacher_numeric import read_manifest,sha,OLD,NEW,ENTRY_SHA,ORIGINAL_ENTRY_SHA,ORIGINAL_MANIFEST_SHA,READER_SHA
+ from validate_mixed_teacher_receipt import EXPECTED_FACTOR_ROWS
++from run_mixed_teacher_numeric import JUMPS_SHA,JUMPS_SCOPE_SHA
+ PINS={
+  'oracle.py':'686e72bf8180d90405da8070525a1bcb294871fb636fa6165d5fbc7d10ca8f78',
+  'trajectory.py':'6586c45b3256852774aa0929c885ead43ee6225904a4a388d356bbb97ba6711b',
+@@ -13,6 +14,29 @@
+ FACTOR_ENTRY_SHA='4d404714c00911f8c9e230562d32073d4a4b9dc9d44aec5fff2f1e6cbb3d4892'
+ def canonical(x):return json.dumps(x,sort_keys=True,separators=(',',':'),allow_nan=False).encode()
+ def finite_nonnegative(x):assert isinstance(x,(int,float)) and not isinstance(x,bool) and math.isfinite(x) and x>=0
++
++def validate_optimization_report(report):
++ s=report['structural_optimization']
++ assert s['kind']=='teacher3407_jumps_once_structure_v1'
++ assert s['jumps_sha256']==JUMPS_SHA and s['helper_sha256']==JUMPS_SCOPE_SHA
++ assert s['frozen_oracle_sha256']==PINS['oracle.py']
++ assert s['frozen_tree_sha256']=='24be6bf660cbecadc3102320e18e5b12ff06063b050e4dfc44307d4defeea8a8'
++ assert s['numeric_results_cached'] is s['tree_validation_cached'] is False
++ assert s['independent_numeric_recomputation_preserved'] is True
++ assert s['semantic_ATOL_RTOL']==[1e-8,1e-8]
++ p=s['transformation'];assert p['reverse_transform_full_AST_equals_original'] is True
++ assert p['all_numeric_expressions_and_traversal_statements_unchanged'] is True
++ assert p['original_assert_count']==p['candidate_assert_count']==12
++ assert p['original_method_source_sha256']=='63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8'
++ assert p['repeated_ancestor_parse_sites']==2 and p['current_parse_sites']==1 and p['added_per_tree_parse_map']==1
++ c=s['counts'];assert c['tree_verifications_started']==c['tree_verifications_completed']>0
++ assert type(c['prefix_rows']) is int and c['prefix_rows']>=c['tree_verifications_completed']
++ assert s['current_phase']=='completed' and set(s['label_counts'])=={'numeric','trajectory'}
++ for phase in ('numeric','trajectory'):
++  labels=s['label_counts'][phase]
++  assert type(labels['started']) is int and type(labels['completed']) is int
++  assert labels['started']==labels['completed']==report[phase]['labels']
++ finite_nonnegative(s['wall_seconds']);finite_nonnegative(s['CPU_seconds'])
+ 
+ def join(reports,data,manifest_sha):
+  assert len(data['rows'])==len(reports)==46
+@@ -57,6 +81,7 @@
+   assert b['per_sequence_rows']==factor_expected and b['reference_rows']==223355 and f['rows']==factor_expected[sid]
+   if reference is None:reference=b
+   assert b==reference
++  validate_optimization_report(r)
+  assert seen==set(expected) and source_counts=={OLD:11,NEW:35}
+  return {'kind':'complete_mixed_teacher_independent_numeric_join_v1','collection_task':NEW,'seed':3407,'world_size':4,'sequences':sorted(seen),'events':7445,'factor_rows':223355,'targets':labels,'producer_sequence_counts':source_counts,'full_46_sequence_target_and_search_trajectory_reports_joined':True,'all_native_streams_and_commit_chains_joined':True,'all_final_model_factor_reports_joined':True,'atol':1e-8,'rtol':1e-8,'manifest_sha256':manifest_sha,'submitted_plan_sha256':plan_sha,'oracle_sources':PINS,'original_input_manifest_sha256':ORIGINAL_MANIFEST_SHA,'verification_entry_sha256':ENTRY_SHA,'verification_reader_sha256':READER_SHA,'full_teacher_scientific_acceptance':False,'priority_training_admitted':False,'remaining':['Qualified dataset/cache/model and full causal trajectory admission','Explicit downstream priority/Linux admission gates']}
+ 

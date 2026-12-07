@@ -1,0 +1,540 @@
+{
+  "at": "2026-10-29T09:01:26.976478+08:00",
+  "task_id": "b102d97a7f324f06a3f7de7cd44fedb3",
+  "status": "in_progress",
+  "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+  "platform_started": "2026-10-29 00:51:13.023000+00:00",
+  "completed": "None",
+  "wall_since_worker_started_seconds": 613.953478,
+  "last_log_timestamp": 1793235682556,
+  "resource_admission_passed": true,
+  "CPU_boundary_completed_batches_visible": 27,
+  "structured": [
+    {
+      "timestamp": 1793235460602,
+      "data": {
+        "full_training_admitted": false,
+        "independent_numeric_acceptance": false,
+        "teacher_modified": false,
+        "resources": {
+          "gpu": "GPU-cb25f779-7739-80fd-839f-518b96d9fdce, NVIDIA GeForce RTX 2080 Ti, 11264\nGPU-9223f2c3-17fd-8061-278c-abafe4c8a1de, NVIDIA GeForce RTX 2080 Ti, 11264\nGPU-1642eeac-6fb2-2254-4570-96e99452c91c, NVIDIA GeForce RTX 2080 Ti, 11264\nGPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550, NVIDIA GeForce RTX 2080 Ti, 11264\nGPU-74c7ba00-1d65-9039-988c-45116d2bdf68, NVIDIA GeForce RTX 2080 Ti, 11264\nGPU-fe2b9c44-2d5b-7767-9f4a-fbcf430e20bb, NVIDIA GeForce RTX 2080 Ti, 11264\nGPU-af7d1583-f687-75c5-b5de-b63f1a114a75, NVIDIA GeForce RTX 2080 Ti, 11264\nGPU-aa47bd10-e273-6056-6ce0-b49771e204fc, NVIDIA GeForce RTX 2080 Ti, 11264\n",
+          "memory": {
+            "MemAvailable": 57542995968,
+            "SwapFree": 7049576448
+          },
+          "affinity": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          "disk_free": 5625343037440
+        }
+      }
+    },
+    {
+      "timestamp": 1793235485793,
+      "data": {
+        "stage": "asset_SHA_passed",
+        "name": "frozen-runtime.tar.gz",
+        "bytes": 2392552132
+      }
+    },
+    {
+      "timestamp": 1793235485793,
+      "data": {
+        "stage": "asset_SHA_passed",
+        "name": "python-base-libraries.tar.gz",
+        "bytes": 53072125
+      }
+    },
+    {
+      "timestamp": 1793235485793,
+      "data": {
+        "stage": "asset_SHA_passed",
+        "name": "frozen-gcc11.tar.gz",
+        "bytes": 57566913
+      }
+    },
+    {
+      "timestamp": 1793235505927,
+      "data": {
+        "stage": "asset_SHA_passed",
+        "name": "native-model-inputs-20261024.tar",
+        "bytes": 1312972800
+      }
+    },
+    {
+      "timestamp": 1793235505927,
+      "data": {
+        "stage": "asset_SHA_passed",
+        "name": "native-model-inputs-20261024-manifest.json",
+        "bytes": 777519
+      }
+    },
+    {
+      "timestamp": 1793235505927,
+      "data": {
+        "stage": "asset_SHA_passed",
+        "name": "qualify_eight_rank.py",
+        "bytes": 3742
+      }
+    },
+    {
+      "timestamp": 1793235531055,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "tar",
+          "-xzf"
+        ],
+        "at": "2026-10-29T00:58:46.818221"
+      }
+    },
+    {
+      "timestamp": 1793235571216,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "tar",
+          "-xzf"
+        ],
+        "at": "2026-10-29T00:59:27.282153"
+      }
+    },
+    {
+      "timestamp": 1793235571216,
+      "data": {
+        "stage": "public_build_prerequisites_SHA_passed",
+        "members": 156
+      }
+    },
+    {
+      "timestamp": 1793235571216,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "tar",
+          "-xzf"
+        ],
+        "at": "2026-10-29T00:59:28.672295"
+      }
+    },
+    {
+      "timestamp": 1793235571216,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "tar",
+          "-xf"
+        ],
+        "at": "2026-10-29T00:59:29.769195"
+      }
+    },
+    {
+      "timestamp": 1793235576282,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "/tmp/rbf-sparse-eight-tosxes_u/compiler/usr/bin/g++",
+          "--version"
+        ],
+        "at": "2026-10-29T00:59:35.051674"
+      }
+    },
+    {
+      "timestamp": 1793235576282,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "/work/native-py38-venv/bin/python",
+          "-c"
+        ],
+        "at": "2026-10-29T00:59:35.054012"
+      }
+    },
+    {
+      "timestamp": 1793235581403,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "/work/native-py38-venv/bin/python",
+          "setup.py"
+        ],
+        "at": "2026-10-29T00:59:41.048301"
+      }
+    },
+    {
+      "timestamp": 1793235606600,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "/work/native-py38-venv/bin/python",
+          "-c"
+        ],
+        "at": "2026-10-29T01:00:06.303773"
+      }
+    },
+    {
+      "timestamp": 1793235621754,
+      "data": {
+        "stage": "command_begin",
+        "command": [
+          "/work/native-py38-venv/bin/python",
+          "/tmp/rbf-sparse-eight-tosxes_u/boundary-candidate/compare_frozen_pipeline_boundary.py"
+        ],
+        "at": "2026-10-29T01:00:21.264202"
+      }
+    },
+    {
+      "timestamp": 1793235641976,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 0,
+        "batch": 0,
+        "completed_batches": 1
+      }
+    },
+    {
+      "timestamp": 1793235641976,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 0,
+        "batch": 1,
+        "completed_batches": 2
+      }
+    },
+    {
+      "timestamp": 1793235641976,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 0,
+        "batch": 2,
+        "completed_batches": 3
+      }
+    },
+    {
+      "timestamp": 1793235647038,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 0,
+        "batch": 3,
+        "completed_batches": 4
+      }
+    },
+    {
+      "timestamp": 1793235647038,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 1,
+        "batch": 0,
+        "completed_batches": 5
+      }
+    },
+    {
+      "timestamp": 1793235647038,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 1,
+        "batch": 1,
+        "completed_batches": 6
+      }
+    },
+    {
+      "timestamp": 1793235652100,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 1,
+        "batch": 2,
+        "completed_batches": 7
+      }
+    },
+    {
+      "timestamp": 1793235652100,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 1,
+        "batch": 3,
+        "completed_batches": 8
+      }
+    },
+    {
+      "timestamp": 1793235652100,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 2,
+        "batch": 0,
+        "completed_batches": 9
+      }
+    },
+    {
+      "timestamp": 1793235657176,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 2,
+        "batch": 1,
+        "completed_batches": 10
+      }
+    },
+    {
+      "timestamp": 1793235657176,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 2,
+        "batch": 2,
+        "completed_batches": 11
+      }
+    },
+    {
+      "timestamp": 1793235657176,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 2,
+        "batch": 3,
+        "completed_batches": 12
+      }
+    },
+    {
+      "timestamp": 1793235657176,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 3,
+        "batch": 0,
+        "completed_batches": 13
+      }
+    },
+    {
+      "timestamp": 1793235662272,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 3,
+        "batch": 1,
+        "completed_batches": 14
+      }
+    },
+    {
+      "timestamp": 1793235662272,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 3,
+        "batch": 2,
+        "completed_batches": 15
+      }
+    },
+    {
+      "timestamp": 1793235662272,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 3,
+        "batch": 3,
+        "completed_batches": 16
+      }
+    },
+    {
+      "timestamp": 1793235667335,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 4,
+        "batch": 0,
+        "completed_batches": 17
+      }
+    },
+    {
+      "timestamp": 1793235667335,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 4,
+        "batch": 1,
+        "completed_batches": 18
+      }
+    },
+    {
+      "timestamp": 1793235667335,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 4,
+        "batch": 2,
+        "completed_batches": 19
+      }
+    },
+    {
+      "timestamp": 1793235672382,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 4,
+        "batch": 3,
+        "completed_batches": 20
+      }
+    },
+    {
+      "timestamp": 1793235672382,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 5,
+        "batch": 0,
+        "completed_batches": 21
+      }
+    },
+    {
+      "timestamp": 1793235677495,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 5,
+        "batch": 1,
+        "completed_batches": 22
+      }
+    },
+    {
+      "timestamp": 1793235677495,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 5,
+        "batch": 2,
+        "completed_batches": 23
+      }
+    },
+    {
+      "timestamp": 1793235677495,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 5,
+        "batch": 3,
+        "completed_batches": 24
+      }
+    },
+    {
+      "timestamp": 1793235677495,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 6,
+        "batch": 0,
+        "completed_batches": 25
+      }
+    },
+    {
+      "timestamp": 1793235682556,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 6,
+        "batch": 1,
+        "completed_batches": 26
+      }
+    },
+    {
+      "timestamp": 1793235682556,
+      "data": {
+        "phase": "full_pipeline_boundary_passed",
+        "side": "vehicle-side",
+        "rank": 6,
+        "batch": 2,
+        "completed_batches": 27
+      }
+    }
+  ],
+  "build": [
+    {
+      "timestamp": 1793235586488,
+      "message": "running build_ext"
+    },
+    {
+      "timestamp": 1793235586488,
+      "message": "building '..deformable_aggregation_ext' extension"
+    },
+    {
+      "timestamp": 1793235586488,
+      "message": "Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)"
+    },
+    {
+      "timestamp": 1793235606600,
+      "message": "copying build/lib.linux-x86_64-cpython-38/deformable_aggregation_ext.cpython-38-x86_64-linux-gnu.so -> "
+    }
+  ],
+  "issues": [],
+  "artifacts": []
+}

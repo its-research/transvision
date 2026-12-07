@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-10-21T15:24:36.565004+00:00",
+  "original_sha256": "2d5f5e1e096c54406d43f1eb4c8c3735a1ad25b5030882fb0548cd1a2a03370e",
+  "candidate_sha256": "f5576341ba0f406a8b8af14fc0c714f83916cf99c2000c54c5f4e47c9b284c4d",
+  "allowed_replacements": [
+    [
+      "from urllib.parse import urlsplit",
+      "from urllib.parse import urlsplit, urlunsplit"
+    ],
+    [
+      "WORKER='10.100.34.18-A100:gpu4,5,6,7'",
+      "WORKER='ubuntu26-2:gpu0,1,2,3,4,5,6,7'"
+    ],
+    [
+      "http.get(artifact.url,",
+      "http.get(urlunsplit(parsed._replace(netloc='10.100.34.118:8081')),"
+    ],
+    [
+      "base=Path('/opt/v2v1337-A100-cache-scorer-storage-optimized-20261021')",
+      "base=Path('/opt/v2v1337-ubuntu26-2-cache-scorer-20261021')"
+    ],
+    [
+      "assert all('A100' in r[1] and float(r[2])>=40000 for r in GPUs)",
+      "assert all(plan['hardware_contract']['GPU_name_substring'] in r[1] and float(r[2])>=plan['hardware_contract']['minimum_GPU_memory_MiB'] for r in GPUs)"
+    ],
+    [
+      "reserve=454501766510 if str(Task.get_task(task_id=TEACHER).status)=='in_progress' else 0",
+      "reserve=0  # Dedicated ubuntu26-2 host; A100 teacher uses a different physical host."
+    ],
+    [
+      "max(64*1024**3,sum(r['bytes'] for r in plan['cache_members'])+8*1024**3)",
+      "max(plan['hardware_contract']['minimum_available_RAM_bytes'],sum(r['bytes'] for r in plan['cache_members'])+8*1024**3)"
+    ]
+  ],
+  "additional_guard": "exact_four_UUID_container_binding_verified",
+  "source_compiles": true,
+  "model_budget_numeric_tolerance_unchanged": true,
+  "prepared_only": true,
+  "dispatch_ready": false,
+  "remaining": [
+    "Freeze and review workload-specific RAM/disk contract from actual capacity evidence",
+    "Repackage source metadata and bind new plan hashes",
+    "Verify container exposes exactly selected four physical UUIDs while whole eight worker reservation excludes overlapping queues",
+    "Fresh CPU RAM disk GPU-process admission and artifact readback"
+  ]
+}

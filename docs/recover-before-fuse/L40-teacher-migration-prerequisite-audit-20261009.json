@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-10-09T02:09:45.995709+00:00",
+  "kind": "L40_teacher_migration_prerequisite_audit",
+  "bootstrap_sha256": "c847e3bef79402d7f8cf755530091f3a25601e07e7295c910f8aaefab8c01359",
+  "source_assertions": [
+    {
+      "line": 126,
+      "assertion": "assert sha(Path(__file__))==plan['bootstrap_sha256']"
+    },
+    {
+      "line": 126,
+      "assertion": "assert plan['world_size'] in (4,8) and torch.cuda.device_count()==plan['world_size']"
+    },
+    {
+      "line": 132,
+      "assertion": "assert source_manifest['bootstrap_sha256']==plan['parent_bootstrap_sha256']"
+    }
+  ],
+  "prior_gate_receipt_sha256": "71a41bc4023e69916bdeb14cccbedb34a87b839786d7a8729ecb924fbb1ea4b2",
+  "denied_embedded_members": [
+    {
+      "path": "transvision/models/event_track_v2x/paper_decision.py",
+      "bytes": 5899,
+      "sha256": "3b9ceb5767b83adb385842f798bc0cbdb9dbf4d8b08e376b8c226d27aaa8707e",
+      "same_denied_member": true
+    },
+    {
+      "path": "transvision/models/event_track_v2x/persistent_forest.py",
+      "bytes": 39436,
+      "sha256": "c18a7cc808af096869748df2e947d3f7cf6599743054b63d65610d12460c002d",
+      "same_denied_member": true
+    },
+    {
+      "path": "transvision/models/event_track_v2x/persistent_component_tracking.py",
+      "bytes": 32431,
+      "sha256": "5d39ae1578d7331968a4bf3ed60062135946d8f89975f1651ff7528454e8b5b1",
+      "same_denied_member": true
+    }
+  ],
+  "required_before_dispatch": [
+    "Qualify virtual original 4 or 8 rank partitions on actual 3 GPU L40 worker without changing sequence assignments, model, replay limits or teacher targets",
+    "Replace exact device-count check with qualified scheduler and freeze new bootstrap plus recipe hashes",
+    "Qualify bounded L40 CPU memory, CPU threads, GPU memory, wall time and disk contract before full replay",
+    "Compare CUDA scorer outputs at original atol=rtol=1e-4 using independent L40 validation",
+    "Resolve existing exact producer payload authorization gate before new Linux upload/execution",
+    "Preserve old stopped tasks and use separate lineage; no supported restart checkpoint exists"
+  ],
+  "CPU_only_conversion_qualified": false,
+  "L40_dispatch_qualified": false,
+  "source_uploaded": false,
+  "scientific_execution_performed": false
+}

@@ -1,0 +1,29 @@
+{
+  "human_instruction": "未授权的授权",
+  "recorded_at": "2026-11-02T06:21:37.006316+08:00",
+  "authorization_basis": "Current direct human reply covers the two concrete pending requests; one attempt each, original preconditions retained",
+  "automatic_retry": false,
+  "human_approved": true,
+  "scope": "SparseCoop_GC_original8rank_package_and_runtime_retry_once",
+  "package_sha256": "d696191a429fdab045fc260843dea29ebe6b341c437e6df976c0f408b4b602d0",
+  "package_bytes": 276480,
+  "destination": "http://10.100.34.118:8081",
+  "publication_once": true,
+  "native_model_retry_once": true,
+  "maximum_native_attempts": 1,
+  "full_training_authorized": false,
+  "GC24_complete_proof_SHA256": "d161f1e3ce4b0e16edee89e1d275e168e6c6e467619ad90646c76dc4043d3cca",
+  "native_configuration": {
+    "world_size": 8,
+    "workers_per_rank": 24,
+    "prefetch_factor": 2,
+    "per_rank_batch": 6,
+    "optimizer_steps_per_side": 1,
+    "sides": [
+      "vehicle-side",
+      "infrastructure-side"
+    ]
+  },
+  "preserve_all_live_tasks": true,
+  "new_resource_limits_added": false
+}

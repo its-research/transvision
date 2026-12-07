@@ -1,0 +1,259 @@
+{
+  "kind": "teacher3407_explicit_two_basis_physical_identity_reference_v2",
+  "at": "2026-10-29T20:43:41.061219+08:00",
+  "scope": "existing_complete_readback_evidence_only_no_fresh_probe",
+  "physical_uuid_by_minor": {
+    "qualify": null,
+    "replace": {
+      "7": "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2",
+      "6": "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+      "5": "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+      "4": "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+      "3": "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6",
+      "2": "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157",
+      "1": "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+      "0": "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda"
+    }
+  },
+  "hosts": {
+    "10.100.34.27-3090": {
+      "host_DeviceMinor_to_UUID": {
+        "7": "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2",
+        "6": "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+        "5": "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+        "4": "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+        "3": "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6",
+        "2": "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157",
+        "1": "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+        "0": "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda"
+      },
+      "host_DeviceMinor_mapping_verified_from_record": true,
+      "reference_task_id": "2f7044f03a3745089deee51659264c32",
+      "record_at": "2026-10-28T13:56:27.590483+00:00",
+      "resource_report": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/3090-whole-and-5090-rear-admission-20261028/3090-resource-inventory-readback.json",
+        "bytes": 37257,
+        "sha256": "b141b4a6414f86d3232b479bb6ff91a2a1f45523e40dba342a0f98831b498fbe"
+      },
+      "complete_readback_proof": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/3090-whole-and-5090-rear-admission-20261028/3090-resource-proof.json",
+        "bytes": 431,
+        "sha256": "affc4c3ccd6e582e46189392a6e95d02423eb2d6a7a5ff84c088fd4aac455336"
+      },
+      "physical_mapping_sources": [
+        {
+          "path": "/proc/driver/nvidia/gpus/0000:a4:00.0/information",
+          "sha256": "26c797059f24aea52ed11f22ef9504c01551e5b197a8bf6139c0edb68fa89fba",
+          "minor": 7,
+          "uuid": "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2"
+        },
+        {
+          "path": "/proc/driver/nvidia/gpus/0000:a0:00.0/information",
+          "sha256": "fecbd7140f1e7b494598496f5a3b33f73162598865b96e9ee621dfb004c296b5",
+          "minor": 6,
+          "uuid": "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df"
+        },
+        {
+          "path": "/proc/driver/nvidia/gpus/0000:9d:00.0/information",
+          "sha256": "108cd442bcd548a4f01ee661399ab7d24383c2021d73305aa50fea231e632e80",
+          "minor": 5,
+          "uuid": "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d"
+        },
+        {
+          "path": "/proc/driver/nvidia/gpus/0000:9c:00.0/information",
+          "sha256": "47e5c4e818405919164830b8f75635b4dc6b94cba52c7819e24e7959735db0ea",
+          "minor": 4,
+          "uuid": "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af"
+        },
+        {
+          "path": "/proc/driver/nvidia/gpus/0000:57:00.0/information",
+          "sha256": "aac2ad78e0fdea54442776c86c744cc5291feed3350b51568358615de918afb8",
+          "minor": 3,
+          "uuid": "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6"
+        },
+        {
+          "path": "/proc/driver/nvidia/gpus/0000:53:00.0/information",
+          "sha256": "668c562f47a7385c6cfe8edb881848e3849c378c322446e0d6a8f0ffd5b49bec",
+          "minor": 2,
+          "uuid": "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157"
+        },
+        {
+          "path": "/proc/driver/nvidia/gpus/0000:50:00.0/information",
+          "sha256": "342d5073df2a4676dd7ae0dde806e48a3526336e557506aca96363d83ecec89e",
+          "minor": 1,
+          "uuid": "GPU-6b558e17-09cb-e390-5995-b6843f2668a4"
+        },
+        {
+          "path": "/proc/driver/nvidia/gpus/0000:4f:00.0/information",
+          "sha256": "dd032b78ca6f4534b4353c25169cfbd7cc05606d2c674f9c9e82bae3432082f1",
+          "minor": 0,
+          "uuid": "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda"
+        }
+      ],
+      "visible_UUID_set": [
+        "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2",
+        "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+        "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+        "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6",
+        "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+        "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+        "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda",
+        "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157"
+      ],
+      "mapping_origin": "/proc/driver/nvidia/gpus/*/information Device Minor + GPU UUID",
+      "fresh_runtime_revalidation_required": true
+    },
+    "ubuntu26-2": {
+      "host_DeviceMinor_to_UUID": null,
+      "host_DeviceMinor_mapping_verified_from_record": false,
+      "verified_host_UUID_set": [
+        "GPU-1642eeac-6fb2-2254-4570-96e99452c91c",
+        "GPU-74c7ba00-1d65-9039-988c-45116d2bdf68",
+        "GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de",
+        "GPU-aa47bd10-e273-6056-6ce0-b49771e204fc",
+        "GPU-af7d1583-f687-75c5-b5de-b63f1a114a75",
+        "GPU-cb25f779-7739-80fd-839f-518b96d9fdce",
+        "GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550",
+        "GPU-fe2b9c44-2d5b-7767-9f4a-fbcf430e20bb"
+      ],
+      "verified_worker_UUID_sets": {
+        "ubuntu26-2:gpu0,1,2,3": [
+          "GPU-1642eeac-6fb2-2254-4570-96e99452c91c",
+          "GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de",
+          "GPU-cb25f779-7739-80fd-839f-518b96d9fdce",
+          "GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550"
+        ]
+      },
+      "full_set_reference_task": "b102d97a7f324f06a3f7de7cd44fedb3",
+      "full_set_source_report": {
+        "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-Linux-boundary-collection-20261029T0903/qualification-result.json",
+        "bytes": 2323,
+        "sha256": "16d318a4f9ff62ea8fc55f83fd00b395a502197be24180d6f3ce2ca98bc75b8f"
+      },
+      "full_set_complete_readback": {
+        "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-Linux-boundary-collection-20261029T0903/complete-Linux-boundary-readback.json",
+        "bytes": 1603,
+        "sha256": "8b3ad985f2828c1412bb793bda6f6e084689822df43934acef56f1cba9af5f97"
+      },
+      "complete_readback_anchor": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/boundary-complete-qualified-receipt-20261029.json",
+        "bytes": 2147,
+        "sha256": "c7b68835ea666d5a04504de2a55af8f4a0f398ddab8accb4df7956cc27df8aec"
+      },
+      "four_card_reference_task": "b9150d31cf5a4646932ec4377857530c",
+      "four_card_report": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/unit5-qualified-overlay-preparation/four-card-route/readonly-four-card-resource-full-readback.json",
+        "bytes": 2128,
+        "sha256": "02fcc34991601974f79007c7ac4d52e43923da7bc5194e1b8cec02c08fee47e7"
+      },
+      "four_card_readback_proof": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/unit5-qualified-overlay-preparation/four-card-route/readonly-four-card-resource-collection-observed.json",
+        "bytes": 2996,
+        "sha256": "b77d06a2691966ebe46c66f6ed496683ee8e54ee1d115b214e05be7bb2b683e1"
+      },
+      "prior_all_eight_observation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/ubuntu26-2-admission-20261021/parallel-runtime-admission-20261024/resource-observation.json",
+        "bytes": 9246,
+        "sha256": "f0d8b2d13aa2fc6c6085104386880126ad675a7187bf63b46def43658aab21ab"
+      },
+      "prior_task_id": "133fc136d6b145d8803c2403dab20fba",
+      "prior_observation_time": "2026-10-24T10:46:58.783689+00:00",
+      "prior_nvidia_smi_index_to_UUID": "available but deliberately not relabeled as host Device Minor",
+      "prior_four_card_PCI_bus_map": "0, GPU-cb25f779-7739-80fd-839f-518b96d9fdce, 00000000:1A:00.0\n1, GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de, 00000000:1B:00.0\n2, GPU-1642eeac-6fb2-2254-4570-96e99452c91c, 00000000:3D:00.0\n3, GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550, 00000000:3E:00.0\n",
+      "missing_evidence": "No explicit host Device Minor to UUID mapping in examined complete reports; NVIDIA-SMI/PyTorch container indices and PCI bus identifiers do not supply Device Minor.",
+      "fresh_runtime_revalidation_required": true
+    }
+  },
+  "search_scope": [
+    "3090-whole-and-5090-rear-admission-20261028 resource fullreadback",
+    "SparseCoop-lossless-loader-candidate-20261029 plus completed boundary resource artifact and small rank archive",
+    "ubuntu26-2-admission-20261021 original and parallel-runtime-admission-20261024 resource records",
+    "V2V unit5 four-card-route completed readonly resource fullreadback",
+    "bounded resource/admission/probe JSON exact host-minor keyword search"
+  ],
+  "release_field_complete": true,
+  "unresolved": [],
+  "network_contacted": false,
+  "probe_started": false,
+  "task_modified": false,
+  "existing_files_changed": false,
+  "not_current_resource_or_occupancy_admission": true,
+  "physical_identity_by_mode": {
+    "qualify": {
+      "basis": "whole_host_inventory_index_uuid",
+      "expected_host_index_uuid": {
+        "0": "GPU-cb25f779-7739-80fd-839f-518b96d9fdce",
+        "1": "GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de",
+        "2": "GPU-1642eeac-6fb2-2254-4570-96e99452c91c",
+        "3": "GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550",
+        "4": "GPU-74c7ba00-1d65-9039-988c-45116d2bdf68",
+        "5": "GPU-fe2b9c44-2d5b-7767-9f4a-fbcf430e20bb",
+        "6": "GPU-af7d1583-f687-75c5-b5de-b63f1a114a75",
+        "7": "GPU-aa47bd10-e273-6056-6ce0-b49771e204fc"
+      },
+      "source_ref": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/ubuntu26-2-admission-20261021/parallel-runtime-admission-20261024/resource-observation.json",
+        "bytes": 9246,
+        "sha256": "f0d8b2d13aa2fc6c6085104386880126ad675a7187bf63b46def43658aab21ab"
+      },
+      "source_worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "source_time": "2026-10-24T10:46:58.783689+00:00",
+      "registered_complete_UUID_set_source_ref": {
+        "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-Linux-boundary-collection-20261029T0903/qualification-result.json",
+        "bytes": 2323,
+        "sha256": "16d318a4f9ff62ea8fc55f83fd00b395a502197be24180d6f3ce2ca98bc75b8f"
+      },
+      "registered_complete_UUID_set_receipt_ref": {
+        "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-Linux-boundary-collection-20261029T0903/complete-Linux-boundary-readback.json",
+        "bytes": 1603,
+        "sha256": "8b3ad985f2828c1412bb793bda6f6e084689822df43934acef56f1cba9af5f97"
+      },
+      "front_worker_UUID_set_source_ref": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/unit5-qualified-overlay-preparation/four-card-route/readonly-four-card-resource-full-readback.json",
+        "bytes": 2128,
+        "sha256": "02fcc34991601974f79007c7ac4d52e43923da7bc5194e1b8cec02c08fee47e7"
+      },
+      "front_worker_UUID_set_receipt_ref": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/unit5-qualified-overlay-preparation/four-card-route/readonly-four-card-resource-collection-observed.json",
+        "bytes": 2996,
+        "sha256": "b77d06a2691966ebe46c66f6ed496683ee8e54ee1d115b214e05be7bb2b683e1"
+      },
+      "indices_are_DeviceMinor": false,
+      "whole_eight_inventory_verified": true,
+      "host_DeviceMinor_mapping_available": false,
+      "all_eight_PCI_bus_ids_available": false,
+      "front_four_PCI_bus_ids_recorded": true,
+      "fresh_required": "Compare selected worker physical UUID set to the original whole-eight inventory index group; collect /proc Device Minor independently and compare full UUID sets; do not relabel inventory index as minor."
+    },
+    "replace": {
+      "basis": "device_minor",
+      "expected_host_uuid_by_minor": {
+        "7": "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2",
+        "6": "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+        "5": "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+        "4": "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+        "3": "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6",
+        "2": "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157",
+        "1": "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+        "0": "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda"
+      },
+      "source_ref": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/3090-whole-and-5090-rear-admission-20261028/3090-resource-inventory-readback.json",
+        "bytes": 37257,
+        "sha256": "b141b4a6414f86d3232b479bb6ff91a2a1f45523e40dba342a0f98831b498fbe"
+      },
+      "readback_receipt_ref": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/3090-whole-and-5090-rear-admission-20261028/3090-resource-proof.json",
+        "bytes": 431,
+        "sha256": "affc4c3ccd6e582e46189392a6e95d02423eb2d6a7a5ff84c088fd4aac455336"
+      },
+      "fresh_required": "Compare /proc Device Minor to GPU UUID map exactly; verify visible group UUIDs and active worker intersection."
+    }
+  },
+  "retained_limitations": [
+    "ubuntu26-2 historical host DeviceMinor map unknown; release must use explicit whole_host_inventory_index_uuid basis, not legacy shared minor schema.",
+    "Full UUID set and front-four group have registered complete SHA receipts; historical whole-eight index report is locally full-file SHA bound and must be revalidated against current container and /proc sets.",
+    "All-eight PCI IDs not present; original front-four PCI map retained without extrapolation.",
+    "Historical identity reference is not fresh availability admission."
+  ]
+}

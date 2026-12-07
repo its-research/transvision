@@ -1,0 +1,90 @@
+{
+  "checked_at": "2026-10-09T08:15:40.441955+00:00",
+  "stats": {
+    "workers": [
+      {
+        "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  17.4146249294281,
+                  12.958374977111816,
+                  16.282312273979187,
+                  0.0
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "178d14e808504f8cabff65223939c38a",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      }
+    },
+    {
+      "id": "2a57ddaf3ea64a65b832a7025f3b66ad",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      }
+    },
+    {
+      "id": "bb9fb313fca94978973795cb3fd327e0",
+      "status": "queued",
+      "execution": {
+        "artifacts": []
+      }
+    },
+    {
+      "id": "dbbd57f63e824689afc9730a5953f09c",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      }
+    }
+  ],
+  "workers": [
+    {
+      "id": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "dbbd57f63e824689afc9730a5953f09c",
+        "name": "RBF final-refit recovery-off bound full-train seed2027 3117a472005fe590",
+        "running_time": 371998000,
+        "last_iteration": 0
+      },
+      "last_activity_time": "2026-10-09 08:15:18.798056+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "178d14e808504f8cabff65223939c38a",
+        "name": "RBF final-refit recovery-off bound full-train seed3407 09559aef272200a4",
+        "running_time": 371776000,
+        "last_iteration": 0
+      },
+      "last_activity_time": "2026-10-09 08:15:25.923623+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "2a57ddaf3ea64a65b832a7025f3b66ad",
+        "name": "RBF final-refit recovery-off bound full-train seed1337 d3a7475f14a53484",
+        "running_time": 371895000,
+        "last_iteration": 0
+      },
+      "last_activity_time": "2026-10-09 08:15:28.831102+00:00"
+    }
+  ],
+  "mutations_performed": false,
+  "full_A_K_complete": false
+}

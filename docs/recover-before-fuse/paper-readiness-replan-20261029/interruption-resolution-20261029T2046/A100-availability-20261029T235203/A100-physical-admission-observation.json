@@ -1,0 +1,303 @@
+{
+  "kind": "A100_current_physical_admission_hold_and_mainforest_candidate_readonly_review_v1",
+  "at": "2026-10-29T23:52:14.539707+08:00",
+  "platform": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/A100-availability-20261029T235203/platform-readonly.json",
+    "bytes": 16528,
+    "sha256": "53d78893e487e39d730948bcbf3838a82b9f9264d46e5da786e4a1d6134fd942"
+  },
+  "read_only": true,
+  "SSH_used": false,
+  "probe_submitted": false,
+  "task_or_queue_mutation": false,
+  "conclusion": "No physically non-overlapping A100 four-GPU group is available. Do not enqueue the main-forest retry now.",
+  "worker_bindings": [
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "physical_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "task_id": "f445ea5c48594506ad227cc34ed8e37d",
+      "task_name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+      "task_status": "in_progress",
+      "last_activity_time": "2026-10-29T15:51:45.838792+00:00",
+      "observation_age_seconds": 27.141146,
+      "last_iteration": 35
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "physical_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "task_id": null,
+      "task_name": null,
+      "task_status": null,
+      "last_activity_time": "2026-10-29T15:51:56.125803+00:00",
+      "observation_age_seconds": 16.854135,
+      "last_iteration": null
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "physical_indices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "task_id": "92a82e0782c1499987fb9e9fcbbea248",
+      "task_name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+      "task_status": "in_progress",
+      "last_activity_time": "2026-10-29T15:51:59.717276+00:00",
+      "observation_age_seconds": 13.262662,
+      "last_iteration": 49
+    }
+  ],
+  "occupied_physical_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "registered_worker_intersections": [
+    {
+      "worker_a": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "worker_b": "10.100.34.18-A100:gpu0,1,2,3",
+      "physical_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "both_have_active_tasks": false
+    },
+    {
+      "worker_a": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "worker_b": "10.100.34.18-A100:gpu4,5,6,7",
+      "physical_indices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "both_have_active_tasks": true
+    }
+  ],
+  "idle_candidate_four_card_groups": [],
+  "physical_identity_basis": "Fresh worker host/index bindings joined with frozen candidate A100 UUID mapping; no live nvidia-smi/DeviceMinor access performed; occupancy alone is sufficient to refuse scheduling.",
+  "frozen_four_worker_UUID_mapping": {
+    "10.100.34.18-A100:gpu0,1,2,3": [
+      "34b2e1f1-f1e9-9b47-b959-25a229ad3f8c",
+      "61cda1ee-cb79-9c9c-16fe-8e77bc60c51f",
+      "805b5ff4-452d-24ef-5ceb-cf0531a9e6dc",
+      "1127a71f-f719-b690-0ba8-964a5aae51a1"
+    ],
+    "10.100.34.18-A100:gpu4,5,6,7": [
+      "4c2f5864-985f-a768-63f4-8e018a8722fb",
+      "decfb0b5-3433-6a46-d51f-e3e295928133",
+      "fb345e2e-e231-9037-fbd3-ba0218db9997",
+      "fca4bf43-c561-4454-5a83-74680cf58784"
+    ]
+  },
+  "queues": [
+    {
+      "id": "9350f33af13a448da8339eb7bea52fdf",
+      "name": "GPU4-A100",
+      "entries": []
+    },
+    {
+      "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+      "name": "GPU8-A100",
+      "entries": [
+        {
+          "task": "fdd46a65496440d592918546c23cd2c3",
+          "added": "2026-10-29T06:17:23.503000+00:00"
+        }
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "latest": {
+        "gpu_usage": {
+          "value": 60.8545001745224,
+          "aggregation": "avg",
+          "at": "2026-10-29T23:51:00+08:00",
+          "per_device_series_available": false
+        },
+        "gpu_memory_used": {
+          "value": 31045.25,
+          "aggregation": "avg",
+          "at": "2026-10-29T23:51:00+08:00",
+          "per_device_series_available": false
+        },
+        "memory_free": {
+          "value": 62117.03515625,
+          "aggregation": "avg",
+          "at": "2026-10-29T23:51:00+08:00",
+          "per_device_series_available": false
+        },
+        "cpu_usage": {
+          "value": 18.22700023651123,
+          "aggregation": "avg",
+          "at": "2026-10-29T23:51:00+08:00",
+          "per_device_series_available": false
+        }
+      }
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "latest": {
+        "gpu_usage": {
+          "value": 72.72499930858612,
+          "aggregation": "avg",
+          "at": "2026-10-29T23:51:00+08:00",
+          "per_device_series_available": false
+        },
+        "gpu_memory_used": {
+          "value": 37338.5,
+          "aggregation": "avg",
+          "at": "2026-10-29T23:51:00+08:00",
+          "per_device_series_available": false
+        },
+        "memory_free": {
+          "value": 62098.81640625,
+          "aggregation": "avg",
+          "at": "2026-10-29T23:51:00+08:00",
+          "per_device_series_available": false
+        },
+        "cpu_usage": {
+          "value": 19.64400005340576,
+          "aggregation": "avg",
+          "at": "2026-10-29T23:51:00+08:00",
+          "per_device_series_available": false
+        }
+      }
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "latest": {
+        "gpu_usage": {
+          "value": 46.72587490081787,
+          "aggregation": "avg",
+          "at": "2026-10-29T23:51:00+08:00",
+          "per_device_series_available": false
+        },
+        "gpu_memory_used": {
+          "value": 24752.0,
+          "aggregation": "avg",
+          "at": "2026-10-29T23:51:00+08:00",
+          "per_device_series_available": false
+        },
+        "memory_free": {
+          "value": 62087.806640625,
+          "aggregation": "avg",
+          "at": "2026-10-29T23:51:00+08:00",
+          "per_device_series_available": false
+        },
+        "cpu_usage": {
+          "value": 20.039999961853027,
+          "aggregation": "avg",
+          "at": "2026-10-29T23:51:00+08:00",
+          "per_device_series_available": false
+        }
+      }
+    }
+  ],
+  "metric_scope_note": "Server returned aggregate worker means with no per-device series; cannot infer specific process use. Front worker task=NULL does not imply idle physical GPUs.",
+  "additional_resource_risk": "Latest memory_free around62088-62117 SDK-described MB is below64GiB under either decimal-MB or binary-MiB interpretation; it is not a fresh same-container MemAvailable reading. Current occupied host must not pass admission from these stats.",
+  "mainforest_candidate": {
+    "authorization": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/mainforest2027-split-publication-and-once-retry-direct-human-authorization-20261028.json",
+      "bytes": 895,
+      "sha256": "2c21feb1a0b974a692ef4dde8876217d86eea42dcf3743d0981d45873ad77449"
+    },
+    "scope": {
+      "full_sequences": 46,
+      "reuse": 6,
+      "recompute": 40,
+      "events": 7445,
+      "factor_rows": 225177,
+      "semantic_ATOL_RTOL": [
+        1e-08,
+        1e-08
+      ],
+      "factor_ATOL_RTOL": [
+        0.0001,
+        0.0001
+      ]
+    },
+    "entry_and_collection_refs": [
+      {
+        "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/split-bootstrap-either-four-20261029.py",
+        "bytes": 15783,
+        "sha256": "971c5f8069c5def1a323fb248aedda476584a019c7b2902c219baa86f5e76884"
+      },
+      {
+        "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/dispatch_split_either_four_once_20261029.py",
+        "bytes": 5886,
+        "sha256": "e9edb93d964a1f37c2897eae28ad46beb2778aa9f5c8367451769c173221e028"
+      },
+      {
+        "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/collect_split_either_four_outputs_20261029.py",
+        "bytes": 10288,
+        "sha256": "18c03c07bd52a9890976bf53cfeafe89f0847fe56444477da947b7b0ecd541eb"
+      },
+      {
+        "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/verify_split_either_four_full46_scope_20261029.py",
+        "bytes": 14096,
+        "sha256": "96d4778d138f3ddbd09711b8479767e6a42f90db3c7a51d13f83e2e02672b1d6"
+      }
+    ],
+    "offline_routing_controls": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/mainforest-A100-either-four-routing-20261029/offline-routing-controls.json",
+      "bytes": 7703,
+      "sha256": "71604042881c8318cfbb2d891ac75443acafce14865825119b2ad2cdae611db0"
+    },
+    "offline_controls_are_not_live_admission": true,
+    "submission_marker": {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/authorized-full46-submission.json",
+      "exists": false
+    },
+    "publication_receipt": {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/authorized-job-publication.json",
+      "bytes": 1356,
+      "sha256": "3b88f46d63eca4ab3d126598a7f9f426502261720079033be36fd584458f0103"
+    },
+    "runtime_contract": {
+      "exact_selected_GPU_count": 4,
+      "model": "A100",
+      "capability": [
+        8,
+        0
+      ],
+      "min_per_GPU_VRAM_bytes": 41875931136,
+      "minimum_CPU_affinity_count": 32,
+      "minimum_MemAvailable_bytes": 68719476736,
+      "large_workspace": "/clearml_agent_cache",
+      "large_workspace_distinct_from_root": true,
+      "minimum_work_free_bytes": 112335929331,
+      "minimum_root_free_bytes": 474870010671,
+      "root_teacher_reserve_bytes": 454501766510,
+      "original_inputs_and_tolerances_preserved": true
+    },
+    "dispatcher_contract_note": "Current prepared dispatcher conservatively requires all three A100 worker bindings idle and both GPU4-A100/GPU8-A100 queues empty before create; same bootstrap checks actual claimant and UUIDs again. At this snapshot two tasks are active and GPU8 queue has one waiting task, so it must refuse.",
+    "new_mainforest_attempt_created_by_this_review": false
+  },
+  "next": "Wait for qualified physically idle capacity; preserve unrelated active/queued tasks. When available, recheck all bindings/queues and execute only the existing authorized once-attempt with fresh in-container CPU/RAM/GPU/disk admission.",
+  "hardware_environment_admitted": false
+}

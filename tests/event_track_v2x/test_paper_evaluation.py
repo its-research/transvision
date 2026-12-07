@@ -213,6 +213,37 @@ def test_independent_vehicle_evaluation_rejects_unbound_legacy_predictions(tmp_p
                  m.sha(replay/'receipt.json'), tmp_path/'evaluation')
 
 
+def test_vehicle_affine_roi_checks_bound_inverse_and_preserves_native_xy(tmp_path):
+    from tools.event_track_v2x.evaluate_paper import ego_rectangle_pose
+
+    root, replay, m = make_vehicle_evaluation(tmp_path)
+    manifest_path = root / 'manifest.json'
+    manifest = json.loads(manifest_path.read_bytes())
+    manifest['roi'] = dict(kind='ego_xy_rectangle', bounds_xy=[-100., -40., 100., 40.],
+                           pose_adapter='original_affine_inverse_v1')
+    labels = root / manifest['ground_truth']['path']
+    rows = [json.loads(line) for line in labels.read_bytes().splitlines()]
+    for row in rows:
+        # A non-orthogonal source pose cannot be substituted by its transpose.
+        source = np.eye(4)
+        source[1, 1] = 2.
+        source[:3, 3] = row['ego_translation_world']
+        row.update(source_to_world=source.tolist(), world_to_ego_affine=np.linalg.inv(source).tolist())
+    matrix, offset = ego_rectangle_pose(manifest['roi'], rows[0])
+    assert np.asarray([0., 60., 0.]) @ matrix + offset == pytest.approx([0., 30., 0.])
+
+    def evaluate_rows(output):
+        labels.write_bytes(b''.join(m.canonical(row) + b'\n' for row in rows))
+        manifest['ground_truth']['sha256'] = m.sha(labels)
+        manifest_path.write_bytes(m.canonical(manifest))
+        return evaluate(manifest_path, m.sha(manifest_path), replay, m.sha(replay / 'receipt.json'), tmp_path / output)
+
+    assert evaluate_rows('affine')['metrics']['HOTA'] == pytest.approx(1.)
+    rows[0]['world_to_ego_affine'][1][1] += .01
+    with pytest.raises(ValueError, match='bound source pose and ego affine inverse'):
+        evaluate_rows('invalid-affine')
+
+
 @pytest.mark.parametrize('bad', ['missing_obj_type', 'Pedestrian', 'car'])
 def test_vehicle_gt_rejects_silent_class_relabeling_even_when_resealed(tmp_path, bad):
     root, replay, m = make_vehicle_evaluation(tmp_path)

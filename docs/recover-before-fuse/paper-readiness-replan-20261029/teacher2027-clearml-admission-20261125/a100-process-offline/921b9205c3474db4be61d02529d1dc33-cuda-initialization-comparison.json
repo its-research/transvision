@@ -1,0 +1,93 @@
+{
+  "synthetic_only": true,
+  "task": "921b9205c3474db4be61d02529d1dc33",
+  "strace_path": null,
+  "controls": {
+    "prep_root": {
+      "exit": 0,
+      "stdout": "{\"uid\": 0, \"rc\": 0, \"error\": \"CUDA_SUCCESS\", \"count\": 4, \"count_rc\": 0}\n",
+      "stderr": ""
+    },
+    "uid_only": {
+      "exit": 0,
+      "stdout": "{\"uid\": 65534, \"rc\": 0, \"error\": \"CUDA_SUCCESS\", \"count\": 4, \"count_rc\": 0}\n",
+      "stderr": "t65534\", \"CapInh\": \"0000000000000000\", \"CapPrm\": \"0000000000000000\", \"CapEff\": \"0000000000000000\", \"CapAmb\": \"0000000000000000\", \"NoNewPrivs\": \"1\", \"Seccomp\": \"2\", \"Seccomp_filters\": \"1\"}, \"writable_paths\": [\"/clearml_agent_cache/teacher2027-cuda-synthetic-control-921b9205c3474db4be61d02529d1dc33/child\"], \"all_socket_creation_denied\": true, \"approved_character_devices\": {\"/dev/null\": [1, 3], \"/dev/nvidiactl\": [195, 255], \"/dev/nvidia-uvm\": [510, 0], \"/dev/nvidia4\": [195, 4], \"/dev/nvidia5\": [195, 5], \"/dev/nvidia6\": [195, 6], \"/dev/nvidia7\": [195, 7]}, \"host_security_policy_modified\": false, \"privileges_added\": false, \"actual_input_namespace_qualified\": false, \"numerical_execution\": false}}\n"
+    },
+    "socket_only": {
+      "exit": 0,
+      "stdout": "{\"uid\": 65534, \"rc\": 304, \"error\": \"CUDA_ERROR_OPERATING_SYSTEM\", \"count\": 0, \"count_rc\": null}\n",
+      "stderr": "t65534\", \"CapInh\": \"0000000000000000\", \"CapPrm\": \"0000000000000000\", \"CapEff\": \"0000000000000000\", \"CapAmb\": \"0000000000000000\", \"NoNewPrivs\": \"1\", \"Seccomp\": \"2\", \"Seccomp_filters\": \"2\"}, \"writable_paths\": [\"/clearml_agent_cache/teacher2027-cuda-synthetic-control-921b9205c3474db4be61d02529d1dc33/child\"], \"all_socket_creation_denied\": true, \"approved_character_devices\": {\"/dev/null\": [1, 3], \"/dev/nvidiactl\": [195, 255], \"/dev/nvidia-uvm\": [510, 0], \"/dev/nvidia4\": [195, 4], \"/dev/nvidia5\": [195, 5], \"/dev/nvidia6\": [195, 6], \"/dev/nvidia7\": [195, 7]}, \"host_security_policy_modified\": false, \"privileges_added\": false, \"actual_input_namespace_qualified\": false, \"numerical_execution\": false}}\n"
+    },
+    "filesystem_only": {
+      "exit": 0,
+      "stdout": "{\"uid\": 65534, \"rc\": 304, \"error\": \"CUDA_ERROR_OPERATING_SYSTEM\", \"count\": 0, \"count_rc\": null}\n",
+      "stderr": "t65534\", \"CapInh\": \"0000000000000000\", \"CapPrm\": \"0000000000000000\", \"CapEff\": \"0000000000000000\", \"CapAmb\": \"0000000000000000\", \"NoNewPrivs\": \"1\", \"Seccomp\": \"2\", \"Seccomp_filters\": \"1\"}, \"writable_paths\": [\"/clearml_agent_cache/teacher2027-cuda-synthetic-control-921b9205c3474db4be61d02529d1dc33/child\"], \"all_socket_creation_denied\": true, \"approved_character_devices\": {\"/dev/null\": [1, 3], \"/dev/nvidiactl\": [195, 255], \"/dev/nvidia-uvm\": [510, 0], \"/dev/nvidia4\": [195, 4], \"/dev/nvidia5\": [195, 5], \"/dev/nvidia6\": [195, 6], \"/dev/nvidia7\": [195, 7]}, \"host_security_policy_modified\": false, \"privileges_added\": false, \"actual_input_namespace_qualified\": false, \"numerical_execution\": false}}\n"
+    },
+    "unchanged": {
+      "exit": 0,
+      "stdout": "{\"uid\": 65534, \"rc\": 304, \"error\": \"CUDA_ERROR_OPERATING_SYSTEM\", \"count\": 0, \"count_rc\": null}\n",
+      "stderr": "t65534\", \"CapInh\": \"0000000000000000\", \"CapPrm\": \"0000000000000000\", \"CapEff\": \"0000000000000000\", \"CapAmb\": \"0000000000000000\", \"NoNewPrivs\": \"1\", \"Seccomp\": \"2\", \"Seccomp_filters\": \"2\"}, \"writable_paths\": [\"/clearml_agent_cache/teacher2027-cuda-synthetic-control-921b9205c3474db4be61d02529d1dc33/child\"], \"all_socket_creation_denied\": true, \"approved_character_devices\": {\"/dev/null\": [1, 3], \"/dev/nvidiactl\": [195, 255], \"/dev/nvidia-uvm\": [510, 0], \"/dev/nvidia4\": [195, 4], \"/dev/nvidia5\": [195, 5], \"/dev/nvidia6\": [195, 6], \"/dev/nvidia7\": [195, 7]}, \"host_security_policy_modified\": false, \"privileges_added\": false, \"actual_input_namespace_qualified\": false, \"numerical_execution\": false}}\n"
+    },
+    "anonymous_pair": {
+      "exit": 0,
+      "stdout": "{\"uid\": 65534, \"rc\": 304, \"error\": \"CUDA_ERROR_OPERATING_SYSTEM\", \"count\": 0, \"count_rc\": null}\n",
+      "stderr": "t65534\", \"CapInh\": \"0000000000000000\", \"CapPrm\": \"0000000000000000\", \"CapEff\": \"0000000000000000\", \"CapAmb\": \"0000000000000000\", \"NoNewPrivs\": \"1\", \"Seccomp\": \"2\", \"Seccomp_filters\": \"2\"}, \"writable_paths\": [\"/clearml_agent_cache/teacher2027-cuda-synthetic-control-921b9205c3474db4be61d02529d1dc33/child\"], \"all_socket_creation_denied\": true, \"approved_character_devices\": {\"/dev/null\": [1, 3], \"/dev/nvidiactl\": [195, 255], \"/dev/nvidia-uvm\": [510, 0], \"/dev/nvidia4\": [195, 4], \"/dev/nvidia5\": [195, 5], \"/dev/nvidia6\": [195, 6], \"/dev/nvidia7\": [195, 7]}, \"host_security_policy_modified\": false, \"privileges_added\": false, \"actual_input_namespace_qualified\": false, \"numerical_execution\": false}}\n"
+    }
+  },
+  "device_metadata": {
+    "/dev/nvidia-caps": [
+      "0o755",
+      0,
+      0,
+      0
+    ],
+    "/dev/nvidia-modeset": [
+      "0o666",
+      0,
+      0,
+      50174
+    ],
+    "/dev/nvidia-uvm": [
+      "0o666",
+      0,
+      0,
+      130560
+    ],
+    "/dev/nvidia-uvm-tools": [
+      "0o666",
+      0,
+      0,
+      130561
+    ],
+    "/dev/nvidia4": [
+      "0o666",
+      0,
+      0,
+      49924
+    ],
+    "/dev/nvidia5": [
+      "0o666",
+      0,
+      0,
+      49925
+    ],
+    "/dev/nvidia6": [
+      "0o666",
+      0,
+      0,
+      49926
+    ],
+    "/dev/nvidia7": [
+      "0o666",
+      0,
+      0,
+      49927
+    ],
+    "/dev/nvidiactl": [
+      "0o666",
+      0,
+      0,
+      50175
+    ]
+  }
+}

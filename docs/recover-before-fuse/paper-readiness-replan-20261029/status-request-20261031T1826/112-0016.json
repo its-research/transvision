@@ -1,0 +1,81 @@
+{
+  "at": "2026-10-31T18:24:04.826371+08:00",
+  "returncode": 0,
+  "stderr": "",
+  "read_only": true,
+  "observation": {
+    "observed_at": "2026-10-31T18:23:59.913190+08:00",
+    "container_ID": "961b003474345964da4538b66b2451ace9db4e32b5edbc3fa240c6637507bb83",
+    "PID": 444214,
+    "actual_started_UTC": "2026-10-31T08:04:43.173268483Z",
+    "state_before": {
+      "Status": "running",
+      "Running": true,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 444214,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-10-31T08:04:43.173268483Z",
+      "FinishedAt": "0001-01-01T00:00:00Z"
+    },
+    "read_only": true,
+    "signals_sent": 0,
+    "source_or_resource_or_task_changes": 0,
+    "CPU_before": {
+      "at": "2026-10-31T18:23:59.913359+08:00",
+      "monotonic": 377770.961954593,
+      "start_ticks": 36941424,
+      "CPU_seconds": 11394.8,
+      "process_state": "R",
+      "memory": {
+        "VmRSS": "1174808 kB",
+        "VmSwap": "0 kB",
+        "Threads": "16"
+      }
+    },
+    "CPU_after": {
+      "at": "2026-10-31T18:24:04.913669+08:00",
+      "monotonic": 377775.962232719,
+      "start_ticks": 36941424,
+      "CPU_seconds": 11399.79,
+      "process_state": "R",
+      "memory": {
+        "VmRSS": "1174808 kB",
+        "VmSwap": "0 kB",
+        "Threads": "16"
+      }
+    },
+    "sample_wall_seconds": 5.000278125982732,
+    "CPU_delta_seconds": 4.990000000001601,
+    "state_after": {
+      "Status": "running",
+      "Running": true,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 444214,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-10-31T08:04:43.173268483Z",
+      "FinishedAt": "0001-01-01T00:00:00Z"
+    },
+    "production_log_tail": {
+      "exit_code": 0,
+      "stdout": "{\"sequence\": \"0016\", \"component\": 73, \"states\": 15631, \"events\": 0, \"predictions\": 0, \"max_abs_error\": 7.721785016956417e-12, \"observed_at\": 1793434559.0783653}\n{\"sequence\": \"0016\", \"component\": 74, \"states\": 15976, \"events\": 0, \"predictions\": 0, \"max_abs_error\": 7.721785016956417e-12, \"observed_at\": 1793434559.809657}\n{\"sequence\": \"0016\", \"component\": 75, \"states\": 20024, \"events\": 0, \"predictions\": 0, \"max_abs_error\": 7.721785016956417e-12, \"observed_at\": 1793434710.2113047}\n{\"sequence\": \"0016\", \"component\": 76, \"states\": 20629, \"events\": 0, \"predictions\": 0, \"max_abs_error\": 7.721785016956417e-12, \"observed_at\": 1793434713.012105}\n{\"stage\": \"independent_full_legal_action_search\", \"completed_events\": 25, \"total_events\": 143, \"ETA_seconds\": null, \"ETA_reason\": \"bounded per-event search cost varies with component histories\", \"observed_at\": 1793434752.4436636}\n{\"stage\": \"independent_full_legal_action_search\", \"completed_events\": 50, \"total_events\": 143, \"ETA_seconds\": null, \"ETA_reason\": \"bounded per-event search cost varies with component histories\", \"observed_at\": 1793434753.2236772}\n{\"stage\": \"independent_full_legal_action_search\", \"completed_events\": 75, \"total_events\": 143, \"ETA_seconds\": null, \"ETA_reason\": \"bounded per-event search cost varies with component histories\", \"observed_at\": 1793434754.3087883}\n{\"stage\": \"independent_full_legal_action_search\", \"completed_events\": 100, \"total_events\": 143, \"ETA_seconds\": null, \"ETA_reason\": \"bounded per-event search cost varies with component histories\", \"observed_at\": 1793434755.5719028}\n{\"stage\": \"independent_full_legal_action_search\", \"completed_events\": 125, \"total_events\": 143, \"ETA_seconds\": null, \"ETA_reason\": \"bounded per-event search cost varies with component histories\", \"observed_at\": 1793434757.153136}\n{\"stage\": \"independent_teacher_full_search_trajectory\", \"completed_events\": 25, \"total_events\": 143, \"ETA_seconds\": null, \"ETA_reason\": \"prefix sizes and label counts vary\", \"observed_at\": 1793436087.268009}\n{\"stage\": \"independent_teacher_full_search_trajectory\", \"completed_events\": 50, \"total_events\": 143, \"ETA_seconds\": null, \"ETA_reason\": \"prefix sizes and label counts vary\", \"observed_at\": 1793437757.356898}\n{\"stage\": \"independent_teacher_full_search_trajectory\", \"completed_events\": 75, \"total_events\": 143, \"ETA_seconds\": null, \"ETA_reason\": \"prefix sizes and label counts vary\", \"observed_at\": 1793441550.5406995}\n",
+      "stderr": ""
+    },
+    "last_actual_callback": {
+      "stage": "independent_teacher_full_search_trajectory",
+      "completed_events": 75,
+      "total_events": 143,
+      "ETA_seconds": null,
+      "ETA_reason": "prefix sizes and label counts vary",
+      "observed_at": 1793441550.5406995
+    },
+    "CPU_growth_alone_not_useful_numerical_progress_proof": true
+  }
+}

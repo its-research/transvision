@@ -1,0 +1,81 @@
+{
+  "status": "completed",
+  "kind": "retained_failed_teacher_witness_read_cost_diagnostic",
+  "database_sha256": "36a488223666ccdce415a3ff59e02a37d6a283d61b0871aaba80cf57ed6521d9",
+  "events": 124,
+  "audit_bytes": 688269248,
+  "candidate_records": 148075,
+  "recorded_before_after_references": 296150,
+  "unique_referenced_witnesses": 24855,
+  "recorded_reference_raw_bytes_with_repetition": 48786599791,
+  "unique_referenced_raw_bytes": 13549934058,
+  "witness_count": 24855,
+  "all_witness_raw_bytes": 13549934058,
+  "max_witness_raw_bytes": 1702169,
+  "stored_witness_payload_bytes": 103263154,
+  "source_control_flow_reads_each_record_before_and_after_twice": true,
+  "source_control_flow_count_is_not_measured_runtime_call_count": true,
+  "profile_sample_max_raw_bytes": 16777216,
+  "profile_samples": [
+    {
+      "witness_sha256": "e7d35dd90263b9964b7a99adf839d4d3bba102c169631c391760dc894db7ce75",
+      "raw_bytes": 387,
+      "recorded_before_after_references": 19968,
+      "stages": [
+        {
+          "repeat": 0,
+          "decode_seconds": 0.0019653672352433205,
+          "JSON_parse_seconds": 0.0050949826836586,
+          "canonical_seconds": 2.5538727641105652e-05,
+          "legacy_compress_seconds": 3.4290365874767303e-05
+        },
+        {
+          "repeat": 1,
+          "decode_seconds": 0.0001282254233956337,
+          "JSON_parse_seconds": 6.323680281639099e-06,
+          "canonical_seconds": 7.016584277153015e-06,
+          "legacy_compress_seconds": 1.401454210281372e-05
+        }
+      ]
+    },
+    {
+      "witness_sha256": "22a25c7e298c77e3646b87c608aeb16820ef3b64e342686bf5f4eb69ac2ee261",
+      "raw_bytes": 387,
+      "recorded_before_after_references": 9730,
+      "stages": [
+        {
+          "repeat": 0,
+          "decode_seconds": 9.857397526502609e-05,
+          "JSON_parse_seconds": 5.653128027915955e-06,
+          "canonical_seconds": 6.857328116893768e-06,
+          "legacy_compress_seconds": 1.4200806617736816e-05
+        },
+        {
+          "repeat": 1,
+          "decode_seconds": 7.901713252067566e-05,
+          "JSON_parse_seconds": 5.1604583859443665e-06,
+          "canonical_seconds": 6.4177438616752625e-06,
+          "legacy_compress_seconds": 1.1295080184936523e-05
+        }
+      ]
+    }
+  ],
+  "sample_timings_not_whole_oracle_time_attribution": true,
+  "oracle_or_teacher_target_verification_executed": false,
+  "failed_attempt_retried": false,
+  "source_pins": {
+    "tools/event_track_v2x/compact_teacher_reader.py": "56d315746ef08186622898e7bf19723951a87b73c89cfcb1c1f6719cbdf84b10",
+    "job.py": "da07a6b98ecf332715f77054039cae03e8f5443f2c798fbf257f988407469476",
+    "supervisor.py": "07f912803cd6fb2165ef24e63b2011da044b6609fe4b05ae501f42f73122b7d1"
+  },
+  "memory_peak_bytes": 199778304,
+  "CPU_affinity": [
+    2
+  ],
+  "RAM_bytes": 2147483648,
+  "swap_bytes": 0,
+  "CUDA_disabled": true,
+  "network_disabled": true,
+  "scientific_acceptance": false,
+  "full_teacher_target_acceptance": false
+}

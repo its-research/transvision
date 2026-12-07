@@ -1,0 +1,91 @@
+{
+  "at": "2026-10-27T04:08:32.377266+08:00",
+  "classification": "verified_wait",
+  "specific_existing_handles": {
+    "qualified_session": 89666,
+    "original_session": 42915
+  },
+  "before": {
+    "at": "2026-10-27T04:07:47.361586+08:00",
+    "processes": {
+      "40623": {
+        "elapsed": "24:35",
+        "CPU_seconds": 1412.23,
+        "CPU_percent": 98.7,
+        "RSS_KiB": 1306192,
+        "expected_entry_command_verified": true
+      },
+      "66103": {
+        "elapsed": "02:24:32",
+        "CPU_seconds": 37443.15,
+        "CPU_percent": 98.7,
+        "RSS_KiB": 1501536,
+        "expected_entry_command_verified": true
+      }
+    },
+    "qualified_state_progress": {
+      "kind": "fresh_state",
+      "qualified_query_cache": true,
+      "progress": {
+        "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_0",
+        "component": 282,
+        "states": 172370,
+        "events": 0,
+        "predictions": 0,
+        "max_abs_error": 1.0545342377099587e-11
+      }
+    },
+    "state_result_exists": false,
+    "action_result_exists": false,
+    "failure_exists": false
+  },
+  "after": {
+    "at": "2026-10-27T04:08:32.377266+08:00",
+    "processes": {
+      "40623": {
+        "elapsed": "25:20",
+        "CPU_seconds": 1456.99,
+        "CPU_percent": 99.1,
+        "RSS_KiB": 1308704,
+        "expected_entry_command_verified": true
+      },
+      "66103": {
+        "elapsed": "02:25:17",
+        "CPU_seconds": 37488.06,
+        "CPU_percent": 100.0,
+        "RSS_KiB": 1501648,
+        "expected_entry_command_verified": true
+      }
+    },
+    "qualified_state_progress": {
+      "kind": "fresh_state",
+      "qualified_query_cache": true,
+      "progress": {
+        "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_0",
+        "component": 282,
+        "states": 172370,
+        "events": 0,
+        "predictions": 0,
+        "max_abs_error": 1.0545342377099587e-11
+      }
+    },
+    "state_result_exists": false,
+    "action_result_exists": false,
+    "failure_exists": false
+  },
+  "sample_wall_seconds": 45.01611662498908,
+  "increments": {
+    "40623": {
+      "CPU_delta_seconds": 44.76,
+      "observed_mean_core_equivalents": 0.9943105571028551
+    },
+    "66103": {
+      "CPU_delta_seconds": 44.91,
+      "observed_mean_core_equivalents": 0.9976426970394431
+    }
+  },
+  "not_a_new_experiment": true,
+  "processes_signalled_or_restarted": false,
+  "teacher_modified": false,
+  "failed_prefix_retry_executed": false
+}

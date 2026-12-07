@@ -1,0 +1,238 @@
+{
+  "checked_at": "2026-10-19T05:55:42.433521+00:00",
+  "user_authorization": "validate multithreaded version first, restart after qualification; no repeat approval required",
+  "linux_synthetic_passed": true,
+  "linux_synthetic_checks": 10155,
+  "real_prefix": {
+    "passed": true,
+    "seed": 3407,
+    "events": 90,
+    "checks": 8394,
+    "expansions": 0,
+    "capacity_or_empty_skipped": 5,
+    "database_sha256": "909cb3e233b13136e4699786801bdb33808f28801b00a3941e7e6d5be1f7cd7b",
+    "full_replay_qualified": false,
+    "seed2027_hotspot_qualified": false,
+    "elapsed_seconds": 26.920916375005618
+  },
+  "restart_performed": false,
+  "qualification_passed": false,
+  "remaining": [
+    "Complete native-only, projection-only and exact combined seed2027 real paired runs; full registered artifact SHA readback and independent all-table/chain verification",
+    "Finish queued Linux restart-installer validation and independent artifact readback",
+    "Measure thread scaling and four-rank resource use; select explicit thread counts without arbitrary CPU/RAM caps",
+    "Refresh physical four-A100 resource binding through ClearML and bind final plan/source before authorized formal restart"
+  ],
+  "resource_blocker": "Fresh task-local four-GPU/CPU admission still required via ClearML; SSH is not a prerequisite",
+  "old_task_preserved": "11359cd1a18c4083bb144ca3f6a6f352 stopped",
+  "scope_note": "Synthetic isolated hot-path speedup is not full replay speedup; seed3407 prefix has zero action-search expansions and cannot qualify seed2027 hotspot.",
+  "updated_at": "2026-10-19T08:02:02.583048+00:00",
+  "restart_GPU_count": 4,
+  "restart_hardware": "A100",
+  "restart_queue": "GPU4-A100",
+  "routing_authority": "User: A100\u56db\u5361\u6267\u884c",
+  "linux_tracker_integration": {
+    "passed": true,
+    "paired_events": 36,
+    "native_adapter_calls": 48,
+    "threads": [
+      1,
+      2,
+      4
+    ],
+    "scope": "full frozen tracker synthetic merge/rescore/empty-event integration parity",
+    "real_seed2027_qualified": false,
+    "full_replay_qualified": false,
+    "resource_contract": {
+      "CPU": 1,
+      "RAM_bytes": 2147483648,
+      "swap_bytes": 0,
+      "CUDA_disabled": true,
+      "memory_peak": 582070272
+    }
+  },
+  "raw_observation_binding": {
+    "passed": true,
+    "events": 452,
+    "rows": 21278,
+    "files_bytes": 134038886,
+    "raw_observations_sha256": "1caf3ae225e490dcfc4bc59bb60dcad0c30f37f17469cb711f1f894748d72300",
+    "origin_us": 1626155711984308,
+    "context_indices_recomputed": false,
+    "historical_restrictions_replayed": false,
+    "real_event_parity_qualified": false,
+    "elapsed_seconds": 9.98764381557703
+  },
+  "real_context_binding": {
+    "passed": true,
+    "events": 452,
+    "rows": 21278,
+    "context_indices_exact": true,
+    "raw_sha256": "1caf3ae225e490dcfc4bc59bb60dcad0c30f37f17469cb711f1f894748d72300",
+    "elapsed_seconds": 258.032097090967,
+    "history_replay_accepted": false,
+    "result_sha256": "eda6b81af53f9899ac808ea3a27cf12b716cdfdc5093e26dc925f18d1ca526b1"
+  },
+  "paired_real_replay": {
+    "checked_at": "2026-10-19T07:23:36.402797+00:00",
+    "host": "lbin@10.100.35.112",
+    "root": "/home/lbin/rbf-recovery2027-paired-replay-v2-20261019",
+    "container": "rbf-recovery2027-paired-replay-v2-20261019",
+    "container_id": "f126bb5216fff80be2c90980f6ec9bddf190493306a6fdf66789c1dfdb09a3e1",
+    "container_PID": 1305435,
+    "supervisor_PID": 1305323,
+    "guard_PID": 1305500,
+    "observed_status": "running",
+    "last_verified_paired_events": 82,
+    "total_events": 452,
+    "guard_ready_before_request": true,
+    "next_action": "Inspect exact container and same output; never duplicate from observation timeout",
+    "restart_performed": false,
+    "full_replay_qualified": false,
+    "first_attempt_retained": "/home/lbin/rbf-recovery2027-paired-replay-20261019",
+    "first_attempt_failure": "g++ temporary directory read-only; failed before replay; fixed TMPDIR=/output in v2",
+    "production_timestamp_note": "Use event records and latest_eta separately; observer check time is not production time."
+  },
+  "paired_prefix_observation": {
+    "checked_at": "2026-10-19T07:23:36.402797+00:00",
+    "paired_events": 82,
+    "expected_events": 452,
+    "search_steps": 12456,
+    "nonzero_search_events": 5,
+    "prefix_timing_seconds": {
+      "baseline_seconds": 1329.0444636428729,
+      "threaded_seconds": 1322.5737080797553
+    },
+    "scope": "single CPU native adapter correctness validation; not multicore performance",
+    "full_replay_qualified": false,
+    "slow_late_event_qualified": false
+  },
+  "terminal_verifier": {
+    "path": "verify_paired_replay_outputs.py",
+    "production_artifacts_verified": false,
+    "checks": [
+      "terminal container identity and successful exit",
+      "all 452 ordered events and 21278 observations",
+      "prediction and audit hash chains",
+      "observation raw SHA256",
+      "exact paired factors, metadata and event requests",
+      "SQLite integrity and stable file hashes",
+      "all persistent table schemas and every row, including component prefixes and branch states"
+    ],
+    "local_commit_chain_check": "one valid case and four corruption cases passed; not production acceptance",
+    "collector_path": "collect_projection_terminal.py",
+    "all_table_controls": {
+      "equal_completed_synthetic_pairs": 28,
+      "corruption_cases_rejected": 5,
+      "evidence": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-threaded-optimization-20261019/persistent-state-verifier-validation.json",
+        "sha256": "7fe6034d316900de7d71a263f5ccd82668f642a13b131def9f7c5e84b647b9d0"
+      }
+    }
+  },
+  "rank_cpu_contract_local_tests": {
+    "passed": 7,
+    "Linux_affinity_verified": false,
+    "physical_CPU_ownership_verified": false,
+    "multicore_performance_verified": false,
+    "fixed_four_threads_required": false,
+    "fixed_sixteen_core_floor": false,
+    "existing_quota_reported_not_modified": true
+  },
+  "A100_access_route": "ClearML only, user explicitly confirmed",
+  "resource_authority": {
+    "subsequent_A100_CPU_RAM_caps_added": false,
+    "prior_resource_contracts": "Historical test observations only, not requirements for subsequent A100 work",
+    "route": "ClearML only",
+    "GPU_count": 4
+  },
+  "projection_candidate": {
+    "Linux_synthetic_task": "ba03f18bb4174185ae947555a2fc78f0",
+    "Linux_synthetic_passed": true,
+    "Linux_synthetic_paired_events": 12,
+    "real_task": "7c9beb09c18e48999fd94e0047c81b74",
+    "observed_at": "2026-10-19T07:25:19.365971+00:00",
+    "observed_status": "in_progress",
+    "verified_pairs_visible": 53,
+    "total_events": 452,
+    "native_adapter_enabled": false,
+    "full_real_parity_verified": false
+  },
+  "combined_candidate_qualified": false,
+  "full_goal_scope": "This record concerns recovery-off2027 restart qualification only. A-K full replay, teachers, independent metrics, resource comparisons and paper evidence remain separate.",
+  "combined_Linux_synthetic": {
+    "task_id": "3c5334204f15421597bdb8f75b57ab18",
+    "verified_at": "2026-10-19T07:37:31.194317+00:00",
+    "passed": true,
+    "paired_events": 84,
+    "database_pairs_independently_equal": 28,
+    "all_artifacts_SHA_readback": true,
+    "threads": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "real_event_acceptance": false,
+    "multicore_performance_qualified": false
+  },
+  "combined_real_validation": {
+    "kind": "clearml-combined",
+    "task_id": "4623f764376546d7a82794405321e66a",
+    "status": "in_progress",
+    "worker": "10.100.34.18-A100:gpu4,5,6,7",
+    "latest_actual_event": {
+      "stage": "event_begin",
+      "completed_events": 55,
+      "observation": "actual event entry",
+      "event_index": 55,
+      "event_id": "original-paired-train-v1:0002:000470",
+      "arm": "baseline",
+      "event_seconds": null,
+      "at": "2026-10-19T07:54:40.519542+00:00",
+      "ETA_seconds": null,
+      "ETA_reason": "heterogeneous replay event costs; no reliable remaining time"
+    },
+    "verified_pairs": 55,
+    "artifacts": [],
+    "observed_at": "2026-10-19T07:57:07.500161+00:00",
+    "full_real_parity_verified": false
+  },
+  "restart_candidate": {
+    "source_sha256": "2970c568fe6528c2981c1fbb65e438c75cc5403c141069730a39735dabf6528d",
+    "plan_sha256": "0f6b246de5cc275f30f7c0c39d8bb82abef60dee7ce56978eb3e28b20523e6d9",
+    "built": true,
+    "submitted": false,
+    "threads_selected": false,
+    "evidence": {
+      "persistent-state-verifier-validation.json": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-threaded-optimization-20261019/persistent-state-verifier-validation.json",
+        "sha256": "7fe6034d316900de7d71a263f5ccd82668f642a13b131def9f7c5e84b647b9d0"
+      },
+      "restart-source-install-local-validation.json": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-threaded-optimization-20261019/restart-source-install-local-validation.json",
+        "sha256": "88bde36c608246187c69f930fcecac9e9597fafa2b7eba85e9d15fc01570614e"
+      },
+      "restart-resource-negative-controls.json": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-threaded-optimization-20261019/restart-resource-negative-controls.json",
+        "sha256": "3b83667e54b363a53086c464f7285c5f6ddb20a79799d79ae577b7302c60eb80"
+      },
+      "four-rank-full-schedule-readiness.json": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-threaded-optimization-20261019/four-rank-full-schedule-readiness.json",
+        "sha256": "95263577b048358168a8e21b899bb9dfb08f53751d3196e6314d54cfaf897f17"
+      },
+      "four-GPU-restart-candidate-build.json": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-threaded-optimization-20261019/four-GPU-restart-candidate-build.json",
+        "sha256": "de35a2bfff00c7844742998c101a83f0ba7e07607894d3cc2ed8802814729e4d"
+      },
+      "restart-installer-Linux-submission.json": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/recovery2027-threaded-optimization-20261019/restart-installer-Linux-submission.json",
+        "sha256": "1d7f4d60a17aa4d1b8b835b499306951363f96692edfc71202aefb740beeef31"
+      }
+    }
+  },
+  "previous_record_sha256": "42fb3f0d937a4ae6fceb74d144c04fa52ab22f3922a88d341a7e4005de55e036"
+}

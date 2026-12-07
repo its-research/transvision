@@ -1,0 +1,55 @@
+{
+  "checks_passed": 7,
+  "checks": [
+    {
+      "case": "original_codec_and_independent_reader_fresh_process",
+      "expected_accept": true,
+      "actual_exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "wrong_original_source_SHA",
+      "expected_accept": false,
+      "actual_exit_code": 1,
+      "passed": true
+    },
+    {
+      "case": "changed_typed_row",
+      "expected_accept": false,
+      "actual_exit_code": 1,
+      "passed": true
+    },
+    {
+      "case": "corrupt_witness",
+      "expected_accept": false,
+      "actual_exit_code": 1,
+      "passed": true
+    },
+    {
+      "case": "missing_witness",
+      "expected_accept": false,
+      "actual_exit_code": 1,
+      "passed": true
+    },
+    {
+      "case": "unexpected_table",
+      "expected_accept": false,
+      "actual_exit_code": 1,
+      "passed": true
+    },
+    {
+      "case": "false_original_byte_identity",
+      "expected_accept": false,
+      "actual_exit_code": 1,
+      "passed": true
+    }
+  ],
+  "audit_entry_sha256": "f1537aa88599699f8367533d73d64f7c6cd64894e44acf8760314290c5d73c61",
+  "frozen_compactor_sha256": "fce8ef35bfb2cfa9f1e1aacf25ff01d47722c04c4dca2bc4aeb7f4603360422a",
+  "independent_reader_sha256": "56d315746ef08186622898e7bf19723951a87b73c89cfcb1c1f6719cbdf84b10",
+  "source_fixture_sha256": "eadf591f3294d1adc99bf7eabf2eae7fdcfb1f0dc45cf7dbeb5ca9f339b8edd1",
+  "compact_fixture_sha256": "62ac8947969ff9ee049d4bfd55f556b500123e476a38dbae81ed967d812aa5ae",
+  "all_numeric_oracles_not_executed": true,
+  "real0037_storage_not_yet_qualified": true,
+  "test_output": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/original-compact-pair-integrity-controls-20261028"
+}

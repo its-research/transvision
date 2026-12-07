@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-10-21T23:58:24.636801+00:00",
+  "scope": "Frozen source database cardinality review, not disk peak admission",
+  "sources": {
+    "persistent_forest.py": "c18a7cc808af096869748df2e947d3f7cf6599743054b63d65610d12460c002d",
+    "persistent_component_tracking.py": "5d39ae1578d7331968a4bf3ed60062135946d8f89975f1651ff7528454e8b5b1",
+    "batched_branch_states.py": "21eacc928a159c46eb4ed09741c610b17a7df3f142d882718b465602c2dc2b96"
+  },
+  "stored_config_limits": {
+    "max_total_prefix_nodes": 1000000,
+    "max_member_rows": 1000000,
+    "max_components": 4096,
+    "max_total_frontier": 65536,
+    "sqlite_cache_kib": 8192
+  },
+  "findings": [
+    "Global prefix count sums all component catalog entries, including preserved component tables, rather than only live components",
+    "State rows use prefix handle as primary key and are inserted on demand; one state per prefix handle in each component",
+    "Per-event state work limit does not bound cumulative database bytes",
+    "Event records retain request, prediction and audit blobs; index, page and rollback overhead must also be accounted"
+  ],
+  "remaining": [
+    "Bound variable JSON state and event payload bytes",
+    "Include component metadata, table/index pages and rollback/temp peak"
+  ],
+  "workload_resource_admitted": false,
+  "batched_writer_review": {
+    "same_states_table_handle_key": true,
+    "same_payload_fields": [
+      "mean",
+      "covariance",
+      "first_us",
+      "last_us",
+      "last_order",
+      "max_score"
+    ],
+    "birth_and_out_of_order_use_serial_ensure_state": true,
+    "each_batched_update_charges_original_work_budget": true,
+    "pending_dependency_count_limit": 4096,
+    "max_batch_from_frozen_command": 64,
+    "candidate_value_bytes_not_proven_equal": true
+  }
+}

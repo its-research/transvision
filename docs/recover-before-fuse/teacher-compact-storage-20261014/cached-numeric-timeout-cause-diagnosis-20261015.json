@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-10-15T11:22:08.714698+00:00",
+  "kind": "retained_failed_numeric_stage_and_sample_profile_diagnosis",
+  "profile_path": "docs/recover-before-fuse/teacher-compact-storage-20261014/three-record-profile-readback-20261015/output/profile.json",
+  "profile_sha256": "0431ef7e10b13d8c1ef68bbc886ac6a56bb46829866b1680eec6782e13da5737",
+  "profile_container_exit_code": 0,
+  "actual_retained_inputs_mounted_read_only": true,
+  "launch_template_stdout_real_inputs_mounted_false_is_inapplicable": true,
+  "sample_scope": "3firstcandidate records from ordinal100; not whole trajectory timing",
+  "records_checked": 3,
+  "sample_max_abs_error": 0.0,
+  "profile_total_seconds": 5.357080425,
+  "snapshot_cumulative_seconds": 2.7084248200000003,
+  "decision_cumulative_seconds": 2.362192996,
+  "witness_load_seconds": 0.23988793976604939,
+  "profile_includes_instrumentation_overhead": true,
+  "nested_cumulative_times_must_not_be_added_again": true,
+  "json_loads_calls": 510792,
+  "upper_calls": 15436,
+  "whole_trace_candidate_records": 148075,
+  "whole_trace_count_source_sha256": "fb0587d9ac8be339e3f557928b503d14aa6fec8396bedd3cababc95cfdc8bb81",
+  "first25_log_to_wall_stop_seconds": 12932.158876895905,
+  "first25_log_to_stop_wall_fraction": 0.8980665886733267,
+  "source_bindings": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/trajectory.py",
+      "sha256": "37ddf0a7437064d41f6df36a0879eb67b19a430e306c2fb1c8d6e48827c894a9"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/oracle.py",
+      "sha256": "2aecc66e8c6667b8cf3dc1b6b70eda596049d9eab5cfc2a63ab29e9d5298eef5"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-identity-forest-audit-v1-20261001/oracle.py",
+      "sha256": "24be6bf660cbecadc3102320e18e5b12ff06063b050e4dfc44307d4defeea8a8"
+    }
+  ],
+  "findings": [
+    "sampled snapshot reconstruction and decision/mass arithmetic dominate witness loading",
+    "payload cache does not remove repeated JSON jump parsing or per-frontier row-relaxation sums",
+    "full124event or wholecohort runtime shares and actual full-run cache hit rate were not measured"
+  ],
+  "next_safe_action": "qualify an isolated bounded metadata-decoding transport candidate without modifying frozen mathematical code or skipping any assertion; no full failed retry without its original gate",
+  "original_frozen_verifier_sources_modified": false,
+  "new_full_sequence_retry_started": false,
+  "whole_oracle_timing_fraction_established": false,
+  "scientific_acceptance": false
+}

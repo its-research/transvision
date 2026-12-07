@@ -1,0 +1,12 @@
+{
+  "at": "2026-10-29T12:32:44.586680+08:00",
+  "tool_chunk": "851ce5",
+  "actual_exit_code": 1,
+  "entry_SHA": "d5245af0456038bef2be921fa0c869458f42619966a62973b1cc67fad5ce7268",
+  "stage": "local_synthetic_fixture_validation",
+  "error": "Original frozen snapshot rejects nodes=0; test incorrectly put it in valid cases",
+  "frozen_gate": "assert type(n) is int and n > 0 and value[revision] == 0",
+  "real_sequence_executed": false,
+  "remedy": "Move zero-node fixture to required rejection controls; do not alter original function, candidate or tolerance",
+  "original_source_changed": false
+}

@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-10-11T08:54:19.416469+00:00",
+  "checks": [
+    {
+      "file": "produce_native_full_row_CUDA.py",
+      "sha256": "d5f07e3e54f3c80c823bdf4a52ac6845e80eba82f2b0c85553cb0c8db2569ec8",
+      "syntax_pass": true
+    },
+    {
+      "file": "verify_native_full_row_CUDA.py",
+      "sha256": "1ebdca84e41eec9bee3e0fae3d46661a41702e651d53a2f155f41ccf2b0f99d0",
+      "syntax_pass": true
+    },
+    {
+      "unapproved_producer_rejected_before_GPU_import": true
+    },
+    {
+      "changed_reference_rejected_before_import": true
+    }
+  ],
+  "scope": {
+    "seeds": [
+      1337,
+      2027,
+      3407
+    ],
+    "sequences_per_seed": 32,
+    "total_real_rows": 2364754,
+    "atol": 0.0001,
+    "rtol": 0.0001
+  },
+  "execution_started": false,
+  "independent_numeric_accepted": false,
+  "approval_pending": true,
+  "remaining": [
+    "SHA-bound per-seed requests and launcher",
+    "verify shard loading peak memory fits 2 GiB before full run",
+    "explicit full-row CUDA execution authorization",
+    "actual producer outputs and independent full-row audit"
+  ],
+  "software_checks_are_not_experiment_acceptance": true
+}

@@ -1,0 +1,134 @@
+{
+  "at": "2026-10-27T07:06:45.268864+08:00",
+  "boundary_cases": [
+    {
+      "boundary": "birth_ULP",
+      "score_hex": "0x1.3333333333332p-2",
+      "reference_us": 0,
+      "survival": 0.9,
+      "outputs": 0,
+      "byte_exact": true
+    },
+    {
+      "boundary": "birth_ULP",
+      "score_hex": "0x1.3333333333333p-2",
+      "reference_us": 0,
+      "survival": 0.9,
+      "outputs": 1,
+      "byte_exact": true
+    },
+    {
+      "boundary": "birth_ULP",
+      "score_hex": "0x1.3333333333334p-2",
+      "reference_us": 0,
+      "survival": 0.9,
+      "outputs": 1,
+      "byte_exact": true
+    },
+    {
+      "boundary": "age_microsecond",
+      "score_hex": "0x1.999999999999ap-1",
+      "reference_us": 1999999,
+      "survival": 0.9,
+      "outputs": 1,
+      "byte_exact": true
+    },
+    {
+      "boundary": "age_microsecond",
+      "score_hex": "0x1.999999999999ap-1",
+      "reference_us": 2000000,
+      "survival": 0.9,
+      "outputs": 1,
+      "byte_exact": true
+    },
+    {
+      "boundary": "age_microsecond",
+      "score_hex": "0x1.999999999999ap-1",
+      "reference_us": 2000001,
+      "survival": 0.9,
+      "outputs": 0,
+      "byte_exact": true
+    },
+    {
+      "boundary": "decayed_prune_ULP",
+      "score_hex": "0x1.fffffffffffffp-2",
+      "reference_us": 1000000,
+      "survival": 0.1,
+      "outputs": 0,
+      "byte_exact": true
+    },
+    {
+      "boundary": "decayed_prune_ULP",
+      "score_hex": "0x1.0000000000000p-1",
+      "reference_us": 1000000,
+      "survival": 0.1,
+      "outputs": 1,
+      "byte_exact": true
+    },
+    {
+      "boundary": "decayed_prune_ULP",
+      "score_hex": "0x1.0000000000001p-1",
+      "reference_us": 1000000,
+      "survival": 0.1,
+      "outputs": 1,
+      "byte_exact": true
+    }
+  ],
+  "deferred_histories": [
+    {
+      "late_state_us": 0,
+      "observations": 5,
+      "output_comparisons": 12,
+      "terminal_state_byte_exact": true,
+      "prefix_caches_cleared_at_each_append": true
+    },
+    {
+      "late_state_us": 500000,
+      "observations": 5,
+      "output_comparisons": 12,
+      "terminal_state_byte_exact": true,
+      "prefix_caches_cleared_at_each_append": true
+    },
+    {
+      "late_state_us": 1000000,
+      "observations": 5,
+      "output_comparisons": 12,
+      "terminal_state_byte_exact": true,
+      "prefix_caches_cleared_at_each_append": true
+    },
+    {
+      "late_state_us": 2000000,
+      "observations": 5,
+      "output_comparisons": 12,
+      "terminal_state_byte_exact": true,
+      "prefix_caches_cleared_at_each_append": true
+    }
+  ],
+  "all_passed": true,
+  "source_readback": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/synthetic_threshold_and_deferred_history_control.py",
+      "sha256": "0d6423117c6363e88675d0a2a8e9fa501932df39ca8da2859d6f6c1da99af9af"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/load_exact_state_kernel_raw_v2.py",
+      "sha256": "a5ba553f06e4319324ded2dcc31307d247819d20a1d9027bbcd33ea7109db2ad"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/synthetic_state_operator_checks.py",
+      "sha256": "07db78b2439d5ab7c1129a5e542d260821b7c6874eef370252ce326bffa44a2d"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/persistent_forest_output_prefilter_candidate.py",
+      "sha256": "37ee9698021e1a7001c02b347a2096e92afec93c2af17de7266cec989d1a6efe"
+    }
+  ],
+  "only_predict_AST_changed": true,
+  "original_work_cap": 65536,
+  "real_data_used": false,
+  "failed_event_replayed": false,
+  "production_failure_resolved": false,
+  "whole_sequence_accepted": false,
+  "active_task_modified": false,
+  "wall_seconds": 0.12525470898253843
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-28T21:53:56.151329+08:00",
+  "approved": true,
+  "direct_user_instructions": [
+    "使用3090整机",
+    "以及5090后四卡"
+  ],
+  "scope": "Use these routes for existing authorized work after fresh resource and frozen-runtime admission; no unrelated task changes; probe once per route; no automatic retry",
+  "source_pins": {
+    "submit_resource_inventory_once.py": "bb87408f00c8900ea7d52f287cf99c2203b383aaa87a75762d13d4390151f39d",
+    "readonly_resource_probe.py": "7947b845895b6298102249bc5cebcfcef31493a378065d92857dd5b4a5809a97"
+  },
+  "mapping_controls_passed": [
+    "valid_[0, 1, 2, 3, 4, 5, 6, 7]",
+    "reject_invalid",
+    "reject_invalid",
+    "reject_invalid",
+    "valid_[4, 5, 6, 7]",
+    "reject_invalid",
+    "reject_invalid",
+    "reject_invalid"
+  ]
+}

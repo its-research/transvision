@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-10-11T07:32:41.366053+00:00",
+  "independent_evaluation_tests_passed": 17,
+  "existing_scan_tests_passed": 5,
+  "scan_end_to_end_passed": false,
+  "terminal_failure": "V2V replay requires explicit hash-pinned nominal admission",
+  "runner_sha256": "a314110327007697958c6ee676e361fd741b18c0fbb23c6dbe6da0107dff6ebf",
+  "required_next_fix": "Bind per-seed nominal admission in scan planning, child command and freeze input verification; preserve mandatory validate(cache,events,configuration) gate. Update synthetic fixture to generate valid nominal admission rather than bypassing it.",
+  "failure_reports": [
+    "fresh-process-tests-software.xml",
+    "fresh-process-dependency-tests-software.xml",
+    "fresh-process-SHM-tests-software.xml"
+  ],
+  "scientific_acceptance": false
+}

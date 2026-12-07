@@ -1,0 +1,279 @@
+{
+  "source_sha256": {
+    "job.py": "c4681b8e21fb0147fe5f202c46c4f87b5b346f1f5e84b5f618530832693c45e2",
+    "harness.py": "0dffd3fdb68e018f3867627a667f74311633ae1757c086ba83cb8835888a608a",
+    "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+    "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+    "rank/check_rank_durable_eta_candidate.py": "d6406df728a492b0bf439eff69e7fda5a90536574853fb88b1a018929e9a4e9f",
+    "rank/rank_durable_eta_observer_candidate.py": "eb6c58f5f86d441ad284f21eee5351d62b0a474e47202eed946fa8a836036cb1",
+    "rank/bounded_rank_transport_progress_candidate.py": "bdb9dd05401da97acb94d44e3524a8022abfc58a572752a1c3764fb720aedfa1",
+    "rank/verify_original_forest_rank_progress_candidate.py": "0e080e3463ff20b74d20da80529e5ec08dfacd01c4b44fd7b2435a791f9d167b",
+    "rank/check_bounded_rank_pipeline.py": "a5b9d5cef36c86c6fc5cffe5f2e4ea12be850feba039a845fe1896586647099a",
+    "rank/verify_original_forest_rank_candidate.py": "75aaf30214ca8c8f62acf18b041533484dd8162dad4f8dcbaf1c9b424bbac112",
+    "rank/verify_original_forest_rank_v2_candidate.py": "777894c73bb9d33e8cf19ff2f3e333e6230ac6138881c134f7aa16e83dd4a768",
+    "rank/bounded_rank_transport_candidate.py": "6b3f851e1bc81d6fabef5eea4215be4008e270542a718efca4fab8ff56da1245",
+    "teacher-storage-candidate-20261014/stream_archive.py": "baba19b7695588f12ea6ab6c6cf8a66c923fd2228ccbf0481e9e3ba39f0feff9",
+    "storage_stage_eta_candidate.py": "6592c4e0f787a6ba000b11dc20436062accb587bd355e9f923c3105f2f8b43a1",
+    "durable_eta_log_candidate.py": "4e4ba4932a76d08975fcc3f2b3b13c3cb486e84759f09be0ef1d9e0fadf6b4f3",
+    "conditional_eta_extension_candidate.py": "3377dd18c16136b615077c3f5c752b141759ad439fbbffcb20b114fdd7de4721",
+    "qualification-contract.json": "edf9e55068311c3936059db319704d2728460024a155b4629e00bd9504716b23"
+  },
+  "docker": {
+    "Id": "a69a599b03a9b42d2927b92e9b7176141cb5d94bc4417692598d3c875ea2c6ae",
+    "Image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "State": {
+      "Status": "exited",
+      "Running": false,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 0,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-10-19T02:10:48.842315441Z",
+      "FinishedAt": "2026-10-19T02:10:49.100903913Z"
+    },
+    "HostConfig": {
+      "Binds": null,
+      "ContainerIDFile": "/home/lbin/rbf-rank-durable-eta-controls-20261019/supervision/owned-container-id",
+      "LogConfig": {
+        "Type": "json-file",
+        "Config": {}
+      },
+      "NetworkMode": "none",
+      "PortBindings": {},
+      "RestartPolicy": {
+        "Name": "no",
+        "MaximumRetryCount": 0
+      },
+      "AutoRemove": false,
+      "VolumeDriver": "",
+      "VolumesFrom": null,
+      "ConsoleSize": [
+        0,
+        0
+      ],
+      "CapAdd": null,
+      "CapDrop": [
+        "ALL"
+      ],
+      "CgroupnsMode": "private",
+      "Dns": null,
+      "DnsOptions": [],
+      "DnsSearch": [],
+      "ExtraHosts": null,
+      "GroupAdd": null,
+      "IpcMode": "private",
+      "Cgroup": "",
+      "Links": null,
+      "OomScoreAdj": 0,
+      "PidMode": "",
+      "Privileged": false,
+      "PublishAllPorts": false,
+      "ReadonlyRootfs": true,
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "UTSMode": "",
+      "UsernsMode": "",
+      "ShmSize": 67108864,
+      "Runtime": "runc",
+      "Isolation": "",
+      "CpuShares": 0,
+      "Memory": 2147483648,
+      "NanoCpus": 1000000000,
+      "CgroupParent": "",
+      "BlkioWeight": 0,
+      "BlkioWeightDevice": [],
+      "BlkioDeviceReadBps": [],
+      "BlkioDeviceWriteBps": [],
+      "BlkioDeviceReadIOps": [],
+      "BlkioDeviceWriteIOps": [],
+      "CpuPeriod": 0,
+      "CpuQuota": 0,
+      "CpuRealtimePeriod": 0,
+      "CpuRealtimeRuntime": 0,
+      "CpusetCpus": "2",
+      "CpusetMems": "",
+      "Devices": [],
+      "DeviceCgroupRules": null,
+      "DeviceRequests": null,
+      "MemoryReservation": 0,
+      "MemorySwap": 2147483648,
+      "MemorySwappiness": null,
+      "OomKillDisable": null,
+      "PidsLimit": 64,
+      "Ulimits": [],
+      "CpuCount": 0,
+      "CpuPercent": 0,
+      "IOMaximumIOps": 0,
+      "IOMaximumBandwidth": 0,
+      "Mounts": [
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-rank-durable-eta-controls-20261019",
+          "Target": "/job",
+          "ReadOnly": true
+        },
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-rank-durable-eta-controls-20261019/output",
+          "Target": "/output"
+        }
+      ],
+      "MaskedPaths": [
+        "/proc/acpi",
+        "/proc/asound",
+        "/proc/interrupts",
+        "/proc/kcore",
+        "/proc/keys",
+        "/proc/latency_stats",
+        "/proc/sched_debug",
+        "/proc/scsi",
+        "/proc/timer_list",
+        "/proc/timer_stats",
+        "/sys/devices/virtual/powercap",
+        "/sys/firmware",
+        "/sys/devices/system/cpu/cpu0/thermal_throttle",
+        "/sys/devices/system/cpu/cpu1/thermal_throttle",
+        "/sys/devices/system/cpu/cpu2/thermal_throttle",
+        "/sys/devices/system/cpu/cpu3/thermal_throttle",
+        "/sys/devices/system/cpu/cpu4/thermal_throttle",
+        "/sys/devices/system/cpu/cpu5/thermal_throttle",
+        "/sys/devices/system/cpu/cpu6/thermal_throttle",
+        "/sys/devices/system/cpu/cpu7/thermal_throttle",
+        "/sys/devices/system/cpu/cpu8/thermal_throttle",
+        "/sys/devices/system/cpu/cpu9/thermal_throttle",
+        "/sys/devices/system/cpu/cpu10/thermal_throttle",
+        "/sys/devices/system/cpu/cpu11/thermal_throttle",
+        "/sys/devices/system/cpu/cpu12/thermal_throttle",
+        "/sys/devices/system/cpu/cpu13/thermal_throttle",
+        "/sys/devices/system/cpu/cpu14/thermal_throttle",
+        "/sys/devices/system/cpu/cpu15/thermal_throttle"
+      ],
+      "ReadonlyPaths": [
+        "/proc/bus",
+        "/proc/fs",
+        "/proc/irq",
+        "/proc/sys",
+        "/proc/sysrq-trigger"
+      ]
+    },
+    "Mounts": [
+      {
+        "Type": "bind",
+        "Source": "/home/lbin/rbf-rank-durable-eta-controls-20261019/output",
+        "Destination": "/output",
+        "Mode": "",
+        "RW": true,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "/home/lbin/rbf-rank-durable-eta-controls-20261019",
+        "Destination": "/job",
+        "Mode": "",
+        "RW": false,
+        "Propagation": "rprivate"
+      }
+    ]
+  },
+  "checked_at": "2026-10-19T02:10:57.278439+00:00",
+  "files": {
+    "output/result.json": {
+      "controls": [
+        {
+          "case": "valid",
+          "durable_records": 16,
+          "assessment": "no_active_stage_completion_requires_terminal_check"
+        },
+        {
+          "case": "bad-factor",
+          "durable_records": 14,
+          "assessment": "stage_failed"
+        },
+        {
+          "case": "periodic_unknown_ETA",
+          "no_fabricated_work_increment": true,
+          "assessment": "fresh_complete_ETA_log_unknown_allowed"
+        }
+      ],
+      "scientific_acceptance": false,
+      "real_archive_processed": false,
+      "status": "completed",
+      "source_pins": {
+        "job.py": "c4681b8e21fb0147fe5f202c46c4f87b5b346f1f5e84b5f618530832693c45e2",
+        "harness.py": "0dffd3fdb68e018f3867627a667f74311633ae1757c086ba83cb8835888a608a",
+        "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+        "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+        "rank/check_rank_durable_eta_candidate.py": "d6406df728a492b0bf439eff69e7fda5a90536574853fb88b1a018929e9a4e9f",
+        "rank/rank_durable_eta_observer_candidate.py": "eb6c58f5f86d441ad284f21eee5351d62b0a474e47202eed946fa8a836036cb1",
+        "rank/bounded_rank_transport_progress_candidate.py": "bdb9dd05401da97acb94d44e3524a8022abfc58a572752a1c3764fb720aedfa1",
+        "rank/verify_original_forest_rank_progress_candidate.py": "0e080e3463ff20b74d20da80529e5ec08dfacd01c4b44fd7b2435a791f9d167b",
+        "rank/check_bounded_rank_pipeline.py": "a5b9d5cef36c86c6fc5cffe5f2e4ea12be850feba039a845fe1896586647099a",
+        "rank/verify_original_forest_rank_candidate.py": "75aaf30214ca8c8f62acf18b041533484dd8162dad4f8dcbaf1c9b424bbac112",
+        "rank/verify_original_forest_rank_v2_candidate.py": "777894c73bb9d33e8cf19ff2f3e333e6230ac6138881c134f7aa16e83dd4a768",
+        "rank/bounded_rank_transport_candidate.py": "6b3f851e1bc81d6fabef5eea4215be4008e270542a718efca4fab8ff56da1245",
+        "teacher-storage-candidate-20261014/stream_archive.py": "baba19b7695588f12ea6ab6c6cf8a66c923fd2228ccbf0481e9e3ba39f0feff9",
+        "storage_stage_eta_candidate.py": "6592c4e0f787a6ba000b11dc20436062accb587bd355e9f923c3105f2f8b43a1",
+        "durable_eta_log_candidate.py": "4e4ba4932a76d08975fcc3f2b3b13c3cb486e84759f09be0ef1d9e0fadf6b4f3",
+        "conditional_eta_extension_candidate.py": "3377dd18c16136b615077c3f5c752b141759ad439fbbffcb20b114fdd7de4721",
+        "qualification-contract.json": "edf9e55068311c3936059db319704d2728460024a155b4629e00bd9504716b23"
+      },
+      "CPU_affinity": [
+        2
+      ],
+      "RAM_bytes": 2147483648,
+      "swap_bytes": 0,
+      "CUDA_disabled": true,
+      "network_disabled": true,
+      "sqlite_version": "3.45.1",
+      "python_version": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+      "memory_peak_bytes": 12496896,
+      "real_inputs_mounted": false
+    },
+    "output/terminal.json": {
+      "status": "completed",
+      "result_sha256": "a2069d81de3f270ccda75cf38ac3651a555b4bbdbf6b967294718077eea80a1f"
+    },
+    "supervision/supervisor-terminal.json": {
+      "scientific_acceptance": false,
+      "request_started": true,
+      "status": "container_terminal",
+      "outcome": "container_exited",
+      "container_id": "a69a599b03a9b42d2927b92e9b7176141cb5d94bc4417692598d3c875ea2c6ae",
+      "final_state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-19T02:10:48.842315441Z",
+        "FinishedAt": "2026-10-19T02:10:49.100903913Z"
+      },
+      "guard_PID": 1274336,
+      "checked_at": "2026-10-19T02:10:49.130915+00:00"
+    },
+    "supervision/input-admission.json": {
+      "container_id": "a69a599b03a9b42d2927b92e9b7176141cb5d94bc4417692598d3c875ea2c6ae",
+      "client_PID": 1274248,
+      "guard_PID": 1274336,
+      "deadline_unix": 1792376088.842315,
+      "guard_ready_before_request": true,
+      "scientific_acceptance": false
+    }
+  },
+  "file_sha256": {
+    "output/result.json": "a2069d81de3f270ccda75cf38ac3651a555b4bbdbf6b967294718077eea80a1f",
+    "output/terminal.json": "c577cf1fee1cce95536c4b4deed20a0e06188618c633415d91f666796a7c599b",
+    "supervision/supervisor-terminal.json": "84ea802f66c0fc946c8937f513d7b02438751ca48e18f5422f71ffaa0c8c1143",
+    "supervision/input-admission.json": "93d262fa07d8317f98580d796a64bab9ab581299d83e80008e8e1cadd0026312"
+  },
+  "scientific_acceptance": false,
+  "real_archive_processed": false
+}

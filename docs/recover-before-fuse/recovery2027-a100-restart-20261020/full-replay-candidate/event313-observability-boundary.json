@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-10-20T09:20:08.422635+00:00",
+  "task_id": "03225babc6c34e45b56f202190ddfcb0",
+  "scope": "latest 100 console events schema inspection; not exhaustive log or artifact inspection",
+  "observed_record_types": [
+    "rbf_experiment_progress_v1/paper_replay_events",
+    "coupled_forest_sequence_progress"
+  ],
+  "observed_timing_scope": "cumulative schedule elapsed_seconds; not individual event wall or process/thread CPU time",
+  "event313_exact_wall_verified": false,
+  "event313_CPU_verified": false,
+  "do_not_infer": [
+    "single event wall from coalesced progress logs",
+    "8 core utilization from configured 8 threads",
+    "performance equivalence from prediction equivalence"
+  ],
+  "next_evidence": "Inspect completed rank2 archive for event-specific metrics; if absent report timing unavailable, do not fabricate or modify live runtime.",
+  "live_runtime_modified": false
+}

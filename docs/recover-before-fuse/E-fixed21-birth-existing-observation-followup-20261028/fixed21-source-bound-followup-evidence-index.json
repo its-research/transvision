@@ -1,0 +1,83 @@
+{
+  "at": "2026-10-28T17:26:03.971001+08:00",
+  "kind": "fixed21_original_birth_and_existing_observation_followup_component_only",
+  "pins": {
+    "followup": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/E-fixed21-birth-existing-observation-followup-20261028/fixed21-existing-observation-followup.json",
+      "sha256": "aae48d1fba8f632f57e495b97766ac1466a80e3fe1f3c0f3dddbcb8aa6e70750"
+    },
+    "independent_SQL": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/E-fixed21-birth-existing-observation-followup-20261028/independent-sql-followup-crosscheck.json",
+      "sha256": "d66866598dcadffdaf796d5b642faa680dadff35bad88cbc3c126b262ebdae62"
+    },
+    "lifecycle": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/E-fixed21-birth-existing-observation-followup-20261028/fixed21-original-lifecycle-anchors.json",
+      "sha256": "b32dff56c8105e70accd3c3c2644e62ac39b257c4f66d471f15114366b19a5a2"
+    },
+    "original_birth_anchors": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/E-fixed21-birth-existing-observation-followup-20261028/original-diagnostic-birth-anchor-crosscheck.json",
+      "sha256": "549495f055acbd8ffe15996c947ad5bbdec4061f05069e6a29cb29a2f9fc1c80"
+    },
+    "original_later_lifecycle": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/E-fixed21-birth-existing-observation-followup-20261028/original-diagnostic-later-lifecycle-crosscheck.json",
+      "sha256": "79a4fcc9b75b0becdb62065135527f226cb405bc7ad7c80df40505e318ddc614"
+    },
+    "first_later_readonly_comparison_failure": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/E-fixed21-birth-existing-observation-followup-20261028/first-later-lifecycle-source-comparison-failure.json",
+      "sha256": "7f4de27298163db1c3bef882cd5861e78743a34cea4ef4f8de244ab1d22eb19c"
+    },
+    "first_verifier_source_preserved": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/E-fixed21-birth-existing-observation-followup-20261028/verify_later_lifecycle_original_diagnostics.first-source-only-failed.py",
+      "sha256": "c5b79766bb22e1ca19c2cea61fc7a0e6d444c6c4b9263ab93798530f34f31901"
+    },
+    "final_verifier_source": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/E-fixed21-birth-existing-observation-followup-20261028/verify_later_lifecycle_original_diagnostics.py",
+      "sha256": "f7d769d8f79d0d741d97ade0095e813661c023ef3a0512437faefb14ad49b8f4"
+    }
+  },
+  "previous_goal_turn_classification": "progress",
+  "previous_goal_turn_evidence": "Real0078 five snapshot and five frozen label sample comparisons, plus existing reference access simulation.",
+  "selection": {
+    "fixed_birth_records_across_three_seeds": 21,
+    "distinct_sequence_frame_node_keys": 11,
+    "all_prior_output_states_equal_at_selected_first_difference": true
+  },
+  "source_birth_anchors": {
+    "M0_birth_rejected_score": 21,
+    "M4_birth": 21,
+    "all42_original_diagnostic_and_prediction_commit_anchors_verified": true
+  },
+  "later_existing_unique_geometric_links": {
+    "births_with_later_link": 8,
+    "distinct_sequence_frame_node_keys": 5,
+    "without_later_link": 13,
+    "first_M0_same_GT_same_frame_no_geometric_correspondence": 6,
+    "first_M0_same_GT_same_frame_unique": 2
+  },
+  "later_lifecycle_original_diagnostics": {
+    "records": 1090,
+    "unique_frames": 1017,
+    "kinds": {
+      "matched": 660,
+      "miss": 410,
+      "kill_after_miss": 18,
+      "kill_before_assignment": 2
+    },
+    "source_lists": {
+      "temporal_assignments": 660,
+      "events": 430
+    },
+    "all_original_frame_commits_matched": true
+  },
+  "local_verifier_failure_preserved_and_corrected": "The first read-only check queried only original events; the frozen auditor also emits temporal_assignments, whose event field can override the wrapper. Original failed script and receipt are preserved.",
+  "limits": [
+    "Fixed selected cases and different seeds are not independent physical events.",
+    "Original unique geometric correspondences are diagnostic and do not establish physical identity truth.",
+    "No later link does not establish an absent GT or false positive.",
+    "No later association, loss or metric difference is causally attributed to the earlier birth.",
+    "No recovery advantage or A–K-wide acceptance is established."
+  ],
+  "new_GT_matching_replay_or_model_execution": false,
+  "0060_and_A100_modified": false,
+  "scientific_cohort_scope_extended": false
+}

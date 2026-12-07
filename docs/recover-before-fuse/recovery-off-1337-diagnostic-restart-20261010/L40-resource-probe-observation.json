@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-10-10T00:12:00.082112+00:00",
+  "task": [
+    {
+      "id": "85fb14e76f974e46948c2ed407026818",
+      "status": "failed",
+      "status_reason": "worker execution exit code 2"
+    }
+  ],
+  "results": [],
+  "latest_logs": [
+    "\nRunning task id [85fb14e76f974e46948c2ed407026818]:\nINFO: script entrypoint contains args, parsing and passing directly to execution: ['-u', '/Users/lbin/transvision/docs/recover-before-fuse/recovery-off-1337-diagnostic-restart-20261010/L40-resource-probe.py']\n[.]$ /usr/bin/python3.12 -u /Users/lbin/transvision/docs/recover-before-fuse/recovery-off-1337-diagnostic-restart-20261010/L40-resource-probe.py\nNo freeze information available\nEnvironment setup completed successfully\n\nStarting Task Execution:\n\n/usr/bin/python3.12: can't open file '/Users/lbin/transvision/docs/recover-before-fuse/recovery-off-1337-diagnostic-restart-20261010/L40-resource-probe.py': [Errno 2] No such file or directory\n",
+    "Process failed, exit code 2",
+    "Collecting filelock<4,>=3.24.2 (from virtualenv<21,>=16->clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/65f/f0d0190ea4203/filelock-3.32.7-py3-none-any.whl (100 kB)\nRequirement already satisfied: platformdirs<5,>=3.9.1 in /usr/local/lib/python3.12/dist-packages (from virtualenv<21,>=16->clearml-agent) (4.3.6)\nInstalling collected packages: distlib, filelock, virtualenv, clearml-agent\n  Attempting uninstall: filelock\n    Found existing installation: filelock 3.16.1\n    Uninstalling filelock-3.16.1:\n      Successfully uninstalled filelock-3.16.1\n"
+  ]
+}

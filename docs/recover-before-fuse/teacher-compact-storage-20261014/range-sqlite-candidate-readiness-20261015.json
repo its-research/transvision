@@ -1,0 +1,252 @@
+{
+  "checked_at": "2026-10-15T05:11:48.388824+00:00",
+  "runtime_scope": "isolated macOS software-prototype environment only; original Linux/frozen environments unchanged",
+  "environment": "/private/tmp/rbf-sqlite-vfs-prototype-symlink-20261015",
+  "wheels": [
+    {
+      "name": "apsw-3.50.4.0-cp312-cp312-macosx_11_0_arm64.whl",
+      "bytes": 1867547,
+      "sha256": "065eef7160223627017a5f98f7ef5de825cdf1620233357534aba65ec76544c6"
+    },
+    {
+      "name": "indexed_gzip-1.10.3-cp311-abi3-macosx_11_0_arm64.whl",
+      "bytes": 338676,
+      "sha256": "2e13790ecf7ff673495b1776a2b4868ffb54e3e73bdf94317fc8033e8156859a"
+    }
+  ],
+  "controls": {
+    "checked_at": "2026-10-15T04:21:31.352050+00:00",
+    "tests_run": 13,
+    "failures": 0,
+    "errors": 0,
+    "measurements": [
+      {
+        "decoded_archive_bytes": 201326592,
+        "index_points": 13,
+        "index_spacing_bytes": 16777216,
+        "decoder_buffer_bytes": 67108864,
+        "compressed_read_buffer_bytes": 1048576,
+        "whole_process_memory_qualified": false,
+        "synthetic_extent_only": true,
+        "compressed_file_bytes": 781324,
+        "full_decoded_file_created": false
+      },
+      {
+        "original_SQLite_bytes": 222208,
+        "compressed_archive_bytes": 215602,
+        "verified_compressed_cache_peak_bytes": 8192,
+        "decoded_member_cache_peak_bytes": 32768,
+        "range_fetches": 159,
+        "typed_rows": 128,
+        "index": {
+          "decoded_archive_bytes": 225280,
+          "index_points": 0,
+          "index_spacing_bytes": 16777216,
+          "decoder_buffer_bytes": 67108864,
+          "compressed_read_buffer_bytes": 1048576,
+          "whole_process_memory_qualified": false
+        },
+        "WITHOUT_ROWID_rows": 128,
+        "uncompressed_SQLite_files_remaining": 0
+      }
+    ],
+    "dependencies": {
+      "apsw": "3.50.4.0",
+      "indexed-gzip": "1.10.3"
+    },
+    "APSW_SQLite_version": "3.50.4",
+    "stdlib_SQLite_version": "3.50.4",
+    "source_sha256": {
+      "check_range_sqlite_candidate.py": "ccfbb2fd65d894ec19b3101a8226645b0694fcdb7d95ef5b4fa093a3f108e34b",
+      "range_sqlite_candidate.py": "1080fc234313354f35b18f9e2491818ce69bbd167deaf258a10fc55373c618f0"
+    },
+    "scope": "small local synthetic software controls including HTTP response rejection and existing typed-table digest parity; no real teacher SQLite, Linux resource or frozen numeric qualification",
+    "typed_digest_verifier_sha256": "ed4df7fc528e46406cbcb3f25a1fe744de336a6a21bcfbfd75240071acdc7aa4",
+    "real_large_database_qualified": false,
+    "old_16GiB_materialized_source_cap_changed": false,
+    "deployed": false,
+    "scientific_acceptance": false
+  },
+  "official_interfaces": [
+    "https://github.com/pauldmccarthy/indexed_gzip",
+    "https://rogerbinns.github.io/apsw/vfs.html"
+  ],
+  "initial_environment_failure": "copied standalone Python executable could not locate libpython3.12.dylib; failed temporary directory preserved; separate symlink environment succeeded",
+  "real_large_database_qualified": false,
+  "old_source_materialization_contract_changed": false,
+  "deployment_permitted_by_this_record": false,
+  "remaining_gates": [
+    "real teacher archive gzip-index/SQLite performance and memory qualification under unchanged Linux2GiB contract; synthetic test does not establish large-asset qualification",
+    "SHA-bound original archive block manifest and original tar member offset/size/digest from a complete original-byte scan",
+    "full real original SQLite typed-table/witness comparison against existing independent qualification route",
+    "compactor source-connection integration and independent lossless readback",
+    "original final-model factors and frozen full teacher numerical acceptance; existing export authorization remains required"
+  ],
+  "previous_control_source_sha256": {
+    "check_range_sqlite_candidate.py": "20cf24de852d05193861e2526fb586d1116266f7a16f8e33a8cdb513d0304ee8",
+    "range_sqlite_candidate.py": "737bb74e125d7b0cf51cfea2a1c5b59be16befc0650030089a00d17567575d1b"
+  },
+  "hard_allocation_limits": {
+    "compressed_cache_bytes": 134217728,
+    "decoded_cache_bytes": 134217728,
+    "single_read_bytes": 16777216,
+    "decoded_window_bytes": 16777216,
+    "decompressed_address_extent_bytes": 137438953472,
+    "whole_process_RAM_qualified": false
+  },
+  "real_transport_preflight_scope": "Earlier two-byte preflight binds previous source SHA only; changed candidate requires renewed transport qualification before deployment.",
+  "index_candidate_policy": {
+    "spacing_bytes": 16777216,
+    "read_buffer_bytes": 1048576,
+    "buffered_reader_bytes": 67108864,
+    "readall_buffer_bytes": 1048576,
+    "max_index_points": 8194,
+    "max_decoded_archive_bytes": 137438953472,
+    "CRC_checks_enabled": true,
+    "full_decode_bounded_scan_before_SQLite": true,
+    "whole_process_memory_qualified": false
+  },
+  "Linux_dependency_probe": {
+    "checked_at": "2026-10-15T03:54:03.896522+00:00",
+    "host": "10.100.35.112",
+    "logical_CPUs": 16,
+    "MemAvailable_bytes": 12622045184,
+    "disk_free_bytes": 57671430144,
+    "host_python": "3.12.3",
+    "apsw_present": false,
+    "indexed_gzip_present": false,
+    "running_CPU_containers_preserved": 2,
+    "new_container_launched": false,
+    "probe_scope": "host modules only; existing frozen container environment not altered"
+  },
+  "next_execution_gate": "Prepare exact Linux binary dependency pins and verify image Python ABI before any bounded Linux software qualification. No real teacher database admitted by this record.",
+  "Linux_synthetic_qualification": {
+    "result_path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/range-reader-linux-readback-20261015/linux-controls.json",
+    "sha256": "6996b633785165af28c90a1038a72a17cdc01cdd6e1de59d0f5d87e9e3eccb07",
+    "tests": 13,
+    "memory_peak_bytes": 268648448,
+    "output_tree_bytes": 26448643,
+    "resource_contract": {
+      "CPU_affinity": [
+        2
+      ],
+      "RAM_bytes": 2147483648,
+      "swap_bytes": 0,
+      "CUDA_disabled": true,
+      "network_disabled": true,
+      "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "python": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+      "disk_contract_bytes": 67108864
+    },
+    "real_teacher_data_used": false,
+    "qualified_scope": "synthetic controls and192MiB logical gzip seek extent only; not real large SQLite"
+  },
+  "block_manifest_and_offset_scanner": {
+    "controls_path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/range-archive-binding-controls-20261015.json",
+    "control_sha256": "bc8ae9043021506fa7bd5489747aae5e257ae05d8dc2a467b49afae9d60c3c7c",
+    "real_scan_contract": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/real-rank2-range-binding-scan-contract-20261015.json",
+    "deployed": false,
+    "launch_gate_controls": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/rank2-range-launch-gate-controls-20261015.json"
+  },
+  "Linux_virtual_compaction_synthetic_qualification": {
+    "result_path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/virtual-compactor-linux-readback-20261015/linux-controls.json",
+    "sha256": "6eb61dbd97a98f034248935bf6f0228a6a1ab5b3aefa800dd4175f061489a05d",
+    "software_controls": 26,
+    "memory_peak_bytes": 267259904,
+    "output_tree_bytes": 26448643,
+    "resource_contract": {
+      "CPU_affinity": [
+        2
+      ],
+      "RAM_bytes": 2147483648,
+      "swap_bytes": 0,
+      "CUDA_disabled": true,
+      "network_disabled": true,
+      "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "python": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+      "disk_contract_bytes": 67108864
+    },
+    "real_teacher_data_used": false,
+    "original_compactor_source_unchanged": true,
+    "SQLite_engine_versions": {
+      "APSW": "3.50.4",
+      "stdlib": "3.45.1"
+    }
+  },
+  "Linux_index_tuned_synthetic_qualification": {
+    "result_path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/virtual-compactor-index-linux-readback-20261015/linux-controls.json",
+    "sha256": "a7940b7ac30d4eb6d31c810e8d42c7bd7ff025730089c35e82ee658744c9820a",
+    "software_controls": 26,
+    "memory_peak_bytes": 199487488,
+    "output_tree_bytes": 26448742,
+    "resource_contract": {
+      "CPU_affinity": [
+        0
+      ],
+      "RAM_bytes": 2147483648,
+      "swap_bytes": 0,
+      "CUDA_disabled": true,
+      "network_disabled": true,
+      "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "python": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+      "disk_contract_bytes": 67108864
+    },
+    "real_teacher_data_used": false,
+    "live_rank2_scanner_source_version_preserved": "8dcf37caad2dfe600e33f255f16a6a9ccb425286a1b2fdad1413fd7fb44c7096"
+  },
+  "Linux_full_storage_pipeline_synthetic_qualification": {
+    "result_path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/virtual-storage-pipeline-linux-readback-20261015/linux-controls.json",
+    "sha256": "efcb0ba537c7b12152d8ecfb44887fcaa3572c786dcc67db8207c3f02fd49d67",
+    "software_controls": 29,
+    "memory_peak_bytes": 199614464,
+    "output_tree_bytes": 26448742,
+    "resource_contract": {
+      "CPU_affinity": [
+        0
+      ],
+      "RAM_bytes": 2147483648,
+      "swap_bytes": 0,
+      "CUDA_disabled": true,
+      "network_disabled": true,
+      "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "python": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+      "disk_contract_bytes": 67108864
+    },
+    "real_teacher_data_used": false,
+    "complete_flow": "original archive byte binding -> immutable pages -> full logical compaction -> independent decode/table digests -> full compressed-byte readback -> durable proof -> release own verified scratch; failure retains output"
+  },
+  "real_archive_full_byte_binding_completed": {
+    "readback_summary": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/rank2-range-binding-readback-20261015/readback-summary.json",
+    "archive_bytes": 99845707167,
+    "file_members": 42,
+    "block_count": 5952,
+    "memory_peak_bytes": 46981120
+  },
+  "real_storage_qualification_running": {
+    "PID": 949213,
+    "contract": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/real-virtual-storage-contract-20261015.json",
+    "remote_root": "/home/lbin/rbf-teacher-rank2-0002-virtual-storage-20261015",
+    "current_stage": "gzip index; no original SQLite materialized",
+    "scientific_acceptance": false
+  },
+  "independent_reader_Linux_synthetic_controls": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/independent-virtual-reader-linux-readback-20261015/controls.json",
+    "sha256": "0f308b7af8948cfd22274ec16acfbd954daf3ab71053786b9692c39d32a47a22",
+    "tests": 3,
+    "memory_peak_bytes": 21618688,
+    "producer_codec_imported_by_verifier_module": false,
+    "real_storage_output_readback_complete": false,
+    "qualification_scope": "synthetic original/compact typed rows and witnesses, corrupted compressed input rejection, and failed consumer scratch retention; no actual teacher target qualification"
+  },
+  "explicit_full_index_candidate": {
+    "software_profile": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/explicit-full-index-software-observation-20261015.json",
+    "Linux_controls_path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/explicit-full-index-linux-readback-20261015/controls.json",
+    "Linux_controls_sha256": "1d576e20e08df9e99aa43144dd41d0d56b799282e06d89ffb4dd610761119776",
+    "Linux_tests": 3,
+    "memory_peak_bytes": 23384064,
+    "future_deployment_only": true,
+    "running_jobs_changed": false,
+    "real_large_archive_qualified": false,
+    "CRC_and_original_member_SHA_checks_preserved": true
+  }
+}

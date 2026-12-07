@@ -1,0 +1,114 @@
+{
+  "kind": "actual_mixed_consumer_independent_readonly_review_v1",
+  "at": "2026-10-29T21:12:54.362614+08:00",
+  "scope": "Read-only software/source-consumption review; only source text, source SHA and AST inspected; no model, numerical oracle, training, manifest materialization, remote action or old task mutation.",
+  "reviewed_files": {
+    "README.md": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer/README.md",
+      "bytes": 4096,
+      "sha256": "e81cbdbbb8e38477d92d33a6e5852ffa23532f00b556865866200ac7eb46edf8"
+    },
+    "mixed_admission.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer/mixed_admission.py",
+      "bytes": 31748,
+      "sha256": "cbce173f75bd90281c0d14b8d8c63bb7b6548e92f1c15cfe93a24254d9db0266"
+    },
+    "run_source_bound_priority.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer/run_source_bound_priority.py",
+      "bytes": 14704,
+      "sha256": "ed1b81d0f63c1af6c2b1c6b28526024c3db4bf4cf54fdcf7a34e943e0d142926"
+    },
+    "source-pins.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer/source-pins.json",
+      "bytes": 65128,
+      "sha256": "3aa1ff198ecfa298c026a3ee6ae2e0427e056c400c1a5c66c7b9708ba64186a5"
+    },
+    "test_consumer_boundaries.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer/test_consumer_boundaries.py",
+      "bytes": 12968,
+      "sha256": "da7618d3b8e5d45cc0973c300074c1f85fce8811c873b2d35b986a6d64aa14a9"
+    }
+  },
+  "exact_source_refs_rechecked": {
+    "portable_reader": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/portable_evidence_reader.py",
+      "bytes": 26532,
+      "sha256": "213b5cea641ac860a0ed64e121a382dce178ba74d53c6469c373299862d6a1d6"
+    },
+    "trainer": {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-final-refit-priority-export-consumer-v1-20261005/source/transvision/models/event_track_v2x/exclusive_allocation_training.py",
+      "bytes": 15142,
+      "sha256": "e61f2803d3e50e85c409659821e3395a38f2c7aadae8d831efb377b335610adf"
+    },
+    "original_gate": {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-final-refit-priority-export-consumer-v1-20261005/source/transvision/models/event_track_v2x/exclusive_priority_admission.py",
+      "bytes": 12020,
+      "sha256": "2e2a837e3f17360cc8831c0d0ade7258bfd4d19f5b78a6066fd9f1b0e3c0c54c"
+    },
+    "consumer_audit": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/consumer-interface-audit-20261029.json",
+      "bytes": 26931,
+      "sha256": "f3db0c83d808c2631c7260a8b88d523e48b1e382cdf9625e87ac2533af617c83"
+    },
+    "source_roles": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/mixed-consumer-source-role-preparation-20261029/actual-source-roles-and-original-gates.json",
+      "bytes": 129233,
+      "sha256": "94f31a2ecd83686e976411a1db29c8b775bafafe73615cdf2a1769602fc93569"
+    },
+    "optimized_join": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/join_optimized_source_bound_reports.py",
+      "bytes": 10104,
+      "sha256": "d839a0f92abda91c036008c2fb32247f5feea1474b5eb1f10cc7f7656a092220"
+    },
+    "role_checker": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/prepare_mixed_consumer_source_roles.py",
+      "bytes": 13916,
+      "sha256": "438f640632fa08d4a7d57a174ca5ed46a7ecdfcbfe38dcf99c41f5ad918e2bf9"
+    }
+  },
+  "blocking_findings_current": [],
+  "resolved_findings": [
+    {
+      "id": "actual_manifest_recipe_and_exporter_binding",
+      "priority": 1,
+      "original_location": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer/mixed_admission.py:347-357 before repair",
+      "problem": "The actual training manifest recipes and exporter map were not consumed; contract48 originally checked only pinned preparation/request equivalents.",
+      "current_location": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer/mixed_admission.py:347-380",
+      "resolution": "validate_training_manifest now binds actual raw/initial recipes, exact exporter map, producer assignments/maps, feature/target interface, full train scope, scientific claims and explicit source roles; verify_exported invokes it after the complete evidence gate.",
+      "reviewed_current_sha256": "cbce173f75bd90281c0d14b8d8c63bb7b6548e92f1c15cfe93a24254d9db0266"
+    }
+  ],
+  "static_findings": {
+    "original48_condition_identities_present": true,
+    "semantic_mapping_is_explicit_and_not_literal_legacy_gate_acceptance": true,
+    "main_prerequisite_preserved": "Pinned validate_main retains model/checkpoint, task/recipe/byte/main identity, 46/7445/223355, original seven semantic flags, 1e-8, capacity/GT-test scope through original evidence and downstream predicates.",
+    "producer_sources": "Per-producer 130-file byte/SHA maps and 11+35 sequence assignments remain separate; the consumer retains its own 21-source allocation map. Common feature modules and 18-feature/target interface are bound. This is an explicit source-role policy, not a claim the old solver-source-equality expression accepts both maps.",
+    "target_family": "The 3090_jumps_once adapter compiles the frozen source-pinned per-report loop unchanged, preserves 30 assertions and structural optimization proof. Partial family grouping is followed by complete ordered46 input and same-database cross-scope joins.",
+    "target_transport": "Kind, task/source/overlay/manifest/submission, registered target path/SHA, execution sequence/failure, orchestration and source_execution_contract keys match collect_optimized_remaining45.py and validate_optimized_receipt. Restored0087 stays separate.",
+    "fit_adaptation": {
+      "one_call_only": true,
+      "independent_reverse_AST_equal": true,
+      "original_import_retained": true,
+      "allocation_sources_calls_preserved": 2,
+      "original_training_split_epochs_optimizer_selection_and_export_unchanged": true
+    },
+    "training_authority": "Actual manifest and entry/adapter/source pins must match separate one-execution authority and exact Linux runtime record before model execution; original 10 epochs, float64 Adam, same seed and original holdout selection remain.",
+    "software_only_control_report": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/actual-consumer-offline-controls-20261029T211141.json",
+      "bytes": 6482,
+      "sha256": "82133eea4d46e683309325f31ee3df964b9ba32a627a1fd0c566c7b7ed7e579a"
+    }
+  },
+  "limits": [
+    "No complete real46 catalog has been positively consumed in this review.",
+    "No Linux actual-consumer runtime qualification or priority training was executed.",
+    "49 offline boundary controls are implementation evidence, not full46 numerical acceptance or a training authorization.",
+    "Complete 46 teacher evidence, remaining five-scope coverage, and exact source-aware assembly/readback must be present before admission.",
+    "Independent selected-checkpoint and tracking-runtime/evaluation acceptance still remain after any future successful training."
+  ],
+  "full46_teacher_admitted": false,
+  "priority_training_admitted": false,
+  "paper_ready": false,
+  "source_files_modified_by_reviewer": false,
+  "models_or_numerical_oracles_executed_by_reviewer": false
+}

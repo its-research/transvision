@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-10-16T00:32:28.015418+00:00",
+  "status": "cache_increase_hypothesis_not_supported_for_real_retry",
+  "evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/source-cache-many-table-profile-readback-20261016/readback-summary.json",
+      "sha256": "21091c82c1a233dfb0dd482a2d45323a3407615d8e5b242b58194cb8b4913e36"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/source-cache-lexical-profile-readback-20261016/readback-summary.json",
+      "sha256": "75104a95da720e55eaaac226c020df669030225e63ae2cd56b572891b8aa0275"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/selected-pages-failed-storage-phase-assessment-20261016.json",
+      "sha256": "6e8a2962648d8c788396e0636c9263d2fab5b662dfa3d006c5b93b46c1c59e96"
+    }
+  ],
+  "completed_software_measurements": {
+    "layouts": 2,
+    "cold_runs": 8,
+    "tables_each_run": 240,
+    "rows_per_pass": 122880,
+    "full_row_passes": 2,
+    "integrity_checks": "all passed",
+    "source_mutation_controls": "all writes rejected"
+  },
+  "findings": [
+    "Increasing SQLite source page cache from 128KiB to 8MiB left verified range bytes and fetch counts identical in both synthetic layouts.",
+    "Mean measured wall differences below one percent do not establish a useful remedy.",
+    "Original failed run spent approximately 142 minutes between source SHA completion and cache release, including full integrity, schema and cache operations. Individual costs remain unisolated."
+  ],
+  "scientific_acceptance": false,
+  "real_input_retried": false,
+  "production_sources_changed": false,
+  "full_goal_complete": false,
+  "real_retry_candidate_ready": false,
+  "next_safe_action": "Prepare bounded indexed/schema-heavy read tracing using synthetic inputs and unchanged frozen storage semantics, to locate repeated decode/read costs; retain original four-hour real-run gate.",
+  "ETA_seconds": null
+}

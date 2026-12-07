@@ -1,0 +1,189 @@
+{
+  "at": "2026-11-02T07:24:39.852753+08:00",
+  "task_id": "6291e52825e245a08c9a113fd80d1707",
+  "status": "in_progress",
+  "worker": "10.100.34.18-A100:gpu0,1,2,3",
+  "platform_started_UTC": "2026-11-01 23:12:42.310000+00:00",
+  "last_update_UTC": "2026-11-01 23:24:39.470000+00:00",
+  "last_iteration": 0,
+  "last_scalar_metrics": {
+    ":monitor:machine": {
+      "network_rx_mbs": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 62.624
+      },
+      "io_read_mbs": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 7.275
+      },
+      "io_write_mbs": {
+        "last": 0.051,
+        "min": 0.044,
+        "max": 268.546
+      },
+      "memory_free_gb": {
+        "last": 205.45,
+        "min": 203.849,
+        "max": 207.781
+      },
+      "cpu_usage": {
+        "last": 6.868,
+        "min": 6.868,
+        "max": 9.302
+      },
+      "network_tx_mbs": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.343
+      },
+      "memory_used_gb": {
+        "last": 3.459,
+        "min": 1.076,
+        "max": 4.963
+      },
+      "cpu_temperature": {
+        "last": 51.793,
+        "min": 50.0,
+        "max": 52.179
+      },
+      "disk_free_percent": {
+        "last": 75.0,
+        "min": 75.0,
+        "max": 75.141
+      }
+    },
+    ":monitor:gpu": {
+      "gpu_0_utilization": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "gpu_2_power_draw": {
+        "last": 37.0,
+        "min": 36.0,
+        "max": 37.0
+      },
+      "gpu_2_mem_used_gb": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "gpu_3_mem_usage": {
+        "last": 1.272,
+        "min": 1.272,
+        "max": 1.272
+      },
+      "gpu_1_mem_used_gb": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "gpu_0_mem_used_gb": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "gpu_3_mem_free_gb": {
+        "last": 39.491,
+        "min": 39.491,
+        "max": 39.491
+      },
+      "gpu_1_power_draw": {
+        "last": 38.948,
+        "min": 37.196,
+        "max": 38.948
+      },
+      "gpu_2_mem_usage": {
+        "last": 1.272,
+        "min": 1.272,
+        "max": 1.272
+      },
+      "gpu_0_mem_usage": {
+        "last": 1.272,
+        "min": 1.272,
+        "max": 1.272
+      },
+      "gpu_3_power_draw": {
+        "last": 35.983,
+        "min": 34.946,
+        "max": 35.983
+      },
+      "gpu_3_mem_used_gb": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "gpu_2_temperature": {
+        "last": 36.0,
+        "min": 33.0,
+        "max": 36.0
+      },
+      "gpu_0_power_draw": {
+        "last": 36.0,
+        "min": 35.0,
+        "max": 36.0
+      },
+      "gpu_0_mem_free_gb": {
+        "last": 39.491,
+        "min": 39.491,
+        "max": 39.491
+      },
+      "gpu_1_mem_usage": {
+        "last": 1.272,
+        "min": 1.272,
+        "max": 1.272
+      },
+      "gpu_2_mem_free_gb": {
+        "last": 39.491,
+        "min": 39.491,
+        "max": 39.491
+      },
+      "gpu_2_utilization": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "gpu_1_temperature": {
+        "last": 37.793,
+        "min": 35.0,
+        "max": 37.793
+      },
+      "gpu_3_utilization": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "gpu_0_temperature": {
+        "last": 37.0,
+        "min": 34.0,
+        "max": 37.0
+      },
+      "gpu_1_mem_free_gb": {
+        "last": 39.491,
+        "min": 39.491,
+        "max": 39.491
+      },
+      "gpu_3_temperature": {
+        "last": 36.793,
+        "min": 34.0,
+        "max": 36.793
+      },
+      "gpu_1_utilization": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    }
+  },
+  "metric_iteration_not_event_count": true,
+  "numeric_progress_not_proved_by_resource_metrics": true,
+  "CPU_metric_scope_correction": {
+    "at": "2026-11-02T07:27:43.480907+08:00",
+    "SDK_source": "/Users/lbin/.local/share/clearml/venv/lib/python3.12/site-packages/clearml/utilities/resource_monitor.py",
+    "implementation": "psutil.cpu_percent(percpu=True); average across CPUs",
+    "scope": "machine CPU activity; not task-specific accumulated CPU or numerical progress",
+    "task_effective_work_proved": false
+  }
+}

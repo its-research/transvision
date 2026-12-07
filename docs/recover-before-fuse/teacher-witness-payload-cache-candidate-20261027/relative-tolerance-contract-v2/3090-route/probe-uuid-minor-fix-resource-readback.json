@@ -1,0 +1,69 @@
+{
+  "at": "2026-10-27T01:57:00.340417+00:00",
+  "purpose": "teacher_witness_payload_cache_control",
+  "probe_task_id": "37c9a238368a49c9ae4432aeb71d8433",
+  "probe_source_sha256": "ed3879b5e88bb633118446366258b66020ac3df04ba9635575b2301923a06352",
+  "resource_admission_passed": false,
+  "numeric_execution": false,
+  "GPU_compute_performed": false,
+  "other_tasks_modified": false,
+  "worker": "10.100.34.27-3090:gpu4,5,6,7",
+  "visible_GPUs": [
+    {
+      "index": 0,
+      "uuid": "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+      "model": "NVIDIA GeForce RTX 3090"
+    },
+    {
+      "index": 1,
+      "uuid": "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+      "model": "NVIDIA GeForce RTX 3090"
+    },
+    {
+      "index": 2,
+      "uuid": "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+      "model": "NVIDIA GeForce RTX 3090"
+    },
+    {
+      "index": 3,
+      "uuid": "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2",
+      "model": "NVIDIA GeForce RTX 3090"
+    }
+  ],
+  "container_local_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "physical_mapping_sources": [
+    {
+      "path": "/proc/driver/nvidia/gpus/0000:a4:00.0/information",
+      "sha256": "26c797059f24aea52ed11f22ef9504c01551e5b197a8bf6139c0edb68fa89fba",
+      "minor": 7,
+      "uuid": "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2"
+    },
+    {
+      "path": "/proc/driver/nvidia/gpus/0000:a0:00.0/information",
+      "sha256": "fecbd7140f1e7b494598496f5a3b33f73162598865b96e9ee621dfb004c296b5",
+      "minor": 6,
+      "uuid": "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df"
+    },
+    {
+      "path": "/proc/driver/nvidia/gpus/0000:9d:00.0/information",
+      "sha256": "108cd442bcd548a4f01ee661399ab7d24383c2021d73305aa50fea231e632e80",
+      "minor": 5,
+      "uuid": "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d"
+    },
+    {
+      "path": "/proc/driver/nvidia/gpus/0000:9c:00.0/information",
+      "sha256": "47e5c4e818405919164830b8f75635b4dc6b94cba52c7819e24e7959735db0ea",
+      "minor": 4,
+      "uuid": "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af"
+    }
+  ],
+  "error_type": "AssertionError",
+  "error_message": "",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/probe_readonly_3090_uuid_minor_fix.py\", line 41, in main\n    mapping,selected_minors=checked_physical_map(observed,by_minor,requested)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.clearml/venvs-builds/code/probe_readonly_3090_uuid_minor_fix.py\", line 9, in checked_physical_map\n    assert set(by_minor)==set(range(8)) and len(set(by_minor.values()))==8\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "automatic_retry": false
+}

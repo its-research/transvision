@@ -1,0 +1,53 @@
+{
+  "receiver_success_case": true,
+  "receiver_negative_cases": [
+    "truncated_file_0",
+    "wrong_SHA_file_0",
+    "truncated_file_1",
+    "wrong_SHA_file_1",
+    "truncated_file_2",
+    "wrong_SHA_file_2",
+    "truncated_file_3",
+    "wrong_SHA_file_3",
+    "truncated_file_4",
+    "wrong_SHA_file_4",
+    "truncated_file_5",
+    "wrong_SHA_file_5",
+    "truncated_file_6",
+    "wrong_SHA_file_6",
+    "trailing_byte",
+    "duplicate_path",
+    "missing_member",
+    "bool_size"
+  ],
+  "real_local_child_client_cases": [
+    {
+      "case": "success",
+      "actual_local_child_exit": 0,
+      "expected_rejection": false,
+      "passed": true,
+      "real_SSH_or_teacher_data_used": false
+    },
+    {
+      "case": "nonzero_exit",
+      "actual_local_child_exit": 23,
+      "expected_rejection": true,
+      "passed": true,
+      "real_SSH_or_teacher_data_used": false
+    },
+    {
+      "case": "source_changed",
+      "actual_local_child_exit": 0,
+      "expected_rejection": true,
+      "passed": true,
+      "real_SSH_or_teacher_data_used": false
+    }
+  ],
+  "source_plan_SHA256": "1dfd894737fa7e6d32e1b73eb57f05bc109b605a89eef5fc20a7e79f4acea6a3",
+  "client_plan_SHA256": "831929c4a982daa48f051e1e8b71bab5646797a2d7bcd6b34f49370dda6ab938",
+  "receiver_SHA256": "cbc312577f6245c707e0c0ddeee7b6e08d1b3e7cafb0ed51ee7698b94baf5afc",
+  "client_SHA256": "89cc7849bfd83bb038dfbf7bb0e1059dd0e07b04e3e340c5b1b1bed66cc0c319",
+  "real_source_transfer_started": false,
+  "numerical_execution": false,
+  "Mac_SHA_or_numeric_computation": false
+}

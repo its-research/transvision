@@ -1,0 +1,37 @@
+{
+  "admitted": true,
+  "seed": 3407,
+  "checked_at": "2026-10-21T15:46:48.128855+00:00",
+  "plan_sha256": "f962eeafd1e55a2820315302c68161d1aab73f3e21456923ef1a208c0f34e57b",
+  "predecessor_terminal_byte_acceptance": true,
+  "predecessor_receipt": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-candidate-20261021/A100-complete-scorer-terminal-readback-7d4d3d5a5b3d4c24a8d45a10345a5a5d.json",
+  "predecessor_receipt_sha256": "a1078cdaadc49d8ae3bbb1bcffe3bca108ae42e46349e126e63da2d354218602",
+  "resource_observation": "716e98efe8574233a9ccaad7b8b24431",
+  "resource_observation_time": "2026-10-21T15:41:14.547721+00:00",
+  "worker_snapshot": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-21T15:46:33.963917+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "75f081a82a3a4d4eb115437c2e27e69c",
+        "last_iteration": 0,
+        "name": "teacher3407 four-A100 combined storage prefix-qualified replacement 20261021",
+        "running_time": 9216000
+      },
+      "last_activity_time": "2026-10-21T15:46:44.872428+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-21T15:46:21.657191+00:00"
+    }
+  ],
+  "teacher_task": "75f081a82a3a4d4eb115437c2e27e69c",
+  "teacher_worker": "10.100.34.18-A100:gpu0,1,2,3",
+  "runtime_resource_recheck_required": true,
+  "scientific_acceptance": false
+}

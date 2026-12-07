@@ -1,0 +1,103 @@
+{
+  "checked_at": "2026-10-10T00:19:22.026524+00:00",
+  "tasks": [
+    {
+      "id": "1b7f24ea882d4534b573e281f4631281",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": ""
+    },
+    {
+      "id": "7cd0fdee614e4c92965438a159280d61",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": ""
+    }
+  ],
+  "logs": {
+    "1b7f24ea882d4534b573e281f4631281": [
+      {
+        "timestamp": 1791591550509,
+        "msg": "{\"phase\": \"registered_input_transfer\", \"role\": \"manifest\", \"completed_bytes\": 63775, \"total_bytes\": 6580499, \"ETA_seconds\": 13.736829924521693}\n"
+      },
+      {
+        "timestamp": 1791591520351,
+        "msg": "ClearML results page: http://10.100.34.118:8080/projects/8b764cc64f514cf3bafabc4db763c038/experiments/1b7f24ea882d4534b573e281f4631281/output/log\n{\"phase\": \"registered_input_transfer\", \"role\": \"source\", \"completed_bytes\": 445539, \"total_bytes\": 445539, \"ETA_seconds\": 0.0}\n{\"phase\": \"registered_input_transfer\", \"role\": \"events-seed1337\", \"completed_bytes\": 94984, \"total_bytes\": 3308460, \"ETA_seconds\": 5.063985089556229}\n{\"phase\": \"registered_input_transfer\", \"role\": \"checkpoint\", \"completed_bytes\": 6391, \"total_bytes\": 6391, \"ETA_seconds\": 0.0}\n{\"phase\": \"registered_input_transfer\", \"role\": \"identity-training\", \"completed_bytes\": 963916, \"total_bytes\": 963916, \"ETA_seconds\": 0.0}\n{\"phase\": \"registered_input_transfer\", \"role\": \"cache-v2\", \"completed_bytes\": 1048576, \"total_bytes\": 3175128610, \"ETA_seconds\": 2321.357951398227}\n"
+      },
+      {
+        "timestamp": 1791591515504,
+        "msg": "development.worker.log_stdout = true\nsdk.development.worker.report_global_mem_used = false\nenvironment.CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL = ****\n\nExecuting task id [1b7f24ea882d4534b573e281f4631281]:\nrepository = \nbranch = \nversion_num = \ntag = \ndocker_cmd = gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb --shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1\nentry_point = bootstrap.py\nworking_dir = .\n\n\n\nRunning task id [1b7f24ea882d4534b573e281f4631281]:\n[.]$ /usr/bin/python3.12 -u bootstrap.py\nNo freeze information available\nEnvironment setup completed successfully\n\nStarting Task Execution:\n\n"
+      },
+      {
+        "timestamp": 1791591510376,
+        "msg": "m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.3\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.1\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m\nLooking in indexes: http://10.100.34.109:3141/root/pypi/+simple/\nCollecting clearml-agent\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/0f0/f071f516c26df/clearml_agent-3.0.3-py3-none-any.whl (1.4 MB)\nRequirement already satisfied: psutil<7.3,>=3.4.2 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (6.1.0)\nRequirement already satisfied: urllib3<3,>=1.21.1 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (2.0.7)\nCollecting virtualenv<21,>=16 (from clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/a00/332e0b089ba64/virtualenv-20.39.1-py3-none-any.whl (5.8 MB)\n"
+      },
+      {
+        "timestamp": 1791591505173,
+        "msg": "Get:12 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]\nGet:13 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2177 kB]\nGet:14 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2166 kB]\nGet:15 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [67.4 kB]\nGet:16 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1702 kB]\nGet:17 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]\nGet:18 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.0 kB]\nGet:19 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [671 B]\nFetched 33.5 MB in 13s (2652 kB/s)\nReading package lists... 92%\n"
+      },
+      {
+        "timestamp": 1791591500121,
+        "msg": "Get:11 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [61.4 kB]\n73% [10 Packages 18.0 MB/19.3 MB 93%]                              2489 kB/s 3s\n"
+      },
+      {
+        "timestamp": 1791591495085,
+        "msg": "ython3.12/dist-packages/pip (python 3.12)\nGet:1 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]\nGet:2 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]\nGet:3 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1546 kB]\nGet:4 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]\nGet:5 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]\nGet:6 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]\nGet:7 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1381 kB]\nGet:8 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2069 kB]\nGet:9 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]\nGet:10 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]\n26% [10 Packages 8716 B/19.3 MB 0%] [8 Packages 1040 kB/2069 kB 50%]\n"
+      },
+      {
+        "timestamp": 1791591489956,
+        "msg": "; [ ! -z $LOCAL_PYTHON ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL python3-pip\" ; [ -z \"$CLEARML_APT_INSTALL\" ] || (apt-get update -y ; apt-get install -y $CLEARML_APT_INSTALL) || (dnf install -y $CLEARML_APT_INSTALL) ; rm -f /usr/lib/python3.*/EXTERNALLY-MANAGED ; [ ! -z $LOCAL_PYTHON ] || export LOCAL_PYTHON=python3 ; $LOCAL_PYTHON -m pip --version > /dev/null || export LOCAL_PYTHON=$(PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin command -v python3) ; $LOCAL_PYTHON -m pip install -U \"pip<20.2 ; python_version < \\'3.10\\'\" \"pip<22.3 ; python_version >= \\'3.10\\' and python_version <= \\'3.11\\'\" \"pip>=23,<26 ; python_version >= \\'3.12\\'\" ; $LOCAL_PYTHON -m pip install -U clearml-agent ; cp /tmp/clearml.conf ~/default_clearml.conf ; NVIDIA_VISIBLE_DEVICES=all $LOCAL_PYTHON -u -m clearml_agent execute --disable-monitoring  --id 1b7f24ea882d4534b573e281f4631281']\n"
+      }
+    ],
+    "7cd0fdee614e4c92965438a159280d61": [
+      {
+        "timestamp": 1791591557113,
+        "msg": "{\"phase\": \"registered_input_transfer\", \"role\": \"events-seed3407\", \"completed_bytes\": 95166, \"total_bytes\": 3308460, \"ETA_seconds\": 3.8693246766024716}\n{\"phase\": \"registered_input_transfer\", \"role\": \"checkpoint\", \"completed_bytes\": 6391, \"total_bytes\": 6391, \"ETA_seconds\": 0.0}\n{\"phase\": \"registered_input_transfer\", \"role\": \"identity-training\", \"completed_bytes\": 963026, \"total_bytes\": 963026, \"ETA_seconds\": 0.0}\n{\"phase\": \"registered_input_transfer\", \"role\": \"cache-v2\", \"completed_bytes\": 1048576, \"total_bytes\": 3115715919, \"ETA_seconds\": 1817.0238494000603}\n"
+      },
+      {
+        "timestamp": 1791591552249,
+        "msg": ".ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb --shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1\nentry_point = bootstrap.py\nworking_dir = .\n\n\n\nRunning task id [7cd0fdee614e4c92965438a159280d61]:\n[.]$ /usr/bin/python3.12 -u bootstrap.py\nNo freeze information available\nEnvironment setup completed successfully\n\nStarting Task Execution:\n\nClearML results page: http://10.100.34.118:8080/projects/8b764cc64f514cf3bafabc4db763c038/experiments/7cd0fdee614e4c92965438a159280d61/output/log\n{\"phase\": \"registered_input_transfer\", \"role\": \"source\", \"completed_bytes\": 445539, \"total_bytes\": 445539, \"ETA_seconds\": 0.0}\n"
+      },
+      {
+        "timestamp": 1791591547008,
+        "msg": "agent) (2024.8.30)\nCollecting distlib<1,>=0.3.7 (from virtualenv<21,>=16->clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/4b0/ce306c966eb73/distlib-0.4.3-py2.py3-none-any.whl (470 kB)\nCollecting filelock<4,>=3.24.2 (from virtualenv<21,>=16->clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/65f/f0d0190ea4203/filelock-3.32.7-py3-none-any.whl (100 kB)\nRequirement already satisfied: platformdirs<5,>=3.9.1 in /usr/local/lib/python3.12/dist-packages (from virtualenv<21,>=16->clearml-agent) (4.3.6)\nInstalling collected packages: distlib, filelock, virtualenv, clearml-agent\n\u001b[2K  Attempting uninstall: filelock\n\u001b[2K    Found existing installation: filelock 3.16.1\n\u001b[2K    Uninstalling filelock-3.16.1:\n\u001b[2K      Successfully uninstalled filelock-3.16.1\n\u001b[2K   \u001b[91m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[90m\u257a\u001b[0m\u001b[90m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m \u001b[32m3/4\u001b[0m [clearml-agent]\n"
+      },
+      {
+        "timestamp": 1791591541858,
+        "msg": "pthread-stubs0-dev:amd64 (0.4-1build3) ...\nSelecting previously unselected package libsm6:amd64.\nPreparing to unpack .../10-libsm6_2%3a1.2.3-1build3_amd64.deb ...\nUnpacking libsm6:amd64 (2:1.2.3-1build3) ...\nSelecting previously unselected package xorg-sgml-doctools.\nPreparing to unpack .../11-xorg-sgml-doctools_1%3a1.11-1.1_all.deb ...\nUnpacking xorg-sgml-doctools (1:1.11-1.1) ...\nSelecting previously unselected package x11proto-dev.\nPreparing to unpack .../12-x11proto-dev_2023.2-1_all.deb ...\nUnpacking x11proto-dev (2023.2-1) ...\nSelecting previously unselected package libxau-dev:amd64.\nPreparing to unpack .../13-libxau-dev_1%3a1.0.9-1build6_amd64.deb ...\nUnpacking libxau-dev:amd64 (1:1.0.9-1build6) ...\nSelecting previously unselected package libxdmcp-dev:amd64.\nPreparing to unpack .../14-libxdmcp-dev_1%3a1.1.3-0ubuntu6_amd64.deb ...\nUnpacking libxdmcp-dev:amd64 (1:1.1.3-0ubuntu6) ...\n"
+      },
+      {
+        "timestamp": 1791591536694,
+        "msg": "Get:9 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]\nGet:10 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1546 kB]\n68% [9 Packages 16.5 MB/19.3 MB 86%]                               1934 kB/s 5s\n"
+      },
+      {
+        "timestamp": 1791591531569,
+        "msg": "s and conditions of this license:\nhttps://developer.nvidia.com/ngc/nvidia-deep-learning-container-license\n\n/usr/bin/python3.12\npip 24.3.1 from /usr/local/lib/python3.12/dist-packages/pip (python 3.12)\nGet:1 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]\nGet:2 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]\nGet:3 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [61.4 kB]\nGet:4 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2069 kB]\nGet:5 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]\nGet:6 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]\nGet:7 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1381 kB]\nGet:8 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]\n22% [8 Packages 73.4 kB/117 kB 63%] [7 Packages 964 kB/1381 kB 70%]\n"
+      },
+      {
+        "timestamp": 1791591526441,
+        "msg": "; [ ! -z $LOCAL_PYTHON ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL python3-pip\" ; [ -z \"$CLEARML_APT_INSTALL\" ] || (apt-get update -y ; apt-get install -y $CLEARML_APT_INSTALL) || (dnf install -y $CLEARML_APT_INSTALL) ; rm -f /usr/lib/python3.*/EXTERNALLY-MANAGED ; [ ! -z $LOCAL_PYTHON ] || export LOCAL_PYTHON=python3 ; $LOCAL_PYTHON -m pip --version > /dev/null || export LOCAL_PYTHON=$(PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin command -v python3) ; $LOCAL_PYTHON -m pip install -U \"pip<20.2 ; python_version < \\'3.10\\'\" \"pip<22.3 ; python_version >= \\'3.10\\' and python_version <= \\'3.11\\'\" \"pip>=23,<26 ; python_version >= \\'3.12\\'\" ; $LOCAL_PYTHON -m pip install -U clearml-agent ; cp /tmp/clearml.conf ~/default_clearml.conf ; NVIDIA_VISIBLE_DEVICES=all $LOCAL_PYTHON -u -m clearml_agent execute --disable-monitoring  --id 7cd0fdee614e4c92965438a159280d61']\n"
+      },
+      {
+        "timestamp": 1791591526336,
+        "msg": "Running Task 7cd0fdee614e4c92965438a159280d61 inside docker: gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb arguments: ['--shm-size', '16g', '-e', 'CLEARML_AGENT_FORCE_TASK_INIT=0', '-e', 'CLEARML_FILES_HOST=http://10.100.34.118:8081', '-e', 'NCCL_P2P_DISABLE=1', '-e', 'NVIDIA_DRIVER_CAPABILITIES=compute,utility', '-e', 'NVIDIA_TF32_OVERRIDE=0', '-e', 'TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0', '-e', 'OMP_NUM_THREADS=1', '-e', 'OPENBLAS_NUM_THREADS=1']\n"
+      }
+    ]
+  },
+  "workers": [
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": "7cd0fdee614e4c92965438a159280d61",
+      "last_activity_time": "2026-10-10 00:19:03.745343+00:00"
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": "1b7f24ea882d4534b573e281f4631281",
+      "last_activity_time": "2026-10-10 00:19:14.475800+00:00"
+    }
+  ]
+}

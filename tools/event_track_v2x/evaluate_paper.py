@@ -51,6 +51,29 @@ def metric_vector(metrics, class_name='car'):
     }
 
 
+def ego_rectangle_pose(roi, frame):
+    pose_adapter = roi.get('pose_adapter')
+    ego = np.asarray(frame['ego_translation_world'], dtype=float)
+    if pose_adapter == 'original_affine_inverse_v1':
+        source = np.asarray(frame['source_to_world'], dtype=float)
+        inverse = np.asarray(frame['world_to_ego_affine'], dtype=float)
+        homogeneous = [0., 0., 0., 1.]
+        if (source.shape != (4, 4) or inverse.shape != (4, 4)
+                or not np.isfinite(source).all() or not np.isfinite(inverse).all()
+                or not np.array_equal(source[3], homogeneous) or not np.array_equal(inverse[3], homogeneous)
+                or not np.array_equal(source[:3, 3], ego)
+                or not np.allclose(inverse @ source, np.eye(4), rtol=0., atol=1e-10)
+                or not np.allclose(source @ inverse, np.eye(4), rtol=0., atol=1e-10)):
+            raise ValueError('bound source pose and ego affine inverse required')
+        return inverse[:3, :3].T, inverse[:3, 3]
+    if pose_adapter is not None:
+        raise ValueError('unknown explicit evaluation pose adapter')
+    rotation = np.asarray(frame['world_to_ego_row_rotation'])
+    if rotation.shape != (3, 3) or not np.allclose(rotation.T @ rotation, np.eye(3)) or not np.isclose(np.linalg.det(rotation), 1):
+        raise ValueError('explicit proper ego rotation required')
+    return rotation, None
+
+
 def evaluate(gt_manifest, gt_sha256, replay, receipt_sha256, output):
     module = adapter()
     policy = class_policy()
@@ -108,23 +131,23 @@ def evaluate(gt_manifest, gt_sha256, replay, receipt_sha256, output):
             if mean.shape != (9, ) or not np.isfinite(mean).all() or np.any(mean[3:6] <= 0):
                 raise ValueError('invalid GT physical box')
     roi = m['roi']
+    bounds = None
+    if roi['kind'] == 'ego_xy_rectangle':
+        bounds = np.asarray(roi['bounds_xy'], float)
+        if bounds.shape != (4, ) or not np.isfinite(bounds).all() or not (bounds[0] < bounds[2] and bounds[1] < bounds[3]):
+            raise ValueError('invalid rectangular ROI')
 
-    def within(box, frame):
+    def within(box, ego, pose):
         if box['class_label'] != selected_class:
             return False
-        xy = np.asarray(box['mean'][:3]) - np.asarray(frame['ego_translation_world'])
+        world = np.asarray(box['mean'][:3])
         if roi['kind'] == 'strict_radial_xy':
             if not np.isfinite(roi['radius_m']) or roi['radius_m'] <= 0:
                 raise ValueError('invalid radial ROI')
-            return np.linalg.norm(xy[:2]) < roi['radius_m']
-        if roi['kind'] == 'ego_xy_rectangle':
-            rotation = np.asarray(frame['world_to_ego_row_rotation'])
-            if rotation.shape != (3, 3) or not np.allclose(rotation.T @ rotation, np.eye(3)) or not np.isclose(np.linalg.det(rotation), 1):
-                raise ValueError('explicit proper ego rotation required')
-            xy = xy @ rotation
-            bounds = np.asarray(roi['bounds_xy'], float)
-            if bounds.shape != (4, ) or not np.isfinite(bounds).all() or not (bounds[0] < bounds[2] and bounds[1] < bounds[3]):
-                raise ValueError('invalid rectangular ROI')
+            return np.linalg.norm((world - ego)[:2]) < roi['radius_m']
+        if bounds is not None:
+            matrix, offset = pose
+            xy = (world - ego) @ matrix if offset is None else world @ matrix + offset
             return bounds[0] <= xy[0] <= bounds[2] and bounds[1] <= xy[1] <= bounds[3]
         raise ValueError('unknown explicit evaluation ROI')
 
@@ -139,8 +162,10 @@ def evaluate(gt_manifest, gt_sha256, replay, receipt_sha256, output):
                     raise ValueError('prediction class outside bound native single-class detector')
                 b['class_label'] = mapping[b['class_label']]
     for g, p in zip(filtered_gt, filtered_p):
-        g['objects'] = [b for b in g['objects'] if within(b, g)]
-        p['predictions'] = [b for b in p['predictions'] if within(b, g)]
+        ego = np.asarray(g['ego_translation_world'])
+        pose = ego_rectangle_pose(roi, g) if bounds is not None else None
+        g['objects'] = [b for b in g['objects'] if within(b, ego, pose)]
+        p['predictions'] = [b for b in p['predictions'] if within(b, ego, pose)]
     if vehicle:
         # nuScenes TrackingBox accepts only its registered class names. This
         # disclosed backend alias changes no geometry, thresholds, or IDs and

@@ -1,0 +1,64 @@
+{
+  "at": "2026-10-30T11:34:24.678704+08:00",
+  "scope": "same CPU-only diagnostic with auxiliary namespace permission failure separated from quota reads; preparation only",
+  "target_task": "18abed2123c14d63ac411ec7ea6ba611",
+  "prior_probe_task": "44d3402a829c40a8ba2e2ec24c4b010b",
+  "prior_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-preparation-20261030/complete-observation-partial-scope-assessment.json",
+    "bytes": 1789,
+    "sha256": "71bfee62b31502868c6b359c68ec2ac463180bff90707b675bc1c78c1a928a1c"
+  },
+  "probe": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-namespace-auxfix-20261030/probe.py",
+    "bytes": 10478,
+    "sha256": "af1d5a9c9e6cc4ce2bb10cbd7ff472bfbc539c73111eb5ec332915bc2c13f135"
+  },
+  "dispatcher": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-namespace-auxfix-20261030/dispatch_once.py",
+    "bytes": 5025,
+    "sha256": "836d1783fd075b0832fe9551cdfcbcbf7e18ecef512cc8fa0750573982aeddab"
+  },
+  "collector": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-namespace-auxfix-20261030/collect_probe_once.py",
+    "bytes": 2832,
+    "sha256": "3e137912db9fa8855e846301d555cb1ec2aa08e3dfd83f45bb92c71b281e95b9"
+  },
+  "controls": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-namespace-auxfix-20261030/offline-controls.json",
+      "bytes": 1872,
+      "sha256": "f9e118951ec1980ce561fae82223a27bd267de0dd9c884c30ad1d4a77e66b749"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-namespace-auxfix-20261030/dispatch-and-collection-offline-controls.json",
+      "bytes": 1701,
+      "sha256": "b0746bcc1cee21909c4179e41fdc506cbfe5b86f6e63eb93ee025948e67383da"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/3090-target-cgroup-readonly-probe-namespace-auxfix-20261030/namespace-permission-fault-controls.json",
+      "bytes": 1602,
+      "sha256": "9f76c56a021727f8fa3b5bef270d6d5efd6f9f6cb40f09e90caeb0d3bf0321f2"
+    }
+  ],
+  "software_controls": 63,
+  "source_destination_API": "http://10.100.35.118:8008",
+  "metadata_destination_files": "http://10.100.34.118:8081",
+  "source_and_dispatch_publication_authority_received": false,
+  "new_scope": "3090_current_teacher_host_CPU_cgroup_readonly_namespace_auxfix_once",
+  "execution_count": 1,
+  "sample_seconds": 5,
+  "eligible_workers": [
+    "10.100.34.27-3090:gpu0,1,2,3",
+    "10.100.34.27-3090:gpu4,5,6,7"
+  ],
+  "host_namespaces_and_CPU_only_physical_overlap_same_as_prior": true,
+  "privileges_increased": false,
+  "old_grant_consumed_and_not_reused": true,
+  "namespace_identity_failure_does_not_block_quota_reads": true,
+  "unknown_namespace_identity_remains_unknown": true,
+  "missing_quota_file_never_treated_as_unlimited": true,
+  "teacher_task_changes": 0,
+  "new_Task_created": false,
+  "numeric_execution": false,
+  "automatic_retry": false
+}

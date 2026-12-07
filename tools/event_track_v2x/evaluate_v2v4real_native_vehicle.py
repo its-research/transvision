@@ -60,7 +60,11 @@ GT_RECIPE = 'v2v4real-real-matrix-late-gt-native-vehicle-first-id-two-stage-roi-
 
 
 def sha(path):
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    digest = hashlib.sha256()
+    with Path(path).open('rb') as source:
+        for block in iter(lambda: source.read(4 * 1024**2), b''):
+            digest.update(block)
+    return digest.hexdigest()
 
 
 def strict_json(data):
@@ -226,6 +230,27 @@ def rigid_transform(value):
     return matrix
 
 
+def original_pose_reader(spec):
+    directory = Path(__file__).resolve().parents[2]/'docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027'
+    pins_path = directory/'source-pins.json'
+    pins_hash = '32ff622ab1f40b2a036f2a3036d5f2f399acd22e1723ad0c18e1f5addadb7978'
+    module_path = directory/'original_pose_attestation.py'
+    if (sha(module_path) != 'e448da579d51af8800358f2c065ad6ca17f5b1607951236c575eafd98367136c'
+            or sha(pins_path) != pins_hash):
+        raise ValueError('official pose reader source changed')
+    module_spec = importlib.util.spec_from_file_location('official_pose_reader', module_path)
+    module = importlib.util.module_from_spec(module_spec)
+    module_spec.loader.exec_module(module)
+    attestor = module.OriginalPoseAttestor(pins_path, pins_hash)
+    binding = strict_json(Path(attestor.pins['binding_path']).read_bytes())
+    for role, digest in [('world_to_ego', attestor.pins['pose_sha256']),
+                         ('frame_mapping', attestor.pins['mapping_sha256']),
+                         ('ground_truth_manifest', binding['GT_manifest_sha256'])]:
+        if spec[role]['sha256'] != digest:
+            raise ValueError('official source binding differs for '+role)
+    return attestor, module.CONTRACT
+
+
 def convert(manifest, manifest_sha256, source, output):
     """Convert a full official-test cohort; no source data or pose is inferred.
 
@@ -246,9 +271,11 @@ def convert(manifest, manifest_sha256, source, output):
     spec = strict_json(manifest.read_bytes())
     roles = ('predictions', 'ground_truth_manifest', 'frame_mapping', 'world_to_ego')
     if (set(spec) != {'kind', 'fixture', 'source_commit', 'prediction_class_mapping', *roles}
-            or spec['kind'] != 'v2v4real_world_to_native_vehicle_conversion_input_v1'
+            or spec['kind'] not in ('v2v4real_world_to_native_vehicle_conversion_input_v1',
+                                    'v2v4real_pinned_original_pose_conversion_v2')
             or type(spec['fixture']) is not bool or spec['source_commit'] != COMMIT):
         raise ValueError('explicit source-bound conversion input required')
+    original = original_pose_reader(spec) if spec['kind'] == 'v2v4real_pinned_original_pose_conversion_v2' else None
     classes = spec['prediction_class_mapping']
     if (not isinstance(classes, dict) or not classes or 'vehicle' not in classes.values()
             or any(k not in ('car', 'bicycle', 'pedestrian', 'vehicle') or v not in ('vehicle', None)
@@ -281,7 +308,17 @@ def convert(manifest, manifest_sha256, source, output):
                 or not isinstance(row.get('predictions'), list)):
             raise ValueError('explicit RBF world mean9 prediction frame required')
         return row['sequence_id'], row['frame_id'], row['box_reference_timestamp_us']
-    predictions = indexed_rows(jsonl(paths['predictions']), prediction_key, 'prediction')
+    # Covariance is retained in the hashed archive but has no native export field.
+    def prediction_rows():
+        with paths['predictions'].open('rb') as stream:
+            for line in stream:
+                row = strict_json(line)
+                if isinstance(row.get('predictions'), list):
+                    for obj in row['predictions']:
+                        if isinstance(obj, dict):
+                            obj.pop('covariance', None)
+                yield row
+    predictions = indexed_rows(prediction_rows(), prediction_key, 'prediction')
     targets, source_scenes, required_predictions = {}, {}, set()
     mapping_fields = {'sequence_id', 'frame_key', 'frame_ordinal', 'ego_cav', 'prediction_frame_id',
                       'box_reference_timestamp_us', 'native_sequence_id', 'native_frame_index'}
@@ -308,7 +345,10 @@ def convert(manifest, manifest_sha256, source, output):
                 or pose['box_reference_timestamp_us'] != row['box_reference_timestamp_us']):
             raise ValueError('mapping/GT/pose ego, ordinal or time differs')
         required_predictions.add((key[0], row['prediction_frame_id'], row['box_reference_timestamp_us']))
-        rigid_transform(pose['world_to_ego'])
+        if original:
+            original[0].require_record(pose, contract=original[1])
+        else:
+            rigid_transform(pose['world_to_ego'])
     expected = [(s, i) for s, n in SEQUENCES.items() for i in range(n)]
     if (set(targets) != set(expected) or len(set(source_scenes.values())) != 9
             or len(required_predictions) != 1993 or required_predictions != set(predictions)):
@@ -369,6 +409,8 @@ def convert(manifest, manifest_sha256, source, output):
                                bbox_2d=[0, 0, 0, 0], score=obj['score']))
         native_gt.append(dict(sequence_id=sid, frame_index=index, objects=gboxes))
         native_predictions.append(dict(sequence_id=sid, frame_index=index, objects=pboxes))
+    if original:
+        original[0].recheck_sources()
     if sha(__file__) != wrapper_hash or any(sha(p) != digest for p, digest in inputs.items()):
         raise ValueError('conversion input changed during conversion')
     if source_evidence(source) != native_source or geometry_evidence(source) != geometry_source:
@@ -388,6 +430,7 @@ def convert(manifest, manifest_sha256, source, output):
         target_coordinates=PROTOCOL['box_coordinates'], evaluation_class='vehicle', complete_test_frames=1993,
         ground_truth_sha256=bindings['ground_truth']['sha256'], predictions_sha256=bindings['predictions']['sha256'],
         input_sha256=inputs, source=native_source, geometry_source=geometry_source, wrapper_sha256=wrapper_hash,
+        pose_reader=original[1] if original else 'generic_rigid',
         prediction_class_mapping=classes, excluded_prediction_objects=excluded,
         prediction_class_mapping_semantics_independently_accepted=False,
         identity_mapping_sha256=sha(output/'identity-map.json'),

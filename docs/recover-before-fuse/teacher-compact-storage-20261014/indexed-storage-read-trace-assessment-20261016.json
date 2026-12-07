@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-10-16T00:35:54.056038+00:00",
+  "status": "indexed_trace_completed_both_cache_increases_rejected_as_current_remedies",
+  "full_goal_complete": false,
+  "scientific_acceptance": false,
+  "original_member_retried": false,
+  "production_sources_changed": false,
+  "indexed_fixture": {
+    "tables": 32,
+    "rows": 12288,
+    "blob_bytes": 8192,
+    "secondary_indexes": 32,
+    "ABBA_runs_per_comparison": 4,
+    "frozen_full_integrity_and_two_row_passes_preserved": true
+  },
+  "SQLite_page_cache": {
+    "baseline_128KiB_mean_seconds": 3.4819138483144343,
+    "candidate_8MiB_mean_seconds": 3.5137132070958614,
+    "baseline_range_bytes": 708965136,
+    "candidate_range_bytes": 725742352,
+    "decision": "not supported; slightly slower and more bytes"
+  },
+  "decode_window": {
+    "baseline_4MiB_mean_seconds": 3.435133251361549,
+    "candidate_16MiB_mean_seconds": 3.8375242156907916,
+    "baseline_range_bytes": 708965136,
+    "candidate_range_bytes": 893514512,
+    "time_ratio": 1.1171398414223819,
+    "bytes_ratio": 1.2603081119633506,
+    "decision": "reject regression despite fewer decode-window misses"
+  },
+  "trace_inference": "On this indexed synthetic case, more than 90 percent of measured time occurs inside decoded-window cache misses, including range lookup/SHA and gzip seek/read. These components are not individually timed; original70GB root cause remains unproven.",
+  "retained_software_failure": {
+    "root": "/home/lbin/rbf-indexed-source-cache-trace-20261016",
+    "reason": "generated row-count assertion typo count==340*512 instead of32*384",
+    "correction_isolated_to_new_v2_software_fixture": true,
+    "real_input_used": false
+  },
+  "next_safe_action": "Instrument compressed-range fetch/SHA and gzip seek/read separately on the bounded synthetic fixture, using the original4MiB/64MiB settings, before selecting a transport candidate.",
+  "real_retry_candidate_ready": false,
+  "ETA_seconds": null,
+  "evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/indexed-source-cache-trace-v2-readback-20261016/readback-summary.json",
+      "sha256": "07ebd785a77d18ec6f30fd0fcd51648ba7eacde8650a033201c8ea88857a9327"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/indexed-decode-window-profile-readback-20261016/readback-summary.json",
+      "sha256": "509e0f71a1ff46a18e98803409a35140627679845b41380a7b2e129b38a73a59"
+    }
+  ]
+}

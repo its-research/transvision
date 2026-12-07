@@ -1,0 +1,27 @@
+{
+  "at": "2026-10-27T05:00:01.256697+08:00",
+  "stack_metadata": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-unit3-qualified-local-stack-20261027T045904.json",
+  "stack_metadata_sha256": "1590bf99e7f8779c318cab243d473fdc508cac95c0913a8d4766ff48180e7352",
+  "stack_text": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-unit3-qualified-local-stack-20261027T045904.txt",
+  "stack_text_sha256": "cfa192301b586688d866c60f6ab0778752ea833ae73eb37dc6e0f7df1bc3ab3b",
+  "target_PID": 40623,
+  "duration_seconds": 1,
+  "observed": [
+    "Python bytecode execution and builtin_all generator traversal",
+    "CPython cyclic garbage collection traversing lists dictionaries and OrderedDict",
+    "OrderedDict lookup/move_to_end and tuple/hash comparisons",
+    "some SQLite cursor/step and a database read",
+    "some NumPy array construction"
+  ],
+  "physical_footprint_GB_in_sample": 3.2,
+  "physical_footprint_peak_GB_in_sample": 3.4,
+  "limitations": [
+    "one short native stack sample is not steady-state cost attribution",
+    "does not resolve Python source line/function names",
+    "CPU activity and recent state-count increase are separate evidence from complete numeric correctness"
+  ],
+  "next_safe_optimization_work": "Review bounded cache object ownership/allocation and GC cost only after current result; qualify any candidate with exact outputs and resource evidence. Do not disable GC or alter cache/configuration in the running process.",
+  "current_qualified_states_at_045825": 341995,
+  "expected_states": 445762,
+  "source_or_running_process_modified": false
+}

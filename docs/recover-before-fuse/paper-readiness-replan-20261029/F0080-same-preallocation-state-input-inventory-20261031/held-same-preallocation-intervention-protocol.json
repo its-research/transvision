@@ -1,0 +1,117 @@
+{
+  "at": "2026-10-31T09:52:26.402085+08:00",
+  "kind": "F0080_fixed_preallocation_search_recovery_intervention_protocol_preparation_v1",
+  "sequence": "0080",
+  "seed": 1337,
+  "event_ordinal": 10,
+  "component": 41,
+  "case_selection_rule": "lowest(event_ordinal,current_component,output_handle) among original witnesses with no merge, no expiry-only output, and not previously discovered; no GT or quality selection",
+  "qualified_source_lineage": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-qualified0080-first-nonmerge-source-lineage-20261031/typed-rescore-list-v4-preparation/source-lineage-readback.json",
+    "bytes": 297122,
+    "sha256": "f782d36e604db63c0505a12a5dcbe3e3d1ee920cbc98cef032e9852e3d2bdabd"
+  },
+  "all_live_source_snapshot_readback": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/seven-source-snapshots-full-SHA-readback.json",
+    "bytes": 7091,
+    "sha256": "ca6bc3e857a4a4d5c900c55cd00a3c4b83c78fb211c7fff95f32680ab0dd913a"
+  },
+  "recorded_existing_probe_generation_chain": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/selected-probe-existing-source-chain.json",
+    "bytes": 10121,
+    "sha256": "280c6dcfee6ac5eeb60e26b37f5201ceec36d33ee0b231ced71e3a89af9ff871"
+  },
+  "independent_existing_source_readback": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/generation-chain-independent-readback.json",
+    "bytes": 4528,
+    "sha256": "30fd24aec16f5dd1cd4b9953af7b392822d9708bd18d2f48460679fe7952cce1"
+  },
+  "raw_committed_payloads": {
+    "9/audit": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/event9.audit.json",
+      "bytes": 1045752,
+      "sha256": "777925d4ab23df40c492f01c10488eb45c049c9c7d036b8e338b86bd7e48e60f"
+    },
+    "9/prediction": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/event9.prediction.json",
+      "bytes": 42346,
+      "sha256": "c2bce0722503e8d884134ec171fff3d8a322db614c616d8ddb2252f04ffa2543"
+    },
+    "10/audit": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/event10.audit.json",
+      "bytes": 1198377,
+      "sha256": "6122a04b6ef58e8bb9c53418ef26c80143fedeaf0a889f8664a87e399aaa0f12"
+    },
+    "10/prediction": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/event10.prediction.json",
+      "bytes": 48262,
+      "sha256": "9b8574be6041d799230926002cadc80efa2beeec0f4462c7c9e66edae5e93fe6"
+    }
+  },
+  "same_preallocation_input": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/original-event10-initial-all-live-context.json",
+    "bytes": 18987,
+    "sha256": "1b6ac78f77e44200eb1729533058495bc5bb489834dea3a115b37b5c8a3f8875"
+  },
+  "original_caps": {
+    "search_budget": 256,
+    "paper_action_budget": 4096,
+    "max_total_prefix_nodes": 1000000,
+    "max_total_frontier": 65536,
+    "max_prefix_nodes": 500000,
+    "max_replay_operations": 65536
+  },
+  "recorded_model_target_and_bounds": {
+    "before": 1.0,
+    "after": 1.0,
+    "target": 0.0,
+    "loss_weight": 0.7203065134099617,
+    "charged_steps": 155,
+    "conditional_decision_risk": 0.0015520919348233535,
+    "reported_risk_bound": 1.0,
+    "numeric_certificate": false
+  },
+  "baseline_control_requirements": [
+    "Use exact original frozen coordinator/forest versions pinned in independent source readback;do not silently use the different current working-tree implementations.",
+    "Bind all7 initial canonical snapshot SHAs,full archived/live catalog,memberships,scopes,factors,weights,proposals,completion bases,original config and raw committed event bytes.",
+    "Independent baseline must first reproduce the original complete66-step global allocation trace,original final active and residual partitions,selected action roots/commit and original raw costs within original semantic1e-8 and factor1e-4 gates before evaluating an intervention.",
+    "The prepared boundary is after append/partition/activation/proposal preparation but before first search budget charge;it is not an event9 full online checkpoint. Conditional9D branch states are absent;full emitted-state reconstruction must consume original qualified raw inputs if such an output claim is attempted."
+  ],
+  "search_only_intervention": {
+    "status": "protocol_only_no_counterfactual_code_or_execution_yet",
+    "baseline": "original weighted_eta_deterministic search and common all_supported_legal_histories decoder",
+    "control": "at component41, forbid search proposal/refinement activation of a history whose roots projected to the prior175 nodes are inconsistent with every prior event9 active root class;all other input/state/budgets remain identical",
+    "forbidden_mask_defined_from": "event9 active root tuples only;never use event10 selected667 or GT to construct the mask",
+    "raw_support_and_residual_mass": "retain all original raw factors and covered residual probability support and archived cost;blocked search regions stay accounted and cannot be renormalized away",
+    "legal_action_set": "keep the same original all-supported legal Hamming action space and4096 action budget;record any late action materialization that recovers a blocked old class",
+    "late_action_recovery": "allowed and charged in the common-action-set search-only control;identical final action or absent quality change is a valid outcome,not a failed test",
+    "common_cost": "full global256 search budget/1M prefix cap/65536 frontier/65536 state work and complete actual source costs;do not invent charged steps when no eligible control work remains",
+    "allocation": "no unrestricted learned priority or teacher target transplant into a restricted-support teacher;this is a fixed-state mechanism control,not an H learned ablation"
+  },
+  "broader_recovery_off_boundary": {
+    "status": "separate_incomplete_H_work",
+    "history_support_or_legal_action_restriction_is_different_axis": true,
+    "cannot_claim_same_action_set_regret_if_action_support_is_restricted": true,
+    "restricted_teacher_and_full_cohort_needed": true,
+    "small_source_case_does_not_replace_G_H_I_full_methods": true
+  },
+  "release_gates": [
+    "Finish source-bound control implementation and independently review the branch mask and full cost accounting.",
+    "Baseline parity must include all66 records and all7 components,not only the four selected source probes.",
+    "No intervention until a concrete runnable entry,full readback and appropriate one-time execution authority exist.",
+    "Freeze outcome reporting before any GT read;retain unchanged output,empty effect and negative result.",
+    "Physical quality requires separately bound original GT/ROI/frequency/state definitions and independent matched-output evaluation.",
+    "Formal resource statements require isolated same-hardware repeats,not current shared Mac/112/3090 timing."
+  ],
+  "current_completion": {
+    "all7_initial_source_payloads_complete_SHA_read": true,
+    "selected4_existing_probe_payload_chain_complete_SHA_read": true,
+    "existing_selected_operation_shows142_old_nodes_plus13_incoming_nodes": true,
+    "actual_counterfactual_entry_prepared": false,
+    "independent_baseline_replay_or_control_executed": false,
+    "GT_or_test_read": false,
+    "posterior_or_state_or_factor_or_model_recomputed": false,
+    "new_numerical_qualifications": 0,
+    "full_F_H_I_K_A_K_complete": false
+  }
+}

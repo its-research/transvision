@@ -1,0 +1,40 @@
+{
+  "failed_task": "df06f22b33a641a288b49104b4df266a",
+  "candidate_package": {
+    "plan": "/Volumes/Data/test/recover-before-fuse/v2v2027-A100-scorer-payload-v4-20261021/plan.json",
+    "plan_sha256": "14059d6aac8dad3c84b385b98c0c70241caccade93bf070561070b19faba3143",
+    "source_metadata_archive": {
+      "path": "/Volumes/Data/test/recover-before-fuse/v2v2027-A100-scorer-payload-v4-20261021/source-metadata.tar.gz",
+      "bytes": 1420707,
+      "sha256": "6056c501a274c7c1f942259fc3da813b727703d3460e5458977f55516858fa91"
+    },
+    "cache_archive": {
+      "path": "/Volumes/Data/test/recover-before-fuse/v2v2027-A100-scorer-cache-20261021/official-test-cache.tar.gz",
+      "bytes": 96379528,
+      "sha256": "4cb6b7e3a8b2efbe7c954e7fe5d6b0526fd464bc1a4eedcf9968ddc844aeb95d"
+    },
+    "payload_files": 102,
+    "all_payload_member_bytes_verified": true,
+    "GPU_execution_started": false,
+    "scientific_acceptance": false
+  },
+  "changed_plan_fields": [
+    "payload_members",
+    "source_metadata_archive"
+  ],
+  "changed_payload_members": [
+    "score_cache_core.py"
+  ],
+  "original_model_inputs_scope_tolerance_preserved": true,
+  "CUDA_enabled": true,
+  "world_size": 4,
+  "events": 108,
+  "atol": 0.0001,
+  "rtol": 0.0001,
+  "physical_binding_checks_preserved": true,
+  "local_controls": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/A100-scorer-UUID-fix-controls-20261021.json",
+  "offline_dependencies_reuse_verified_entry": true,
+  "actual_GPU_test_pending": true,
+  "explicit_single_retry_approval_pending": true,
+  "automatic_retry": false
+}

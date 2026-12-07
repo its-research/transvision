@@ -1,0 +1,11 @@
+--- original/runtime.py
++++ candidate/runtime.py
+@@ -132,7 +132,7 @@
+                 print(json.dumps(dict(kind='rbf_event_diagnostic_v1', phase='event_begin', **diagnostic_context)), flush=True)
+                 diagnostic_stack = (output / ('stack-pid-' + str(os.getpid()) + '.log')).open('ab', buffering=0)
+                 faulthandler.enable(file=diagnostic_stack, all_threads=True)
+-                faulthandler.dump_traceback_later(600, repeat=True, file=diagnostic_stack)
++                # Controlled diagnostic: fatal-signal logging retained; timed dump disabled.
+                 try:
+                     result = streams[sequence].step(deliveries, **{k: event[k] for k in ('frame_id', 'reference_us', 'decision_us', 'event_id')})
+                 except BaseException as diagnostic_error:

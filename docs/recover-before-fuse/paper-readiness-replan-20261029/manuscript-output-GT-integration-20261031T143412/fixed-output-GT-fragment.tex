@@ -1,0 +1,32 @@
+
+\clearpage
+\section{Fixed-Output Follow-up: a Changed State without an In-ROI Geometric Gain}
+\label{sec:0080-fixed-output-GT}
+\noindent\textbf{Scope and sequence.} This follow-up concerns the same SPD training sequence 0080, seed 1337, event 10 search-activation control described above. It extends the earlier search-only evidence with two separately executed and independently read-back checks: selected 9D output recomputation, followed by a fixed-output cooperative-GT geometry diagnostic. It does not extend the control to an online recovery-disabled replay. The original source, seven components, 261 causal observations, frozen state functions and ATOL=RTOL=$10^{-8}$ are preserved. Search and model inference were not repeated for these checks; the existing factor qualification at $10^{-4}$ is inherited, not newly recomputed.
+
+\noindent\textbf{Output check.} The frozen state oracle first reproduces all 24 original baseline outputs within the original tolerance; the largest absolute discrepancy is $2.573525\times10^{-12}$. Recomputing the control's already selected roots also produces 24 outputs with the same track identifiers and classes. One output mean changes above tolerance; covariance and score remain within tolerance. The maximum mean-component change is $0.007294735286$, while the maximum covariance discrepancy is $8.319456\times10^{-12}$ and the score discrepancy is zero. These are numerical differences, not errors against a velocity or identity ground truth. The selected-root change therefore has a demonstrable current-output effect, but this alone does not establish a quality improvement.
+
+\noindent\textbf{Post-hoc geometry protocol.} Both frozen output sets are evaluated using the original cooperative-GT mapping (Car, Truck, Van and Bus), strict ego XY radius below 50\,m and strict XY matching distance below 2\,m. The original baseline result is reproduced before evaluating the control. Independent transform and exact-assignment checks accompany the preserved source implementation. This is the existing single-event geometry diagnostic, not the official native tracking evaluator. GT is not used by the search, state oracle, model, or priority selection.
+
+\begin{center}
+\setlength{\tabcolsep}{10pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lrr}
+\toprule
+Fixed-output diagnostic & Baseline & Search-activation control\\
+\midrule
+All emitted outputs & 24 & 24\\
+Predictions inside original ROI & 8 & 8\\
+GT objects inside original ROI & 3 & 3\\
+Matched prediction--GT pairs & 1 & 1\\
+Unmatched predictions & 7 & 7\\
+Unmatched GT objects & 2 & 2\\
+Matched XY distance sum (m) & 0.653587438135 & 0.653587438135\\
+Changed output's ego XY radius (m) & 61.083964830346 & 61.083711386459\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent\textbf{Table R1.} Both sides retain the same matched identity pair, unmatched prediction identifiers and unmatched GT identifiers. The only above-tolerance changed output lies outside the original ROI on both sides. ROI membership is frozen at the original threshold; it is not expanded to include this case. Full-precision values and both output/GT reports accompany the table in the evidence package.
+
+\noindent\textbf{Result and limits.} There is no measured in-ROI geometric gain in this case. This unchanged result is retained alongside the verified legal-action and current-output differences. It neither proves nor disproves a full-sequence temporal identity benefit. It does not establish velocity truth, HOTA/AssA/IDF1/AMOTA improvement, a same-resource advantage, a posterior-quality certificate, or completion of the F/H/I/K or full A--K requirements. Formal tracking metrics and the complete matched-resource intervention remain separate missing evidence.
+
+\noindent\textbf{Reproducibility.} The review package includes both six-file output collections, their complete SHA receipts, execution contracts, original approval records and frozen entry/collector sources. The original raw archive and larger input assets remain separately SHA-bound. This manuscript update reads the completed reports only; it executes no search, state, matching, model or experiment and does not modify any active task.

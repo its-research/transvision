@@ -1,0 +1,65 @@
+{
+  "user_constraint": "只可以通过ClearML派发任务；不允许Docker socket宿主管理方式",
+  "dispatch": "one ClearML task, one standard agent container, four GPU-bound processes",
+  "docker_socket_management_allowed": false,
+  "direct_host_execution_for_future_jobs_allowed": false,
+  "previous_diagnostic_task_states": [
+    {
+      "task_id": "060690efd9384e7cb512880a3882a067",
+      "status": "failed",
+      "docker_socket": true
+    },
+    {
+      "task_id": "285d3bc9b44340e89a87da67f9a340eb",
+      "status": "completed",
+      "docker_socket": true
+    },
+    {
+      "task_id": "3f8b6cd1097a498a8de280b0e4cc717e",
+      "status": "failed",
+      "docker_socket": true
+    },
+    {
+      "task_id": "4d2274cc1fb947c9b24f88bd47d9876e",
+      "status": "failed",
+      "docker_socket": true
+    },
+    {
+      "task_id": "4f6174fa5dd840f4be92be45cd4a86d5",
+      "status": "completed",
+      "docker_socket": true
+    },
+    {
+      "task_id": "527ee465a5b84667a6231d8438011445",
+      "status": "completed",
+      "docker_socket": false
+    },
+    {
+      "task_id": "6e441bcc8b644ab1b345ca385a90fe7d",
+      "status": "failed",
+      "docker_socket": true
+    },
+    {
+      "task_id": "8c0f0766b0a14753b77fae1921940f80",
+      "status": "completed",
+      "docker_socket": true
+    },
+    {
+      "task_id": "acd0522338da4159a30d654b23277782",
+      "status": "completed",
+      "docker_socket": true
+    },
+    {
+      "task_id": "b19dd3eb97784e8595f735b81704ad0a",
+      "status": "failed",
+      "docker_socket": true
+    },
+    {
+      "task_id": "deec6447f7cb4009b7ab458f228f61c0",
+      "status": "completed",
+      "docker_socket": false
+    }
+  ],
+  "qualified_sequences": 26,
+  "formal_redeployment_started": false
+}

@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-10-20T03:49:55.609988+00:00",
+  "host": "10.100.35.112",
+  "platform": "Linux-7.0.0-28-generic-x86_64-with-glibc2.39",
+  "bootstrap_sha256": "1ba5db804588d18662a36bd7af20c2074d5875e1dcc283373bba801426409bf4",
+  "actual_install_compile_load_passed": true,
+  "corrupt_source_rejected_before_writes": true,
+  "manifest": {
+    "CPU_RAM_caps_added": false,
+    "compile_command": [
+      "g++",
+      "-O3",
+      "-std=c++17",
+      "-shared",
+      "-fPIC",
+      "-pthread",
+      "/tmp/rbf-v2-installer-vnt3vbc4/source/transvision/models/event_track_v2x/restricted_children.cpp",
+      "-o",
+      "/tmp/rbf-v2-installer-vnt3vbc4/threaded-restricted-children.so"
+    ],
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+    "library_sha256": "6f089464080741f9b2c3276bc5a864afdcb8164398ecc9aa7b5b95e4c85a076d",
+    "scientific_configuration_unchanged": true,
+    "sources": {
+      "incremental_projection_candidate.py": "c5a9e45590c5215f9509dbbc9187f444cec4fa0c9374e3d56c281f02cc0837db",
+      "indexed_observation_slots_candidate.py": "d4c7b75b6d214324e3c5897888e6b4331efee010f950448663f9558c5c627704",
+      "prepared_threaded_factors_candidate.py": "76eccc981db7450395fe01529b49dbf9e4ff2f848cbc72779804bf2e014f466a",
+      "prepared_threaded_factors_v2_candidate.py": "ed453db6fc90f18368202ece3799404f05fbbd3663239c59542741079e9b7aa6",
+      "recovery_off_tracking.py": "6588fc9b7482abe863351550223b61e5e2353ba2d500f733f982428318064d80",
+      "restricted_children.cpp": "8ea57274e35c7874a9988830d4adde74ad78575f8c46249149f973dbee94f7e2",
+      "threaded_action_adapter.py": "4a3be6e81ef0376fb760daf10d750ab52694be218129169c7e52706c476bcec6",
+      "threaded_factors.py": "1fa3489bf51c591c43367eeb183a27bf9fb2b0ee05404e99d764ebb2b54fb2ed"
+    },
+    "threads_per_rank": [
+      8,
+      8,
+      8,
+      8
+    ]
+  },
+  "GPU_forward_qualified": false,
+  "full_replay_qualified": false,
+  "scientific_acceptance": false
+}

@@ -1,0 +1,83 @@
+{
+  "at": "2026-10-27T14:02:36.241558+08:00",
+  "goal_turn_classification": "verified_wait",
+  "specific_live_transfer": {
+    "source_session_id": 60033,
+    "live_session_returned": true,
+    "latest_sample": {
+      "phase": "registered_archive_readback",
+      "bytes": 18873319424,
+      "expected_bytes": 34284235654,
+      "wall_seconds": 17327.264932915976
+    },
+    "sampled_rate_bytes_per_second": 1123568.6329091643,
+    "remaining_bytes": 15410916230,
+    "download_only_remaining_seconds_at_sample": 13716.043487346007,
+    "full_registered_archive_SHA_complete": false,
+    "not_an_ETA_for_teacher_numeric_or_A_K": true,
+    "process_stopped_or_restarted": false
+  },
+  "specific_live_A100_task": {
+    "task": "cf529ba944c04448bb371e1b45a98a7c",
+    "status": "in_progress",
+    "registered_complete_numeric_reports": 0,
+    "required_sequences": 46,
+    "CPU_deltas": [
+      {
+        "sequence": "0000",
+        "last_timestamp": 1793080857007,
+        "wall_seconds": 57060.60409085592,
+        "CPU_seconds": 57057.770000000004,
+        "wall_delta_seconds": 60.00062789581716,
+        "CPU_delta_seconds": 60.000000000007276,
+        "equivalent_CPU_cores": 0.9999895351793489
+      },
+      {
+        "sequence": "0001",
+        "last_timestamp": 1793080851935,
+        "wall_seconds": 57060.726189527195,
+        "CPU_seconds": 57056.87,
+        "wall_delta_seconds": 60.00056243920699,
+        "CPU_delta_seconds": 60.01000000000204,
+        "equivalent_CPU_cores": 1.000157291205472
+      },
+      {
+        "sequence": "0002",
+        "last_timestamp": 1793080836800,
+        "wall_seconds": 57000.598339657765,
+        "CPU_seconds": 56996.67,
+        "wall_delta_seconds": 60.00057657295838,
+        "CPU_delta_seconds": 59.98999999999796,
+        "equivalent_CPU_cores": 0.9998237254779118
+      },
+      {
+        "sequence": "0004",
+        "last_timestamp": 1793080846886,
+        "wall_seconds": 57060.57152466569,
+        "CPU_seconds": 57055.950000000004,
+        "wall_delta_seconds": 60.00059300195426,
+        "CPU_delta_seconds": 60.01000000000204,
+        "equivalent_CPU_cores": 1.0001567817512649
+      }
+    ],
+    "internal_oracle_progress_not_proven": true
+  },
+  "readbacks": {
+    "collector": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-a100-numeric-migration-20261026/available-reports-20261027T140050/available-report-collection.json",
+      "sha256": "047088a539f7e227474af92e7fa70f71bd0b4f3637e235e0d5f458a431666ced"
+    },
+    "CPU_and_worker_samples": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-a100-numeric-migration-20261026/live-original-verifier-20261027T140127.json",
+      "sha256": "feaf96a7e14b2372d3459e787c34880396d9a26e10c09f2eec03d918efef5eff"
+    }
+  },
+  "original_live_processes_preserved": true,
+  "numerical_retries_or_new_tasks_submitted": false,
+  "pending_authorizations_not_inferred_from_goal_continuation": [
+    "112 complete0087 numeric once",
+    "ubuntu26 V2V fullunit4 corrected retry once and six independent checks"
+  ],
+  "full_A_K_complete": false,
+  "goal_blocked_or_complete_not_claimed": true
+}

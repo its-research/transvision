@@ -1,0 +1,42 @@
+{
+  "kind": "synthetic_full_eta_entry_local_controls",
+  "observed_at": "2026-10-19T01:23:53.547350+00:00",
+  "tests": 6,
+  "failures": 0,
+  "errors": 0,
+  "source_sha256": {
+    "check_eta_storage_entry_candidate.py": "64c167a70c2630817cebf24e18d3d47f6c6a6278c3c8e4ead9345ff39fe49a53",
+    "run_virtual_teacher_storage_eta_candidate.py": "b732141cfdbe59291daeb786404d8a414ac3f34dacc9fade503b9f962cbe2769",
+    "compact_verified_pages_eta_candidate.py": "c23e8a0e315e3fb34bfd2a49146d5bfe87f939fe7d10a88eaeb2c941d97adb5a",
+    "periodic_storage_eta_candidate.py": "e6aa93ec1e9cabcc49895637c6b2ae82ee6381b7c9c7adc555b09c2f0939213d",
+    "storage_stage_eta_candidate.py": "6592c4e0f787a6ba000b11dc20436062accb587bd355e9f923c3105f2f8b43a1",
+    "sha_eta_pages_candidate.py": "018bb77dd9bf4b0c76e1e8b99655dcd2de640d81bf9a09bc64b30f25ada4ad00",
+    "seal_storage_eta_candidate.py": "fb33327dd6303e444a946925332dd134e81e7767a3625c61b3d547f640617ae8"
+  },
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.14.5",
+  "dependencies": {
+    "apsw": "3.54.1.0",
+    "indexed_gzip": "1.10.3"
+  },
+  "verified": [
+    "Full synthetic archive and readonly SQLite VFS flow",
+    "Independent witness decoding and typed rows",
+    "Final source SHA, gzip full readback, own scratch release",
+    "Reject unadmitted binding before destination",
+    "Sealing fault preserves raw output and excludes success",
+    "ETA stage coverage and cache release order",
+    "Log sink failure excludes success terminal"
+  ],
+  "real_inputs_accessed": false,
+  "Linux_resource_contract_qualified": false,
+  "remote_mutation": false,
+  "scientific_acceptance": false,
+  "deployment_ready": false,
+  "remaining": [
+    "Frozen Linux image full entry controls",
+    "Conditional wall guard and source admission",
+    "Real rank2/0002 complete storage acceptance",
+    "Full teacher numerical acceptance"
+  ]
+}

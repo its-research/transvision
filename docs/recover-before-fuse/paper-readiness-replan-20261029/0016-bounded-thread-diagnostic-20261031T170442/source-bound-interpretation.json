@@ -1,0 +1,86 @@
+{
+  "at": "2026-10-31T17:04:47.513907+08:00",
+  "kind": "0016_owned_thread_CPU_and_original_callback_granularity_readonly_v1",
+  "raw_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/0016-bounded-thread-diagnostic-20261031T170442/remote-observation.json",
+    "bytes": 11175,
+    "sha256": "a9ead97abc143c2aea4a2d800f9a73174eb30a90c2719aa4099a1ae7ac287de6"
+  },
+  "container": "961b003474345964da4538b66b2451ace9db4e32b5edbc3fa240c6637507bb83",
+  "state": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 444214,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-10-31T08:04:43.173268483Z",
+    "FinishedAt": "0001-01-01T00:00:00Z"
+  },
+  "sampling_seconds": 5.001781289989594,
+  "thread_CPU_deltas": {
+    "444214": 4.989999999999782,
+    "444253": 0.0,
+    "444254": 0.0,
+    "444255": 0.0,
+    "444256": 0.0,
+    "444257": 0.0,
+    "444258": 0.0,
+    "444259": 0.0,
+    "444260": 0.0,
+    "444261": 0.0,
+    "444262": 0.0,
+    "444263": 0.0,
+    "444264": 0.0,
+    "444265": 0.0,
+    "444266": 0.0,
+    "444267": 0.0
+  },
+  "main_thread_running": true,
+  "main_thread_not_observed_in_kernel_wait": true,
+  "other15_threads_observed_waiting": true,
+  "kernel_stack_and_syscall_denied": true,
+  "py_spy_available": false,
+  "original_trajectory_source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/trajectory.py",
+    "bytes": 24057,
+    "sha256": "37ddf0a7437064d41f6df36a0879eb67b19a430e306c2fb1c8d6e48827c894a9"
+  },
+  "callback_every_events": 25,
+  "original_callback_lines": [
+    {
+      "line": 374,
+      "text": "            events += 1"
+    },
+    {
+      "line": 375,
+      "text": "            if events % 25 == 0:"
+    },
+    {
+      "line": 376,
+      "text": "                progress(dict(stage='independent_teacher_full_search_trajectory', completed_events=events,"
+    },
+    {
+      "line": 377,
+      "text": "                              total_events=meta['state']['events'], ETA_seconds=None,"
+    },
+    {
+      "line": 378,
+      "text": "                              ETA_reason='prefix sizes and label counts vary'))"
+    }
+  ],
+  "latest_callback_evidence": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/status-request-20261031T170122/112-0016.json",
+    "bytes": 4913,
+    "sha256": "c2f4b61b1163778d3bc391625d6d91058e8859272dfa66aace24bff587ecca91"
+  },
+  "unchanged25_counter_does_not_locate_exact_stalled_event": true,
+  "effective_numerical_progress_during_sample_not_proven": true,
+  "infinite_loop_or_deadlock_not_confirmed": true,
+  "signals_sent": 0,
+  "permissions_changed": false,
+  "live_source_changed": false
+}

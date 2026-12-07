@@ -1,0 +1,170 @@
+{
+  "checked_at": "2026-10-21T15:40:20.281773+08:00",
+  "tasks": [
+    {
+      "task": "dd343428c89e4f80acf68b3c501043ff",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "artifacts": [
+        "full-output-input-admission",
+        "full-output-job",
+        "optimized-bundle"
+      ],
+      "recent": [
+        {
+          "stage": "fresh_state:0060:states",
+          "completed": 17266,
+          "unit": "verified_states",
+          "rank": 2,
+          "timestamp": 1792568415958
+        },
+        {
+          "stage": "optimized_fresh_chunk",
+          "states": 17266,
+          "total_states": 88354,
+          "workers": 8,
+          "wall_seconds": 23.33689505374059,
+          "cpu_seconds": 146.801950345,
+          "timestamp": 1792568415958
+        },
+        {
+          "stage": "fresh_state:0060:events",
+          "completed": 0,
+          "unit": "verified_events",
+          "rank": 2,
+          "timestamp": 1792568415958
+        },
+        {
+          "stage": "fresh_state:0060:states",
+          "completed": 17522,
+          "unit": "verified_states",
+          "rank": 2,
+          "timestamp": 1792568415958
+        },
+        {
+          "stage": "optimized_fresh_chunk",
+          "states": 17522,
+          "total_states": 88354,
+          "workers": 8,
+          "wall_seconds": 23.33715301565826,
+          "cpu_seconds": 154.249464574,
+          "timestamp": 1792568415958
+        }
+      ],
+      "completed_five_oracle_sequences": [
+        "0002",
+        "0010",
+        "0023",
+        "0032",
+        "0036",
+        "0047",
+        "0054"
+      ],
+      "log_path": "/Users/lbin/transvision/docs/recover-before-fuse/independent-fresh-state-optimization-20261021/a100-replacement/status-dd343428-20261021T154020.events.json",
+      "log_sha256": "a7bb1f9f0d51186581a5129bfd7ccffa79f77501c622b6241ed667631e90b21f",
+      "event_count": 595
+    },
+    {
+      "task": "2642a57055da45d19d817b131d84fac1",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "artifacts": [
+        "replay-rank0-sequence0000",
+        "replay-rank0-sequence0000-byte-readback",
+        "replay-rank0-sequence0000-storage",
+        "replay-rank3-sequence0004",
+        "replay-rank3-sequence0004-byte-readback",
+        "replay-rank3-sequence0004-storage",
+        "resource-before-inputs",
+        "resource-inputs-verified"
+      ],
+      "recent": [
+        {
+          "completed": 11,
+          "elapsed_seconds": 704.2561870170757,
+          "estimated_finish_utc": "2026-10-21T11:48:24.133836+00:00",
+          "eta_method": "conservative_cumulative_recent_window_rate",
+          "eta_seconds": 15295.116583723575,
+          "eta_status": "estimated",
+          "experiment_acceptance_proven": false,
+          "kind": "rbf_experiment_progress_v1",
+          "progress_percent": 5.392156862745098,
+          "recent_units_per_second": 0.012618406596873053,
+          "stage": "paper_replay_events",
+          "total": 204,
+          "units_per_second": 0.015619316099431426,
+          "timestamp": 1792568009308
+        },
+        {
+          "completed": 12,
+          "elapsed_seconds": 754.1284455982968,
+          "estimated_finish_utc": "2026-10-21T11:08:41.039212+00:00",
+          "eta_method": "conservative_cumulative_recent_window_rate",
+          "eta_seconds": 12862.149702101946,
+          "eta_status": "estimated",
+          "experiment_acceptance_proven": false,
+          "kind": "rbf_experiment_progress_v1",
+          "progress_percent": 5.882352941176471,
+          "recent_units_per_second": 0.014927520239375162,
+          "stage": "paper_replay_events",
+          "total": 204,
+          "units_per_second": 0.015912408648741074,
+          "timestamp": 1792568059467
+        },
+        {
+          "completed": 40,
+          "elapsed_seconds": 3950.0575213069096,
+          "estimated_finish_utc": "2026-10-21T10:58:07.043853+00:00",
+          "eta_method": "conservative_cumulative_recent_window_rate",
+          "eta_seconds": 12156.351251554557,
+          "eta_status": "estimated",
+          "experiment_acceptance_proven": false,
+          "kind": "rbf_experiment_progress_v1",
+          "progress_percent": 27.972027972027973,
+          "recent_units_per_second": 0.008472937139491451,
+          "stage": "paper_replay_events",
+          "total": 143,
+          "units_per_second": 0.010126434813730425,
+          "timestamp": 1792568134680
+        },
+        {
+          "completed": 13,
+          "elapsed_seconds": 1011.0167519752868,
+          "estimated_finish_utc": "2026-10-21T14:20:32.479986+00:00",
+          "eta_method": "conservative_cumulative_recent_window_rate",
+          "eta_seconds": 24116.702162919722,
+          "eta_status": "estimated",
+          "experiment_acceptance_proven": false,
+          "kind": "rbf_experiment_progress_v1",
+          "progress_percent": 6.372549019607843,
+          "recent_units_per_second": 0.007919822482763387,
+          "stage": "paper_replay_events",
+          "total": 204,
+          "units_per_second": 0.012858342826269778,
+          "timestamp": 1792568320166
+        },
+        {
+          "completed": 41,
+          "elapsed_seconds": 4141.232201430015,
+          "estimated_finish_utc": "2026-10-21T12:31:00.812507+00:00",
+          "eta_method": "conservative_cumulative_recent_window_rate",
+          "eta_seconds": 17538.94522216823,
+          "eta_status": "estimated",
+          "experiment_acceptance_proven": false,
+          "kind": "rbf_experiment_progress_v1",
+          "progress_percent": 28.67132867132867,
+          "recent_units_per_second": 0.00581562908760772,
+          "stage": "paper_replay_events",
+          "total": 143,
+          "units_per_second": 0.009900434944421187,
+          "timestamp": 1792568325214
+        }
+      ],
+      "completed_five_oracle_sequences": [],
+      "log_path": "/Users/lbin/transvision/docs/recover-before-fuse/independent-fresh-state-optimization-20261021/a100-replacement/status-2642a570-20261021T154020.events.json",
+      "log_sha256": "721fed8c51bc9b67c4d9e1a8cca7bd9759c02477e0c5500d37589de4ff00c41d",
+      "event_count": 100
+    }
+  ],
+  "mutations": false
+}

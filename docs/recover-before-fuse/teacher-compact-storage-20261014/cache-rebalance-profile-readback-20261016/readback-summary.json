@@ -1,0 +1,72 @@
+{
+  "status": "two_layout_cache_rebalance_profile_byte_verified",
+  "groups": {
+    "indexed": {
+      "64": {
+        "runs": 2,
+        "mean_seconds": 3.4541887966915965,
+        "range_bytes": [
+          708965136,
+          708965136
+        ],
+        "compressed_cache_MiB": 64,
+        "decoded_cache_MiB": 64
+      },
+      "96": {
+        "runs": 2,
+        "mean_seconds": 2.613175941631198,
+        "range_bytes": [
+          910291728,
+          910291728
+        ],
+        "compressed_cache_MiB": 32,
+        "decoded_cache_MiB": 96
+      }
+    },
+    "manytable": {
+      "64": {
+        "runs": 2,
+        "mean_seconds": 10.148400866426528,
+        "range_bytes": [
+          3273763199,
+          3273763199
+        ],
+        "compressed_cache_MiB": 64,
+        "decoded_cache_MiB": 64
+      },
+      "96": {
+        "runs": 2,
+        "mean_seconds": 8.555223027709872,
+        "range_bytes": [
+          3500289131,
+          3500289131
+        ],
+        "compressed_cache_MiB": 32,
+        "decoded_cache_MiB": 96
+      }
+    }
+  },
+  "source_profile_sha256": "ac22d0c25756740ef62861a3c654dc1f11d5e00e8e330a9c78584505f2f06c1f",
+  "memory_peak_bytes": 1400692736,
+  "aggregate_payload_cache_cap_bytes": 134217728,
+  "all_integrity_and_two_row_passes_equal": true,
+  "resource_contract": {
+    "CPU_affinity": [
+      2
+    ],
+    "RAM_bytes": 2147483648,
+    "swap_bytes": 0,
+    "CUDA_disabled": true,
+    "network_disabled": true
+  },
+  "scientific_acceptance": false,
+  "real_input_retried": false,
+  "real_retry_ready": false,
+  "evidence_files": {
+    "output/profile.json": "ac22d0c25756740ef62861a3c654dc1f11d5e00e8e330a9c78584505f2f06c1f",
+    "output/terminal.json": "65a34843c8fd2b654d3362fe25ac390740c952f8eb56ed4edbd7937bf34c75b7",
+    "supervision/supervisor-terminal.json": "24cc258bccd3e46f2dca0c064e338814053a0e118c76292b138bf4cd51d3a3d5",
+    "supervision/guard/terminal.json": "059baa72854cb466a9c3c9e9903063a7c3a0ebfbe4aa6e25586d0a56f50b61d4",
+    "supervision/input-admission.json": "d9d0a6aef823f353c0e73107c2849ce20fa41763f833934f2ab085186399cbdf"
+  }
+}

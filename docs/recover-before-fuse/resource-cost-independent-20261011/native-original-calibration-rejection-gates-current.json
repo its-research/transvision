@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-10-11T08:36:16.603317+00:00",
+  "candidate_sha256": "82e0356ea6c08db1bbb3d16fa492f6a0d00d0313c7e3ebbad7dbe89ca60e00e5",
+  "rehash_mutations_tested": true,
+  "cases": [
+    {
+      "case": "duplicate_mapping",
+      "rejected": true,
+      "reason": "duplicate mapping identity",
+      "output_created": false
+    },
+    {
+      "case": "wrong_native_ordinal",
+      "rejected": true,
+      "reason": "invalid or duplicate explicit native frame mapping",
+      "output_created": false
+    },
+    {
+      "case": "altered_original_inverse",
+      "rejected": true,
+      "reason": "world-to-ego differs from exact original calibration inverse",
+      "output_created": false
+    },
+    {
+      "case": "missing_pose_frame",
+      "rejected": true,
+      "reason": "complete 1993 pose rows required, including empty frames",
+      "output_created": false
+    },
+    {
+      "case": "wrong_ego",
+      "rejected": true,
+      "reason": "mapping/GT/pose ego, ordinal or time differs",
+      "output_created": false
+    }
+  ],
+  "fixture_only": true,
+  "real_metrics_accepted": false,
+  "verifier_sha256": "6790cd4cc54d894be300f2694470acc46e7308439f1ec3c19ebd29006074993b"
+}

@@ -1,0 +1,37 @@
+{
+  "authority": [
+    "存储优化后的版本在A100上进行",
+    "四卡"
+  ],
+  "source_sha256": "da299e0c8ed690fc36e5edfa93675e89d3811f457ee66bb4478d1fa100aba68b",
+  "physical_GPU_count": 4,
+  "logical_rank_count": 4,
+  "scheduler": "original multiprocessing.spawn; four ranks concurrently",
+  "CUDA_enabled": true,
+  "original_scientific_work_AST_identical_after_removing_one_transport_call": true,
+  "original_teacher_admission_AST_identical": true,
+  "output_storage_layout": "per_sequence_remote_verified_v1",
+  "local_retention": "successful-run path: four current sequence directories plus one serial archive; completed sequences released only after full remote byte verification; failed sequence directories remain",
+  "changed_original_plan_fields": [
+    "bootstrap_sha256",
+    "exclusive_patches"
+  ],
+  "storage_patch_hashes": {
+    "transvision/models/event_track_v2x/exclusive_completion_tracking.py": "cbecce4fbdf3a17b0d042b60d7c0f64016236be95a6dad467f55816ea5696038",
+    "transvision/models/event_track_v2x/residual_frontier.py": "2889adf162f8b4ee98d336355fbebc578b9f755aba099418d2919de907c6279d",
+    "transvision/models/event_track_v2x/exclusive_paper_runtime.py": "a0512672665a726e059fe8d6b0cfce4505ec40b381184267b664a6f9110b463c",
+    "transvision/models/event_track_v2x/exclusive_teacher_probe_witness.py": "6a6972ce97a851e4ae31c44631610ba0dd15e9eb7e2d7e1c45b27866d18ab43e",
+    "transvision/models/event_track_v2x/exclusive_witness_paper_runtime.py": "820684d915780d9dbe593e5ae116db6456f65c8e1709f97a79abcb12f3776c2f",
+    "transvision/models/event_track_v2x/compact_teacher_probe_witness.py": "1e95a0e00ed2a63aa8f985c0e386480c946fa8cd2384188bd779b6e5e2fc4860",
+    "transvision/models/event_track_v2x/compact_witness_storage.py": "a7e8a12ccd5bc1e063b9c7c6e1262a525a9783fa377bbd81448ecfe148551895"
+  },
+  "prior_storage_validation": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-authorized-restart-20261011/two-card-20261020/frozen-compact-storage-check.json",
+  "remaining": [
+    "qualify per-sequence storage index and independent collection",
+    "qualify teacher3407 peak storage against shared-host availability",
+    "fresh physical UUID admission and complete input byte readback in selected runtime"
+  ],
+  "dispatch_ready": false,
+  "teacher_dispatched": false,
+  "scientific_acceptance": false
+}

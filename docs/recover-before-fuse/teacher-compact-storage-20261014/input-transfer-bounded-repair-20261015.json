@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-10-15T00:35:06.321881+00:00",
+  "original_transfer_record_sha256": "ec4ba3fa33f078f074c9c815a5a95e57b1b500a8300521f2c2b9f44847b16999",
+  "original_returncode": 255,
+  "last_verified_original_progress": {
+    "stage": "input_stored_byte_verified",
+    "files": 4500,
+    "bytes": 626041442,
+    "observed_at": 1792024273.3982205
+  },
+  "remote_receiver_924354_absent_at": "2026-10-15T08:32:03+08:00",
+  "failure_diagnosis": "Receiver became absent at approximately its configured 600-second SIGALRM. Default signal action exits without the Python exception receipt. Local exit 255 and no full completion receipt observed; direct signal exit evidence unavailable.",
+  "transport_rate_from_verified_progress_bytes_per_second": 1146691.9175657846,
+  "repair": "Separate immutable original failed partial, SHA-verified hardlink reuse, one missing-input batch per invocation, explicit timeout failure receipt, full final coverage before promotion.",
+  "bounds": {
+    "batch_bytes": 134217728,
+    "batch_wall_seconds": 600,
+    "input_aggregate_bytes": 4294967296,
+    "free_reserve_bytes": 8589934592,
+    "CPU_affinity": [
+      1
+    ],
+    "RAM_bytes": 2147483648,
+    "CUDA_disabled": true
+  },
+  "preflight_repair": "Deduct already allocated unique input inodes from the remaining 4GiB allowance; retain original aggregate cap. First preflight rejection preserved, no data sent.",
+  "controls_passed": [
+    "manifest_SHA",
+    "corrupt_file_rejection",
+    "path_traversal_rejection",
+    "symlink_rejection",
+    "batch_size_bound",
+    "remote_python_c_import",
+    "hardlink_unique_allocation"
+  ],
+  "new_launcher_sha256": "cc0d632dae4d4574ab1f9b0d5877c4b4170acf1cd1a986aa9a48a421f25f5eea",
+  "scientific_acceptance": false,
+  "experiments_restarted": false
+}

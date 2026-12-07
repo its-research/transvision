@@ -1,0 +1,100 @@
+{
+  "automatic_retry": false,
+  "both_arm_terminal_and_collection_passed": true,
+  "comparison": {
+    "baseline_cost": {
+      "CPU_breakdown_seconds": {
+        "parent_system": 31.354948,
+        "parent_user": 432.464105,
+        "reaped_children_system": 0.0,
+        "reaped_children_user": 0.0
+      },
+      "all_reaped_arm_children_CPU_seconds": 0.0,
+      "arm": "rbf-full0087-optimized-pair-20261109-once:baseline",
+      "average_parent_plus_children_CPU_cores": 1.0816821016386013,
+      "callbacks_successful": true,
+      "child_CPU_scope": "all children reaped within this fresh arm, not worker-only",
+      "children_already_joined": true,
+      "finished": "2026-11-09T05:42:07.865546+00:00",
+      "formal_same_resource_comparison": false,
+      "individual_worker_CPU_or_peak_parallel_utilization_proven": false,
+      "kind": "outer_complete_arm_CPU_wall_observation",
+      "original_numeric_functions_modified": false,
+      "parent_process_CPU_seconds": 463.819053,
+      "shared_resource_load_isolated": false,
+      "started": "2026-11-09T05:34:59.071271+00:00",
+      "total_parent_plus_reaped_children_CPU_seconds": 463.819053,
+      "wall_seconds": 428.79423843417317
+    },
+    "candidate_cost": {
+      "CPU_breakdown_seconds": {
+        "parent_system": 31.760659999999998,
+        "parent_user": 195.458941,
+        "reaped_children_system": 2.627494,
+        "reaped_children_user": 257.410304
+      },
+      "all_reaped_arm_children_CPU_seconds": 260.037798,
+      "arm": "rbf-full0087-optimized-pair-20261109-once:candidate8",
+      "average_parent_plus_children_CPU_cores": 1.230007561455227,
+      "callbacks_successful": true,
+      "child_CPU_scope": "all children reaped within this fresh arm, not worker-only",
+      "children_already_joined": true,
+      "finished": "2026-11-09T05:48:44.261147+00:00",
+      "formal_same_resource_comparison": false,
+      "individual_worker_CPU_or_peak_parallel_utilization_proven": false,
+      "kind": "outer_complete_arm_CPU_wall_observation",
+      "original_numeric_functions_modified": false,
+      "parent_process_CPU_seconds": 227.219601,
+      "shared_resource_load_isolated": false,
+      "started": "2026-11-09T05:42:08.119321+00:00",
+      "total_parent_plus_reaped_children_CPU_seconds": 487.257399,
+      "wall_seconds": 396.1417915378697
+    },
+    "comparison": {
+      "baseline_and_candidate_original_oracles_still_required": true,
+      "complete_candidate_stream_comparison": {
+        "complete_candidates": 15160,
+        "complete_ordered_request_result_and_witness_bytes_equal": true,
+        "original_numerical_oracles_replaced": false,
+        "stream_sha256": "c326c198b9bd5019909c9620a34e4a501fbdd756a3589a5dd846eff95d5c967a"
+      },
+      "complete_original_factor_reports_equal": true,
+      "formal_resource_comparison": false,
+      "full_cohort_or_paper_accepted": false,
+      "numeric_report_comparison": {
+        "all_remaining_numeric_report_fields_exactly_equal": true,
+        "baseline_phase_costs": {
+          "action.elapsed_seconds": 0.8059735810384154,
+          "structure.elapsed_seconds": 2.4147971391212195,
+          "targets.elapsed_seconds": 412.5277952600736
+        },
+        "candidate_phase_costs": {
+          "action.elapsed_seconds": 0.8119859371799976,
+          "structure.elapsed_seconds": 2.425154269905761,
+          "targets.elapsed_seconds": 379.70313495001756
+        },
+        "formal_I_acceptance": false,
+        "only_cost_paths_separated": [
+          [
+            "structure",
+            "elapsed_seconds"
+          ],
+          [
+            "action",
+            "elapsed_seconds"
+          ],
+          [
+            "targets",
+            "elapsed_seconds"
+          ]
+        ],
+        "original_oracle_tolerances_not_replaced": true,
+        "paired_diagnostic_only": true
+      }
+    },
+    "complete_streams_and_reports_readback": true,
+    "formal_resource_comparison": false,
+    "full_cohort_or_paper_accepted": false
+  },
+  "full_cohort_or_paper_accepted": false
+}

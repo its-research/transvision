@@ -1,0 +1,40 @@
+{
+  "authority": "User explicit: 批准原配置 teacher 重跑",
+  "created_at": "2026-10-11T03:25:26.300336+00:00",
+  "jobs": [
+    {
+      "seed": 1337,
+      "task_id": "da292c8e4a084b689f8b1daedbc42cbd",
+      "old_task_id": "b1122e3f236a4d498aaf4ffc2c7dd81e",
+      "status": "queued",
+      "world_size": 8,
+      "recipe_sha256": "588498a5185d0df26fb6ceb234a5e1135db77b5f6da7e3befdfe012dc200e5dd",
+      "producer_sha256": "c847e3bef79402d7f8cf755530091f3a25601e07e7295c910f8aaefab8c01359",
+      "dispatch_gate": "after existing 3090 training",
+      "exact_script_container_parameters_verified": true,
+      "queue_id": "f599c282a8a848d1a0c8d47519a679c3"
+    },
+    {
+      "seed": 3407,
+      "task_id": "7d91e6f76fbe42afaf9f5b940ec20eac",
+      "old_task_id": "59d822eaf3d248afac762f3b5ddf2471",
+      "status": "created",
+      "world_size": 4,
+      "recipe_sha256": "0945776245e56f919266d321aded7250169fb7ca807ef71f25223b9577101218",
+      "producer_sha256": "c847e3bef79402d7f8cf755530091f3a25601e07e7295c910f8aaefab8c01359",
+      "dispatch_gate": "after teacher1337 completed and disjoint qualified four-card admission",
+      "exact_script_container_parameters_verified": true
+    }
+  ],
+  "prior_queue_order": [
+    "ab40ed422d2e485c9c638d83b20a11c5",
+    "2a656949ec7c4b799a934aa2d47df3d2"
+  ],
+  "scientific_acceptance": false,
+  "automatic_failure_retry": false,
+  "verified_queue_order": [
+    "ab40ed422d2e485c9c638d83b20a11c5",
+    "2a656949ec7c4b799a934aa2d47df3d2",
+    "da292c8e4a084b689f8b1daedbc42cbd"
+  ]
+}

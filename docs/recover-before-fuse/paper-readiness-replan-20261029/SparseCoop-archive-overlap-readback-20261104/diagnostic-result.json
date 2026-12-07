@@ -1,0 +1,497 @@
+{
+  "started": "2026-11-04T13:27:29.024699+08:00",
+  "passed": true,
+  "archive_bodies_saved": false,
+  "extracted": false,
+  "model_or_dataset_executed": false,
+  "software_matrix_retried": false,
+  "automatic_retry": false,
+  "archives": [
+    {
+      "name": "frozen-runtime.tar.gz",
+      "compressed_bytes": 2392552132,
+      "compressed_sha256": "e27c561ee6ff083a6834ee8ded2632f74cbf7bb12ed92040adac35fddf22b2a7",
+      "members": 36316
+    },
+    {
+      "name": "python-base-libraries.tar.gz",
+      "compressed_bytes": 53072125,
+      "compressed_sha256": "0b55237da5fb0a30ea987717c82fc81f85df223a80bd2380de0e46613b73654b",
+      "members": 1657
+    },
+    {
+      "name": "public-native-build-prerequisites.tar.gz",
+      "compressed_bytes": 1357245,
+      "compressed_sha256": "f575ef3795b06cc670009879348a3563ee8bdc789e97ae12ffdb8d7c6d5ea727",
+      "members": 156
+    }
+  ],
+  "overlapping_members": 985,
+  "content_identical_overlaps": 985,
+  "different_content_overlaps": 0,
+  "first_overlaps": [
+    {
+      "path": "opt/cooptrack/lib/libgcc_s.so.1",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 922624,
+        "sha256": "7cd19c412b9fbe2c5900f052ab78aaaaa54c03adcc61c80555b6a264133287a6"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 922624,
+        "sha256": "7cd19c412b9fbe2c5900f052ab78aaaaa54c03adcc61c80555b6a264133287a6"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/code.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 10622,
+        "sha256": "266841655656d5b2370e80addcdb959f5173142d5e3778b489e734802447c5e8"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 10622,
+        "sha256": "266841655656d5b2370e80addcdb959f5173142d5e3778b489e734802447c5e8"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/symtable.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 8021,
+        "sha256": "f846b78f833085d94bff196b917ca5f54c0bfc725d4de565c6c6c75c0590cce9"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 8021,
+        "sha256": "f846b78f833085d94bff196b917ca5f54c0bfc725d4de565c6c6c75c0590cce9"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/hmac.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 6629,
+        "sha256": "ac79db4814b61b08922d63ff7ad4b61f5424029c5def7ff71a518ce1b399f31f"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 6629,
+        "sha256": "ac79db4814b61b08922d63ff7ad4b61f5424029c5def7ff71a518ce1b399f31f"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/bisect.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 2214,
+        "sha256": "3e7ce7d142f047706beee925feb434d1b3071db82a4d3686fd9f64a6cbef5ab1"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 2214,
+        "sha256": "3e7ce7d142f047706beee925feb434d1b3071db82a4d3686fd9f64a6cbef5ab1"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/genericpath.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 4975,
+        "sha256": "9d58ad64056a89f12258a62596c2073cd9e52b459dde152f710edc0cffcd865b"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 4975,
+        "sha256": "9d58ad64056a89f12258a62596c2073cd9e52b459dde152f710edc0cffcd865b"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/dummy_threading.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 2815,
+        "sha256": "73abb5d5b4fd70329da6acc0f18df055c2cbb677228f9fab78172e9162cff243"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 2815,
+        "sha256": "73abb5d5b4fd70329da6acc0f18df055c2cbb677228f9fab78172e9162cff243"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/_compression.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 5340,
+        "sha256": "326755377c7b8d98cf71333d62e5b4cb1c4e06519d704961da025f5933dee08d"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 5340,
+        "sha256": "326755377c7b8d98cf71333d62e5b4cb1c4e06519d704961da025f5933dee08d"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/_pydecimal.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 228666,
+        "sha256": "4b704ec20dbcad5ae15c54146d0cf41f0bb8dfeb48f0db771f74d8c61c154f54"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 228666,
+        "sha256": "4b704ec20dbcad5ae15c54146d0cf41f0bb8dfeb48f0db771f74d8c61c154f54"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/lzma.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 12983,
+        "sha256": "a916f11363a523d3e8ad3dbcec36d38e03118724efa1203c2a6785d3141997fb"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 12983,
+        "sha256": "a916f11363a523d3e8ad3dbcec36d38e03118724efa1203c2a6785d3141997fb"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/_threading_local.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 7220,
+        "sha256": "e1bf3dae66d0bfa63c8bb8a1d10c611203c35c636f7f5191fd56105788ef29cb"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 7220,
+        "sha256": "e1bf3dae66d0bfa63c8bb8a1d10c611203c35c636f7f5191fd56105788ef29cb"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/dataclasses.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 49973,
+        "sha256": "0e3819791cb852aadbefc3bfd026c9bf27269ab642d71ee52f50ed73a603b31c"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 49973,
+        "sha256": "0e3819791cb852aadbefc3bfd026c9bf27269ab642d71ee52f50ed73a603b31c"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/locale.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 78191,
+        "sha256": "837c4085e0021f009aae3b13f1731f9d6296930eef26f4074261e8bddd751755"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 78191,
+        "sha256": "837c4085e0021f009aae3b13f1731f9d6296930eef26f4074261e8bddd751755"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/socketserver.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 27296,
+        "sha256": "688dfb20096446b8c2fba12b5a1ebe6fd5093161613526180fb3d9efddbc8a7b"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 27296,
+        "sha256": "688dfb20096446b8c2fba12b5a1ebe6fd5093161613526180fb3d9efddbc8a7b"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/cProfile.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 509,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 7012,
+        "sha256": "c67f726bab56a48fee6ccdab59f00d71276d67ed257a03c6f4ea8d8bda556983"
+      },
+      "later": {
+        "mode": 509,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 7012,
+        "sha256": "c67f726bab56a48fee6ccdab59f00d71276d67ed257a03c6f4ea8d8bda556983"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/getpass.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 5994,
+        "sha256": "4b42d1f49e0654c5f42dd5f70252be1e3d674f21db97e1bf62d37ef2208198a2"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 5994,
+        "sha256": "4b42d1f49e0654c5f42dd5f70252be1e3d674f21db97e1bf62d37ef2208198a2"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/optparse.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 60369,
+        "sha256": "07d224301cba312fa0697bff9cd5a4bb4f778a90629632091b3f4ae874d89af5"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 60369,
+        "sha256": "07d224301cba312fa0697bff9cd5a4bb4f778a90629632091b3f4ae874d89af5"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/_collections_abc.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 26100,
+        "sha256": "c4e06f87809f6465c1c63c80d616828cff2cff5acf7052ee7d5659b54bb2b892"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 26100,
+        "sha256": "c4e06f87809f6465c1c63c80d616828cff2cff5acf7052ee7d5659b54bb2b892"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/pprint.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 21484,
+        "sha256": "29185ac18bacad1484aa4aeac2a2cd3e86d351aec675c514d891783d27e42a12"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 21484,
+        "sha256": "29185ac18bacad1484aa4aeac2a2cd3e86d351aec675c514d891783d27e42a12"
+      }
+    },
+    {
+      "path": "opt/cooptrack/lib/python3.8/tempfile.py",
+      "first_archive": "frozen-runtime.tar.gz",
+      "later_archive": "python-base-libraries.tar.gz",
+      "content_identical": true,
+      "complete_member_metadata_identical": true,
+      "first": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 27822,
+        "sha256": "b7e0d9333ea31c3abcaf397348c11277ad4c9e8dd90d97f8743da2797dc67875"
+      },
+      "later": {
+        "mode": 436,
+        "uid": 0,
+        "gid": 0,
+        "kind": "file",
+        "bytes": 27822,
+        "sha256": "b7e0d9333ea31c3abcaf397348c11277ad4c9e8dd90d97f8743da2797dc67875"
+      }
+    }
+  ],
+  "worker_existing_files_not_checked": true,
+  "runtime_restoration_admitted": false,
+  "finished": "2026-11-04T13:28:00.912739+08:00"
+}

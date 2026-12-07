@@ -1,0 +1,109 @@
+{
+  "at": "2026-10-28T21:54:51.553266+08:00",
+  "human_authorization": [
+    "使用3090整机",
+    "以及5090后四卡"
+  ],
+  "route": "5090",
+  "spec": {
+    "worker": "10.100.34.130-5090:gpu4,5,6,7",
+    "host_prefix": "10.100.34.130-5090",
+    "devices": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "model": "5090",
+    "queue": "5a84454c072349069e7b61af38637c6d",
+    "queues": [],
+    "requirements": {
+      "CPUs": 32,
+      "RAM_bytes": 68719476736,
+      "work_free_bytes": 112335929331,
+      "root_free_bytes": 474870010671,
+      "GPU_memory_bytes": 41875931136
+    }
+  },
+  "source_sha256": "7947b845895b6298102249bc5cebcfcef31493a378065d92857dd5b4a5809a97",
+  "stage": "submitted",
+  "task_id": "657e47a063154fcaa4ac05d3780868d7",
+  "resource_snapshots": [
+    [
+      {
+        "worker": "10.100.34.130-5090:gpu0,1,2,3",
+        "task": "413f78b9f6214903b45e0b4ca00cc039",
+        "devices": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "worker": "10.100.34.130-5090:gpu4,5,6,7",
+        "task": null,
+        "devices": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "worker": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+        "task": null,
+        "devices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    [
+      {
+        "worker": "10.100.34.130-5090:gpu0,1,2,3",
+        "task": "413f78b9f6214903b45e0b4ca00cc039",
+        "devices": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "worker": "10.100.34.130-5090:gpu4,5,6,7",
+        "task": null,
+        "devices": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "worker": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+        "task": null,
+        "devices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  ],
+  "numeric_execution": false,
+  "automatic_retry": false,
+  "existing_tasks_modified": false,
+  "status": "in_progress"
+}

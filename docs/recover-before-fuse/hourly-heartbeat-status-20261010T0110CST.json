@@ -1,0 +1,232 @@
+{
+  "checked_at": "2026-10-09T17:11:09.057347+00:00",
+  "routing": {
+    "CPU": "L40",
+    "low_GPU_utilization": "L40",
+    "other_multi_GPU": "A100",
+    "single_GPU": "10.100.35.112"
+  },
+  "tasks": [
+    {
+      "id": "178d14e808504f8cabff65223939c38a",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": ""
+    },
+    {
+      "id": "2a57ddaf3ea64a65b832a7025f3b66ad",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": ""
+    },
+    {
+      "id": "59d822eaf3d248afac762f3b5ddf2471",
+      "status": "stopped",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": "task was stopped by tasks.stop"
+    },
+    {
+      "id": "b1122e3f236a4d498aaf4ffc2c7dd81e",
+      "status": "stopped",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": "task was stopped by tasks.stop"
+    },
+    {
+      "id": "bb9fb313fca94978973795cb3fd327e0",
+      "status": "queued",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": ""
+    },
+    {
+      "id": "dbbd57f63e824689afc9730a5953f09c",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": ""
+    }
+  ],
+  "workers": [
+    {
+      "id": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "task": "dbbd57f63e824689afc9730a5953f09c",
+      "last_activity_time": "2026-10-09 17:10:39.248843+00:00",
+      "queues": [
+        {
+          "id": "afc10238648c40808d68ea5b52c20c2a",
+          "name": "GPU8-V100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.35.121-L40S:gpu0,1,2",
+      "task": null,
+      "last_activity_time": "2026-10-09 17:10:51.036809+00:00",
+      "queues": [
+        {
+          "id": "8d0f8b54037249eeb0f1cc70cbfe73ab",
+          "name": "GPU3-L40S",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": "178d14e808504f8cabff65223939c38a",
+      "last_activity_time": "2026-10-09 17:10:51.923789+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.35.121-L40S:gpu3,4,5",
+      "task": null,
+      "last_activity_time": "2026-10-09 17:11:04.549874+00:00",
+      "queues": [
+        {
+          "id": "8d0f8b54037249eeb0f1cc70cbfe73ab",
+          "name": "GPU3-L40S",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": "2a57ddaf3ea64a65b832a7025f3b66ad",
+      "last_activity_time": "2026-10-09 17:10:56.686332+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "logs": [
+    {
+      "task": "2a57ddaf3ea64a65b832a7025f3b66ad",
+      "time": "2026-10-09T03:33:47.167000+00:00",
+      "age_hours": 13.622747318612205,
+      "kind": "rbf_experiment_progress_v1",
+      "stage": "paper_replay_events",
+      "completed": 361,
+      "total": 452,
+      "context": {
+        "events_sha256": "797dd35fa4e24405c7efcbbe1c4e961983564bbef3755ffd85c5421a61f578fd",
+        "output_directory": "/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002",
+        "sequence_ids": [
+          "0002"
+        ]
+      }
+    },
+    {
+      "task": "dbbd57f63e824689afc9730a5953f09c",
+      "time": "2026-10-08T11:52:16.924000+00:00",
+      "age_hours": 29.31448148528735,
+      "kind": "rbf_experiment_progress_v1",
+      "stage": "paper_replay_events",
+      "completed": 372,
+      "total": 452,
+      "context": {
+        "events_sha256": "737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070",
+        "output_directory": "/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002",
+        "sequence_ids": [
+          "0002"
+        ]
+      }
+    },
+    {
+      "task": "178d14e808504f8cabff65223939c38a",
+      "time": "2026-10-09T10:03:52.501000+00:00",
+      "age_hours": 7.121265651981036,
+      "kind": "rbf_experiment_progress_v1",
+      "stage": "paper_replay_events",
+      "completed": 364,
+      "total": 452,
+      "context": {
+        "events_sha256": "33718f0bbaf11bb2f3684481aeeceeac8b93f12cb9a3ca1f6b0d40b4a1290ccb",
+        "output_directory": "/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002",
+        "sequence_ids": [
+          "0002"
+        ]
+      }
+    }
+  ],
+  "gpu": {
+    "workers": [
+      {
+        "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  18.182999849319458,
+                  16.566750049591064,
+                  17.92343771457672,
+                  16.896875143051147
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

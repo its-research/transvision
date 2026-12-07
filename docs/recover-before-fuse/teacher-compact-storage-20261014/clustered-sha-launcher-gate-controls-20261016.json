@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case": "missing",
+      "rejected_before_network": true
+    },
+    {
+      "case": "consumed_old112",
+      "rejected_before_network": true
+    },
+    {
+      "case": "wrong_new_contract",
+      "rejected_before_network": true
+    },
+    {
+      "case": "resource_drift_RAM_bytes",
+      "rejected": true
+    },
+    {
+      "case": "resource_drift_wall_seconds",
+      "rejected": true
+    },
+    {
+      "case": "resource_drift_swap_bytes",
+      "rejected": true
+    },
+    {
+      "case": "resource_drift_max_compact_bytes",
+      "rejected": true
+    },
+    {
+      "case": "duplicate_receipt",
+      "rejected_before_SDK": true
+    },
+    {
+      "case": "latest_failure_readonly_preservation",
+      "passed": true
+    },
+    {
+      "case": "latest_failure_running",
+      "rejected": true
+    },
+    {
+      "case": "latest_failure_changed_partial",
+      "rejected": true
+    },
+    {
+      "case": "latest_failure_missing_journal",
+      "rejected": true
+    },
+    {
+      "case": "latest_failure_extra_output",
+      "rejected": true
+    }
+  ],
+  "contract_sha256": "32bea84192b4e1b377666c4e3f3fd2c4792cea0f5e54257636b218c74a69605c",
+  "launcher_sha256": "c429954a8ec28bbe32edada274da9e43865bce12ee62495820fb7860f22fee9a",
+  "program_sha256": {
+    "job": "78fbaede5b90787b8af384c4cb43bae3d0521a765f45316418ed3d72dc14d66e",
+    "supervisor": "18e89c5e56687ba34af6ac63d07f8c1f42cdd17eb839bbed08beaf0705df786c",
+    "deploy": "f25e957e60c2b5bd97edb7cbc9bff26d4e6705941333e019f78104f411384d7f"
+  },
+  "real_network_used": false,
+  "real_input_read": false,
+  "real_experiment_started": false,
+  "scientific_acceptance": false,
+  "control_source_path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/check_clustered_sha_launcher_gates_candidate.py",
+  "control_source_sha256": "01feb5876097680083671ec56cdffb286dbe0b2104d833fc711006ea51beae32",
+  "checked_at": "2026-10-16T01:08:59.821854+00:00"
+}

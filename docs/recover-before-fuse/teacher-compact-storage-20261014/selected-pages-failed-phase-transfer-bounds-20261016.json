@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-10-16T00:50:54.195445+00:00",
+  "status": "phase_range_counter_bounds_derived_from_SHA_verified_retained_log",
+  "source_log_sha256": "ee2c6510787d483ebd8ff6142c61bee8f8e93b1f9f265399847ce98af6feebae",
+  "phases": [
+    {
+      "phase": "member_SHA",
+      "seconds": 984.9483788013458,
+      "range_bytes_lower_bound": 62277025792,
+      "range_bytes_upper_bound": 64429004191,
+      "counter_samples_enclosing_phase": [
+        {
+          "observed_at": 1792089972.5478668,
+          "bytes_received": 98784247808
+        },
+        {
+          "observed_at": 1792089984.6341136,
+          "bytes_received": 99862484383
+        },
+        {
+          "observed_at": 1792090957.7137654,
+          "bytes_received": 162139510175
+        },
+        {
+          "observed_at": 1792090974.6551368,
+          "bytes_received": 163213251999
+        }
+      ]
+    },
+    {
+      "phase": "integrity_schema_selected_cache",
+      "seconds": 8511.852859020233,
+      "range_bytes_lower_bound": 634581417984,
+      "range_bytes_upper_bound": 636728901632,
+      "counter_samples_enclosing_phase": [
+        {
+          "observed_at": 1792090957.7137654,
+          "bytes_received": 162139510175
+        },
+        {
+          "observed_at": 1792090974.6551368,
+          "bytes_received": 163213251999
+        },
+        {
+          "observed_at": 1792099476.1873186,
+          "bytes_received": 797794669983
+        },
+        {
+          "observed_at": 1792099492.1689,
+          "bytes_received": 798868411807
+        }
+      ]
+    }
+  ],
+  "interpretation": "Repeated verified range-transfer counter bounds only; not unique input size, disk usage, network-link benchmark or completion percentage. Intervals include CPU and decode work.",
+  "real_input_retried": false,
+  "scientific_acceptance": false
+}

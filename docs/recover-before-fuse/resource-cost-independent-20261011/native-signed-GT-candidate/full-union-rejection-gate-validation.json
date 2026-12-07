@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "case": "only_two_completed_volumes",
+      "rejected": true,
+      "reason": "all eight distinct original volumes required"
+    },
+    {
+      "case": "duplicate_original_parts",
+      "rejected": true,
+      "reason": "all eight distinct original volumes required"
+    },
+    {
+      "case": "mapping_SHA_tamper",
+      "rejected": true,
+      "reason": "formal mapping SHA differs"
+    },
+    {
+      "case": "missing_manifests",
+      "rejected": true,
+      "reason": "[Errno 2] No such file or directory: '/private/tmp/missing-GT-0/manifest.json'"
+    }
+  ],
+  "full_union_accepted": false,
+  "completed_real_parts": 2
+}

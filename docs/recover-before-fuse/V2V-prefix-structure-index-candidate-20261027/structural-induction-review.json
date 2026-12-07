@@ -1,0 +1,20 @@
+{
+  "at": "2026-10-27T06:08:44.169862+08:00",
+  "status": "candidate algorithm review; complete sequence control still pending",
+  "validation_invariants": [
+    "Process prefix records in independently checked depth order; each nonempty parent must already have depth one less, excluding cycles and missing parents.",
+    "Ancestor jump pointers are derived from validated parent links; stored producer jump structures are not read.",
+    "For choice j, independently find ancestor at depth j+1 on this parent branch; use its independently derived identity root.",
+    "Persistent map versions descend only from the actual parent branch, so previous_root is compared against independently derived latest identity member on that branch.",
+    "Persistent source/frame sets descend only from the independently verified previous identity member; duplicate source/frame membership rejects.",
+    "Every original potential support predicate still checked; no state payload used to derive identities or histories.",
+    "Each numerical state starts fresh from original admitted observation rows, via unchanged original fresh_history sorting, yaw wrapping, covariance intersection solves and Cholesky.",
+    "Final event outputs and comparison tolerances remain in unchanged original Kernel.outputs and event loop."
+  ],
+  "not_proven": [
+    "Full sequence final-output equality until active control exits successfully",
+    "Same-resource isolated speedup",
+    "Full81 replay or scientific acceptance"
+  ],
+  "existing_tasks_modified": false
+}

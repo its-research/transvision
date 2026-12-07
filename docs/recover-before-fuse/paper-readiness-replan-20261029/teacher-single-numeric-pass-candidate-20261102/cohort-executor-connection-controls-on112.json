@@ -1,0 +1,74 @@
+{
+  "source_SHA256": "1cd407e1829cf9d5ffee848fc62da255a8f54ee63d5e129bdeb67859d0021652",
+  "source_bytes": 6464,
+  "pinned_component_imports_passed": true,
+  "actual_original_scheduler_used": true,
+  "positive": {
+    "peak_concurrency": 8,
+    "launched": [
+      "0000",
+      "0001",
+      "0002",
+      "0003",
+      "0004",
+      "0005",
+      "0006",
+      "0007",
+      "0008",
+      "0009"
+    ],
+    "successful": 10,
+    "failed": 0,
+    "unlaunched": [],
+    "operation_before_publication": true,
+    "independent_collection_not_inferred": true
+  },
+  "child_failure": {
+    "peak_concurrency": 8,
+    "launched": [
+      "0000",
+      "0001",
+      "0002",
+      "0003",
+      "0004",
+      "0005",
+      "0006",
+      "0007"
+    ],
+    "successful": 7,
+    "failed": 1,
+    "unlaunched": [
+      "0008",
+      "0009"
+    ],
+    "operation_before_publication": true,
+    "independent_collection_not_inferred": true
+  },
+  "publication_failure": {
+    "peak_concurrency": 8,
+    "launched": [
+      "0000",
+      "0001",
+      "0002",
+      "0003",
+      "0004",
+      "0005",
+      "0006",
+      "0007",
+      "0008"
+    ],
+    "successful": 8,
+    "failed": 1,
+    "unlaunched": [
+      "0009"
+    ],
+    "operation_before_publication": true,
+    "independent_collection_not_inferred": true
+  },
+  "whole_external_admission_and_run_admitted_not_executed": true,
+  "actual_child_launches": 0,
+  "actual_network_or_ClearML_uploads": 0,
+  "actual_numeric_or_model_execution": false,
+  "existing_tasks_modified": false,
+  "scientific_acceptance": false
+}

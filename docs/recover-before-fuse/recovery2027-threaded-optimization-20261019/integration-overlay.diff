@@ -1,0 +1,11 @@
+--- frozen/recovery_off_tracking.py
++++ candidate/recovery_off_tracking.py
+@@ -154,6 +154,8 @@
+             factors = RestrictedFactors(ForestFactors(
+                 tuple(self._observation(i).node for i in range(self.n)),
+                 tuple(self._row(i) for i in range(self.n))), self.restriction)
++            from .threaded_action_adapter import wrap_action_factors
++            factors = wrap_action_factors(factors)
+             paths = tuple(tuple(self._prefix(self.ancestor(h, i + 1)).choice
+                                 for i in range(self.n)) for h in active)
+             action, audit = conditional_action(

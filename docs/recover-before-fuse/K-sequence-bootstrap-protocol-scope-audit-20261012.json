@@ -1,0 +1,38 @@
+{
+  "observed_at_utc": "2026-10-12T01:17:09.357677+00:00",
+  "sources": [
+    {
+      "path": "/Users/lbin/transvision/tools/event_track_v2x/stage1_sequence_statistics.py",
+      "sha256": "4b1e57d12a6cdf5da8bd2f362ee7d1ea4fe342b6c5cb1ea1beb2b72f3781b656"
+    },
+    {
+      "path": "/Users/lbin/transvision/transvision/models/event_track_v2x/statistics.py",
+      "sha256": "bb9fc6edf9c782b91781713511ec18c28bc4e6bac9a1f3a170ab5eb44bb23da0"
+    }
+  ],
+  "stage1_implemented_protocol": {
+    "seed": 1337,
+    "draws": 10000,
+    "unit": "whole native sequence",
+    "shared_indices_across_models_and_seeds": true,
+    "sample_std_ddof": 1,
+    "M1_single_deterministic_sample_std": null,
+    "metric_aggregation": "original count-based TrackEval recombination, not arithmetic sequence metric mean",
+    "bootstrap_scope": [
+      "HOTA",
+      "AssA",
+      "DetA",
+      "IDF1"
+    ],
+    "failed_M3_seed2027_excluded_from_qualified_comparison": true
+  },
+  "generic_paired_BCa_scope": "mean of per-sequence scalar differences; cannot substitute count-recombined pooled metrics without explicit estimand agreement",
+  "still_missing": [
+    "full AMOTA/AMOTP paired sequence resampling with native evaluator threshold aggregation",
+    "qualified complete V2V prediction cohorts",
+    "all requested real-data and ablation comparisons"
+  ],
+  "static_source_audit_only": true,
+  "new_bootstrap_executed": false,
+  "full_K_acceptance": false
+}

@@ -1,0 +1,92 @@
+{
+  "kind": "rbf_SPD_complete_three_seed_candidate_partition_scalar_probability_and_independent_all10000_cluster_statistics_audit_v1",
+  "checked_at_utc": "2026-10-07T13:14:27.378109+00:00",
+  "source_sha256": "9225bf952059addb8865f7149732d99f2ed72f69cfaf2aaad2cf3a490b40579b",
+  "plan_sha256": "25c94e51161e6f2e2e003c7e31276bc3e8e406740dc51877d7a3857625de3e28",
+  "original_analysis_sha256": "9bcabb128349c92a664effc34619301db9f1a81cebc43b2ff1c454b2bc5a837d",
+  "all_selected_events_partitioned_exactly_once": true,
+  "all_12_side_class_metric_scopes_reconstructed": true,
+  "all_scalar_frozen_parameter_probabilities_verified": true,
+  "maximum_scalar_probability_difference": 3.3306690738754696e-16,
+  "bootstrap_seed": 1337,
+  "bootstrap_repeats": 10000,
+  "all_three_seed_means_and_sample_standard_deviations_verified": true,
+  "all_cluster_confidence_intervals_verified": true,
+  "checks": [
+    {
+      "side": "both-sides",
+      "class_scope": "all-classes",
+      "full_nonempty_bootstrap_repeats": 10000,
+      "maximum_CI_difference": 1.0408340855860843e-16
+    },
+    {
+      "side": "both-sides",
+      "class_scope": "car",
+      "full_nonempty_bootstrap_repeats": 10000,
+      "maximum_CI_difference": 9.020562075079397e-17
+    },
+    {
+      "side": "both-sides",
+      "class_scope": "bicycle",
+      "full_nonempty_bootstrap_repeats": 10000,
+      "maximum_CI_difference": 1.734723475976807e-17
+    },
+    {
+      "side": "both-sides",
+      "class_scope": "pedestrian",
+      "full_nonempty_bootstrap_repeats": 10000,
+      "maximum_CI_difference": 1.3877787807814457e-17
+    },
+    {
+      "side": "vehicle-side",
+      "class_scope": "all-classes",
+      "full_nonempty_bootstrap_repeats": 10000,
+      "maximum_CI_difference": 3.469446951953614e-17
+    },
+    {
+      "side": "vehicle-side",
+      "class_scope": "car",
+      "full_nonempty_bootstrap_repeats": 10000,
+      "maximum_CI_difference": 1.734723475976807e-17
+    },
+    {
+      "side": "vehicle-side",
+      "class_scope": "bicycle",
+      "full_nonempty_bootstrap_repeats": 10000,
+      "maximum_CI_difference": 8.326672684688674e-17
+    },
+    {
+      "side": "vehicle-side",
+      "class_scope": "pedestrian",
+      "full_nonempty_bootstrap_repeats": 10000,
+      "maximum_CI_difference": 0.0
+    },
+    {
+      "side": "infrastructure-side",
+      "class_scope": "all-classes",
+      "full_nonempty_bootstrap_repeats": 10000,
+      "maximum_CI_difference": 5.724587470723463e-17
+    },
+    {
+      "side": "infrastructure-side",
+      "class_scope": "car",
+      "full_nonempty_bootstrap_repeats": 10000,
+      "maximum_CI_difference": 5.0306980803327406e-17
+    },
+    {
+      "side": "infrastructure-side",
+      "class_scope": "bicycle",
+      "full_nonempty_bootstrap_repeats": 10000,
+      "maximum_CI_difference": 5.551115123125783e-17
+    },
+    {
+      "side": "infrastructure-side",
+      "class_scope": "pedestrian",
+      "full_nonempty_bootstrap_repeats": 10000,
+      "maximum_CI_difference": 6.938893903907228e-17
+    }
+  ],
+  "seen_val_exploratory_only": true,
+  "full_K_qualified": false,
+  "full_paper_qualified": false
+}

@@ -1,0 +1,553 @@
+{
+  "kind": "A100_fresh_physical_worker_availability_readonly_v1",
+  "observed_at": "2026-10-29T23:52:03.205360+08:00",
+  "read_only": true,
+  "SSH_used": false,
+  "probe_submitted": false,
+  "queue_mutated": false,
+  "task_mutations": false,
+  "workers": {
+    "at": "2026-10-29T23:52:12.979938+08:00",
+    "query": {
+      "last_seen": 120
+    },
+    "data": {
+      "workers": [
+        {
+          "company": {
+            "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "name": "clearml"
+          },
+          "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+          "ip": "10.100.34.18",
+          "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+          "last_activity_time": "2026-10-29T15:51:45.838792+00:00",
+          "last_report_time": "2026-10-29T15:51:45.838792+00:00",
+          "project": {
+            "id": "df9df3883e1748f0b504c41b3d867200",
+            "name": "SelfDetection"
+          },
+          "queue": {
+            "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+            "name": "GPU8-A100",
+            "next_task": {
+              "id": "fdd46a65496440d592918546c23cd2c3",
+              "name": "ebike-fisheye-det-960-non-matmul-20261027"
+            },
+            "num_tasks": 1
+          },
+          "queues": [
+            {
+              "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+              "name": "GPU8-A100",
+              "next_task": {
+                "id": "fdd46a65496440d592918546c23cd2c3",
+                "name": "ebike-fisheye-det-960-non-matmul-20261027"
+              },
+              "num_tasks": 1
+            }
+          ],
+          "register_time": "2026-10-20T02:07:46.009282+00:00",
+          "register_timeout": 600,
+          "system_tags": [],
+          "tags": [],
+          "task": {
+            "id": "f445ea5c48594506ad227cc34ed8e37d",
+            "last_iteration": 35,
+            "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+            "running_time": 117684000
+          },
+          "user": {
+            "id": "98084d9e341946bbd6445bf2d44819d2",
+            "name": "Administrator"
+          }
+        },
+        {
+          "company": {
+            "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "name": "clearml"
+          },
+          "id": "10.100.34.18-A100:gpu0,1,2,3",
+          "ip": "10.100.34.18",
+          "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu0,1,2,3",
+          "last_activity_time": "2026-10-29T15:51:56.125803+00:00",
+          "last_report_time": "2026-10-29T15:51:56.125803+00:00",
+          "queues": [
+            {
+              "id": "9350f33af13a448da8339eb7bea52fdf",
+              "name": "GPU4-A100",
+              "num_tasks": 0
+            }
+          ],
+          "register_time": "2026-10-20T05:05:07.042822+00:00",
+          "register_timeout": 600,
+          "system_tags": [],
+          "tags": [],
+          "user": {
+            "id": "98084d9e341946bbd6445bf2d44819d2",
+            "name": "Administrator"
+          }
+        },
+        {
+          "company": {
+            "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "name": "clearml"
+          },
+          "id": "10.100.34.18-A100:gpu4,5,6,7",
+          "ip": "10.100.34.18",
+          "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu4,5,6,7",
+          "last_activity_time": "2026-10-29T15:51:59.717276+00:00",
+          "last_report_time": "2026-10-29T15:51:59.717276+00:00",
+          "project": {
+            "id": "4da31558a23c4e3e919928a1c7e9fb89",
+            "name": "VehicleKeypointDet"
+          },
+          "queue": {
+            "id": "9350f33af13a448da8339eb7bea52fdf",
+            "name": "GPU4-A100",
+            "num_tasks": 0
+          },
+          "queues": [
+            {
+              "id": "9350f33af13a448da8339eb7bea52fdf",
+              "name": "GPU4-A100",
+              "num_tasks": 0
+            }
+          ],
+          "register_time": "2026-10-20T05:05:17.940674+00:00",
+          "register_timeout": 600,
+          "system_tags": [],
+          "tags": [],
+          "task": {
+            "id": "92a82e0782c1499987fb9e9fcbbea248",
+            "last_iteration": 49,
+            "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+            "running_time": 205891000
+          },
+          "user": {
+            "id": "98084d9e341946bbd6445bf2d44819d2",
+            "name": "Administrator"
+          }
+        }
+      ]
+    }
+  },
+  "errors": {},
+  "tasks": {
+    "at": "2026-10-29T23:52:14.470299+08:00",
+    "query": {
+      "id": [
+        "92a82e0782c1499987fb9e9fcbbea248",
+        "f445ea5c48594506ad227cc34ed8e37d"
+      ],
+      "only_fields": [
+        "id",
+        "name",
+        "status",
+        "started",
+        "completed",
+        "last_update",
+        "last_worker",
+        "execution.queue"
+      ],
+      "page_size": 100
+    },
+    "data": {
+      "tasks": [
+        {
+          "execution": {
+            "queue": "9350f33af13a448da8339eb7bea52fdf"
+          },
+          "id": "92a82e0782c1499987fb9e9fcbbea248",
+          "last_update": "2026-10-29T15:52:12.752000+00:00",
+          "last_worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+          "started": "2026-10-27T06:40:31.362000+00:00",
+          "status": "in_progress"
+        },
+        {
+          "execution": {
+            "queue": "b4848a934ecc4aa6b48a80e6fc8ec602"
+          },
+          "id": "f445ea5c48594506ad227cc34ed8e37d",
+          "last_update": "2026-10-29T15:52:09.581000+00:00",
+          "last_worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+          "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+          "started": "2026-10-28T07:10:35.487000+00:00",
+          "status": "in_progress"
+        }
+      ]
+    }
+  },
+  "queue:9350f33af13a448da8339eb7bea52fdf": {
+    "at": "2026-10-29T23:52:14.481633+08:00",
+    "query": {
+      "queue": "9350f33af13a448da8339eb7bea52fdf"
+    },
+    "data": {
+      "queue": {
+        "id": "9350f33af13a448da8339eb7bea52fdf",
+        "name": "GPU4-A100",
+        "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "created": "2026-03-23T06:29:24.284000+00:00",
+        "tags": [],
+        "system_tags": [],
+        "entries": [],
+        "last_update": "2026-10-29T05:59:19.536000+00:00",
+        "metadata": {}
+      }
+    }
+  },
+  "queue:b4848a934ecc4aa6b48a80e6fc8ec602": {
+    "at": "2026-10-29T23:52:14.481671+08:00",
+    "query": {
+      "queue": "b4848a934ecc4aa6b48a80e6fc8ec602"
+    },
+    "data": {
+      "queue": {
+        "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+        "name": "GPU8-A100",
+        "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "created": "2026-04-22T01:33:57.232000+00:00",
+        "tags": [],
+        "system_tags": [],
+        "entries": [
+          {
+            "task": "fdd46a65496440d592918546c23cd2c3",
+            "added": "2026-10-29T06:17:23.503000+00:00"
+          }
+        ],
+        "last_update": "2026-10-29T06:17:23.503000+00:00",
+        "metadata": {}
+      }
+    }
+  },
+  "stats": {
+    "at": "2026-10-29T23:52:14.539593+08:00",
+    "query": {
+      "from_date": 1793288832.979985,
+      "to_date": 1793289132.979987,
+      "interval": 60,
+      "worker_ids": [
+        "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "10.100.34.18-A100:gpu0,1,2,3",
+        "10.100.34.18-A100:gpu4,5,6,7"
+      ],
+      "items": [
+        {
+          "key": "gpu_usage",
+          "category": "avg"
+        },
+        {
+          "key": "gpu_memory_used",
+          "category": "avg"
+        },
+        {
+          "key": "memory_free",
+          "category": "avg"
+        },
+        {
+          "key": "cpu_usage",
+          "category": "avg"
+        }
+      ],
+      "split_by_variant": true
+    },
+    "data": {
+      "workers": [
+        {
+          "metrics": [
+            {
+              "metric": "gpu_usage",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1793288820000,
+                    1793288880000,
+                    1793288940000,
+                    1793289000000,
+                    1793289060000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    60.72881269454956,
+                    55.707937240600586,
+                    62.27862513065338,
+                    61.31724965572357,
+                    60.8545001745224
+                  ]
+                }
+              ]
+            },
+            {
+              "metric": "gpu_memory_used",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1793288820000,
+                    1793288880000,
+                    1793288940000,
+                    1793289000000,
+                    1793289060000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    30650.55810546875,
+                    31045.0,
+                    31045.0,
+                    31045.0478515625,
+                    31045.25
+                  ]
+                }
+              ]
+            },
+            {
+              "metric": "memory_free",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1793288820000,
+                    1793288880000,
+                    1793288940000,
+                    1793289000000,
+                    1793289060000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    61999.115234375,
+                    62076.240234375,
+                    62128.76953125,
+                    62144.015625,
+                    62117.03515625
+                  ]
+                }
+              ]
+            },
+            {
+              "metric": "cpu_usage",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1793288820000,
+                    1793288880000,
+                    1793288940000,
+                    1793289000000,
+                    1793289060000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    22.582000732421875,
+                    22.98099994659424,
+                    22.401999473571777,
+                    21.587499618530273,
+                    18.22700023651123
+                  ]
+                }
+              ]
+            }
+          ],
+          "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7"
+        },
+        {
+          "metrics": [
+            {
+              "metric": "gpu_usage",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1793288820000,
+                    1793288880000,
+                    1793288940000,
+                    1793289000000,
+                    1793289060000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    73.45674896240234,
+                    62.2520010471344,
+                    73.00162553787231,
+                    73.55012488365173,
+                    72.72499930858612
+                  ]
+                }
+              ]
+            },
+            {
+              "metric": "gpu_memory_used",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1793288820000,
+                    1793288880000,
+                    1793288940000,
+                    1793289000000,
+                    1793289060000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    36885.14990234375,
+                    37338.0,
+                    37338.0,
+                    37338.17724609375,
+                    37338.5
+                  ]
+                }
+              ]
+            },
+            {
+              "metric": "memory_free",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1793288820000,
+                    1793288880000,
+                    1793288940000,
+                    1793289000000,
+                    1793289060000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    62012.50390625,
+                    62092.451171875,
+                    62158.556640625,
+                    62076.84375,
+                    62098.81640625
+                  ]
+                }
+              ]
+            },
+            {
+              "metric": "cpu_usage",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1793288820000,
+                    1793288880000,
+                    1793288940000,
+                    1793289000000,
+                    1793289060000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    21.849499702453613,
+                    23.41349983215332,
+                    22.44700050354004,
+                    20.16249942779541,
+                    19.64400005340576
+                  ]
+                }
+              ]
+            }
+          ],
+          "worker": "10.100.34.18-A100:gpu0,1,2,3"
+        },
+        {
+          "metrics": [
+            {
+              "metric": "gpu_usage",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1793288820000,
+                    1793288880000,
+                    1793288940000,
+                    1793289000000,
+                    1793289060000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    48.39612531661987,
+                    46.68037509918213,
+                    50.93612480163574,
+                    49.15275001525879,
+                    46.72587490081787
+                  ]
+                }
+              ]
+            },
+            {
+              "metric": "gpu_memory_used",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1793288820000,
+                    1793288880000,
+                    1793288940000,
+                    1793289000000,
+                    1793289060000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    24752.0,
+                    24752.0,
+                    24752.0,
+                    24752.0,
+                    24752.0
+                  ]
+                }
+              ]
+            },
+            {
+              "metric": "memory_free",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1793288820000,
+                    1793288880000,
+                    1793288940000,
+                    1793289000000,
+                    1793289060000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    62008.12890625,
+                    62072.400390625,
+                    62163.03125,
+                    62107.98046875,
+                    62087.806640625
+                  ]
+                }
+              ]
+            },
+            {
+              "metric": "cpu_usage",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1793288820000,
+                    1793288880000,
+                    1793288940000,
+                    1793289000000,
+                    1793289060000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    21.78250026702881,
+                    23.37049961090088,
+                    22.531999588012695,
+                    19.812000274658203,
+                    20.039999961853027
+                  ]
+                }
+              ]
+            }
+          ],
+          "worker": "10.100.34.18-A100:gpu4,5,6,7"
+        }
+      ]
+    }
+  },
+  "finished_at": "2026-10-29T23:52:14.539707+08:00"
+}

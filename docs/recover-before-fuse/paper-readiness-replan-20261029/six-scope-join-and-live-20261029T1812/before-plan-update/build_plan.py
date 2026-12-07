@@ -1,0 +1,475 @@
+"""Reconcile the full existing research contract; does not execute experiments."""
+from pathlib import Path
+import argparse,datetime,hashlib,json
+P=Path(__file__).resolve().parent
+ROOT=P.parent.parent.parent
+BASE=Path('/Volumes/Data/test/recover-before-fuse')
+def ref(p):
+ p=Path(p).resolve();data=p.read_bytes();return {'path':str(p),'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()}
+ap=argparse.ArgumentParser()
+ap.add_argument('--step-record',type=Path,help='Current bounded action record; historical evidence alone is not new progress')
+args=ap.parse_args()
+current_step={'classification':'reconciliation_only','reason':'Existing evidence references reconciled; no new execution inferred.',
+              'new_numeric_acceptance':False,'new_numeric_run_started':False,'new_source_transfer_started':False,
+              'new_qualified_sequences':0,'goal_complete':False}
+current_step_ref=None
+if args.step_record:
+ current_step=json.loads(args.step_record.read_bytes())
+ assert current_step['kind']=='bounded_goal_step_evidence_v1'
+ assert not current_step['goal_complete']
+ for value in current_step.get('new_evidence',[])+current_step.get('current_live_evidence',[]):
+  assert ref(value['path'])==value
+ current_step_ref=ref(args.step_record)
+audit=json.loads((P/'verified-evidence-and-scoped-coverage.json').read_text())
+live_path=sorted(P.glob('live-*.json'))[-1]
+live=json.loads(live_path.read_text())
+a100_workers=[w for w in live.get('workers',[]) if w['id'].startswith('10.100.34.18-A100:gpu')]
+a100_occupied=set()
+for worker in a100_workers:
+ if worker.get('task'):
+  a100_occupied.update(int(i) for i in worker['id'].split(':gpu')[1].split(','))
+a100_summary='截至'+live['at']+'，'+('；'.join(
+ 'GPU'+w['id'].split(':gpu')[1]+('绑定'+w['task']['id'] if w.get('task') else 'worker无任务')
+ for w in a100_workers) if a100_workers else 'A100 worker列表不可核实')
+a100_summary+='。按全部4卡/8卡物理交集保留占用；空worker只代表候选，实际环境准入仍须重新通过'
+live0010=dict(live['112_0010'])
+continuation_path=P/'current-terminal-source-continuation.json'
+continuation=json.loads(continuation_path.read_bytes()) if continuation_path.exists() else None
+terminal0010=source_transfer=None
+if continuation:
+ for key in ('terminal_0010','source_rank5','cache_decision'):
+  assert ref(continuation[key]['path'])==continuation[key],key
+ for value in continuation.get('completed_source_batches',[]):
+  assert ref(value['path'])==value
+ source_ref=continuation.get('current_source_transfer',continuation['source_rank5'])
+ assert ref(source_ref['path'])==source_ref
+ terminal0010=json.loads(Path(continuation['terminal_0010']['path']).read_bytes())
+ source_transfer=json.loads(Path(source_ref['path']).read_bytes())
+ assert terminal0010['container_ID']==live0010['container_ID']
+ live0010.update(state=terminal0010['state'],wall_seconds=terminal0010['wall_seconds'],
+                 latest_progress=terminal0010['latest_production'],CPU_seconds=None,
+                 CPU_delta_seconds=None,CPU_delta_wall_seconds=None,
+                 last_observed_CPU_seconds=terminal0010['last_observed_CPU_seconds'],
+                 terminal_evidence=continuation['terminal_0010'])
+running0010=live0010['state']['Running']
+state0010='failed_timeout_evidence_preserved' if terminal0010 else ('running' if running0010 else 'terminal_readback_pending')
+next0010=('原4小时到期退出；28份小文件完整SHA读回，1.04GB工作数据库保留112且已远端完整SHA；末次轨迹100/124，尚不合格。先准备并验证有效修复，新重跑须单独批准' if terminal0010 else
+          '原4小时上限内保持；终态后collect_retry0010_once.py到新外置目录；不得重试' if running0010 else
+          '容器已终态；先完整保存本次证据、识别成败并执行原收集器，失败不自动重试，合格索引仍须完整报告')
+eta0010=('0010本次最终墙钟14400.393秒，因原上限失败；下一次未授权，完成ETA未知。原始来源读取与数值计算分开记录，来源批次ETA未知' if terminal0010 else
+         '未知；0010原尝试截止约11:33，北京时间，不是成功ETA' if running0010 else
+         '0010已终态，收集及结果判定待完整读回；其他路径ETA未知')
+source_next=(source_transfer['next'] if source_transfer else
+             '原入口拒绝除0060外活容器；0010退出并资源重验后advance_one_batch.py --advance；一次只一个rank，失败不前进')
+source_state_text=('rank'+str(source_transfer['rank'])+'来源传输中；完整SHA已收口'+str(len(continuation.get('completed_source_batches',[])))+'/5组' if source_transfer else '来源后续等待资源准入')
+source_authority=('current rank'+str(source_transfer['rank'])+' source-only once consumed; unconsumed ranks='+','.join(map(str,source_transfer['remaining_unconsumed_ranks'])) if source_transfer else 'five ranks source-only once each unconsumed')
+packages=[
+ ('A','现有回放和独立验收收口','partly_qualified',
+  'Top1/K4 六组合276序列、主森林1337/3407既有语义证据、recovery-off2027完整46序列证据复用。主森林2027仅6/46完整合格，尚余40。',
+  ['主森林2027在物理不重叠A100四卡执行已批准完整重跑；保留6序列结果。','完成其46序列、7445事件、225177因子行、五项独立语义检查及全部注册产物SHA。','补其他recovery-off种子/路径；每次先识别已有合格报告、失败和剩余一次授权，禁止重复消耗。'],
+  ['每种子/配置完整来源、因子、状态、动作、输出覆盖','所有产物完整SHA与独立数值报告，而非平台completed'],[], 'A100 / 原活验收保持'),
+ ('B','正式9D运动与协方差','qualified_components_applicability_remaining',
+  '六数据组合已有raw-seven、world-state和full9D协方差独立数值证据，复用合格拟合。',
+  ['为每个正式回放路径绑定当前输入、因果速度、首观测/未匹配模型与完整9×9协方差。','核对空帧、未知速度、yaw残差、跨项和正定性，补未覆盖运行时契约。'],
+  ['train-only选择与完整test缓存身份','所有方法消费相同适用输入且没有未来信息'],[], 'Mac外置盘只读桥接 / 合格执行环境'),
+ ('C','最终身份模型资格','qualified_components_applicability_remaining',
+  'SPD三种子677744行；V2V三种子2364754行独立checkpoint证据及当前来源桥接复用。',
+  ['对正式G/H每条输入、特征、时序监督和跨端路径核对已验模型适用性。','仅对确实不适用的输入/协议训练独立冻结模型，不重复已验训练。'],
+  ['每数据集各1337/2027/3407模型来源和逐行前向','checkpoint选择仅train开发分组，不择优报告种子'],['B'], '合格多卡资源；已有模型优先复用'),
+ ('D','完整teacher与学习式优先级','running_and_dependency_blocked',
+  'teacher1337六项检查及因子合格10/46，1055事件/832675标签/29333因子；3407仅目标/轨迹/因子这一范围合格1/46，尚未证明完整六项teacher准入。1337完整因子总数229212，3407为223355，不能套用2027。',
+  [next0010,source_next,'3090保持3407四路验收，45序列完成后与0087汇合；仅准入和CPU增长不算目标合格。','补1337余36序列独立验收；主森林2027完整通过后构造并验收适用2027 teacher。','分别完成每数据集/种子/受限历史支持的teacher、train内holdout优先级选择、NumPy排序/轨迹/参数核验及完整learned回放。'],
+  ['所有适用训练序列、教师目标和因子完整','各种子独立优先级checkpoint与因果运行时接入','teacher模型目标不宣称真实身份风险'],['A','B','C'], '112 / 3090整机 / 准入后A100'),
+ ('E','M0–M4机制诊断','partial_evidence_with_strict_failure',
+  '13配置指标及部分条件干预证据复用。M3-2027旧controlled入口预测3299/3316行不一致；后来单线程BLAS候选尚未执行，不能混用两次入口SHA或授权。112原11份源码本轮全部匹配；指标相同不能替代严格复现。M4−M0三种子平均HOTA/IDF1/AMOTA为负，保留。',
+  ['M3候选及完整收集器已准备：保留原21序列3316帧逐字节标准，待一次专项授权、0010终态及新鲜资源/输入准入；不修改工作树。','查清原运行时/BLAS来源，局部单线程对照不能证明历史根因或完整复现。','保留57见证的19离散birth变化、21超阈score-only、17阈内score-only区分。','补错误融合到birth/kill/身份持续损坏的因果证据，不能把几何关联或无关联当作恢复收益或FP证明。'],
+  ['M0/M2/M3/M4各3种子、M1一个确定性结果','原关联/预测复现标准及所有21序列3316帧覆盖','原容差下完整独立指标与可追溯因果链'],[], 'Mac外置盘证据分析 / 合格CPU环境'),
+ ('F','精确模型与恢复机制','qualified_synthetic_components_remaining_physical_scope',
+  '192有限精确案例、18因果合成运行（15真实当前输出恢复见证）、12rolling expiry/36事务复用。42物理代理流零输出恢复，不等于实际遮挡证明。',
+  ['补所有合同事件类型、前提违例、合法身份历史/动作和组件乘积证据。','检查Z、遗漏质量、前沿界、η、κ、同动作集regret及非平凡界。','补真实交叉/遮挡原因、过去仅前沿覆盖分支的恢复、当前合法决策变化；保留负例。'],
+  ['有来源可追溯的有效恢复而非重排序','完整理论前提、反例和真实输入/模型适用性','独立精确参照和原专项容差'],['B','C'], 'CPU只读分析 / 准入后精确事件执行'),
+ ('G','两个数据集真实机制主表','incomplete',
+  'V2V当前5/81单元合格；首种子delay0的5序列783帧/217879预测已绑定。SPD val为已见探索性，不是未见确认性。',
+  ['修复V2V单元5容量路径，保持预算；先捕获精确失败计数与组件，禁止仅按digest去重或跳失败事件。','完成3种子×3条件×9序列全部81单元，不将783帧当1993帧全test。','处理原姿态来源与刚体门槛不一致：1993帧原逆矩阵已精确复现，但354帧仍不通过原门槛；不能改矩阵/容差后偷换原协议。','完成SPD和V2V全部合同方法：强单端、几何融合、learned+CI、JPDA、PKF、MHT、Top-K、不可恢复图、确定性与完整学习式方法。'],
+  ['同检测/embedding/运动/源输入预算','所有学习方法3种子、完整序列、独立预测与指标','V2V train/test重叠披露；额外物理session映射不新增为门槛'],['B','C','D','E','F'], 'ubuntu26-2留给V2V；其他已准入资源按物理互斥'),
+ ('H','恢复、历史与计算分配消融','partly_qualified',
+  'recovery-off2027 supplied train完整46序列已验；不等于完整消融或unrestricted regret。',
+  ['完成其他种子恢复关闭的bound/teacher/learned路径。','受限历史重新构造适用teacher/priority，禁止移植unrestricted模型。','补无历史、固定展开、上界展开和学习式展开，分离恢复、特征、候选生成和更多计算的影响。'],
+  ['每支持域独立输入/排序/状态/成本核验','恢复有可区分贡献，不被M3修复或更强特征解释'],['D','F'], 'train内开发；正式配置冻结后回放'),
+ ('I','同资源与成本曲线','formal_measurement_pending',
+  '已有组件耗时不是正式隔离重复测量。DMSTrack正式资源配对仍0，旧warmup失败保留。',
+  ['train内选并冻结：宽度1/4/16/64、展开64/256/1024、动作1024/4096，仅执行各方法真实支持组合。','补MHT Linux完整合同及既有授权门槛；不把相同K视为同资源。','在相同硬件/线程/批大小隔离负载中，预热单列，每配置至少3次资源重复。','包含源因子/前沿/状态/cache/模型/重算的总内存与CPU/GPU成本，输出吞吐及p50/p95/p99/max延迟。'],
+  ['资源选择不看test','完整配置、实际资源、3重复、warmup和成本归因','无并行验收污染正式资源比较'],['D','G','H'], '独占准入环境，不与当前teacher共享测量'),
+ ('J','公开方法原生复现','partly_qualified_with_external_asset_block',
+  'CoopTrack/DMSTrack已有原生执行、预测与指标九类协议字段证据复用。SparseCoop本轮64batch384sample Linux无损传输对照已合格，非八卡/训练验收。',
+  ['SparseCoop把已验无损image传输接入原8rank、每rank batch6、24worker、prefetch2入口；不改采样/RNG/FP16/预算。','先完成192worker与原模型实际内存准入及八卡一步资格，后续800epoch原训练、checkpoint/query链、协同训练和原生评价分别验收。','保持SparseCoop label-cleaned 2Hz单列。','获取Long-SCOPE作者可核验实现、权重或充分算法资产，绑定版本再原生复现；没有资产明确未完成，不填文献数字。'],
+  ['作者版本/实际权重/原生特征/split/类/频率/ROI/runtime/预测指标全部绑定','原生与统一输入适配表分列','不能把一步资格或CPU边界对照写成完整训练'],[], 'ubuntu26-2按V2V优先级串行使用；不抢占teacher'),
+ ('K','独立指标、统计和论文交付','incomplete',
+  '第一阶段13配置指标和既有配对bootstrap组件复用；不是整篇论文结果。',
+  ['汇合各方法全部种子/序列，完整独立HOTA/AssA/DetA/IDF1/AMOTA/AMOTP/FP/FN/IDS/Frag。','保留V2V原生AMOTP单位、方向和40 recall分母；均值/样本标准差、固定1337和10000次序列cluster配对bootstrap。','生成机制表、真实两数据集主表、原生公开方法表、消融、成本曲线、校准/界和真实恢复失败案例。','逐结论绑定源码/配置/Task ID/输入与产物SHA/独立验收，保留负结果与失败尝试。','结果不支持恢复独立优势时调整论文主张，不能用实验跑完冒充研究结论成立。'],
+  ['全部核心表无缺种子/序列、无占位指标','若保留原恢复优势主张，两数据集完整方法均须在合格协议下优于强单端和同资源多假设基线；否则原论文完成门槛仍未满足','全部恢复主张有因果见证且无未来信息/历史回写','两数据集对强单端、同势Top-K、同资源MHT完整比较','不以明显FP/FN或总体质量下降换局部身份改善'],['A','B','C','D','E','F','G','H','I','J'], 'Mac外置盘证据汇总、独立评价与论文表图')]
+rows=[dict(package=x[0],name=x[1],status=x[2],verified_scope=x[3],remaining_actions=x[4],exit_gates=x[5],depends_on=x[6],resource=x[7],complete=False) for x in packages]
+phases=[
+ {'id':'R0','name':'来源、进度和授权总账','actions':['61份关键证据完整SHA复核完成','保留所有活任务；明确可复用覆盖与原失败','准备下一入口，只在原授权和物理/输入准入满足时执行'],'exit':['所有待执行单元有来源、一次授权状态和收集器'],'eta':'本轮已完成总账与计划；入口准备继续'},
+ {'id':'R1','name':'完整训练回放与teacher收口','actions':[next0010,source_next,'保持3407现任务，逐序列完整验收；补1337剩余','A100释放后2027完整验收，再构造2027适用teacher'],'exit':['所有所需种子teacher完整覆盖、来源SHA、目标和因子独立通过'],'eta':eta0010},
+ {'id':'R2','name':'机制与公开路径阻碍并行解决','actions':['M3严格复现和真实恢复因果链','V2V容量与原姿态门槛问题','SparseCoop原八卡资源/一步资格；Long-SCOPE作者资产'],'exit':['对应阻碍通过原标准；没有资产不勾选完成'],'eta':'未知；资产和新失败诊断不作虚构日期承诺'},
+ {'id':'R3','name':'学习式配置和资源冻结','actions':['每支持域自己的priority train holdout选择与完整NumPy排序','train-only资源选择；冻结所有正式配置/预算/模型'],'exit':['三种子优先级与合法动作、状态、成本接入独立通过'],'eta':'待R1与适用B/C完成后实测'},
+ {'id':'R4','name':'正式主表与消融全集','actions':['G/H全部方法、数据集、种子和条件完整回放','产物逐字节读回并独立评价；不重复已合格单元'],'exit':['完整预测、全部指标、逐序列与三种子结果'],'eta':'待每类首个完整合格单元后以分组成本估计'},
+ {'id':'R5','name':'隔离成本、统计与投稿证据','actions':['每配置至少3次隔离成本测量，预热单列','配对bootstrap、表图、真实案例和失败披露','结论与全部证据可追溯审计，生成可复现实验包'],'exit':['原A–K完成门槛全部满足；无局部完成替代','论文主张由实际正负结果支持'],'eta':'未知；不将单schedule ETA外推为整篇论文日期'}]
+queue=[
+ {'id':'keep_0010','state':state0010,'task':live0010['container_ID'],'route':'SSH112 existing container','authority':'current once retry consumed; collection allowed','next':next0010,'collector':str(ROOT/'docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/sequence0010-current-raw-retry-input-preparation/complete-candidate/collect_retry0010_once.py')},
+ {'id':'keep_teacher3407','state':'running','task':'8c007e2ab4a84fc0985ddbf0cfedf94b','route':'3090 whole host four CPU lanes CUDA disabled','authority':'replacement authorized and consumed','next':'只读检查真正内部进度，终态完整注册产物SHA及目标/因子覆盖；不停止重启'},
+ {'id':'source_remaining23','state':source_transfer['state'] if source_transfer else 'waiting_existing_112_job','route':'112 stream to Mac external','authority':source_authority,'next':source_next,'entry':str(ROOT/'docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/advance_one_batch.py')},
+ {'id':'mainforest2027','state':'waiting_physical_A100' if not a100_workers or all(a100_occupied.intersection(g) for g in ((0,1,2,3),(4,5,6,7))) else 'candidate_group_requires_fresh_full_admission','route':'A100 either four via ClearML only','authority':'split-storage full retry once unused','next':a100_summary+'；不入队抢占','entry':str(BASE/'forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/dispatch_split_either_four_once_20261029.py')},
+ {'id':'SparseCoop_native_integration','state':'prepared_waiting_specific_package_publication','route':'ubuntu26-2 after fresh physical and memory admission','authority':'original eight-rank once remains unused; new publication retains separate gate','next':'81,920字节7成员候选及入口/收集器就绪，44项本地控制通过；调度器旧包大小残留已在执行前修正，包内容未变。先取得新包具体发布授权并完整SHA读回，再沿用原一次资格授权与新鲜资源准入。64batch控制不证明192worker/模型内存峰值'},
+ {'id':'V2V_unit5','state':'single_failed_transaction_prepared_waiting_specific_authorization','route':'ubuntu26-2 one empty four-card worker after whole-host overlap and original runtime admission','authority':'last retry consumed; exact new package publication and one diagnostic await explicit approval','next':'2,500,054字节7成员源包95a72512...完整读回，151源码、7985输入成员和1.22GB数据库绑定；29项单事务入口控制及18项观察器检查通过。只在新副本调用原第272号事务一次，原GPU准入流程保持，记录回滚前容量，所有注册产物完整读回。不能把冷缓存恢复诊断当完整序列修复；不改预算或去除计费历史'},
+ {'id':'V2V_pose','state':'strict_gate_unresolved','route':'Mac external locked original environment','authority':'prior diagnostics consumed','next':'原1993帧精确来源已有；对354刚体门槛失败建立来源/几何解释，再走具体新检查授权'},
+ {'id':'M3_2027','state':'separate_single_BLAS_candidate_prepared_waiting_specific_retry_grant','route':'SSH112 after0010terminal and fresh original input/runtime/resource gates','authority':'old controlled replay once grant consumed; separate single-BLAS candidate grant pending','next':'旧19份终态产物再次完整SHA读回；112原11份源码全部匹配。4份18,924字节小文件及完整收集器、10项收集控制准备完毕；保留原21序列3316帧预测/关联/诊断逐字节标准，等待具体一次授权，不把局部CI对照当历史根因证明'},
+ {'id':'priority_linux','state':'dependency_and_publication_gate','route':'qualified Linux after full teacher','authority':'separate Linux package gate remains','next':'完整目标合格后绑定mixed11+35来源/序列holdout/出口/收集器，具体包就绪后处理授权'},
+ {'id':'MHT_and_DMSTrack_cost','state':'contract_or_retry_gate','route':'isolated same-resource environment','authority':'existing MHT contract decision and DMSTrack failed-warmup retry gate retained','next':'具体测量合同和候选完备后进入批准范围；已有原生指标复用'},
+ {'id':'Long_SCOPE','state':'external_asset_missing','route':'primary author assets only','authority':'read-only asset research permitted','next':'获取可核验作者源码/权重或足够复现资产；未获得不声称完成'}]
+plan={'version':'2026-10-29-full-contract-replan-v1','at':datetime.datetime.now().astimezone().isoformat(),'objective':'Complete full original Recover Before Fuse A–K publication evidence without weakening scope or scientific gates','goal_complete':False,'publication_evidence_ready':False,'native_integration_candidate':ref(ROOT/'docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/native-eight-rank-integration/candidate-readiness.json'),'goal_source':ref('/Users/lbin/.codex/attachments/fe7b3ffd-6692-4c11-8198-014dbd00c8f7/goal-objective.md'),'formal_contract':ref('/Users/lbin/thesis/tracking/recover-before-fuse/experiments.md'),'current_evidence_audit':ref(P/'verified-evidence-and-scoped-coverage.json'),'live_evidence':ref(live_path),'source_transfer_admission':ref(P/'source-transfer-resource-observation-20261029T0930.json'),'scientific_invariants':{'seeds':[1337,2027,3407],'semantic_atol':1e-8,'semantic_rtol':1e-8,'factor_tolerance':1e-4,'special_stricter_criteria_preserved':True,'M3_prediction_byte_gate_preserved':True,'no_test_selection':True,'no_future_or_history_rewrite':True,'no_auto_commit_push':True,'live_jobs_and_failures_preserved':True,'all_new_storage':str(BASE),'reduced_scope_is_not_goal_completion':True},'coverage':audit['coverage'],'packages':rows,'milestones':phases,'execution_queue':queue,'overall_completion_percentage':None,'overall_ETA':None,'ETA_reason':'Heterogeneous units, unknown per-path costs and unresolved scientific/runtime/assets gates; no credible aggregate percent or deadline. Report attempt wall time separate from CPU cumulative and I/O.','deliverables':[{'name':'机制诊断13配置表和因果链','packages':['E','K']},{'name':'精确后验、事件/反例、合法恢复与界','packages':['F','K']},{'name':'SPD已见val与V2V官方test完整机制主表','packages':['A','B','C','D','G','K']},{'name':'恢复/历史/分配消融表','packages':['H','K']},{'name':'隔离同资源精度/内存/延迟曲线','packages':['I','K']},{'name':'独立原生协议公开方法表','packages':['J','K']},{'name':'全种子统计、真实正负案例、失败披露','packages':['E','F','G','H','K']},{'name':'源码配置模型输入产物SHA及命令的复现清单','packages':list('ABCDEFGHIJK')}], 'decision_rules':['Execution success and platform completed never imply scientific acceptance.','Each cohort has its own source-derived row totals; do not reuse225177for1337or3407teacher.','Keep failing/negative outcomes; if independent recovery value is unsupported, revise paper claim instead of selection or tolerance changes.','No new failure retries or specific protected publication without applicable authority.','No task is complete unless all original-scope exit gates are supported; external asset absence remains explicit.']}
+assert [r['package'] for r in rows]==list('ABCDEFGHIJK')
+observer=ROOT/'docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/unit5-qualified-overlay-preparation/four-card-route/failed-transaction-observer-20261029/candidate-readiness.json'
+asset=P/'Long-SCOPE-primary-asset-observation-20261029.json'
+single_event=observer.parent/'single-event-release-readiness.json'
+m3_audit=P/'M3-attempt-identity-audit/attempt-identity-and-source-readback.json'
+m3_contract=P/'M3-attempt-identity-audit/single-BLAS-reviewed-execution-contract.json'
+plan['continuation_preparation']={'V2V_capacity_observer':ref(observer),'V2V_single_failed_transaction':ref(single_event),'Long_SCOPE_primary_asset_recheck':ref(asset),'M3_attempt_identity':ref(m3_audit),'M3_single_BLAS_execution_contract':ref(m3_contract),'new_numeric_acceptance':False,'new_experiment_launched':False}
+plan['current_bounded_step']=current_step
+plan['current_bounded_step_record']=current_step_ref
+plan['runtime_summary']={'0010':live0010,'teacher3407':live['tasks']['teacher3407'],
+                         'platform_observation_at':live['at'],'source_transfer':source_transfer}
+production_observation=None
+if current_step.get('teacher3407_production_observation'):
+ value=current_step['teacher3407_production_observation']
+ assert ref(value['path'])==value
+ production_observation=json.loads(Path(value['path']).read_bytes())
+ assert production_observation['platform_observation']==ref(live_path)
+ assert production_observation['task_id']==live['tasks']['teacher3407']['id']
+ plan['runtime_summary']['teacher3407_production_observation']=dict(record=value,**production_observation)
+prefix_control_pointer=P/'prefix-json-cache-candidate/latest-control-observation.json'
+prefix_control=None
+if prefix_control_pointer.exists():
+ prefix_control_ref=json.loads(prefix_control_pointer.read_bytes())
+ assert ref(prefix_control_ref['path'])==prefix_control_ref
+ prefix_control=json.loads(Path(prefix_control_ref['path']).read_bytes())
+ plan['continuation_preparation']['prefix_JSON_control']=prefix_control_ref
+ plan['continuation_preparation']['historical_local_candidate_control_present']=True
+ plan['runtime_summary']['prefix_JSON_control']=prefix_control
+ queue.append({'id':'prefix_JSON_control','state':prefix_control['state'],'task':str(prefix_control['PID']),
+               'route':'Mac external qualified0078; original labels reused',
+               'authority':'first optimization qualification within current direct publication goal; failed0010 retry not authorized',
+               'next':('完整0078对照及独立读回已完成，无需重复；逐树一次解析候选也已完成，0010修正版等待新的专项授权。历史计时不作正式资源比较。' if prefix_control['independent_readback'] else '完整核对40事件26352原标签摘要及原冻结结果，终态完整SHA；本机旧基线计时不同时，不作正式资源比较。通过后才能准备112环境与0010新尝试，原4小时和另行重跑授权保留')})
+jumps_control_pointer=P/'prefix-jumps-once-candidate/latest-control-observation.json'
+jumps_control=None
+if jumps_control_pointer.exists():
+ jumps_control_ref=json.loads(jumps_control_pointer.read_bytes())
+ assert ref(jumps_control_ref['path'])==jumps_control_ref
+ jumps_control=json.loads(Path(jumps_control_ref['path']).read_bytes())
+ plan['continuation_preparation']['per_tree_jumps_control']=jumps_control_ref
+ plan['runtime_summary']['per_tree_jumps_control']=jumps_control
+ queue.append({'id':'per_tree_jumps_control','state':jumps_control['state'],'task':str(jumps_control['PID']),
+               'route':'Mac external qualified0078; original label bytes reused',
+               'authority':'first structural parser optimization control under current direct goal; no new0010 retry',
+               'next':('完整0078逐标签、整报告及独立读回已完成，无需重复；0010的20文件新入口已准备，等待专项授权和原Linux准入。0078结果和耗时不外推为0010已修复。' if jumps_control['independent_readback'] else '完整0078逐标签和整报告对照及独立读回；保留全部树断言/数值表达式，结果和耗时不外推为0010已修复。')})
+retry0010_readiness=P/'prefix-jumps-once-candidate/sequence0010-preparation/reviewed-once-retry-readiness.json'
+if retry0010_readiness.exists():
+ plan['continuation_preparation']['0010_source_bound_parser_retry']=ref(retry0010_readiness)
+ queue.append({'id':'0010_source_bound_parser_retry','state':'prepared_specific_once_approval_pending',
+               'route':'112 original Python/image, fresh resource/source/synthetic admission',
+               'authority':'new failed-attempt retry and 20 small files186891B staging require the pending specific reply; old grant consumed',
+               'next':'新尝试待专项回复；之后20小文件完整读回、原Linux运行时合成与来源准入，才执行124事件六项独立检查和2003因子行。原14400秒、1e-8/1e-4及无新增资源限制保持。',
+               'entry':str(retry0010_readiness.parent/'control_retry0010_once.py'),
+               'collector':str(retry0010_readiness.parent/'collect_retry0010_once.py')})
+fixed_support_dir=ROOT/'docs/recover-before-fuse/F-fixed0002-event3-support-enumeration-20261029'
+fixed_support_receipt=fixed_support_dir/'selected-state-and-current-emission-byte-equivalence.json'
+fixed_support_refs=[]
+if fixed_support_receipt.exists():
+ for name,expected in {
+  'fixed0002-event3-exact-support-and-claim-scope.json':'d1fc82c3e675be1c760c22821d933f0b94b8010a0fcb01fc856501004b69859a',
+  'independent-support-enumeration-readback.json':'8b0b1bfd8ad308d9a8623cf16c3e73d39ee5b6e29d19c01fc0dc5f467d38c03e',
+  'selected-state-and-current-emission-byte-equivalence.json':'7e9da4f19977065f4e143fa72046d9dfe41b0690d09376aa363394521c337b6b',
+ }.items():
+  value=ref(fixed_support_dir/name)
+  assert value['sha256']==expected
+  fixed_support_refs.append(value)
+ plan['continuation_preparation']['F_fixed_case_support']=ref(fixed_support_receipt)
+ plan['local_finite_support_evidence']=fixed_support_refs
+ f=next(row for row in rows if row['package']=='F')
+ f['verified_scope']+=' 已核验固定0002事件3的四节点前驱：两种独立枚举得到10个合法类，recovery-off事件2限制为7类、下一事件边界仅1类；选回历史类变化，但原28个当前输出和选中状态载荷字节相同，不能作为当前输出恢复或质量收益案例。'
+ f['evidence_refs']=fixed_support_refs
+ queue.append({'id':'F_fixed0002_support','state':'complete_scoped_finite_support_audit',
+               'route':'Mac external original immutable databases, CPU read-only',
+               'authority':'bounded first evidence analysis under current complete-A-K goal; no replay/model/GT selection',
+               'next':'保留该例为历史类恢复见证；补真正当前输出改变及物理正确性的因果证据。四节点精确支持对照不替代35节点合并全枚举，也不证明F或A–K完成。'})
+teacher_parser_path=P/'teacher3407-jumps-once-full0087-control/current-observation.json'
+teacher_parser=None
+if teacher_parser_path.exists():
+ teacher_parser=json.loads(teacher_parser_path.read_bytes())
+ for key in ('failure','source_workload','repair'):
+  assert ref(teacher_parser[key]['path'])==teacher_parser[key]
+ plan['continuation_preparation']['teacher3407_structure_control']=ref(teacher_parser_path)
+ plan['runtime_summary']['teacher3407_local_structure_control']=teacher_parser
+ queue.append({'id':'teacher3407_structure_control','state':teacher_parser['state'],
+               'route':'Mac external sealed0087 local paired control only',
+               'authority':'first local control consumed; specific report-repair retry request pending',
+               'next':'原版20事件17307标签通过原数值函数，但附加历史汇总精确断言失败，完整返回报告未保存，差异字段未知。7份文件完整SHA保留。报告修正补丁及13项控制就绪，重跑待专项回复；当前3090任务保持。'})
+ d=next(row for row in rows if row['package']=='D')
+ d['remaining_actions'].insert(2,'3407先完成结构解析优化的本地完整对照及独立读回，再核对Linux和长序列适用性；已有报告层失败不自动重跑、不直接部署。')
+pose_contract=P/'v2v-pose-contract-audit/source-contract-and-diagnostic-join.json'
+if pose_contract.exists():
+ pose_report=json.loads(pose_contract.read_bytes())
+ assert pose_report['numerical_frames_executed']==0 and not pose_report['native_metric_input_admitted']
+ plan['continuation_preparation']['V2V_pose_source_contract_audit']=ref(pose_contract)
+ g=next(row for row in rows if row['package']=='G')
+ g['remaining_actions'].insert(3,'原来源合同1e-5与后来通用逆姿态1e-6门槛不同；保留二者，先审查明确的原始来源表示合同，再验证实际单向作者几何转换。额外往返超差和刚体拒绝不互相替代，不改矩阵或阈值放行。')
+ for item in queue:
+  if item['id']=='V2V_pose':
+   item['evidence']=ref(pose_contract)
+   item['next']='已有源码/报告交叉审计：1098帧刚体通过但额外往返角点超差，107帧刚体拒绝而往返角点无超差。冻结源码原输入1e-5、通用逆姿态1e-6、作者float32单次投影均保留。下一步明确原始来源合同与实际单向几何控制；尚未授权替换通用门槛或运行指标。'
+all_config_figure=ROOT/'docs/recover-before-fuse/K-stage1-all-config-tracking-figure-20261029/figure-presentation-QA-readback.json'
+if all_config_figure.exists():
+ figure=json.loads(all_config_figure.read_bytes())
+ for key in ('independent_original_report_and_svg_check','caption','rendered_preview'):
+  assert ref(figure[key]['path'])==figure[key]
+ assert figure['visual_inspection_completed'] and figure['all_130_SVG_positions_checked_against_original_reports']
+ assert figure['new_qualified_sequences']==0 and not figure['new_scientific_metrics_or_bootstrap_execution']
+ plan['continuation_preparation']['stage1_all13_tracking_figure']=ref(all_config_figure)
+ k=next(row for row in rows if row['package']=='K')
+ k['verified_scope']+=' 全13配置10指标原始点图已经原报告130标量、实际SVG130点位和渲染预览核验；保留M3历史失败和M4负结果，无新科学执行或合格序列。'
+priority_transition=P/'priority-source-aware-transition/candidate-readiness.json'
+if priority_transition.exists():
+ transition=json.loads(priority_transition.read_bytes())
+ for key in ('entry','source_pins','local_source_preflight','synthetic_boundary_controls'):
+  assert ref(transition[key]['path'])==transition[key]
+ assert transition['complete_mode_not_executed'] and not transition['priority_training_admitted']
+ assert transition['new_qualified_sequences']==0 and not transition['numerical_oracle_executed']
+ plan['continuation_preparation']['priority_source_aware_transition']=ref(priority_transition)
+ d=next(row for row in rows if row['package']=='D')
+ d['remaining_actions'].append('完整45份新报告与原0087来源感知汇总后，使用新连接器绑定现有46个groups文件并完整SHA读回；135源码与46序列化收据已预检，15项边界控制通过，未执行完整连接或训练。无需为重复导出消耗额外存储；原Linux/模型/目标及具体授权门槛仍保留。')
+ for item in queue:
+  if item['id']=='priority_linux':
+   item['evidence']=ref(priority_transition)
+   item['entry']=transition['entry']['path']
+   item['next']='先等待当前45+0087完整来源感知数值汇总；新只读连接器准备复用46个groups共1372565166字节，完整SHA与逐序列标签数绑定后才进入后续原始训练manifest/因果模型适用性/Linux准入。37拟合9holdout、10轮与原容差不变；完整连接和训练未执行，旧8事件导出失败及授权门槛保留。'
+priority_groups_readback=P/'priority-source-aware-transition/full46-groups-readback-20261029/report-readback-and-coverage.json'
+if priority_groups_readback.exists():
+ groups_readback=json.loads(priority_groups_readback.read_bytes())
+ for key in ('full_group_scan','binding','progress','entry','result_reader','preflight','frozen_trainer','frozen_policy'):
+  assert ref(groups_readback[key]['path'])==groups_readback[key]
+ for value in groups_readback['original_serialization_receipts']:
+  assert ref(value['path'])==value
+ assert groups_readback['sequence_count']==46 and groups_readback['totals']==dict(groups=1004381,labels=5560061,bytes=1372565166)
+ assert groups_readback['sequence_coverage_and_counts_match'] and groups_readback['frozen_reader_and_original_source_bindings_match']
+ assert groups_readback['source_representation_only'] and not groups_readback['teacher_targets_recomputed']
+ assert not groups_readback['priority_training_admitted'] and groups_readback['new_qualified_sequences']==0
+ plan['continuation_preparation']['priority_preserved_groups_full_source_format_readback']=ref(priority_groups_readback)
+ d=next(row for row in rows if row['package']=='D')
+ d['verified_scope']+=' 原46个训练分组文件已通过读取前后完整SHA和冻结训练读取器检查，1004381组/5560061标签/1372565166字节；该项仅证明来源与格式，不增加目标数值合格序列。'
+ d['remaining_actions'][-1]='完整45份新报告与原0087来源感知汇总后，将每序列独立验收标签数与已完成来源/格式核验的46个groups严格连接。原37拟合9holdout、10轮及全部模型/因果输入/Linux准入和具体授权门槛保留；尚未执行完整目标汇总、训练或learned回放。无需重复导出，进入训练前仍须核对文件身份。'
+ for item in queue:
+  if item['id']=='priority_linux':
+   item['groups_source_format_evidence']=ref(priority_groups_readback)
+   item['next']='46个groups已完成1372565166字节全SHA及原读取器检查；等待45+0087完整数值报告，严格连接逐序列标签数后继续原manifest、因果模型适用性和Linux准入。来源/格式通过不等于teacher合格或训练准入；37拟合9holdout、10轮和原容差不变，旧8事件失败及门槛保留。'
+priority_interface=P/'priority-source-aware-transition/consumer-interface-audit-20261029.json'
+if priority_interface.exists():
+ interface=json.loads(priority_interface.read_bytes())
+ for key in ('audit_entry','source_pins','candidate_manifest','frozen_trainer','frozen_gate','frozen_exporter','current_consumer_readiness'):
+  assert ref(interface[key]['path'])==interface[key]
+ for value in interface['allocation_source_files']:
+  assert ref(value['path'])==value
+ for key in ('main','byte','byte_index'):
+  value=interface['reusable_main_lineage'][key]
+  assert ref(value['path'])==value
+ assert interface['original_gate_condition_count']==48 and not interface['unchanged_legacy_consumer_directly_compatible']
+ assert sorted(len(v['differing_consumer_runtime_files']) for v in interface['actual_producer_findings'])==[2,5]
+ assert not interface['frozen_sources_or_gate_modified'] and not interface['priority_training_admitted']
+ plan['continuation_preparation']['priority_mixed_source_consumer_interface_audit']=ref(priority_interface)
+ d=next(row for row in rows if row['package']=='D')
+ d['remaining_actions'].append('旧consumer来源检查实测拒绝两批实际teacher源码：11序列来源有2份文件不同，35序列来源有5份不同。必须完成混合来源compact-storage consumer准入，保留48条原模型/缓存/事件/目标/容差条件和实际双生产来源；不得把合并源码表伪称任一原生产进程执行过的源码。原主森林3407语义与字节/模型/checkpoint链已复核，完整teacher目标仍未合格。')
+ for item in queue:
+  if item['id']=='priority_linux':
+   item['state']='full_teacher_and_mixed_source_consumer_qualification_gate'
+   item['consumer_interface_evidence']=ref(priority_interface)
+   item['next']='先完成45+0087完整目标数值汇总；旧consumer对实际两批生产源码有2/5文件差异且会拒绝，需来源感知的compact-storage消费准入和完整manifest。保留48条原准入条件、原37/9划分及10轮，不改或伪造来源；之后按原Linux及具体发布/执行授权进入训练。已核验46份groups直接复用，不重复导出。'
+remaining_scope_path=P/'priority-source-aware-transition/remaining-original-teacher-scopes-20261029.json'
+if remaining_scope_path.exists():
+ scope=json.loads(remaining_scope_path.read_bytes())
+ for key in ('entry','source_pins','input_manifest','original_freeze','final_freeze','original_driver','final_driver','current_entry','reused0087_report','reused0087_collection'):
+  assert ref(scope[key]['path'])==scope[key]
+ assert scope['missing_original_scopes']==['runtime_raw_cache203_context','structure','causal','fresh_state','action']
+ assert scope['original_full_six_scope_admission_proven'] is False
+ assert not scope['numeric_or_model_executed'] and not scope['priority_training_admitted']
+ plan['continuation_preparation']['teacher3407_original_five_scope_supplement']=ref(remaining_scope_path)
+ plan['coverage']['teacher3407'].update(qualified_scope='target and search trajectory, native stream identities and factors only',
+     original_complete_six_scope_admission_proven=False, full_teacher_training_admission=False,
+     remaining_original_scopes=scope['missing_original_scopes'], scope_evidence=ref(remaining_scope_path))
+ d=next(row for row in rows if row['package']=='D')
+ d['remaining_actions'].append('当前3407入口只调用目标与搜索轨迹两个数值oracle，并另验原生流及因子；它没有执行原完整验收的cache203、structure、causal、fresh_state、action五项。已有0087也仅是上述局部范围合格。须为46序列补齐这五项，绑定同一数据库、原3407缓存/checkpoint、语义1e-8及原因子1e-4；已有目标/轨迹报告经来源核验后复用，不重复耗时计算。缺项固定输入清单和15项篡改拒绝控制已准备；完整运行环境、实际数值补验及适用执行门槛仍未完成，不启动补验或训练。')
+ d['exit_gates'].append('3407完整目标/轨迹与另外五项原oracle逐数据库汇合；当前45任务或46个groups完好不能替代六项完整teacher准入')
+ r1=next(row for row in phases if row['id']=='R1')
+ r1['actions'].append('3407目标/轨迹收口后还需补原五项oracle，不能直接跳到优先级训练；保留全部已验结果和原容差。')
+ r1['exit'].append('各序列具备原六项完整独立结果及因子；按来源分别绑定，不继承主森林或其他种子结果')
+ queue.append({'id':'teacher3407_five_scope_supplement','state':'source_bound_scope_prepared_storage_runtime_not_qualified',
+   'route':'qualified CPU environment after source and compact SQL adapter qualification',
+   'authority':'preparation only; this record is neither a publication grant nor a numerical execution receipt',
+   'next':'按已固定46序列数据库和原五项oracle准备完整兼容入口；核验实际3407缓存/模型，保留原顺序及1e-8。45+0087原轨迹报告来源合格后复用；此项没有执行数值计算，也未更改当前3090任务。',
+   'evidence':ref(remaining_scope_path)})
+ for item in queue:
+  if item['id']=='priority_linux':
+   item['state']='original_six_scope_teacher_and_mixed_source_consumer_gate'
+   item['next']='先汇合目标/轨迹/因子报告并补齐cache203、structure、causal、fresh_state、action；当前45任务完成本身仍不够。完整六项teacher来源绑定后，再通过混合来源consumer及Linux/具体发布执行门槛。保留原48条件、37/9划分和10轮；已有groups复用，禁止伪造六项覆盖。'
+five_compatibility_path=P/'priority-source-aware-transition/five-scope-compatibility-preparation-20261029/compatibility-report.json'
+cache_context_path=P/'priority-source-aware-transition/seed3407-original-cache-context-preparation-20261029/constructor-only-binding.json'
+if five_compatibility_path.exists() and cache_context_path.exists():
+ compatibility=json.loads(five_compatibility_path.read_bytes())
+ context=json.loads(cache_context_path.read_bytes())
+ assert compatibility['source_scope']==context['source_scope']==ref(remaining_scope_path)
+ assert len(compatibility['finite_software_controls']['cases'])==3
+ assert len(compatibility['finite_software_controls']['rejected_mutations'])==5
+ assert compatibility['actual_archive_SQL_preparation']['all_original_queries_prepared']
+ assert sum(len(v['templates']) for v in compatibility['actual_archive_SQL_preparation']['queries'].values())==44
+ assert context['seed3407_original_constructor_passed'] and context['all_named_raw_members_and_sizes_present']
+ assert not compatibility['real_numeric_supplement_executed'] and not context['real_database_oracles_executed']
+ assert not compatibility['full_teacher_admitted'] and not context['full_teacher_admitted']
+ plan['continuation_preparation']['teacher3407_five_scope_schema_SQL_compatibility']=ref(five_compatibility_path)
+ plan['continuation_preparation']['teacher3407_original_cache_constructor_binding']=ref(cache_context_path)
+ d=next(row for row in rows if row['package']=='D')
+ d['remaining_actions'].append('五项补验读取准备：三个有限样本在结构/因果/新状态/动作上的原检查结果一致，五项篡改拒绝；真实封存0087的44种原SQL准备通过。结构入口只额外接受shared_probe_witness_v2标识，原冻结文件和数值算子未改。原CacheAdmission构造器已实际通过，绑定3407原模型、46序列7445事件与16338帧；32676个缓存成员约3.18GB的名称和大小存在，尚未在补验运行环境做全字节读回。以上不计数值合格；下一步准备完整运行入口、收集器及实际环境准入。')
+ item=next(item for item in queue if item['id']=='teacher3407_five_scope_supplement')
+ item.update(state='schema_SQL_and_original_cache_context_prepared_numeric_supplement_not_run',
+    route='qualified CPU environment with original seed3407 cache namespace and versioned schema entry',
+    next='读取兼容与原缓存构造器已验证；先完成带完整来源、46序列检查顺序及收集器的可执行入口，实际环境全SHA和适用授权通过后补五项。当前45任务及0087合格目标/轨迹经来源绑定复用，不改原报告或当前任务。',
+    schema_compatibility=ref(five_compatibility_path), cache_context=ref(cache_context_path))
+five_scope_progress=None
+five_scope_pointer=P/'priority-source-aware-transition/latest-five-scope-progress.json'
+if five_scope_pointer.exists():
+ five_scope_ref=json.loads(five_scope_pointer.read_bytes())
+ assert ref(five_scope_ref['path'])==five_scope_ref
+ five_scope_progress=json.loads(Path(five_scope_ref['path']).read_bytes())
+ assert five_scope_progress['read_only_snapshot'] and not five_scope_progress['full46_teacher_admitted']
+ assert not five_scope_progress['priority_training_admitted']
+ done=five_scope_progress['completed']
+ assert len(done)==len({r['sequence_id'] for r in done})==five_scope_progress['completed_five_scope_sequences']
+ for item in done:
+  assert ref(item['receipt']['path'])==item['receipt']
+  receipt=json.loads(Path(item['receipt']['path']).read_bytes())
+  assert receipt['sequence_id']==item['sequence_id'] and not receipt['full46_teacher_admitted']
+ plan['continuation_preparation']['teacher3407_original_five_scope_actual_progress']=five_scope_ref
+ plan['runtime_summary']['teacher3407_local_five_scope_supplement']=five_scope_progress
+ plan['coverage']['teacher3407'].update(
+   qualified_scope='0087 six-scope numerical coverage plus preserved factor/native identities; full-cohort/source-aware consumer gate remains',
+   complete_six_scope_sequence_ids=five_scope_progress['complete_six_scope_sequence_ids'],
+   complete_six_scope_sequence_count=len(five_scope_progress['complete_six_scope_sequence_ids']),
+   original_complete_six_scope_admission_proven_scope='entire 46-sequence cohort',
+   completed_five_scope_sequence_count=five_scope_progress['completed_five_scope_sequences'],
+   remaining_five_scope_sequence_ids=five_scope_progress['remaining_five_scope_sequence_ids'],
+   five_scope_numeric_evidence=five_scope_ref)
+ d=next(row for row in rows if row['package']=='D')
+ d['verified_scope']=d['verified_scope'].replace('3407仅目标/轨迹/因子这一范围合格1/46，尚未证明完整六项teacher准入。',
+   '3407的0087已有单序列六项数值覆盖，缺失五项已实际完成并读回'+str(len(done))+'/46；完整46序列teacher训练准入未通过。')
+ d['remaining_actions']=[s for s in d['remaining_actions'] if not s.startswith(('当前3407入口只调用','五项补验读取准备'))]
+ d['remaining_actions'].append('3407原五项补验已实际完成并完整读回'+str(len(done))+'/46；其中0087与既有目标/轨迹/因子原报告汇合，具备单序列六项数值覆盖。其余已补五项序列尚待目标/轨迹报告，不能计完整teacher。按原缓存、checkpoint、数据库及1e-8逐序列推进，原始报告和来源SHA不变；完整46序列汇合及混合来源consumer尚未通过。')
+ r1=next(row for row in phases if row['id']=='R1')
+ r1['actions']=[s.replace('3407目标/轨迹收口后还需补原五项oracle，不能直接跳到优先级训练；保留全部已验结果和原容差。','3407目标/轨迹与原五项独立补验并行；逐数据库汇合所有检查后才进入优先级训练，保留原容差和既有结果。') for s in r1['actions']]
+ item=next(item for item in queue if item['id']=='teacher3407_five_scope_supplement')
+ item.update(state='first_numerical_batch_in_progress' if five_scope_progress['active'] else 'first_numerical_batch_failed_preserved' if five_scope_progress['failed'] else 'observed_first_numerical_scopes_collected',
+   route='Mac external, one numerical child at a time, original CPU oracles and per-sequence input/resource admission',
+   authority='Direct complete-A-K human goal covers these first missing-scope executions; pending failed-attempt retries and publication gates are not consumed or bypassed.',
+   next='保持当前串行批次；每个序列完成后完整SHA读回再启动下一项，新失败保留且不自动重试。五项覆盖与完整六项teacher覆盖分别计数，0087不重复目标/轨迹计算。',
+   actual_progress=five_scope_ref,completed_five_scope_sequences=len(done),complete_six_scope_sequences=five_scope_progress['complete_six_scope_sequence_ids'])
+if continuation:
+ plan['post_live_continuation']=dict(pointer=ref(continuation_path),**continuation)
+ plan['source_transfer_admission']=source_transfer['resource_admission']
+plan['continuation_preparation']['new_numeric_acceptance']=current_step['new_numeric_acceptance']
+plan['continuation_preparation']['new_experiment_launched']=current_step['new_numeric_run_started']
+plan['continuation_preparation']['numeric_experiment_launched']=current_step['new_numeric_run_started']
+plan['continuation_preparation']['source_only_transfer_launched']=current_step['new_source_transfer_started']
+assert len({r['id'] for r in queue})==len(queue)
+for x in queue:
+ for key in ('entry','collector'):
+  if key in x:assert Path(x[key]).is_file(),x[key]
+(P/'publication-readiness-plan.json').write_text(json.dumps(plan,indent=2,ensure_ascii=False)+'\n')
+md=['# Recover Before Fuse：到论文证据齐备的执行计划','',f'更新：{plan["at"]}。当前尚未达到原A–K的论文收口门槛；以下保留全部范围，不用局部通过代替完整方法。','',
+'既有来源审计已核对61份关键回执/直接报告，共7,187,925字节，完整SHA均通过；本次保留该审计及时间，不重复计为新数值验收。当前平台和112另有带时间戳的只读记录。','',
+'## 当前关键状态','',
+'| 路径 | 已验收 | 在途或阻碍 |','|---|---|---|',
+'| teacher1337 | 10/46；1055事件、832675标签、29333因子 | '+('0010原4小时超时，28份小文件已完整读回；'+source_state_text if terminal0010 else '0010正在完整验收' if running0010 else '0010已终态待完整收集')+'；余36序列，含本次0010 |',
+'| teacher3407 | '+('完整六项数值覆盖1/46（0087）；缺失五项已补'+str(five_scope_progress['completed_five_scope_sequences'])+'/46' if five_scope_progress else '目标/轨迹/因子1/46（0087）；完整六项准入尚未证实')+' | 3090四路继续目标/轨迹；Mac串行补原五项；完整训练准入未通过 |',
+'| 主森林2027 | 6/46 | 40序列完整重跑已授权；A100当前无物理不重叠四卡 |',
+'| V2V完整回放 | 5/81单元 | 单元5容量失败；354/1993姿态仍不通过原刚体门槛 |',
+'| SparseCoop | 原Linux两端64batch/384样本完整字节、布局、RNG一致 | 原192worker和八卡模型资格未通过，完整训练未完成 |',
+'| 输入/模型 | SPD677744行，V2V2364754行既有独立资格及来源桥接 | 按正式路径补适用性，不重复合格训练 |','',
+'## 执行批次','']
+def wall_text(seconds):
+ if seconds is None:return '未知'
+ value=int(seconds)
+ return str(value//3600)+'小时'+str(value%3600//60)+'分'+str(value%60)+'秒'
+runtime_notes=['### 本轮实际运行时长与阶段','',
+ '平台/112采样时间：'+live['at']+'；各CPU记录保留自己的采样时间。初始化、下载与数值时间没有完整分段的部分保持未知，不把创建或排队时间当计算时间。','',
+ '| 路径 | 当前阶段 | 本次已运行墙钟 | CPU累计/增量 |', '|---|---|---|---|',
+ '| teacher3407 | 四路原始标签独立重算 | 平台执行'+wall_text(live['tasks']['teacher3407']['platform_wall_seconds'])+'；数值各路'+ ' / '.join(k+':'+wall_text(v['numeric_wall_seconds']) for k,v in sorted(live['tasks']['teacher3407']['per_sequence_CPU'].items()))+' | '+ '；'.join(k+': '+str(round(v['CPU_seconds'],2))+'秒，末次'+str(round(v['CPU_delta_seconds'],2))+'/'+str(round(v['delta_wall_seconds'],2))+'墙钟秒' for k,v in sorted(live['tasks']['teacher3407']['per_sequence_CPU'].items()))+' |',
+ '| 0010本次已失败 | 原4小时到期，证据已保存 | 最终'+wall_text(live0010['wall_seconds'])+' | 终态后CPU累计未知；早先样本不冒充最终值 |']
+if source_transfer:
+ latest=source_transfer.get('latest_stream_progress') or {}
+ runtime_notes += ['| rank'+str(source_transfer['rank'])+'来源传输 | 归档流式读取和SHA；非数值计算 | '+wall_text(source_transfer['wall_seconds'])+' | reader '+str(source_transfer['local_processes'][str(source_transfer['source_child_PID'])]['CPU_seconds'])+'秒；累计增量单列于原记录 |',
+                  '', '传输最新生产时间：'+str(source_transfer.get('progress_observation_BJT'))+'；压缩字节'+str(latest.get('compressed_bytes'))+'/'+str(latest.get('expected_archive_bytes'))+'。整包和全部成员尚未终态收口时，不增加数值合格序列。']
+if production_observation:
+ runtime_notes += ['', 'teacher3407最后可见事件计数（旧记录保留原时间，并非本轮新增）：'+ '；'.join(k+' '+str(v['progress']['completed_events'])+'/'+str(v['progress']['total_events'])+'，'+v['server_received_BJT'] for k,v in sorted(production_observation['per_sequence_latest_actual_counts_with_age'].items()))+'。',
+                   '与上次平台核验相比的新事件计数：'+json.dumps(production_observation['new_progress_since_previous_platform_observation'],ensure_ascii=False)+'。CPU增长不能证明有效计算，当前调用栈不可得，任务ETA未知。']
+if five_scope_progress:
+ runtime_notes += ['', 'teacher3407本机五项补验快照：'+five_scope_progress['at']+'。已完整读回'+str(five_scope_progress['completed_five_scope_sequences'])+'/46，六项数值覆盖序列：'+','.join(five_scope_progress['complete_six_scope_sequence_ids'])+'；这不等于完整46序列teacher训练准入。', '',
+   '| 序列 | 状态 | 五项执行墙钟 | CPU累计 |', '|---|---|---|---|']
+ for value in five_scope_progress['completed']:
+  runtime_notes.append('| '+value['sequence_id']+' | 五项通过并完整SHA读回 | '+str(round(value['measured']['wall_seconds'],3))+'秒 | '+str(round(value['measured']['CPU_seconds'],3))+'秒 |')
+ for value in five_scope_progress['active']:
+  runtime_notes.append('| '+value['sequence_id']+' | '+value['phase']+'；已完成'+str(len(value['completed_scopes']))+'/5 | 本次已运行'+wall_text(value['wall_seconds'])+'；数值'+wall_text(value['numeric_wall_seconds'])+' | '+(str(round(value['latest_progress']['CPU_seconds'],3))+'秒（该进度记录时）' if value['latest_progress'] else '未知')+' |')
+md += runtime_notes+['']
+for r in phases:
+ md += [f'### {r["id"]} {r["name"]}','']+['- '+a for a in r['actions']]+['','完成条件：'+'；'.join(r['exit'])+'。','时间：'+r['eta']+'。','']
+md += ['## 已有控制与待执行准备','',
+'V2V已只读核对272个已提交事件：74个合并事件带来882761个前缀增量，最终970694个前缀中归档占96.36%。这是已提交审计的容量轨迹，失败事务精确计数仍未实测。单事务诊断入口、完整产物收集器及2,500,054字节源包已准备；151源码、7985输入成员和原数据库完整读回通过，29项入口与18项观察器软件控制通过。具体发布及一次诊断批准仍待回复，实际Linux准入与失败事务尚未运行。恢复数据库的新进程使用冷缓存，不能代替完整序列修复验收。',
+'压缩存储不改变原逻辑预算。若原上限确实不可行，应保留不可行结果；不能通过扩大上限或删除计费历史把失败变成合格。',
+'Long-SCOPE本轮重新核对原作者论文页面和两个GitHub精确查询，未找到可核验作者实现或checkpoint；这是有界检索结果，不证明公开资产不存在。原生复现门槛仍未关闭。','',
+'M3已区分旧controlled失败与后准备的单线程BLAS候选：旧19份终态文件再次完整SHA核验，候选登记的112目录仍不存在。112现有11份原源码全部匹配，不能把Mac工作树10/11的历史观察套用于112。4份18,924字节暂存文件、完整收集器和10项收集控制已准备；一次专项批准待回复。原21序列3316帧逐字节标准保留，尚无新数值验收。','',
+'0010于11:33:41因原4小时上限退出，末次轨迹100/124；28份小文件完整SHA通过，工作数据库只完成112远端SHA并保留。既有完整0078对照的快照缓存结果一致，但863.08秒变为874.55秒，未证明提速，因此不直接部署为0010修复。来源当前状态：'+source_state_text+'；'+source_next if terminal0010 else '', '',
+'JSON解析缓存的完整0078对照及独立读回已通过：40事件26352标签全部摘要字节和原完整报告一致；实测761.17秒，历史原验收器863.08秒。观察耗时减少约11.8%，不是同时或隔离成本比较；没有新增合格teacher序列。' if prefix_control and prefix_control['independent_readback'] else 'JSON解析缓存控制状态：'+prefix_control['state'] if prefix_control else '', '',
+'后续逐树一次解析候选仅替换三处重复JSON解析，反向AST核验所有原断言、遍历和数值表达式不变；3份完整合成轨迹、17项非法输入和3项来源绑定控制通过。完整0078控制状态：'+jumps_control['state']+'；0010未重跑，原4小时和专项授权门槛保留。' if jumps_control else '', '',
+'逐树一次解析的完整0078已独立读回：40事件26352标签全部一致，635.63秒、CPU累计628.80秒；历史基线863.08秒，观察减少26.4%，非同时或隔离比较。0010新入口20份小文件186891字节完整SHA、29项授权/资源拒绝检查已通过，专项暂存和一次重跑请求待回复；0010是否能在原4小时内完成尚未证明。' if retry0010_readiness.exists() else '', '',
+'固定0002事件3新增有限支持独立证据：原四节点前驱有10个合法身份类，恢复关闭在事件2允许7类，下一边界仅保留1类。两种独立枚举最大差2.78e-17；该事件选回的历史类不同，但选中状态载荷2104字节、28个当前输出完全相同。该例保留为算法历史类恢复，不作为当前输出恢复、真实遮挡或质量收益案例。未完整枚举35节点合并组件，未重跑模型或做GT择例。' if fixed_support_refs else '', '',
+'teacher3407既有本地对照：原版标签阶段完成20事件17307标签的原1e-8检查后，在附加的跨平台汇总精确比较失败。7份文件完整SHA保留，返回报告未在断言前保存，具体差异未知；候选与轨迹阶段未启动。修正补丁保留同机逐标签精确比较和所有原数值检查，13项报告控制通过，一次重跑请求待回复。该失败不改变0087已有资格，也不证明优化有效。' if teacher_parser else '', '',
+'0000封存审计完整SHA复核：第126–150事件有10090标签；如果原见证一致性检查成立，原两棵树构造至少检查119680236条前缀，是前25事件的约2.74倍。它说明25事件日志间隔内工作量不均，不能定位活worker当前栈或证明有效计算。' if teacher_parser else '', '',
+'V2V既有1993帧报告与冻结调用链交叉审计：1098帧通过刚体门槛却在额外往返角点超差，107帧刚体拒绝但往返角点无超差。原来源矩阵1e-5、后加通用逆姿态1e-6与作者float32单次投影的合同分别保留；本次没有重新计算矩阵、运行指标或放行原生输入。实际单向转换的完整资格仍待完成。' if pose_contract.exists() else '', '',
+'本轮动作分类：'+current_step['classification']+'。'+current_step['reason']+' 既有已完成控制仅复用，不重新计为本轮启动。','',
+'第一阶段全部13配置、10项指标图已核对65份来源SHA、130个原报告标量和130个实际SVG点位，并完成PNG目视检查；M3种子2027历史失败及M4负结果保留。该项只完成论文呈现准备，新增科学验收数为0。' if all_config_figure.exists() else '', '',
+'优先级后续来源连接器已准备：原135份consumer源码和46份序列化收据SHA通过；现有46个groups共1372565166字节可在完整数值汇总后复用，避免重复导出。15项边界控制通过，保持45份新报告与0087各自来源。完整连接、完整teacher准入和训练尚未执行；Linux及专项授权门槛保留。' if priority_transition.exists() else '', '',
+'46个已有groups的完整来源与格式检查已实际完成：1004381组、5560061标签、1372565166字节，读取前后全SHA及原冻结读取器全部通过；墙钟22.254秒、CPU累计17.849秒，非正式隔离成本测量。原37拟合/9holdout划分复核通过；本项未重算teacher目标，新增数值合格序列为0，完整数值连接、Linux准入和训练仍待完成。' if priority_groups_readback.exists() else '', '',
+'优先级原接口审计：冻结consumer与两批实际teacher生产源码分别有2份、5份文件SHA不同，原来源角色检查均正确拒绝；48条原准入条件已逐条提取，原主森林3407语义、字节、最终模型和checkpoint链完整读回一致。需补混合来源compact-storage消费准入，不能把来源检查通过或46份groups完好冒充目标验收。未改冻结consumer、未执行训练或重试旧失败。' if priority_interface.exists() else '', '',
+('覆盖审计确认：现有3090入口负责目标/搜索轨迹、因子和原生流，需另补203维因果特征、结构、因果历史、新状态及动作。补验现已在Mac按原数据和1e-8执行，完成并完整读回'+str(five_scope_progress['completed_five_scope_sequences'])+'/46；0087与既有目标报告汇合，补齐六项数值覆盖。完整46序列与混合来源consumer仍待收口，现有远端任务未改动。' if five_scope_progress else '完整teacher覆盖审计发现：当前3407入口及已验0087只覆盖目标/搜索轨迹、因子和原生流，未执行原六项入口中的203维因果特征、结构、因果历史、新状态及动作五项。因此45份新报告收齐仍不能进入训练。已为46序列绑定原数据库/模型/cache和五个冻结oracle，15项篡改请求均被拒绝；这只是补验准备，没有新增数值合格或修改现有任务。') if remaining_scope_path.exists() else '', '',
+'## 全部A–K待办与完成门槛','']
+for r in rows:
+ md += [f'### {r["package"]}. {r["name"]}','','现有证据：'+r['verified_scope'],'']+['- '+a for a in r['remaining_actions']]+['','验收：'+'；'.join(r['exit_gates'])+'。','资源：'+r['resource']+'。','']
+md += ['## 当前可执行顺序与授权','',
+'1. '+next0010+'。teacher3407现有四路继续；'+eta0010+'。',
+'2. '+source_next+'。M3等其他112任务还需考虑当前传输及新鲜资源，不能仅按0010退出判断可运行。',
+'3. 主森林2027只在A100物理四卡真正空闲后执行已批准尝试。'+a100_summary+'。',
+'4. 并行准备SparseCoop原loader集成、V2V容量/姿态诊断和M3严格复现候选。已有成功控制不重复。新包发布、新失败重跑仍按具体授权门槛。',
+'5. 每个种子/支持域完整teacher通过后接priority；不得把普通源码检查或原生一步资格当训练/科学验收。',
+'6. 正式资源测量独占隔离环境，避免当前CPU验收污染成本比较。','',
+'不指定虚构总完成日期或百分比：46序列、81单元、13逻辑配置、资源重复和公开训练不能相加。每轮分别报告本次墙钟时间、阶段、生产证据时间、CPU累计与增量；ETA缺可靠依据时写未知。','',
+'## 论文判定','',
+'两数据集主表、强单端/同势Top-K/同资源MHT比较、恢复独立价值、真实因果案例和全部统计成本证据同时齐备，才关闭原Goal。SPD保持已见探索性，V2V披露已知重叠。若实际结果不支持恢复优势，保留负结果并调整主张；不能承诺实验完成就一定被期刊或会议接收。','',
+'## 可核验文件','',
+'- [机器可读执行计划]('+str(P/'publication-readiness-plan.json')+')',
+'- [61份证据SHA与覆盖复核]('+str(P/'verified-evidence-and-scoped-coverage.json')+')',
+'- [本轮实时平台和112记录]('+str(live_path)+')',
+'- [V2V容量观察器与已有272事件轨迹]('+str(observer)+')',
+'- [V2V单失败事务入口、包与完整收集器]('+str(single_event)+')',
+'- [Long-SCOPE原作者资产复核]('+str(asset)+')',
+'- [M3两次入口身份与112原源码核对]('+str(m3_audit)+')',
+'- [M3单次严格复现执行合同]('+str(m3_contract)+')',
+'- [原始A–K目标]('+plan['goal_source']['path']+')',
+'- [正式实验合同]('+plan['formal_contract']['path']+')','']
+(P/'publication-readiness-plan.md').write_text('\n'.join(md))
+print(json.dumps({'plan':str(P/'publication-readiness-plan.md'),'packages':len(rows),'milestones':len(phases),'execution_items':len(queue),'goal_complete':False},ensure_ascii=False))

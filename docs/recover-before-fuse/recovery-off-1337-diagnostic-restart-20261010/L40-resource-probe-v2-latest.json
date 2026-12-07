@@ -1,0 +1,55 @@
+{
+  "tasks": [
+    {
+      "id": "69eb9d47fcbb4285913983e52c5784c1",
+      "status": "completed",
+      "status_reason": "worker execution done"
+    }
+  ],
+  "results": [
+    {
+      "phase": "resource_probe_start",
+      "task_id": "69eb9d47fcbb4285913983e52c5784c1",
+      "python": "3.12.3"
+    },
+    {
+      "phase": "resource_probe_result",
+      "report": {
+        "task_id": "69eb9d47fcbb4285913983e52c5784c1",
+        "files": {
+          "/proc/self/cgroup": "12:rdma:/docker/5d97ecafc6dbddefffc8ae39ab16248a693e02356f4b423ec7276daae4cfc1a2\n11:devices:/docker/5d97ecafc6dbddefffc8ae39ab16248a693e02356f4b423ec7276daae4cfc1a2\n10:cpu,cpuacct:/docker/5d97ecafc6dbddefffc8ae39ab16248a693e02356f4b423ec7276daae4cfc1a2\n9:cpuset:/docker/5d97ecafc6dbddefffc8ae39ab16248a693e02356f4b423ec7276daae4cfc1a2\n8:hugetlb:/docker/5d97ecafc6dbddefffc8ae39ab16248a693e02356f4b423ec7276daae4cfc1a2\n7:pids:/docker/5d97ecafc6dbddefffc8ae39ab16248a693e02356f4b423ec7276daae4cfc1a2\n6:perf_event:/docker/5d97ecafc6dbddefffc8ae39ab16248a693e02356f4b423ec7276daae4cfc1a2\n5:memory:/docker/5d97ecafc6dbddefffc8ae39ab16248a693e02356f4b423ec7276daae4cfc1a2\n4:net_cls,net_prio:/docker/5d97ecafc6dbddefffc8ae39ab16248a693e02356f4b423ec7276daae4cfc1a2\n3:blkio:/docker/5d97ecafc6dbddefffc8ae39ab16248a693e02356f4b423ec7276daae4cfc1a2\n2:freezer:/docker/5d97ecafc6dbddefffc8ae39ab16248a693e02356f4b423ec7276daae4cfc1a2\n1:name=systemd:/docker/5d97ecafc6dbddefffc8ae39ab16248a693e02356f4b423ec7276daae4cfc1a2\n0::/docker/5d97ecafc6dbddefffc8ae39ab16248a693e02356f4b423ec7276daae4cfc1a2",
+          "/sys/fs/cgroup/memory.max": {
+            "unavailable": "FileNotFoundError"
+          },
+          "/sys/fs/cgroup/memory.swap.max": {
+            "unavailable": "FileNotFoundError"
+          },
+          "/sys/fs/cgroup/cpu.max": {
+            "unavailable": "FileNotFoundError"
+          },
+          "/sys/fs/cgroup/memory/memory.limit_in_bytes": "2147483648",
+          "/sys/fs/cgroup/memory/memory.memsw.limit_in_bytes": {
+            "unavailable": "FileNotFoundError"
+          },
+          "/sys/fs/cgroup/cpu/cpu.cfs_quota_us": "100000",
+          "/sys/fs/cgroup/cpu/cpu.cfs_period_us": "100000"
+        },
+        "scientific_replay_executed": false,
+        "GPU": {
+          "exit_code": 0,
+          "stdout": "0, NVIDIA L40S, GPU-159a3aad-0720-299f-ce7b-f3a5520f1929, 46068 MiB, 20557 MiB\n1, NVIDIA L40S, GPU-4911b083-b47e-2ddf-d467-1e2f2bf3d430, 46068 MiB, 7805 MiB\n2, NVIDIA L40S, GPU-abeb9bd7-aafd-ebf7-0870-598e2bf472fa, 46068 MiB, 2819 MiB\n",
+          "stderr": ""
+        },
+        "disk": {
+          "exit_code": 0,
+          "stdout": "Filesystem         1B-blocks          Used    Available Use% Mounted on\noverlay        1852099792896 1617531404288 140411404288  93% /\n",
+          "stderr": ""
+        }
+      }
+    }
+  ],
+  "last_logs": [
+    "Process completed successfully",
+    "520f1929, 46068 MiB, 20557 MiB\\n1, NVIDIA L40S, GPU-4911b083-b47e-2ddf-d467-1e2f2bf3d430, 46068 MiB, 7805 MiB\\n2, NVIDIA L40S, GPU-abeb9bd7-aafd-ebf7-0870-598e2bf472fa, 46068 MiB, 2819 MiB\\n\", \"stderr\": \"\"}, \"disk\": {\"exit_code\": 0, \"stdout\": \"Filesystem         1B-blocks          Used    Available Use% Mounted on\\noverlay        1852099792896 1617531404288 140411404288  93% /\\n\", \"stderr\": \"\"}}}\n"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "status": "synthetic_profile_completed_byte_readback_verified",
+  "variant_key": "cache_kib",
+  "groups": {
+    "128": {
+      "runs": 3,
+      "mean_seconds": 3.453005893776814,
+      "range_bytes": [
+        708965136,
+        708965136,
+        708965136
+      ],
+      "integrity_range_bytes": [
+        606861152,
+        606861152,
+        606861152
+      ],
+      "mean_miss_time_fraction": 0.908005817061989,
+      "window_misses": [
+        78,
+        78,
+        78
+      ]
+    }
+  },
+  "source_profile_sha256": "f778ea7c4adb98f8a4cccd244f38fa005855f0c4b7ac4770ad82d478ecdd3269",
+  "memory_peak_bytes": 832610304,
+  "CPU_affinity": [
+    2
+  ],
+  "RAM_bytes": 2147483648,
+  "swap_bytes": 0,
+  "CUDA_disabled": true,
+  "network_disabled": true,
+  "all_full_integrity_and_two_row_passes_equal": true,
+  "real_input_retried": false,
+  "scientific_acceptance": false,
+  "real_retry_ready": false,
+  "limitations": [
+    "Synthetic fixture lacks original witness payloads and 70GB page layout.",
+    "In-memory ranges do not measure actual network latency.",
+    "Does not establish original-run root cause or ETA."
+  ],
+  "evidence_files": {
+    "output/profile.json": "f778ea7c4adb98f8a4cccd244f38fa005855f0c4b7ac4770ad82d478ecdd3269",
+    "output/terminal.json": "eb9b3cc4e978d789a023ca6e0b280349b62d70ed30f71b2896af324d8756aba1",
+    "supervision/supervisor-terminal.json": "cc5beab3d18a6c6d094bfdb0090e7c6774868c9e3fae608d7e0d64b321840673",
+    "supervision/guard/terminal.json": "5fa43805a131f8b82e37446e7b65b5e6dae8898f26d0fc62c7851d583ad50b55",
+    "supervision/input-admission.json": "5c9b843d6c27fe37c7e99902a45bbd6853b7db6a61f0ceda1e4c512c6ee98a53"
+  }
+}

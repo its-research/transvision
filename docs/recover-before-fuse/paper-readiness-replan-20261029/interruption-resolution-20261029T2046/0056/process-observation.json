@@ -1,0 +1,31 @@
+{
+  "at": "2026-10-29T20:47:59.857753+08:00",
+  "exact_PID_query": {
+    "argv": [
+      "ps",
+      "-p",
+      "28285",
+      "-o",
+      "pid=,ppid=,lstart=,etime=,time=,stat=,comm="
+    ],
+    "returncode": 1,
+    "stdout": "",
+    "stderr": ""
+  },
+  "matching_original_entry_or_wrapper": {
+    "argv": [
+      "ps",
+      "-axo",
+      "pid=,ppid=,lstart=,etime=,time=,stat=,command="
+    ],
+    "returncode": 0,
+    "matching_rows": [],
+    "filter": [
+      "run_remaining_five_scope_sequence_once.py",
+      "run_remaining36_five_scope_first_attempts.py",
+      "sequence0056"
+    ],
+    "unrelated_process_rows_not_saved": true
+  },
+  "meaning": "Process absence does not establish experiment exit code or cause."
+}

@@ -1,0 +1,49 @@
+{
+  "checked_at_utc": "2026-11-26T08:46:14.985110+00:00",
+  "checked_at_BJT": "2026-11-26T16:46:14.985110+08:00",
+  "environment_installation": "frozen_88_distribution_versions_restored",
+  "CPU_installed_files_verified": 35620,
+  "CUDA_installed_files_verified": 9775,
+  "runtime_and_CUDA_admission": "passed_2026-11-26T08:28:21.889803Z",
+  "supervisor_controls": 25,
+  "supervisor_control_status": "passed_25_synthetic_execstack_binding_controls_only",
+  "metadata_files_verified": 4,
+  "payload_files_complete_SHA_verified": 1,
+  "total_logical_input_files": 8,
+  "payload_bytes_expected": 7754416961,
+  "payload_progress": {
+    "checked_utc": "2026-11-26T08:46:11.971262+00:00",
+    "current_file": "model_1_epoch_3.pth",
+    "current_file_bytes": 296747008,
+    "current_file_expected_bytes": 444524735,
+    "total_received_bytes": 837985222,
+    "files_verified": 1,
+    "elapsed_seconds": 739.3875117249991,
+    "phase": "receiving_and_stream_hashing"
+  },
+  "payload_receipts": [
+    {
+      "name": "original-author-source.tar.gz",
+      "bytes": 541238214,
+      "sha256": "7d5e029a37419ffa41eb6b658e890cbfa96980a4d15ecd32a111f6fceecb154b",
+      "stream_SHA_and_saved_full_SHA_passed": true,
+      "started_at_utc": "2026-11-26T08:33:52.583964+00:00",
+      "finished_at_utc": "2026-11-26T08:41:54.327343+00:00"
+    }
+  ],
+  "payload_transfer_complete": false,
+  "source_archive_members_verified": 9876,
+  "source_files_verified": 9696,
+  "warmup_started": false,
+  "teacher2027_restart_performed": false,
+  "automatic_retry": false,
+  "Mac_computation": false,
+  "data_free_bytes": 1182276313088,
+  "next_gates": [
+    "complete payload transfer and exact EOF",
+    "source before/after metadata stable",
+    "complete feature ZIP and all 41895 frozen files SHA",
+    "migrated binding and full source/runtime inventory",
+    "fresh GPU CPU RAM disk and isolated launch admission"
+  ]
+}

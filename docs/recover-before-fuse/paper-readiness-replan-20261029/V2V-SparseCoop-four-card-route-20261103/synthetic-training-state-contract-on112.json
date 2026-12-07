@@ -1,0 +1,39 @@
+{
+  "at": "2026-11-03T22:57:33.986624+08:00",
+  "kind": "synthetic_four_physical_card_eight_logical_stream_contract_controls",
+  "exact_arithmetic": true,
+  "physical_GPU_target": 4,
+  "logical_streams": 8,
+  "microbatch_per_stream": 6,
+  "micro_steps_per_optimizer_step": 2,
+  "effective_batch": 48,
+  "original_BN_rank0": {
+    "mean": "7/20",
+    "variance": "5/4",
+    "num_batches_tracked": 1
+  },
+  "naive_shared_BN_rank0": {
+    "mean": "933/200",
+    "variance": "59/40",
+    "num_batches_tracked": 2
+  },
+  "separate_logical_BN_banks_match_reference_exactly": true,
+  "shared_BN_bank_rejected_for_all_four_physical_ranks": true,
+  "reference_global_loss": "17/3",
+  "naive_per_wave_normalization_loss": "63/13",
+  "fixed_full_logical_batch_normalization_loss": "17/3",
+  "per_wave_normalization_rejected": true,
+  "full_logical_batch_normalization_exact": true,
+  "optimizer_steps": 3,
+  "micro_steps": 6,
+  "runner_iteration_clock_must_not_replace_optimizer_step_clock": true,
+  "actual_framework_BN_or_FP16_qualified": false,
+  "actual_sampler_RNG_or_temporal_cache_qualified": false,
+  "full_SparseCoop_four_card_qualified": false,
+  "original_eight_rank_qualified": false,
+  "actual_model_or_optimizer_executed": false,
+  "actual_GPU_called": false,
+  "source_dataset_or_weights_read": false,
+  "resource_caps_added": false,
+  "CUDA_disabled": false
+}

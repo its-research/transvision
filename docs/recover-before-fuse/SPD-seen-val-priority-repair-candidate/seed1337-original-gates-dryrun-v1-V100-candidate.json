@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-10-11T10:34:18.233518+00:00",
+  "command": [
+    "/Users/lbin/.local/share/clearml/venv/bin/python",
+    "/Users/lbin/transvision/docs/recover-before-fuse/SPD-seen-val-priority-repair-candidate/dispatch_candidate.py",
+    "--seed",
+    "1337",
+    "--main-admission",
+    "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-forest-seed1337-after-prefetch-continuation-v1-20261005/independent-acceptance/acceptance.json",
+    "--main-byte-admission",
+    "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-final-refit-full-train-forest-independent-byte-factor-v1-20261004/rbf/seed1337/independent-byte-coverage-factor-admission.json",
+    "--publication",
+    "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-seen-val-complete-input-native-registered-route-v2-20261006T213931828146Z/seed1337/independent-publication.json",
+    "--member-admission",
+    "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-seen-val-complete-input-native-registered-route-v2-20261006T213931828146Z/seed1337-member-continuation/all-members-independent-readback.json"
+  ],
+  "returncode": 0,
+  "stdout": "{\"seed\": 1337, \"choice\": {\"queue_id\": \"afc10238648c40808d68ea5b52c20c2a\", \"queue_name\": \"GPU8-V100\", \"world_size\": 8, \"eligible_workers\": [\"10.100.34.26-V100:gpu0,1,2,3,4,5,6,7\"], \"bindings\": [[\"10.100.34.26\", [0, 1, 2, 3, 4, 5, 6, 7]]]}, \"recipe_sha256\": \"7a95e4bf958687fe0f3a42207f215f5a35dd4f4f89196359545917bcda3007f3\", \"semantic_seen_val_identity\": \"7b7956e3b531911426aaeaeb47db25e85b193a163039768b4008daa272de2954\", \"execute\": false, \"GPU_task_created\": false}\n",
+  "stderr": "",
+  "execute": false,
+  "task_creation_requested": false
+}

@@ -1,0 +1,16 @@
+--- main.tex.before
++++ main.tex
+@@ -173,11 +173,11 @@
+ M4 birth only & .166462 & .132087 & .260395\\
+ \bottomrule
+ \end{tabular}
+-\caption{Observed, exploratory SPD diagnostics on the historical candidate protocol, not the proposed method. Three-seed means except deterministic roadside/M1; sample deviations are in the supplement. All values use the 0--1 scale. The M3 summary includes the historical seed2027 strict replay failure and is descriptive only, not an accepted three-seed comparison, despite numerically identical re-evaluated metrics.}
++\caption{Observed, exploratory SPD diagnostics on the historical candidate protocol, not the proposed method. Three-seed means except deterministic roadside/M1; sample deviations are in the supplement. All values use the 0--1 scale. The M3 summary includes the historical seed2027 strict replay failure and is descriptive only, not an accepted three-seed comparison, despite identical re-evaluated HOTA, IDF1, and AMOTA.}
+ \label{tab:diagnostic}
+ \end{table}
+ 
+-Table~\ref{tab:diagnostic} does not support treating restored birth scores as a successful fix. M4 reduces mean HOTA by 0.035379 relative to M0. None of M1--M4 improves mean HOTA. The roadside reference uses the vehicle time base and common pose reference; it is not an independent roadside deployment. One M3 rerun differs by one ULP in two predicted headings, and its propagated audit chain differs. Re-evaluated numerical metrics agree, but strict replay acceptance is not retrospectively relaxed.
++Table~\ref{tab:diagnostic} does not support treating restored birth scores as a successful fix. M4 reduces mean HOTA by 0.035379 relative to M0. None of M1--M4 improves mean HOTA. The roadside reference uses the vehicle time base and common pose reference; it is not an independent roadside deployment. A later controlled seed2027 M3 replay completed all 21 sequences and 3,316 frames, but 3,299 prediction lines differ from the historical reference despite byte-identical associations. Re-evaluated HOTA, AssA, DetA, IDF1, and AMOTA agree, whereas AMOTP differs by approximately $2.09\times10^{-11}$\,m. Strict byte acceptance remains failed, and the historical runtime cause is unresolved.
+ 
+ The mechanism chain remains unconfirmed. Only about 5.53--5.74\% of cross-agent pair occurrences are uniquely evaluable under the diagnostic geometry, and the anchored-identity proxy covers about 27\% of ROI GT frames. Unknown mappings cannot be called correct. A first uniquely matched anchor may itself be wrong, and a span across unobserved frames is not continuous error duration. A stronger backend and traceable branch-level failure events are needed before claiming that compression caused the degradation.
+ 

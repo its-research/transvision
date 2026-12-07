@@ -1,0 +1,26 @@
+{
+  "authority": "Human: approved resource probe, then explicitly corrected 不禁用cuda; completed original probe preserved",
+  "created_at": "2026-10-20T14:25:09.828419+00:00",
+  "probe_source_sha256": "3674e109076cdb26b966585b52adfe12dc683cdaff2430f5bee5ed4e97ebe833",
+  "parent_teacher_task": "7d91e6f76fbe42afaf9f5b940ec20eac",
+  "expected_worker": "10.100.34.18-A100:gpu0,1,2,3",
+  "queue_id": "9350f33af13a448da8339eb7bea52fdf",
+  "capacity": {
+    "checked_at": "2026-10-20T14:25:10.354381+00:00",
+    "overlapping_workers": [
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "age_seconds": 13.034832
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "age_seconds": 28.853916
+      }
+    ]
+  },
+  "status": "queued",
+  "task_id": "d4ea8252d5214891abd7ab0311ff735f",
+  "teacher_dispatched": false,
+  "automatic_retry_allowed": false,
+  "scientific_acceptance": false
+}

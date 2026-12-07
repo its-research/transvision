@@ -1,0 +1,60 @@
+{
+  "at": "2026-10-27T11:38:08.678496+08:00",
+  "kind": "bounded_transport_optimization_decision_not_model_performance",
+  "range_probe_result": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/rank6-small-range-transport-throughput-and-byte-parity.json",
+    "sha256": "52ca730e95cf38756c02cc13b8a09d1981829f807a2e470cd3abc90d9b3ba310"
+  },
+  "small_parallel_range_bytes_per_second": 486276.8874544738,
+  "small_serial_range_bytes_per_second": 193356.5565474304,
+  "existing_original_transfer_recent_samples": [
+    {
+      "received_bytes": 8876195840,
+      "wall_seconds": 8445.215920707968,
+      "interval_bytes_per_second": 1070879.8305567952
+    },
+    {
+      "received_bytes": 8906604544,
+      "wall_seconds": 8475.945868624956,
+      "interval_bytes_per_second": 989546.2264414984
+    },
+    {
+      "received_bytes": 8940158976,
+      "wall_seconds": 8507.062228791008,
+      "interval_bytes_per_second": 1078353.3749107346
+    },
+    {
+      "received_bytes": 8973713408,
+      "wall_seconds": 8537.846508332994,
+      "interval_bytes_per_second": 1089985.944099692
+    },
+    {
+      "received_bytes": 9004122112,
+      "wall_seconds": 8568.106639999954,
+      "interval_bytes_per_second": 1004909.8376264357
+    },
+    {
+      "received_bytes": 9024045056,
+      "wall_seconds": 8599.123329708003,
+      "interval_bytes_per_second": 642329.7968780312
+    },
+    {
+      "received_bytes": 9056550912,
+      "wall_seconds": 8629.59457591601,
+      "interval_bytes_per_second": 1066771.466388512
+    },
+    {
+      "received_bytes": 9092202496,
+      "wall_seconds": 8661.272484999965,
+      "interval_bytes_per_second": 1125439.9368819823
+    }
+  ],
+  "decision": "Keep existing original full-archive stream. Small4-range throughput does not beat observed existing sustained full-stream rate, so no accelerated full duplicate is launched from this evidence.",
+  "server_or_network_rate_limit_diagnosed": false,
+  "short_range_measurement_does_not_prove_all_possible_parallel_transports_slower": true,
+  "full_archive_SHA_still_required": true,
+  "original_download_stopped_or_modified": false,
+  "new_full_download_created": false,
+  "new_model_or_numeric_execution": false,
+  "formal_model_cost_result": false
+}

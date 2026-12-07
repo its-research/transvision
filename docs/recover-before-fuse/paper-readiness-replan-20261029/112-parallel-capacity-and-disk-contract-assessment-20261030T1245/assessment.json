@@ -1,0 +1,53 @@
+{
+  "at": "2026-10-30T12:46:53.141030+08:00",
+  "kind": "readonly112_capacity_and_existing_condition_assessment",
+  "observed_CPU_affinity_count": 16,
+  "affinity_not_proof_of_CPU_quota_or_parallel_speedup": true,
+  "MemAvailable_bytes": 29023879168,
+  "SwapFree_equals_SwapTotal": true,
+  "pressure": {
+    "cpu": "some avg10=0.00 avg60=0.00 avg300=0.00 total=93523080\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+    "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=10377\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=10322\n",
+    "io": "some avg10=0.00 avg60=0.00 avg300=0.00 total=20202666\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=19918390\n"
+  },
+  "free_disk_bytes": 11804114944,
+  "single0029_required_free_bytes": 10596729221,
+  "margin_over_single0029_capacity_check_bytes": 1207385723,
+  "single0029_capacity_precheck_passed": true,
+  "full_stage_or_numerical_admission": false,
+  "predecessor0055_still_active_in_fresh_docker_list": true,
+  "combined_parallel_disk_reservation_and_peak_not_qualified": true,
+  "conditional_serial_order_kept": [
+    "0055",
+    "0029",
+    "0080",
+    "0057"
+  ],
+  "conditional_order_override_not_authorized": true,
+  "pip_cache_allocated_bytes": 126976,
+  "docker_reclaimable_summary_not_safe_deletion_authority": true,
+  "apt_cache_capacity_unknown_due_permission": true,
+  "deleted_paths": [],
+  "task_changes": 0,
+  "resource_limits_added": false,
+  "numeric_run_started": false,
+  "interpretation": "Visible CPUs and RAM do not establish concurrent admission. Single0029capacity has only1.2GB extra margin beyond its original requirement; current predecessor and combined disk/authorization gates remain. Ordinary cache cleanup cannot solve this headroom gap; preserve frozen images, volumes, source and failed results.",
+  "next": "Keep original serial conditions. Once0055has terminal and complete preservation, recheck112resources and original inputs before approved0029once. No parallel launch or speculative cache/image pruning.",
+  "evidence": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0029-complete-numeric-preparation-20261030/readonly-resource-feasibility-20261030T1241.json",
+      "bytes": 622,
+      "sha256": "3b56e9dbc51ac0cf91b5ea301242ce84f43f40e712385f8da871ded5877d3726"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/112-readonly-capacity-pressure-20261030T124215.json",
+      "bytes": 722,
+      "sha256": "5ebbb0e1d3a5ce7b622babef2cbb00025f9d8d13d745adeace285513b540c019"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/112-readonly-cache-capacity-inventory-20261030T124446.json",
+      "bytes": 1357,
+      "sha256": "818b0a0c86a26ec40cd3502f5430937f894301b5f9c7aa807d37bcf7904708cd"
+    }
+  ]
+}

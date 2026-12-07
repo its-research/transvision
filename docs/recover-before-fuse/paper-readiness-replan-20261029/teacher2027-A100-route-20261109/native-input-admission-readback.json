@@ -1,0 +1,53 @@
+{
+  "task_id": "52e4eb50007b4cd8817dd9d289603e24",
+  "at": "2026-11-09T08:36:00.659643+00:00",
+  "worker": "10.100.34.18-A100:gpu4,5,6,7",
+  "production_started": false,
+  "model_forward_executed": false,
+  "complete_production_capacity_proven": false,
+  "automatic_retry": false,
+  "mount": {
+    "path": "/clearml_agent_cache",
+    "mountpoint": "/clearml_agent_cache",
+    "filesystem": "xfs",
+    "options": "rw,relatime"
+  },
+  "retained_directory": "/clearml_agent_cache/rbf-teacher2027-admission-52e4eb50007b4cd8817dd9d289603e24",
+  "download_cache_directory": "/clearml_agent_cache/rbf-teacher2027-native-admission-cache-once-20261109",
+  "capacity": {
+    "free_bytes": 10460709703680,
+    "proposed_required_bytes": 4744193243984,
+    "baseline_raw_bytes": 564334962396,
+    "baseline_archive_bytes": 467094525944,
+    "empirical_multiplier": 4,
+    "input_reserve": 68719476736,
+    "failure_reserve": 549755813888,
+    "mathematical_upper_bound": false
+  },
+  "gpus": [
+    [
+      "GPU-4c2f5864-985f-a768-63f4-8e018a8722fb",
+      "4",
+      "NVIDIA A100-PCIE-40GB"
+    ],
+    [
+      "GPU-decfb0b5-3433-6a46-d51f-e3e295928133",
+      "5",
+      "NVIDIA A100-PCIE-40GB"
+    ],
+    [
+      "GPU-fb345e2e-e231-9037-fbd3-ba0218db9997",
+      "6",
+      "NVIDIA A100-PCIE-40GB"
+    ],
+    [
+      "GPU-fca4bf43-c561-4454-5a83-74680cf58784",
+      "7",
+      "NVIDIA A100-PCIE-40GB"
+    ]
+  ],
+  "inputs": {},
+  "error_type": "AssertionError",
+  "error": "",
+  "admission_failed": true
+}

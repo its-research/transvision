@@ -1,0 +1,110 @@
+{
+  "at": "2026-11-02T07:28:59.166399+08:00",
+  "kind": "original_MHT_default_protocol_to_current_checkpoint_guard_predicate_audit",
+  "source_pins": {
+    "forest_training_data.py": {
+      "bytes": 19970,
+      "sha256": "cf1bf2082cedf729da7b1b2f6eaf109a4759c2154dbaa26d2a5b170e0548f904"
+    },
+    "forest_tracking.py": {
+      "bytes": 30130,
+      "sha256": "2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb"
+    },
+    "forest_row_context.py": {
+      "bytes": 4171,
+      "sha256": "8090dbe48e631399f39e893c120abf08a1f36d345f7c367ff05e08c218cd5e7f"
+    },
+    "forest_training_checkpoint.py": {
+      "bytes": 2674,
+      "sha256": "5b94a950c6bdeef7e0ab26a204996827b98de40516bf6c22cc0a588a449d6e1e"
+    },
+    "run_mht_tracking_v2.py": {
+      "bytes": 14291,
+      "sha256": "062b83524f7f00bb2546170849ba7273eba99496d471b93083168aabd8c2a1c8"
+    }
+  },
+  "producer_config_statement": "config = PersistentMHTConfig(state=ForestTrackingConfig(active_limit=getattr(args, 'width', 4)),\n        **{k: getattr(args, k, field.default) for k, field in PersistentMHTConfig.__dataclass_fields__.items()\n           if k.startswith('max_assignment_') or k == 'max_generated_candidates'})",
+  "three_seed_records": [
+    {
+      "seed": 1337,
+      "checkpoint_sha256": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+      "original_loader_protocol_predicate_rejects": true,
+      "protocol_differences": {
+        "class_scope": {
+          "default_MHT": [
+            "car"
+          ],
+          "current_checkpoint": [
+            "car",
+            "bicycle",
+            "pedestrian"
+          ]
+        },
+        "evaluation_class": {
+          "default_MHT": null,
+          "current_checkpoint": "car"
+        },
+        "candidate_protocol": {
+          "default_MHT": null,
+          "current_checkpoint": "rbf-all-class-top64-v1"
+        }
+      }
+    },
+    {
+      "seed": 2027,
+      "checkpoint_sha256": "d8e0232501883401c70e66b3742ea1a1630f1405ed6faa28e800afbdabe84a3c",
+      "original_loader_protocol_predicate_rejects": true,
+      "protocol_differences": {
+        "class_scope": {
+          "default_MHT": [
+            "car"
+          ],
+          "current_checkpoint": [
+            "car",
+            "bicycle",
+            "pedestrian"
+          ]
+        },
+        "evaluation_class": {
+          "default_MHT": null,
+          "current_checkpoint": "car"
+        },
+        "candidate_protocol": {
+          "default_MHT": null,
+          "current_checkpoint": "rbf-all-class-top64-v1"
+        }
+      }
+    },
+    {
+      "seed": 3407,
+      "checkpoint_sha256": "9b47bf45f5795b6c7b7a0f0f7e58184a4a88745e055e9e8f473129bafcdf2bab",
+      "original_loader_protocol_predicate_rejects": true,
+      "protocol_differences": {
+        "class_scope": {
+          "default_MHT": [
+            "car"
+          ],
+          "current_checkpoint": [
+            "car",
+            "bicycle",
+            "pedestrian"
+          ]
+        },
+        "evaluation_class": {
+          "default_MHT": null,
+          "current_checkpoint": "car"
+        },
+        "candidate_protocol": {
+          "default_MHT": null,
+          "current_checkpoint": "rbf-all-class-top64-v1"
+        }
+      }
+    }
+  ],
+  "original_guard_and_row_protocol_AST_executed_unmodified": true,
+  "full_module_import_or_model_load": false,
+  "weight_or_cache_payload_opened": false,
+  "model_forward_or_tracking_run": false,
+  "frozen_contract_modified": false,
+  "conclusion": "Replacing checkpoint SHA constants alone is insufficient: existing MHT run constructs legacy car-first protocol while current checkpoint declares all-class top64. A separately prepared explicit current-input contract and adapter is required; preserve original gates."
+}

@@ -1,0 +1,195 @@
+{
+  "at": "2026-10-29T17:54:21.550151+08:00",
+  "platform_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T174223.json",
+    "bytes": 319061,
+    "sha256": "5bed75b89b6393e97e5b4c894b296bed7ffd2900be7ffd9aaa9c9905930a4fb3"
+  },
+  "same_attempt_start": "2026-10-28 14:09:03.833000+00:00",
+  "task_id": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+  "status": "in_progress",
+  "platform_wall_seconds": 70399.949126,
+  "per_sequence_latest_actual_counts_with_age": {
+    "0000": {
+      "progress": {
+        "stage": "independent_exclusive_teacher_raw_labels",
+        "completed_events": 125,
+        "total_events": 195,
+        "ETA_seconds": null,
+        "ETA_reason": "label count and prefix sizes vary per event"
+      },
+      "server_timestamp_ms": 1793231109954,
+      "server_received_BJT": "2026-10-29T07:45:09.954000+08:00",
+      "evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T093408.json",
+        "bytes": 324297,
+        "sha256": "38f0c5927599708dd7e904f7491937f5a27c7ff12a2ae81c543255099e76009c"
+      },
+      "this_current_log_window": false,
+      "age_seconds_at_summary": 36551.59615111351
+    },
+    "0004": {
+      "progress": {
+        "stage": "independent_exclusive_teacher_raw_labels",
+        "completed_events": 175,
+        "total_events": 201,
+        "ETA_seconds": null,
+        "ETA_reason": "label count and prefix sizes vary per event"
+      },
+      "server_timestamp_ms": 1793257209299,
+      "server_received_BJT": "2026-10-29T15:00:09.299000+08:00",
+      "evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T174223.json",
+        "bytes": 319061,
+        "sha256": "5bed75b89b6393e97e5b4c894b296bed7ffd2900be7ffd9aaa9c9905930a4fb3"
+      },
+      "this_current_log_window": true,
+      "age_seconds_at_summary": 10452.2511510849
+    },
+    "0002": {
+      "progress": {
+        "stage": "independent_exclusive_teacher_raw_labels",
+        "completed_events": 200,
+        "total_events": 452,
+        "ETA_seconds": null,
+        "ETA_reason": "label count and prefix sizes vary per event"
+      },
+      "server_timestamp_ms": 1793246321431,
+      "server_received_BJT": "2026-10-29T11:58:41.431000+08:00",
+      "evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T120046.json",
+        "bytes": 324814,
+        "sha256": "940595b983f41700edfad9469116e0d2f7aaf865e8d6537cde4c39fae4ef8fb2"
+      },
+      "this_current_log_window": false,
+      "age_seconds_at_summary": 21340.119151115417
+    },
+    "0001": {
+      "progress": {
+        "stage": "independent_exclusive_teacher_raw_labels",
+        "completed_events": 125,
+        "total_events": 183,
+        "ETA_seconds": null,
+        "ETA_reason": "label count and prefix sizes vary per event"
+      },
+      "server_timestamp_ms": 1793243941965,
+      "server_received_BJT": "2026-10-29T11:19:01.965000+08:00",
+      "evidence": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T113057.json",
+        "bytes": 325674,
+        "sha256": "05ae3fb547091d3b1e7331c9839d250e00c9abe736b1cf8d0c4e9c5fb5a09412"
+      },
+      "this_current_log_window": false,
+      "age_seconds_at_summary": 23719.585151195526
+    }
+  },
+  "current_window_per_stage_production": {
+    "0004": {
+      "independent_exclusive_teacher_raw_labels": {
+        "timestamp": 1793257209299,
+        "data": {
+          "phase": "sequence_internal_progress",
+          "sequence": "0004",
+          "observed_at": 1793257205.1465902,
+          "child_record": {
+            "phase": "frozen_target_progress",
+            "sequence": "0004",
+            "progress": {
+              "stage": "independent_exclusive_teacher_raw_labels",
+              "completed_events": 175,
+              "total_events": 201,
+              "ETA_seconds": null,
+              "ETA_reason": "label count and prefix sizes vary per event"
+            }
+          },
+          "child_text": null,
+          "partial_line": false
+        }
+      }
+    }
+  },
+  "CPU_increment_evidence": {
+    "0002": {
+      "latest": {
+        "observed_at_ms": 1793267018691,
+        "CPU_seconds": 70298.75,
+        "CPU_delta_seconds": 59.99000000000524,
+        "delta_wall_seconds": 60.00073484890163,
+        "numeric_wall_seconds": 70320.87291355804,
+        "last_production_epoch": 1793246284.4677186
+      },
+      "since_prior_platform_CPU_delta_seconds": 1859.5899999999965,
+      "sample_timestamp_delta_seconds": 1859.431,
+      "previous_observation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T171123.json",
+        "bytes": 319213,
+        "sha256": "b490f413f149c1c39650722d631d5a208566e510a89180b639a1c891890dde3f"
+      }
+    },
+    "0001": {
+      "latest": {
+        "observed_at_ms": 1793266983478,
+        "CPU_seconds": 70302.79000000001,
+        "CPU_delta_seconds": 59.98000000001048,
+        "delta_wall_seconds": 60.00068591348827,
+        "numeric_wall_seconds": 70320.86607345566,
+        "last_production_epoch": 1793243903.6438394
+      },
+      "since_prior_platform_CPU_delta_seconds": 1859.570000000007,
+      "sample_timestamp_delta_seconds": 1859.495,
+      "previous_observation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T171123.json",
+        "bytes": 319213,
+        "sha256": "b490f413f149c1c39650722d631d5a208566e510a89180b639a1c891890dde3f"
+      }
+    },
+    "0004": {
+      "latest": {
+        "observed_at_ms": 1793266988555,
+        "CPU_seconds": 70303.43,
+        "CPU_delta_seconds": 59.98999999999069,
+        "delta_wall_seconds": 60.000610096380115,
+        "numeric_wall_seconds": 70320.8583306726,
+        "last_production_epoch": 1793257176.9791663
+      },
+      "since_prior_platform_CPU_delta_seconds": 1859.6100000000006,
+      "sample_timestamp_delta_seconds": 1859.517,
+      "previous_observation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T171123.json",
+        "bytes": 319213,
+        "sha256": "b490f413f149c1c39650722d631d5a208566e510a89180b639a1c891890dde3f"
+      }
+    },
+    "0000": {
+      "latest": {
+        "observed_at_ms": 1793266988555,
+        "CPU_seconds": 70305.18000000001,
+        "CPU_delta_seconds": 59.98000000001048,
+        "delta_wall_seconds": 60.00073431618512,
+        "numeric_wall_seconds": 70320.85451754741,
+        "last_production_epoch": 1793231073.5244899
+      },
+      "since_prior_platform_CPU_delta_seconds": 1859.640000000014,
+      "sample_timestamp_delta_seconds": 1859.517,
+      "previous_observation": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T171123.json",
+        "bytes": 319213,
+        "sha256": "b490f413f149c1c39650722d631d5a208566e510a89180b639a1c891890dde3f"
+      }
+    }
+  },
+  "new_progress_since_previous_platform_observation": {},
+  "new_complete_independent_sequences": 0,
+  "artifact_count": 1,
+  "artifacts": [
+    {
+      "name": "resource-admission",
+      "bytes": 1775,
+      "sha256": "b573a595b41acd3b7847ecdcea60f856883f401cd7c7f4cafb850d5d45fe6c94"
+    }
+  ],
+  "CPU_growth_alone_is_not_valid_computation_proof": true,
+  "actual_call_stack_available": false,
+  "ETA": null,
+  "no_task_changed": true
+}

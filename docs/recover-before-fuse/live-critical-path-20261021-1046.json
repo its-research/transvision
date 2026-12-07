@@ -1,0 +1,105 @@
+{
+  "checked_at": "2026-10-21T02:46:33.124703+00:00",
+  "CPU_task": "36eaa02cf66240819b4d9c85a605be73",
+  "CPU_status": "in_progress",
+  "rank_progress": [
+    {
+      "stage": "fresh_state:0005:states",
+      "completed": 39937,
+      "unit": "verified_states",
+      "rank": 0,
+      "timestamp": 1792550606065,
+      "message_line_index": 3,
+      "time_beijing": "2026-10-21T10:43:26.065000+08:00"
+    },
+    {
+      "stage": "conditional_action_search:0008:events",
+      "completed": 150,
+      "unit": "verified_events",
+      "rank": 1,
+      "timestamp": 1792550791888,
+      "message_line_index": 0,
+      "time_beijing": "2026-10-21T10:46:31.888000+08:00"
+    },
+    {
+      "stage": "fresh_state:0002:states",
+      "completed": 66873,
+      "unit": "verified_states",
+      "rank": 2,
+      "timestamp": 1792550450605,
+      "message_line_index": 9,
+      "time_beijing": "2026-10-21T10:40:50.605000+08:00"
+    },
+    {
+      "stage": "fresh_state:0004:states",
+      "completed": 95671,
+      "unit": "verified_states",
+      "rank": 3,
+      "timestamp": 1792550174762,
+      "message_line_index": 3,
+      "time_beijing": "2026-10-21T10:36:14.762000+08:00"
+    }
+  ],
+  "rank2_prior_stale_progress_resolved_by_new_production_log": true,
+  "teacher": {
+    "checked_at": "2026-10-21T02:46:35.560112+00:00",
+    "task_id": "2642a57055da45d19d817b131d84fac1",
+    "status": "in_progress",
+    "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+    "last_update": "2026-10-21 02:46:31.085000+00:00",
+    "progress": [
+      {
+        "completed": 121,
+        "total": 201,
+        "timestamp": 1792550713145,
+        "message_line_index": 0,
+        "context": {},
+        "identity_established": false,
+        "scope": "latest counter for this schedule length; no rank/sequence assignment"
+      },
+      {
+        "completed": 214,
+        "total": 452,
+        "timestamp": 1792550703071,
+        "message_line_index": 0,
+        "context": {},
+        "identity_established": false,
+        "scope": "latest counter for this schedule length; no rank/sequence assignment"
+      },
+      {
+        "completed": 160,
+        "total": 195,
+        "timestamp": 1792550682969,
+        "message_line_index": 0,
+        "context": {},
+        "identity_established": false,
+        "scope": "latest counter for this schedule length; no rank/sequence assignment"
+      },
+      {
+        "completed": 106,
+        "total": 183,
+        "timestamp": 1792550226494,
+        "message_line_index": 0,
+        "context": {},
+        "identity_established": false,
+        "scope": "latest counter for this schedule length; no rank/sequence assignment"
+      }
+    ],
+    "sequence_completion_logs": [],
+    "artifacts": [
+      "resource-before-inputs",
+      "resource-inputs-verified"
+    ],
+    "do_not_sum_unidentified_schedule_counters": true,
+    "whole_package_ETA": null,
+    "scientific_acceptance": false
+  },
+  "new_terminal_acceptances": 0,
+  "next_actions": [
+    "Wait for full46 independent task terminal then collect and verify all reports",
+    "Wait for teacher complete archives then independent full target validation",
+    "Keep complete CUDA scorer pending predecessor and physical resource admission"
+  ],
+  "ETA": null,
+  "scientific_completion": false
+}

@@ -1,0 +1,43 @@
+{
+  "at": "2026-10-27T07:34:16.765729+08:00",
+  "sample_at": "2026-10-27T07:33:20.968+08:00",
+  "sample": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-checker-readonly-stack-20261027/sample-20261027T0733.txt",
+    "bytes": 87839,
+    "sha256": "b119ce9992f9321b9433c74da057d95d3ad214b61527154911ec62c8b9d4aecb"
+  },
+  "sampling_command": "/usr/bin/sample 66103 1 10 -file [external evidence path]",
+  "duration_seconds": 1,
+  "interval_milliseconds": 10,
+  "observed_main_thread_samples": 83,
+  "disjoint_main_thread_SQLite_subtrees_samples": 48,
+  "main_thread_SQLite_fraction_in_this_sample": 0.5783132530120482,
+  "main_thread_gc_subtree_samples": 21,
+  "main_thread_gc_fraction_in_this_sample": 0.25301204819277107,
+  "sample_percentages_not_full_run_cost_estimates": true,
+  "physical_footprint_reported": "3.1G",
+  "physical_footprint_peak_reported": "3.3G",
+  "process_after_sample": {
+    "PID": "66103",
+    "PPID": "63479",
+    "elapsed": "05:51:01",
+    "CPU_time": "1118:55.80",
+    "CPU_percent": "80.7"
+  },
+  "CPU_seconds_after_sample": 67135.8,
+  "CPU_seconds_previous073155": 66815.24,
+  "CPU_increment_from_previous_snapshot": 320.5599999999977,
+  "interpretation": "Main thread executing SQLite query/row iteration and Python garbage collection during bounded sample, with advancing CPU. Not mere worker heartbeat. Exact Python source line/current SQL text not resolved; no inference of numerical completion.",
+  "observed_SQL_function_symbols": [
+    "sqlite3_step",
+    "sqlite3BtreeTableMoveto",
+    "sqlite3BtreeIndexMoveto",
+    "pysqlite_cursor_fetchone_impl"
+  ],
+  "Python_source_lines_or_exact_SQL_obtained": false,
+  "original_checker_stopped_restarted_or_modified": false,
+  "A100_accessed_by_SSH": false,
+  "recovery_failure_replayed": false,
+  "scientific_or_formal_cost_acceptance": false,
+  "full_A_K_complete": false
+}

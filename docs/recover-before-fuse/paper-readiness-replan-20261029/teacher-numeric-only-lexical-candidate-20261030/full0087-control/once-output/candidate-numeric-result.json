@@ -1,0 +1,136 @@
+{
+  "at": "2026-10-30T10:46:08.959469+08:00",
+  "started_at": "2026-10-30T10:42:16.205682+08:00",
+  "mode": "candidate",
+  "phase": "numeric",
+  "wall_seconds": 232.75412808300462,
+  "CPU_seconds": 181.104815,
+  "events": 20,
+  "labels": 17307,
+  "frozen_result": {
+    "kind": "rbf_independent_exclusive_teacher_raw_probe_numeric_checks_v1_compact_storage_v2",
+    "database_sha256": "6fa8f386718155f26b7f5e1605633bd9f62cd7cd851285bbdc90830921ec04f9",
+    "events": 20,
+    "labels": 17307,
+    "actual_selected_operations": 2247,
+    "actual_selected_charged_steps": 4821,
+    "operation_kinds": {
+      "covered_history_suffix_proposal": 14401,
+      "recoverable_prefix_refinement": 2478,
+      "covered_frontier_completion_proposal": 428
+    },
+    "unique_raw_witnesses": 2429,
+    "max_abs_error": 1.7763568394002505e-15,
+    "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+    "all_18_features_and_signed_targets_independently_recomputed": true,
+    "all_probe_operations_and_charged_steps_reconstructed": true,
+    "actual_dataset_and_full_causal_trajectory_accepted": false,
+    "full_real_teacher_target_admission": false,
+    "learned_Stage2_complete": false,
+    "paper_performance_complete": false,
+    "formal_interval_certificate": false,
+    "atol": 1e-08,
+    "rtol": 1e-08,
+    "elapsed_seconds": 232.59159804088995
+  },
+  "structural": {
+    "proof": {
+      "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+      "generated_method_source_sha256": "de37abc05b889d1564c18d4f3a1dcfa8125059271604cf382b992bccb33e3c2b",
+      "repeated_ancestor_parse_sites": 2,
+      "current_parse_sites": 1,
+      "added_per_tree_parse_map": 1,
+      "reverse_transform_full_AST_equals_original": true,
+      "original_assert_count": 12,
+      "candidate_assert_count": 12,
+      "all_numeric_expressions_and_traversal_statements_unchanged": true
+    },
+    "lexical_proof": {
+      "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+      "reverse_transform_full_AST_equals_original": true,
+      "original_assert_count": 12,
+      "candidate_assert_count": 12,
+      "original_globals_mutated": false,
+      "per_tree_checks_skipped": false,
+      "numeric_results_cached": false
+    },
+    "trees": {
+      "tree_verifications_started": 34614,
+      "tree_verifications_completed": 34614,
+      "prefix_rows": 11464004
+    },
+    "lexical_cache_enabled": true,
+    "phase": "numeric",
+    "lexical_cache_stats": {
+      "hits": 11459301,
+      "misses": 4703,
+      "maxsize": 65536,
+      "currsize": 4703,
+      "numeric_results_cached": false,
+      "tree_validation_cached": false,
+      "lexical_decoding_cached": true
+    }
+  },
+  "timings": {
+    "legacy_payload": {
+      "calls": 51921,
+      "inclusive_wall_seconds": 50.837316227611154,
+      "inclusive_CPU_seconds": 12.752338999998553
+    },
+    "canonical": {
+      "calls": 51921,
+      "inclusive_wall_seconds": 12.07908558100462,
+      "inclusive_CPU_seconds": 11.465546000001215
+    },
+    "root_verify": {
+      "calls": 34614,
+      "inclusive_wall_seconds": 70.74557173927315,
+      "inclusive_CPU_seconds": 67.14186499999944
+    },
+    "snapshot": {
+      "calls": 34614,
+      "inclusive_wall_seconds": 84.01191390422173,
+      "inclusive_CPU_seconds": 79.61952100000161
+    },
+    "decision": {
+      "calls": 34614,
+      "inclusive_wall_seconds": 39.60589440492913,
+      "inclusive_CPU_seconds": 37.56985799999955
+    },
+    "operation_result": {
+      "calls": 17307,
+      "inclusive_wall_seconds": 19.957050248165615,
+      "inclusive_CPU_seconds": 18.9198759999992
+    }
+  },
+  "timing_rows_are_inclusive_and_must_not_be_added": true,
+  "per_label_digest_bytes": 553824,
+  "per_label_digest_sha256": "5a262244ab15777837f906d803b0d5e0c3f7b402a4c2c170f0eac01c12693a96",
+  "historical_summary_comparison": {
+    "differing_fields": {
+      "elapsed_seconds": {
+        "actual": 232.59159804088995,
+        "historical": 371.33430169400526
+      },
+      "max_abs_error": {
+        "actual": 1.7763568394002505e-15,
+        "historical": 2.0816681711721685e-16
+      }
+    },
+    "exact_non_diagnostic_summary_equal": true,
+    "diagnostic_fields_not_extra_acceptance_thresholds": [
+      "elapsed_seconds",
+      "max_abs_error"
+    ],
+    "per_value_ATOL_RTOL": [
+      1e-08,
+      1e-08
+    ],
+    "frozen_verifier_must_return_before_this_check": true,
+    "same_host_candidate_must_still_match_all_baseline_fields_except_elapsed": true
+  },
+  "complete_frozen_nondiagnostic_summary_matches_qualified_reference": true,
+  "all_label_results_byte_equal_to_paired_baseline": true,
+  "full46_qualified": false,
+  "running_tasks_modified": false
+}

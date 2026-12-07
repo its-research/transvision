@@ -1,0 +1,50 @@
+{
+  "at": "2026-10-27T05:02:10.219978+08:00",
+  "entry_sha256": "b6ec745499bbbdb1dbcff32e0b676f5b48819f3df3e701a4403b37c7bc046c5d",
+  "qualified_original_sha256": "323d158666c892b70e469ab3d897539e6a4638efa991373b39924349b3910865",
+  "candidate_sha256": "d9fd9d788db8bb3effe498a4d198d77d75a90a4b233b8a1209a96727b68c7060",
+  "synthetic_groups_comparisons": 350,
+  "synthetic_output_comparisons": 20,
+  "group_and_output_bytes_exact": true,
+  "same_rejection_controls": [
+    "duplicate_slot",
+    "wrong_root",
+    "wrong_previous",
+    "wrong_depth",
+    "unsupported_choice",
+    "cycle",
+    "missing_prefix"
+  ],
+  "warm_group_only_microbenchmark": {
+    "history_rows": 768,
+    "calls_per_repeat": 10,
+    "repeats": 5,
+    "seconds": {
+      "original": [
+        0.23386216699145734,
+        0.22763662500074133,
+        0.21632604202022776,
+        0.23404483404010534,
+        0.21337125002173707
+      ],
+      "candidate": [
+        0.0041752090328373015,
+        0.0038684160099364817,
+        0.003617499954998493,
+        0.003096250002272427,
+        0.0033985829795710742
+      ]
+    },
+    "median_speedup": 62.92650389288979,
+    "scope": "synthetic groups validation only, concurrent host load, not complete oracle/replay speed or formal same-resource evidence"
+  },
+  "real_database_used": false,
+  "fresh_history_or_num_math_changed": false,
+  "original_RTOL_ATOL": [
+    1e-08,
+    1e-08
+  ],
+  "active_process_modified": false,
+  "full_sequence_qualified": false,
+  "formal_cost_evidence": false
+}

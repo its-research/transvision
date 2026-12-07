@@ -1,0 +1,40 @@
+{
+  "catalog_sha256": "6a42b4569dfb42d9d7edefc6fe3f9613d9af45743d0183df678b5382851f5e76",
+  "refs": {
+    "sample.json": {
+      "bytes": 3187,
+      "key": "ci-reference-revision-samples",
+      "sha256": "44f79d920c65e1a125b0028b330e57af14efffb4d9f5f7c6be2b3bf790bfcd1f",
+      "task": "31be3a524b6c4db6ba141849aa8f0d54"
+    },
+    "unit26.tar.gz": {
+      "bytes": 831086047,
+      "key": "unit26-archive",
+      "sha256": "d7165b57b468af10c2fa238aab2fde6583c9f295042c317d4d6744097b0ed2ea",
+      "task": "4e6ffd6bf30d418c968467d2b3955f37"
+    },
+    "unit8.tar.gz": {
+      "bytes": 770034193,
+      "key": "complete-unit-archive",
+      "sha256": "4af385aeec4f7295337773ddf874ae244931f236f3b19265eb025956c9666b32",
+      "task": "a9f94137b0554685ae3a1aed21f0b013"
+    }
+  },
+  "registration": {
+    "eligible_workers": [
+      "10.100.34.18-A100:gpu0,1,2,3",
+      "10.100.34.18-A100:gpu4,5,6,7"
+    ],
+    "parent": "5afe0055118b48eda302b5f1a64e0569",
+    "queue": "GPU4-A100",
+    "queue_id": "9350f33af13a448da8339eb7bea52fdf",
+    "source_sha256": "75dfee1bcb86c6a81b43a41ab20c59fa6f87082c3638aba74e97f6846642800f",
+    "task": "110e64e4b533471681eb3a31d5061950",
+    "unit62_route": "ssh216-cpu16",
+    "unit68_route": "ssh216-charge8",
+    "units": [
+      8,
+      26
+    ]
+  }
+}

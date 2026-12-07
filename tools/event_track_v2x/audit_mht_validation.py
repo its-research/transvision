@@ -65,7 +65,7 @@ class Ledger:
         self.beam = {0: Branch((), digest(['persistent-forest-root', sequence]), 0.)}
         self.previous_decision = -1
 
-    def append(self, audit, decision):
+    def append(self, audit, decision, *, native_arrivals=None):
         start = len(self.rows); stop = audit['observation_count']
         if type(stop) is not int or stop < start or audit['new_observations'] != stop-start:
             raise ValueError('observation prefix coverage differs')
@@ -77,11 +77,17 @@ class Ledger:
                 raise ValueError('missing raw observation')
             node, source, frame, state, arrival, score, raw, sha = record
             value = json.loads(raw)
+            causal = self.previous_decision < arrival <= decision
+            if native_arrivals is not None:
+                # Native V2V can schedule a new source exactly at the previous
+                # deadline. The pinned event must explicitly name that source.
+                causal = (self.previous_decision <= arrival <= decision
+                          and native_arrivals.get((source, frame)) == arrival)
             if (hashlib.sha256(raw).hexdigest() != sha or value['sequence_id'] != self.sequence
                     or value['node']['node_id'] != node or value['node']['source_id'] != source
                     or value['node']['frame_id'] != frame or value['state_us'] != state
                     or value['node']['arrival_us'] != arrival or value['score'] != score
-                    or not self.previous_decision < arrival <= decision
+                    or not causal
                     or max(state, value['node']['information_us']) > arrival):
                 raise ValueError('raw observation identity or causal arrival differs')
             row = self.db.execute('SELECT p,w FROM potentials WHERE i=? ORDER BY p', (i,)).fetchall()
@@ -229,8 +235,8 @@ class Ledger:
             raise ValueError('output IDs, raw-score lifecycle or class scope differs')
 
 
-def inspect_sequence(path, sequence, head, records, config):
-    """Records are (schedule row, prediction, tracking wrapper, frame timing)."""
+def inspect_sequence(path, sequence, head, records, config, *, native_schedule=False):
+    """Audit the ledger with legacy SPD rows or explicitly bound native rows."""
     with closing(sqlite3.connect(Path(path).absolute().as_uri()+'?mode=ro',uri=True)) as db:
         db.execute('PRAGMA query_only=ON')
         meta = {k:json.loads(v) for k,v in db.execute('SELECT k,v FROM meta')}
@@ -240,17 +246,27 @@ def inspect_sequence(path, sequence, head, records, config):
             raise ValueError('sealed MHT database schema or configuration differs')
         ledger = Ledger(db,sequence,config); counts = Counter(); previous = previous_audit = '0'*64
         factor_stream = hashlib.sha256(); latencies = []; frame_latencies = []
+        seen_deliveries = set()
         stored = db.execute('SELECT ordinal,event_id,prediction,audit FROM events ORDER BY ordinal')
         for ordinal,(record,saved) in enumerate(zip_longest(records,stored)):
             if record is None or saved is None or any(v is None for v in record):
                 raise ValueError('database and replay stream coverage differs')
-            row,prediction,wrapper,timing = record; a = wrapper['tracking']; reference = row['box_reference_timestamp_us']
-            key = sequence,row['vehicle_frame'],reference,reference+100000
-            if type(reference) is not int or key[3] <= ledger.previous_decision:
+            row,prediction,wrapper,timing = record; a = wrapper['tracking']
+            if native_schedule:
+                reference = row['reference_us']
+                key = sequence,row['frame_id'],reference,row['decision_us']
+                event_id = row['event_id']
+            else:
+                reference = row['box_reference_timestamp_us']
+                key = sequence,row['vehicle_frame'],reference,reference+100000
+                event_id = key[1]
+            if (type(reference) is not int or type(key[3]) is not int
+                    or key[3] != reference+100000 or key[3] <= ledger.previous_decision):
                 raise ValueError('nonmonotonic causal decision clock')
             actual_key = lambda v:(v['sequence_id'],v['frame_id'],v['box_reference_timestamp_us'],v['decision_timestamp_us'])
             if (row['sequence_id'] != sequence or actual_key(prediction) != key or actual_key(timing) != key
-                    or (a['sequence_id'],a['event_id']) != key[:2] or saved[:2] != (ordinal,key[1])
+                    or (a['sequence_id'],a['event_id']) != (sequence,event_id)
+                    or saved[:2] != (ordinal,event_id)
                     or json.loads(saved[2]) != prediction or json.loads(saved[3]) != a):
                 raise ValueError('database event, published stream or causal clock differs')
             if (prediction['previous_commit_sha256'] != previous or prediction['commit_sha256'] !=
@@ -266,7 +282,26 @@ def inspect_sequence(path, sequence, head, records, config):
                                              normalized_weights_are_complete_posterior=False)
                     or 'eta_upper' in a or 'log_partition_upper' in a):
                 raise ValueError('irreversible MHT algorithm or risk declaration differs')
-            start,stop = ledger.append(a,key[3]); cursor = start; generated = solves = 0; slots = set()
+            arrivals = None
+            if native_schedule:
+                arrivals, fresh = {}, []
+                source_ids = {'vehicle-side': 0, 'infrastructure-side': 1}
+                for d in row['deliveries']:
+                    slot = source_ids[d['side']],d['frame_id']
+                    if d['sequence_id'] != sequence or not 0 <= d['arrival_us'] <= key[3]:
+                        raise ValueError('native MHT delivery schedule differs')
+                    if slot not in seen_deliveries:
+                        if d['arrival_us'] < ledger.previous_decision:
+                            raise ValueError('new native MHT delivery predates the preceding decision')
+                        arrivals[slot] = d['arrival_us']
+                        seen_deliveries.add(slot)
+                        fresh.append(d)
+                ingestion = a['cache_ingestion']
+                if (sorted(map(native.canonical,fresh)) != sorted(map(native.canonical,ingestion['new_deliveries']))
+                        or ingestion['gt_model_inputs'] is not False):
+                    raise ValueError('native MHT delivery audit differs from schedule')
+            start,stop = ledger.append(a,key[3],native_arrivals=arrivals)
+            cursor = start; generated = solves = 0; slots = set()
             for index,scan in enumerate(a['scans']):
                 slot = scan['source'],scan['frame']
                 if slot in slots: raise ValueError('interleaved repeated source scan')
@@ -283,7 +318,7 @@ def inspect_sequence(path, sequence, head, records, config):
             if not (math.isfinite(x) and math.isfinite(y) and 0 <= x <= y): raise ValueError('invalid latency')
             latencies.append(x); frame_latencies.append(y)
             previous,previous_audit = prediction['commit_sha256'],digest(a)
-            factor_stream.update(native.canonical([sequence,key[1],a['factor_rows_sha256']])+b'\n')
+            factor_stream.update(native.canonical([sequence,event_id,a['factor_rows_sha256']])+b'\n')
             counts.update(frames=1,observations=stop-start,assignment_solves=solves,generated_candidates=generated,
                           output_boxes=len(prediction['predictions']))
         if (not counts['frames'] or counts['frames'] != head['frames'] or previous != head['prediction_sha256']

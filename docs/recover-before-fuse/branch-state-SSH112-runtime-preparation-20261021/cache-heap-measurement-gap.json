@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-10-21T16:12:26.107382+00:00",
+  "measurement_source_sha256": "8354dfd2d976a296f19406c24bb13d0bdefedf57578304f35fcaa0ea119dc16e",
+  "existing_heap_walk_supports": [
+    "dict",
+    "list",
+    "tuple"
+  ],
+  "domain_object_dict_walk_supported": false,
+  "numpy_array_ownership_walk_supported": false,
+  "existing_937462904_bytes_scope": "decoded prediction/audit input JSON only",
+  "raw_detection_cache_heap_measured": false,
+  "reason": "Existing probe does not instantiate frozen RawIdentityDetection and heap walker does not visit arbitrary object __dict__; cannot reuse its number as raw cache size",
+  "required_next_measurement": "Linux frozen RawIdentityDetection construction and ndarray-aware object ownership accounting, separately from Torch/runtime/transaction peak",
+  "workload_admitted": false
+}

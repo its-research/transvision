@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-10-21T16:16:59.629629+08:00",
+  "task": "dd343428c89e4f80acf68b3c501043ff",
+  "status": "in_progress",
+  "artifacts": [
+    "full-output-input-admission",
+    "full-output-job",
+    "optimized-bundle"
+  ],
+  "latest": [
+    {
+      "stage": "fresh_state:0093:states",
+      "completed": 91771,
+      "unit": "verified_states",
+      "rank": 0,
+      "timestamp": 1792570617234
+    },
+    {
+      "stage": "optimized_fresh_chunk",
+      "states": 91771,
+      "total_states": 131251,
+      "workers": 8,
+      "wall_seconds": 260.6019623740576,
+      "cpu_seconds": 1941.7078864289997,
+      "timestamp": 1792570617234
+    }
+  ],
+  "resumed_wait_turns": 3,
+  "blocking_condition": "Full46 terminal artifact readback cannot start before existing audit produces final reports; other downstream gates remain unchanged.",
+  "teacher_accessed_or_modified": false
+}

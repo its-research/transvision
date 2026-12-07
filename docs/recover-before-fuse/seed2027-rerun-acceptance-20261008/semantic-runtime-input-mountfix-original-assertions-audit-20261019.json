@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-10-19T04:56:01.413541+00:00",
+  "driver_sha256": "06fc3b18417c54169a327e69e2b6d5fafdd800445696d786c0d67b152adb0b2f",
+  "local_statement_count": 26,
+  "omitted_network_statements": [
+    "gate_task = Task.get_task(task_id=og['task_id'])",
+    "assert str(gate_task.status) == 'completed'",
+    "for k, a in og['registered_artifacts'].items():\n    assert gate_task.artifacts[k].hash == a['sha256'] and gate_task.artifacts[k].size == a['bytes']"
+  ],
+  "local_assertions_passed": false,
+  "error": {
+    "type": "FileNotFoundError",
+    "message": "[Errno 2] No such file or directory: '/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/semantic-runtime-input-mountfix-package-20261019/frozen/rbf-independent-exclusive-forest-structure-recovery-v1-20261002/check_oracle.py'"
+  },
+  "hashed_package_paths": [
+    "frozen/rbf-independent-exclusive-forest-structure-recovery-v1-20261002/causal.py",
+    "frozen/rbf-independent-exclusive-forest-structure-recovery-v1-20261002/check_oracle.py",
+    "frozen/rbf-independent-exclusive-forest-structure-recovery-v1-20261002/oracle.py"
+  ],
+  "scope": "Original local software assertions executed against packaged gate receipts and packaged frozen sources only; namespace rebound locally",
+  "cloud_status_revalidated": false,
+  "Linux_runtime_verified": false,
+  "CacheAdmission_verified": false,
+  "scientific_acceptance": false
+}

@@ -1,0 +1,105 @@
+{
+  "created_at": "2026-10-21T00:42:00.247725+00:00",
+  "task_id": "dd9cbfd2406542beab010b77533856b1",
+  "status": "queued",
+  "plan": {
+    "assets": {
+      "source-archive": {
+        "sha256": "b0cd8f9352277b5946e93413add46fa40661b945af147c145a9d85d4415b966a",
+        "bytes": 96260
+      },
+      "source-manifest": {
+        "sha256": "f25e2e4d251589b0eb1dfe27388cd9b71c7b79b7bac06bdb5015e6157b182339",
+        "bytes": 19718
+      },
+      "input-preparation": {
+        "sha256": "d8f4f8aa540ec0ad021439190cff3043be8081479cea2699d735e05d21e862a8",
+        "bytes": 1115
+      },
+      "input-members": {
+        "sha256": "d5c4e24285366dc0230b79ac4ef3ca9a11aad0e1508b27083a2936b2ba129234",
+        "bytes": 16270303
+      },
+      "input-sidecars": {
+        "sha256": "1680083fde391f5269bcede529b2eece4d9a858492ffe074a04f70c1b5679d6d",
+        "bytes": 6980757
+      }
+    },
+    "cache_archive": {
+      "bytes": 2998909715,
+      "key": "cache-v2",
+      "sha256": "59793528a4db4b92f3b7f646596ea6253732717f4231374acd90c532c0a1d8f1",
+      "task": "0c939db517b24128b8b442c425bdb39e"
+    },
+    "source_bytes": 389169,
+    "restored_input_bytes": 3096849673,
+    "metadata_bytes": 23368153,
+    "expected_GPU_UUIDs": [
+      "GPU-4c2f5864-985f-a768-63f4-8e018a8722fb",
+      "GPU-decfb0b5-3433-6a46-d51f-e3e295928133",
+      "GPU-fb345e2e-e231-9037-fbd3-ba0218db9997",
+      "GPU-fca4bf43-c561-4454-5a83-74680cf58784"
+    ],
+    "expected_binding": {
+      "seed": 2027,
+      "cache_admission_sha256": "9334e364c50c72b62a5c26b2e5ea151faebc6780b8f427bbad8cda3ebd10faa4",
+      "cache_manifest_sha256": "2c0616ca9c29f50a8936373aa42753c0f69add2d844198190af8d5e9b9a2b968",
+      "checkpoint_sha256": "d8e0232501883401c70e66b3742ea1a1630f1405ed6faa28e800afbdabe84a3c",
+      "schedule_sha256": "3440542d0fb6b7c52a6b97a886a888ab5acca73ab1b73a37139e1c49b37c6c25",
+      "independently_admitted_forward_sha256": "7848d6f477cbd805823a085eabfb3aec9ee288a970729ead7fbd483f60aa7e55",
+      "original_frozen_runtime_source_sha256": "038fa8118c9540d91073fbb8bf594fb6abefe8347f13bb69dfb006d27fcfda03",
+      "final_model_sha256": "026e46047d8c92d2fccbbcc9017ba362f7047cbe40b88ec85b91a9ac15d113b6",
+      "original_model_sha256": "1a904b316a0a3d8d16b22aab0463813b0df2396928b71646215a491dd625d35d",
+      "index_sha256": "93e7e3849dfdce2814c9a22510575dade16efd7a2fd5c6569f5074f0e3550816",
+      "training_byte_proof_sha256": "077e7519cfa1464eff1f3b67d40c3835f7ac4a43b52011d5c6a84d6e030f1720",
+      "forward_byte_proof_sha256": "8b148dadbd787b9e23635dde1ac6c8cb5620194a492c41ee3312d8015fdd123e",
+      "full_NN_numeric_completion_sha256": "7848d6f477cbd805823a085eabfb3aec9ee288a970729ead7fbd483f60aa7e55",
+      "rows": 225177,
+      "original_cache_and_row_protocol_unchanged": true,
+      "old_model_full_forest_acceptance_inherited": false,
+      "full_forest_accepted": false,
+      "upstream_cache_original_forward_admission_retained": true
+    },
+    "checkpoint_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-all-class-final-refit-independent-byte-freeze-v1-20261004/seed2027/checkpoint",
+    "scope": "Full original input and four-process source/runtime admission only; no output numerical or semantic checks",
+    "source_sha256": "83a970315baa10c923326fb5a4688cc330db3cafc5672d20d7e9d6bf393f10e3",
+    "scientific_acceptance": false
+  },
+  "expected_worker": "10.100.34.18-A100:gpu4,5,6,7",
+  "queue_id": "9350f33af13a448da8339eb7bea52fdf",
+  "capacity": {
+    "checked_at": "2026-10-21T00:42:21.024211+00:00",
+    "overlapping_workers": [
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "age_seconds": 16.694975
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "age_seconds": 7.187859
+      }
+    ]
+  },
+  "actual_CPU_admission_passed": false,
+  "scientific_acceptance": false,
+  "automatic_retry_allowed": false,
+  "retry_authority": {
+    "approved_once": true,
+    "answer": "\u6279\u51c6 CPU \u8f93\u5165\u51c6\u5165\u91cd\u8dd1\u4e00\u6b21",
+    "question_item_id": "call_a36c89464f6c474cb8983cf29a9bf079",
+    "previous_failed_task": "a0dfca28f231495393494f99ce94fe8a",
+    "source_sha256": "83a970315baa10c923326fb5a4688cc330db3cafc5672d20d7e9d6bf393f10e3",
+    "recorded_at": "2026-10-21T00:41:57.446634+00:00",
+    "scope": "full original inputs and four-process CPU runtime admission only",
+    "automatic_further_retry": false
+  },
+  "previous_failed_task_preserved": "a0dfca28f231495393494f99ce94fe8a",
+  "uploaded_assets": [
+    "source-archive",
+    "source-manifest",
+    "input-preparation",
+    "input-members",
+    "input-sidecars"
+  ],
+  "enqueued_at": "2026-10-21T00:42:21.202811+00:00"
+}

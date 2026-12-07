@@ -1,0 +1,91 @@
+{
+  "checked_at": "2026-10-21T11:39:52.933415+00:00",
+  "archive_path": "/Volumes/Data/test/recover-before-fuse/teacher3407-sequence-precollection-20261021/replay-rank0-sequence0000",
+  "database_member": {
+    "bytes": 2037329920,
+    "path": "sequence-0.sqlite",
+    "sha256": "17eb2633accb4afc7dd7088dff21c3a1a22490fb0c38e529435a68c029eb47bf"
+  },
+  "full_SQLite_member_SHA_verified": true,
+  "extraction_seconds": 13.193693207998876,
+  "queries": {
+    "witness_summary": {
+      "SQL": "SELECT count(*),coalesce(sum(raw_bytes),0),coalesce(sum(length(payload)),0) FROM priority_probe_witnesses",
+      "query_plan": [
+        [
+          3,
+          0,
+          216,
+          "SCAN priority_probe_witnesses"
+        ]
+      ],
+      "result": [
+        [
+          25381,
+          64080366258,
+          326200452
+        ]
+      ],
+      "samples": [
+        {
+          "repetition": 0,
+          "wall_seconds": 3.431085374992108,
+          "CPU_seconds": 0.12148000000000003
+        },
+        {
+          "repetition": 1,
+          "wall_seconds": 0.012067415998899378,
+          "CPU_seconds": 0.012005999999999961
+        },
+        {
+          "repetition": 2,
+          "wall_seconds": 0.011601416001212783,
+          "CPU_seconds": 0.011552999999999702
+        }
+      ],
+      "median_wall_seconds": 0.012067415998899378
+    },
+    "chunk_summary": {
+      "SQL": "SELECT count(*),coalesce(sum(length(payload)),0) FROM priority_witness_chunks",
+      "query_plan": [
+        [
+          3,
+          0,
+          215,
+          "SCAN priority_witness_chunks"
+        ]
+      ],
+      "result": [
+        [
+          107905,
+          64155031
+        ]
+      ],
+      "samples": [
+        {
+          "repetition": 0,
+          "wall_seconds": 0.9321847499959404,
+          "CPU_seconds": 0.039511000000000074
+        },
+        {
+          "repetition": 1,
+          "wall_seconds": 0.019047250010771677,
+          "CPU_seconds": 0.0105069999999996
+        },
+        {
+          "repetition": 2,
+          "wall_seconds": 0.008624291003798135,
+          "CPU_seconds": 0.008572999999999276
+        }
+      ],
+      "median_wall_seconds": 0.019047250010771677
+    }
+  },
+  "CPU_environment": "local macOS SQLite read-only storage query measurement",
+  "sqlite_version": "3.50.4",
+  "cache_state": "not controlled; extraction warms OS cache; no cold-cache claim",
+  "scope": "terminal sequence0000 database only; not A100 performance, not full event bottleneck attribution",
+  "queries_per_event_established": false,
+  "teacher_modified": false,
+  "scientific_acceptance": false
+}

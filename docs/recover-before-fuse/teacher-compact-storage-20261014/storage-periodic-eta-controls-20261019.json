@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-10-19T01:16:45.454622+00:00",
+  "kind": "periodic_integrity_stage_observation_candidate",
+  "controls_passed": 16,
+  "new_controls": 5,
+  "files": {
+    "periodic_storage_eta_candidate.py": "7b473ba78239377e099d7f5b4e4171b365709cc73c9c608fbe370363668863fb",
+    "test_periodic_storage_eta_candidate.py": "d553805f4ecc7b6c77da19c62d5ff1e22ba99ef1f9524472ee4a5295356c0123",
+    "compact_verified_pages_eta_candidate.py": "fd4730b38d3ac6a2fe446c20666660d549574b2cc4d94aacd3344e4bfc2c3aee"
+  },
+  "verified_locally": [
+    "Blocked work emits periodic observations without incrementing completed work",
+    "Unknown SQLite integrity total remains unknown ETA",
+    "Original failure is propagated",
+    "Log sink failure cannot produce successful stage exit",
+    "Incomplete bounded work cannot be reported completed",
+    "Reporting thread terminates on normal and exceptional exit"
+  ],
+  "scope": "Local Python controls; not full real SQLite/VFS acceptance or Linux resource admission",
+  "deployment_ready": false,
+  "remaining": [
+    "Full SHA blocked-read periodic observation integration",
+    "Integrity work estimation remains unresolved",
+    "Compaction, independent decoder and sealing ETA integration",
+    "Conditional wall guard and full Linux entry qualification"
+  ],
+  "remote_mutation": false,
+  "new_attempt_started": false,
+  "scientific_acceptance": false
+}

@@ -1,0 +1,40 @@
+{
+  "at": "2026-10-30T13:31:56.226353+08:00",
+  "evidence_time": "2026-10-30T13:26:55.056877+08:00",
+  "sequence": "0002",
+  "scope": "teacher3407 Mac five-scope supplement, not teacher1337 or remote3090 target lane",
+  "latest_actual_progress": [
+    {
+      "sequence": "0002",
+      "progress": {
+        "at": "2026-10-30T13:22:57.920479+08:00",
+        "sequence_id": "0002",
+        "stage": "fresh_state",
+        "wall_seconds": 7539.564746040967,
+        "CPU_seconds": 29265.567302,
+        "progress": {
+          "sequence": "0002",
+          "component": 78,
+          "states": 83212,
+          "events": 0,
+          "predictions": 0,
+          "max_abs_error": 7.566391957425367e-12
+        }
+      }
+    }
+  ],
+  "component_catalog_total": 135,
+  "components_after_last_logged_completed": 57,
+  "progress_is_component_end_not_current_internal_counter": true,
+  "native_stack_receipt": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/local0002-native-stack-readonly-20261030T131955/read-only-sample-receipt.json",
+    "bytes": 1336,
+    "sha256": "ef22f4f982905b0d20c266180048fa378a4ba09cc5cf736dfbd9793a3474265d"
+  },
+  "sample_scope": "1 second, 10ms sampling interval; not full-run runtime attribution",
+  "finding": "Main thread repeatedly SQLite indexed query/fetch and Python processing; sampled BLAS worker threads condition-waiting. No BLAS busy-spin shown by this sample.",
+  "fresh_state_or_action_completion_proven": false,
+  "new_qualified_sequences": 0,
+  "unchanged_tolerances": true,
+  "signals_or_task_changes": 0
+}

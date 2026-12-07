@@ -1,0 +1,116 @@
+{
+  "task_id": "1714cad60fa64529a0822b21e907e404",
+  "worker": "ubuntu26-2:gpu4,5,6,7",
+  "started_UTC": "2026-11-04T05:59:31.137846+00:00",
+  "passed": false,
+  "model_executed": false,
+  "dataset_executed": false,
+  "actual_four_GPU_model_qualified": false,
+  "full_training_admitted": false,
+  "teacher_modified": false,
+  "automatic_retry": false,
+  "stages": [
+    "saved_SHA_and_members:frozen-runtime.tar.gz",
+    "saved_SHA_and_members:python-base-libraries.tar.gz",
+    "saved_SHA_and_members:public-native-build-prerequisites.tar.gz"
+  ],
+  "resources": {
+    "mount": {
+      "target": "/clearml_agent_cache",
+      "source": "/dev/mapper/ubuntu--vg-ssd--lv[/.clearml/cache]",
+      "fstype": "ext4"
+    },
+    "GPU_UUIDs": [
+      "GPU-74c7ba00-1d65-9039-988c-45116d2bdf68",
+      "GPU-fe2b9c44-2d5b-7767-9f4a-fbcf430e20bb",
+      "GPU-af7d1583-f687-75c5-b5de-b63f1a114a75",
+      "GPU-aa47bd10-e273-6056-6ce0-b49771e204fc"
+    ],
+    "initial_cache_free": 5601926426624,
+    "initial_system_free": 5601926426624
+  },
+  "component_sources": {
+    "check_logical_count_table.py": {
+      "bytes": 4332,
+      "sha256": "7ff9252070fcc93e30d695affa8e2ff18294bfe22712bfcfd9bb7ed4e450225b"
+    },
+    "check_logical_loader_pair.py": {
+      "bytes": 3195,
+      "sha256": "7af9ae6bca8e00b27172ea0bf3211fa229b7bf82155477c1332a5eaa9b19d741"
+    },
+    "check_torch_logical_state_bank.py": {
+      "bytes": 8631,
+      "sha256": "51d09af11b8b512198dea902696c310c56053de2266f8a30bbf10eacd424aa8e"
+    },
+    "component-manifest.json": {
+      "bytes": 1347,
+      "sha256": "ec836328cc9c03b9084f9c33ccd194ea9f2374a9e2731447bdfd42ec8b4c630e"
+    },
+    "inspect_runtime_archive.py": {
+      "bytes": 3355,
+      "sha256": "9c7af068f3ac6db5d1fc5de114fc1a2d3433726c4ed6f783d5df18d2d373be7d"
+    },
+    "logical_count_table.py": {
+      "bytes": 4181,
+      "sha256": "59da52963591799845a27b6c99c91248a5c28279dd1e8ea38195ca5ce4323317"
+    },
+    "logical_loader_pair.py": {
+      "bytes": 1919,
+      "sha256": "9f06bb8d4805742ab1dd0a6660429d6834062133d5545a4996c310558055b255"
+    },
+    "logical_state_bank.py": {
+      "bytes": 3344,
+      "sha256": "8d21522ab34cda4887d81eba8484f089c1dc847fa2c4f9840f8c5f54c0809e04"
+    },
+    "run_original_runtime_components.py": {
+      "bytes": 6161,
+      "sha256": "019b8f1e9f20af52c398138421c710dd313047bd06087ecd59eb6cca7a80937e"
+    }
+  },
+  "assets": [
+    {
+      "name": "frozen-runtime.tar.gz",
+      "bytes": 2392552132,
+      "sha256": "e27c561ee6ff083a6834ee8ded2632f74cbf7bb12ed92040adac35fddf22b2a7",
+      "member_count": 36316,
+      "regular_payload_bytes": 5000393398
+    },
+    {
+      "name": "python-base-libraries.tar.gz",
+      "bytes": 53072125,
+      "sha256": "0b55237da5fb0a30ea987717c82fc81f85df223a80bd2380de0e46613b73654b",
+      "member_count": 1657,
+      "regular_payload_bytes": 139285580
+    },
+    {
+      "name": "public-native-build-prerequisites.tar.gz",
+      "bytes": 1357245,
+      "sha256": "f575ef3795b06cc670009879348a3563ee8bdc789e97ae12ffdb8d7c6d5ea727",
+      "member_count": 156,
+      "regular_payload_bytes": 3952568
+    }
+  ],
+  "duplicate_count": 985,
+  "duplicate_digest": "b753e0c88eec912945c70967a1fd2435b7e9be56840f2b7ddca4f8d6fe3fa249",
+  "component_exit_code": 1,
+  "error_type": "ValueError",
+  "error": "original-runtime components failed; no retry",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/original_runtime_components_bootstrap.py\", line 295, in main\n    need(child.returncode == 0, 'original-runtime components failed; no retry')\n  File \"/root/.clearml/venvs-builds/code/original_runtime_components_bootstrap.py\", line 34, in need\n    raise ValueError(message)\nValueError: original-runtime components failed; no retry\n",
+  "finished_UTC": "2026-11-04T06:01:59.948437+00:00",
+  "wall_seconds": 148.81062761880457,
+  "owned_directory_retained": "/clearml_agent_cache/rbf-fourcard-components-1714cad60fa64529a0822b21e907e404",
+  "registered_small_files": {
+    "components.stdout": {
+      "bytes": 176,
+      "sha256": "34bc350f51fedd2587a1ccd528d050c1173ac757e974ac88efe083deaac21da5"
+    },
+    "components.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "component-results/runtime-components-result.json": {
+      "bytes": 2165,
+      "sha256": "c5d15e63b059486cecf2bcd818462720ea0030e31b8054edf807e84d64fd8170"
+    }
+  }
+}

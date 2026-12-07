@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-10-16T00:58:25.103977+00:00",
+  "status": "fixed_window_admission_synthetic_gain_and_twelve_Linux_controls_passed",
+  "candidate_sha256": "c6d31a102671e3d48bb21dbe1c8cf0c0fced53a05a8f9b79ce061e9ef50e923a",
+  "fixed_policy": {
+    "member_relative_window_bytes": 4194304,
+    "window_modulus": 4,
+    "admitted_phase": 0,
+    "chooses_scientific_rows_or_events": false,
+    "skipped_offers_still_validate_header_extent_and_payload": true
+  },
+  "synthetic_pressure_result": {
+    "cache_file_cap_bytes": 2097152,
+    "baseline_integrity_seconds": 2.6208792570978403,
+    "candidate_integrity_seconds": 2.162840405944735,
+    "integrity_time_reduction_fraction": 0.17476533873609368,
+    "baseline_integrity_range_bytes": 606861152,
+    "candidate_integrity_range_bytes": 539752288,
+    "baseline_hits": 0,
+    "candidate_hits": 502,
+    "baseline_evictions": 2959,
+    "candidate_evictions": 0,
+    "all_integrity_and_two_full_row_passes_equal": true,
+    "ABBA_trials": 4
+  },
+  "Linux_controls_passed": 12,
+  "retained_software_fixture_failure": {
+    "root": "/home/lbin/rbf-window-admission-controls-20261016",
+    "error": "four new controls could not create default temporary directory in read-only container",
+    "fixed_only_temp_directory_in_separate_v2_test_fixture": true
+  },
+  "full_storage_entry_qualified": false,
+  "production_prefix_qualified": false,
+  "multiple_layouts_qualified": false,
+  "scientific_acceptance": false,
+  "real_input_retried": false,
+  "real_retry_candidate_ready": false,
+  "next_safe_action": "Combine fixed-window admission with qualified sequential-SHA class in an isolated exact candidate; run original full-entry and dependency-prefix controls, then check another synthetic layout and bounded transfer-delay sensitivity.",
+  "ETA_seconds": null,
+  "evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/window-admission-cache-profile-readback-20261016/readback-summary.json",
+      "sha256": "74f1e70126ccc293eaa3ae696fde657f9303d32db98b8b186196852b46cef6d4"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/window-admission-controls-v2-readback-20261016/readback-summary.json",
+      "sha256": "ef811ac03b86fbf04092d91a684c9e382222298885b42d03459e954da61890f2"
+    }
+  ]
+}

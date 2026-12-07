@@ -1,0 +1,71 @@
+{
+  "at": "2026-10-27T00:33:23.114714+08:00",
+  "tasks": [
+    {
+      "task": "cf529ba944c04448bb371e1b45a98a7c",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "artifacts": [
+        "resource-admission"
+      ],
+      "samples": [
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0000",
+          "wall_seconds": 8580.092812661082,
+          "CPU_seconds": 8579.29
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0001",
+          "wall_seconds": 8580.253021787386,
+          "CPU_seconds": 8578.039999999999
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0004",
+          "wall_seconds": 8580.090781860054,
+          "CPU_seconds": 8577.720000000001
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0002",
+          "wall_seconds": 8520.092366182711,
+          "CPU_seconds": 8518.92
+        }
+      ]
+    },
+    {
+      "task": "b2542cbe4eba4a1aa8f54768d1ecd991",
+      "status": "in_progress",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "artifacts": [
+        "complete-unit-resource",
+        "nominal-original-path-readback",
+        "original-row-device-0",
+        "original-row-device-1",
+        "original-row-device-2",
+        "original-row-device-3",
+        "runtime-admission-result"
+      ],
+      "samples": [
+        {
+          "phase": "complete_original_sequence_running",
+          "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_0",
+          "wall_seconds": 21421.62385122478,
+          "process_CPU_seconds": 21426.13,
+          "output_bytes": 2246409657
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-A100-storage-readiness-20261026.json": "22ee58e71d4cadc1c4220a2c1406b120e46b4d9b10180212db3f1ee32d877b83",
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/forest2027-current-routing-readiness-20261026.json": "482319d2902c568a9056af86486aebc1b39991fba92315f7e3f7403fe8f10d68",
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-a100-numeric-migration-20261026/numeric-submission.json": "6cdb975feb6138384f6c55dff156e9da81555375b1808356484978ef7b82694b"
+  },
+  "mainforest_routing_v2_prepared_only": true,
+  "mainforest_once_retry_approval_pending": true,
+  "112_excluded": true,
+  "full_A_K_complete": false
+}

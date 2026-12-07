@@ -1,0 +1,82 @@
+{
+  "checked_at": "2026-10-15T14:21:09.309290+00:00",
+  "status": "failed_at_original_four_hour_deadline",
+  "container_id": "e2d228ee2476fbc0992969e37c82de52afc47f2becd4ef7b63b88975622d357f",
+  "container_exit_code": 1,
+  "container_running": false,
+  "supervisor_alive": false,
+  "guard_alive": false,
+  "runtime_seconds": 14400.148693084717,
+  "shutdown_after_deadline_seconds": 0.14869308471679688,
+  "guard_action": "stopped_at_original_wall",
+  "supervisor_outcome": "deadline_reached",
+  "reported_outer_error_type": "ZranError",
+  "explicit_inner_error": "TimeoutError: original four-hour storage qualification wall reached",
+  "source_operation_at_terminal": "PRAGMA integrity_check via APSW read-only VFS -> gzip range read -> socket receive",
+  "original_archive_corruption_proven": false,
+  "container_OOMKilled": false,
+  "last_completed_phase": {
+    "stage": "original_member_full_SHA_complete",
+    "sha256": "39440f7fe89882b6180e30a72d6262f32972779bd0990b8937f2c2e278213e3f",
+    "observed_at": 1792061926.9472082,
+    "memory_current_bytes": 429805568
+  },
+  "last_successful_range_transport_counter_bytes": 1102737347999,
+  "range_bytes_include_repeated_fetches": true,
+  "output_files": [
+    {
+      "name": "job-terminal.json",
+      "bytes": 144
+    }
+  ],
+  "compact_output_created": false,
+  "host_free_bytes": 56432218112,
+  "readback_records": {
+    "qualification-contract.json": {
+      "bytes": 6522,
+      "sha256": "7a25836394a71eadb4cb3967d03eb2a06c37c8b5b959d7159d7a07ac98e2fb69"
+    },
+    "supervision/input-admission.json": {
+      "bytes": 245,
+      "sha256": "e32d450eeecb51b9bee85842c39066a418fce4412e92f60842340267af59c7ec"
+    },
+    "supervision/policy.json": {
+      "bytes": 712,
+      "sha256": "b047f6b54203d40352b225606bcd06762a8be3145d35018ff9ed57bb2f108c91"
+    },
+    "supervision/guard/watch-start.json": {
+      "bytes": 493,
+      "sha256": "5020d2751a4a2f5643fecbe715d2a9a8000a697f5586ced458634c878dc2077e"
+    },
+    "supervision/guard/terminal.json": {
+      "bytes": 750,
+      "sha256": "f46cb4edee22cd5df35f7f0ed491577ba1f39aeba613e3adb5f541888cfc2525"
+    },
+    "supervision/supervisor-terminal.json": {
+      "bytes": 602,
+      "sha256": "aa48d6bb4f98ed9129fc83903e56a883e445ef95d906e0c72bf127cf951e9346"
+    },
+    "supervision/container.log": {
+      "bytes": 176658,
+      "sha256": "3c309fc0a7410d841cc16e798073dccac06a680994e00118d9bd7f9597d74a17"
+    },
+    "supervision/guard.log": {
+      "bytes": 681,
+      "sha256": "2a2381b7e84d7f20370e891cfdec20e39d7d77e35858a19f6334d77df02327e9"
+    },
+    "output/job-terminal.json": {
+      "bytes": 144,
+      "sha256": "ea7efbfacad4066aede623a572896b5b06c337ad0695572e7dc7c7cc4773c8a7"
+    }
+  },
+  "original_archive_or_70GB_source_database_saved": false,
+  "failed_scene_and_prior_failures_preserved": true,
+  "experiment_restarted": false,
+  "new_failure_retry_authorized": false,
+  "storage_qualified": false,
+  "teacher_numeric_qualified": false,
+  "full_cohort_qualified": false,
+  "scientific_acceptance": false,
+  "full_A_K_complete": false,
+  "next_action": "diagnose and qualify an equivalent lower-I/O transport using bounded software controls before proposing any new full failed-member retry; preserve full source integrity and original resource gates"
+}

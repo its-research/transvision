@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-10-15T05:57:53.393815+00:00",
+  "status": "failed",
+  "cause_evidence": "explicit original4-hour CPU wall TimeoutError in frozen numeric runner",
+  "terminal": {
+    "returncode": 1,
+    "container_name": "rbf-teacher-sequence0010-numeric-20261015",
+    "contract_sha256": "64853d34dc2efb1b13f15b6ee621e2ce1e1469f275a6acc70264b36b50a237d5",
+    "scientific_acceptance": false,
+    "ended_at": 1792043812.8615417
+  },
+  "supervisor_proc_exists": false,
+  "source_and_log_sha256": {
+    "supervisor-terminal.json": "611bb1ebba52a7a77cab6c732190d77c829acd8bd2c9af9a5cccf9383b3cdde9",
+    "progress.log": "43b10db2488f6ff3fecb023ad96107d994980302a448ddf460df6021bb637e5b",
+    "run_sequence0010_frozen_numeric.py": "0c20435784586811e549b9d9c0945c3d7d533379c6c56a8b958677d360f22974"
+  },
+  "latest_logged_trajectory_completed_events": 75,
+  "trajectory_total_events": 124,
+  "failed_stack_location": "trajectory.py witness(record probe_witness before_sha256) -> json.loads(data) -> deadline handler",
+  "stack_at_deadline_does_not_establish_dominant_cost": true,
+  "sequence_numeric_passed": false,
+  "full_teacher_targets_accepted": false,
+  "automatic_retry": false,
+  "resource_caps_unchanged": true,
+  "failed_remote_results_preserved": true,
+  "next": "diagnose repeated witness decoding/parsing cost and construct exact bounded optimization proposal; do not auto retry frozen failure"
+}

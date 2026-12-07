@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-28T20:39:23.186720+08:00",
+  "historical_event_timestamp": "2026-10-11T08:27:33.787Z",
+  "historical_log": "/Users/lbin/.codex/sessions/2026/10/06/rollout-2026-10-06T23-18-44-01a111cb-b0ad-75f3-8d89-06ddd8840680.jsonl",
+  "historical_line": 89901,
+  "historical_event_line_sha256": "dcf898e340abd6383d5132765c0978aa5e2dfe3fd3e0af70a932578c14d1a269",
+  "recovered_file": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/recovered-original-sidecar-builder-20261011.py",
+  "sha256": "64bf0a67de5be2c3ea809491ac6252babf1c35c18cc9e9bc99d9d5ba087487f8",
+  "matches_registered_builder_sha256": true,
+  "original_expression": "np.linalg.inv(pose['source_to_world']).tolist()",
+  "historical_interpreter": "/private/tmp/rbf-independent-evaluator-20261011-v1/bin/python",
+  "historical_explicit_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "current_comparison_expression": "np.dot(np.linalg.inv(original), np.eye(4))",
+  "original_runtime_currently_exists": false,
+  "root_cause_proven": false,
+  "numeric_execution": false,
+  "original_sidecars_modified": false,
+  "next_step": "Prepare split comparison of direct inverse versus author identity multiplication and historical runtime; keep exact criterion and all negative results."
+}

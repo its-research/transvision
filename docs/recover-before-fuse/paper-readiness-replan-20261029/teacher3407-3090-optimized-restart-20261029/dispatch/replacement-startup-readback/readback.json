@@ -1,0 +1,423 @@
+{
+  "at": "2026-10-29T22:30:26.702543+08:00",
+  "task_id": "18abed2123c14d63ac411ec7ea6ba611",
+  "records": {
+    "attempt": {
+      "file": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/replacement-startup-readback/attempt.json",
+        "bytes": 2506,
+        "sha256": "4d5ea7119895dcc4a8a85d8e16bf4add46395a318aad5ced2761f0bdc498aa89"
+      },
+      "value": {
+        "started_epoch": 1793284107.8916485,
+        "task_id": "18abed2123c14d63ac411ec7ea6ba611",
+        "mode": "remaining45",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "frozen_image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+        "authorization": {
+          "CUDA_disabled": true,
+          "automatic_retry": false,
+          "bootstrap_sha256": "711b05277b6b5f48e8a1358176a71678f89740a79ceecb34160cd1f7b9020262",
+          "candidate_manifest_sha256": "235690ce3e619606add1c7ebd8a09f8d2e107e321f53e9d0e0829943891d0120",
+          "candidate_overlay_sha256": "b951174d097f987d870bff55a8cc6f5938a9ea5052477b7a2b6fd6c29e7d0014",
+          "direct_authorization_sha256": "cec12d258d9ddeae7d26bcda20291b929f026bc81a6b694e7ddcce0795fbb858",
+          "eligible_workers": [
+            "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7"
+          ],
+          "execution_count": 1,
+          "expected_host_uuid_by_minor": {
+            "0": "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda",
+            "1": "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+            "2": "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157",
+            "3": "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6",
+            "4": "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+            "5": "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+            "6": "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+            "7": "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2"
+          },
+          "factor_ATOL_RTOL": [
+            0.0001,
+            0.0001
+          ],
+          "factor_atol": 0.0001,
+          "factor_rtol": 0.0001,
+          "frozen_image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+          "kind": "teacher3407_optimized_one_execution_authorization_v1",
+          "local_pair_prerequisite_sha256": "b220bf6ee93d894f2940953daf17a8d64680b3eb6e206b46cc04ab29de890640",
+          "mode": "remaining45",
+          "old_task": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+          "parallel_sequences": 8,
+          "physical_identity_basis": "device_minor",
+          "physical_identity_source_sha256": "d661506b5a95c84ab29f9af1624ca5ef798990267be6da6f4a3484d7ffa9f2bb",
+          "resource_contract": {
+            "min_available_CPU": 8,
+            "min_available_RAM_bytes": 68719476736,
+            "min_free_disk_bytes": 751619276800,
+            "per_sequence_BLAS_threads": 1,
+            "teacher_reserve_bytes": 454501766510
+          },
+          "semantic_ATOL_RTOL": [
+            1e-08,
+            1e-08
+          ],
+          "semantic_atol": 1e-08,
+          "semantic_rtol": 1e-08,
+          "source_input_unchanged": true
+        },
+        "automatic_retry": false,
+        "cleanup": false
+      }
+    },
+    "resource-admission": {
+      "file": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/replacement-startup-readback/resource-admission.json",
+        "bytes": 3970,
+        "sha256": "31085d389be9b92d60134c5ff6826c96d96b211fc2739af6d8357149d7c5b19f"
+      },
+      "value": {
+        "purpose": "independent_teacher_numeric",
+        "resource_admission_passed": true,
+        "input_manifest_sha256": "235690ce3e619606add1c7ebd8a09f8d2e107e321f53e9d0e0829943891d0120",
+        "CUDA_disabled": true,
+        "CPU_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ],
+        "reserved_shared_disk_bytes": 454501766510,
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "physical_GPU_UUIDs": [
+          "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2",
+          "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+          "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+          "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6",
+          "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+          "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+          "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda",
+          "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157"
+        ],
+        "host_GPU_UUID_by_minor": {
+          "7": "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2",
+          "6": "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+          "5": "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+          "4": "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+          "3": "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6",
+          "2": "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157",
+          "1": "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+          "0": "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda"
+        },
+        "physical_identity": {
+          "basis": "device_minor",
+          "expected_host_uuid_by_minor": {
+            "0": "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda",
+            "1": "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+            "2": "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157",
+            "3": "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6",
+            "4": "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+            "5": "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+            "6": "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+            "7": "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2"
+          },
+          "observed_proc_device_minor_uuid": {
+            "7": "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2",
+            "6": "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+            "5": "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+            "4": "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+            "3": "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6",
+            "2": "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157",
+            "1": "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+            "0": "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda"
+          },
+          "visible_UUIDs": [
+            "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2",
+            "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+            "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+            "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6",
+            "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+            "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+            "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda",
+            "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157"
+          ],
+          "inventory_index_assumed_equal_to_device_minor": false
+        },
+        "parallel_sequences": 8,
+        "numpy": "1.26.4",
+        "work_free_bytes": 3402591543296,
+        "available_RAM": 263618027520,
+        "all_retained_sequence_bytes": 125169878481,
+        "missing_archive_bytes": 27296987756,
+        "eight_concurrent_input_peak_bytes": 39847164324,
+        "all_retained_runtime_bytes": 15315525,
+        "required_free_bytes": 751619276800,
+        "cleanup": false
+      }
+    },
+    "source-reuse-inventory": {
+      "file": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/replacement-startup-readback/source-reuse-inventory.json",
+        "bytes": 4554,
+        "sha256": "b1375faa8fdcac925ec0f37a82ae8043200dff5b95af617854a52d9ea4e14bbc"
+      },
+      "value": {
+        "old_root": "/clearml_agent_cache/teacher-full46-independent-8c007e2ab4a84fc0985ddbf0cfedf94b",
+        "registered_input_package": {
+          "path": "/clearml_agent_cache/teacher-full46-independent-8c007e2ab4a84fc0985ddbf0cfedf94b/inputs.tar",
+          "bytes": 38287360,
+          "sha256": "b39feb297d004c178077d46e67f3d3622f9b418c4969c345de71f9caf24a28be"
+        },
+        "reused_archives": [
+          {
+            "sequence": "0000",
+            "path": "/clearml_agent_cache/teacher-full46-independent-8c007e2ab4a84fc0985ddbf0cfedf94b/archives/75f081a82a3a4d4eb115437c2e27e69c/replay-rank0-sequence0000.tar.gz",
+            "bytes": 1099420966,
+            "sha256": "e235780bc5c3373568c42e48294128a442fcc176026a815d163367c47187ce9b"
+          },
+          {
+            "sequence": "0001",
+            "path": "/clearml_agent_cache/teacher-full46-independent-8c007e2ab4a84fc0985ddbf0cfedf94b/archives/75f081a82a3a4d4eb115437c2e27e69c/replay-rank1-sequence0001.tar.gz",
+            "bytes": 786691318,
+            "sha256": "7e3098bb22ad07a45ef1b4eaa55b25207beaa6c0c643761579c602af339fdad1"
+          },
+          {
+            "sequence": "0002",
+            "path": "/clearml_agent_cache/teacher-full46-independent-8c007e2ab4a84fc0985ddbf0cfedf94b/archives/75f081a82a3a4d4eb115437c2e27e69c/replay-rank2-sequence0002.tar.gz",
+            "bytes": 4257924487,
+            "sha256": "3063f7285838d642529a961fba0133735369e4730ceb7ae050c5449ba888545d"
+          },
+          {
+            "sequence": "0004",
+            "path": "/clearml_agent_cache/teacher-full46-independent-8c007e2ab4a84fc0985ddbf0cfedf94b/archives/75f081a82a3a4d4eb115437c2e27e69c/replay-rank3-sequence0004.tar.gz",
+            "bytes": 982783809,
+            "sha256": "93e0397f35c6512c5ed785c1433caa1ed5a4a75e45c7ebf89aa13a9430cbde6c"
+          }
+        ],
+        "small_evidence": [
+          {
+            "source": {
+              "path": "/clearml_agent_cache/teacher-full46-independent-8c007e2ab4a84fc0985ddbf0cfedf94b/0000.log",
+              "bytes": 1503,
+              "sha256": "1a4d144372ac89f6ce3f490027e7fb4d05495eb811bc13faac2deb4510b04524"
+            },
+            "copy": {
+              "path": "/clearml_agent_cache/teacher-jumps-once-18abed2123c14d63ac411ec7ea6ba611/preserved-small-evidence/0000.log",
+              "bytes": 1503,
+              "sha256": "1a4d144372ac89f6ce3f490027e7fb4d05495eb811bc13faac2deb4510b04524"
+            },
+            "numerical_reuse": false
+          },
+          {
+            "source": {
+              "path": "/clearml_agent_cache/teacher-full46-independent-8c007e2ab4a84fc0985ddbf0cfedf94b/0001.log",
+              "bytes": 1503,
+              "sha256": "8cbc7729a8f609de7de1373cf94e794ff8abd2c0fa61af94048a49eabdf8d64b"
+            },
+            "copy": {
+              "path": "/clearml_agent_cache/teacher-jumps-once-18abed2123c14d63ac411ec7ea6ba611/preserved-small-evidence/0001.log",
+              "bytes": 1503,
+              "sha256": "8cbc7729a8f609de7de1373cf94e794ff8abd2c0fa61af94048a49eabdf8d64b"
+            },
+            "numerical_reuse": false
+          },
+          {
+            "source": {
+              "path": "/clearml_agent_cache/teacher-full46-independent-8c007e2ab4a84fc0985ddbf0cfedf94b/0002.log",
+              "bytes": 2256,
+              "sha256": "e9ee3f4cd42c8e63e7c1e53eab3e5b0c1e38680f805e508aa8f3bbddecd18017"
+            },
+            "copy": {
+              "path": "/clearml_agent_cache/teacher-jumps-once-18abed2123c14d63ac411ec7ea6ba611/preserved-small-evidence/0002.log",
+              "bytes": 2256,
+              "sha256": "e9ee3f4cd42c8e63e7c1e53eab3e5b0c1e38680f805e508aa8f3bbddecd18017"
+            },
+            "numerical_reuse": false
+          },
+          {
+            "source": {
+              "path": "/clearml_agent_cache/teacher-full46-independent-8c007e2ab4a84fc0985ddbf0cfedf94b/0004.log",
+              "bytes": 2491,
+              "sha256": "57e9710b9c5668bec2acb76d115baedf055df11cad89b0ac3ed6f2b91126f33e"
+            },
+            "copy": {
+              "path": "/clearml_agent_cache/teacher-jumps-once-18abed2123c14d63ac411ec7ea6ba611/preserved-small-evidence/0004.log",
+              "bytes": 2491,
+              "sha256": "57e9710b9c5668bec2acb76d115baedf055df11cad89b0ac3ed6f2b91126f33e"
+            },
+            "numerical_reuse": false
+          },
+          {
+            "source": {
+              "path": "/clearml_agent_cache/teacher-full46-independent-8c007e2ab4a84fc0985ddbf0cfedf94b/resource-admission.json",
+              "bytes": 1775,
+              "sha256": "b573a595b41acd3b7847ecdcea60f856883f401cd7c7f4cafb850d5d45fe6c94"
+            },
+            "copy": {
+              "path": "/clearml_agent_cache/teacher-jumps-once-18abed2123c14d63ac411ec7ea6ba611/preserved-small-evidence/resource-admission.json",
+              "bytes": 1775,
+              "sha256": "b573a595b41acd3b7847ecdcea60f856883f401cd7c7f4cafb850d5d45fe6c94"
+            },
+            "numerical_reuse": false
+          }
+        ],
+        "unregistered_outputs_numerically_reused": false,
+        "old_root_written": false,
+        "cleanup": false
+      }
+    },
+    "predecessor-preservation": {
+      "file": {
+        "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/replacement-startup-readback/predecessor-preservation.json",
+        "bytes": 2328,
+        "sha256": "d4953704919ce9011748a486a51ef947651b212510f520f5a02684af67d72da1"
+      },
+      "value": {
+        "automatic_retry": false,
+        "complete_logs_preserved": true,
+        "kind": "teacher3407_predecessor_two_snapshot_preservation_v1",
+        "linux_qualification": {
+          "key": "linux-full0087-qualified",
+          "receipt": {
+            "bytes": 2001,
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/linux-qualification-readback.json",
+            "sha256": "dcd158895b64625e978217a5b6a742fbbeeb577e5630af13c0f83f9f145eef82"
+          },
+          "report": {
+            "bytes": 1769,
+            "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/linux-qualification-artifacts/linux-full0087-qualified.artifact",
+            "sha256": "a9076e4eb39e82c6e873cbb240fda056319266da0796ba397008ae6070afa88b"
+          },
+          "task_id": "7e68c2d8dffe44dea5e14537a0c9f391",
+          "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/teacher3407-teacher3407-jumps-once-20261029-qualify.7e68c2d8dffe44dea5e14537a0c9f391/artifacts/linux-full0087-qualified/linux-full0087-qualified.json"
+        },
+        "old_task": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+        "old_task_id": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+        "old_task_stopped": true,
+        "post_stop": {
+          "bytes": 3445,
+          "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/old-task-preservation/after-stop/snapshot-complete.json",
+          "sha256": "e7158b7f6d085f0a98b2f008ec819e628a52171c752f086aab3488dbfb1b2b27"
+        },
+        "pre_stop": {
+          "bytes": 3481,
+          "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/old-task-preservation/before-stop/snapshot-complete.json",
+          "sha256": "b565fe9d197fd3209dc9d273271fd6ec9cd57f7099033cf01938bbbc94b72f70"
+        },
+        "predecessor_terminal_status": "stopped",
+        "registered_evidence_preserved": true,
+        "stop_requested_under_direct_user_authority": true,
+        "task_id": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+        "unregistered_workdir_fully_archived": false
+      }
+    }
+  },
+  "full_SHA_readback": true,
+  "numeric_acceptance": false
+}

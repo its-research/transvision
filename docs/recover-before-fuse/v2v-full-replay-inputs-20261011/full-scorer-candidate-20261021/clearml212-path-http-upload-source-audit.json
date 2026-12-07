@@ -1,0 +1,31 @@
+{
+  "version": "2.1.2",
+  "url": "https://files.pythonhosted.org/packages/8a/e0/e8adcfdb69e44de8f854defc1de91ffe102c73563a31d62233cbe17cfed6/clearml-2.1.2-py2.py3-none-any.whl",
+  "sha256": "0f6aa44d03339ea18c3904e6c01ff7286782bf0dd054d8879efd3b622e5b712d",
+  "checked_at": "2026-10-21T02:49:53.911185+00:00",
+  "scope": "Static audit of frozen ClearML 2.1.2 Path artifact HTTP synchronous upload",
+  "source_files": {
+    "artifacts.py": "e8c61fc85d7bd52376e64367ba0db6845eb88741d7a75445be9919df87a389b7",
+    "manager.py": "c85d705e32e2a50c9f1100d7f0b6cd555b9ac18b7b54927f853c5227b4193fad",
+    "cache.py": "bea8be07454fbfbfe4f181740d14598512eef9eca3e544c9059423bdc798c9c0",
+    "helper.py": "bf1756eab655f4cd83eb72d9c664977d1db0a407d0a2cc0a606316d08351e7e8"
+  },
+  "call_chain": [
+    "Artifacts Path file preserves original local_filename",
+    "StorageManager.upload_file delegates to CacheManager",
+    "CacheManager.upload_file forwards original path to StorageHelper",
+    "StorageHelper._upload_from_file forwards file_path to HTTP driver",
+    "HTTP driver opens file rb and passes stream to MultipartEncoder"
+  ],
+  "finding": "No second local archive copy is created on this inspected synchronous Path HTTP upload path.",
+  "additional_local_upload_archive_copies_in_inspected_path": 0,
+  "remote_installed_source_SHA_verified": false,
+  "remote_runtime_upload_observed": false,
+  "resource_admitted": false,
+  "scope_exclusions": [
+    "Server-side file-service storage",
+    "Multipart dependency behavior not dynamically measured",
+    "Remote installed SDK bytes not yet attested",
+    "Other upload types or URI schemes"
+  ]
+}

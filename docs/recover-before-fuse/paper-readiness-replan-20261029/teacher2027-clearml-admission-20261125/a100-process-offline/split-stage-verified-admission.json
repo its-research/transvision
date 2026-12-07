@@ -1,0 +1,49 @@
+{
+  "observed_at": "2026-11-25T22:12:09+08:00",
+  "scope": "split-stage synthetic admission and independent external artifact readback",
+  "verified": {
+    "staged_oracle": {
+      "task": "00c2ff1dbc6b4c74aa738ca48498f71a",
+      "status": "completed",
+      "artifact": "oracle-preparation",
+      "bytes": 1737,
+      "artifact_sha256": "dab8604c0128b5a3ecd091d11a0ee3d31a3d2626ea6a37703c1895506167ad70",
+      "entry_sha256": "782047e61d08d6ae0456bf652378980faf68050edbbfd4c91c516c8c9d894ae9"
+    },
+    "staged_bindings": {
+      "task": "5d2133a250ea4ec68294527c88db9d49",
+      "status": "completed",
+      "artifact": "full-bindings",
+      "bytes": 1927,
+      "artifact_sha256": "9907bd7c74227644f1e5e3435321a6afa706f786dc295a99770115c41e62ffdb",
+      "entry_sha256": "a96a2155f57d12aca43f7055ccdd09013c50f339db356b0166ec3a70247318d3"
+    },
+    "split_gate": {
+      "task": "d05b6bfdb6774452bb979dd1afface9b",
+      "status": "completed",
+      "artifact": "admission",
+      "bytes": 7988,
+      "artifact_sha256": "9c4de088335d18ae0f67f795799bc0812403302d6a78ba6a600ac3fb33268260",
+      "entry_sha256": "cf965f8a26f6effed0359f6d7959a83f0e3ebfe78303c8cc991e9bd824f2d209"
+    },
+    "external_reader": {
+      "task": "c76ed6d8104a43959f7c5c2e028f260a",
+      "status": "completed",
+      "artifact": "independent-admission-readback",
+      "bytes": 3726,
+      "artifact_sha256": "3b1ba5b89e5e770f14a6ec417e654bf62fe4e3be6c6fef5fe4eed4b255e32477",
+      "entry_sha256": "b59b5814c03818a2b37b41d674028e2e6c4bc1292368c80ec5a4bebe6b0d9295"
+    }
+  },
+  "production_readback_task": "c35355c6bba948168081b6c00cc35e96",
+  "production_byte_readback_sequences": 46,
+  "production_numerical_sequences_passed": 0,
+  "synthetic_prep_exit": 0,
+  "synthetic_actual_child_wait": 0,
+  "synthetic_negative_child_wait": 37,
+  "sealed_scientific_stage": "CPU / NumPy / SQLite, no socket creation in child or descendants",
+  "witness_sha256": "d4a2b3d62aa8ff6c711ca569691373d90878630aecdc21e5bb11f664c2563e5a",
+  "physical_worker": "10.100.34.18-A100:gpu4,5,6,7",
+  "observed_other_run": "30394bff2b934de39901ea67c96eb187",
+  "qualified_index_updated": false
+}

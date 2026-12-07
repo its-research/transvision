@@ -1,0 +1,251 @@
+{
+  "checked_at": "2026-10-21T20:06:32.698674+08:00",
+  "scope": "Two first-frame CI components on SSH112 with frozen source and identical full numeric inputs. No full replay or model forward.",
+  "evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/M3-CI-readonly-diagnostic-112-result-20261021.json",
+      "sha256": "2c98a1c8a1ed9e1e645f2c78092760a362ce3190da53d1286750dd7f7452f5ce"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/M3-CI-thread2-readonly-result-20261021T200519.json",
+      "sha256": "404d8306fa1cf243dd39e43c96d083294f49f6bfd5aedd20396c4642b84fd401"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/M3-CI-thread16-readonly-result-20261021T200538.json",
+      "sha256": "1b8f8024f998374342e37060b54abc53258b9f77d866ca5f14687ae80f8d6dbe"
+    }
+  ],
+  "controlled_inputs_exact": true,
+  "varied_setting": "OPENBLAS_NUM_THREADS=1,2,16; torch/OMP/MKL remain1; both NumPy and SciPy OpenBLAS pools follow the setting. CI algebra uses NumPy.",
+  "results": [
+    {
+      "OpenBLAS_threads": 1,
+      "component": 1,
+      "partner": 2,
+      "matches_original": true,
+      "matches_recent_failed_replay": false,
+      "output": {
+        "mean": [
+          2682.210981919465,
+          1690.9059016025153,
+          20.440718864060464,
+          4.468417115203795,
+          1.9407532728871808,
+          1.6922804793025443,
+          -1.3770089028254642,
+          2.9526335593447834,
+          7.440378143066599
+        ],
+        "position_covariance_upper": [
+          0.19964632854808398,
+          0.041303194025899645,
+          0.0006971071997732541,
+          0.164869635585435,
+          -9.593913569922683e-05,
+          0.05486522894789059
+        ],
+        "covariance_trace": 15.474239472623358,
+        "covariance_sha256": "3bb2537035f9dbb3dd6b7e9afcbce2b9a8b33c27ca4c9b77371fe11ab29ef849"
+      },
+      "changed_intermediates_vs_one_thread": []
+    },
+    {
+      "OpenBLAS_threads": 1,
+      "component": 2,
+      "partner": 46,
+      "matches_original": true,
+      "matches_recent_failed_replay": false,
+      "output": {
+        "mean": [
+          2685.0065310751875,
+          1696.1428499439946,
+          20.527826943184603,
+          4.7575301857728265,
+          1.9709616209376537,
+          1.777433665033907,
+          -1.2886475071962522,
+          0.9311292874892024,
+          7.334321007704721
+        ],
+        "position_covariance_upper": [
+          0.19964632854998468,
+          0.041303194024183275,
+          0.0006971072007866134,
+          0.16486963558694145,
+          -9.59391364532915e-05,
+          0.05486522894783377
+        ],
+        "covariance_trace": 15.474239460722513,
+        "covariance_sha256": "25424b5af5a33369d38283d9f19cc7606d3370838aa626bb2f52dc7458adf9af"
+      },
+      "changed_intermediates_vs_one_thread": []
+    },
+    {
+      "OpenBLAS_threads": 2,
+      "component": 1,
+      "partner": 2,
+      "matches_original": false,
+      "matches_recent_failed_replay": false,
+      "output": {
+        "mean": [
+          2682.2109819194666,
+          1690.9059016025155,
+          20.440718864060468,
+          4.4684171152037635,
+          1.9407532728871781,
+          1.6922804793025488,
+          -1.377008902825473,
+          2.952633559344801,
+          7.440378143066371
+        ],
+        "position_covariance_upper": [
+          0.19964632854808406,
+          0.041303194025899645,
+          0.0006971071997732546,
+          0.164869635585435,
+          -9.593913569922678e-05,
+          0.054865228947890594
+        ],
+        "covariance_trace": 15.474239472623356,
+        "covariance_sha256": "bcac8aece5d8e5362319a8a84b1f6133f0301c917ba7a65da9ea17538a57c012"
+      },
+      "changed_intermediates_vs_one_thread": [
+        "information_first",
+        "information_second",
+        "information",
+        "inverse_information",
+        "rhs",
+        "result_mean",
+        "result_covariance"
+      ]
+    },
+    {
+      "OpenBLAS_threads": 2,
+      "component": 2,
+      "partner": 46,
+      "matches_original": false,
+      "matches_recent_failed_replay": false,
+      "output": {
+        "mean": [
+          2685.006531075188,
+          1696.1428499439944,
+          20.527826943184603,
+          4.7575301857728025,
+          1.970961620937654,
+          1.777433665033903,
+          -1.2886475071962487,
+          0.931129287488452,
+          7.334321007704733
+        ],
+        "position_covariance_upper": [
+          0.19964632854998468,
+          0.04130319402418327,
+          0.0006971072007866134,
+          0.16486963558694143,
+          -9.593913645329154e-05,
+          0.05486522894783377
+        ],
+        "covariance_trace": 15.474239460722515,
+        "covariance_sha256": "5db9c28e38fa16e084503ca2cc69ddb90e4c90648ab94240aa40ea9b97729fc6"
+      },
+      "changed_intermediates_vs_one_thread": [
+        "information_first",
+        "information_second",
+        "information",
+        "inverse_information",
+        "rhs",
+        "result_mean",
+        "result_covariance"
+      ]
+    },
+    {
+      "OpenBLAS_threads": 16,
+      "component": 1,
+      "partner": 2,
+      "matches_original": false,
+      "matches_recent_failed_replay": true,
+      "output": {
+        "mean": [
+          2682.210981919466,
+          1690.9059016025158,
+          20.440718864060464,
+          4.468417115203772,
+          1.940753272887176,
+          1.6922804793025428,
+          -1.3770089028254695,
+          2.9526335593443997,
+          7.440378143066772
+        ],
+        "position_covariance_upper": [
+          0.199646328548084,
+          0.04130319402589963,
+          0.0006971071997732543,
+          0.164869635585435,
+          -9.593913569922691e-05,
+          0.054865228947890594
+        ],
+        "covariance_trace": 15.474239472623356,
+        "covariance_sha256": "8654b9b448e2d98ad3b9a5728e4c490d0b27407c25ea52f32537a4a553a86acc"
+      },
+      "changed_intermediates_vs_one_thread": [
+        "information_first",
+        "information_second",
+        "information",
+        "inverse_information",
+        "rhs",
+        "result_mean",
+        "result_covariance"
+      ]
+    },
+    {
+      "OpenBLAS_threads": 16,
+      "component": 2,
+      "partner": 46,
+      "matches_original": false,
+      "matches_recent_failed_replay": true,
+      "output": {
+        "mean": [
+          2685.006531075188,
+          1696.1428499439944,
+          20.527826943184603,
+          4.757530185772798,
+          1.9709616209376528,
+          1.7774336650339035,
+          -1.2886475071962469,
+          0.9311292874885225,
+          7.3343210077050145
+        ],
+        "position_covariance_upper": [
+          0.19964632854998468,
+          0.04130319402418327,
+          0.0006971072007866134,
+          0.16486963558694143,
+          -9.593913645329154e-05,
+          0.05486522894783377
+        ],
+        "covariance_trace": 15.474239460722513,
+        "covariance_sha256": "f66113fe6282ffb64168716373ea7521abe190046b67825803bff1628b192c4c"
+      },
+      "changed_intermediates_vs_one_thread": [
+        "information_first",
+        "information_second",
+        "information",
+        "inverse_information",
+        "rhs",
+        "result_mean",
+        "result_covariance"
+      ]
+    }
+  ],
+  "conclusion": "One-thread CI matches original component records exactly; sixteen-thread CI matches the recent failed replay component records exactly; two-thread output matches neither. Changing BLAS threading is sufficient to reproduce this localized numerical divergence.",
+  "limits": [
+    "Actual OpenBLAS thread count of the historical original and failed full replay was not recorded and is not proven by these experiments.",
+    "This localized reproduction does not establish full3316-frame deterministic replay or scientific acceptance.",
+    "No tolerances, model, cache, original CI algorithm, live teacher or scorer were changed."
+  ],
+  "historical_environment_proven": false,
+  "full_replay_accepted": false,
+  "next_action": "Prepare a separately authorized full M3 replay with explicit one-thread BLAS environment and runtime threadpool receipts, keeping original plan/model/input/association/byte-level acceptance; retain all previous failures. Do not auto-retry the full replay.",
+  "same_script_source_versions_and_CPU_features": true,
+  "library_binding_scope": "Same reported library paths, versions and architecture; shared-library binaries were not independently SHA-read in this comparison."
+}

@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-10-27T07:07:27.004068+08:00",
+  "kind": "bounded_verified_wait_live_clearml_and_os_process",
+  "teacher_task": "cf529ba944c04448bb371e1b45a98a7c",
+  "teacher_status": "in_progress",
+  "teacher_worker": "10.100.34.18-A100:gpu0,1,2,3",
+  "teacher_artifacts": [
+    "resource-admission"
+  ],
+  "teacher_samples": [
+    {
+      "sequence": "0000",
+      "previous_cpu_seconds": 32038.72,
+      "current_cpu_seconds": 32218.72,
+      "cpu_increment_seconds": 180.0,
+      "wall_increment_seconds": 180.001970446668
+    },
+    {
+      "sequence": "0001",
+      "previous_cpu_seconds": 32037.38,
+      "current_cpu_seconds": 32217.38,
+      "cpu_increment_seconds": 180.0,
+      "wall_increment_seconds": 180.001630887855
+    },
+    {
+      "sequence": "0002",
+      "previous_cpu_seconds": 32038.0,
+      "current_cpu_seconds": 32158.0,
+      "cpu_increment_seconds": 120.0,
+      "wall_increment_seconds": 120.001342481933
+    },
+    {
+      "sequence": "0004",
+      "previous_cpu_seconds": 32037.02,
+      "current_cpu_seconds": 32217.0,
+      "cpu_increment_seconds": 179.98,
+      "wall_increment_seconds": 180.001836782321
+    }
+  ],
+  "teacher_full_numeric_reports_registered": 0,
+  "cpu_increase_is_not_numeric_acceptance": true,
+  "local_original_checker": {
+    "pid": 66103,
+    "present_in_os_process_table": true,
+    "previous_cpu_seconds": 62722.17,
+    "current_cpu_seconds": 63794.9,
+    "cpu_increment_seconds": 1072.73,
+    "latest_component": 302,
+    "latest_states": 319858,
+    "state_count_unchanged": true,
+    "state_report_exists": false,
+    "cpu_progress_does_not_prove_state_completion": true
+  },
+  "V2V_unit4_status": "failed",
+  "qualified_V2V_cases": 4,
+  "qualified_V2V_cases_required": 81,
+  "tasks_stopped_restarted_modified": false,
+  "new_retry_dispatched": false,
+  "next_action": "Collect and independently verify new teacher registered numeric reports when available; existing terminal collector not invoked because task remains live and no full reports registered. Retain failed V2V and pending retry gates.",
+  "full_A_K_complete": false
+}

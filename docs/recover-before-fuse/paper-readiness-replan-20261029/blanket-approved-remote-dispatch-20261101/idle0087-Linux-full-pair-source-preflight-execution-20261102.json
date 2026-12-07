@@ -1,0 +1,5 @@
+{
+  "SSH_exit": 0,
+  "stdout": "{\"at\": \"2026-11-02T04:20:35.138647+08:00\", \"exit\": 1, \"stdout\": \"\", \"stderr\": \"Traceback (most recent call last):\\n  File \\\"/prepare/preflight.py\\\", line 4, in <module>\\n    ref=m.sources();t=m.load('source_preflight_trajectory',m.SOURCE/'trajectory.py');runtime=m.blas_runtime();assert len(runtime['libraries'])==2\\n                                                                                             ^^^^^^^^^^^^^^^^\\n  File \\\"/prepare/compare_once.py\\\", line 127, in blas_runtime\\n    getter = getattr(ctypes.CDLL(str(path)), symbol)\\n                     ^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/usr/lib/python3.12/ctypes/__init__.py\\\", line 379, in __init__\\n    self._handle = _dlopen(self._name, mode)\\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^\\nOSError: libgfortran-040039e1.so.5.0.0: cannot open shared object file: No such file or directory\\n\", \"actual_numeric_pair_or_model_execution\": false}\n",
+  "stderr": ""
+}

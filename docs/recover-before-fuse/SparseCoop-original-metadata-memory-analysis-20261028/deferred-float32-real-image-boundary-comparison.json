@@ -1,0 +1,231 @@
+{
+  "at": "2026-10-28T17:42:54.213592+08:00",
+  "kind": "local_frozen_loader_resize_boundary_candidate_only",
+  "entry_sha256": "e465bba08caeccbb1dc60d23ccf69295aac010842be5d0cb53b568a1af25bd6b",
+  "source_manifest_sha256": "783f19020126ea1b6deaa623f0dba5b163858fba592e62fde5df7ca0a019508d",
+  "frozen_loader_sha256": "4881cda9912b866865649b60dade35f233f7f2a339d8718eed8e597109dd93f9",
+  "frozen_resize_sha256": "ba7d980380e459fe9074d9edc5ba721e5fb6a14d7f61c9237bd335ca780b1a2e",
+  "frozen_vehicle_config_sha256": "78b087a67297cb2ecffdfc95f21082d476a44a7250af150f49f34a798903ccc5",
+  "frozen_sampler_sha256": "876dbff61e373e0f3a410361349359de9dd6d49edf762af7554aafa25f02f5fd",
+  "input_archive_sha256": "c8197d15891730e4442874cc84cfe9061e726557189eb2663a13c479fc89a0a1",
+  "original_training_metadata_rechecked": true,
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "pillow": "12.3.0",
+  "source_edit": "Single loader if-condition: only defer float32 for uint8 input when aug_config is present.",
+  "sample_count": 6,
+  "samples": [
+    {
+      "side": "vehicle-side",
+      "sorted_metadata_index": 0,
+      "member": "images/vehicle-side/image/000009.jpg",
+      "member_sha256": "4d232d79ee971ce0a58854d86754d482aa32273896d3301f6ba496f354a0ddd7",
+      "member_bytes": 208245,
+      "decoded_shape": [
+        1080,
+        1920,
+        3
+      ],
+      "decoded_dtype": "uint8",
+      "augmentation": {
+        "resize": 0.52,
+        "crop": [
+          0,
+          0,
+          960,
+          544
+        ],
+        "flip": false,
+        "rotate": -5.4
+      },
+      "boundary_result_exact": true,
+      "original_intermediate_dtype": "float32",
+      "candidate_intermediate_dtype": "uint8",
+      "original_intermediate_bytes": 24883200,
+      "candidate_intermediate_bytes": 6220800,
+      "original_traced_peak_median_bytes": 43742797,
+      "candidate_traced_peak_median_bytes": 25083329,
+      "original_wall_median_seconds": 0.038793915999121964,
+      "candidate_wall_median_seconds": 0.03996208403259516
+    },
+    {
+      "side": "vehicle-side",
+      "sorted_metadata_index": 717,
+      "member": "images/vehicle-side/image/007437.jpg",
+      "member_sha256": "5b2aa6258a8a78ac264c43af6213654e6541be1ada4402605df13148ca2d4504",
+      "member_bytes": 160690,
+      "decoded_shape": [
+        1080,
+        1920,
+        3
+      ],
+      "decoded_dtype": "uint8",
+      "augmentation": {
+        "resize": 0.52,
+        "crop": [
+          0,
+          0,
+          960,
+          544
+        ],
+        "flip": true,
+        "rotate": 0
+      },
+      "boundary_result_exact": true,
+      "original_intermediate_dtype": "float32",
+      "candidate_intermediate_dtype": "uint8",
+      "original_intermediate_bytes": 24883200,
+      "candidate_intermediate_bytes": 6220800,
+      "original_traced_peak_median_bytes": 43743585,
+      "candidate_traced_peak_median_bytes": 25083838,
+      "original_wall_median_seconds": 0.04491191700799391,
+      "candidate_wall_median_seconds": 0.03885195899056271
+    },
+    {
+      "side": "vehicle-side",
+      "sorted_metadata_index": 1433,
+      "member": "images/vehicle-side/image/017304.jpg",
+      "member_sha256": "abac1148204f133dcc2a96910633dc652e706a8d738395eee949d5e82be308c9",
+      "member_bytes": 278474,
+      "decoded_shape": [
+        1080,
+        1920,
+        3
+      ],
+      "decoded_dtype": "uint8",
+      "augmentation": {
+        "resize": 0.52,
+        "crop": [
+          0,
+          0,
+          960,
+          544
+        ],
+        "flip": false,
+        "rotate": 5.4
+      },
+      "boundary_result_exact": true,
+      "original_intermediate_dtype": "float32",
+      "candidate_intermediate_dtype": "uint8",
+      "original_intermediate_bytes": 24883200,
+      "candidate_intermediate_bytes": 6220800,
+      "original_traced_peak_median_bytes": 43743209,
+      "candidate_traced_peak_median_bytes": 25083607,
+      "original_wall_median_seconds": 0.038800832990091294,
+      "candidate_wall_median_seconds": 0.03442920796805993
+    },
+    {
+      "side": "infrastructure-side",
+      "sorted_metadata_index": 0,
+      "member": "images/infrastructure-side/image/000000.jpg",
+      "member_sha256": "774a8b85add49eaea3a71de4e2bd0391257e6fe46c80962bb00a6a48ed0a543d",
+      "member_bytes": 296875,
+      "decoded_shape": [
+        1080,
+        1920,
+        3
+      ],
+      "decoded_dtype": "uint8",
+      "augmentation": {
+        "resize": 0.52,
+        "crop": [
+          0,
+          0,
+          960,
+          544
+        ],
+        "flip": true,
+        "rotate": -5.4
+      },
+      "boundary_result_exact": true,
+      "original_intermediate_dtype": "float32",
+      "candidate_intermediate_dtype": "uint8",
+      "original_intermediate_bytes": 24883200,
+      "candidate_intermediate_bytes": 6220800,
+      "original_traced_peak_median_bytes": 43743129,
+      "candidate_traced_peak_median_bytes": 25083406,
+      "original_wall_median_seconds": 0.039389832993038,
+      "candidate_wall_median_seconds": 0.037758000020403415
+    },
+    {
+      "side": "infrastructure-side",
+      "sorted_metadata_index": 760,
+      "member": "images/infrastructure-side/image/007638.jpg",
+      "member_sha256": "ce5cbb0df84d9f60c9f7bf8e1518a2c1450430e551de74f908f614a7da93104e",
+      "member_bytes": 264117,
+      "decoded_shape": [
+        1080,
+        1920,
+        3
+      ],
+      "decoded_dtype": "uint8",
+      "augmentation": {
+        "resize": 0.52,
+        "crop": [
+          0,
+          0,
+          960,
+          544
+        ],
+        "flip": false,
+        "rotate": 0
+      },
+      "boundary_result_exact": true,
+      "original_intermediate_dtype": "float32",
+      "candidate_intermediate_dtype": "uint8",
+      "original_intermediate_bytes": 24883200,
+      "candidate_intermediate_bytes": 6220800,
+      "original_traced_peak_median_bytes": 43743177,
+      "candidate_traced_peak_median_bytes": 25083575,
+      "original_wall_median_seconds": 0.038723375007975847,
+      "candidate_wall_median_seconds": 0.03415333398152143
+    },
+    {
+      "side": "infrastructure-side",
+      "sorted_metadata_index": 1520,
+      "member": "images/infrastructure-side/image/016252.jpg",
+      "member_sha256": "c7c2a33103805be77cf651e9f17cc1b204dd3d1d74cf2391dcff7a6170a79f02",
+      "member_bytes": 420014,
+      "decoded_shape": [
+        1080,
+        1920,
+        3
+      ],
+      "decoded_dtype": "uint8",
+      "augmentation": {
+        "resize": 0.52,
+        "crop": [
+          0,
+          0,
+          960,
+          544
+        ],
+        "flip": true,
+        "rotate": 5.4
+      },
+      "boundary_result_exact": true,
+      "original_intermediate_dtype": "float32",
+      "candidate_intermediate_dtype": "uint8",
+      "original_intermediate_bytes": 24883200,
+      "candidate_intermediate_bytes": 6220800,
+      "original_traced_peak_median_bytes": 43743016,
+      "candidate_traced_peak_median_bytes": 25083499,
+      "original_wall_median_seconds": 0.037778333004098386,
+      "candidate_wall_median_seconds": 0.03447191702434793
+    }
+  ],
+  "guarded_fallback_controls": [
+    "no_augmentation",
+    "non_uint8"
+  ],
+  "frozen_resize_output_and_metadata_exact_for_samples": true,
+  "numpy_and_python_random_state_unchanged": true,
+  "decoder_scope": "Both paths received the same Pillow-decoded RGB pixels; original mmcv/OpenCV decoding was not tested.",
+  "tracemalloc_scope": "Local Python/NumPy allocations, not Linux cgroup/PSS or peak of 192 workers.",
+  "queue_payload_unchanged": true,
+  "worker_prefetch_batch_and_model_unchanged": true,
+  "complete_training_pipeline_or_optimizer_step_parity_proven": false,
+  "Linux_original_runtime_parity_proven": false,
+  "OOM_fixed_or_training_admitted": false,
+  "patch_installed_or_remote_task_started": false
+}

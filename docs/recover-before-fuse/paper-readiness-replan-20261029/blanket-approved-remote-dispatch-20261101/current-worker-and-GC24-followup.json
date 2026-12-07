@@ -1,0 +1,106 @@
+{
+  "at": "2026-11-01T21:10:30.450487+08:00",
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 88,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 367190000
+      },
+      "last_activity_time": "2026-11-01T13:10:19.078656+00:00",
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "next_task": {
+            "id": "fdd46a65496440d592918546c23cd2c3",
+            "name": "ebike-fisheye-det-960-non-matmul-20261027"
+          },
+          "num_tasks": 1
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "task": null,
+      "last_activity_time": "2026-11-01T13:10:27.163503+00:00",
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": null,
+      "last_activity_time": "2026-11-01T13:10:00.434213+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-11-01T13:10:29.005298+00:00",
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "8dd3bf0dcf064ac8b9e77606f80fd542",
+        "last_iteration": 0,
+        "name": "SparseCoop fused versus fork GC24worker Linux pipeline control once 20261030",
+        "running_time": 313000
+      },
+      "last_activity_time": "2026-11-01T13:10:25.418724+00:00",
+      "queues": [
+        {
+          "id": "9f096a047a6c426fae3650186aebd8ff",
+          "name": "GPU8-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 95,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 455397000
+      },
+      "last_activity_time": "2026-11-01T13:10:22.385620+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "GC24": {
+    "status": "in_progress",
+    "last_worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+    "artifacts": [],
+    "logs": [
+      "Err:1 http://archive.ubuntu.com/ubuntu noble InRelease\n  Temporary failure resolving 'archive.ubuntu.com'\n0% [Working]\n",
+      "0% [Working]\n"
+    ]
+  },
+  "changes_to_existing_tasks": 0
+}

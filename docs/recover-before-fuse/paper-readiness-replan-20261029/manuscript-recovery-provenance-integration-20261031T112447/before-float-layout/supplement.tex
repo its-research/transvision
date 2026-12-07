@@ -1,0 +1,239 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\input{preamble}
+\begin{document}
+\title{Recover Before Fuse: Supplementary Proofs and Experiment Contract}
+\author{Anonymous research draft}
+\maketitle
+\noindent This supplement accompanies a research draft in the CVPR 2017 layout. It contains mathematical derivations, a proposed online procedure, evidence boundaries, and pending experiments. It does not report completed full-method validation.
+
+\section{Assumptions and Boundary Cases}
+The latent state $S=(H,X)$ has a common measurable space under the true posterior $\pi$ and model posterior $\rho$. The finite candidate model need not contain every true identity history. All actions belong to the same finite set $\mathcal D$, historical outputs are fixed, and $0\leq\ell(a,S)\leq L$. A retained event $A$ is determined before the next evidence item is observed. Re-selecting a new retained set after seeing the evidence is a different event and must not be substituted into the old-set amplification formula.
+
+For evidence likelihood $g_y\geq0$, require a positive finite evidence normalizer. If $\eta=0$, an absolutely continuous Bayes update cannot create mass in the omitted set. If $\eta=1$, the retained conditional posterior is undefined. If $u=0$ but $\eta v>0$, the updated omitted mass equals one and the finite-ratio result is inapplicable. A zero evidence normalizer is a model inconsistency, not permission to normalize arbitrary scores.
+
+For multiple observations $y_1,\ldots,y_t$, the update uses their joint conditional likelihood. Factoring it as $\prod_i p(y_i\mid S,\mathcal F_d)$ requires conditional independence. Shared pose or clock uncertainty and retransmissions violate a naive independence assumption. Marginalizing uncertain times also requires a joint time--identity model; multiplying separate time and identity marginals is not generally equivalent.
+
+\section{Complete Approximation-Error Proof}
+\begin{lemma}
+For $0\leq f\leq L$ and $\mathrm{TV}(P,Q)=\sup_E|P(E)-Q(E)|$,
+\begin{equation}
+ |\mathbb E_P f-\mathbb E_Q f|\leq L\,\mathrm{TV}(P,Q).
+\end{equation}
+\end{lemma}
+\begin{proof}
+The layer-cake identity gives $\mathbb E_Pf=\int_0^L P(f>t)\,dt$. Subtract the analogous expression under $Q$, take absolute values, and bound the integrand by TV.
+\end{proof}
+Suppose $\mathrm{TV}(\widetilde q,q)\leq\epsilon$ and $\widetilde a$ is $\delta$-optimal under $\widetilde q$. For $a_q\in\arg\min R_q$,
+\begin{align}
+R_q(\widetilde a)-R_q(a_q)
+&=[R_q(\widetilde a)-R_{\widetilde q}(\widetilde a)]\nonumber\\
+&\quad+[R_{\widetilde q}(\widetilde a)-R_{\widetilde q}(a_q)]\nonumber\\
+&\quad+[R_{\widetilde q}(a_q)-R_q(a_q)]\nonumber\\
+&\leq 2L\epsilon+\delta.
+\end{align}
+Let $\rho=(1-\eta)q+\eta r$ and $a_\rho\in\arg\min R_\rho$. Because $R_q(a_q)\leq R_q(a_\rho)$,
+\begin{equation}
+R_\rho(\widetilde a)-R_\rho(a_\rho)
+\leq (1-\eta)(2L\epsilon+\delta)+L\eta.
+\end{equation}
+For $a_\pi\in\arg\min R_\pi$ and $\mathrm{TV}(\rho,\pi)\leq\zeta$, add and subtract the model risks of $\widetilde a$, $a_\rho$, and $a_\pi$. The model-optimality term $R_\rho(a_\rho)-R_\rho(a_\pi)$ is nonpositive; the two distribution-transfer terms are at most $L\zeta$ each. Thus
+\begin{equation}
+\mathrm{Regret}_\pi(\widetilde a)
+\leq \min\{L,L\eta+(1-\eta)(2L\epsilon+\delta)+2L\zeta\}.
+\end{equation}
+This decomposition distinguishes missing model mass, imperfect conditional inference, action optimization, and model misspecification. A small omitted-mass upper bound alone controls only the first term. Real-data $\zeta$ is unknown in the present work.
+
+\paragraph{Unequal action sets.}
+Put all posterior mass on $h_0$. Let the full action set contain $a_0$ with loss zero, but let the restricted set contain only $a_1$ with loss $L$. Omitted mass is zero and regret is $L$. This does not contradict the theorem: action-set equality has been violated.
+
+\paragraph{Uncalibrated model.}
+For binary zero--one loss, let $\rho=(0.999,0.001)$ while $\pi=(0.001,0.999)$. Retaining the first hypothesis gives model omitted mass $0.001$ but true regret $0.998$. Here $\zeta=0.998$; a model-only risk certificate cannot be claimed as a true-risk certificate.
+
+\paragraph{Unbounded evidence ratios.}
+For distinct scalar Gaussian means $\mu_0,\mu_1$ and common variance $\sigma^2$,
+\begin{equation}
+\log\frac{p(y\mid h_1)}{p(y\mid h_0)}
+=\frac{(\mu_1-\mu_0)y}{\sigma^2}
+ +\frac{\mu_0^2-\mu_1^2}{2\sigma^2}.
+\end{equation}
+The expression is unbounded above as $y$ goes in one direction. A bounded operating region could supply a conditional ratio bound, but that region and any out-of-region policy must be declared in advance.
+
+\section{Partition and Frontier Derivations}
+Let $E\subseteq I\times J$ be the allowed edges and all allowed matched/unmatched factors be positive and finite. Define $B=\prod_{j\in J}\psi_{\varnothing j}$, $b_{i\varnothing}=\psi_{i\varnothing}$ and $b_{ij}=\psi_{ij}/\psi_{\varnothing j}$. For each legal partial matching $M$, let $f_M(i)$ be its selected column or unmatched. Then
+\begin{equation}
+w(M)=B\prod_i b_{i,f_M(i)}.
+\end{equation}
+The product $B\prod_i(b_{i\varnothing}+\sum_j b_{ij})$ sums over all row choices. Legal choices occur once with their correct weight. Other terms reuse a column, but all are nonnegative. Therefore this product upper-bounds the exact matching partition. Empty products equal one; the result includes empty sides and graphs with no allowed edges.
+
+For a prefix fixing some matched pairs and unmatched rows, remove fixed rows and used columns. Multiply the fixed pair/unmatched factors by the relaxation on the remaining rows and columns. Unused right nodes retain their unmatched factors. This is an upper bound for every legal extension. Additional prohibitions can tighten the feasible set; additional non-factorized positive scores require their own upper bounds and cannot simply be ignored.
+
+Let the explicit singleton supports $K$ and frontier supports $\Omega_u$ be a disjoint cover. Then
+\begin{equation}
+Z=Z_K+\sum_u\sum_{h\in\Omega_u}w(h)=Z_K+Z_R.
+\end{equation}
+For $U_R=\sum_u U(u)\geq Z_R$ and $Z_K>0$, monotonicity of $x/(Z_K+x)$ yields
+\begin{equation}
+\frac{Z_R}{Z_K+Z_R}\leq\frac{U_R}{Z_K+U_R}.
+\end{equation}
+If $K$ is empty and remaining mass is positive, the bound is one and there is no retained conditional posterior. If the frontier is empty and leaves cover all support, omitted mass is zero. An empty candidate model or a nonfinite bound invalidates the certificate.
+
+Replacing a frontier node by its exhaustive children preserves the disjoint cover by induction from the root. In exact arithmetic, child row relaxations sum to no more than the parent's corresponding row relaxation: fixing a selected column removes nonnegative conflicting choices from the remaining rows. Leaf enumeration therefore refines rather than duplicates mass. This monotonicity statement is local to the specified factorization; a new evidence version changes weights and can increase the residual bound. The previous evidence version's bound must be invalidated.
+
+\paragraph{Conditional components.}
+If $\rho(h)=\prod_c\rho_c(h_c)$ and $K=\prod_cK_c$, then $\rho(K)=\prod_c(1-\eta_c)$, hence
+\begin{equation}
+\eta=1-\prod_c(1-\eta_c)
+\leq1-\prod_c(1-\bar\eta_c).
+\end{equation}
+This requires conditional factor and constraint separation. Shared identities across components, global birth constraints, or learned cross-component energies invalidate the product. For a genuinely separable legal action set and loss $\ell=\sum_c\ell_c$, sum the per-component regret envelopes $L_c\bar\eta_c$. A scheduler may use that sum heuristically when actions couple, but must not describe it as a proven decision bound without an additional argument.
+
+\paragraph{Floating point.}
+Use log-sum-exp and stable subtraction, preserve factor scales, and reject NaN/nonfinite inputs. In exact arithmetic $Z_K\leq Z\leq Z_K+U_R$. Float64 padding tested on finite cases is not a formal interval bound for every input. A production hard certificate requires directed rounding, verified error propagation, or an explicit restricted numerical domain with proven error margins. Until then, log the mathematical bound and numerical validity separately.
+
+\section{Proposed Online Procedure}
+\begin{enumerate}
+\item Ingest messages available by the current deadline. Verify identifiers and content hashes; ignore exact retransmissions and reject conflicting retransmissions.
+\item Update immutable observation/factor references. Propagate each covered identity prefix using its own state or replayable observation history. Construct only causal features.
+\item Replace window energies or incorporate genuinely new conditional evidence. Re-score leaves and frontier; invalidate every bound based on the previous factor version.
+\item Compute valid prefix bounds where supported. Select an unresolved component by decision-risk envelope, then select an expansion by the frozen priority policy. Invalid bounds cannot certify stopping.
+\item Replace one prefix by exhaustive, mutually exclusive children. Move completed leaves into the explicit set; if an explicit leaf is compacted, return it to disjoint frontier coverage. Repeat within hard time and memory limits.
+\item Decode a legal action over the common action space. Replay its own state if not instantiated. Record optimization gap or uncertified status; do not silently substitute a retained MAP action while claiming Bayes-risk guarantees.
+\item Emit one legal current track configuration. Keep alternatives internally, never as duplicate predictions for one object. Append branch parents, factor version, weights, bounds, reconstruction, expiry, and input/output hashes to the audit.
+\item Expire support only under the frozen window/resource policy. Record the lost coverage and disable guarantees that depended on it. Do not alter historical prediction records.
+\end{enumerate}
+The interface remains \texttt{DetectionCacheV2}; this is a method contract rather than a claim that every online path has passed final validation. Birth/kill, stable IDs across windows, and action-state replay require explicit end-to-end acceptance.
+
+\section{Observed Diagnostic Detail}
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Historical SPD diagnostic & HOTA & IDF1 & AMOTA\\
+\midrule
+M0 & $0.201841\pm0.000559$ & $0.176210\pm0.000411$ & $0.331380\pm0.007963$\\
+M1 (one deterministic run) & $0.197858$ & $0.171828$ & $0.326844$\\
+M2 & $0.201686\pm0.000821$ & $0.175557\pm0.001126$ & $0.328325\pm0.002993$\\
+M3 & $0.196463\pm0.000440$ & $0.171061\pm0.000862$ & $0.301966\pm0.004793$\\
+M4 & $0.166462\pm0.001349$ & $0.132087\pm0.003172$ & $0.260395\pm0.003310$\\
+\bottomrule
+\end{tabular}
+\caption{Existing exploratory evidence: three-seed mean and sample standard deviation, not a confidence interval. Same historical inputs within this table. The M3 summary retains the historical strict replay failure for seed2027 as descriptive evidence only; it is not an accepted three-seed comparison. These are not Recover Before Fuse results or a resource-matched baseline table.}
+\end{table*}
+The sealed M0 and first interventions cover 21 sequences and 3,316 frames per run. M4's corresponding FP mean decreases from 5,784 to 4,576.67 while FN increases from 13,860.67 to 15,740.67. A favorable FP count alone is therefore not evidence of improved tracking. The historical M3 seed2027 outputs remain descriptive rather than qualified strict replays. In the later controlled attempt of 21 October (producer-entry SHA prefix \texttt{6327488ce573}), all 21 sequences and 3,316 frames were produced, but 3,299 prediction lines differed from the historical reference and the strict verifier failed. Association bytes matched. Per-sequence HOTA, AssA, DetA, and IDF1, as well as aggregate AMOTA, agreed; aggregate AMOTP changed by approximately $-2.0852\times10^{-11}$\,m. Equality of these headline metrics therefore does not establish byte-identical predictions or diagnostic streams. A separate candidate that explicitly initializes BLAS thread pools has not completed a full replay; it is not the executed attempt and does not establish a historical cause or repair. All original failed outputs and strict criteria are retained.
+
+The first uniquely mapped identity is only an anchor proxy. Its initial assignment can be wrong. Unknown intervals separate observable error episodes, and last-wrong minus first-wrong time is an observed span rather than guaranteed continuous duration. Recovery labels must instead connect a prior frontier entry, later expansion, the chosen current action, and an independent offline identity adjudication. GT never supplies the online recovery decision.
+
+\subsection{Qualified finite diagnostic components}
+These existing components validate declared finite models and numerical implementations; they do not complete the real-data mechanism campaign.
+The exact-model matrix contains 192 cases across fixture seeds 1337, 2027, and 3407 and mixed, near-equal, and wide-finite potential regimes. Its 1,920 search snapshots contain 3,840 action records: 2,460 are decoded and 1,380 remain unresolved. The independent Decimal audit verifies finite-support coverage, mass bounds, and model regret with the original $10^{-10}$ numerical margin. Unresolved records are not counted as decoded or optimal, and this is not a formal interval certificate.
+
+The causal synthetic component contains 18 configurations, 261 actual events, and 690 full-9D output states. Fifteen configurations have accepted current-output recovery witnesses and three show no recovery within their predeclared budgets. All prior prediction bytes remain immutable. Fixture seed identifiers are not trained identity models; the missing-observation/reappearance proxy does not establish physical occlusion, real-data tracking gains, learned allocation, or a same-resource advantage.
+
+Six paired rolling-prefix expiry comparisons contain 12 runs and 36 actual expiry transactions. They demonstrate the restricted-support counterexample and retain multiple window-interior histories, but do not qualify a general bounded-memory, late/out-of-order real-sequence implementation or a formal Linux MHT reproduction. The regrets are model quantities, not independently observed physical identity risk. Physical cause qualification, remaining premise-violation regimes, informative bounds, learned allocation, and formal matched-resource comparisons remain pending.
+
+\subsection{A source-checked negative recovery diagnostic}
+A fixed training diagnostic distinguishes a historical support change from an observable output change. The original main and recovery-off traces select different predecessor classes, but their stored current-prefix payloads and emitted predictions agree byte for byte. Figure~\ref{fig:fixed0002-history-without-output-change} therefore does not satisfy the current-output-effect requirement for a successful recovery. No tracking-quality or physical-occlusion benefit is inferred from this diagnostic.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fixed0002-history-and-current-output.pdf}
+\caption{Historical class recovery without a current-output change in a fixed SPD training diagnostic (seed 3407, sequence 0002, event 3).
+The four-node predecessor has 12 legal parent assignments and 10 identity classes. Seven classes satisfy the recovery-off restriction during event 2; only one remains allowed at its next boundary. Each four-digit string lists the four local identity-root labels, not physical ground-truth identities.
+The main event-3 selection projects to class 0100, which is excluded by the off boundary, whereas the off selection projects to 0103. Nevertheless, both original stored current-prefix payloads (2,104 bytes each) and the complete emitted predictions (28 each) are byte-identical; displayed SHA labels are abbreviated.
+Only the four-node predecessor is exhaustively enumerated, not the 35-node merged component. The full search supports differ, so this is not a same-prestate single-event causal intervention. Physical occlusion, an isolated causal explanation of later effects, and tracking-quality benefit remain unproven.}
+\label{fig:fixed0002-history-without-output-change}
+
+\end{figure*}
+
+
+\subsection{Later output differences do not isolate a recovery effect}
+The absence of an event-3 output difference does not imply that the two runs remain identical later. In the same sequence 0002 diagnostic, event 4 merges components 38 and 39 into component 40. The main and recovery-off traces then emit 34 and 38 predictions, respectively, and two common track payloads differ in mean, covariance, and score (Fig.~\ref{fig:fixed0002-delayed-output-guards}). Independent recursive-SQL checks bind each selected class to its committed event 3 projection. However, the main run's component 38 history also differs. The recorded class-membership checks are not a same-prestate intervention, a counterfactual replay, or a posterior computation. The observed delayed difference therefore does not identify an isolated component 39 recovery effect or establish GT tracking-quality benefit. The earlier byte-identical event 3 result remains a negative current-output example.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.94\textwidth]{figures/fixed0002-delayed-output-and-history-guards.pdf}
+\caption{A fixed delayed-output observation in SPD train sequence 0002, seed 3407.
+At event 3, the main and recovery-off runs select different C 39 history classes,
+yet all 28 emitted predictions are byte-identical. At event 4, C 38 and C 39 merge
+into C 40: the main run emits 34 predictions and recovery-off emits 38, with two
+common track payloads differing in mean, covariance and score. Stored integer
+root paths, original hashes and committed event bytes were independently checked
+using recursive SQL. Each event 4 class preserves its own event 3 C 39 projection;
+the main run also changes its selected C 38 history. Panel B evaluates only the
+historical-support membership of these two recorded classes. Either original
+off-history clause excludes the recorded main class; singly removing one clause
+does not admit it. These cells are not counterfactual replay or posterior results.
+Cumulative factor commitments match over events 0--5 and no old-row rescore is
+logged. This observational, failure-prefix comparison does not identify an
+isolated C 39 causal effect, evaluate GT quality or establish a same-resource
+advantage or complete F/H acceptance.}
+\label{fig:fixed0002-delayed-output-guards}
+
+\end{figure*}
+
+\subsection{A complete source chain with a zero-improvement teacher label}
+A separate qualified SPD training source (seed 1337, sequence 0080, event 10) links a restored historical class to a final committed output root. Component 41 has 188 nodes; its final root 667 projects to 175 prior nodes that were covered only by an unresolved depth 33 region at event 9 and were not among that event's three explicit classes. Event 9 itself contained a merge, whereas event 10 does not merge the component and preserves those 175 members. Source tracing accounts for 33 stored prefix nodes,142 reconstructed historical nodes, and 13 new nodes (Fig.~\ref{fig:0080-recorded-recovery-source}).
+
+The first four selected proposals spend 13,13,13, and 155 search steps, respectively. The fourth reconstruction materializes the final root 667. The remaining 62 selected refinements also belong to component 41: all 66 recorded selections together consume the original shared 256-step budget. The selected fourth-proposal probe's model bound remains 1.0 before and after expansion, with teacher target 0.0. This target is a model-improvement label, not a true-identity risk label.
+
+An independently executed original 66-step baseline verifies all 396 candidate records, each with 18 features and its target, together with all seven components' final action roots under the original absolute and relative tolerances of$10^{-8}$. The maximum absolute discrepancy is$4.44\times 10^{-16}$. The original action-search budget remains 4096; all final roots in this case are resolved with zero additional charged action-search steps. The factor qualification is inherited from the existing complete sequence report at$10^{-4}$; it was not recomputed by this local baseline. Reconstructed history costs remain charged. The source snapshots begin after append/partition/activation and proposal preparation, rather than at a complete online event 9 checkpoint.
+
+These results qualify the recorded source reconstruction and the local numerical baseline. They do not include a recovery-disabled same-prestate control, conditional 9D state replay, model inference, GT adjudication, or an isolated same-resource measurement. A search-promotion control must retain the common legal action domain, allow late action recovery, and charge its reconstruction costs; it has not been executed. No full-sequence, accuracy, or causal recovery advantage follows from this case.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.94\textwidth]{figures/0080-recorded-recovery-source-and-cost.pdf}
+\caption{Recorded source reconstruction for SPD train sequence 0080, seed 1337, event 10, component 41. The final class was previously represented only by an unresolved depth 33 region and was not one of the three explicit event 9 classes. The fourth proposal reconstructs 142 historical nodes and 13 newly appended nodes, materializing output root 667. The first four proposals consume 194 search steps; the remaining 62 refinements also belong to component 41, using the original 256-step shared budget. The selected probe model bound remains 1.0 and its teacher target is 0.0. This provenance view does not establish an isolated recovery-off effect, physical correctness, or a GT quality improvement.}
+\label{fig:0080-recorded-recovery-source}
+\end{figure*}
+
+\subsection{A source-checked prefix-capacity failure}
+\paragraph{Capacity failure with preserved historical support.}
+The diagnostic in Fig.~\ref{fig:unit5-prefix-capacity-diagnostic} concerns the original retained-record accounting, not GPU allocation or an observed accuracy result. The failed transaction had 910,343 component-membership rows, of which 875,595 belonged to archived components, against the unchanged 1,000,000-row membership limit. The prefix guard was reached during component initialization, before the event's bounded expansion loop. Lossless byte compression can reduce serialized storage without changing this guard's logical record count. Excluding archived histories, silently raising the limit, or substituting a restricted-support teacher would therefore change the experiment. The cold-resume diagnostic and the original failed attempt are retained; a repaired complete unit remains unqualified.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/capacity-diagnostic.pdf}
+\caption{Original prefix-record capacity diagnostic for V2V unit 5. Solid and dashed curves show the 272 already committed production audit records (event ordinals 0--271), including retained archived component histories. At the last commit, 935,361 of 970,694 prefix records (96.36\%) belonged to archived components. The separate cross marks a cold-resume diagnostic of event 272: component initialization reached 1,005,180 records, exceeding the unchanged 1,000,000-record limit by 5,180. The transaction rolled back and the original database bytes were preserved. Panel (b) uses an explicitly focused vertical scale. Counts are records, not bytes; byte compression alone does not remove this logical guard. This diagnostic does not qualify the complete unit, independent numerical results, or a repaired full replay.}
+\label{fig:unit5-prefix-capacity-diagnostic}
+\end{figure*}
+
+\section{Executable Experiment Specification}
+The following are proposed train-development grids, not selected or completed experiments. Selection minimizes train-development identity loss subject to a declared resource cap; final test cannot select a grid point. Freeze exact hardware, resource caps, and optimizer settings before formal evaluation.
+
+\paragraph{Synthetic grid.}
+Use independently enumerated two-to-four-object histories. Sweep $\eta\in\{10^{-6},10^{-3},0.1\}$ and likelihood ratios $\{1,10,10^3,10^6\}$; include empty sides, impossible allowed edges, tied potentials, and large finite log magnitudes. Sweep expansion caps $\{1,4,16,64\}$ with reproducible seeds. Crossing, occlusion, appearance ambiguity, and delayed reversal form distinct scenario families. Test all losses and legal actions using an independent oracle, not the production search routine. Case generation and final run receipts: \pending.
+
+\paragraph{Real-data development grid.}
+Use the frozen train-development candidates: Top-$K$/MHT widths $\{1,4,16,64\}$, prefix-expansion caps $\{64,256,1024\}$, and action budgets $\{1024,4096\}$, only in combinations supported by each method. History windows follow each frozen support-domain contract; any separate window ablation requires train-only selection and freezing. Cap factor/frontier/state bytes jointly. Test each selected operating point under the same measured latency and memory envelope, with at least three isolated resource-measurement repetitions and warm-up reported separately. Positive priority labels must arise from train-only counterfactual expansion benefit, with zero-gain frequency and train/holdout provenance reported. Any selected out-of-fold route additionally requires independently verified fold bindings. Learning-rate, network-size, calibration-bin, and loss-weight selection remains \pending; no test-derived defaults are permitted.
+
+\paragraph{Data-specific controls.}
+Keep SPD's official split and explicitly label its val as seen. SPD evaluates car; the official V2V4Real benchmark merges car, van, pickup truck, semi-truck, and bus into vehicle. Record the frozen native mapping rather than relabeling merged vehicle as car. Preserve the official V2V4Real test and audit train/test content overlap. If training deduplication is needed, disclose that deviation without changing the test set. Do not load final test GT for feature design or priority selection. Verify detector training provenance, all data volumes, timestamps, poses, ROI, and evaluator versions before testing. Completion: \pending.
+
+\paragraph{Replication contract.}
+For each public method, record source commit, weights and their training data, input frequency, label version, class map, coordinate frame, ROI, and metric implementation. SparseCoop's label/frequency protocol must be isolated if incompatible with native SPD. A shared-input adapter is a separate experiment from original-protocol reproduction. Missing code or unverified checkpoints are reported as unavailable/pending, not replaced with a literature score in the main table.
+
+\paragraph{Required result record.}
+Every method/seed stores status, code/model/input/protocol hashes, sequence coverage, per-sequence metrics, aggregate native metrics, event diagnostics, resource traces, failed attempts, and independent evaluator readback. Archive the frozen selection manifest before final test prediction. Distinguish algorithmic recovery count from geometrically labeled recovery success; missing audit fields are missing data, not zero events. Interrupted runs may preserve accuracy outputs after a valid resume, but contaminated timing cannot enter the resource comparison.
+
+\section{Pending Deliverables and Claim Gate}
+Publication-oriented claims require both datasets, strong baselines, independent value of reconstruction, and no material detection-quality sacrifice. Negative results must remain visible. If the complete method does not outperform ordinary MHT at matched resources, the proposed empirical superiority claim must be rejected.
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{p{0.30\linewidth}p{0.59\linewidth}}
+\toprule
+Deliverable & Required completion evidence\\
+\midrule
+Online method & Dynamic identity lifecycle, replay, expiry, legal decoding and immutable outputs accepted end-to-end.\\
+Priority module & Train-only teacher quality, isolated selection, three seeds and frozen checkpoints.\\
+Synthetic campaign & Complete scenario grid; independent exact posterior/action checks; counterexamples.\\
+SPD main table & Shared-input strong single-agent and multi-hypothesis comparisons; all seeds.\\
+V2V4Real test & Complete data and provenance audits, frozen model, official test evaluation.\\
+Recovery ablation & Correct/incorrect recovery events and resource-matched recovery-off control.\\
+Resource figures & Uncontended, uninterrupted full-cost latency/memory fronts.\\
+Public methods & Verified replication or clearly labeled adaptation with protocol deviations.\\
+\bottomrule
+\end{tabular}
+\caption{All entries remain pending as qualified final-paper deliverables. Local primitives, existing training checkpoints, or partial baseline runs do not satisfy these compound acceptance conditions.}
+\end{table}
+\end{document}

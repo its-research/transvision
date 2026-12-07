@@ -1,0 +1,83 @@
+{
+  "scope": "remaining four predecessor recovery records span two merged component decisions; not four independent output effects",
+  "cases": [
+    {
+      "event_ordinal": 3,
+      "component": 107,
+      "nodes": 103,
+      "output_handle": 214,
+      "recovery_events": [
+        {
+          "current_component": 107,
+          "output_handle": 214,
+          "predecessor_handle": null,
+          "previous_component": 44,
+          "previously_discovered": false,
+          "previously_unexpanded": true,
+          "projection_nodes": 40,
+          "projection_recipe": "restrict_current_class_to_predecessor_member_map",
+          "projection_sha256": "99ce9845b60b19c102fb5e05ac345e49e7d5fced0b5d0dead37068fca51ebded",
+          "scope": "actual_output_class_outside_previous_active_and_output"
+        },
+        {
+          "current_component": 107,
+          "output_handle": 214,
+          "predecessor_handle": null,
+          "previous_component": 95,
+          "previously_discovered": false,
+          "previously_unexpanded": true,
+          "projection_nodes": 40,
+          "projection_recipe": "restrict_current_class_to_predecessor_member_map",
+          "projection_sha256": "25becfc42d3eb680154f85c7709dd39e7daf30a6d21ef1a2edbff9d684123baa",
+          "scope": "actual_output_class_outside_previous_active_and_output"
+        }
+      ],
+      "decision_rule": "conditional_Hamming",
+      "action_search_complete": true,
+      "eta_upper": 1.0,
+      "merge_projection": true,
+      "counterfactual_diagnostic_executed": false,
+      "must_not_count_as_pure_nonmerge_witness": true
+    },
+    {
+      "event_ordinal": 4,
+      "component": 113,
+      "nodes": 147,
+      "output_handle": 307,
+      "recovery_events": [
+        {
+          "current_component": 113,
+          "output_handle": 307,
+          "predecessor_handle": null,
+          "previous_component": 9,
+          "previously_discovered": false,
+          "previously_unexpanded": true,
+          "projection_nodes": 44,
+          "projection_recipe": "restrict_current_class_to_predecessor_member_map",
+          "projection_sha256": "0ab11aeac3015b54a1ce6b829b7bfaf797f401c6779ecbfed9ccc999fed77f33",
+          "scope": "actual_output_class_outside_previous_active_and_output"
+        },
+        {
+          "current_component": 113,
+          "output_handle": 307,
+          "predecessor_handle": null,
+          "previous_component": 74,
+          "previously_discovered": false,
+          "previously_unexpanded": true,
+          "projection_nodes": 71,
+          "projection_recipe": "restrict_current_class_to_predecessor_member_map",
+          "projection_sha256": "1ae7139dbd51ec8aa711857396074971cf4e21c567822d227d8d69b8595d5e77",
+          "scope": "actual_output_class_outside_previous_active_and_output"
+        }
+      ],
+      "decision_rule": "conditional_Hamming",
+      "action_search_complete": true,
+      "eta_upper": 1.0,
+      "merge_projection": true,
+      "counterfactual_diagnostic_executed": false,
+      "must_not_count_as_pure_nonmerge_witness": true
+    }
+  ],
+  "source_database_sha256": "1e7d2e801eea9f68bf5f6edf6f127c765f2a563dc669a81c21e093be14c9f835",
+  "no_new_scientific_acceptance": true
+}

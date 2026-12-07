@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-10-21T16:00:34.270808+08:00",
+  "task": "dd343428c89e4f80acf68b3c501043ff",
+  "status": "in_progress",
+  "artifacts": [
+    "full-output-input-admission",
+    "full-output-job",
+    "optimized-bundle"
+  ],
+  "latest": [
+    {
+      "stage": "fresh_state:0066:events",
+      "completed": 0,
+      "unit": "verified_events",
+      "rank": 0,
+      "timestamp": 1792569632465
+    },
+    {
+      "stage": "fresh_state:0066:states",
+      "completed": 41201,
+      "unit": "verified_states",
+      "rank": 0,
+      "timestamp": 1792569632465
+    },
+    {
+      "stage": "optimized_fresh_chunk",
+      "states": 41201,
+      "total_states": 63171,
+      "workers": 8,
+      "wall_seconds": 106.87475064070895,
+      "cpu_seconds": 790.2902628649999,
+      "timestamp": 1792569632465
+    }
+  ],
+  "consecutive_resumed_wait_turns": 3,
+  "blocking_condition": "Await terminal complete artifacts before full46 final collection and independent report-coverage verification",
+  "teacher_accessed_or_modified": false
+}

@@ -1,0 +1,115 @@
+{
+  "at": "2026-10-30T10:14:10.285787+08:00",
+  "scope": "full0087 numeric-only lexical paired control; preparation only",
+  "sources": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-numeric-only-lexical-candidate-20261030/full0087-control/compare_once.py",
+      "bytes": 18821,
+      "sha256": "bae672d768bdb1d0eee08deef611808c86c18a063356e8e5758e206e90481428"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-numeric-only-lexical-candidate-20261030/full0087-control/independent_readback.py",
+      "bytes": 9504,
+      "sha256": "23d7b3792eb65c503d32f883dbc69dc50e0d463955e00c0aa43c81ed462ae30a"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-numeric-only-lexical-candidate-20261030/full0087-control/run_approved_pair_with_receipt.py",
+      "bytes": 3761,
+      "sha256": "6376b7abc17cfaa9a03540a8d66af693a27ab4b38f6d65f9b8b99ae94d85752a"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-numeric-only-lexical-candidate-20261030/full0087-control/summary_contract.py",
+      "bytes": 1629,
+      "sha256": "82ba3253ffd33ead3b80389b208debdfb4c4f787336ead4a74e3876c2df6175f"
+    }
+  ],
+  "unchanged_functions": [
+    "now",
+    "sha",
+    "save",
+    "emit",
+    "sources",
+    "load",
+    "Counters",
+    "main"
+  ],
+  "changed_functions": [
+    "observed_functions",
+    "run_arm",
+    "prepare",
+    "collect"
+  ],
+  "synthetic_routing_results": [
+    {
+      "arm": "baseline",
+      "phase": "numeric",
+      "cache_enabled": false,
+      "cache_stats": null,
+      "exact_weights": true,
+      "restored": true
+    },
+    {
+      "arm": "baseline",
+      "phase": "trajectory",
+      "cache_enabled": false,
+      "cache_stats": null,
+      "exact_weights": true,
+      "restored": true
+    },
+    {
+      "arm": "candidate",
+      "phase": "numeric",
+      "cache_enabled": true,
+      "cache_stats": {
+        "hits": 0,
+        "misses": 2,
+        "maxsize": 65536,
+        "currsize": 2,
+        "numeric_results_cached": false,
+        "tree_validation_cached": false,
+        "lexical_decoding_cached": true
+      },
+      "exact_weights": true,
+      "restored": true
+    },
+    {
+      "arm": "candidate",
+      "phase": "trajectory",
+      "cache_enabled": false,
+      "cache_stats": {
+        "hits": 0,
+        "misses": 0,
+        "maxsize": 65536,
+        "currsize": 0,
+        "numeric_results_cached": false,
+        "tree_validation_cached": false,
+        "lexical_decoding_cached": true
+      },
+      "exact_weights": true,
+      "restored": true
+    }
+  ],
+  "prior_full_pair": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-jumps-lexical-cache-candidate-20261030/full0087-control/completed-control-assessment.json",
+    "bytes": 2585,
+    "sha256": "8a7bcd0ba012cc7397cf4932d91608495718c62da2dbfbd63d0d859e10db3ebf"
+  },
+  "phase_installer_controls": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-numeric-only-lexical-candidate-20261030/synthetic-scoped-selection-controls.json",
+    "bytes": 1138,
+    "sha256": "e90e97cf5b38916af249d8b3545a93bdd3301e518538d6f2164fe7ff713a189f"
+  },
+  "events": 20,
+  "labels_per_phase": 17307,
+  "semantic_ATOL_RTOL": [
+    1e-08,
+    1e-08
+  ],
+  "new_authorization_required": true,
+  "old_approval_not_reused": true,
+  "output_absent": true,
+  "real_sequence_executed": false,
+  "Linux_qualified": false,
+  "remote_tasks_changed": false,
+  "formal_resource_benchmark": false
+}

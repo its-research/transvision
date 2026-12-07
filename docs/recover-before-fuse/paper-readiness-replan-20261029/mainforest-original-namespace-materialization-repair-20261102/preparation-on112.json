@@ -1,0 +1,56 @@
+{
+  "at": "2026-11-02T06:36:16.349730+08:00",
+  "failure_task": "fb8dc175d0cb45f3bc8903a9cd6efebc",
+  "failure_before_numeric": true,
+  "job_gate_files": 5,
+  "job_gate_bytes": 18905,
+  "additional_frozen_files": 25,
+  "additional_frozen_bytes": 255791,
+  "complete_namespace_materialized_files": 30,
+  "complete_namespace_materialized_bytes": 274696,
+  "all_packaged_gate_bytes_match_original_manifest": true,
+  "controls": [
+    "original missing-path failure reproduced with packaged files",
+    "actual five packaged original receipts materialized and frozen binding passed",
+    "identical existing receipts retained",
+    "different existing receipt rejected without overwrite",
+    "packaged receipt tamper rejected gate",
+    "packaged receipt tamper rejected action_gate",
+    "packaged receipt tamper rejected own_gate",
+    "packaged receipt tamper rejected feature_gate",
+    "packaged receipt tamper rejected capacity_gate",
+    "reject absolute",
+    "reject parent",
+    "reject wrong_original_path",
+    "reject missing_role",
+    "reject duplicate_path",
+    "symlink destination rejected"
+  ],
+  "control_count": 15,
+  "unchanged_original_binding_function_SHA256": "9e0cf0c2661ad1ad2987096dfbbdb697a1363ef14facc65de0e37efa6bd8ad9d",
+  "bootstrap_original_AST_restored_after_removing_materialization_only": true,
+  "original_published_packages_unchanged": true,
+  "original_CPU_RAM_GPU_storage_numeric_and_tolerance_gates_retained": true,
+  "files": [
+    {
+      "name": "split-bootstrap-original-namespace-repair-20261102.py",
+      "bytes": 19261,
+      "sha256": "95a7179a55056cf61510e8a0ccf60ef6d96b39575d3c4b9e62752a0f9d3fa210"
+    },
+    {
+      "name": "dispatch_original_namespace_repair_once_20261102.py",
+      "bytes": 8040,
+      "sha256": "095964768988311a07739373c7164d112cd119095b41c99aaca16fbe349f50a8"
+    },
+    {
+      "name": "collect_original_namespace_repair_outputs_20261102.py",
+      "bytes": 10329,
+      "sha256": "4ec881f875f3a312cf5edc98338637278f0fd6356f18e2708f1efd18654cfaf9"
+    }
+  ],
+  "retry_authorized": false,
+  "retry_attempt_used": 0,
+  "new_package_publication_required": false,
+  "all_old_failure_evidence_preserved": true,
+  "Mac_computation": false
+}

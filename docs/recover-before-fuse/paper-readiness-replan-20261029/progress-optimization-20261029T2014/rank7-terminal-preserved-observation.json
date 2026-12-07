@@ -1,0 +1,204 @@
+{
+  "at": "2026-10-29T20:18:33.864328+08:00",
+  "kind": "bounded_existing_source_transfer_observation",
+  "state": "failed_source_readback_preserved",
+  "rank": 7,
+  "sequences": [
+    "0016",
+    "0033",
+    "0048",
+    "0062",
+    "0080"
+  ],
+  "selected_original_bytes": 60056813065,
+  "actual_start": {
+    "at": "2026-10-29T17:52:40.281174+08:00",
+    "PID": 89647,
+    "rank": 7,
+    "numeric_execution": false
+  },
+  "wall_seconds": 8112.534435749054,
+  "latest_stream_progress": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 38259392539,
+    "expected_archive_bytes": 50562495004,
+    "verified_file_members": 26,
+    "wall_seconds": 8083.776161619986,
+    "numeric_use_admitted": false,
+    "observed_at": 1793275645.2782776
+  },
+  "current_stage": "terminal_failure_full_SHA_incomplete",
+  "latest_transport_event": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 38259392539,
+    "expected_archive_bytes": 50562495004,
+    "verified_file_members": 26,
+    "wall_seconds": 8083.776161619986,
+    "numeric_use_admitted": false,
+    "observed_at": 1793275645.2782776
+  },
+  "progress_observation_BJT": "2026-10-29T20:07:25.278278+08:00",
+  "source_reader_session": 70135,
+  "source_child_PID": 89625,
+  "local_processes": {},
+  "CPU_delta_seconds": null,
+  "CPU_delta_reason": "Original local process handles are absent; final CPU and comparable current delta are unavailable.",
+  "numeric_execution": false,
+  "numeric_use_admitted": false,
+  "source_complete": false,
+  "current_rank_once_grant_consumed": true,
+  "remaining_unconsumed_ranks": [
+    4,
+    2
+  ],
+  "source_states": {
+    "5": "source_readback_complete",
+    "3": "source_readback_complete",
+    "7": "failed_source_readback_preserved",
+    "4": "not_started",
+    "2": "not_started"
+  },
+  "completed_source_batches": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/portable-reader-source-observation-20261029T1950/rank5-complete-source-summary.json",
+      "bytes": 1666,
+      "sha256": "95d649ab79087b371a0544c8f20cff3525239f68d13c347eaa84f56902f1c7a1"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/portable-reader-source-observation-20261029T1950/rank3-complete-source-summary.json",
+      "bytes": 1666,
+      "sha256": "8c5cd0ceb36946f8784190ffe17954cd7c8a22ba2f43985715fe8930d10a7c0e"
+    }
+  ],
+  "authorization": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/direct-human-five-batch-source-read-once-authorization.json",
+    "bytes": 2169,
+    "sha256": "d74011bae5a55c17cec71b1536bec6fff30402e473b3f58ed389427b86f93adf"
+  },
+  "launch": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/advance-launch-20261029T175238.json",
+    "bytes": 271,
+    "sha256": "2e43d873a28764780a56c0578d1dfc01320a290c500a0e227866aacc637502d9"
+  },
+  "actual_start_record": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-once-20261028/actual-start.json",
+    "bytes": 106,
+    "sha256": "e316d866aa01529ab250962cf539c7d58f8b46cde2c0737e77b1faafe9c49f79"
+  },
+  "resource_admission": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-once-20261028/resource-admission.json",
+    "bytes": 377,
+    "sha256": "f3f858dbfda58f8bfad7abb155419a947a95683c05c78cd5114098c5fafd5998"
+  },
+  "current_Mac_external_disk_free_bytes": null,
+  "current_Mac_required_free_before_start_bytes": 248962645010,
+  "terminal_receipts_present": {},
+  "ETA": null,
+  "other_jobs_changed": false,
+  "source_data_deleted": false,
+  "next": "rank7远端exit1已确认，保留全部部分文件和失败证据；完整归档SHA未通过。先确定可复核修复与恢复策略，遵守新失败不自动重试门槛；不自动推进rank4/rank2。",
+  "previous_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/progress-optimization-20261029T2014/rank7-transfer-observation.json",
+    "bytes": 7503,
+    "sha256": "d57863095d914c6c1566f77bcfcff444e4015cac10a14426c2dc485e3fc6564d"
+  },
+  "CPU_delta_wall_seconds": null,
+  "noncomparable_CPU_PIDs": [],
+  "previous_stream_progress": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 28979757083,
+    "expected_archive_bytes": 50562495004,
+    "verified_file_members": 26,
+    "wall_seconds": 5197.544869843987,
+    "numeric_use_admitted": false,
+    "observed_at": 1793272759.046989
+  },
+  "actual_missing": true,
+  "terminal_unknown": true,
+  "confirmed_missing_local_PIDs": [
+    89625,
+    89647
+  ],
+  "local_process_query": {
+    "at": "2026-10-29T20:16:21.571057+08:00",
+    "argv": [
+      "ps",
+      "-p",
+      "89625,89647",
+      "-o",
+      "pid=,ppid=,lstart=,etime=,time=,stat=,comm="
+    ],
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "",
+    "meaning": "No matching local PIDs; returncode is ps status only."
+  },
+  "final_wall_seconds": null,
+  "final_CPU_seconds": null,
+  "final_exit_code": null,
+  "elapsed_start_to_missing_confirmation_seconds": 8621.289883,
+  "elapsed_start_to_missing_confirmation_is_not_final_runtime": true,
+  "terminal_receipts_absent": {
+    "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-once-20261028/actual-exit.json": true,
+    "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-once-20261028/complete-source-readback.json": true,
+    "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-once-20261028/failure-preserved.json": true
+  },
+  "last_prior_CPU_observation": {
+    "at": "2026-10-29T19:49:01.317745+08:00",
+    "local_processes": {
+      "89625": {
+        "PID": 89625,
+        "parent_PID": 89623,
+        "elapsed_text": "01:56:23",
+        "CPU_seconds": 355.38,
+        "state": "S"
+      },
+      "89647": {
+        "PID": 89647,
+        "parent_PID": 89625,
+        "elapsed_text": "01:56:21",
+        "CPU_seconds": 46.12,
+        "state": "S"
+      }
+    }
+  },
+  "remote_reader_process_state": "not_checked_in_this_local_observation",
+  "cause": null,
+  "cause_unknown": true,
+  "process_absence_evidence": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/progress-optimization-20261029T2014/local-process-interruption-observation.json",
+    "bytes": 9713,
+    "sha256": "d7198740ff256aaead4ca1f743eb1e1f3d54bd44aa194d5a211d758c42405849"
+  },
+  "latest_progress_log": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank7-source-once-20261028/progress-and-SSH-stderr.log",
+    "bytes": 63445,
+    "sha256": "7c1f1b870d752da443037ba16eff038c9983939768d3259dae2b7342c749cc74"
+  },
+  "source_reader_session_is_historical_not_live_evidence": true,
+  "current_free_space_not_sampled": true,
+  "automatic_retry": false,
+  "large_partial_data_read_or_hashed": false,
+  "remote_reader_state": "terminal_exit1_no_matching_process",
+  "remote_terminal_evidence": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/progress-optimization-20261029T2014/rank7-remote-reader-readonly-supplement.json",
+    "bytes": 3632,
+    "sha256": "f232a6b0fe774714e6419d208236f5d3a47cb11389c474ba18a48a06e57e81e8"
+  },
+  "terminal": {
+    "exists": true,
+    "bytes": 168,
+    "mtime_utc": "2026-10-29T12:07:53.343478+00:00",
+    "sha256": "7185fc2a12bdc709a29e81c28ea9d4ae38cd86470f756dd57b21d12382674450",
+    "value": {
+      "at": 1793275673.3433907,
+      "exit_code": 1,
+      "credentials_persisted": false,
+      "sender_payload_files_created": false,
+      "numeric_execution": false,
+      "automatic_retry": false
+    }
+  },
+  "wall_time_basis": "same remote clock: resource admission to terminal; includes HTTP/decompression/send, not numerical computation",
+  "failure_cause": "unknown"
+}

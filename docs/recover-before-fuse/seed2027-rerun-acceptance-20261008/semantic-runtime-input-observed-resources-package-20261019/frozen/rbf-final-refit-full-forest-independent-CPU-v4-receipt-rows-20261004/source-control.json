@@ -1,0 +1,53 @@
+{
+  "kind": "rbf_final_refit_independent_forest_CPU_source_control_v1",
+  "original_driver_sha256": "5cc190231525031ce665821576b6a1e82d55917affdf25103e71c2e9fbaf2629",
+  "original_cache_oracle_sha256": "90eed7a5e907eafe6d9c4ab06111c3c1dd3df5bc1b5b07953b4128566d83cc35",
+  "old_validator_replaced_by_separate_final_model_recipe_and_output_gate": true,
+  "driver_literal_edits": [
+    {
+      "before": "D=Path(__file__).parent",
+      "after": "D=Path('/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-action-capacity-undecided-v2-20261002')"
+    },
+    {
+      "before": "from cache203 import CacheAdmission,verify_database as feature_database",
+      "after": "from final_cache203 import CacheAdmission,verify_database as feature_database"
+    },
+    {
+      "before": "freeze['future_cohort_driver']==Path(__file__).name",
+      "after": "freeze['future_cohort_driver']=='accept_real_cohort.py'"
+    },
+    {
+      "before": "v=json.loads(args.byte_admission.read_text());job=validate(v)",
+      "after": "final_driver_binding=source_gate();v=json.loads(args.byte_admission.read_text());job=validate(v)"
+    },
+    {
+      "before": "(args.output/'binding.json').write_text",
+      "after": "binding.update(final_driver_binding);binding.update(feature_admission.final_model_binding);binding['old_model_full_forest_acceptance_inherited']=False\n (args.output/'binding.json').write_text"
+    },
+    {
+      "before": "kind='rbf_full_exclusive_capacity_cohort_independent_structure_causal_mass_recovery_state_action_scope_acceptance_v1'",
+      "after": "kind='rbf_final_refit_full_exclusive_cohort_independent_structure_causal_mass_recovery_state_action_scope_acceptance_v1'"
+    },
+    {
+      "before": "(args.output/'acceptance.json').write_text(json.dumps(final,indent=2)+'\\n');print(json.dumps(final),flush=True)",
+      "after": "(args.output/'acceptance.json').write_text(json.dumps(final,indent=2)+'\\n');register(args.output/'acceptance.json',final['kind']);print(json.dumps(final),flush=True)"
+    }
+  ],
+  "cache_constructor_literal_edits": [
+    {
+      "before": "assert sha(checkpoint) == forward_receipt['plan']['checkpoint']['sha256']",
+      "after": "original_path = original_checkpoint(seed)\n        assert sha(original_path) == forward_receipt['plan']['checkpoint']['sha256']\n        self.final_model_binding = validate_final_model(seed, checkpoint, original=original_path)"
+    },
+    {
+      "before": "original_frozen_runtime_source_sha256=source_sha)",
+      "after": "original_frozen_runtime_source_sha256=source_sha)\n        self.binding.update(self.final_model_binding)\n        self.binding['independently_admitted_forward_sha256'] = self.final_model_binding['full_NN_numeric_completion_sha256']\n        self.binding['upstream_cache_original_forward_admission_retained'] = True"
+    }
+  ],
+  "all_independent_feature_context_numerical_function_AST_identical": true,
+  "raw_cache_frame_reconstruction_AST_identical": true,
+  "full_46_sequence_loop_and_all_five_oracle_calls_AST_identical": true,
+  "software_gate_sources_unchanged": true,
+  "numerical_tolerances_unchanged": true,
+  "old_model_full_forest_acceptance_inherited": false,
+  "full_forest_accepted": false
+}

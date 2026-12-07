@@ -1,0 +1,164 @@
+{
+  "at": "2026-10-28T08:14:53.357945+08:00",
+  "kind": "local_batch_transport_integrity_controls_only",
+  "checks": [
+    {
+      "check": "two_sequences_all14_exact_bytes_and_unselected_members_verified",
+      "passed": true
+    },
+    {
+      "check": "canonical_list_tuple_equivalence",
+      "passed": true
+    },
+    {
+      "check": "maximum_six_sequences_all42_exact_files",
+      "passed": true
+    },
+    {
+      "check": "selection_empty",
+      "rejected": true
+    },
+    {
+      "check": "selection_single",
+      "rejected": true
+    },
+    {
+      "check": "selection_duplicate",
+      "rejected": true
+    },
+    {
+      "check": "selection_unsorted",
+      "rejected": true
+    },
+    {
+      "check": "selection_unknown",
+      "rejected": true
+    },
+    {
+      "check": "selection_too_many",
+      "rejected": true
+    },
+    {
+      "check": "selection_path_escape",
+      "rejected": true
+    },
+    {
+      "check": "unselected_member_wrong_SHA",
+      "rejected": true
+    },
+    {
+      "check": "selected_member_wrong_SHA",
+      "rejected": true
+    },
+    {
+      "check": "whole_archive_wrong_SHA",
+      "rejected": true
+    },
+    {
+      "check": "whole_archive_wrong_size",
+      "rejected": true
+    },
+    {
+      "check": "inventory_unpacked_size_wrong",
+      "rejected": true
+    },
+    {
+      "check": "incomplete_selected_seven_members",
+      "rejected": true
+    },
+    {
+      "check": "duplicate_tar_member",
+      "rejected": true
+    },
+    {
+      "check": "tar_path_escape",
+      "rejected": true
+    },
+    {
+      "check": "tar_symlink",
+      "rejected": true
+    },
+    {
+      "check": "truncated_archive",
+      "rejected": true
+    },
+    {
+      "check": "wire_selection_subset",
+      "rejected": true
+    },
+    {
+      "check": "wire_member_path_escape",
+      "rejected": true
+    },
+    {
+      "check": "wire_duplicate_member",
+      "rejected": true
+    },
+    {
+      "check": "wire_missing_member",
+      "rejected": true
+    },
+    {
+      "check": "wire_changed_payload",
+      "rejected": true
+    },
+    {
+      "check": "wire_trailing_bytes",
+      "rejected": true
+    },
+    {
+      "check": "wire_truncated",
+      "rejected": true
+    },
+    {
+      "check": "wire_existing_output",
+      "rejected": true
+    },
+    {
+      "check": "wire_oversized_header",
+      "rejected": true
+    },
+    {
+      "check": "real32MiB_source_ranges_two_sequence_single_XZ_exact_readback",
+      "passed": true
+    }
+  ],
+  "checks_passed": 30,
+  "real_source_ranges": [
+    {
+      "source": "/Volumes/Data/test/recover-before-fuse/teacher1337-rank4-sequence0077-source-four-lane-readback-20261028T0320/original0077/sequence-0.sqlite",
+      "offset": 0,
+      "bytes": 16777216,
+      "sha256": "17064d3c4dffdb4a1e1043cdd754012ffced02a23a39227da5cc52519aaeb78f"
+    },
+    {
+      "source": "/Volumes/Data/test/recover-before-fuse/teacher1337-rank4-sequence0077-source-four-lane-readback-20261028T0320/original0077/sequence-0.sqlite",
+      "offset": 67108864,
+      "bytes": 16777216,
+      "sha256": "2bd4a82865758c2c12ffacc9c97cd4e09e5816a1cb6f64dc88dd451693071d1b"
+    }
+  ],
+  "real_source_range_bytes": 33554432,
+  "actual_selected_payload_bytes": 33556142,
+  "encoded_wire_bytes": 4892008,
+  "single_XZ_CRC64_exact_EOF_and_prefix_SHA_passed": true,
+  "all_original_fixture_member_SHA_passed": 28,
+  "all14_selected_file_SHA_rechecked": true,
+  "same_basenames_separated_by_sequence": true,
+  "source_code_pins": {
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/original_source_batch_member_wire.py": "cc8a5c862342b7ba9cbd102131b49129d1f4a8969498a924529d854a076a869d",
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/stream_original_archive_selected_batch_wire.py": "cf2b22ecba5f5dbbebcebc9c85f9ac0af6b45864957b78f1e720c2b1c0f13a8d",
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/check_original_batch_source_wire.py": "87b0742ac6722cd9f22b7bd8df8db3d0bbf77caa5d38b60e97acc8de7788eed2",
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/original_source_member_wire.py": "a9a580dcab46fb38da014e6274c8ee9f3aae39ed34d01471ed67e43ad3b1abbd",
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/stream_original_archive_selected_sequence_wire.py": "df78358ee5308e837db24d558646230a0c2e28ab3a3eb0f2858aeb1611b328c5",
+    "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/single_xz_original_wire_stream.py": "ca8e1e28efd22ee0a0e8d4e82c89fb2be700611a1bc8bc7b6df48ac67ddb7207"
+  },
+  "Linux_runtime_qualified": false,
+  "real_registered_full_archive_read": false,
+  "remote_execution": false,
+  "deployed": false,
+  "numeric_execution": false,
+  "teacher_modified": false,
+  "original_files_deleted": false,
+  "full_A_K_complete": false
+}

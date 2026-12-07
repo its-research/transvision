@@ -1,0 +1,102 @@
+{
+  "checked_at": "2026-10-21T19:17:04.905239+08:00",
+  "seeds": [
+    {
+      "seed": 1337,
+      "prepared_package": {
+        "plan": "/Volumes/Data/test/recover-before-fuse/v2v1337-A100-complete-scorer-storage-payload-20261021/plan.json",
+        "plan_sha256": "3381098e279fd6e32e58a23b9d31cd10edf1b4ebaf934220474ca5118acbf1cd",
+        "source_metadata_archive": {
+          "path": "/Volumes/Data/test/recover-before-fuse/v2v1337-A100-complete-scorer-storage-payload-20261021/source-metadata.tar.gz",
+          "bytes": 1422354,
+          "sha256": "73d1329e553d26fc5e1e643471f6fba992886178c59ec3a3e77b1590532d6563"
+        },
+        "cache_archive": {
+          "path": "/Volumes/Data/test/recover-before-fuse/v2v1337-A100-scorer-cache-20261021/official-test-cache.tar.gz",
+          "bytes": 104243813,
+          "sha256": "795665dc496d53cd1f0181a8974155fa9457635b6cbabc396282a8d585a2cf15"
+        },
+        "payload_files": 103,
+        "all_payload_member_bytes_verified": true,
+        "GPU_execution_started": false,
+        "scientific_acceptance": false
+      },
+      "bootstrap_sha256": "572eee52260f8e72617d1b5c976b6d7e8f999c233144025b44a1757a02e7798d",
+      "storage_helper_sha256": "8665603e708410a04d8b653f2d764013ba2122acb5c6179ab690efa853927eaf",
+      "original_model_configuration_schedule_budget_unchanged": true,
+      "original_numeric_statements_AST_unchanged": true,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "restored_cache_files": 7973,
+      "restored_payload_members": 103,
+      "terminal_join_controls": 21,
+      "releasable_owned_transport_bytes_after_verified_restoration": 295133684,
+      "conservative_admission_free_bytes": 471220470920,
+      "teacher_coexistence_reserve_bytes": 454501766510,
+      "remote_Linux_storage_execution_verified": false,
+      "dispatch_ready": false,
+      "resource_admitted": false
+    },
+    {
+      "seed": 3407,
+      "prepared_package": {
+        "plan": "/Volumes/Data/test/recover-before-fuse/v2v3407-A100-complete-scorer-storage-payload-20261021/plan.json",
+        "plan_sha256": "f962eeafd1e55a2820315302c68161d1aab73f3e21456923ef1a208c0f34e57b",
+        "source_metadata_archive": {
+          "path": "/Volumes/Data/test/recover-before-fuse/v2v3407-A100-complete-scorer-storage-payload-20261021/source-metadata.tar.gz",
+          "bytes": 1422380,
+          "sha256": "ac486f110d8b14f2c4ab07c83ce3e05edc8da10421fe30d1181fc69bfaf945ba"
+        },
+        "cache_archive": {
+          "path": "/Volumes/Data/test/recover-before-fuse/v2v3407-A100-scorer-cache-20261021/official-test-cache.tar.gz",
+          "bytes": 92902688,
+          "sha256": "fb3a6803b43152e50c19f5890a098616b23f507d59b249d9e33f66a86aca34c2"
+        },
+        "payload_files": 103,
+        "all_payload_member_bytes_verified": true,
+        "GPU_execution_started": false,
+        "scientific_acceptance": false
+      },
+      "bootstrap_sha256": "76b5352da879c7e6775d146447b429bc70739ce04e083a4d5a8b4bbf3a7b57e7",
+      "storage_helper_sha256": "8665603e708410a04d8b653f2d764013ba2122acb5c6179ab690efa853927eaf",
+      "original_model_configuration_schedule_budget_unchanged": true,
+      "original_numeric_statements_AST_unchanged": true,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "restored_cache_files": 7973,
+      "restored_payload_members": 103,
+      "terminal_join_controls": 21,
+      "releasable_owned_transport_bytes_after_verified_restoration": 280188900,
+      "conservative_admission_free_bytes": 471012419565,
+      "teacher_coexistence_reserve_bytes": 454501766510,
+      "remote_Linux_storage_execution_verified": false,
+      "dispatch_ready": false,
+      "resource_admitted": false
+    }
+  ],
+  "storage_changes": [
+    "Direct gzip score JSONL output; independent verifier streams decoded original bytes with compressed and raw SHA checks",
+    "Release only four task-owned transport archive copies after full restoration, weight identity and sealed import checks; preserve durable release ledger"
+  ],
+  "real_existing_score_test": {
+    "cases": 27,
+    "rows": 11577,
+    "original_bytes": 4178191,
+    "compressed_bytes": 1451676,
+    "reduction_percent": 65.25587269705957,
+    "decoded_bytes_identical": true
+  },
+  "ownership_and_corruption_controls": 12,
+  "original_registered_artifacts_preserved": true,
+  "teacher_modified": false,
+  "running_scorer_modified": false,
+  "scientific_acceptance": false,
+  "remote_tasks_started": false,
+  "compression_ratio_used_to_relax_admission": false,
+  "remaining_before_dispatch": [
+    "Predecessor terminal collection and available nonoverlapping GPUs",
+    "Fresh full CPU RAM disk and Linux runtime admission",
+    "Full registered weight archive restoration and identity check in admitted runtime",
+    "Applicable dispatch authority and sealed submission recipe"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-10-20T04:32:09.808522+00:00",
+  "source": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-final-refit-priority-export-consumer-v1-20261005/source/transvision/models/event_track_v2x/persistent_component_tracking.py",
+  "source_sha256": "5d39ae1578d7331968a4bf3ed60062135946d8f89975f1651ff7528454e8b5b1",
+  "observed_source_behavior": [
+    {
+      "lines": [
+        149,
+        153
+      ],
+      "fact": "_setup_store constructs an empty _GlobalLRU; cache and row_cache are views of this in-memory object."
+    },
+    {
+      "lines": [
+        164,
+        168
+      ],
+      "fact": "close clears kernels and shared_cache before closing the underlying store."
+    },
+    {
+      "lines": [
+        186,
+        193
+      ],
+      "fact": "open reconnects and loads database state, then calls _setup_store; it does not deserialize the previous shared_cache."
+    },
+    {
+      "lines": [
+        430,
+        430
+      ],
+      "fact": "audit shared_cache_entries is the length of the current in-memory shared cache."
+    }
+  ],
+  "observed_result": {
+    "event": 6,
+    "prediction_bytes_exact": true,
+    "request_exact": true,
+    "full_audit_bytes_exact": false,
+    "only_decoded_audit_difference": {
+      "shared_cache_entries": {
+        "original": 2163,
+        "reopened": 1706
+      }
+    }
+  },
+  "conclusion": "A database-only fork does not preserve the complete runtime state required for full audit byte parity. The observed cache-count difference is consistent with the explicit close/open cache lifecycle. No evidence here shows a prediction or numerical discrepancy.",
+  "required_next_design": [
+    "Capture and verify ordered cache keys, values and namespace recency before close, plus any other runtime state affecting audit.",
+    "Use independent database copies and independent cache objects; prove no mutable state sharing between branches.",
+    "Require unchanged positive continuation complete audit parity before interpreting a negative intervention.",
+    "Preserve this failed database-only continuation and its original acceptance gate; do not silently ignore shared_cache_entries."
+  ],
+  "rerun_executed": false,
+  "scientific_acceptance": false
+}

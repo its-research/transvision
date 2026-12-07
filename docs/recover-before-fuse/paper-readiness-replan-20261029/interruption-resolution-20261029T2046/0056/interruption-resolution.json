@@ -1,0 +1,113 @@
+{
+  "kind": "teacher3407_0056_interruption_readonly_resolution_v1",
+  "at": "2026-10-29T20:49:58.785578+08:00",
+  "state": "original_numeric_and_wrapper_absent_terminal_reason_unresolved",
+  "sequence": "0056",
+  "PID": 28285,
+  "entry_started_BJT": "2026-10-29T19:57:50.648754+08:00",
+  "numeric_started_BJT": "2026-10-29T19:58:07.158918+08:00",
+  "last_successful_progress": {
+    "at": "2026-10-29T20:05:53.329408+08:00",
+    "sequence_id": "0056",
+    "stage": "fresh_state",
+    "wall_seconds": 482.6753001670004,
+    "CPU_seconds": 3391.8412160000003,
+    "progress": {
+      "sequence": "0056",
+      "component": 61,
+      "states": 31440,
+      "events": 0,
+      "predictions": 0,
+      "max_abs_error": 1.794964177292968e-11
+    }
+  },
+  "first_recorded_missing_BJT": "2026-10-29T20:09:48.222052+08:00",
+  "this_confirmation_BJT": "2026-10-29T20:47:59.857753+08:00",
+  "numeric_process_present": false,
+  "original_wrapper_present": false,
+  "original_wrapper_PID": null,
+  "final_exit_code": null,
+  "final_wall_seconds": null,
+  "final_CPU_seconds": null,
+  "interruption_cause": null,
+  "no_OOM_or_SIGSEGV_cause_established": true,
+  "observed_cpu_seconds_at_last_progress": 3391.8412160000003,
+  "observed_elapsed_since_entry_at_last_progress_seconds": 482.6753001670004,
+  "observed_progress_not_final": true,
+  "terminal_files_exist": {
+    "completion.json": false,
+    "process-exit.json": false,
+    "complete-five-scope-readback.json": false,
+    "failure.json": false,
+    "fresh_state.json": false,
+    "action.json": false
+  },
+  "wrapper_terminal_files_exist": {
+    "batch-completion.json": false,
+    "failed-preserved.json": false,
+    "collection-failed-preserved.json": false,
+    "resource-hold.json": false
+  },
+  "unified_log": {
+    "window_BJT": [
+      "2026-10-29T20:04:00+08:00",
+      "2026-10-29T20:11:00+08:00"
+    ],
+    "returncode": 0,
+    "matched_events": 0,
+    "not_proof_of_no_exit": true
+  },
+  "matching_crash_reports": 0,
+  "completed_scopes": [
+    "runtime_raw_cache203_context",
+    "structure",
+    "causal"
+  ],
+  "missing_scopes": [
+    "fresh_state complete states/output/predictions result",
+    "action full report"
+  ],
+  "reuse": "Retain three complete scope reports with exact original scope_end SHA; no state31440 checkpoint resume exists and no result is accepted for incomplete fresh_state/action. A future explicit retry can reuse complete reports only via a separately validated source-bound adapter; do not rerun this exclusive-create original entry.",
+  "instrumentation_gaps": [
+    "Original batch plan/dispatch do not record durable wrapper PID or an outer process-exit receipt.",
+    "Wrapper writes child exit after p.wait; both original processes now absent without that receipt; missing receipt does not determine whether termination, crash, external cancellation or I/O issue caused it.",
+    "Native faulthandler file is empty and limited PID logs found no events; neither establishes a cause.",
+    "Fresh_state progress is cumulative diagnostic output, not a durable resumable checkpoint."
+  ],
+  "evidence": {
+    "bounded-unified-log-query.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/bounded-unified-log-query.json",
+      "bytes": 497,
+      "sha256": "edea7a15780280ebf386c0d5da9353f26d0e31a747278dee46bf22bd293f37fb",
+      "mtime": "2026-10-29T20:48:19.280288+08:00"
+    },
+    "completed-scope-preservation-review.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/completed-scope-preservation-review.json",
+      "bytes": 10762,
+      "sha256": "9194f1784ca4d70ebfde4fe5596ab961955f03a35585dda4035fcf6f6444e5c3",
+      "mtime": "2026-10-29T20:49:58.781569+08:00"
+    },
+    "crash-report-inventory.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/crash-report-inventory.json",
+      "bytes": 358,
+      "sha256": "4ac275c87864ac2e99a721963f51d47a1a381d3a740c6d48b81d2c263a2610ca",
+      "mtime": "2026-10-29T20:47:59.890071+08:00"
+    },
+    "process-observation.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/0056/process-observation.json",
+      "bytes": 726,
+      "sha256": "6685102c4d20ff0ff579fb6f4628281ccdb421a17c0b6a61f36f6fc50a243540",
+      "mtime": "2026-10-29T20:47:59.888092+08:00"
+    }
+  },
+  "next": [
+    "Preserve original0056 DB/logs/three completed reports and failed-attempt record.",
+    "Do not automatically restart0056 or advance original remaining36 wrapper.",
+    "For a proposed repair, add durable wrapper/child terminal capture in a new version and review an exact-source partial-scope reuse adapter before separate retry authorization."
+  ],
+  "numeric_executed": false,
+  "network_contacted": false,
+  "signals_sent": 0,
+  "existing_experiment_files_modified": false,
+  "source_deleted": false
+}

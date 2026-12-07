@@ -1,0 +1,85 @@
+{
+  "at": "2026-10-28T16:17:36.849271+08:00",
+  "scope": "synthetic fixtures only",
+  "candidate_sha256": "17201045927a4e2b6a87933533dd82772c64122c2248ecddc1c5c9fa7bec1db9",
+  "original_trajectory_sha256": "37ddf0a7437064d41f6df36a0879eb67b19a430e306c2fb1c8d6e48827c894a9",
+  "original_numeric_sha256": "2aecc66e8c6667b8cf3dc1b6b70eda596049d9eab5cfc2a63ab29e9d5298eef5",
+  "cases": [
+    {
+      "key": "initial-late",
+      "events": 6,
+      "labels": 11,
+      "result_exact_except_elapsed": true,
+      "baseline_seconds": 0.012391583004500717,
+      "candidate_seconds": 0.008745375031139702,
+      "snapshot_cache": {
+        "hits": 37,
+        "misses": 8,
+        "bypasses": 0,
+        "evictions": 6,
+        "entries": 2,
+        "key_bytes": 3313,
+        "max_entries": 2,
+        "max_key_bytes": 4194304
+      }
+    },
+    {
+      "key": "initial-disconnected",
+      "events": 6,
+      "labels": 16,
+      "result_exact_except_elapsed": true,
+      "baseline_seconds": 0.00958883302519098,
+      "candidate_seconds": 0.008849834033753723,
+      "snapshot_cache": {
+        "hits": 51,
+        "misses": 17,
+        "bypasses": 0,
+        "evictions": 15,
+        "entries": 2,
+        "key_bytes": 1820,
+        "max_entries": 2,
+        "max_key_bytes": 4194304
+      }
+    },
+    {
+      "key": "initial-merge-archived",
+      "events": 6,
+      "labels": 21,
+      "result_exact_except_elapsed": true,
+      "baseline_seconds": 0.013404958008322865,
+      "candidate_seconds": 0.012084167043212801,
+      "snapshot_cache": {
+        "hits": 55,
+        "misses": 22,
+        "bypasses": 0,
+        "evictions": 20,
+        "entries": 2,
+        "key_bytes": 2703,
+        "max_entries": 2,
+        "max_key_bytes": 4194304
+      }
+    }
+  ],
+  "original_and_candidate_reject_mutations": [
+    "archived_prefix_count",
+    "global_cap_count",
+    "missing_candidate",
+    "causal_loss_window",
+    "initial_state_discontinuity"
+  ],
+  "extra_controls": [
+    "exact canonical equality hit",
+    "tree data and arithmetic equality",
+    "immutable tree view",
+    "mutated input does not hit",
+    "non-JSON rejected",
+    "bounded eviction",
+    "oversize bypass",
+    "restoration after exception"
+  ],
+  "complete_fixture_results_equal_except_elapsed": true,
+  "real0030_or_0037_executed": false,
+  "production_code_modified": false,
+  "actual112_timing_or_memory_not_measured": true,
+  "scientific_acceptance": false
+}

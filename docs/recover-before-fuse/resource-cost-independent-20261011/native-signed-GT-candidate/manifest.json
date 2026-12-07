@@ -1,0 +1,64 @@
+{
+  "source": "/Users/lbin/transvision/transvision/models/event_track_v2x/v2v4real_inputs.py",
+  "original_source_sha256": "fe1f93d037d40706936711a2be8c8f4d6446ebe2527ee1e2f11fb4835e7c9133",
+  "candidate_sha256": "841fbb98c1a74f6b50e21d2ca23badbc43a3cb4631ce0b00fe268913ee9a6f28",
+  "scope": "evaluator-only candidate; raw signed extents preserved, generated geometry validation unchanged",
+  "production_source_changed": false,
+  "full_export_retried": false,
+  "accepted": false,
+  "boundary_validation": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/native-signed-GT-candidate/signed-boundary-numeric-validation.json",
+    "sha256": "d67d330bdc32d5cecad5aabca8049b6d2d4004d2e9878953c21f09bacb1d5bfd",
+    "signed_cases": 8,
+    "invalid_cases": 5,
+    "passed": true
+  },
+  "real_frame_validation": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/native-signed-GT-candidate/actual-frame-numeric-validation.json",
+    "sha256": "e288e53b0481f24762074a555bf0c2e2f4b8105183fde4140e8edc31cd3e3726"
+  },
+  "remaining": "candidate must be integrated with explicit GT source/recipe binding and complete-volume audit before full export qualification",
+  "export_wrapper": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/native-signed-GT-candidate/prepare_signed_native_vehicle_GT.py",
+    "sha256": "c73d4e7e96cf15f6ad2eff628e3c3147a5516ef688c0809dcc0e1bbbc11ad909",
+    "source_hash_bound_in_output": true,
+    "evaluation_protocol": "v2v4real-official-benchmark-vehicle-v1",
+    "recipe": "v2v4real-real-matrix-late-gt-native-vehicle-signed-extents-first-id-two-stage-roi-v2",
+    "deployed": false
+  },
+  "retry_scope": "new output for train_03 with signed raw annotations; unchanged inputs/oracle/1e-4 geometry tolerance, followed by previously unexecuted train_04..08; do not rerun accepted train_01..02",
+  "full_train_union_verifier": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/native-signed-GT-candidate/verify_full_train_GT_union.py",
+    "sha256": "62504577e4bff923f4b37b097789e80770488024e233ad49d3aae9d0df9fa63b",
+    "executed_on_full_train": false
+  },
+  "downstream_recipe_gate": "existing production GT loader accepts only v1; explicit v2 qualification and binding required before scan/evaluation, never relabel v2 as v1",
+  "authorization": {
+    "received_at": "2026-10-11T07:55:03.478449+00:00",
+    "user_reply": "批准修正后的 GT 导出重跑及接续",
+    "scope": [
+      "train_03 corrected retry",
+      "train_04..08 first execution"
+    ],
+    "old_failures_preserved": true
+  },
+  "execution": {
+    "started": true,
+    "session_id": 75198,
+    "output_workspace_entry": "/Users/lbin/transvision/test/recover-before-fuse/artifacts/v2v4real-full-train-native-vehicle-signed-GT-20261011",
+    "controller_sha256": "3c331ce3ded3cc392494465c3fe6404134c977327d347414ef47408ec7dbf7b1",
+    "owned_RSS_limit_bytes": 2147483648,
+    "full_union_accepted": false
+  },
+  "full_train_merger": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/native-signed-GT-candidate/merge_full_train_GT.py",
+    "sha256": "f0f05cebdbbd01c40b5f0a2ad852f6d26b2c75e182e3420d98cefe6f19c16832",
+    "executed": false,
+    "required_parts": 8,
+    "required_sequences": 32,
+    "required_paired_frames": 7105,
+    "independent_readback_required": true,
+    "full_statistics_recomputed": true,
+    "stable_protocol_fields_checked": true
+  }
+}

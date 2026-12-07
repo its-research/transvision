@@ -1,0 +1,65 @@
+{
+  "checked_at": "2026-10-19T02:51:18.486148+00:00",
+  "original_driver_sha256": "06fc3b18417c54169a327e69e2b6d5fafdd800445696d786c0d67b152adb0b2f",
+  "original_local_assertions_passed": true,
+  "evaluated_statement_count": 26,
+  "gate_files": [
+    {
+      "role": "gate",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-independent-exclusive-forest-oracle-software-gate-v1-20261002/software-gate-v2.json",
+      "bytes": 1938,
+      "sha256": "b0b266d2310409ea2a74f7616e398ca7bbd1915c2a84d74bf4a1e7a0529b6fb5"
+    },
+    {
+      "role": "action_gate",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-independent-legal-action-search-software-gate-v1-20261002/software-gate.json",
+      "bytes": 9155,
+      "sha256": "2ea2f08ee10ddfa9939df595e8886d5d1f9500c8a7c297eef340202f89549bd8"
+    },
+    {
+      "role": "own_gate",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-exclusive-nonretained-action-CPU-v1-20261002/acceptance.json",
+      "bytes": 2608,
+      "sha256": "9dd727732d008c72844f067287db4a0c6ab1a14af02ebe37bbf8eff9d4731573"
+    },
+    {
+      "role": "feature_gate",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-independent-runtime-cache203-context-software-v1-20261002/final-gate/software-gate.json",
+      "bytes": 3967,
+      "sha256": "d827008ac29610c250c414ff41689b85509cd425324b944e46e4226dfe9f2064"
+    },
+    {
+      "role": "capacity_gate",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-independent-action-capacity-undecided-software-v1-20261002/software-gate.json",
+      "bytes": 1237,
+      "sha256": "a1a8e24b9d880d81da19b7c8c41330952cda246b692ab1272e0ee4181e69115e"
+    }
+  ],
+  "cloud_gate_pending_statements": [
+    "gate_task = Task.get_task(task_id=og['task_id'])",
+    "assert str(gate_task.status) == 'completed'",
+    "for k, a in og['registered_artifacts'].items():\n    assert gate_task.artifacts[k].hash == a['sha256'] and gate_task.artifacts[k].size == a['bytes']"
+  ],
+  "own_state_task_id": "e1604717999c41018436055baf602042",
+  "registered_artifacts_expected": {
+    "case-databases": {
+      "bytes": 129914,
+      "sha256": "416a8c66b0203df55771d268f4e4a330da29590864a07fdb5b3580f91a4c464a"
+    },
+    "interface-matrix": {
+      "bytes": 223045,
+      "sha256": "423f9e6dd4dedc728bbf8595f02dab514a1baf105930ee0a835b0196377caf91"
+    }
+  },
+  "gate_files_absent_from_raw_cache_bundle": [
+    "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-independent-exclusive-forest-oracle-software-gate-v1-20261002/software-gate-v2.json",
+    "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-independent-legal-action-search-software-gate-v1-20261002/software-gate.json",
+    "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-exclusive-nonretained-action-CPU-v1-20261002/acceptance.json",
+    "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-independent-runtime-cache203-context-software-v1-20261002/final-gate/software-gate.json",
+    "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-independent-action-capacity-undecided-software-v1-20261002/software-gate.json"
+  ],
+  "raw_cache_manifest_modified": false,
+  "remote_transfer_performed": false,
+  "real_semantic_database_audits": 0,
+  "scientific_acceptance": false
+}

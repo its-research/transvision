@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-10-11T06:02:58.295804+00:00",
+  "scope": "independent full9D replay reader prerequisites",
+  "source_references": {
+    "transvision/models/event_track_v2x/persistent_forest.py": "c18a7cc808af096869748df2e947d3f7cf6599743054b63d65610d12460c002d",
+    "transvision/models/event_track_v2x/persistent_component_store.py": "72a5a0cbd46eabddd07be4b8187f79ec21a96aecfb0065bfc3bd1b5062ea9745",
+    "transvision/models/event_track_v2x/tracking_v2.py": "c89214cf9071b8e1e3de1c2a0bdd50c9f9b857b36034b52c9c1ba8fde837d189"
+  },
+  "must_reconstruct": [
+    "component_members local/global mapping",
+    "output_handle parent and previous_root chains",
+    "causal state/source/node order",
+    "constant velocity propagation and full covariance cross terms",
+    "fixed-weight covariance intersection with wrapped yaw",
+    "birth/prune/survival/expiry and root track identity"
+  ],
+  "original_tolerance": {
+    "atol": 0.0001,
+    "rtol": 0.0001
+  },
+  "production_imports_allowed": false,
+  "completed": false,
+  "full_F_acceptance": false
+}

@@ -1,0 +1,315 @@
+{
+  "checked_at": "2026-10-10T01:06:05.546570+00:00",
+  "workers": [
+    {
+      "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "f599c282a8a848d1a0c8d47519a679c3",
+          "name": "GPU8-3090",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.27-3090:gpu0,1,2,3",
+      "task": {
+        "id": "ec01f0026110430c96943fd2c10251ee",
+        "name": "carbrand_mobilenetv3l_20261009",
+        "running_time": 55465000,
+        "last_iteration": 33
+      },
+      "queues": [
+        {
+          "id": "a42b106a00ce4ac09a42454df7541e89",
+          "name": "GPU4-3090",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.26-V100:gpu4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "3925e906ce484620a941e6ccedc4bdbd",
+          "name": "GPU4-V100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.27-3090:gpu4,5,6,7",
+      "task": {
+        "id": "89e373577c9341ad8d5a6fcb16560931",
+        "name": "GTR-vehiclekptdet-640-20261009-8kpt-alldata-v1-loss-0.5-smalldata",
+        "running_time": 72434000,
+        "last_iteration": 0
+      },
+      "queues": [
+        {
+          "id": "a42b106a00ce4ac09a42454df7541e89",
+          "name": "GPU4-3090",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "dbbd57f63e824689afc9730a5953f09c",
+        "name": "RBF final-refit recovery-off bound full-train seed2027 3117a472005fe590",
+        "running_time": 432624000,
+        "last_iteration": 0
+      },
+      "queues": [
+        {
+          "id": "afc10238648c40808d68ea5b52c20c2a",
+          "name": "GPU8-V100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.35.121-L40S:gpu0,1,2",
+      "task": null,
+      "queues": [
+        {
+          "id": "8d0f8b54037249eeb0f1cc70cbfe73ab",
+          "name": "GPU3-L40S",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.130-5090:gpu0,1,2,3",
+      "task": null,
+      "queues": [
+        {
+          "id": "5a84454c072349069e7b61af38637c6d",
+          "name": "GPU4-5090",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "next_task": {
+            "id": "bb9fb313fca94978973795cb3fd327e0",
+            "name": "RBF seed2027 authorized exact-original 8xA100 rerun 20261008"
+          },
+          "num_tasks": 1
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "task": {
+        "id": "e7fb605d869b4362b558f35b40ff9c2b",
+        "name": "sam3_infer_roadside_origin_20260922",
+        "running_time": 1366661000,
+        "last_iteration": 0
+      },
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "7cd0fdee614e4c92965438a159280d61",
+        "name": "RBF recovery-off seed3407 diagnostic restart 4xA100 20261010",
+        "running_time": 2814000,
+        "last_iteration": 0
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "clearml-services",
+      "task": null,
+      "queues": [
+        {
+          "id": "85707f0acbd04a4d95b49202474866b3",
+          "name": "services",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.130-5090:gpu4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "5a84454c072349069e7b61af38637c6d",
+          "name": "GPU4-5090",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "9f096a047a6c426fae3650186aebd8ff",
+          "name": "GPU8-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.26-V100:gpu0,1,2,3",
+      "task": null,
+      "queues": [
+        {
+          "id": "3925e906ce484620a941e6ccedc4bdbd",
+          "name": "GPU4-V100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.35.121-L40S:gpu3,4,5",
+      "task": null,
+      "queues": [
+        {
+          "id": "8d0f8b54037249eeb0f1cc70cbfe73ab",
+          "name": "GPU3-L40S",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "1b7f24ea882d4534b573e281f4631281",
+        "name": "RBF recovery-off seed1337 diagnostic restart 4xA100 20261010",
+        "running_time": 2873000,
+        "last_iteration": 0
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "e02ffdb014bd40469d9df9d24d5c0138",
+          "name": "GPU8-5090",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "queues": [
+    {
+      "id": "d46542298d634e7d8c2ef395766ccd7d",
+      "name": "default"
+    },
+    {
+      "id": "85707f0acbd04a4d95b49202474866b3",
+      "name": "services"
+    },
+    {
+      "id": "5cc9dc7ea52b40ce92909aa155b292a9",
+      "name": "GPU-1"
+    },
+    {
+      "id": "9350f33af13a448da8339eb7bea52fdf",
+      "name": "GPU4-A100"
+    },
+    {
+      "id": "9bdcf6a04d6e4a03bc8f3d900451a8ab",
+      "name": "GPU4-T4"
+    },
+    {
+      "id": "a42b106a00ce4ac09a42454df7541e89",
+      "name": "GPU4-3090"
+    },
+    {
+      "id": "8d0f8b54037249eeb0f1cc70cbfe73ab",
+      "name": "GPU3-L40S"
+    },
+    {
+      "id": "3925e906ce484620a941e6ccedc4bdbd",
+      "name": "GPU4-V100"
+    },
+    {
+      "id": "4d5f22e2c90b4304b4e493a6e7f3f533",
+      "name": "GPU4-V100-1"
+    },
+    {
+      "id": "5a84454c072349069e7b61af38637c6d",
+      "name": "GPU4-5090"
+    },
+    {
+      "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+      "name": "GPU8-A100"
+    },
+    {
+      "id": "afc10238648c40808d68ea5b52c20c2a",
+      "name": "GPU8-V100"
+    },
+    {
+      "id": "f599c282a8a848d1a0c8d47519a679c3",
+      "name": "GPU8-3090"
+    },
+    {
+      "id": "e02ffdb014bd40469d9df9d24d5c0138",
+      "name": "GPU8-5090"
+    },
+    {
+      "id": "f3abe3d95cd443e4bf15fac45ef7a6f1",
+      "name": "GPU3-3090"
+    },
+    {
+      "id": "060b425c79d94c79b6550e4dc1526962",
+      "name": "GPU4-A6000"
+    },
+    {
+      "id": "fba9d89ec29e485a9f35df12dd7639ad",
+      "name": "GPU4-2080ti"
+    },
+    {
+      "id": "9f096a047a6c426fae3650186aebd8ff",
+      "name": "GPU8-2080ti"
+    },
+    {
+      "id": "105a793f0b9d42679f6c477755892b33",
+      "name": "GPU4-A100-0-3"
+    }
+  ]
+}

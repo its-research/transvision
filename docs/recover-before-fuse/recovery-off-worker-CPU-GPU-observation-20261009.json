@@ -1,0 +1,141 @@
+{
+  "checked_at": "2026-10-09T08:23:55.925177+00:00",
+  "stats": {
+    "workers": [
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "metrics": [
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  2.2339999675750732,
+                  2.23799991607666,
+                  2.377500057220459,
+                  2.2320001125335693
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "metrics": [
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  2.243000030517578,
+                  2.2309999465942383,
+                  2.3769999742507935,
+                  2.240000009536743
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+        "metrics": [
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  96.3030014038086,
+                  96.67500305175781,
+                  96.75700378417969,
+                  96.48500061035156
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  17.098750114440918,
+                  15.556749820709229,
+                  16.37512516975403,
+                  18.457500219345093
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "bindings": [
+    {
+      "worker_id": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "dbbd57f63e824689afc9730a5953f09c",
+        "name": "RBF final-refit recovery-off bound full-train seed2027 3117a472005fe590",
+        "running_time": 372491000,
+        "last_iteration": 0
+      },
+      "last_activity_time": "2026-10-09 08:23:25.623418+00:00"
+    },
+    {
+      "worker_id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "178d14e808504f8cabff65223939c38a",
+        "name": "RBF final-refit recovery-off bound full-train seed3407 09559aef272200a4",
+        "running_time": 372277000,
+        "last_iteration": 0
+      },
+      "last_activity_time": "2026-10-09 08:23:32.553513+00:00"
+    },
+    {
+      "worker_id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "2a57ddaf3ea64a65b832a7025f3b66ad",
+        "name": "RBF final-refit recovery-off bound full-train seed1337 d3a7475f14a53484",
+        "running_time": 372403000,
+        "last_iteration": 0
+      },
+      "last_activity_time": "2026-10-09 08:23:35.987042+00:00"
+    }
+  ],
+  "scope": "worker-level aggregate metrics; CPU load may include worker or other host processes; does not prove producer advancement",
+  "A100_stop_exempt": true,
+  "mutations_performed": false
+}

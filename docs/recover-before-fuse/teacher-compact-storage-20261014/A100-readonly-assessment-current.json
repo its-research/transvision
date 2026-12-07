@@ -1,0 +1,63 @@
+{
+  "checked_at": "2026-10-15T20:14:54.667851+00:00",
+  "evidence_path": "docs/recover-before-fuse/teacher-compact-storage-20261014/ClearML-heartbeat-readonly-20261016-041454.json",
+  "evidence_sha256": "5fe8082027fd9da7b76e2476596edb75272e8d6ca20015ed5dfbfb2cf94ce197",
+  "recovery2027_task_id": "11359cd1a18c4083bb144ca3f6a6f352",
+  "status": "in_progress",
+  "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+  "latest_any_console_log_unix_ms": 1792094539190,
+  "latest_log_age_seconds": 755.4778509140015,
+  "latest_completed_events": 367,
+  "schedule_total": 452,
+  "new_artifacts": 0,
+  "ETA": null,
+  "GPU_worker_recent_metrics": [
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "min_avg_GPU_usage": 10.696500062942505,
+      "max_avg_GPU_usage": 12.895124673843384,
+      "last_avg_GPU_usage": 11.794625043869019
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "min_avg_GPU_usage": 20.540250301361084,
+      "max_avg_GPU_usage": 26.321250438690186,
+      "last_avg_GPU_usage": 24.413125038146973
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "min_avg_GPU_usage": 0.0,
+      "max_avg_GPU_usage": 0.0,
+      "last_avg_GPU_usage": 0.0
+    }
+  ],
+  "GPU_metric_attribution_per_PID_not_available": true,
+  "physical_GPU0_3_intersection_with_other_live_task_persists": true,
+  "GPU4_7_empty_worker_not_schedulable_due_to_8card_reservation": true,
+  "next_action": "Preserve task: real event progress resumed358->367, but newest event log is over12minutes old. Continue half-hour read-only monitoring; do not infer root cause solved or ETA from this single schedule.",
+  "user_diagnostic_entry_question_pending": false,
+  "task_stopped": false,
+  "new_scientific_acceptance": false,
+  "GPU_metrics_note": "Worker-aggregated five-minute data; cannot attribute utilization to individual experiment or PID.",
+  "task_monitor_evidence_path": "docs/recover-before-fuse/teacher-compact-storage-20261014/A100-task-monitor-diagnostic-assessment-20261015.json",
+  "task_monitor_evidence_sha256": "7bcae245e30f4670543367f7b1b0dc2df48dcac88f4840e5e8dc181d57de1ba1",
+  "latest_task_monitor_scalar_unix_ms": 1792076496778,
+  "rank_PID_or_stack_evidence_available": true,
+  "GPU_worker_recent_metrics_are_historical": true,
+  "task_PID_evidence_available": true,
+  "Python_stack_evidence_available": false,
+  "readonly_PID_diagnostic_path": "docs/recover-before-fuse/teacher-compact-storage-20261014/A100-bounded-readonly-PID-diagnostic-assessment-20261015.json",
+  "readonly_PID_diagnostic_SHA256": "24806758a6eca74d266d6771d5b45faf727f56851daf860275f7bf0a9c294619",
+  "readonly_PID_diagnostic_task_id": "8e2b1aa405eb44388abb67e73f2431b7",
+  "readonly_PID_diagnostic_status": "completed",
+  "production_PID659_sample": {
+    "interval_seconds": 5.002770662307739,
+    "user_CPU_tick_delta": 500,
+    "system_CPU_tick_delta": 0,
+    "state_both_samples": "R",
+    "IO_counters_changed": false,
+    "rank_identity_note": "PID matches latest production progress_id; no environment rank selector.",
+    "exact_hot_code_path_proven": false
+  },
+  "previous_stall_not_proven_infinite_loop": true
+}

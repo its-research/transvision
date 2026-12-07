@@ -1,0 +1,116 @@
+{
+  "id": "c2139c3047184aceab0c7dfa008def9a",
+  "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+  "user": "6a06e717714dcb39142f652c608437cb",
+  "name": "remote-storage-byte-admission-once",
+  "type": "testing",
+  "status": "completed",
+  "status_reason": "worker execution done",
+  "status_message": "Changed by clearml-agent ubuntu26-2:gpu0,1,2,3",
+  "status_changed": "2026-11-01T21:24:11.142000+00:00",
+  "comment": "Auto-generated at 2026-11-01 21:17:39 UTC by root@0b5c4df7ebac",
+  "report_assets": [],
+  "created": "2026-11-01T21:17:39.162000+00:00",
+  "started": "2026-11-01T21:17:41.675000+00:00",
+  "completed": "2026-11-01T21:24:11.140000+00:00",
+  "active_duration": 389,
+  "project": "554cc570cfe54f82acbc0577e4f74212",
+  "output": {
+    "destination": "http://10.100.34.118:8081"
+  },
+  "execution": {
+    "test_split": 0,
+    "parameters": {},
+    "model_desc": {},
+    "model_labels": {},
+    "artifacts": [
+      {
+        "key": "readonly-byte-capacity",
+        "type": "custom",
+        "mode": "output",
+        "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/remote-storage-byte-admission-once.c2139c3047184aceab0c7dfa008def9a/artifacts/readonly-byte-capacity/readonly-byte-capacity.json",
+        "hash": "4c290b1b43ce9d0557f862059be0c693dae6eb932802e160d125e393c2b879b3",
+        "content_size": 2890,
+        "timestamp": 1793568232,
+        "type_data": {
+          "preview": "readonly-byte-capacity.json - 2.89 KB\n",
+          "content_type": "application/json"
+        },
+        "display_data": []
+      }
+    ],
+    "queue": "fba9d89ec29e485a9f35df12dd7639ad"
+  },
+  "tags": [],
+  "system_tags": [],
+  "script": {
+    "binary": "python",
+    "repository": "",
+    "branch": "",
+    "version_num": "",
+    "entry_point": "probe.py",
+    "working_dir": ".",
+    "requirements": {
+      "pip": "clearml==2.1.2"
+    },
+    "diff": "\"\"\"Read-only byte-valued storage prerequisite. Never dispatches or qualifies models.\"\"\"\nimport argparse\nimport datetime\nimport importlib.metadata\nimport json\nimport os\nfrom pathlib import Path\nimport platform\nimport subprocess\n\n\ndef capacity(original_bytes, max_output_bytes, reserve_bytes, available_bytes):\n    values = (original_bytes, max_output_bytes, reserve_bytes, available_bytes)\n    if any(type(x) is not int or x < 0 for x in values):\n        raise ValueError('All capacities must be explicit nonnegative integer bytes')\n    # Preserve original source while holding compact and sealed outputs together.\n    required = original_bytes + 2 * max_output_bytes + reserve_bytes\n    return {'required_free_bytes_before_transfer': required,\n            'available_bytes': available_bytes,\n            'byte_capacity_passed': available_bytes >= required}\n\n\ndef observe(root, original_bytes, max_output_bytes, reserve_bytes):\n    path = Path(root).resolve(strict=True)\n    if not path.is_dir():\n        raise ValueError('Scratch root must be an existing directory')\n    stats = os.statvfs(path)\n    result = capacity(original_bytes, max_output_bytes, reserve_bytes,\n                      stats.f_bavail * stats.f_frsize)\n    versions = {}\n    for name in ('numpy', 'torch', 'clearml'):\n        try:\n            versions[name] = importlib.metadata.version(name)\n        except importlib.metadata.PackageNotFoundError:\n            versions[name] = None\n    try:\n        gpu = subprocess.run(['nvidia-smi', '--query-gpu=uuid,memory.total,memory.used,utilization.gpu',\n                              '--format=csv,noheader,nounits'], capture_output=True,\n                             text=True, timeout=15)\n        gpu_record = {'exit_code': gpu.returncode, 'stdout': gpu.stdout,\n                      'stderr': gpu.stderr,\n                      'visible_device_view_does_not_prove_host_mapping': True}\n    except (OSError, subprocess.TimeoutExpired) as error:\n        gpu_record = {'unavailable': type(error).__name__}\n    try:\n        memory = Path('/proc/meminfo').read_text()\n    except OSError:\n        memory = None\n    return dict(result, at=datetime.datetime.now().astimezone().isoformat(),\n                scratch_root=str(path), device_id=path.stat().st_dev,\n                python_executable=os.sys.executable, python_version=platform.python_version(),\n                machine=platform.machine(), package_versions=versions,\n                memory_metadata=memory, gpu_metadata=gpu_record,\n                byte_capacity_only=True, full_environment_or_physical_GPU_admitted=False,\n                source_bytes_verified=False, numerical_acceptance=False,\n                signals_sent=0, resource_limits_changed=False, files_created=0,\n                task_submitted=False)\n\n\n\nfrom clearml import Task\ntask = Task.init(project_name='Thesis/Recover-Before-Fuse/Diagnostics',\n                 task_name='remote-storage-byte-admission-once')\ngrant = json.loads(task.get_parameters()['General/authorization_json'])\nassert grant['approved'] is True and grant['direct_human_reply_received'] is True\nassert grant['scope'] == 'ubuntu26-2_readonly_storage_capacity_once'\nassert grant['execution_count'] == 1 and grant['automatic_retry'] is False\nassert task.get_output_destination().rstrip('/') == 'http://10.100.34.118:8081'\nresult = observe('/tmp', 22251650133, 42196000768, 8589934592)\nresult['task_id'] = task.id\nresult['authorized_scope'] = grant['scope']\nresult['original_storage_contract_unchanged'] = True\nreport = Path('readonly-byte-capacity.json')\nreport.write_text(json.dumps(result, indent=2) + '\\n')\nassert task.upload_artifact('readonly-byte-capacity', artifact_object=report, wait_on_upload=True)\ntask.close()\n"
+  },
+  "last_worker": "ubuntu26-2:gpu0,1,2,3",
+  "last_worker_report": "2026-11-01T21:24:05.456000+00:00",
+  "last_update": "2026-11-01T21:24:11.142000+00:00",
+  "last_change": "2026-11-01T21:24:11.142000+00:00",
+  "last_iteration": 0,
+  "last_metrics": {},
+  "unique_metrics": [],
+  "metric_stats": {
+    "d41d8cd98f00b204e9800998ecf8427e": {
+      "metric": "",
+      "event_stats_by_type": {
+        "log": {
+          "last_update": 1793568248229
+        }
+      }
+    }
+  },
+  "hyperparams": {
+    "General": {
+      "authorization_json": {
+        "section": "General",
+        "name": "authorization_json",
+        "value": "{\"api_host\": \"http://10.100.35.118:8008\", \"approved\": true, \"automatic_retry\": false, \"create_count\": 1, \"direct_human_reply_received\": true, \"dispatcher_SHA256\": \"f6ac302db55b514ff151fdaa10e6e7700849a783daff16df0320d6a655900278\", \"eligible_workers\": [\"ubuntu26-2:gpu0,1,2,3\", \"ubuntu26-2:gpu4,5,6,7\"], \"enqueue_count\": 1, \"execution_count\": 1, \"files_host\": \"http://10.100.34.118:8081\", \"human_reply\": \"\\u672a\\u6388\\u6743\\u7684\\u6388\\u6743\", \"preserve_all_live_tasks\": true, \"readonly_nvidia_query_authorized\": true, \"result_publication_authorized\": true, \"scope\": \"ubuntu26-2_readonly_storage_capacity_once\", \"script_SHA256\": \"c33ae76106981e935303150b4208a749f3bc53bf4823965384aa1b161b8f1915\", \"source_publication_authorized\": true, \"ubuntu26_route_exception_for_metadata_only\": true, \"umbrella_authorization\": \"/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/current-pending-five-human-approval-20261102.json\"}",
+        "type": "str",
+        "description": ""
+      }
+    }
+  },
+  "configuration": {},
+  "runtime": {
+    "_exec_agent_hostname": "ubuntu26-2",
+    "CLEARML VERSION": "clearml-2.1.5",
+    "CLI": "probe.py",
+    "progress": "0",
+    "platform": "linux",
+    "python_version": "3.12.3",
+    "python_exec": "/usr/bin/python3.12",
+    "OS": "Linux-7.0.0-30-generic-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "cpu_cores": 64,
+    "memory_gb": 61.5,
+    "hostname": "e71417dd196d",
+    "gpu_count": 4,
+    "gpu_type": "NVIDIA GeForce RTX 2080 Ti, NVIDIA GeForce RTX 2080 Ti, NVIDIA GeForce RTX 2080 Ti, NVIDIA GeForce RTX 2080 Ti",
+    "gpu_memory": "11GB, 11GB, 11GB, 11GB",
+    "gpu_driver_version": "595.84",
+    "gpu_driver_cuda_version": "13.2"
+  },
+  "models": {
+    "input": [],
+    "output": []
+  },
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "--security-opt=no-new-privileges",
+    "setup_shell_script": ""
+  },
+  "last_changed_by": "bc2c93edf637055df5d6b4d31ee26f2b"
+}

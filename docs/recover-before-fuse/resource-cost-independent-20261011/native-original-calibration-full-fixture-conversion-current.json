@@ -1,0 +1,66 @@
+{
+  "fixture_only": true,
+  "frames": 1993,
+  "empty_frames_preserved": true,
+  "output": "/private/tmp/rbf-native-original-calibration-software-abuc0vus",
+  "verifier_sha256": "18f5a96764d7c2415904148f830d4952f5c42911e4d330725452c44d9b4b2ddf",
+  "conversion_receipt": {
+    "kind": "v2v4real_native_box_conversion_receipt_v1",
+    "fixture": true,
+    "target_coordinates": "dmstrack_ab3dmot_kitti_hwlxyzry",
+    "evaluation_class": "vehicle",
+    "complete_test_frames": 1993,
+    "ground_truth_sha256": "e18f60807f59a714383b232f7fe8cc17c5f6b6eaa71f0f0572d5920c7ad84364",
+    "predictions_sha256": "c8b8eb82b46378d3476a997ee7103ecadb4176e84c506817acf53ef5d7e485c1",
+    "input_sha256": {
+      "/private/tmp/rbf-native-original-calibration-software-abuc0vus/conversion-input.json": "5e289bbf8465f6d09c644409e2f042c0cf818c5d55cc1ea2b269c663d5b1b215",
+      "/private/tmp/rbf-native-original-calibration-software-abuc0vus/world.jsonl": "d31d020c4ad0c9e8caf3ebba9284955a075da4eb4fd676d1e7cf2d50af875934",
+      "/private/tmp/rbf-native-original-calibration-software-abuc0vus/vehicle-gt/manifest.json": "58b9bb7e7eed46dff81deba51fcacbc06fc36b846a356d0924791aa479e79aa8",
+      "/private/tmp/rbf-native-original-calibration-software-abuc0vus/mapping.jsonl": "73c6ecbad38a5695cebfe1210f9ce3091cd1b2ae236fa6e8b4080b6f543e70fe",
+      "/private/tmp/rbf-native-original-calibration-software-abuc0vus/poses.jsonl": "5e44bd213fb1a4d8b5c1db4c9698704a471c1183c19d34a8c4933de48633142f",
+      "/private/tmp/rbf-native-original-calibration-software-abuc0vus/original-projection.jsonl": "52f2842ec68fcbb14e48036f9306a33a8bec8491da3f95018964a965328214e2",
+      "/private/tmp/rbf-native-original-calibration-software-abuc0vus/vehicle-gt/frames.jsonl": "d8c414b2b33db68be03236bf94b565a6c0a27dca889983e2eb59668b79ca9691",
+      "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/native-signed-GT-candidate/evaluation_pose_adapter.py": "969ae1d84d5ce1d488d5ad5075e5783be946499a91105e8d151f0356f13a0b35"
+    },
+    "source": {
+      "repository": "https://github.com/eddyhkchiu/DMSTrack",
+      "commit": "d3b9949499c8e68ea33060873bd1cb95b6d4d323",
+      "files": {
+        "AB3DMOT/scripts/KITTI/evaluate.py": "a009b926cffbc396c9a131392b47623e32aacc268acc3d4c3c99b3b9e64d39de",
+        "AB3DMOT/scripts/KITTI/munkres.py": "9662d22a7e9d148af696c0e26a4b0f349f236c16fd533243d579f0dd3dde8cbc",
+        "AB3DMOT/scripts/KITTI/mailpy.py": "f268398d772297175df09defb73e863c4f15977983c2337385b7c838c8cb5520",
+        "AB3DMOT/AB3DMOT_libs/dist_metrics.py": "049adbe586811d7b158b0f8d4548178e8d52aafed7013a0917f3f2615e0786c5",
+        "AB3DMOT/AB3DMOT_libs/box.py": "0c7a9d2f16743b912d7024e3756c7b847a21bcae4f7ac086afa0a09bc2ac7268",
+        "AB3DMOT/AB3DMOT_libs/kitti_oxts.py": "1165ec524c593f20d916dd3a46096db0d58bfd5e333249bd602d51635a1f0867",
+        "AB3DMOT/scripts/KITTI/v2v4real_val_evaluate_tracking.seqmap.val": "840783eed9ab01cdd359015b03ef9b9ba0f867a1ab78882e7dd2d8323f8d1c5f"
+      }
+    },
+    "geometry_source": {
+      "commit": "d3b9949499c8e68ea33060873bd1cb95b6d4d323",
+      "files": {
+        "V2V4Real/opencood/utils/box_utils.py": "961914a1291f57e86d9a7416e7318a3e911f0de8fb98a0c4492e2a9d5785de86",
+        "V2V4Real/opencood/utils/common_utils.py": "12d89510b0e8f2c29def3b2cf1963ae790e226fa056d8d7cc0b0f70cd9d5be21",
+        "V2V4Real/opencood/tools/inference.py": "1a3c3b6c9afda4d66edcda9a9df790114376e39933fd960abb0551703cf623e5"
+      }
+    },
+    "wrapper_sha256": "82e0356ea6c08db1bbb3d16fa492f6a0d00d0313c7e3ebbad7dbe89ca60e00e5",
+    "prediction_class_mapping": {
+      "car": "vehicle"
+    },
+    "excluded_prediction_objects": 0,
+    "prediction_class_mapping_semantics_independently_accepted": false,
+    "identity_mapping_sha256": "ddafcfaac6af8a894fd1da7c8f02e1afbd98219e626886f6726f09d57b33d5e0",
+    "transform_convention": "explicit_column_vector_world_to_current_ego_lidar",
+    "export_formula": "unchanged_inference.py_corner_to_center_hwl_then_xyz_reorder_then_y_z_swap",
+    "precision": "fixed_float32_world_projection_and_restored_native_float32_GT_corner_array",
+    "bbox_2d": "four_zeros_as_fixed_inference_export; native_ignored_unmatched_height_rule_unchanged",
+    "upstream_competition_modified": false,
+    "new_prediction_roi_filter_applied": false,
+    "poses_and_frame_mapping_independently_accepted": false,
+    "conversion_receipt_independently_accepted": false,
+    "world_state_or_corner_conversion_implemented": true,
+    "full_rbf_native_path_accepted": false,
+    "paper_performance_complete": false
+  },
+  "real_prediction_metrics_completed": false
+}

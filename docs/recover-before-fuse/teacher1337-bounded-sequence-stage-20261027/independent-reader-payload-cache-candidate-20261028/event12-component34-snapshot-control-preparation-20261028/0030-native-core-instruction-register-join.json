@@ -1,0 +1,60 @@
+{
+  "at": "2026-10-28T14:03:37.329773+08:00",
+  "input_records": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/independent-reader-payload-cache-candidate-20261028/event12-component34-snapshot-control-preparation-20261028/offline-native-dict-state-readonly-20261028.json",
+      "sha256": "203126de44dc0c8e7c0c16d9bf555800ac505c0fff07f86c79a0c2defbef4d02"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/independent-reader-payload-cache-candidate-20261028/event12-component34-snapshot-control-preparation-20261028/offline-native-fault-bytes-readonly-20261028.json",
+      "sha256": "daf17b3075d08b3e824bf40db5f76cec1ea7959f6d9f1e6fb07d816c6ad3415a"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/independent-reader-payload-cache-candidate-20261028/event12-component34-snapshot-control-preparation-20261028/offline-original-binary-canonical-disassembly-20261028.json",
+      "sha256": "a1e5927bc16b9a3dfb84eb06bccf18db143fdc4ea20b592f049eb67974b45bc9"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/independent-reader-payload-cache-candidate-20261028/event12-component34-snapshot-control-preparation-20261028/offline-core-fault-executable-segment-20261028.json",
+      "sha256": "f8b17672601bb55cd08ac3489aac4db88e493ee8499a4549691735089f50cc71"
+    }
+  ],
+  "original_interpreter_sha256": "b119173f03ba8558b2ddf74044055c74e8ca83e2bea0a6e9d9f98f0bd9d88e67",
+  "saved_instruction_pointer": "0x5769d5",
+  "signal": "SIGSEGV",
+  "siginfo_code": 128,
+  "sha_matched_executable_conditional_jump": {
+    "start": "0x5769d3",
+    "bytes": "0f85c4000000",
+    "length_bytes": 6,
+    "rip_offset_in_instruction": 2,
+    "canonical_disassembly": "  5769d3:\t0f 85 c4 00 00 00    \tjne    576a9d <_PyDict_GetItemWithError@@Base+0x15d>"
+  },
+  "gdb_decode_at_rip": "bad",
+  "core_executable_segment_saved": false,
+  "actual_runtime_text_bytes_in_core_verified": false,
+  "gdb_shared_libraries_symbols_incomplete": true,
+  "registers": {
+    "rdi": "0x7a249711c6c0",
+    "rax": "0xa3c840",
+    "rdx": "0x0800000000000000"
+  },
+  "object_type_value": "0xa3c840",
+  "dict_type_symbol_value": "0xa3c840",
+  "rdi_plus_0x20_at_core": "0x7a24971184b0",
+  "rdi_plus_0x28_at_core": "0x0",
+  "registers_disagree_with_sequential_expected_loads_from_same_rdi": true,
+  "possible_explanations": [
+    "nonsequential control flow",
+    "memory changed between instructions and core capture",
+    "runtime text differs from saved executable",
+    "other state corruption"
+  ],
+  "root_cause_proven": false,
+  "hardware_fault_proven": false,
+  "software_cache_fault_proven": false,
+  "dict_memory_corruption_proven": false,
+  "0030_full_sequence_accepted": false,
+  "no_process_attached": true,
+  "no_experiment_executed": true,
+  "existing_tasks_modified": false
+}

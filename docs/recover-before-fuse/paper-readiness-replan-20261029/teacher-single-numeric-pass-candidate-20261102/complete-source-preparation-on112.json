@@ -1,0 +1,252 @@
+{
+  "at": "2026-11-02T05:31:49.228000+08:00",
+  "manifest": {
+    "scope": "teacher3407_guarded_single_numeric_pass_full0087_control_once",
+    "candidate_files": {
+      "guarded_single_pass.py": "844490bf54edf7e4ff84f47d505cf1c38086802a670a8c76095637bf5dfc84ac",
+      "check_ordered_protocol.py": "ba1bdd4e7702eb3c3de82e98c91944b4a35de380066445e567d41ab20cf9ade4",
+      "compare_once.py": "b08022fd7481e0a03dbc71c0cae3d5fccdd9fba7a7a54a09aed5e87e77687911",
+      "independent_readback.py": "959f95c967666d0c132422b6f12b99f9c1b8b40d13108611ac48df6e06f2f63e",
+      "check_pair_contracts.py": "8e95c6afda6bd64c5ae5832b73721f4d0578e54e26ea709a3e8d7fb5757341f7",
+      "supervise_once.py": "fe80a9d861e5fc0de89bda32abed972410ae5d8a3c2ba1fe99a2868d970fa703",
+      "run_pair_on112_once.py": "cdb74ec187ad6b73369d42573fd535fa302d5f64a349649cad9b96711b22e487"
+    },
+    "original_source_pins": {
+      "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-witness-payload-cache-candidate-20261027/relative-tolerance-contract-v2/control-inputs/source/independent-storage-v2/oracle.py": "686e72bf8180d90405da8070525a1bcb294871fb636fa6165d5fbc7d10ca8f78",
+      "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-witness-payload-cache-candidate-20261027/relative-tolerance-contract-v2/control-inputs/source/independent-storage-v2/trajectory.py": "6586c45b3256852774aa0929c885ead43ee6225904a4a388d356bbb97ba6711b",
+      "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-witness-payload-cache-candidate-20261027/relative-tolerance-contract-v2/control-inputs/source/independent-storage-v2/frozen_tree.py": "24be6bf660cbecadc3102320e18e5b12ff06063b050e4dfc44307d4defeea8a8",
+      "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-witness-payload-cache-candidate-20261027/relative-tolerance-contract-v2/control-inputs/source/independent-storage-v2/frozen_action.py": "671b4e5f38d28efca254888ab47305a8b81bb2b17cb294902cfc2f0cc8b7487a",
+      "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-witness-payload-cache-candidate-20261027/relative-tolerance-contract-v2/control-inputs/source/independent-storage-v2/compact_teacher_live_oracle_adapter.py": "3e847f20f3951e8ae79f7fc874157788e0909418eed530c60dffa83ab79070d8",
+      "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-witness-payload-cache-candidate-20261027/full46-source-preserving-candidate/a100-full46-payload-cache-preparation-20261028/entry/verification-reader.py": "42353d158b1a2f50c6023c93dfa0961ed519a0ac7cdb375d2ea57bc12dacb720",
+      "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/prefix-jumps-once-candidate/jumps_once.py": "ea4c0b597f5ce49b36c9d331f12338f8049236acdb6f621f0e85f85fd41a8956"
+    },
+    "database_SHA256": "6fa8f386718155f26b7f5e1605633bd9f62cd7cd851285bbdc90830921ec04f9",
+    "database_bytes": 104509440,
+    "original_image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "real0087_execution_authorized": false,
+    "numerical_equivalence_proven": false,
+    "existing_tasks_modified": false
+  },
+  "manifest_SHA256": "1b1d16671ec7fa998594845c7292fa2031e010a6fb782889f7bc30d165b798b1",
+  "remote_root": "/home/lbin/rbf-teacher-single-numeric-pass-source-candidate-20261102",
+  "original_database_current_SHA_passed": true,
+  "synthetic_controls": [
+    {
+      "controls": [
+        {
+          "case": "one_complete_recomputation",
+          "passed": true
+        },
+        {
+          "case": "duplicate_inputs_still_require_two_calls",
+          "rejected": true
+        },
+        {
+          "case": "finish_before_numeric",
+          "rejected": true
+        },
+        {
+          "case": "missing_recomputation",
+          "rejected": true
+        },
+        {
+          "case": "record_mismatch",
+          "rejected": true
+        },
+        {
+          "case": "context_mismatch",
+          "rejected": true
+        },
+        {
+          "case": "config_mismatch",
+          "rejected": true
+        },
+        {
+          "case": "extra_numeric_call",
+          "rejected": true
+        },
+        {
+          "case": "repeat_finish",
+          "rejected": true
+        },
+        {
+          "case": "late_guard_call",
+          "rejected": true
+        },
+        {
+          "case": "original_numeric_failure_propagates",
+          "rejected": true
+        },
+        {
+          "case": "failed_numeric_not_consumed",
+          "rejected": true
+        },
+        {
+          "case": "reordered_requests",
+          "rejected": true
+        }
+      ],
+      "control_count": 13,
+      "real_numeric_or_model_or_SQL_executed": false,
+      "full0087_control_executed": false,
+      "active_task_changed": false
+    },
+    {
+      "controls": [
+        {
+          "case": "original_scope_accepted",
+          "passed": true
+        },
+        {
+          "case": "grant_approved_False",
+          "rejected": true
+        },
+        {
+          "case": "grant_direct_human_reply_received_False",
+          "rejected": true
+        },
+        {
+          "case": "grant_execution_count_2",
+          "rejected": true
+        },
+        {
+          "case": "grant_execution_count_True",
+          "rejected": true
+        },
+        {
+          "case": "grant_scope_idle_wait_previous_used_scope",
+          "rejected": true
+        },
+        {
+          "case": "grant_manifest_SHA256_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "rejected": true
+        },
+        {
+          "case": "grant_database_SHA256_cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "rejected": true
+        },
+        {
+          "case": "grant_events_19",
+          "rejected": true
+        },
+        {
+          "case": "grant_labels_per_phase_17306",
+          "rejected": true
+        },
+        {
+          "case": "grant_semantic_ATOL_RTOL_[1e-06, 1e-06]",
+          "rejected": true
+        },
+        {
+          "case": "grant_automatic_retry_True",
+          "rejected": true
+        },
+        {
+          "case": "grant_no_new_resource_caps_False",
+          "rejected": true
+        },
+        {
+          "case": "grant_no_GPU_disabling_False",
+          "rejected": true
+        },
+        {
+          "case": "grant_existing_tasks_preserved_False",
+          "rejected": true
+        },
+        {
+          "case": "grant_running_worker_switch_authorized_True",
+          "rejected": true
+        },
+        {
+          "case": "complete_structural_relation",
+          "passed": true
+        },
+        {
+          "case": "relation_guard_pass_alone_is_numerical_acceptance",
+          "rejected": true
+        },
+        {
+          "case": "relation_full_real_cohort_qualified",
+          "rejected": true
+        },
+        {
+          "case": "relation_active_task_switch_authorized",
+          "rejected": true
+        },
+        {
+          "case": "relation_original_numeric_function_restored",
+          "rejected": true
+        },
+        {
+          "case": "relation_original_numeric_source_SHA256",
+          "rejected": true
+        },
+        {
+          "case": "relation_labels",
+          "rejected": true
+        },
+        {
+          "case": "relation_original_semantic_ATOL_RTOL",
+          "rejected": true
+        },
+        {
+          "case": "join_ordered_input_requests",
+          "rejected": true
+        },
+        {
+          "case": "join_original_numeric_calls",
+          "rejected": true
+        },
+        {
+          "case": "join_complete_ordered_request_stream_consumed",
+          "rejected": true
+        },
+        {
+          "case": "join_numeric_result_lookup_cache",
+          "rejected": true
+        },
+        {
+          "case": "join_tree_validation_lookup_cache",
+          "rejected": true
+        },
+        {
+          "case": "join_max_abs_error",
+          "rejected": true
+        },
+        {
+          "case": "join_unique_raw_witnesses",
+          "rejected": true
+        },
+        {
+          "case": "join_operation_kinds",
+          "rejected": true
+        },
+        {
+          "case": "raw_outer_guard_charge_mismatch",
+          "rejected": true
+        },
+        {
+          "case": "complete_trajectory_flag_mismatch",
+          "rejected": true
+        },
+        {
+          "case": "placeholder_raw_numeric_summary_export",
+          "rejected": true
+        },
+        {
+          "case": "duplicate_json_keys",
+          "rejected": true
+        },
+        {
+          "case": "nonfinite_json",
+          "rejected": true
+        }
+      ],
+      "control_count": 37,
+      "real0087_or_model_or_SQL_executed": false,
+      "full_numeric_equivalence_proven": false
+    }
+  ],
+  "real_oracle_or_model_execution": false,
+  "new_resource_caps": false
+}

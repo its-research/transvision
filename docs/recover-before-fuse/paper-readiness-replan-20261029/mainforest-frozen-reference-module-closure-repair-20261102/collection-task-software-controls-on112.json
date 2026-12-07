@@ -1,0 +1,75 @@
+{
+  "checks": [
+    "five exact existing code SHA pins verified",
+    "original completed two-package publication identity and both readbacks verified",
+    "actual Linux source-only entry module imports without SDK or model execution",
+    "matching synthetic scope accepted; not actual collection authorization",
+    "reject scope approved:False",
+    "reject scope scope:other",
+    "reject scope maximum_attempts:True",
+    "reject scope maximum_attempts:2",
+    "reject scope automatic_retry:True",
+    "reject scope bootstrap_sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "reject scope job_sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "reject scope source_task:6291e52825e245a08c9a113fd80d1707",
+    "reject scope source_task:../bad",
+    "reject scope sequences:45",
+    "reject scope events:7444",
+    "reject scope factor_rows:225176",
+    "reject scope semantic_tolerance:[1e-07, 1e-07]",
+    "reject scope factor_tolerance:[0.001, 0.001]",
+    "reject scope preserve_existing_tasks:False",
+    "reject scope source_deletion_allowed:True",
+    "reject scope Mac_computation_allowed:True",
+    "all six real embedded files staged and same bytes rechecked in isolated fixture",
+    "conflicting existing source rejected without overwrite",
+    "symlink destination rejected",
+    "retained boundary assert platform.system()=='Linux'",
+    "retained boundary assert str(source.status) in ('completed','failed','stopped')",
+    "retained boundary route.admit(task,plan,workspace)",
+    "retained boundary assert not BASE.exists()",
+    "retained boundary total+route.ASSETS",
+    "retained boundary +selected_bytes+5*1024**3",
+    "retained boundary checker.validate_published_job(job,jobtar)",
+    "retained boundary [sys.executable,'-B',str(local/'collect_reference_alias_outputs.py')]",
+    "retained boundary source.reload();assert",
+    "retained boundary accepted['full_goal_A_K_accepted'] is False",
+    "retained boundary retries=0,delete_after_upload=False",
+    "entry cannot submit/restart/stop experiments"
+  ],
+  "count": 36,
+  "embedded_files": {
+    "local/collect_reference_alias_outputs.py": {
+      "bytes": 10821,
+      "sha256": "a1995175711a516ee6199950b24b72216a3be7f1978c1d9b23afd35e430847d6"
+    },
+    "local/verify_reference_alias_collected_full46.py": {
+      "bytes": 15057,
+      "sha256": "5cd0b54b8e834ef31a6b5da88cb35b1ada8ba5bf17b8d6c9f34c8236747f0234"
+    },
+    "local/bootstrap_reference_alias_dependency_first.py": {
+      "bytes": 21899,
+      "sha256": "545dcf3b1c785f3dd41d8499a20e31e1b816a827e3b0032d4df33fe3dca5f768"
+    },
+    "original/verify_registered_attempt_archive.py": {
+      "bytes": 4181,
+      "sha256": "e95fb32715801ecc0acea749b40abc461cc7e53d23491ff009d8033a8539e7fd"
+    },
+    "original/verify_collected_full46_scope.py": {
+      "bytes": 13092,
+      "sha256": "e62d6aa0e6ebba16cd2473678518e3c4ab0382535b886af83f5d2e0feeb85aaf"
+    },
+    "original/authorized-two-package-publication.json": {
+      "bytes": 2195,
+      "sha256": "0acfdfcb417593bfec7723fe5522a0cd1504cb9a0ffbf9414a7f48b41a4e307a"
+    }
+  },
+  "source_bytes": 100391,
+  "source_SHA256": "c4527852983c7481dd5ac596f1799777b75870df69eeeb7d507441d2fedab20c",
+  "actual_Task_created": false,
+  "actual_HTTP_transfers": 0,
+  "actual_runtime_resource_admission": false,
+  "actual_collection": false,
+  "full46_accepted": false,
+  "source_only_preparation": true
+}

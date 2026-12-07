@@ -1,0 +1,147 @@
+{
+  "checked_at": "2026-10-11T01:23:22.840238+00:00",
+  "observer": "local Mac; not 3090",
+  "configured_file_service": "http://10.100.35.118:8081",
+  "inputs": [
+    {
+      "task": "53b4fcaf1f014cbdaeb7dbc62aa35809",
+      "status": "completed",
+      "registered_url": "http://10.100.35.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed1337%202d181ceff727fafe.53b4fcaf1f014cbdaeb7dbc62aa35809/artifacts/input-bundle/input-bundle.tar.gz",
+      "size": 576072630,
+      "sha256": "63990396cc3de73bf743708412cab1f36d577b992c7262d7bacc0a3bf14558a7",
+      "probe": {
+        "status": 206,
+        "url": "http://10.100.35.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed1337%202d181ceff727fafe.53b4fcaf1f014cbdaeb7dbc62aa35809/artifacts/input-bundle/input-bundle.tar.gz",
+        "content_range": "bytes 0-0/576072630",
+        "content_length": "1"
+      }
+    },
+    {
+      "task": "5f8286da9de648e3a2441d0933288362",
+      "status": "completed",
+      "registered_url": "http://10.100.35.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed2027%20bcee857b8592b37c.5f8286da9de648e3a2441d0933288362/artifacts/input-bundle/input-bundle.tar.gz",
+      "size": 548318254,
+      "sha256": "b640186f0dec635a175348c96eaaac2acbc3d56e27f2b6f4c5864290071718cf",
+      "probe": {
+        "status": 206,
+        "url": "http://10.100.35.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed2027%20bcee857b8592b37c.5f8286da9de648e3a2441d0933288362/artifacts/input-bundle/input-bundle.tar.gz",
+        "content_range": "bytes 0-0/548318254",
+        "content_length": "1"
+      }
+    },
+    {
+      "task": "3a412aeaca70409d87146f768d97a389",
+      "status": "completed",
+      "registered_url": "http://10.100.35.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed3407%200d0543c53649c205.3a412aeaca70409d87146f768d97a389/artifacts/input-bundle/input-bundle.tar.gz",
+      "size": 533108419,
+      "sha256": "abc54e5379737cf5ecb80275e2fb67881d4fbaa6dc0218c13e2f0ceddace4e2f",
+      "probe": {
+        "status": 206,
+        "url": "http://10.100.35.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed3407%200d0543c53649c205.3a412aeaca70409d87146f768d97a389/artifacts/input-bundle/input-bundle.tar.gz",
+        "content_range": "bytes 0-0/533108419",
+        "content_length": "1"
+      }
+    }
+  ],
+  "alternate_endpoint_provenance": {
+    "task": "954b1c068a144ff3aaf6cb88b31ba7e6",
+    "key": "failure",
+    "registered_url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Training/V2V%20native%20corrected-target%20joint%20identity%20seed1337%202d181ceff727fafe.954b1c068a144ff3aaf6cb88b31ba7e6/artifacts/failure/GPU-execution-failure.json",
+    "basis": "failed3090 task successfully registered its failure artifact here; input accessibility from3090 still unverified"
+  },
+  "alternate_endpoint_full_byte_verification": [
+    {
+      "input_owner": "53b4fcaf1f014cbdaeb7dbc62aa35809",
+      "candidate_url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed1337%202d181ceff727fafe.53b4fcaf1f014cbdaeb7dbc62aa35809/artifacts/input-bundle/input-bundle.tar.gz",
+      "scope": "local full-byte readback only; no remote deployment or metadata change",
+      "error_type": "TimeoutError",
+      "error": "bounded verification deadline",
+      "elapsed_seconds": 158.31434141704813
+    },
+    {
+      "input_owner": "5f8286da9de648e3a2441d0933288362",
+      "candidate_url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed2027%20bcee857b8592b37c.5f8286da9de648e3a2441d0933288362/artifacts/input-bundle/input-bundle.tar.gz",
+      "scope": "local full-byte readback only; no remote deployment or metadata change",
+      "error_type": "TimeoutError",
+      "error": "bounded verification deadline",
+      "elapsed_seconds": 152.487734625116
+    },
+    {
+      "input_owner": "3a412aeaca70409d87146f768d97a389",
+      "candidate_url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed3407%200d0543c53649c205.3a412aeaca70409d87146f768d97a389/artifacts/input-bundle/input-bundle.tar.gz",
+      "scope": "local full-byte readback only; no remote deployment or metadata change",
+      "error_type": "TimeoutError",
+      "error": "bounded verification deadline",
+      "elapsed_seconds": 150.22897191625088
+    }
+  ],
+  "updated_at": "2026-10-11T01:51:26.702228+00:00",
+  "registered_metadata_unchanged": true,
+  "scientific_acceptance": false,
+  "resumable_full_byte_verification": [
+    {
+      "input_owner": "53b4fcaf1f014cbdaeb7dbc62aa35809",
+      "candidate_url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed1337%202d181ceff727fafe.53b4fcaf1f014cbdaeb7dbc62aa35809/artifacts/input-bundle/input-bundle.tar.gz",
+      "local_cache": "/private/tmp/rbf-3090-native-input-route-readback/63990396cc3de73bf743708412cab1f36d577b992c7262d7bacc0a3bf14558a7.partial",
+      "initial_offset": 473956352,
+      "observer": "local Mac; not 3090",
+      "registered_bytes_match": true,
+      "bytes": 576072630,
+      "sha256": "63990396cc3de73bf743708412cab1f36d577b992c7262d7bacc0a3bf14558a7",
+      "elapsed_seconds": 225.1778514161706
+    },
+    {
+      "input_owner": "5f8286da9de648e3a2441d0933288362",
+      "candidate_url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed2027%20bcee857b8592b37c.5f8286da9de648e3a2441d0933288362/artifacts/input-bundle/input-bundle.tar.gz",
+      "local_cache": "/private/tmp/rbf-3090-native-input-route-readback/b640186f0dec635a175348c96eaaac2acbc3d56e27f2b6f4c5864290071718cf.partial",
+      "initial_offset": 468713472,
+      "observer": "local Mac; not 3090",
+      "registered_bytes_match": true,
+      "bytes": 548318254,
+      "sha256": "b640186f0dec635a175348c96eaaac2acbc3d56e27f2b6f4c5864290071718cf",
+      "elapsed_seconds": 202.78832200029865
+    },
+    {
+      "input_owner": "3a412aeaca70409d87146f768d97a389",
+      "candidate_url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed3407%200d0543c53649c205.3a412aeaca70409d87146f768d97a389/artifacts/input-bundle/input-bundle.tar.gz",
+      "local_cache": "/private/tmp/rbf-3090-native-input-route-readback/abc54e5379737cf5ecb80275e2fb67881d4fbaa6dc0218c13e2f0ceddace4e2f.partial",
+      "initial_offset": 452984832,
+      "observer": "local Mac; not 3090",
+      "registered_bytes_match": true,
+      "bytes": 533108419,
+      "sha256": "abc54e5379737cf5ecb80275e2fb67881d4fbaa6dc0218c13e2f0ceddace4e2f",
+      "elapsed_seconds": 192.44546599965543
+    }
+  ],
+  "prior_resumable_readback_attempts": [
+    [
+      {
+        "input_owner": "53b4fcaf1f014cbdaeb7dbc62aa35809",
+        "candidate_url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed1337%202d181ceff727fafe.53b4fcaf1f014cbdaeb7dbc62aa35809/artifacts/input-bundle/input-bundle.tar.gz",
+        "bytes": 473956352,
+        "error_type": "TimeoutError",
+        "error": "preserved partial after 20min read window",
+        "partial_path": "/private/tmp/rbf-3090-native-input-route-readback/63990396cc3de73bf743708412cab1f36d577b992c7262d7bacc0a3bf14558a7.partial",
+        "registered_bytes_match": false
+      },
+      {
+        "input_owner": "5f8286da9de648e3a2441d0933288362",
+        "candidate_url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed2027%20bcee857b8592b37c.5f8286da9de648e3a2441d0933288362/artifacts/input-bundle/input-bundle.tar.gz",
+        "bytes": 468713472,
+        "error_type": "TimeoutError",
+        "error": "preserved partial after 20min read window",
+        "partial_path": "/private/tmp/rbf-3090-native-input-route-readback/b640186f0dec635a175348c96eaaac2acbc3d56e27f2b6f4c5864290071718cf.partial",
+        "registered_bytes_match": false
+      },
+      {
+        "input_owner": "3a412aeaca70409d87146f768d97a389",
+        "candidate_url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inputs/V2V%20native%20v2%20independently%20admitted%20training%20inputs%20seed3407%200d0543c53649c205.3a412aeaca70409d87146f768d97a389/artifacts/input-bundle/input-bundle.tar.gz",
+        "bytes": 452984832,
+        "error_type": "TimeoutError",
+        "error": "preserved partial after 20min read window",
+        "partial_path": "/private/tmp/rbf-3090-native-input-route-readback/abc54e5379737cf5ecb80275e2fb67881d4fbaa6dc0218c13e2f0ceddace4e2f.partial",
+        "registered_bytes_match": false
+      }
+    ]
+  ]
+}

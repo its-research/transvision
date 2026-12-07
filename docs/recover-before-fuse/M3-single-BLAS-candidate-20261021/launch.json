@@ -1,0 +1,43 @@
+{
+  "scope": "One complete M3 seed2027 replay,21 sequences3316frames; original exact predictions/associations/diagnostics byte acceptance",
+  "command": [
+    "/home/lbin/miniconda3/bin/python",
+    "-u",
+    "/home/lbin/Desktop/eventtrack-cooptrack-runtime-20260911/M3-single-BLAS-supervisor-20261021/run_M3_2027_preserved_plan_candidate.py",
+    "--source-root",
+    "/home/lbin/Desktop/transvision",
+    "--registered-plan",
+    "/home/lbin/Desktop/eventtrack-cooptrack-runtime-20260911/mechanism-diagnostics-20260912-v1/frozen-plan.json",
+    "--validation-root",
+    "/home/lbin/Desktop/eventtrack-cooptrack-runtime-20260911/tracking-validation-20260912",
+    "--checkpoints",
+    "/home/lbin/Desktop/eventtrack-cooptrack-runtime-20260911/association-20260912/external-audit-v1",
+    "--calibration",
+    "/home/lbin/Desktop/eventtrack-cooptrack-runtime-20260911/association-20260912/prepared-v2/calibration.json",
+    "--output",
+    "/home/lbin/Desktop/eventtrack-cooptrack-runtime-20260911/M3-seed2027-single-BLAS-20261021"
+  ],
+  "output": "/home/lbin/Desktop/eventtrack-cooptrack-runtime-20260911/M3-seed2027-single-BLAS-20261021",
+  "supervisor_directory": "/home/lbin/Desktop/eventtrack-cooptrack-runtime-20260911/M3-single-BLAS-supervisor-20261021",
+  "candidate_source_sha256": {
+    "run_M3_2027_preserved_plan_candidate.py": "33176a3916e5e0085a6072d37d6bfc1fcbe2ec3b2cdfa5983d718a3ee7c47b39",
+    "verify_M3_2027_preserved_plan_candidate.py": "65ee0b38ae6569d1fd753e8a15ac7d5310c849d77f0f8d8b5ac2001c92c6daec"
+  },
+  "automatic_retry": false,
+  "numerical_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "CUDA_VISIBLE_DEVICES": "",
+    "NPY_DISABLE_CPU_FEATURES": null
+  },
+  "prior_one_run_authorization_consumed": true,
+  "new_retry_authorization_received": false,
+  "temporary_112_staging_requires_confirmation": true,
+  "external_preservation": "/Volumes/Data/test/recover-before-fuse/M3-single-BLAS-replay-20261021",
+  "original_minimum_free_bytes": 8589934592,
+  "original_runtime_free_guard_bytes": 2147483648,
+  "arbitrary_new_CPU_RAM_caps": false,
+  "full_input_source_model_validation": "unchanged original producer full SHA gates; fresh runtime and resource recheck before launch",
+  "teacher_or_A100_mutation": false
+}

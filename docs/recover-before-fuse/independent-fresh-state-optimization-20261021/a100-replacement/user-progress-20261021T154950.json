@@ -1,0 +1,185 @@
+{
+  "checked_at": "2026-10-21T15:49:50.335386+08:00",
+  "task": "dd343428c89e4f80acf68b3c501043ff",
+  "status": "in_progress",
+  "worker": "10.100.34.18-A100:gpu4,5,6,7",
+  "artifacts": {
+    "full-output-input-admission": {
+      "bytes": 5127,
+      "sha256": "14fa982977f43574bbaef1843dedefd220d03ef26d1a041fc0cc60f5d43ec49d"
+    },
+    "full-output-job": {
+      "bytes": 170355,
+      "sha256": "822b4515897d5b3e8e9a678d1a94c852c5f7169162bbf8123348f6e13aaabae2"
+    },
+    "optimized-bundle": {
+      "bytes": 5955,
+      "sha256": "b75e200cafc0a9eca78890732292ecd0e6aac2cb37bdc060545a5968bcf709ca"
+    }
+  },
+  "event_count": 672,
+  "may_be_truncated": false,
+  "all_five_complete": [
+    "0002",
+    "0010",
+    "0023",
+    "0032",
+    "0036",
+    "0047",
+    "0054",
+    "0060"
+  ],
+  "requested_sequences": {
+    "0060": {
+      "completed_phases": {
+        "runtime_raw_cache203_context": {
+          "stage": "runtime_raw_cache203_context:0060:events",
+          "completed": 203,
+          "unit": "verified_events",
+          "outcome": "completed",
+          "rank": 2,
+          "timestamp": 1792568320021
+        },
+        "structure": {
+          "stage": "structure:0060:events",
+          "completed": 203,
+          "unit": "verified_events",
+          "outcome": "completed",
+          "rank": 2,
+          "timestamp": 1792568370450
+        },
+        "causal": {
+          "stage": "causal:0060:events",
+          "completed": 203,
+          "unit": "verified_events",
+          "outcome": "completed",
+          "rank": 2,
+          "timestamp": 1792568390541
+        },
+        "fresh_state": {
+          "stage": "fresh_state:0060:events",
+          "completed": 203,
+          "unit": "verified_events",
+          "outcome": "completed",
+          "rank": 2,
+          "timestamp": 1792568895507
+        },
+        "conditional_action_search": {
+          "stage": "conditional_action_search:0060:events",
+          "completed": 203,
+          "unit": "verified_events",
+          "outcome": "completed",
+          "rank": 2,
+          "timestamp": 1792568945922
+        }
+      },
+      "latest": {
+        "stage": "conditional_action_search:0060:events",
+        "completed": 203,
+        "unit": "verified_events",
+        "outcome": "completed",
+        "rank": 2,
+        "timestamp": 1792568945922
+      },
+      "last_state_chunk": {
+        "stage": "optimized_fresh_chunk",
+        "states": 88354,
+        "total_states": 88354,
+        "workers": 8,
+        "wall_seconds": 354.9144673757255,
+        "cpu_seconds": 2677.842044308,
+        "timestamp": 1792568750128
+      }
+    },
+    "0066": {
+      "completed_phases": {},
+      "latest": null
+    },
+    "0070": {
+      "completed_phases": {},
+      "latest": {
+        "stage": "runtime_raw_cache203_context:0070:events",
+        "completed": 192,
+        "unit": "verified_events",
+        "rank": 2,
+        "timestamp": 1792568986272
+      }
+    },
+    "0072": {
+      "completed_phases": {},
+      "latest": null
+    },
+    "0077": {
+      "completed_phases": {},
+      "latest": null
+    },
+    "0079": {
+      "completed_phases": {},
+      "latest": null
+    },
+    "0080": {
+      "completed_phases": {},
+      "latest": null
+    },
+    "0081": {
+      "completed_phases": {},
+      "latest": null
+    },
+    "0084": {
+      "completed_phases": {},
+      "latest": null
+    },
+    "0087": {
+      "completed_phases": {},
+      "latest": null
+    },
+    "0093": {
+      "completed_phases": {},
+      "latest": null
+    },
+    "0094": {
+      "completed_phases": {},
+      "latest": null
+    }
+  },
+  "recent_rows": [
+    {
+      "stage": "runtime_raw_cache203_context:0070:events",
+      "completed": 128,
+      "unit": "verified_events",
+      "rank": 2,
+      "timestamp": 1792568976165
+    },
+    {
+      "stage": "runtime_raw_cache203_context:0070:events",
+      "completed": 144,
+      "unit": "verified_events",
+      "rank": 2,
+      "timestamp": 1792568981214
+    },
+    {
+      "stage": "runtime_raw_cache203_context:0070:events",
+      "completed": 160,
+      "unit": "verified_events",
+      "rank": 2,
+      "timestamp": 1792568981214
+    },
+    {
+      "stage": "runtime_raw_cache203_context:0070:events",
+      "completed": 176,
+      "unit": "verified_events",
+      "rank": 2,
+      "timestamp": 1792568986272
+    },
+    {
+      "stage": "runtime_raw_cache203_context:0070:events",
+      "completed": 192,
+      "unit": "verified_events",
+      "rank": 2,
+      "timestamp": 1792568986272
+    }
+  ],
+  "log_path": "/Users/lbin/transvision/docs/recover-before-fuse/independent-fresh-state-optimization-20261021/a100-replacement/user-progress-20261021T154950.events.json",
+  "log_sha256": "b6864179ebd37da1a837912b6cf8c4cfd391040eab34eb8d4bed3e94140d3ba6",
+  "teacher_accessed_or_modified": false
+}

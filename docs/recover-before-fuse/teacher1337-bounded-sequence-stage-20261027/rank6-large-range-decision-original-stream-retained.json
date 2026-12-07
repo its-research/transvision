@@ -1,0 +1,18 @@
+{
+  "at": "2026-10-27T12:37:58.670455+08:00",
+  "probe": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/rank6-eight-large-range-readonly-probe-once/result.json",
+    "sha256": "edcc4fdb342618dfc52318381c61e66694bf23969b63b963371c1dfb68e953d1"
+  },
+  "probe_bytes_per_second": 931732.1804984745,
+  "original_bytes_per_second_during_probe": 240212.20278476295,
+  "combined_observed_bytes_per_second": 1171944.3832832375,
+  "decision": "Do not launch a duplicate full parallel transfer. Keep the original download unchanged and wait for full stream/local SHA.",
+  "reason": "Larger eight-range probe shared approximately1.17MB/s aggregate with the original stream, similar to nearby original-only observations around1.1-1.2MB/s; no useful aggregate gain observed in this test.",
+  "rate_limit_or_network_root_cause_diagnosed": false,
+  "all_possible_parallel_transports_proven_slower": false,
+  "full_archive_qualified": false,
+  "original_process_stopped_restarted_or_modified": false,
+  "new_full_archive_transfer_started": false,
+  "automatic_probe_retry": false
+}

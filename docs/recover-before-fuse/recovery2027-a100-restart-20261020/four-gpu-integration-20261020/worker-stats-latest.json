@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "id": "532169e8c4004d99a3984707fb868c8d",
+    "trx": "532169e8c4004d99a3984707fb868c8d",
+    "endpoint": {
+      "name": "workers.get_stats",
+      "requested_version": "2.35",
+      "actual_version": "2.4"
+    },
+    "result_code": 200,
+    "result_subcode": 0,
+    "result_msg": "OK",
+    "error_stack": null,
+    "error_data": {}
+  },
+  "data": {
+    "workers": [
+      {
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "dates": [
+                  1792474560000,
+                  1792474620000,
+                  1792474680000
+                ],
+                "resource_series": [],
+                "values": [
+                  0.0,
+                  0.0,
+                  0.3682499974966049
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "dates": [
+                  1792474560000,
+                  1792474620000,
+                  1792474680000
+                ],
+                "resource_series": [],
+                "values": [
+                  17.333499908447266,
+                  16.95650005340576,
+                  17.18000030517578
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "dates": [
+                  1792474560000,
+                  1792474620000,
+                  1792474680000
+                ],
+                "resource_series": [],
+                "values": [
+                  217744.9921875,
+                  217673.8515625,
+                  218997.984375
+                ]
+              }
+            ]
+          }
+        ],
+        "worker": "10.100.34.18-A100:gpu4,5,6,7"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{capacity-diagnostic.pdf}
+\caption{Original prefix-record capacity diagnostic for V2V unit 5. Solid and dashed curves show the 272 already committed production audit records (event ordinals 0--271), including retained archived component histories. At the last commit, 935,361 of 970,694 prefix records (96.36\%) belonged to archived components. The separate cross marks a cold-resume diagnostic of event 272: component initialization reached 1,005,180 records, exceeding the unchanged 1,000,000-record limit by 5,180. The transaction rolled back and the original database bytes were preserved. Panel (b) uses an explicitly focused vertical scale. Counts are records, not bytes; byte compression alone does not remove this logical guard. This diagnostic does not qualify the complete unit, independent numerical results, or a repaired full replay.}
+\label{fig:unit5-prefix-capacity-diagnostic}
+\end{figure*}

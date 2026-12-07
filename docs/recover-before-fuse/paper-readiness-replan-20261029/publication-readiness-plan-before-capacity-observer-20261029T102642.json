@@ -1,0 +1,666 @@
+{
+  "version": "2026-10-29-full-contract-replan-v1",
+  "at": "2026-10-29T10:00:33.042603+08:00",
+  "objective": "Complete full original Recover Before Fuse A–K publication evidence without weakening scope or scientific gates",
+  "goal_complete": false,
+  "publication_evidence_ready": false,
+  "native_integration_candidate": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/native-eight-rank-integration/candidate-readiness.json",
+    "bytes": 6013,
+    "sha256": "8154db5ebb169ccc309a0f6247e801bf2584a8b86b14c48e4f0b10a9f1dd2c56"
+  },
+  "goal_source": {
+    "path": "/Users/lbin/.codex/attachments/fe7b3ffd-6692-4c11-8198-014dbd00c8f7/goal-objective.md",
+    "bytes": 10774,
+    "sha256": "40efd1ef3d6399adbf3d92caaedd1100a57f79591dec6523e069fd1834538c57"
+  },
+  "formal_contract": {
+    "path": "/Users/lbin/thesis/tracking/recover-before-fuse/experiments.md",
+    "bytes": 16528,
+    "sha256": "16236bc58ef4008668f89e9930d1789d22f4c7ce3afdc863e59588cd2707abcd"
+  },
+  "current_evidence_audit": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/verified-evidence-and-scoped-coverage.json",
+    "bytes": 117255,
+    "sha256": "6e2f40348ad1558ba6aafffb35c462d20d9f8965fb3ecbb1df06ed5df0e15e7f"
+  },
+  "live_evidence": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T094834.json",
+    "bytes": 326581,
+    "sha256": "32e2ea11d1ff3763ed8b2de76a7bb7cb93ef43be4ab69686ff40d9d26665d5fc"
+  },
+  "source_transfer_admission": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/source-transfer-resource-observation-20261029T0930.json",
+    "bytes": 788,
+    "sha256": "4103e461e6215bfd515a3bbce51f711575029377545834f2b507b01e49ce6092"
+  },
+  "scientific_invariants": {
+    "seeds": [
+      1337,
+      2027,
+      3407
+    ],
+    "semantic_atol": 1e-08,
+    "semantic_rtol": 1e-08,
+    "factor_tolerance": 0.0001,
+    "special_stricter_criteria_preserved": true,
+    "M3_prediction_byte_gate_preserved": true,
+    "no_test_selection": true,
+    "no_future_or_history_rewrite": true,
+    "no_auto_commit_push": true,
+    "live_jobs_and_failures_preserved": true,
+    "all_new_storage": "/Volumes/Data/test/recover-before-fuse",
+    "reduced_scope_is_not_goal_completion": true
+  },
+  "coverage": {
+    "teacher1337": {
+      "full_source_sequences": 46,
+      "qualified_sequences": 10,
+      "qualified_ids": [
+        "0030",
+        "0032",
+        "0037",
+        "0047",
+        "0060",
+        "0077",
+        "0078",
+        "0079",
+        "0084",
+        "0087"
+      ],
+      "qualified_events": 1055,
+      "qualified_labels": 832675,
+      "qualified_factor_rows": 29333,
+      "required_factor_rows": 229212,
+      "remaining_ids": [
+        "0000",
+        "0001",
+        "0002",
+        "0004",
+        "0005",
+        "0008",
+        "0010",
+        "0016",
+        "0018",
+        "0022",
+        "0023",
+        "0025",
+        "0029",
+        "0033",
+        "0034",
+        "0035",
+        "0036",
+        "0040",
+        "0041",
+        "0048",
+        "0049",
+        "0050",
+        "0054",
+        "0055",
+        "0056",
+        "0057",
+        "0062",
+        "0066",
+        "0068",
+        "0070",
+        "0072",
+        "0080",
+        "0081",
+        "0082",
+        "0093",
+        "0094"
+      ]
+    },
+    "teacher3407": {
+      "qualified_sequences": 1,
+      "qualified_ids": [
+        "0087"
+      ],
+      "qualified_events": 20,
+      "qualified_labels": 17307,
+      "qualified_factor_rows": 442,
+      "required_factor_rows": 223355,
+      "remaining_ids": [
+        "0000",
+        "0005",
+        "0018",
+        "0029",
+        "0034",
+        "0040",
+        "0049",
+        "0056",
+        "0066",
+        "0077",
+        "0081",
+        "0093",
+        "0001",
+        "0008",
+        "0022",
+        "0030",
+        "0035",
+        "0041",
+        "0050",
+        "0057",
+        "0068",
+        "0078",
+        "0082",
+        "0094",
+        "0002",
+        "0010",
+        "0023",
+        "0032",
+        "0036",
+        "0047",
+        "0054",
+        "0060",
+        "0070",
+        "0079",
+        "0084",
+        "0004",
+        "0016",
+        "0025",
+        "0033",
+        "0037",
+        "0048",
+        "0055",
+        "0062",
+        "0072",
+        "0080"
+      ]
+    }
+  },
+  "packages": [
+    {
+      "package": "A",
+      "name": "现有回放和独立验收收口",
+      "status": "partly_qualified",
+      "verified_scope": "Top1/K4 六组合276序列、主森林1337/3407既有语义证据、recovery-off2027完整46序列证据复用。主森林2027仅6/46完整合格，尚余40。",
+      "remaining_actions": [
+        "主森林2027在物理不重叠A100四卡执行已批准完整重跑；保留6序列结果。",
+        "完成其46序列、7445事件、225177因子行、五项独立语义检查及全部注册产物SHA。",
+        "补其他recovery-off种子/路径；每次先识别已有合格报告、失败和剩余一次授权，禁止重复消耗。"
+      ],
+      "exit_gates": [
+        "每种子/配置完整来源、因子、状态、动作、输出覆盖",
+        "所有产物完整SHA与独立数值报告，而非平台completed"
+      ],
+      "depends_on": [],
+      "resource": "A100 / 原活验收保持",
+      "complete": false
+    },
+    {
+      "package": "B",
+      "name": "正式9D运动与协方差",
+      "status": "qualified_components_applicability_remaining",
+      "verified_scope": "六数据组合已有raw-seven、world-state和full9D协方差独立数值证据，复用合格拟合。",
+      "remaining_actions": [
+        "为每个正式回放路径绑定当前输入、因果速度、首观测/未匹配模型与完整9×9协方差。",
+        "核对空帧、未知速度、yaw残差、跨项和正定性，补未覆盖运行时契约。"
+      ],
+      "exit_gates": [
+        "train-only选择与完整test缓存身份",
+        "所有方法消费相同适用输入且没有未来信息"
+      ],
+      "depends_on": [],
+      "resource": "Mac外置盘只读桥接 / 合格执行环境",
+      "complete": false
+    },
+    {
+      "package": "C",
+      "name": "最终身份模型资格",
+      "status": "qualified_components_applicability_remaining",
+      "verified_scope": "SPD三种子677744行；V2V三种子2364754行独立checkpoint证据及当前来源桥接复用。",
+      "remaining_actions": [
+        "对正式G/H每条输入、特征、时序监督和跨端路径核对已验模型适用性。",
+        "仅对确实不适用的输入/协议训练独立冻结模型，不重复已验训练。"
+      ],
+      "exit_gates": [
+        "每数据集各1337/2027/3407模型来源和逐行前向",
+        "checkpoint选择仅train开发分组，不择优报告种子"
+      ],
+      "depends_on": [
+        "B"
+      ],
+      "resource": "合格多卡资源；已有模型优先复用",
+      "complete": false
+    },
+    {
+      "package": "D",
+      "name": "完整teacher与学习式优先级",
+      "status": "running_and_dependency_blocked",
+      "verified_scope": "teacher1337合格10/46，1055事件/832675标签/29333因子；3407合格1/46。1337完整因子总数229212，3407为223355，不能套用2027。",
+      "remaining_actions": [
+        "保留112的0010本次尝试，终态后收集六检查、2003因子行和完整来源；未通过不更新合格索引。",
+        "0010终态且原准入允许后，顺序读取已授权23序列来源，按rank只尝试一次、完整归档与成员SHA。",
+        "3090保持3407四路验收，45序列完成后与0087汇合；仅准入和CPU增长不算目标合格。",
+        "补1337余36序列独立验收；主森林2027完整通过后构造并验收适用2027 teacher。",
+        "分别完成每数据集/种子/受限历史支持的teacher、train内holdout优先级选择、NumPy排序/轨迹/参数核验及完整learned回放。"
+      ],
+      "exit_gates": [
+        "所有适用训练序列、教师目标和因子完整",
+        "各种子独立优先级checkpoint与因果运行时接入",
+        "teacher模型目标不宣称真实身份风险"
+      ],
+      "depends_on": [
+        "A",
+        "B",
+        "C"
+      ],
+      "resource": "112 / 3090整机 / 准入后A100",
+      "complete": false
+    },
+    {
+      "package": "E",
+      "name": "M0–M4机制诊断",
+      "status": "partial_evidence_with_strict_failure",
+      "verified_scope": "13配置指标及部分条件干预证据复用。M3-2027预测3299/3316行不一致；指标相同不能替代严格复现。M4−M0三种子平均HOTA/IDF1/AMOTA为负，保留。",
+      "remaining_actions": [
+        "查清M3原运行时/BLAS来源，准备严格字节复现候选；新失败重跑须原独立授权。",
+        "保留57见证的19离散birth变化、21超阈score-only、17阈内score-only区分。",
+        "补错误融合到birth/kill/身份持续损坏的因果证据，不能把几何关联或无关联当作恢复收益或FP证明。"
+      ],
+      "exit_gates": [
+        "M0/M2/M3/M4各3种子、M1一个确定性结果",
+        "原关联/预测复现标准及所有21序列3316帧覆盖",
+        "原容差下完整独立指标与可追溯因果链"
+      ],
+      "depends_on": [],
+      "resource": "Mac外置盘证据分析 / 合格CPU环境",
+      "complete": false
+    },
+    {
+      "package": "F",
+      "name": "精确模型与恢复机制",
+      "status": "qualified_synthetic_components_remaining_physical_scope",
+      "verified_scope": "192有限精确案例、18因果合成运行（15真实当前输出恢复见证）、12rolling expiry/36事务复用。42物理代理流零输出恢复，不等于实际遮挡证明。",
+      "remaining_actions": [
+        "补所有合同事件类型、前提违例、合法身份历史/动作和组件乘积证据。",
+        "检查Z、遗漏质量、前沿界、η、κ、同动作集regret及非平凡界。",
+        "补真实交叉/遮挡原因、过去仅前沿覆盖分支的恢复、当前合法决策变化；保留负例。"
+      ],
+      "exit_gates": [
+        "有来源可追溯的有效恢复而非重排序",
+        "完整理论前提、反例和真实输入/模型适用性",
+        "独立精确参照和原专项容差"
+      ],
+      "depends_on": [
+        "B",
+        "C"
+      ],
+      "resource": "CPU只读分析 / 准入后精确事件执行",
+      "complete": false
+    },
+    {
+      "package": "G",
+      "name": "两个数据集真实机制主表",
+      "status": "incomplete",
+      "verified_scope": "V2V当前5/81单元合格；首种子delay0的5序列783帧/217879预测已绑定。SPD val为已见探索性，不是未见确认性。",
+      "remaining_actions": [
+        "修复V2V单元5容量路径，保持预算；先捕获精确失败计数与组件，禁止仅按digest去重或跳失败事件。",
+        "完成3种子×3条件×9序列全部81单元，不将783帧当1993帧全test。",
+        "处理原姿态来源与刚体门槛不一致：1993帧原逆矩阵已精确复现，但354帧仍不通过原门槛；不能改矩阵/容差后偷换原协议。",
+        "完成SPD和V2V全部合同方法：强单端、几何融合、learned+CI、JPDA、PKF、MHT、Top-K、不可恢复图、确定性与完整学习式方法。"
+      ],
+      "exit_gates": [
+        "同检测/embedding/运动/源输入预算",
+        "所有学习方法3种子、完整序列、独立预测与指标",
+        "V2V train/test重叠披露；额外物理session映射不新增为门槛"
+      ],
+      "depends_on": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "resource": "ubuntu26-2留给V2V；其他已准入资源按物理互斥",
+      "complete": false
+    },
+    {
+      "package": "H",
+      "name": "恢复、历史与计算分配消融",
+      "status": "partly_qualified",
+      "verified_scope": "recovery-off2027 supplied train完整46序列已验；不等于完整消融或unrestricted regret。",
+      "remaining_actions": [
+        "完成其他种子恢复关闭的bound/teacher/learned路径。",
+        "受限历史重新构造适用teacher/priority，禁止移植unrestricted模型。",
+        "补无历史、固定展开、上界展开和学习式展开，分离恢复、特征、候选生成和更多计算的影响。"
+      ],
+      "exit_gates": [
+        "每支持域独立输入/排序/状态/成本核验",
+        "恢复有可区分贡献，不被M3修复或更强特征解释"
+      ],
+      "depends_on": [
+        "D",
+        "F"
+      ],
+      "resource": "train内开发；正式配置冻结后回放",
+      "complete": false
+    },
+    {
+      "package": "I",
+      "name": "同资源与成本曲线",
+      "status": "formal_measurement_pending",
+      "verified_scope": "已有组件耗时不是正式隔离重复测量。DMSTrack正式资源配对仍0，旧warmup失败保留。",
+      "remaining_actions": [
+        "train内选并冻结：宽度1/4/16/64、展开64/256/1024、动作1024/4096，仅执行各方法真实支持组合。",
+        "补MHT Linux完整合同及既有授权门槛；不把相同K视为同资源。",
+        "在相同硬件/线程/批大小隔离负载中，预热单列，每配置至少3次资源重复。",
+        "包含源因子/前沿/状态/cache/模型/重算的总内存与CPU/GPU成本，输出吞吐及p50/p95/p99/max延迟。"
+      ],
+      "exit_gates": [
+        "资源选择不看test",
+        "完整配置、实际资源、3重复、warmup和成本归因",
+        "无并行验收污染正式资源比较"
+      ],
+      "depends_on": [
+        "D",
+        "G",
+        "H"
+      ],
+      "resource": "独占准入环境，不与当前teacher共享测量",
+      "complete": false
+    },
+    {
+      "package": "J",
+      "name": "公开方法原生复现",
+      "status": "partly_qualified_with_external_asset_block",
+      "verified_scope": "CoopTrack/DMSTrack已有原生执行、预测与指标九类协议字段证据复用。SparseCoop本轮64batch384sample Linux无损传输对照已合格，非八卡/训练验收。",
+      "remaining_actions": [
+        "SparseCoop把已验无损image传输接入原8rank、每rank batch6、24worker、prefetch2入口；不改采样/RNG/FP16/预算。",
+        "先完成192worker与原模型实际内存准入及八卡一步资格，后续800epoch原训练、checkpoint/query链、协同训练和原生评价分别验收。",
+        "保持SparseCoop label-cleaned 2Hz单列。",
+        "获取Long-SCOPE作者可核验实现、权重或充分算法资产，绑定版本再原生复现；没有资产明确未完成，不填文献数字。"
+      ],
+      "exit_gates": [
+        "作者版本/实际权重/原生特征/split/类/频率/ROI/runtime/预测指标全部绑定",
+        "原生与统一输入适配表分列",
+        "不能把一步资格或CPU边界对照写成完整训练"
+      ],
+      "depends_on": [],
+      "resource": "ubuntu26-2按V2V优先级串行使用；不抢占teacher",
+      "complete": false
+    },
+    {
+      "package": "K",
+      "name": "独立指标、统计和论文交付",
+      "status": "incomplete",
+      "verified_scope": "第一阶段13配置指标和既有配对bootstrap组件复用；不是整篇论文结果。",
+      "remaining_actions": [
+        "汇合各方法全部种子/序列，完整独立HOTA/AssA/DetA/IDF1/AMOTA/AMOTP/FP/FN/IDS/Frag。",
+        "保留V2V原生AMOTP单位、方向和40 recall分母；均值/样本标准差、固定1337和10000次序列cluster配对bootstrap。",
+        "生成机制表、真实两数据集主表、原生公开方法表、消融、成本曲线、校准/界和真实恢复失败案例。",
+        "逐结论绑定源码/配置/Task ID/输入与产物SHA/独立验收，保留负结果与失败尝试。",
+        "结果不支持恢复独立优势时调整论文主张，不能用实验跑完冒充研究结论成立。"
+      ],
+      "exit_gates": [
+        "全部核心表无缺种子/序列、无占位指标",
+        "若保留原恢复优势主张，两数据集完整方法均须在合格协议下优于强单端和同资源多假设基线；否则原论文完成门槛仍未满足",
+        "全部恢复主张有因果见证且无未来信息/历史回写",
+        "两数据集对强单端、同势Top-K、同资源MHT完整比较",
+        "不以明显FP/FN或总体质量下降换局部身份改善"
+      ],
+      "depends_on": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "resource": "Mac外置盘证据汇总、独立评价与论文表图",
+      "complete": false
+    }
+  ],
+  "milestones": [
+    {
+      "id": "R0",
+      "name": "来源、进度和授权总账",
+      "actions": [
+        "61份关键证据完整SHA复核完成",
+        "保留所有活任务；明确可复用覆盖与原失败",
+        "准备下一入口，只在原授权和物理/输入准入满足时执行"
+      ],
+      "exit": [
+        "所有待执行单元有来源、一次授权状态和收集器"
+      ],
+      "eta": "本轮已完成总账与计划；入口准备继续"
+    },
+    {
+      "id": "R1",
+      "name": "完整训练回放与teacher收口",
+      "actions": [
+        "0010终态收集；其后23序列来源按批单次读取",
+        "保持3407现任务，逐序列完整验收；补1337剩余",
+        "A100释放后2027完整验收，再构造2027适用teacher"
+      ],
+      "exit": [
+        "所有所需种子teacher完整覆盖、来源SHA、目标和因子独立通过"
+      ],
+      "eta": "未知；0010原尝试截止约11:33，北京时间，不是成功ETA"
+    },
+    {
+      "id": "R2",
+      "name": "机制与公开路径阻碍并行解决",
+      "actions": [
+        "M3严格复现和真实恢复因果链",
+        "V2V容量与原姿态门槛问题",
+        "SparseCoop原八卡资源/一步资格；Long-SCOPE作者资产"
+      ],
+      "exit": [
+        "对应阻碍通过原标准；没有资产不勾选完成"
+      ],
+      "eta": "未知；资产和新失败诊断不作虚构日期承诺"
+    },
+    {
+      "id": "R3",
+      "name": "学习式配置和资源冻结",
+      "actions": [
+        "每支持域自己的priority train holdout选择与完整NumPy排序",
+        "train-only资源选择；冻结所有正式配置/预算/模型"
+      ],
+      "exit": [
+        "三种子优先级与合法动作、状态、成本接入独立通过"
+      ],
+      "eta": "待R1与适用B/C完成后实测"
+    },
+    {
+      "id": "R4",
+      "name": "正式主表与消融全集",
+      "actions": [
+        "G/H全部方法、数据集、种子和条件完整回放",
+        "产物逐字节读回并独立评价；不重复已合格单元"
+      ],
+      "exit": [
+        "完整预测、全部指标、逐序列与三种子结果"
+      ],
+      "eta": "待每类首个完整合格单元后以分组成本估计"
+    },
+    {
+      "id": "R5",
+      "name": "隔离成本、统计与投稿证据",
+      "actions": [
+        "每配置至少3次隔离成本测量，预热单列",
+        "配对bootstrap、表图、真实案例和失败披露",
+        "结论与全部证据可追溯审计，生成可复现实验包"
+      ],
+      "exit": [
+        "原A–K完成门槛全部满足；无局部完成替代",
+        "论文主张由实际正负结果支持"
+      ],
+      "eta": "未知；不将单schedule ETA外推为整篇论文日期"
+    }
+  ],
+  "execution_queue": [
+    {
+      "id": "keep_0010",
+      "state": "running",
+      "task": "d53431ffb8229e7fbbb9c5c7daf8b4ef26b59ccd8e97a580285bfbf80ffc0791",
+      "route": "SSH112 existing container",
+      "authority": "current once retry consumed; collection allowed",
+      "next": "原4小时上限内保持；终态后collect_retry0010_once.py到新外置目录；不得重试",
+      "collector": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/sequence0010-current-raw-retry-input-preparation/complete-candidate/collect_retry0010_once.py"
+    },
+    {
+      "id": "keep_teacher3407",
+      "state": "running",
+      "task": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+      "route": "3090 whole host four CPU lanes CUDA disabled",
+      "authority": "replacement authorized and consumed",
+      "next": "只读检查真正内部进度，终态完整注册产物SHA及目标/因子覆盖；不停止重启"
+    },
+    {
+      "id": "source_remaining23",
+      "state": "waiting_existing_112_job",
+      "route": "112 stream to Mac external",
+      "authority": "five ranks source-only once each unconsumed",
+      "next": "原入口拒绝除0060外活容器；0010退出并资源重验后advance_one_batch.py --advance；一次只一个rank，失败不前进",
+      "entry": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/advance_one_batch.py"
+    },
+    {
+      "id": "mainforest2027",
+      "state": "waiting_physical_A100",
+      "route": "A100 either four via ClearML only",
+      "authority": "split-storage full retry once unused",
+      "next": "全8worker与4卡按物理交集核验；当前整8和后4活跃，前4空worker不表示空闲；不入队抢占",
+      "entry": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/dispatch_split_either_four_once_20261029.py"
+    },
+    {
+      "id": "SparseCoop_native_integration",
+      "state": "prepared_waiting_specific_package_publication",
+      "route": "ubuntu26-2 after fresh physical and memory admission",
+      "authority": "original eight-rank once remains unused; new publication retains separate gate",
+      "next": "81,920字节7成员候选及入口/收集器就绪，40项本地控制通过；先取得新包具体发布授权并完整SHA读回，再沿用原一次资格授权与新鲜资源准入。64batch控制不证明192worker/模型内存峰值"
+    },
+    {
+      "id": "V2V_unit5",
+      "state": "failed_preserved",
+      "route": "ubuntu26-2",
+      "authority": "last retry consumed; new attempt requires concrete repair and scoped approval",
+      "next": "精确诊断prefix budget失败位置；不改预算，不按有碰撞digest粗暴去重，不跳失败事件"
+    },
+    {
+      "id": "V2V_pose",
+      "state": "strict_gate_unresolved",
+      "route": "Mac external locked original environment",
+      "authority": "prior diagnostics consumed",
+      "next": "原1993帧精确来源已有；对354刚体门槛失败建立来源/几何解释，再走具体新检查授权"
+    },
+    {
+      "id": "M3_2027",
+      "state": "strict_reproduction_failed",
+      "route": "qualified CPU runtime",
+      "authority": "previous one-shot retry consumed",
+      "next": "修复候选及对照证据准备后申请原严格复现一次；不放宽字节标准"
+    },
+    {
+      "id": "priority_linux",
+      "state": "dependency_and_publication_gate",
+      "route": "qualified Linux after full teacher",
+      "authority": "separate Linux package gate remains",
+      "next": "完整目标合格后绑定mixed11+35来源/序列holdout/出口/收集器，具体包就绪后处理授权"
+    },
+    {
+      "id": "MHT_and_DMSTrack_cost",
+      "state": "contract_or_retry_gate",
+      "route": "isolated same-resource environment",
+      "authority": "existing MHT contract decision and DMSTrack failed-warmup retry gate retained",
+      "next": "具体测量合同和候选完备后进入批准范围；已有原生指标复用"
+    },
+    {
+      "id": "Long_SCOPE",
+      "state": "external_asset_missing",
+      "route": "primary author assets only",
+      "authority": "read-only asset research permitted",
+      "next": "获取可核验作者源码/权重或足够复现资产；未获得不声称完成"
+    }
+  ],
+  "overall_completion_percentage": null,
+  "overall_ETA": null,
+  "ETA_reason": "Heterogeneous units, unknown per-path costs and unresolved scientific/runtime/assets gates; no credible aggregate percent or deadline. Report attempt wall time separate from CPU cumulative and I/O.",
+  "deliverables": [
+    {
+      "name": "机制诊断13配置表和因果链",
+      "packages": [
+        "E",
+        "K"
+      ]
+    },
+    {
+      "name": "精确后验、事件/反例、合法恢复与界",
+      "packages": [
+        "F",
+        "K"
+      ]
+    },
+    {
+      "name": "SPD已见val与V2V官方test完整机制主表",
+      "packages": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "G",
+        "K"
+      ]
+    },
+    {
+      "name": "恢复/历史/分配消融表",
+      "packages": [
+        "H",
+        "K"
+      ]
+    },
+    {
+      "name": "隔离同资源精度/内存/延迟曲线",
+      "packages": [
+        "I",
+        "K"
+      ]
+    },
+    {
+      "name": "独立原生协议公开方法表",
+      "packages": [
+        "J",
+        "K"
+      ]
+    },
+    {
+      "name": "全种子统计、真实正负案例、失败披露",
+      "packages": [
+        "E",
+        "F",
+        "G",
+        "H",
+        "K"
+      ]
+    },
+    {
+      "name": "源码配置模型输入产物SHA及命令的复现清单",
+      "packages": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K"
+      ]
+    }
+  ],
+  "decision_rules": [
+    "Execution success and platform completed never imply scientific acceptance.",
+    "Each cohort has its own source-derived row totals; do not reuse225177for1337or3407teacher.",
+    "Keep failing/negative outcomes; if independent recovery value is unsupported, revise paper claim instead of selection or tolerance changes.",
+    "No new failure retries or specific protected publication without applicable authority.",
+    "No task is complete unless all original-scope exit gates are supported; external asset absence remains explicit."
+  ]
+}

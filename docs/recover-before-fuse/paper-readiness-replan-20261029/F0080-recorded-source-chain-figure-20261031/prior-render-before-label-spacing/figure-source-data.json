@@ -1,0 +1,98 @@
+{
+  "at": "2026-10-31T11:00:55.597863+08:00",
+  "kind": "F0080_recorded_chain_source_figure_data_v1",
+  "sources": {
+    "protocol": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/held-same-preallocation-intervention-protocol.json",
+      "bytes": 8475,
+      "sha256": "1f9c41cf8082456c5c652c62162ebcbc2caff0b83e49aad1cbaf30efec3865f5"
+    },
+    "chain": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/selected-probe-existing-source-chain.json",
+      "bytes": 10121,
+      "sha256": "280c6dcfee6ac5eeb60e26b37f5201ceec36d33ee0b231ced71e3a89af9ff871"
+    },
+    "integer": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/generation-chain-independent-readback.json",
+      "bytes": 4528,
+      "sha256": "30fd24aec16f5dd1cd4b9953af7b392822d9708bd18d2f48460679fe7952cce1"
+    },
+    "lineage": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-qualified0080-first-nonmerge-source-lineage-20261031/typed-rescore-list-v4-preparation/source-lineage-readback.json",
+      "bytes": 297122,
+      "sha256": "f782d36e604db63c0505a12a5dcbe3e3d1ee920cbc98cef032e9852e3d2bdabd"
+    },
+    "complete66_baseline": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-same-preallocation-state-input-inventory-20261031/baseline-complete-readback.json",
+      "bytes": 2838,
+      "sha256": "9d31a7c7bd8640342f6088159ebfaf07d4e4b7da6935a5f24f1a04b1949d6289"
+    }
+  },
+  "scope": {
+    "dataset": "SPD train",
+    "seed": 1337,
+    "sequence": "0080",
+    "event": 10,
+    "component": 41
+  },
+  "prior_active_handles": [
+    362,
+    202,
+    175
+  ],
+  "covered_prefix_depth": 33,
+  "prior_history_nodes": 175,
+  "current_history_nodes": 188,
+  "reconstructed_old_history": 142,
+  "new_incoming_nodes": 13,
+  "selected_steps": [
+    {
+      "trace_index": 0,
+      "base": 362,
+      "kind": "covered_history_suffix_proposal",
+      "steps": 13,
+      "prefix_rows_before": 474,
+      "prefix_rows_after": 487
+    },
+    {
+      "trace_index": 1,
+      "base": 202,
+      "kind": "covered_history_suffix_proposal",
+      "steps": 13,
+      "prefix_rows_before": 487,
+      "prefix_rows_after": 500
+    },
+    {
+      "trace_index": 2,
+      "base": 175,
+      "kind": "covered_history_suffix_proposal",
+      "steps": 13,
+      "prefix_rows_before": 500,
+      "prefix_rows_after": 513
+    },
+    {
+      "trace_index": 3,
+      "base": 457,
+      "kind": "covered_frontier_completion_proposal",
+      "steps": 155,
+      "prefix_rows_before": 513,
+      "prefix_rows_after": 668
+    }
+  ],
+  "selected_component_charged_steps": 194,
+  "other_global_charged_steps": 62,
+  "total_global_search_steps": 256,
+  "selected_probe_model_bounds": {
+    "before": 1.0,
+    "after": 1.0,
+    "target": 0.0,
+    "loss_weight": 0.7203065134099617,
+    "charged_steps": 155,
+    "conditional_decision_risk": 0.0015520919348233535,
+    "reported_risk_bound": 1.0,
+    "numeric_certificate": false
+  },
+  "source_only_no_new_numeric_or_counterfactual": true,
+  "physical_GT_benefit_not_proven": true,
+  "full_F_H_I_K_A_K_complete": false
+}

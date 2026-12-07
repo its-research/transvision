@@ -1,0 +1,110 @@
+{
+  "at": "2026-10-30T01:15:24.359946+08:00",
+  "local_receiver_PID": 92869,
+  "receiver_command_matches_entry": true,
+  "receiver_process": "92869 03:23:00  10:34.45 Ss   /Users/lbin/.local/share/clearml/venv/bin/python -u /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/retry-preparation/read_rank7_observed_retry_once.py --rank 7 --execute --authorization /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/rank7/retry-preparation/human-authorization.json --authorization-sha256 1ced9c9f3db361023ba2ddb300cb9ef1ccff0636849c50e9406bc0e02bb59cd0",
+  "records": {
+    "resource-admission.json": {
+      "at": 1793281946.6907413,
+      "MemAvailable": 31178268672,
+      "disk_free_bytes": 14041473024,
+      "active_containers": [],
+      "CPU_affinity_observed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "no_new_resource_caps": true,
+      "sender_payload_files_created": false,
+      "numeric_execution": false
+    },
+    "actual-start.json": {
+      "at": "2026-10-29T21:52:25.352158+08:00",
+      "PID": 92880,
+      "rank": 7,
+      "numeric_execution": false
+    }
+  },
+  "read_only": true,
+  "source_or_numeric_execution_started_by_observer": false,
+  "source_attempt_wall_seconds": 12179.007788,
+  "source_attempt_wall_includes_SSH_transport_startup": true,
+  "last_archive_samples": [
+    {
+      "phase": "original_archive_stream",
+      "compressed_bytes": 50483691547,
+      "expected_archive_bytes": 50562495004,
+      "verified_file_members": 33,
+      "wall_seconds": 12137.453494943999,
+      "numeric_use_admitted": false,
+      "observed_at": 1793294085.4893167
+    },
+    {
+      "phase": "original_archive_stream",
+      "compressed_bytes": 50533629979,
+      "expected_archive_bytes": 50562495004,
+      "verified_file_members": 33,
+      "wall_seconds": 12169.19305408001,
+      "numeric_use_admitted": false,
+      "observed_at": 1793294117.228876
+    }
+  ],
+  "latest_archive_delta": {
+    "wall_seconds": 31.73955913601094,
+    "bytes": 49938432,
+    "bytes_per_second": 1573381.400352882,
+    "whole_archive_SHA_proven_by_delta": false
+  },
+  "remote_terminal_full_SHA_readback": {
+    "exists": true,
+    "bytes": 1133,
+    "sha256": "84068162c2d83fc8b7e0bc1128cf6b3f8e483ffa7815b850034b73bb18ebd5f2",
+    "value": {
+      "at": 1793294135.814376,
+      "exit_code": 0,
+      "wrapper_wall_seconds": 12188.06982462699,
+      "primary_failure": null,
+      "stderr_failure": null,
+      "stderr_failure_count": 0,
+      "archive_bytes_latest_observed": {
+        "bytes": 50533629979,
+        "field": "compressed_bytes",
+        "observed_at": 1793294117.228876,
+        "final_complete_SHA": false
+      },
+      "verified_file_members_latest_observed": 33,
+      "output_encoded_bytes_fully_committed_to_writer": 12161932500,
+      "output_decoded_bytes_fully_returned_from_write": 60056824646,
+      "output_encoder_finished": true,
+      "counters_may_exclude_incomplete_write_or_unreported_final_read": true,
+      "latest_progress": {
+        "phase": "single_XZ_finalized",
+        "proof": {
+          "encoded_bytes": 12161932500,
+          "encoded_sha256": "cecfd709b352861fbb0aab1b45bfb29143284436c1b256fedd96e09724774408",
+          "decoded_wire_bytes": 60056824646,
+          "single_XZ_CRC64_exact_EOF": true
+        },
+        "observed_at": 1793294135.8141937
+      },
+      "full_archive_SHA_passed": true,
+      "credentials_persisted": false,
+      "sender_payload_files_created": false,
+      "numeric_execution": false,
+      "automatic_retry": false
+    }
+  }
+}

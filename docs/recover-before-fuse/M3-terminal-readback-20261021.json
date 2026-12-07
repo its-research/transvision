@@ -1,0 +1,208 @@
+{
+  "checked_at": "2026-10-21T02:31:04.541705+00:00",
+  "files": [
+    {
+      "path": "M3-controlled-supervisor-20261021/launch.json",
+      "bytes": 2404,
+      "sha256": "495118f1a1156ab0029ae4d517ab377c138806734cd637c8212296af1d5ed04f"
+    },
+    {
+      "path": "M3-controlled-supervisor-20261021/producer-exit.json",
+      "bytes": 64,
+      "sha256": "cefea920e4d82f162c26555cb8b9d6c82dc4f7bf454955770be18d93b46146bf"
+    },
+    {
+      "path": "M3-controlled-supervisor-20261021/producer-pid.json",
+      "bytes": 66,
+      "sha256": "6d0982ef786e8396245584b24927f4141d0a666e8ae6526264bec596378bed01"
+    },
+    {
+      "path": "M3-controlled-supervisor-20261021/producer.log",
+      "bytes": 2154,
+      "sha256": "c8fc52d9f5d89a75bf5b1eef70b5304e8424dec01a78fee29c4254aec617492f"
+    },
+    {
+      "path": "M3-controlled-supervisor-20261021/run_M3_2027_preserved_plan_candidate.py",
+      "bytes": 5044,
+      "sha256": "6327488ce57330dce031682bf9ded26ac227640dd1a2faa40d31be432a4bde9f"
+    },
+    {
+      "path": "M3-controlled-supervisor-20261021/submission.json",
+      "bytes": 350,
+      "sha256": "600fff41e5e40f674accab3e0d880c81076795d002ed0c2055b402c9449c89c1"
+    },
+    {
+      "path": "M3-controlled-supervisor-20261021/supervisor.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "M3-controlled-supervisor-20261021/supervisor.py",
+      "bytes": 989,
+      "sha256": "23b91040350bf5356605ff3f91aef2c10ed1985029e541d570d0e6179c44a817"
+    },
+    {
+      "path": "M3-controlled-supervisor-20261021/verification-exit.json",
+      "bytes": 64,
+      "sha256": "5f730104eb1937781a4ec3bd165de00c204c6fefcc622b0cade2fac0568c1ab0"
+    },
+    {
+      "path": "M3-controlled-supervisor-20261021/verification.log",
+      "bytes": 516,
+      "sha256": "f4f1691a183ba7fbb966d565357390d5fa63522bdb8a6d5f53913a3086bb553a"
+    },
+    {
+      "path": "M3-controlled-supervisor-20261021/verify_M3_2027_preserved_plan_candidate.py",
+      "bytes": 4903,
+      "sha256": "3cdf5f6377b08ea626e987c09a0d6876bbb5df5bcff981fb093ef882f7f76ca0"
+    },
+    {
+      "path": "M3-seed2027-controlled-preserved-plan-20261021/M3-seed-2027/association.jsonl",
+      "bytes": 2298874,
+      "sha256": "11e350c661a5d91eba2ccfe1b43ad5031fe0eaa6a200f6d7fa382e720cbab7c7"
+    },
+    {
+      "path": "M3-seed2027-controlled-preserved-plan-20261021/M3-seed-2027/diagnostics.jsonl.gz",
+      "bytes": 70843230,
+      "sha256": "9ed3e4eca3755dfbd2dd310afe0029bbaff1fb401bee6e04c13c8579b5f4a666"
+    },
+    {
+      "path": "M3-seed2027-controlled-preserved-plan-20261021/M3-seed-2027/predictions.jsonl",
+      "bytes": 239263918,
+      "sha256": "cb995b30f3aa30af4e9dbd122a847695e3fdc445f396c57a7d382b9cf51a5a10"
+    },
+    {
+      "path": "M3-seed2027-controlled-preserved-plan-20261021/M3-seed-2027/receipt.json",
+      "bytes": 3906,
+      "sha256": "ee7629d76a3f5f087e1a8452e98f97d62bbbd91a3f48a1d45a3d5c63d0b68c16"
+    },
+    {
+      "path": "M3-seed2027-controlled-preserved-plan-20261021/frozen-plan.json",
+      "bytes": 5662,
+      "sha256": "8b8874d43e5a6901c2288bbee780f96862b35412b9573225a0f89adf1e01ef4a"
+    },
+    {
+      "path": "M3-seed2027-controlled-preserved-plan-20261021/summary.json",
+      "bytes": 4231,
+      "sha256": "263931c6990c8b18895fa68aebaa56e5bfbbba3809ebe9b80a71a0c06385b2a1"
+    },
+    {
+      "path": "M3-seed2027-controlled-preserved-plan-20261021-attempt.json",
+      "bytes": 656,
+      "sha256": "3f9d45150f4c902b7a3abb108328b7d7b431e72919cf9ac60207ce86751d939a"
+    },
+    {
+      "path": "M3-seed2027-controlled-preserved-plan-20261021-runtime.json",
+      "bytes": 1499,
+      "sha256": "b1d0e800c1935f945160aa9c56cd075bd80187664af33ab1d51aa3e9a9cc2c8d"
+    }
+  ],
+  "comparisons": {
+    "predictions.jsonl": {
+      "old_sha256": "c6d7b046b65f45d76197c4a37e2af30f2161844066f0c959b7c2955941a1cc0f",
+      "new_sha256": "cb995b30f3aa30af4e9dbd122a847695e3fdc445f396c57a7d382b9cf51a5a10",
+      "lines": 3316,
+      "differing_lines": 3299,
+      "first_differing_line": 2,
+      "first_non_hash_difference": {
+        "line": 2,
+        "differences": [
+          {
+            "path": "/predictions/2/covariance/0/0",
+            "old": 0.18047478192269986,
+            "new": 0.18047478192269983,
+            "abs_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/predictions/2/covariance/0/1",
+            "old": 0.05075955391529486,
+            "new": 0.05075955391529484,
+            "abs_difference": 2.0816681711721685e-17
+          },
+          {
+            "path": "/predictions/2/covariance/0/2",
+            "old": 0.0005195587994723506,
+            "new": 0.0005195587994723503,
+            "abs_difference": 2.168404344971009e-19
+          },
+          {
+            "path": "/predictions/2/covariance/0/3",
+            "old": -0.013196753520143224,
+            "new": -0.013196753520143222,
+            "abs_difference": 1.734723475976807e-18
+          },
+          {
+            "path": "/predictions/2/covariance/0/4",
+            "old": -0.002049600493745035,
+            "new": -0.002049600493745034,
+            "abs_difference": 8.673617379884035e-19
+          },
+          {
+            "path": "/predictions/2/covariance/0/5",
+            "old": -0.0012714379477827928,
+            "new": -0.0012714379477827926,
+            "abs_difference": 2.168404344971009e-19
+          },
+          {
+            "path": "/predictions/2/covariance/0/6",
+            "old": 0.0010805869612918405,
+            "new": 0.0010805869612918403,
+            "abs_difference": 2.168404344971009e-19
+          },
+          {
+            "path": "/predictions/2/covariance/1/0",
+            "old": 0.05075955391529486,
+            "new": 0.05075955391529484,
+            "abs_difference": 2.0816681711721685e-17
+          },
+          {
+            "path": "/predictions/2/covariance/1/1",
+            "old": 0.13937437612159967,
+            "new": 0.13937437612159964,
+            "abs_difference": 2.7755575615628914e-17
+          },
+          {
+            "path": "/predictions/2/covariance/1/2",
+            "old": -5.086885341234226e-05,
+            "new": -5.0868853412342254e-05,
+            "abs_difference": 6.776263578034403e-21
+          },
+          {
+            "path": "/predictions/2/covariance/1/3",
+            "old": -0.009413321225312417,
+            "new": -0.009413321225312413,
+            "abs_difference": 3.469446951953614e-18
+          },
+          {
+            "path": "/predictions/2/covariance/1/4",
+            "old": -0.0013929880828674706,
+            "new": -0.0013929880828674702,
+            "abs_difference": 4.336808689942018e-19
+          }
+        ]
+      }
+    },
+    "association.jsonl": {
+      "old_sha256": "11e350c661a5d91eba2ccfe1b43ad5031fe0eaa6a200f6d7fa382e720cbab7c7",
+      "new_sha256": "11e350c661a5d91eba2ccfe1b43ad5031fe0eaa6a200f6d7fa382e720cbab7c7",
+      "lines": 3316,
+      "differing_lines": 0,
+      "first_differing_line": null,
+      "first_non_hash_difference": null
+    },
+    "diagnostics.jsonl.gz": {
+      "old_sha256": "798f895a5e30ff2f752353c46770d5e1c1f3889e501d2a2e41982210cd6e9469",
+      "new_sha256": "9ed3e4eca3755dfbd2dd310afe0029bbaff1fb401bee6e04c13c8579b5f4a666"
+    }
+  },
+  "producer_exit": {
+    "exit_code": 0,
+    "ended_at": "2026-10-21T02:29:41.214263+00:00"
+  },
+  "verification_exit": {
+    "exit_code": 1,
+    "ended_at": "2026-10-21T02:29:41.372666+00:00"
+  },
+  "strict_byte_acceptance": false,
+  "automatic_retry": false
+}

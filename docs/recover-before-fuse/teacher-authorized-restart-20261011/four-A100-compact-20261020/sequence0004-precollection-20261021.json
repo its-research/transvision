@@ -1,0 +1,55 @@
+{
+  "checked_at": "2026-10-21T07:18:16.464471+00:00",
+  "task": "2642a57055da45d19d817b131d84fac1",
+  "task_status": "in_progress",
+  "scope": "0004 only; uploaded immutable archive precollection while task runs",
+  "artifacts": {
+    "replay-rank3-sequence0004-storage": {
+      "bytes": 1263,
+      "sha256": "7057d66a5ab8ba082b18a82defbff0252f61fc84a2d0a936ab31ea7b83cf54b1"
+    },
+    "replay-rank3-sequence0004-byte-readback": {
+      "bytes": 279,
+      "sha256": "bd3601769c540e70024200a2568346e8315bb32e85d75a1ace58cc4a1e58ecbb"
+    },
+    "replay-rank3-sequence0004": {
+      "bytes": 982769525,
+      "sha256": "8bb8b0fdcc657e24e03a3cbb5d42377048abdf691f69e9d661227e33d68a3c49"
+    }
+  },
+  "verification": {
+    "artifact": "replay-rank3-sequence0004",
+    "members": 7,
+    "archive_sha256": "8bb8b0fdcc657e24e03a3cbb5d42377048abdf691f69e9d661227e33d68a3c49",
+    "all_member_bytes_verified": true
+  },
+  "receipt": {
+    "completed_events": 201,
+    "completed_sequences": [
+      "0004"
+    ],
+    "databases": {
+      "0004": {
+        "path": "sequence-0.sqlite",
+        "sha256": "8dc689f1b90d195a28ffbb3c88f049e2336a329fa0895efcf35e7a7f0d031b25"
+      }
+    },
+    "files": {
+      "audit.jsonl": "9e48ecea16f3f9646b88b75dc333d507166993fdb1bffe2f618e0d47f9d2f64a",
+      "plan.json": "2813d14595ec755192fdb38e5d1ab252287eb3a0d2123a55337da6321cc5149f",
+      "predictions.jsonl": "b2fcaaf06c48788329a8f2e2a1cef00955af1be6768b7c9d202ff9d4d2611a07",
+      "resources.json": "9c5151c5611ccddf42746cd5dc2d85e7ea8bc2f7e50f246eae030f4b0fb2d242",
+      "timings.json": "7fa15890f19de4a572910945cfd792361eb2ab1498e90bcb1a28f581cce9cad3"
+    },
+    "fixture": false,
+    "full_dataset_verified": false,
+    "kind": "rbf_paper_replay_receipt_v1",
+    "paper_results_verified": false,
+    "peak_rss_native_units": 1404452,
+    "peak_rss_scope": "process_lifetime_not_isolated_method",
+    "status": "software_replay_completed"
+  },
+  "full_teacher_accepted": false,
+  "scientific_acceptance": false,
+  "teacher_modified": false
+}

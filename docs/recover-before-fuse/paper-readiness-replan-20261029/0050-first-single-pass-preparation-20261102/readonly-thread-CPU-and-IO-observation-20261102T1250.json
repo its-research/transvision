@@ -1,0 +1,43 @@
+{
+  "kind": "0050_live_readonly_thread_CPU_and_IO_two_samples",
+  "PID": 645311,
+  "container_id": "226803daf900231070466853afed7bcedb39a85e785b123a237857ade30b75f1",
+  "first_epoch": 1793595040.6861663,
+  "second_epoch": 1793595045.6870196,
+  "ticks_per_second": 100,
+  "main_thread": {
+    "TID": 645311,
+    "first_state": "R",
+    "second_state": "R",
+    "first_CPU_ticks": 992484,
+    "second_CPU_ticks": 992985,
+    "first_wchan": "0",
+    "second_wchan": "0"
+  },
+  "observed_thread_count": 16,
+  "other15_threads_CPU_ticks_unchanged_in_window": true,
+  "other15_threads_second_state": "S",
+  "other15_threads_second_wchan": "futex_do_wait",
+  "first_IO": {
+    "rchar": 98980415878,
+    "wchar": 1302291463,
+    "syscr": 25928156,
+    "syscw": 1428,
+    "read_bytes": 0,
+    "write_bytes": 1302261760
+  },
+  "second_IO": {
+    "rchar": 98985274171,
+    "wchar": 1302291463,
+    "syscr": 25929864,
+    "syscw": 1428,
+    "read_bytes": 0,
+    "write_bytes": 1302261760
+  },
+  "latest_preceding_event_completion_evidence": "125/169 full-search-trajectory events; no newer event completion proven by this sample",
+  "py_spy_installed_path": null,
+  "current_Python_call_stack_obtained": false,
+  "interpretation": "Main thread CPU and read-system-call counters increase; this window does not show a fully sleeping process or physical-disk-read stall. No proof of productive event advancement, exact query/function, absence of user-space spinning, or final numeric correctness is inferred.",
+  "signals_sent_or_tools_installed_or_process_modified": false,
+  "scientific_acceptance": false
+}

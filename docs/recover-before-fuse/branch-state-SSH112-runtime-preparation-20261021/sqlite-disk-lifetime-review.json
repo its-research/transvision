@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-10-21T16:06:39.205964+00:00",
+  "scope": "Static disk lifetime review only; no experiment or scientific recomputation",
+  "sources": {
+    "resource-source-readback/persistent_forest.py": "c18a7cc808af096869748df2e947d3f7cf6599743054b63d65610d12460c002d",
+    "resource-source-readback/persistent_component_tracking.py": "5d39ae1578d7331968a4bf3ed60062135946d8f89975f1651ff7528454e8b5b1",
+    "resource-source-readback/qualify_batched_branch_states.py": "5ce9d557d25d2cb873f7fabeb90a710a4700172b2bef1996bc87f9e959ee06c2",
+    "run_branch_state_ssh112_once.py": "b78310e643c0b73326b07fb159f600b2f4b8a8d97230420e46c5c55784d93686"
+  },
+  "findings": [
+    "SQLite explicitly uses temp_store=FILE; temporary sorting/query files require a separate budget beyond database and rollback journal",
+    "Runner creates output archive in finally, including failure partials; reserve archive headroom even on failure",
+    "DELETE journal mode does not prove zero peak rollback journal usage",
+    "Recorded reference removes serial replay database, but does not bound candidate database size"
+  ],
+  "remaining_required_bounds": [
+    "candidate database",
+    "rollback journal peak",
+    "SQLite temporary files and location",
+    "failure partial output plus archive coexistence",
+    "installation transient and filesystem reserve"
+  ],
+  "workload_resource_admitted": false,
+  "tasks_modified": false
+}

@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-10-19T08:41:05.640067+00:00",
+  "task": "112 native-only paired replay",
+  "actual_current_arm": "baseline as reported in latest paired-live-observation.json",
+  "process_activity_evidence_sha256": "73775bd3866c6749ae02807d4547b6010bdfd6fadd4546741aa3d01b1ba4c87a",
+  "open_SQLite_files": [
+    "/output/baseline.sqlite",
+    "/output/threaded.sqlite",
+    "/output/baseline.sqlite-journal"
+  ],
+  "existing_output_stack_log_found": false,
+  "observations": {
+    "average_CPU_cores": 0.9999725726505319,
+    "logical_read_bytes_delta": 219574272,
+    "physical_read_bytes_delta": 0,
+    "read_syscalls_delta": 53607
+  },
+  "interpretation": "CPU-active reference arm with repeated logical reads; physical disk saturation not demonstrated by this sample",
+  "exact_hot_function_proven": false,
+  "native_multithread_speedup_measured_at_event157": false,
+  "decision": "Keep exact reference computation and live SQLite/journal intact; do not skip baseline or weaken comparison to accelerate qualification",
+  "new_scientific_acceptance": false
+}

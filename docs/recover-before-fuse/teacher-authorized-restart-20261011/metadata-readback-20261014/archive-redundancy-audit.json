@@ -1,0 +1,36 @@
+{
+  "task_id": "da292c8e4a084b689f8b1daedbc42cbd",
+  "registered_total_bytes": 467094565379,
+  "evidence": "Live registered producer packs each entire rank directory with gzip level 1; frozen collector retains archives, unpacks, copies SQLite, and exports audit/prediction JSONL. Frozen acceptor checks all receipt files.",
+  "preserve": [
+    "all eight original cloud rank archives and registered SHA",
+    "failed experiment outputs",
+    "native receipt, plan, resources and SQLite",
+    "all files currently bound by frozen acceptance receipts"
+  ],
+  "confirmed_storage_duplication": [
+    {
+      "item": "native SQLite to cohort SQLite",
+      "operation": "shutil.copyfileobj; destination SHA must equal source",
+      "candidate": "same-filesystem immutable hardlink or filesystem clone; requires a separately validated collector candidate; do not change frozen source"
+    },
+    {
+      "item": "cohort audit/predictions JSONL",
+      "operation": "exported from SQLite events rows",
+      "candidate": "not deletable under current frozen acceptor; retain until separately qualified representation change"
+    },
+    {
+      "item": "local compressed archive cache",
+      "operation": "retained after full byte SHA check and extraction",
+      "candidate": "stream full archive hash and safe extraction to avoid persistent compressed cache; qualify separate transport candidate and preserve cloud original"
+    }
+  ],
+  "unverified": [
+    "actual archive member inventories and per-file sizes",
+    "uncompressed total and final cohort size",
+    "any disposable files inside original rank directories"
+  ],
+  "bytes_deleted": 0,
+  "cloud_artifacts_modified": false,
+  "scientific_acceptance_complete": false
+}

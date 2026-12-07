@@ -1,0 +1,125 @@
+{
+  "at": "2026-10-29T08:05:04.684343+08:00",
+  "previous_goal_turn_classification": "verified_wait",
+  "this_goal_turn_classification": "progress",
+  "goal_complete": false,
+  "work_completed": "Prepared and locally validated either-four-A100 routing, collector and final resource provenance checks; numerical entry and collection bodies retained",
+  "candidate_files": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/split-bootstrap-either-four-20261029.py",
+      "sha256": "971c5f8069c5def1a323fb248aedda476584a019c7b2902c219baa86f5e76884"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/dispatch_split_either_four_once_20261029.py",
+      "sha256": "e9edb93d964a1f37c2897eae28ad46beb2778aa9f5c8367451769c173221e028"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/collect_split_either_four_outputs_20261029.py",
+      "sha256": "18c03c07bd52a9890976bf53cfeafe89f0847fe56444477da947b7b0ecd541eb"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/verify_split_either_four_full46_scope_20261029.py",
+      "sha256": "96d4778d138f3ddbd09711b8479767e6a42f90db3c7a51d13f83e2e02672b1d6"
+    }
+  ],
+  "controls_passed": 43,
+  "actual_container_admission_passed": false,
+  "occupied_live_snapshot_rejected": "another A100 task is active; preserve it",
+  "original_published_job_unchanged": true,
+  "numerical_sources_inputs_budgets_tolerances_unchanged": true,
+  "actual_experiment_submitted": false,
+  "one_full_retry_authorization_used": false,
+  "teacher1337_0010": {
+    "container": "rbf-original1337-retry0010-cache-numeric-20261028-numeric",
+    "status": "running",
+    "wall_seconds": 1766.2058670520782,
+    "CPU_seconds": 2468.96,
+    "CPU_delta_seconds": 400.5300000000002,
+    "CPU_delta_wall_seconds": 400.56176137924194,
+    "latest_observed_progress": {
+      "stage": "independent_teacher_full_search_trajectory",
+      "completed_events": 25,
+      "total_events": 124,
+      "ETA_seconds": null,
+      "ETA_reason": "prefix sizes and label counts vary",
+      "observed_at": 1793231849.2692633
+    },
+    "terminal": null,
+    "new_qualified_sequence": false
+  },
+  "teacher3407": {
+    "task_id": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+    "status": "in_progress",
+    "latest_internal_progress_by_sequence": {
+      "0004": {
+        "progress": {
+          "stage": "independent_exclusive_teacher_raw_labels",
+          "completed_events": 125,
+          "total_events": 201,
+          "ETA_seconds": null,
+          "ETA_reason": "label count and prefix sizes vary per event"
+        },
+        "observed_at": 1793231884.838551,
+        "evidence_age_at_platform_snapshot_seconds": 302.9654688835144
+      },
+      "0000": {
+        "progress": {
+          "stage": "independent_exclusive_teacher_raw_labels",
+          "completed_events": 125,
+          "total_events": 195,
+          "ETA_seconds": null,
+          "ETA_reason": "label count and prefix sizes vary per event"
+        },
+        "observed_at": 1793231106.5323212,
+        "evidence_age_at_platform_snapshot_seconds": 1081.2716987133026
+      },
+      "0001": {
+        "progress": {
+          "stage": "independent_exclusive_teacher_raw_labels",
+          "completed_events": 100,
+          "total_events": 183,
+          "ETA_seconds": null,
+          "ETA_reason": "label count and prefix sizes vary per event"
+        },
+        "observed_at": 1793225639.7853348,
+        "evidence_age_at_platform_snapshot_seconds": 6548.018685102463
+      },
+      "0002": {
+        "progress": {
+          "stage": "independent_exclusive_teacher_raw_labels",
+          "completed_events": 100,
+          "total_events": 452,
+          "ETA_seconds": null,
+          "ETA_reason": "label count and prefix sizes vary per event"
+        },
+        "observed_at": 1793222437.396589,
+        "evidence_age_at_platform_snapshot_seconds": 9750.407430887222
+      }
+    },
+    "new_complete_registered_sequence_outputs": false,
+    "note": "Four numerical children still running; CPU increments alone do not qualify outputs"
+  },
+  "next_action": "Use dispatch_split_either_four_once_20261029.py only after fresh A100 shared-queue/physical-idle admission; retain original one-shot submission marker and lock. No preemption. Preserve live1120010 until terminal; then run existing complete collector. Preserve3090 teacher and original numerical tolerances.",
+  "evidence": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/mainforest-A100-either-four-routing-20261029/candidate-complete-preparation.json",
+      "sha256": "7adbf4b8035a82e37d2bf6f9cfcd8003f5b5631b21fe085b4b8eb91842d48579"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/mainforest-A100-either-four-routing-20261029/offline-routing-controls.json",
+      "sha256": "71604042881c8318cfbb2d891ac75443acafce14865825119b2ad2cdae611db0"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/mainforest-A100-either-four-routing-20261029/live-platform-check.json",
+      "sha256": "ccbaa16cc58a92ad84b04cf3df4eddca35b05e8f7ca35975c6cb62990d56a2b6"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/mainforest-A100-either-four-routing-20261029/0010-live-progress.json",
+      "sha256": "2c1bea1daea8d421f997cdbde386a2bba25af7be1c4aa502d49336473ae48204"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/mainforest-A100-either-four-routing-20261029/teacher3407-internal-counts.json",
+      "sha256": "71cf711b0b7879213b8c550246519d2a6336770855630ba63617c10e00df50e7"
+    }
+  ]
+}

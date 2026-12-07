@@ -1,0 +1,66 @@
+{
+  "scope": "synthetic in-memory random byte-read profile only; no real database or scientific admission",
+  "decoded_member_bytes": 83886080,
+  "compressed_archive_bytes": 83911868,
+  "trace_reads": 80,
+  "all_requested_bytes_exact": true,
+  "results": {
+    "native_buffered": {
+      "verified_fetches": 88,
+      "verified_fetch_bytes": 1342383584,
+      "elapsed_seconds": 1.0738179255276918,
+      "trace_result_sha256": "238ef9c79fda837edbdccf392f85588b127dbf1d92a5edd23930bb05ccf66ba6",
+      "compressed_cache_peak_bytes": 67108864,
+      "decoded_page_cache_peak_bytes": 67108864,
+      "index": {
+        "decoded_archive_bytes": 83896320,
+        "index_points": 6,
+        "index_spacing_bytes": 16777216,
+        "decoder_buffer_bytes": 67108864,
+        "CRC_checks_enabled": true,
+        "automatic_index_rebuild_disabled": true,
+        "completed_scan_binding_sha256": "954a929fab735ca4797b5310245266d35722428eafa13797e86936dc048be529",
+        "whole_process_memory_qualified": false,
+        "real_large_SQLite_qualified": false
+      }
+    },
+    "native_unbuffered": {
+      "verified_fetches": 24,
+      "verified_fetch_bytes": 335647472,
+      "elapsed_seconds": 0.5795836746692657,
+      "trace_result_sha256": "238ef9c79fda837edbdccf392f85588b127dbf1d92a5edd23930bb05ccf66ba6",
+      "compressed_cache_peak_bytes": 67108864,
+      "decoded_page_cache_peak_bytes": 67108864,
+      "index": {
+        "decoded_archive_bytes": 83896320,
+        "index_points": 6,
+        "index_spacing_bytes": 16777216,
+        "decoder_buffer_bytes": 67108864,
+        "CRC_checks_enabled": true,
+        "automatic_index_rebuild_disabled": true,
+        "completed_scan_binding_sha256": "954a929fab735ca4797b5310245266d35722428eafa13797e86936dc048be529",
+        "whole_process_memory_qualified": false,
+        "real_large_SQLite_qualified": false,
+        "random_read_buffered_prefetch_bypassed": true,
+        "real_large_database_qualified": false
+      }
+    }
+  },
+  "scientific_acceptance": false,
+  "real_large_database_qualified": false,
+  "source_pins": {
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/profile_random_gzip_reads_candidate.py": "18fa742f8453046d6098dd50bdddfaf23c761fc225eafd565a7c04a7c7c49d17",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/unbuffered_indexed_archive_candidate.py": "9b5c87f7627f6efa3d41c4cb3da2362fdc238df076b333a249c9678fcb2c06f8",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/indexed_archive_from_binding_candidate.py": "3e6bd386c7bd38cbe7e0412339187b3aa9331dc6e8c26a4ecfaca5a95df66763",
+    "job.py": "c3af0eaaaf2938661d048bd3442f85216424388de9aa320d746263173648a1c6"
+  },
+  "memory_peak_bytes": 510717952,
+  "CPU_affinity": [
+    2
+  ],
+  "RAM_bytes": 2147483648,
+  "swap_bytes": 0,
+  "CUDA_disabled": true,
+  "network_disabled": true,
+  "status": "completed"
+}

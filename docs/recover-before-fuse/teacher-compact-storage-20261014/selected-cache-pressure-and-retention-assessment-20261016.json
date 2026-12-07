@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-10-16T00:53:46.236690+00:00",
+  "status": "cache_pressure_reproduced_interior_priority_not_adopted",
+  "scientific_acceptance": false,
+  "real_input_retried": false,
+  "production_sources_changed": false,
+  "pressure_comparison": {
+    "baseline_integrity_seconds": 2.3499313215725124,
+    "bounded_cache_integrity_seconds": 2.621034518815577,
+    "bounded_cache_hits": 0,
+    "bounded_cache_evictions": 2959,
+    "range_bytes_equal": true
+  },
+  "interior_priority": {
+    "decision": "reject as current remedy; tiny hit gain did not avoid decoded-window misses or range reads",
+    "baseline_seconds": 3.7631442937999964,
+    "candidate_seconds": 3.7670962875708938,
+    "range_bytes_equal": true,
+    "candidate_hits": 64,
+    "standalone_new_control_file_prepared_but_not_run": true,
+    "full_production_entry_not_qualified": true
+  },
+  "real_failed_cache_evidence": {
+    "hits": 98123,
+    "misses": 17539068,
+    "evictions": 548291,
+    "resident_pages": 259607,
+    "new_slot_allocations_plus_evictions_upper_bound": 807898,
+    "hit_fraction": 0.005563414264777198,
+    "scope": "historical selected-cache summary, not a current process metric"
+  },
+  "next_safe_action": "Test bounded deterministic4MiB-window admission under eviction pressure, retaining source SHA and per-record byte checks. A clustered stable subset may avoid repeated compressed-window reads better than isolated interior hits; this is a hypothesis, not a qualified remedy.",
+  "real_retry_ready": false,
+  "ETA_seconds": null,
+  "evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/selected-cache-cost-profile-readback-20261016/readback-summary.json",
+      "sha256": "fca78500df35c4669374d0f44d920a245b0c4dcfa86e2c83d1537892c56890b5"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/selected-cache-pressure-profile-readback-20261016/readback-summary.json",
+      "sha256": "a497b9356a76f30c27cf05521fa75ecefa009fb8f0321789e82bee9eafd3d4c0"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/interior-priority-cache-profile-readback-20261016/readback-summary.json",
+      "sha256": "98c055db7507a07fb6b2b85c723bd226f6a51e1cd254d077bf628849ac1329d8"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/selected-pages-failed-phase-transfer-bounds-20261016.json",
+      "sha256": "7715c7677f61a5279df46fcb3eb49c1797865b14c89edcf38481f0a067ae08a9"
+    }
+  ]
+}

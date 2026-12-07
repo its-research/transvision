@@ -1,0 +1,47 @@
+{
+  "at": "2026-11-02T06:28:54.138498+08:00",
+  "status": "failed",
+  "worker": "10.100.34.18-A100:gpu0,1,2,3",
+  "registered_artifacts": {
+    "attempt-preservation": {
+      "bytes": 51200,
+      "sha256": "8d2516549a95afce4f26093a3ae3059454561a8d5039a94f3fb45abf92b38b56",
+      "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/forest2027%20full46%20split-storage%20reuse6%20fresh40%20authorized%20once%2020261026.fb8dc175d0cb45f3bc8903a9cd6efebc/artifacts/attempt-preservation/attempt-preserved.tar"
+    },
+    "attempt-preservation-readback": {
+      "bytes": 8810,
+      "sha256": "f71cf71e35bf3ca92cbf101f9d808bbda52a8f476cb41d149f1156c1ff11f9aa",
+      "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/forest2027%20full46%20split-storage%20reuse6%20fresh40%20authorized%20once%2020261026.fb8dc175d0cb45f3bc8903a9cd6efebc/artifacts/attempt-preservation-readback/attempt-preserved.tar.readback.json"
+    },
+    "bootstrap-result": {
+      "bytes": 3799,
+      "sha256": "d3e4d508bb37fcec8f1ed72d4231eaf33679d7db3b5b285a791684d6cd1320b9",
+      "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/forest2027%20full46%20split-storage%20reuse6%20fresh40%20authorized%20once%2020261026.fb8dc175d0cb45f3bc8903a9cd6efebc/artifacts/bootstrap-result/bootstrap-result.json"
+    },
+    "execution-request": {
+      "bytes": 19771,
+      "sha256": "bfe705346f6cccf169d639b0d6c4d39b4e608e107939db1dd15d1ef4f25fabad",
+      "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/forest2027%20full46%20split-storage%20reuse6%20fresh40%20authorized%20once%2020261026.fb8dc175d0cb45f3bc8903a9cd6efebc/artifacts/execution-request/request.json"
+    },
+    "namespace-readback": {
+      "bytes": 175,
+      "sha256": "c5c7b67d4c2aecd41490d9224f8bcae535c8a22e1c1371f6561adffd7199b87b",
+      "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/forest2027%20full46%20split-storage%20reuse6%20fresh40%20authorized%20once%2020261026.fb8dc175d0cb45f3bc8903a9cd6efebc/artifacts/namespace-readback/namespace-readback.json"
+    },
+    "resources": {
+      "bytes": 3061,
+      "sha256": "1659cf69facd9593dd7575a9c0da1c471dd69f14e4fba27d4b2d34d4d524c927",
+      "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/forest2027%20full46%20split-storage%20reuse6%20fresh40%20authorized%20once%2020261026.fb8dc175d0cb45f3bc8903a9cd6efebc/artifacts/resources/resources.json"
+    },
+    "storage-routing": {
+      "bytes": 518,
+      "sha256": "33b3b48889cce915bbe2670e10cd1a54f0d81a701c51eaed0fd0e526fb7876f8",
+      "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/forest2027%20full46%20split-storage%20reuse6%20fresh40%20authorized%20once%2020261026.fb8dc175d0cb45f3bc8903a9cd6efebc/artifacts/storage-routing/storage-routing.json"
+    }
+  },
+  "logs": [
+    "{\"stage\": \"asset_SHA_passed\", \"name\": \"full-original-namespace\", \"bytes\": 3249817600}\n",
+    "Traceback (most recent call last):\n  File \"/clearml_agent_cache/rbf-full46-fb8dc175d0cb45f3bc8903a9cd6efebc/job/run_paired_pipeline_candidate.py\", line 59, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/clearml_agent_cache/rbf-full46-fb8dc175d0cb45f3bc8903a9cd6efebc/job/run_paired_pipeline_candidate.py\", line 41, in main\n    ranks=run_remaining(entry=root/'paired_rank_entry_candidate.py',entry_sha256=pins['paired_rank_entry_candidate.py'],request=reqpath,request_sha256=a.request_sha256,root=root,out=out/'ranks',base=base,old_rank0=a.old_rank0)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/clearml_agent_cache/rbf-full46-fb8dc175d0cb45f3bc8903a9cd6efebc/job/four_lane_coordinator_candidate.py\", line 86, in run_remaining\n    if not complete:raise RuntimeError('rank attempt incomplete; preserve all logs/scratch, no retry')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: rank attempt incomplete; preserve all logs/scratch, no retry\nTraceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/full46_bootstrap.py\", line 207, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/root/.clearml/venvs-builds/code/full46_bootstrap.py\", line 191, in main\n    assert code==0\n           ^^^^^^^\nAssertionError\n",
+    "Process failed, exit code 1"
+  ]
+}

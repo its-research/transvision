@@ -1,0 +1,28 @@
+{
+  "at": "2026-10-30T08:35:37.430368+08:00",
+  "kind": "local0005_one_second_native_sample_scope_v1",
+  "PID": 23108,
+  "sample": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/0055-once-supervision-and-collection-ready-20261030T083424/local0005-readonly-native-sample.txt",
+    "bytes": 99121,
+    "sha256": "c260abf50de7525075706538c09dd959773897fdf1dc8336a00f9e2865a77a4a"
+  },
+  "sample_time": "2026-10-30T08:34:49.916+08:00",
+  "duration_seconds": 1,
+  "main_thread_samples": 82,
+  "main_thread_observed_SQLite_execution_and_index_traversal": true,
+  "main_thread_observed_NumPy_dgesv_dgetrs": true,
+  "auxiliary_BLAS_threads_show_gettimeofday_and_mach_absolute_time_polling": true,
+  "interpretation": "Actual SQL and linear-algebra work exists during this short sample, alongside substantial BLAS server timer polling. This does not establish numerical progress over the whole log gap, useful multicore throughput, or a deadlock diagnosis.",
+  "last_completed_callback": {
+    "at": "2026-10-30T08:22:54.255178+08:00",
+    "component": 102,
+    "states": 35094,
+    "max_abs_error": 7.632339205088101e-12
+  },
+  "current_prefix_or_component_identity_not_observed": true,
+  "no_task_stop_restart_configuration_change": true,
+  "one_second_sample_not_formal_performance_comparison": true,
+  "new_numeric_acceptance": false,
+  "next": "Preserve current run; pending matched0087 cache/idle-wait controls must prove full numerical equivalence before changing an existing numerical implementation."
+}

@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-10-26T20:54:48.519007+08:00",
+  "sources": {
+    "compact_teacher_live_oracle_adapter.py": "3e847f20f3951e8ae79f7fc874157788e0909418eed530c60dffa83ab79070d8",
+    "compact_teacher_live_reader.py": "5926f1bcd4a2b493040cf0cbc2054be15a77efce560c7f10e67360f4c09616b7",
+    "oracle.py": "686e72bf8180d90405da8070525a1bcb294871fb636fa6165d5fbc7d10ca8f78",
+    "trajectory.py": "6586c45b3256852774aa0929c885ead43ee6225904a4a388d356bbb97ba6711b"
+  },
+  "observed_call_chain": "verify_targets -> bind_compact_sqlite -> reader.connect -> read-only immutable SQLite",
+  "database_copy_function": "reader.open_compressed exists but is not called by inspected current target adapter path",
+  "temporary_view": "reader creates TEMP VIEW, not materialized witness table; payload decoding occurs in memory",
+  "remaining_uncertainty": "SQLite query sorting/temp backend peak and runtime-generated reports require observation or conservative separately justified reserve",
+  "no_numeric_or_source_change": true,
+  "no_cleanup": true,
+  "execution_admitted": false
+}

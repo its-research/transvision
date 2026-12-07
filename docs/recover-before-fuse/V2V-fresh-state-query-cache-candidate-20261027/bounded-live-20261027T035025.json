@@ -1,0 +1,133 @@
+{
+  "at": "2026-10-27T03:50:19.903111+08:00",
+  "read_only": true,
+  "remote": {
+    "V2V_unit4": {
+      "id": "8e05134bd9fa4b3a88b6e0217b803be2",
+      "status": "in_progress",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "artifacts": [
+        "complete-unit-resource",
+        "nominal-original-path-readback",
+        "original-row-device-0",
+        "original-row-device-1",
+        "original-row-device-2",
+        "original-row-device-3",
+        "runtime-admission-result"
+      ],
+      "progress": [
+        {
+          "phase": "complete_original_sequence_running",
+          "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_1",
+          "wall_seconds": 6991.304226290435,
+          "process_CPU_seconds": 6991.6,
+          "output_bytes": 525330464
+        }
+      ]
+    },
+    "teacher3407_numeric": {
+      "id": "cf529ba944c04448bb371e1b45a98a7c",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "artifacts": [
+        "resource-admission"
+      ],
+      "progress": [
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0000",
+          "wall_seconds": 20400.219027080107,
+          "CPU_seconds": 20399.07
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0001",
+          "wall_seconds": 20400.364818291273,
+          "CPU_seconds": 20397.739999999998
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0004",
+          "wall_seconds": 20400.211088160053,
+          "CPU_seconds": 20397.39
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0002",
+          "wall_seconds": 20340.219945368823,
+          "CPU_seconds": 20338.42
+        }
+      ]
+    }
+  },
+  "local_unit3": {
+    "existing_session_id": 42915,
+    "state_process": [
+      {
+        "pid": "66103",
+        "ppid": "63479",
+        "elapsed": "02:07:10",
+        "CPU_time": "548:42.42",
+        "CPU_percent": "858.3"
+      }
+    ],
+    "last_state_progress": {
+      "kind": "fresh_state",
+      "progress": {
+        "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_0",
+        "component": 282,
+        "states": 172370,
+        "events": 0,
+        "predictions": 0,
+        "max_abs_error": 1.0545342377099587e-11
+      }
+    },
+    "state_report_exists": false,
+    "six_checks_summary_exists": false,
+    "log_only_is_not_liveness": true
+  },
+  "query_cache_full_unit0_control": {
+    "existing_session_id": 83508,
+    "process": [],
+    "last_log_record": {
+      "executed": true,
+      "complete_control_passed": true,
+      "result_path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-fresh-state-query-cache-candidate-20261027/full-unit0-control-once/result.json",
+      "full81_accepted": false
+    },
+    "result_exists": true,
+    "original_checker_replaced": false,
+    "scope": "full340873-state147-event control, not full81 acceptance"
+  },
+  "local_unit3_qualified_remaining": {
+    "existing_session_id": 89666,
+    "process": [
+      {
+        "pid": "40623",
+        "ppid": "40337",
+        "elapsed": "07:13",
+        "CPU_time": "6:43.98",
+        "CPU_percent": "99.0",
+        "RSS_KiB": "878080"
+      }
+    ],
+    "last_state_progress": {
+      "kind": "fresh_state",
+      "qualified_query_cache": true,
+      "progress": {
+        "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_0",
+        "component": 242,
+        "states": 87333,
+        "events": 0,
+        "predictions": 0,
+        "max_abs_error": 1.0545342377099587e-11
+      }
+    },
+    "state_report_exists": false,
+    "action_report_exists": false,
+    "summary_exists": false,
+    "terminal_readback_exists": false,
+    "failure_exists": false,
+    "original_checker_replaced": false
+  }
+}

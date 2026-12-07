@@ -1,0 +1,299 @@
+{
+  "at": "2026-10-29T13:49:31.379354+08:00",
+  "kind": "existing_source_and_diagnostic_contract_audit_no_numerical_execution_v1",
+  "entry_sha256": "425b5180e7c01ad3e15f5ae2440dc1f1304a34b8b749348cbfdb30c96747412d",
+  "source_full_SHA_readback": {
+    "wrapper": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/tools/event_track_v2x/evaluate_v2v4real_native_vehicle.py",
+      "bytes": 37195,
+      "sha256": "062a896f1597c3257eafb321bcb625df2144690b52cdd92febf08252269ea7da",
+      "pre_registered_SHA_asserted": true
+    },
+    "input": {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-official-test-vehicle-GT-native-identity-fix-v3-20261005/source-snapshot/v2v4real_inputs.py",
+      "bytes": 18540,
+      "sha256": "fe1f93d037d40706936711a2be8c8f4d6446ebe2527ee1e2f11fb4835e7c9133",
+      "pre_registered_SHA_asserted": true
+    },
+    "transform": {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-vehicle-gt-calibration-raw-cache-code-v1-20261005/fixed-reference/rbf-vehicle-gt-oracle-pinned-20261005/transformation_utils.py",
+      "bytes": 3455,
+      "sha256": "09a5b0f3ce37a95d9d084de2edb5ea2c72263da0cbe965344416e0cb04a89741",
+      "pre_registered_SHA_asserted": true
+    },
+    "box": {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-vehicle-coordinate-evaluator-code-v1-20261005/fixed-native-reference/V2V4Real/opencood/utils/box_utils.py",
+      "bytes": 24495,
+      "sha256": "961914a1291f57e86d9a7416e7318a3e911f0de8fb98a0c4492e2a9d5785de86",
+      "pre_registered_SHA_asserted": true
+    },
+    "common": {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-vehicle-coordinate-evaluator-code-v1-20261005/fixed-native-reference/V2V4Real/opencood/utils/common_utils.py",
+      "bytes": 4176,
+      "sha256": "12d89510b0e8f2c29def3b2cf1963ae790e226fa056d8d7cc0b0f70cd9d5be21",
+      "pre_registered_SHA_asserted": true
+    },
+    "export": {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-vehicle-coordinate-evaluator-code-v1-20261005/fixed-native-reference/V2V4Real/opencood/tools/inference.py",
+      "bytes": 27043,
+      "sha256": "1a3c3b6c9afda4d66edcda9a9df790114376e39933fd960abb0551703cf623e5",
+      "pre_registered_SHA_asserted": true
+    },
+    "locked_inverse": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/historical-locked-inverse-result.json",
+      "bytes": 836703,
+      "sha256": "d1af0f6857cfa22d175eeba415f87c7429b69e20023f17b5c0f264dddd018919",
+      "pre_registered_SHA_asserted": true
+    },
+    "extra_roundtrip": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/fixed-author-GT-geometry-roundtrip-once.json",
+      "bytes": 903525,
+      "sha256": "ebdafa53e3596d2287e16929bc4b2f16c8675495f4821b5f5899aa7041c21a99",
+      "pre_registered_SHA_asserted": true
+    },
+    "attestation": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/source-attestation-controls-once.json",
+      "bytes": 2650,
+      "sha256": "05b35c93a9560c18c707d50fa7dd6f8a16277fcc9333620e203f9ec230d973f2",
+      "pre_registered_SHA_asserted": false
+    }
+  },
+  "frozen_source_functions": {
+    "input": [
+      {
+        "name": "pose_to_world",
+        "line": 47,
+        "end_line": 76,
+        "source_segment_sha256": "3a4cb8a1f1887a759e39d0ccd2aceba36fac5cd9f6b6b686d3c2f0a04c268b6a",
+        "calls": [
+          "V2V4RealInputError",
+          "_vector",
+          "abs",
+          "isinstance",
+          "len",
+          "map",
+          "math.cos",
+          "math.sin",
+          "matrix.copy",
+          "np.allclose",
+          "np.array",
+          "np.asarray",
+          "np.eye",
+          "np.linalg.det"
+        ],
+        "source_segment": "def pose_to_world(pose: Any) -> np.ndarray:\n    \"\"\"Column-vector source-to-world transform for [x,y,z,roll,yaw,pitch].\n\n    The independently factored rotation reproduces the native OpenCOOD\n    convention: Rz(yaw) Ry(-pitch) Rx(-roll), with angles in degrees.\n    \"\"\"\n    # Real release frames carry T_source_to_world directly as a 4x4 ndarray.\n    # Do not squeeze it into an assumed Euler pose or discard roll/pitch.\n    if (isinstance(pose, (list, tuple, np.ndarray))\n            and not (isinstance(pose, np.ndarray) and pose.ndim == 0) and len(pose) == 4):\n        rows = [_vector(row, 4, \"lidar_pose matrix row\") for row in pose]\n        matrix = np.asarray(rows)\n        if (not np.allclose(matrix[3], [0., 0., 0., 1.], atol=1e-8, rtol=0.)\n                or not np.allclose(matrix[:3, :3].T @ matrix[:3, :3], np.eye(3), atol=MATRIX_RIGID_ATOL, rtol=0.)\n                or abs(np.linalg.det(matrix[:3, :3]) - 1.) > MATRIX_RIGID_ATOL):\n            raise V2V4RealInputError(\"lidar_pose must be a rigid source-to-world transform\")\n        return matrix.copy()\n    x, y, z, roll, yaw, pitch = _vector(pose, 6, \"lidar_pose\")\n    r, y_angle, p = map(math.radians, (-roll, yaw, -pitch))\n    cr, sr, cy, sy, cp, sp = (\n        math.cos(r), math.sin(r), math.cos(y_angle), math.sin(y_angle),\n        math.cos(p), math.sin(p),\n    )\n    rx = np.array([[1., 0., 0.], [0., cr, -sr], [0., sr, cr]])\n    ry = np.array([[cp, 0., sp], [0., 1., 0.], [-sp, 0., cp]])\n    rz = np.array([[cy, -sy, 0.], [sy, cy, 0.], [0., 0., 1.]])\n    result = np.eye(4)\n    result[:3, :3] = rz @ ry @ rx\n    result[:3, 3] = (x, y, z)\n    return result"
+      }
+    ],
+    "transform": [
+      {
+        "name": "x1_to_x2",
+        "line": 53,
+        "end_line": 88,
+        "source_segment_sha256": "c7088c9bfa050a8727430d6b48478be4e2905bf3e51c702bb77b7bb069973664",
+        "calls": [
+          "isinstance",
+          "np.dot",
+          "np.linalg.inv",
+          "x_to_world"
+        ],
+        "source_segment": "def x1_to_x2(x1, x2):\n    \"\"\"\n    Transformation matrix from x1 to x2.\n\n    Parameters\n    ----------\n    x1 : list or np.ndarray\n        The pose of x1 under world coordinates or\n        transformation matrix x1->world\n    x2 : list or np.ndarray\n        The pose of x2 under world coordinates or\n         transformation matrix x2->world\n\n    Returns\n    -------\n    transformation_matrix : np.ndarray\n        The transformation matrix.\n\n    \"\"\"\n    if isinstance(x1, list) and isinstance(x2, list):\n        x1_to_world = x_to_world(x1)\n        x2_to_world = x_to_world(x2)\n        world_to_x2 = np.linalg.inv(x2_to_world)\n        transformation_matrix = np.dot(world_to_x2, x1_to_world)\n\n    # object pose is list while lidar pose is transformation matrix\n    elif isinstance(x1, list) and not isinstance(x2, list):\n        x1_to_world = x_to_world(x1)\n        world_to_x2 = x2\n        transformation_matrix = np.dot(world_to_x2, x1_to_world)\n    # both are numpy matrix\n    else:\n        world_to_x2 = np.linalg.inv(x2)\n        transformation_matrix = np.dot(world_to_x2, x1)\n\n    return transformation_matrix"
+      }
+    ],
+    "box": [
+      {
+        "name": "project_box3d",
+        "line": 258,
+        "end_line": 296,
+        "source_segment_sha256": "43663365a0e61f82e32f60e47ff1c3bd433ebb86a28af0a2327e4c2daa50b9b1",
+        "calls": [
+          "box3d.transpose",
+          "common_utils.check_numpy_to_torch",
+          "projected_box3d.numpy",
+          "projected_box3d[:, :3, :].transpose",
+          "torch.cat",
+          "torch.matmul",
+          "torch.ones",
+          "torch_ones.to"
+        ],
+        "source_segment": "def project_box3d(box3d, transformation_matrix):\n    \"\"\"\n    Project the 3d bounding box to another coordinate system based on the\n    transfomration matrix.\n\n    Parameters\n    ----------\n    box3d : torch.Tensor or np.ndarray\n        3D bounding box, (N, 8, 3)\n\n    transformation_matrix : torch.Tensor or np.ndarray\n        Transformation matrix, (4, 4)\n\n    Returns\n    -------\n    projected_box3d : torch.Tensor\n        The projected bounding box, (N, 8, 3)\n    \"\"\"\n    assert transformation_matrix.shape == (4, 4)\n    box3d, is_numpy = \\\n        common_utils.check_numpy_to_torch(box3d)\n    transformation_matrix, _ = \\\n        common_utils.check_numpy_to_torch(transformation_matrix)\n\n    # (N, 3, 8)\n    box3d_corner = box3d.transpose(1, 2)\n    # (N, 1, 8)\n    torch_ones = torch.ones((box3d_corner.shape[0], 1, 8))\n    torch_ones = torch_ones.to(box3d_corner.device)\n    # (N, 4, 8)\n    box3d_corner = torch.cat((box3d_corner, torch_ones),\n                             dim=1)\n    # (N, 4, 8)\n    projected_box3d = torch.matmul(transformation_matrix,\n                                   box3d_corner)\n    # (N, 8, 3)\n    projected_box3d = projected_box3d[:, :3, :].transpose(1, 2)\n\n    return projected_box3d if not is_numpy else projected_box3d.numpy()"
+      },
+      {
+        "name": "boxes_to_corners_3d",
+        "line": 139,
+        "end_line": 184,
+        "source_segment_sha256": "eeceee1a5e849aaabce30a8b78cd635a1bb2cc8ce9a6d7d8a964f4502c5878bd",
+        "calls": [
+          "boxes3d.new_tensor",
+          "boxes3d[:, None, 3:6].repeat",
+          "common_utils.check_numpy_to_torch",
+          "common_utils.rotate_points_along_z",
+          "common_utils.rotate_points_along_z(corners3d.view(-1, 8, 3), boxes3d[:, 6]).view",
+          "corners3d.numpy",
+          "corners3d.view"
+        ],
+        "source_segment": "def boxes_to_corners_3d(boxes3d, order):\n    \"\"\"\n        4 -------- 5\n       /|         /|\n      7 -------- 6 .\n      | |        | |\n      . 0 -------- 1\n      |/         |/\n      3 -------- 2\n    Parameters\n    __________\n    boxes3d: np.ndarray or torch.Tensor\n        (N, 7) [x, y, z, dx, dy, dz, heading], (x, y, z) is the box center.\n\n    order : str\n        'lwh' or 'hwl'\n\n    Returns:\n        corners3d: np.ndarray or torch.Tensor\n        (N, 8, 3), the 8 corners of the bounding box.\n\n    \"\"\"\n    # ^ z\n    # |\n    # |\n    # | . x\n    # |/\n    # +-------> y\n\n    boxes3d, is_numpy = common_utils.check_numpy_to_torch(boxes3d)\n\n    if order == 'hwl':\n        boxes3d[:, 3:6] = boxes3d[:, [5, 4, 3]]\n\n    template = boxes3d.new_tensor((\n        [1, -1, -1], [1, 1, -1], [-1, 1, -1], [-1, -1, -1],\n        [1, -1, 1], [1, 1, 1], [-1, 1, 1], [-1, -1, 1],\n    )) / 2\n\n    corners3d = boxes3d[:, None, 3:6].repeat(1, 8, 1) * template[None, :, :]\n    corners3d = common_utils.rotate_points_along_z(corners3d.view(-1, 8, 3),\n                                                   boxes3d[:, 6]).view(-1, 8,\n                                                                       3)\n    corners3d += boxes3d[:, None, 0:3]\n\n    return corners3d.numpy() if is_numpy else corners3d"
+      },
+      {
+        "name": "corner_to_center",
+        "line": 14,
+        "end_line": 73,
+        "source_segment_sha256": "f78fc1229907c63e13a1d1ab7e5461aab7745efcedd160279ec5b2a5e7a0377a",
+        "calls": [
+          "abs",
+          "np.arctan2",
+          "np.concatenate",
+          "np.concatenate([xyz, h, w, l, theta], axis=1).reshape",
+          "np.concatenate([xyz, l, w, h, theta], axis=1).reshape",
+          "np.mean",
+          "np.sqrt",
+          "np.sum",
+          "sys.exit"
+        ],
+        "source_segment": "def corner_to_center(corner3d, order='lwh'):\n    \"\"\"\n    Convert 8 corners to x, y, z, dx, dy, dz, yaw.\n\n    Parameters\n    ----------\n    corner3d : np.ndarray\n        (N, 8, 3)\n\n    order : str\n        'lwh' or 'hwl'\n\n    Returns\n    -------\n    box3d : np.ndarray\n        (N, 7)\n    \"\"\"\n    assert corner3d.ndim == 3\n    batch_size = corner3d.shape[0]\n\n    xyz = np.mean(corner3d[:, [0, 3, 5, 6], :], axis=1)\n    h = abs(np.mean(corner3d[:, 4:, 2] - corner3d[:, :4, 2], axis=1,\n                    keepdims=True))\n    l = (np.sqrt(np.sum((corner3d[:, 0, [0, 1]] - corner3d[:, 3, [0, 1]]) ** 2,\n                        axis=1, keepdims=True)) +\n         np.sqrt(np.sum((corner3d[:, 2, [0, 1]] - corner3d[:, 1, [0, 1]]) ** 2,\n                        axis=1, keepdims=True)) +\n         np.sqrt(np.sum((corner3d[:, 4, [0, 1]] - corner3d[:, 7, [0, 1]]) ** 2,\n                        axis=1, keepdims=True)) +\n         np.sqrt(np.sum((corner3d[:, 5, [0, 1]] - corner3d[:, 6, [0, 1]]) ** 2,\n                        axis=1, keepdims=True))) / 4\n\n    w = (np.sqrt(\n        np.sum((corner3d[:, 0, [0, 1]] - corner3d[:, 1, [0, 1]]) ** 2, axis=1,\n               keepdims=True)) +\n         np.sqrt(np.sum((corner3d[:, 2, [0, 1]] - corner3d[:, 3, [0, 1]]) ** 2,\n                        axis=1, keepdims=True)) +\n         np.sqrt(np.sum((corner3d[:, 4, [0, 1]] - corner3d[:, 5, [0, 1]]) ** 2,\n                        axis=1, keepdims=True)) +\n         np.sqrt(np.sum((corner3d[:, 6, [0, 1]] - corner3d[:, 7, [0, 1]]) ** 2,\n                        axis=1, keepdims=True))) / 4\n\n    theta = (np.arctan2(corner3d[:, 1, 1] - corner3d[:, 2, 1],\n                        corner3d[:, 1, 0] - corner3d[:, 2, 0]) +\n             np.arctan2(corner3d[:, 0, 1] - corner3d[:, 3, 1],\n                        corner3d[:, 0, 0] - corner3d[:, 3, 0]) +\n             np.arctan2(corner3d[:, 5, 1] - corner3d[:, 6, 1],\n                        corner3d[:, 5, 0] - corner3d[:, 6, 0]) +\n             np.arctan2(corner3d[:, 4, 1] - corner3d[:, 7, 1],\n                        corner3d[:, 4, 0] - corner3d[:, 7, 0]))[:,\n            np.newaxis] / 4\n\n    if order == 'lwh':\n        return np.concatenate([xyz, l, w, h, theta], axis=1).reshape(\n            batch_size, 7)\n    elif order == 'hwl':\n        return np.concatenate([xyz, h, w, l, theta], axis=1).reshape(\n            batch_size, 7)\n    else:\n        sys.exit('Unknown order')"
+      }
+    ],
+    "common": [
+      {
+        "name": "check_numpy_to_torch",
+        "line": 10,
+        "end_line": 13,
+        "source_segment_sha256": "c717f6bde4e10d6a6ce588d31be799019df22e677341f99f5e7c14fd865a8b13",
+        "calls": [
+          "isinstance",
+          "torch.from_numpy",
+          "torch.from_numpy(x).float"
+        ],
+        "source_segment": "def check_numpy_to_torch(x):\n    if isinstance(x, np.ndarray):\n        return torch.from_numpy(x).float(), True\n    return x, False"
+      }
+    ],
+    "wrapper": [
+      {
+        "name": "rigid_transform",
+        "line": 217,
+        "end_line": 226,
+        "source_segment_sha256": "bea2827a4c50458b0c684428d9b7332e3e52c004db54f67e07b10828efd95278",
+        "calls": [
+          "ValueError",
+          "isinstance",
+          "len",
+          "np.allclose",
+          "np.asarray",
+          "np.eye",
+          "np.isclose",
+          "np.linalg.det",
+          "numbers"
+        ],
+        "source_segment": "def rigid_transform(value):\n    import numpy as np\n    if not isinstance(value, list) or len(value) != 4:\n        raise ValueError('explicit world_to_ego 4x4 required')\n    matrix = np.asarray([numbers(row, 4, 'world_to_ego row') for row in value], dtype=float)\n    if (not np.allclose(matrix[3], [0, 0, 0, 1], atol=1e-10, rtol=0)\n            or not np.allclose(matrix[:3, :3].T @ matrix[:3, :3], np.eye(3), atol=1e-6, rtol=0)\n            or not np.isclose(np.linalg.det(matrix[:3, :3]), 1, atol=1e-6, rtol=0)):\n        raise ValueError('world_to_ego must be an explicit proper rigid column-vector transform')\n    return matrix"
+      },
+      {
+        "name": "load_geometry",
+        "line": 145,
+        "end_line": 191,
+        "source_segment_sha256": "5b94d8fce68a327732af7b9cdbedf8f9e9b5423ab92517e3b06fa34945046446",
+        "calls": [
+          "(Path(source) / rel).read_bytes",
+          "Path",
+          "ValueError",
+          "any",
+          "ast.Module",
+          "ast.parse",
+          "ast.walk",
+          "boxes['boxes_to_corners_3d']",
+          "boxes['project_box3d']",
+          "compile",
+          "definitions",
+          "dict",
+          "exec",
+          "geometry_evidence",
+          "isinstance",
+          "len",
+          "np.asarray",
+          "set",
+          "sorted",
+          "types.SimpleNamespace"
+        ],
+        "source_segment": "def load_geometry(source):\n    \"\"\"Load unchanged fixed numerical definitions and inference export AST.\n\n    RBF mean9 is a gravity-centred world [xyz,l,w,h,yaw,vx,vy] state.\n    World corners use the original lwh template; the explicit column-vector\n    world_to_ego matrix is passed to the original project_box3d. The original\n    exporter then reorders xyz/hwl and swaps y,z. No heading sign is guessed.\n    \"\"\"\n    import numpy as np\n    import torch\n    geometry_evidence(source)\n    trees = {Path(rel).name: ast.parse((Path(source)/rel).read_bytes()) for rel in GEOMETRY_HASHES}\n    def definitions(tree, names, namespace):\n        nodes = [n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name in names]\n        if {n.name for n in nodes} != set(names):\n            raise ValueError('fixed geometry definitions missing')\n        exec(compile(ast.Module(body=nodes, type_ignores=[]), '<pinned-DMSTrack-geometry>', 'exec'), namespace)\n    common = dict(np=np, torch=torch)\n    definitions(trees['common_utils.py'], ('check_numpy_to_torch', 'rotate_points_along_z'), common)\n    boxes = dict(np=np, torch=torch, sys=sys, common_utils=types.SimpleNamespace(**common))\n    definitions(trees['box_utils.py'], ('boxes_to_corners_3d', 'project_box3d', 'corner_to_center'), boxes)\n    exports = {}\n    for prediction, function, variable in (\n            (True, 'transform_and_save_detection_to_ab3dmot_format', 'v2v4real_detection'),\n            (False, 'transform_and_save_tracking_label_to_ab3dmot_format', 'v2v4real_gt')):\n        functions = [n for n in trees['inference.py'].body if isinstance(n, ast.FunctionDef) and n.name == function]\n        if len(functions) != 1:\n            raise ValueError('fixed exporter missing')\n        nodes = sorted([n for n in ast.walk(functions[0]) if isinstance(n, ast.Assign)\n                        and any(isinstance(t, ast.Name) and t.id == 'boxes_3d' for t in n.targets)],\n                       key=lambda n: n.lineno)\n        if len(nodes) != 3:\n            raise ValueError('fixed exporter array conversion differs')\n        exports[prediction] = (compile(ast.Module(body=nodes, type_ignores=[]),\n                                      '<pinned-DMSTrack-inference-array-export>', 'exec'), variable)\n    def native(corners, prediction):\n        code, variable = exports[prediction]\n        namespace = dict(np=np, box_utils=types.SimpleNamespace(**boxes))\n        namespace[variable] = np.asarray(corners)\n        exec(code, namespace)\n        return namespace['boxes_3d']\n    def world(mean, transform):\n        corners = boxes['boxes_to_corners_3d'](np.asarray([mean[:7]], dtype=np.float64), order='lwh')\n        # check_numpy_to_torch intentionally retains the fixed source's float32\n        # conversion. Record that runtime choice; do not silently replace it.\n        return boxes['project_box3d'](corners, np.asarray(transform, dtype=np.float64))\n    return world, native"
+      }
+    ]
+  },
+  "exact_author_export_assignments": {
+    "transform_and_save_detection_to_ab3dmot_format": [
+      {
+        "line": 451,
+        "code": "boxes_3d = box_utils.corner_to_center(v2v4real_detection, order='hwl')"
+      },
+      {
+        "line": 454,
+        "code": "boxes_3d = np.concatenate([boxes_3d[:, 3:6], boxes_3d[:, 0:3], boxes_3d[:, 6:7]], axis=1)"
+      },
+      {
+        "line": 459,
+        "code": "boxes_3d = np.concatenate([boxes_3d[:, 0:4], boxes_3d[:, 5:6], boxes_3d[:, 4:5], boxes_3d[:, 6:7]], axis=1)"
+      }
+    ],
+    "transform_and_save_tracking_label_to_ab3dmot_format": [
+      {
+        "line": 519,
+        "code": "boxes_3d = box_utils.corner_to_center(v2v4real_gt, order='hwl')"
+      },
+      {
+        "line": 522,
+        "code": "boxes_3d = np.concatenate([boxes_3d[:, 3:6], boxes_3d[:, 0:3], boxes_3d[:, 6:7]], axis=1)"
+      },
+      {
+        "line": 527,
+        "code": "boxes_3d = np.concatenate([boxes_3d[:, 0:4], boxes_3d[:, 5:6], boxes_3d[:, 4:5], boxes_3d[:, 6:7]], axis=1)"
+      }
+    ]
+  },
+  "original_input_matrix_rotation_ATOL": 1e-05,
+  "current_generic_inverse_rotation_ATOL": 1e-06,
+  "current_generic_homogeneous_row_ATOL": 1e-10,
+  "preserved_source_identity_frames": 1993,
+  "preserved_generic_rejections": 354,
+  "existing_extra_roundtrip_diagnostic_crosstab": {
+    "rigid_accepted__extra_roundtrip_no_corner_failures": {
+      "frames": 541,
+      "objects": 5195,
+      "objects_over_original_corner_ATOL": 0
+    },
+    "rigid_rejected__extra_roundtrip_no_corner_failures": {
+      "frames": 107,
+      "objects": 1127,
+      "objects_over_original_corner_ATOL": 0
+    },
+    "rigid_accepted__extra_roundtrip_has_corner_failures": {
+      "frames": 1098,
+      "objects": 20602,
+      "objects_over_original_corner_ATOL": 18715
+    },
+    "rigid_rejected__extra_roundtrip_has_corner_failures": {
+      "frames": 247,
+      "objects": 4495,
+      "objects_over_original_corner_ATOL": 3912
+    }
+  },
+  "interpretation": [
+    "The existing raw-source parser and later generic inverse-pose predicate have different predeclared tolerances. This audit changes neither.",
+    "The pinned matrix route in x1_to_x2 uses inverse then dot without orthogonalization; project_box3d uses original float32 conversion and matrix multiplication.",
+    "The converter prediction geometry contains one project_box3d call. GT native export has no added ego-world-ego roundtrip.",
+    "The joined extra-roundtrip failures and generic-rigid rejections are distinct checks; neither is a completed actual one-way prediction conversion qualification.",
+    "Exact source identity does not assert that the original matrices are proper rigid transforms under the unchanged generic predicate."
+  ],
+  "remaining_gates": [
+    "Review an explicit original-source representation contract before any converter integration; retain the existing generic predicate as a separate unchanged route.",
+    "Bind raw calibration/projection/sidecars/mapping and restored numerical environment; reject one-ULP, identity, clock, ego, coverage and source changes.",
+    "Qualify the actual single-direction world-box/GT export against separately loaded frozen author definitions, with exact dtype, array layout, angle and identity handling.",
+    "Use all 1993 official-test frames and qualified prediction units; first 783 frames cannot admit the full cohort or metrics.",
+    "Retain all original negative results; do not use this source audit to restart a failed experiment or change any numerical tolerance."
+  ],
+  "numerical_frames_executed": 0,
+  "models_executed": 0,
+  "native_metrics_executed": false,
+  "converter_modified": false,
+  "matrices_modified": false,
+  "tolerances_modified": false,
+  "generic_pose_gate_passed": false,
+  "native_metric_input_admitted": false,
+  "full_A_K_complete": false
+}

@@ -37,7 +37,7 @@ def mocked_counters(monkeypatch):
                                memory_reserved=lambda *_: 200, max_memory_allocated=lambda *_: 100,
                                max_memory_reserved=lambda *_: 200).items():
         monkeypatch.setattr(torch.cuda, name, function)
-    monkeypatch.setattr(torch.backends.cuda.matmul, 'allow_tf32', False)
+    monkeypatch.setattr(torch.backends.cuda,'matmul',SimpleNamespace(allow_tf32=False))
     monkeypatch.setattr(torch.backends.cudnn, 'allow_tf32', False)
     monkeypatch.setattr(gpu, 'configure', lambda *_: hardware())
 
@@ -94,6 +94,7 @@ def trial(tmp_path, spec, mocked_counters, monkeypatch):
             '--schedule-sha256', spec['schedule']['sha256'], '--configuration', spec['candidates'][0]['configuration']['path'],
             '--configuration-sha256', spec['candidates'][0]['configuration']['sha256'],
             '--dataset', 'v2v4real', '--split', 'train', '--output', str(root/'replay'), '--fixture',
+            '--nominal-admission',spec['nominal_admission']['path'],'--nominal-admission-sha256',spec['nominal_admission']['sha256'],
             '--device', 'cuda:0', '--resource-contract', runtime['path'], '--resource-contract-sha256', runtime['sha256']]
     monkeypatch.setattr(sys, 'argv', ['run_paper.py', *argv])
     assert run_paper.main() == 0

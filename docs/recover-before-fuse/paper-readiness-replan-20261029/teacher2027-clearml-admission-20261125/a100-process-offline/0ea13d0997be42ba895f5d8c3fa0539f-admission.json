@@ -1,0 +1,16 @@
+{
+  "task": "0ea13d0997be42ba895f5d8c3fa0539f",
+  "read_only_paths": [
+    "/teacher2027-original",
+    "/clearml_agent_cache/rbf-teacher2027-production-ee2b5167a542488e91292b7c68c47b8c"
+  ],
+  "numeric": false,
+  "descendant_ok": false,
+  "negative_exit": 1,
+  "negative_stdout": "",
+  "negative_stderr": "Traceback (most recent call last):\n  File \"/clearml_agent_cache/teacher2027-process-gate-0ea13d0997be42ba895f5d8c3fa0539f/restrict_child.py\", line 196, in <module>\n    main()\n  File \"/clearml_agent_cache/teacher2027-process-gate-0ea13d0997be42ba895f5d8c3fa0539f/restrict_child.py\", line 186, in main\n    proof = apply(args.writable, args.uid, args.gid)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/clearml_agent_cache/teacher2027-process-gate-0ea13d0997be42ba895f5d8c3fa0539f/restrict_child.py\", line 110, in apply\n    devices = approved_devices()\n              ^^^^^^^^^^^^^^^^^^\n  File \"/clearml_agent_cache/teacher2027-process-gate-0ea13d0997be42ba895f5d8c3fa0539f/restrict_child.py\", line 69, in approved_devices\n    assert majors[\"nvidia-frontend\"] == 195 and majors[\"nvidia-uvm\"] > 0\n           ~~~~~~^^^^^^^^^^^^^^^^^^^\nKeyError: 'nvidia-frontend'\n",
+  "actual_exit": 1,
+  "positive_stdout": "",
+  "positive_stderr": "Traceback (most recent call last):\n  File \"/clearml_agent_cache/teacher2027-process-gate-0ea13d0997be42ba895f5d8c3fa0539f/restrict_child.py\", line 196, in <module>\n    main()\n  File \"/clearml_agent_cache/teacher2027-process-gate-0ea13d0997be42ba895f5d8c3fa0539f/restrict_child.py\", line 186, in main\n    proof = apply(args.writable, args.uid, args.gid)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/clearml_agent_cache/teacher2027-process-gate-0ea13d0997be42ba895f5d8c3fa0539f/restrict_child.py\", line 110, in apply\n    devices = approved_devices()\n              ^^^^^^^^^^^^^^^^^^\n  File \"/clearml_agent_cache/teacher2027-process-gate-0ea13d0997be42ba895f5d8c3fa0539f/restrict_child.py\", line 69, in approved_devices\n    assert majors[\"nvidia-frontend\"] == 195 and majors[\"nvidia-uvm\"] > 0\n           ~~~~~~^^^^^^^^^^^^^^^^^^^\nKeyError: 'nvidia-frontend'\n",
+  "pass": false
+}

@@ -1,0 +1,30 @@
+{
+  "source_helpers_AST_identical_to_existing_original_runner": true,
+  "original_frozen_six_oracle_driver_not_modified": true,
+  "source_admission_fixture_checks": [
+    "complete_metadata_shape_fixture_only",
+    "reject_sequence",
+    "reject_rank",
+    "reject_source_task",
+    "reject_registered_archive_bytes_before_and_after",
+    "reject_registered_archive_SHA_before_and_after",
+    "reject_all42_original_file_member_SHA_passed",
+    "reject_actual_SSH_transfer_exit_code",
+    "reject_input_source_bytes_ready_for_later_numeric_admission",
+    "reject_missing",
+    "reject_duplicate",
+    "reject_changed_SHA"
+  ],
+  "checks_passed": 12,
+  "runner_sha256": "6bfdc089985af5f758ecd7a8a1d63dab7b0a6ba14507dba88173ceaa83184188",
+  "real_source_readback_still_required": true,
+  "no_real_contract_created": true,
+  "no_numeric_execution": true,
+  "no_remote_task_started": true,
+  "original_ATOL_RTOL": [
+    1e-08,
+    1e-08
+  ],
+  "full46_accepted": false,
+  "original_memory_and_disk_reserve_floors_retained": true
+}

@@ -1,0 +1,87 @@
+{
+  "at": "2026-10-29T08:26:44.898538+08:00",
+  "status": "local_software_byte_and_RNG_controls_passed_native_qualification_pending",
+  "controls_passed": 15,
+  "Python38_syntax_passed": true,
+  "candidate_sha256": "00cfb4ab78ac3a63dad186bcdbca15d8760b2bcb5258ef76d9c735389b45b4c4",
+  "raw_image_batch_bytes": 37601280,
+  "compressed_image_batch_bytes": 10753412,
+  "payload_reduction_fraction": 0.714014735668573,
+  "actual_local_spawn_control": {
+    "batch_size": 6,
+    "prefetch": 2,
+    "batches": 4,
+    "original_wall_seconds": 10.873687832965516,
+    "candidate_wall_seconds": 11.46313333400758,
+    "entire_batch_and_rng_bitwise_equal": true
+  },
+  "unchanged_contract": {
+    "ranks": 8,
+    "batch_per_rank": 6,
+    "workers_per_rank": 24,
+    "prefetch": 2,
+    "original_sampler_and_worker_seed_code": true
+  },
+  "limitations": [
+    "Only six real image fixtures with Pillow decode/frozen resize; original full mmcv photometric pipeline not tested",
+    "Actual control used two spawned workers and four batches; eight rank construction is not eight rank execution",
+    "Mac CPU Torch2.6 differs from original Linux frozen runtime",
+    "No whole-host physical-memory peak or optimizer/loss/gradient parity measured",
+    "Original and candidate local test run needed own shared-memory helper cleanup during interpreter exit; unassisted exit not qualified",
+    "Small four-batch timing includes startup; no end-to-end training speed claim"
+  ],
+  "test_exit": {
+    "exit_code": 0,
+    "wall_seconds_including_startup_and_exit_cleanup": 46.42462229728699,
+    "own_test_helper_cleanup_required": true,
+    "helper_PIDs": [
+      84325,
+      84326,
+      84371,
+      84372
+    ],
+    "remote_experiments_touched": false
+  },
+  "remote_experiment_submitted": false,
+  "retry_authorization_used": false,
+  "teacher_or_existing_tasks_changed": false,
+  "OOM_fixed": false,
+  "files": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/lossless_image_loader.py",
+      "bytes": 7079,
+      "sha256": "00cfb4ab78ac3a63dad186bcdbca15d8760b2bcb5258ef76d9c735389b45b4c4"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/test_lossless_loader.py",
+      "bytes": 11244,
+      "sha256": "b82b949906e3f1f11c4a4898af5327bb5f85b01751ca7b92c31cd914863e499c"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/transport-control-results-v2.json",
+      "bytes": 6782,
+      "sha256": "04655da53f12dca85cfbc2a33e164aa2bae3a44d77dedadb61f3b9fab0ce7f00"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/control-v2-process-exit.json",
+      "bytes": 242,
+      "sha256": "e81f2056b65b518d03784290edebc912aaa33dbe30594e9b77ae2b3a9b45598a"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/frozen-mmcv-source-readback.json",
+      "bytes": 1083,
+      "sha256": "1b7728dcf871f6ccc75fd4537b726b0bbecedf9e44b609cf86096cb8a52f9c02"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/fixture-source-proof.json",
+      "bytes": 2070,
+      "sha256": "6c662975fb7844b4770321799f71831719f6e41997776aa6a05277943b83c70f"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/local-control-v2-helper-cleanup.json",
+      "bytes": 297,
+      "sha256": "0c0f5da74e79c38aee43cd2837dfaea1eb29c328120034ecdcc1cdb00cb22fef"
+    }
+  ],
+  "next_step": "Prepare original Linux frozen-runtime module load and exact full-pipeline byte/RNG control; require concrete publication authority for any new internal package before remote transfer. Only then resource-admit the existing conditional one-shot eight-rank qualification. Do not infer local pass closes OOM."
+}

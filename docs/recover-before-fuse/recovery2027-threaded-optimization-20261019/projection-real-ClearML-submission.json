@@ -1,0 +1,21 @@
+{
+  "task_id": "7c9beb09c18e48999fd94e0047c81b74",
+  "created_at": "2026-10-19T07:14:59.722510+00:00",
+  "source_sha256": "20dbf86ff127d559f02bc1262e525f8fe9a96f722bf1e81eea4708517c765046",
+  "input": {
+    "url": "http://10.100.34.118:8081/rbf-validation/projection-real-20261019/b373c07d2f9fe529e6620e734d0d557c04e9ab91c6fc46f1e6a5705d61ef72a0.zip",
+    "bytes": 39526746,
+    "sha256": "b373c07d2f9fe529e6620e734d0d557c04e9ab91c6fc46f1e6a5705d61ef72a0",
+    "full_remote_readback": true,
+    "checked_at": "2026-10-19T07:14:25.579283+00:00"
+  },
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "-e CUDA_VISIBLE_DEVICES= -e NVIDIA_DRIVER_CAPABILITIES=utility -e CLEARML_FILES_HOST=http://10.100.34.118:8081",
+    "setup_shell_script": ""
+  },
+  "enqueued": true,
+  "events": 452,
+  "formal_restart": false,
+  "scientific_acceptance": false
+}

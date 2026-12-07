@@ -1,0 +1,142 @@
+{
+  "checked_at": "2026-10-15T22:44:48.267102+00:00",
+  "status": "failed_at_original_four_hour_deadline",
+  "root": "/home/lbin/rbf-teacher-rank2-0002-selected-pages-candidate-20261015",
+  "supervisor_PID": 1008906,
+  "container_id": "b2a64e7fcd8c9dd95afd1a8b5c8683be3705330c54e89c9f898b81b9e62e17bb",
+  "container_PID": 0,
+  "guard_PID": 1009023,
+  "guard_ready_before_request": true,
+  "container_started_at": "2026-10-15T18:27:04.436161386Z",
+  "deadline_unix": 1792103224.436161,
+  "deadline_CST": "2026-10-16T06:27:04.436161+08:00",
+  "resource_contract": {
+    "host": "10.100.35.112",
+    "CPU_affinity": [
+      0
+    ],
+    "CPU_quota": 1,
+    "RAM_bytes": 2147483648,
+    "swap_bytes": 0,
+    "CUDA_disabled": true,
+    "wall_seconds": 14400,
+    "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "max_compact_bytes": 8589934592,
+    "max_output_representations_bytes": 17179869184,
+    "inherited_collection_max_live_bytes": 51539607552,
+    "unchanged_raw_source_materialization_cap": 17179869184,
+    "original_archive_saved": false,
+    "original_database_extracted": false,
+    "min_disk_free_reserve_bytes": 8589934592,
+    "other_reserved_bytes": 6442450944,
+    "min_MemAvailable_bytes": 8589934592
+  },
+  "source_page_cache_max_bytes": 1073741824,
+  "source_cache_released_before_any_compact_creation": true,
+  "source_and_destination_peak_caps_are_separate_phases": true,
+  "authorization_path": "docs/recover-before-fuse/teacher-compact-storage-20261014/real-virtual-storage-selected-pages-retry-authorization-20261015.json",
+  "authorization_sha256": "f8e4521c4ee41e04d42c774c3364b2ca1e7f59fd53caed2faf8c7df5a901b552",
+  "launch_path": "docs/recover-before-fuse/teacher-compact-storage-20261014/real-virtual-storage-selected-pages-candidate-launch-20261015.json",
+  "launch_sha256": "a59b55ffae942f55de0101407015cbb520e615e3b750912762082487b9ccda22",
+  "observation_path": "docs/recover-before-fuse/teacher-compact-storage-20261014/SSH112-selected-pages-storage-live-20261016-064448.json",
+  "observation_sha256": "06524f542f65e8cf7ea858bf1d9617ebdf623fcd15f10c4ca0d29c75c979f070",
+  "latest_progress": [
+    {
+      "stage": "range_transport_activity",
+      "observed_at": 1792103204.535048,
+      "bytes_received": 1112401024415
+    },
+    {
+      "stage": "table_verified",
+      "observed_at": 1792103207.2634735,
+      "rows": 1
+    },
+    {
+      "stage": "table_verified",
+      "observed_at": 1792103214.3332384,
+      "rows": 1
+    },
+    {
+      "stage": "range_transport_activity",
+      "observed_at": 1792103215.994295,
+      "bytes_received": 1113474766239
+    },
+    {
+      "stage": "table_verified",
+      "observed_at": 1792103222.9493577,
+      "rows": 380
+    }
+  ],
+  "storage_qualified": false,
+  "full_teacher_target_acceptance": false,
+  "scientific_acceptance": false,
+  "ETA_seconds": null,
+  "original_archive_saved": false,
+  "original_database_extracted": false,
+  "all_previous_failures_preserved": true,
+  "final_model_reference_export_authorized": false,
+  "next_observation": "existing half-hour read-only heartbeat; use /tmp/rbf_selected_pages_storage_live.py, not only previous failed storage observer",
+  "supervisor_alive": false,
+  "guard_alive": false,
+  "container_running": false,
+  "output_files": [
+    {
+      "name": "qualified/selected-source-cache.json",
+      "bytes": 470
+    },
+    {
+      "name": "qualified/compact.sqlite",
+      "bytes": 5814738944
+    },
+    {
+      "name": "qualified/compact.sqlite-journal",
+      "bytes": 12824
+    }
+  ],
+  "free_bytes": 50614300672,
+  "memory_current_bytes": 2131013632,
+  "memory_peak_bytes": 2149007360,
+  "swap_current_bytes": 0,
+  "memory_events": "low 0\nhigh 0\nmax 53481\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+  "transport_bytes_are_not_disk_usage_or_full_acceptance_progress": true,
+  "latest_semantic_progress": {
+    "stage": "table_verified",
+    "observed_at": 1792103222.9493577,
+    "table": "pc134_discovered",
+    "rows": 380
+  },
+  "semantic_progress_evidence_path": "docs/recover-before-fuse/teacher-compact-storage-20261014/SSH112-selected-pages-semantic-progress-20261016-0545.json",
+  "source_full_SHA_reported_pass": true,
+  "independent_full_storage_acceptance": false,
+  "source_full_integrity_and_schema_checks_completed": true,
+  "source_cache_file_absent_in_output_inventory": true,
+  "cache_summary_record": {
+    "source_cache": {
+      "hits": 98123,
+      "misses": 17539068,
+      "evictions": 548291,
+      "pages": 259607,
+      "file_bytes": 1073738648,
+      "max_file_bytes": 1073741824,
+      "max_slots": 259607,
+      "source_sha256": "39440f7fe89882b6180e30a72d6262f32972779bd0990b8937f2c2e278213e3f",
+      "source_bytes": 70185304064
+    },
+    "source_full_integrity_and_schema_checks_completed": true,
+    "cache_ready_for_owned_scratch_release": true,
+    "scientific_acceptance": false
+  },
+  "memory_limit_pressure_observed": true,
+  "oom_or_oom_kill_observed": false,
+  "full_storage_acceptance": false,
+  "container_exit_code": 137,
+  "container_finished_at": "2026-10-15T22:27:04.527992487Z",
+  "OOMKilled": false,
+  "table_verified_records": 196,
+  "terminal_evidence_path": "docs/recover-before-fuse/teacher-compact-storage-20261014/selected-pages-storage-failure-readback-20261016/readback-summary.json",
+  "terminal_evidence_sha256": "82c6cf58de0a88b0ad5936724c99b889c51d77624be736429ff1907aa0677e8d",
+  "prior_cgroup_metrics_are_historical_last_live_0614": true,
+  "authorization_consumed_by_this_failed_attempt": true,
+  "no_automatic_retry": true,
+  "partial_database_and_journal_preserved_without_open_or_recovery": true
+}

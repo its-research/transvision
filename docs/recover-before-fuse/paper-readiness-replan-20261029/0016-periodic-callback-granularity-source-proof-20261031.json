@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-31T22:36:10.023447+08:00",
+  "source_path": "/home/lbin/rbf-teacher1337-sequence0032-original-prepared-20261027T2253/namespace/source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/trajectory.py",
+  "source_SHA256_computed_on112": "37ddf0a7437064d41f6df36a0879eb67b19a430e306c2fb1c8d6e48827c894a9",
+  "callback_lines_374_to_380": [
+    "            events += 1",
+    "            if events % 25 == 0:",
+    "                progress(dict(stage='independent_teacher_full_search_trajectory', completed_events=events,",
+    "                              total_events=meta['state']['events'], ETA_seconds=None,",
+    "                              ETA_reason='prefix sizes and label counts vary'))",
+    "        assert events == meta['state']['events'] and old_n == len(raw)",
+    "        assert catalog == final_catalog and memberships == sql_members"
+  ],
+  "periodic_interval": 25,
+  "sequence_events": 143,
+  "last_periodic_checkpoint_before_sequence_end": 125,
+  "next_periodic_checkpoint": 150,
+  "completed_events_beyond125_not_proven": true,
+  "current_function_or_event_not_inferred": true,
+  "real_terminal_acceptance": false,
+  "Mac_SHA_or_numeric_work": false
+}

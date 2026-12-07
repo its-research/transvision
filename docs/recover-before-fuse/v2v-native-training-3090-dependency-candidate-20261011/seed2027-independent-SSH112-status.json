@@ -1,0 +1,398 @@
+{
+  "launch": {
+    "task_id": "ab40ed422d2e485c9c638d83b20a11c5",
+    "seed": 2027,
+    "state": "completed",
+    "started_at": "2026-10-11T04:17:54.106430+00:00",
+    "CPU_count": 1,
+    "address_space_limit_bytes": 2147483648,
+    "scientific_acceptance": false,
+    "supervisor_pid": 609827,
+    "supervisor_start_ticks": "613447416",
+    "affinity": [
+      0
+    ],
+    "child_pid": 609834,
+    "command": [
+      "/home/lbin/miniconda3/envs/py38/bin/python",
+      "-u",
+      "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/independent-tools/verify_native_checkpoint_relocated.py",
+      "--seed",
+      "2027",
+      "--data",
+      "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows",
+      "--admitted-data-root",
+      "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-identity-target-only-v2-20261006T204325976623Z/seed2027/candidate",
+      "--manifest-sha256",
+      "610582380b1cf340737054e99d7536fbcf5e26f811ef395ea5faaabceef4958f",
+      "--row-admission",
+      "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/row-admission.json",
+      "--row-admission-sha256",
+      "120ff920e15369cb2d08a8fabf837a450941a7e30d44a61096c2c829f1b961bf",
+      "--partition",
+      "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/partition.json",
+      "--partition-sha256",
+      "02373d0f59ca4e88757b6b3c3c22d9afda0ff94fe47f0f7d10f80211876bbcb2",
+      "--training",
+      "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training",
+      "--receipt-sha256",
+      "a7c256e62674a88fa702172ee0faf3ade3f84b7c535b9fcbcad2a676d0a9af51",
+      "--source-root",
+      "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source",
+      "--reference",
+      "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/independent-tools/reference.py",
+      "--output",
+      "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/independent-numeric"
+    ],
+    "exit_code": 0,
+    "finished_at": "2026-10-11T04:21:25.415352+00:00",
+    "peak_child_RSS_KiB": 372360
+  },
+  "supervisor_verified_live": false,
+  "task_id": "ab40ed422d2e485c9c638d83b20a11c5",
+  "files": {
+    "acceptance-receipt.json": {
+      "sha256": "45757fb0f351b7bb28b2b1ccd39a7b8f69345268e71dd95fef93c3bdcdbc5517",
+      "bytes": 29100,
+      "content": {
+        "actual_cloud_registered_bytes_independently_read": false,
+        "actual_data_root": "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows",
+        "all_actual_initial_epoch_final_weights_read": true,
+        "atol": 0.0001,
+        "checkpoint_sha256": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645",
+        "full_independent_numeric_pass": true,
+        "full_online_RBF_accepted": false,
+        "input_sha256": {
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/final/checkpoint.json": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/final/epoch-0001.json": "e7f5e76b80ee9a427ac971806fe6b35c99945bfae0c16011af85a5e16c325e6d",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/final/epoch-0002.json": "e835fbdc084a37bef33cbc37a8956f898d2f26c7c1bdc8bf7778bbc1e892988e",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/final/epoch-0003.json": "021a0b3882a807d2e82072e1599b906167876a6b1dc1401fddc76c5bf8142b87",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/final/epoch-0004.json": "59af52138674bb482a8a2eb96879ce27d591f75b8aa53daaf3c7a0f980f2251f",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/final/epoch-0005.json": "eb51b2900445f14eafc7bc481035f9a40603a2104b3e2c29ace3fb34dccc5be8",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/final/epoch-0006.json": "d67ddd6e592e89bc36ffa9a0a0b00232913ba2a322a234114b1406aba5c4f8f7",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/final/epoch-0007.json": "85d1815770a4f585f3d8d425b8d455e07c915c62f9f9e1ae7cb6948d654910d7",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/final/epoch-0008.json": "171b5ff937df4cff1059e95bdace44e8f116fa978236c8540863e848732e4bf8",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/final/weights.pt": "0edc22ebf5cb1209244432bdd4c6fd6919a0bd6d61f4999f67073e37e9e82fa7",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/initial-weights.pt": "6b2e6fa9c40995ca118a41764d3e4a6967d94163e885af43c5fd33c73c9c5528",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/plan-before-updates.json": "ce368de96b4dc393d2887cb6196154e5ef768f82087a77b94382654ad06cbfcd",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/predictions-rank0.jsonl": "f259b94d3b5285f745f78b102cd7816ff631367d28e4e6c531f6e19e6800ce62",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/predictions-rank1.jsonl": "56f10cde201fd96a9415c1eb8a10ecd653d541f5bd5694c562b8200507782eea",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/predictions-rank2.jsonl": "bc2cb8ce332b2f7eacc36ddb13b63a6803f136cc116705cfa2f0aeff07c68e4b",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/predictions-rank3.jsonl": "efe419148274c4a36d4cd57f6c435b09a01b6d4121d29b6b20babed5d4d0c3ee",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/predictions-rank4.jsonl": "ccc4fff91a2807c5cffe7af7f1bf1138c7782e310f7047a565594617bb61999c",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/predictions-rank5.jsonl": "7509a00010febb576f33bbc165540639698390dae8d6691f196e006a3e9f5825",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/predictions-rank6.jsonl": "f2b3c5dfad2fb89d0edddbc1e4ba4a4d98cd10ff4cb17c8fd7e29bad2c3e3f04",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/predictions-rank7.jsonl": "d9e4038d03f36a34e9a570382f8daedbbaed5db77b1e182e876c1b0e77c2d29e",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/receipt.json": "a7c256e62674a88fa702172ee0faf3ade3f84b7c535b9fcbcad2a676d0a9af51",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0001/epoch.json": "ccbee3215bb1f46d7e355a3cc8ef7fe49dfe55debabc293f466e47c526165642",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0001/weights.pt": "ba3e5c2e81f2cc8e8e6d8e2a98787ae0722c71afb5adf9673eb35de84f134b05",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0002/epoch.json": "9af52e423ddce65b1856632270e55401e0bfb57d85a243d18fb510140f08db51",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0002/weights.pt": "3670cbfa223cea808caae72949d496b04090a019c218f1d4a09929bd211c3175",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0003/epoch.json": "bc11698857f4b8922ff674eb2acb89e8067a99041cd7577c06d5474ce03373f1",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0003/weights.pt": "325724f7583d6f51ce8e99732e2a8e237f1caa8e3a6dcd0352c02360a7b8d9af",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0004/epoch.json": "d8f3642454cd13e56cb5367da72ab3cbcfac68aacaa354ab1b6e8cd4f71ca6ca",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0004/weights.pt": "9c4ccec010f77a6338b8f3cee754187b1ed24f1162c5f0056529b6935fa2adae",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0005/epoch.json": "74e3b3099b9cc202fc98a13828790499e528fedff5bea0360f72c27ea8a2c97a",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0005/weights.pt": "ffc42610b780a19cdc33196ad854c9952373863c6d44bc9494f3afb538c44cd3",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0006/epoch.json": "c1c09f24fc5829e7e5aaab21e2559fa0a1b9dec0f4cd3800e432be4e00661c0d",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0006/weights.pt": "9d724360dd9749b71a2cc53f9744c88cf940bb8b6af767141ff102335a171490",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0007/epoch.json": "c02b11c1248a7f825f686dcad25a40c47d32f5df81df1b0818a30ebf19f5eaa3",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0007/weights.pt": "fe925d583171df6e643fa49d9c0e047d5d057a6cc0ac05790acfface35a7f5bd",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0008/epoch.json": "1db4eab429c9346726e2e2a907a4dee980a55c9671e600cd1f3ab3c6b941064f",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0008/weights.pt": "87deeb1d98a9b0b48b0d8d607c3bf1d1f97dc7beff10ba2bc7eccb71a433fd61",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0009/epoch.json": "969b484638ac445d4bd2e33d7784a7ac55e1d64a79dc80d286cf145004e8aabe",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0009/weights.pt": "f7dea561b80a7543e07ece296083a5f47cf20f113fffe240be48535248581255",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0010/epoch.json": "3c7278b210518ed87627cb130f1317b7f3a758ab3209918cf9a1f980d8c58dd3",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/epoch-0010/weights.pt": "6f89bba1ecb5874fbc41ff9900bef8bf93d8a1902261d44bd550044d571a8410",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/selection/selected-epoch.json": "3938b75d9dce416d6bcf2f16f158fe5e86376013c1ed3b7c6db7b3851adddece",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/independent-tools/reference.py": "cb86ff0ef14d78f75bc15de78683e7d2888310ae995e6447f70cbf41f15d0cf4",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/partition.json": "02373d0f59ca4e88757b6b3c3c22d9afda0ff94fe47f0f7d10f80211876bbcb2",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/row-admission.json": "120ff920e15369cb2d08a8fabf837a450941a7e30d44a61096c2c829f1b961bf",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/manifest.json": "610582380b1cf340737054e99d7536fbcf5e26f811ef395ea5faaabceef4958f",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0000.npz": "1b1d1d225eeb8b23ce9306a34df83d418c3ea70e2a8131fbd1a5230ee1323a48",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0001.npz": "26cedb029219c42748a066f0705c81d35f0b0f4727c1edbd5435be2f756da856",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0002.npz": "f424d7ed8a304b63f09fc6cb30583d87fd1ecdd6a520fcb14b68c972299bbb94",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0003.npz": "bf3edf56c4f9df3256762f7b29d2b03466ceed6c9be87ceb237aec1d733c0d0e",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0004.npz": "38a31784dc410391010f38654860e2f46e78ee2e1aa1457109c3ac404013b74f",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0005.npz": "73892a9aeaeeabc7eb9fa6eb5a6633c2168901ba6db56e655710e3b492691f12",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0006.npz": "539490efa7115825940debf2be75bba9f180fd318f712b2f8f6db11c8caef6f1",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0007.npz": "60fdc467ad881e3a320419d6e262b9d776da4d39d3e809ebc251dcbd52309bbe",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0008.npz": "ec27faa88f59262b9619efef648b7a3b6a9cc47634c9d61113585b3a3898c1ca",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0009.npz": "10b31a22ee67c789250f72b414750195d40594682a808f730dacb662ab587480",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0010.npz": "f416aa581cb193580485b804da7013a7b66473d65ca32231e8126669748e9f2d",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0011.npz": "64f5b1e9b472cd2b67a9645ecbdfaaaad56699766336e9f12086018ee1d4dd99",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0012.npz": "4e67ab594a2f3b7078e6fbfb07e92031b810cba6b03e5616bd8ef31790a95816",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0013.npz": "af1da1d4049bc0eca5c54954c99a6a9f724663eaecbd6108842c9ed2b9140603",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0014.npz": "cd00f4901860dda0a9fbae0781bc82d5e16b08a0983575b0ff4edb434162f159",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0015.npz": "14ec002bbceddea7dc743571c7ae75a1beb8bb0f3b9548d9510f0df71cb278be",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0016.npz": "859f28c2cac37000e4fa6e80435d4b3964043634f1d96230aecceb0cb8f41085",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0017.npz": "0a3c4fc7d0552106b4f7f224b434b97e90d806324fbefc32f4e0d1cf5c2112c2",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0018.npz": "ea88765f7475dec57c7e09665267c325c09c8bf09432daa9fd28c315915572b3",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0019.npz": "0bc6909b71b1e67c9b9cd5247e6174399b1c0cc1e1576000a33a6c4ae7b0bf6b",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0020.npz": "29da344c37a5bf16d7fed78f0e7ee3b6c3e77af712670da3aa869321b7d3451a",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0021.npz": "dbd6d5e069542403a8d76df5c9d6019cc15a6cd358defe3bd205e644e96cc506",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0022.npz": "e635d812ea35226ef9551c3916366f2c2737cac63b84aca5a5df2afe2500d0c3",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0023.npz": "6495990718514237d55e2dd76946a6cb535463506607a82f0351133fd5655a6c",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0024.npz": "2f221eb665deb9fff75f0b0122d70d35b2980da88ed4288faf6ce02195760447",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0025.npz": "a1ab930906363f7b03c572c3dfa1279df6361e4de09f075bb93657da67dc6914",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0026.npz": "22fb94b4fa412599864e4322566b0f66658b1a129844f3e3aac3f24d20b8a62c",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0027.npz": "4a89fa9dd800dd0b7e49d5e0d7493d1b8e004b34f44d7690a573bcf4b5d7b790",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0028.npz": "87705ab48f6def6f1048f93666fb227a0cba9de2ddd167412f4e798cf4dc24c7",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0029.npz": "aaef7670cb05e8a4a6801f386a3ecd3696b80cd5fcc65290e283c3575771414f",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0030.npz": "e7b168a3c4793b7967971860cda49179f3b6f42f5b83b6366e114a84ac3bdf94",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/rows/sequence-0031.npz": "c106c471a38a6cc4d4f5108913fb9e3eb6228eda6e0f0ae481d41683844dd34c",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/tools/event_track_v2x/train_forest_identity.py": "3888b1e479282d50cd2ed245ff2c5a93c5dae4057355aeb649f25a48da678fa1",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/tools/event_track_v2x/train_v2v4real_joint_identity_native_v2.py": "b5eeb3664fcee94c4b33a5cc685067a0988b7aab02855f62729d094adedeed36",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/tools/event_track_v2x/v2v4real_identity_training_contract.py": "3fdf9c4b22392a9d6bda1b0beb899c334634b65f20762befe0d7169117fe3cc5",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/tools/event_track_v2x/v2v4real_identity_training_contract_native_v2.py": "f4ebc416ecd92461680ec640f46fa23d9f3b99caa54f9921029ff27ed4c94ba3",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/tools/event_track_v2x/v2v4real_motion_fit_inputs.py": "8d10270f4229f8676325bcf3d56ee1e5f5a53d446946083adc03874163c1848e",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/arrays.py": "c28bd7c17e81d8d8189417daad8d119d634e441079f499addc215c5d54c1954f",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/association.py": "5aba581c0944290023cf8b235f9f3f6b558e282d5cada037935c516efa6fe488",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/detection_cache_v2.py": "9578ffd664c530c6436a791d6fb2bdf606d739b916216a0d09253a5b92efc8f0",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/forest_cache_stream.py": "40cb3dc37f1f69aeda3a19ce9d6438c159abafacec6ef7e6a2dad27bb2393bd7",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/forest_potentials.py": "6b798905752f130b1ed3b94d0e1b3e790927e28bb0cc602367cf3f3ce298cbf0",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/forest_row_context.py": "8090dbe48e631399f39e893c120abf08a1f36d345f7c367ff05e08c218cd5e7f",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/forest_supervision.py": "de120242ab199f59ac63d3d279733dcaadb88c55ca828f484b1606d0acbd48ac",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/forest_tracking.py": "2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/forest_training.py": "e136f87748f31b31e3afd82f9a8af82b64bb2492cde22ea69531ee7e7329f0fa",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/forest_training_checkpoint.py": "5b94a950c6bdeef7e0ab26a204996827b98de40516bf6c22cc0a588a449d6e1e",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/forest_training_data.py": "cf1bf2082cedf729da7b1b2f6eaf109a4759c2154dbaa26d2a5b170e0548f904",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/fusion.py": "71b3dede3b0cddb376c31960e17d26559f6708ada96ddf848d24bafd69cb9a02",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/hypothesis_bank.py": "1ad1e862c3890a0d4a90f1a49735fb92c4cf0bdc5db863afe5e611b2658adfb7",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/identity_forest.py": "a37b66a4de30dab9c4e5b14dc7b850eaf1615a9d48877d7c5406c9ee968950d8",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/learned_identity.py": "d375d1e23ad6312f842d31cc5c8ee2aa71286226901c0b198ab335ff6b4734ef",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/paper_calibration.py": "0e67065ecd859cda73717b83ef8f18d3e93817981be719d44244d7c1bb8f81ed",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/paper_evaluation_policy.py": "043cabc714c68f63f3ab57acb8b46da6edb7f565b681053c498ba2e728bfcfb8",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/paper_protocol.py": "51ce05eb42d556316a0eeaeef9ac93ab0005da674aef191a309329578e326568",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/predicted_association_v2.py": "6667b5d5cac6079a578c97437d7043dbeee331f65ef0c25605d06e83851f3cb4",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/prediction_features.py": "770b35f013d8c0d0c0bf1be4a2d814240b64a5f853970709281899c2445cd278",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/recoverable_identity.py": "7fc3e44124fd4d8f1883d48e80c620a5a46cb7341027f9e30bc7f098aa0254b5",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/recoverable_states.py": "535cb49e22b1eb82055e16e49f2c6fe9828173dc6249d0358a5fd9580aae1863",
+          "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/inputs/source/transvision/models/event_track_v2x/tracking_v2.py": "c89214cf9071b8e1e3de1c2a0bdd50c9f9b857b36034b52c9c1ba8fde837d189"
+        },
+        "kind": "v2v4real_native_joint_identity_local_checkpoint_full_forward_independent_v1",
+        "manifest_sha256": "610582380b1cf340737054e99d7536fbcf5e26f811ef395ea5faaabceef4958f",
+        "max_absolute_error": 7.358561871839697e-05,
+        "numeric_failed_rows": 0,
+        "original_admitted_data_root": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-identity-target-only-v2-20261006T204325976623Z/seed2027/candidate",
+        "paper_metrics_complete": false,
+        "partition_sha256": "02373d0f59ca4e88757b6b3c3c22d9afda0ff94fe47f0f7d10f80211876bbcb2",
+        "physical_session_independence_claimed": false,
+        "row_admission_sha256": "120ff920e15369cb2d08a8fabf837a450941a7e30d44a61096c2c829f1b961bf",
+        "rows": 789401,
+        "rtol": 0.0001,
+        "seconds": 210.64615207072347,
+        "seed": 2027,
+        "selected_epoch": 8,
+        "selection_metadata_macro_and_original_roles_independently_verified": true,
+        "sequences": [
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 3.3739017410994165e-05,
+            "rows": 10195,
+            "sequence_id": "testoutput_CAV_data_2022-03-15-09-54-40_0"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.4341222221835324e-05,
+            "rows": 52480,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-10-43-13"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.1238552577074188e-05,
+            "rows": 37504,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-14-44-47_2"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 3.6658165207592575e-05,
+            "rows": 21504,
+            "sequence_id": "testoutput_CAV_data_2022-03-21-09-35-07_2"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 5.9822324223191004e-05,
+            "rows": 18818,
+            "sequence_id": "testoutput_CAV_data_2022-03-15-09-54-40_1"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 3.236216418045501e-05,
+            "rows": 40320,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-10-50-46_3"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.2491433867344313e-05,
+            "rows": 13336,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-14-44-47_3"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 5.42960461302755e-05,
+            "rows": 57407,
+            "sequence_id": "testoutput_CAV_data_2022-03-21-09-35-07_3"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 4.1800008270698186e-05,
+            "rows": 12612,
+            "sequence_id": "testoutput_CAV_data_2022-03-15-09-54-40_2"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.363030836249891e-05,
+            "rows": 15232,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-11-51-42_1"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.4048412058164104e-05,
+            "rows": 23424,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-14-44-47_5"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 7.358561871839697e-05,
+            "rows": 17009,
+            "sequence_id": "testoutput_CAV_data_2022-03-21-09-35-07_4"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 5.534054283273804e-05,
+            "rows": 99956,
+            "sequence_id": "testoutput_CAV_data_2022-03-15-10-09-50_0"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 1.6108698837058455e-05,
+            "rows": 12183,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-11-51-42_7"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.278713239789454e-05,
+            "rows": 22649,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-14-44-47_6"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 4.591544928445046e-05,
+            "rows": 18304,
+            "sequence_id": "testoutput_CAV_data_2022-03-21-09-35-07_5"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 1.7114035877341394e-05,
+            "rows": 16534,
+            "sequence_id": "testoutput_CAV_data_2022-03-15-10-09-50_2"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.949321128653537e-05,
+            "rows": 15872,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-12-04-22_0"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.478185703225222e-05,
+            "rows": 34893,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-14-59-30_0"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 5.2388909587364196e-05,
+            "rows": 18655,
+            "sequence_id": "testoutput_CAV_data_2022-03-21-09-35-07_6"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.6430537690913525e-05,
+            "rows": 27702,
+            "sequence_id": "testoutput_CAV_data_2022-03-15-10-29-43_0"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.3660051233775903e-05,
+            "rows": 10692,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-12-14-33_0"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.316204341923367e-05,
+            "rows": 36241,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-15-55-26_0"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 7.050575602463027e-05,
+            "rows": 21112,
+            "sequence_id": "testoutput_CAV_data_2022-03-21-09-35-07_8"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.7558324880772034e-05,
+            "rows": 13092,
+            "sequence_id": "testoutput_CAV_data_2022-03-15-10-29-43_2"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 1.7305021543734256e-05,
+            "rows": 10240,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-12-14-33_1"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 3.809810743859998e-05,
+            "rows": 29312,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-15-55-26_1"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 5.455446732582914e-05,
+            "rows": 17228,
+            "sequence_id": "testoutput_CAV_data_2022-03-21-09-35-07_9"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 1.6796230713822524e-05,
+            "rows": 17657,
+            "sequence_id": "testoutput_CAV_data_2022-03-15-16-00-17_0"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.363645268843584e-05,
+            "rows": 18551,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-14-44-47_1"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 1.8781949066237758e-05,
+            "rows": 15360,
+            "sequence_id": "testoutput_CAV_data_2022-03-17-16-06-11_0"
+          },
+          {
+            "failed_rows": 0,
+            "max_absolute_error": 2.7833032440582883e-05,
+            "rows": 13327,
+            "sequence_id": "testoutput_CAV_data_2022-03-21-09-50-20_10"
+          }
+        ],
+        "source_sha256": "149acd5fd5b8e029dde40fa944d4e2b0f50d17b965f332885f11fc18748e5e26",
+        "train_test_overlap_disclosed": true,
+        "unchanged_reference_sha256": "cb86ff0ef14d78f75bc15de78683e7d2888310ae995e6447f70cbf41f15d0cf4",
+        "weights_sha256": "0edc22ebf5cb1209244432bdd4c6fd6919a0bd6d61f4999f67073e37e9e82fa7"
+      }
+    },
+    "failed-rows.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  },
+  "log_tail": "{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 10195, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 62675, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 100179, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 121683, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 140501, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 180821, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 194157, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 251564, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 264176, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 279408, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 302832, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 319841, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 419797, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 431980, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 454629, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 472933, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 489467, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 505339, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 540232, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 558887, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 586589, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 597281, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 633522, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 654634, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 667726, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 677966, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 707278, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 724506, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 742163, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 760714, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 776074, \"total_rows\": 789401, \"failed_rows\": 0}\n{\"stage\": \"full_native_identity_independent_float64\", \"seed\": 2027, \"completed_rows\": 789401, \"total_rows\": 789401, \"failed_rows\": 0}\n",
+  "checked_at": "2026-10-11T04:21:52.127308+00:00",
+  "checkpoint_independently_accepted": true,
+  "full_online_RBF_accepted": false,
+  "paper_metrics_complete": false
+}

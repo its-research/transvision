@@ -1,0 +1,38 @@
+{
+  "at": "2026-10-31T14:24:39.096843+08:00",
+  "PID": 46572,
+  "actual_start": "2026-10-31T14:22:24.423538+08:00",
+  "wall_seconds": 134.673305,
+  "owned_processes": [
+    "46572     1    02:15   0:02.78 Ss  ",
+    "46792 46572    01:50   1:25.01 R   "
+  ],
+  "stages": [
+    {
+      "file": "original7-source-full-SHA-readback.json",
+      "summary": {
+        "at": "2026-10-31T14:22:49.277491+08:00",
+        "all7_SHA_equal": true
+      }
+    },
+    {
+      "file": "lossless-compaction-start.json",
+      "summary": {
+        "at": "2026-10-31T14:22:49.279453+08:00"
+      }
+    }
+  ],
+  "production": [
+    {
+      "file": "lossless-compaction.stdout.log",
+      "mtime": "2026-10-31T14:24:37.469502+08:00",
+      "latest_callback": {
+        "stage": "compact_witnesses",
+        "rows": 6000,
+        "output_bytes": 967503872
+      }
+    }
+  ],
+  "read_only": true,
+  "signals_sent": 0
+}

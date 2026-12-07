@@ -1,0 +1,19 @@
+{
+  "status": "fulfilled",
+  "value": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "content": "# LongScope - an Automatic Measurement Solution\n\n- [LongScope - an Automatic Measurement Solution](#longscope---an-automatic-measurement-solution)\n  - [简介](#简介)\n  - [当前支持的型号](#当前支持的型号)\n  - [更新计划](#更新计划)\n  - [环境配置（开发者）](#环境配置开发者)\n  - [环境配置（非开发者）](#环境配置非开发者)\n\n\n## 简介\nLongScope用于示波器的自动化或远程测量。程序由MATLAB和Python编写，通过VISA接口连接示波器及其它类似设备。用户可以访问测量仪器的完整数据，或通过图形化界面远程设置仪器功能。\n\n![Running Example](<Assets/Running Example.png>)\n![Usage Example](<Assets/Usage Example.jpg>)\n\n\n- **便捷地访问原始、完整的测量数据。** LongScope允许直接从仪器读取超过10MB（取决于仪器存储深度）的原始数据，并以.CSV等格式保存。\n- **直接连接MATLAB/Python程序。** LongScope运行在MATLAB平台上，用户程序可以将其用作透明的仪器接口，实时分析或转发测量数据。\n- **支持多种示波器型号。** LongScope使用通用的VISA（Virtual instrument software architecture，虚拟仪器接口）连接示波器，并兼容多个厂商的应用层协议。\n\nLongScope是面对对象的，每种仪器的方法封装在仪器型号对应的类中，这些类继承自一个统一的抽象类InstDev，抽象类规定了每种仪器必须实现的方法（例如波形读取）以及必须维护的属性（例如当前的触发电平）。虽然每种仪器使用的命令格式可能不同，不同仪器类的方法是以相同格式调用的，各种属性也以相同格式存储。因此，与仪器的通信对于应用层（LongScope的GUI或其它用户程序）是透明的。\n\n## 当前支持的型号\n\n- [x] RIGOL DS1000Z Series (verified on DS1202Z-E)\n- [ ] SIGLENT SDS1000X Series (to be verified on SDS1202X-C)\n- [ ] Keysight InfiniiVision 1000 X-Series (to be verified on DSOX1204A)\n\n\n## 更新计划\n\n- [x] Matlab GUI\n- [ ] Python Lib *(Ongoing)*\n- [ ] Python GUI  \n\n## 环境配置（开发者）\n\n1. **下载LongScope**\n\n        git clone https://github.com/Pieski/LongScope.git\n\n2. **配置虚拟环境** *(Recommended)*\n\n        python -m venv .\n        ./Scripts/activate\n\n3. **安装环境** \n   \n    [![Static Badge](https://img.shields.io/badge/Github-pyvisa-blue)](https://github.com/pyvisa/pyvisa)\n    [![Static Badge](https://img.shields.io/badge/Github-numpy-green)](https://github.com/numpy/numpy)\n    [![Static Badge](https://img.shields.io/badge/PyPI-PyQt-blue)](https://pypi.org/project/PyQt6/)\n\n        pip install -r ./requirements.txt\n\n4. **安装Matlab Instrument Control Toolbox**\n\n5. **下载并安装NI-VISA**\n   \n   [![Static Badge](https://img.shields.io/badge/Click%20to%20Download-NI%20VISA-green)](https://www.ni.com/zh-cn/support/downloads/drivers/download.ni-visa.html#521671) \n\n   目前版本由NI-VISA提供用于SCPI命令的VISA协议驱动。\n\n6. **安装各厂商的IVI驱动**（如果有）\n\n        Rigol：https://www.rigolna.com/download/\n   \n   \n## 环境配置（非开发者）\n\n**现阶段建议所有用户按上述开发者方法下载并配置LongScope，因为Matlab和Python程序的封装都尚未完成。**\n\n1. **下载LongScope**\n\n    在Github Releases中找到最新版本的安装文件（非Source code.zip）",
+      "encoding": "utf-8",
+      "sha": "6c2111618f39aafbadc432e343d7a59aa0851934",
+      "display_url": "https://github.com/tsaoo/LongScope/blob/main/README.md",
+      "display_title": "README.md"
+    },
+    "isError": false
+  }
+}

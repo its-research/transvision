@@ -1,0 +1,656 @@
+{
+  "teacher": {
+    "id": "2642a57055da45d19d817b131d84fac1",
+    "status": "in_progress",
+    "worker": "10.100.34.18-A100:gpu0,1,2,3",
+    "container": {
+      "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "arguments": "--shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1",
+      "setup_shell_script": ""
+    },
+    "artifacts": {
+      "replay-rank0-sequence0000": {
+        "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/teacher3407%20four-A100%20compact%20witnesses%20sequence-verified%20storage%2020261020.2642a57055da45d19d817b131d84fac1/artifacts/replay-rank0-sequence0000/replay-rank0-sequence0000.tar.gz",
+        "hash": "672764ca647d929246108571e582dd424e1ca6ac3f602c742b2b027007cd4507",
+        "size": 1099442751
+      },
+      "replay-rank0-sequence0000-byte-readback": {
+        "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/teacher3407%20four-A100%20compact%20witnesses%20sequence-verified%20storage%2020261020.2642a57055da45d19d817b131d84fac1/artifacts/replay-rank0-sequence0000-byte-readback/replay-rank0-sequence0000-byte-readback.json",
+        "hash": "9146d0b64d9e03dd54a4301a17eddfa10322a62ec44490331858fcec4f08899a",
+        "size": 280
+      },
+      "replay-rank0-sequence0000-storage": {
+        "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/teacher3407%20four-A100%20compact%20witnesses%20sequence-verified%20storage%2020261020.2642a57055da45d19d817b131d84fac1/artifacts/replay-rank0-sequence0000-storage/replay-rank0-sequence0000-storage.json",
+        "hash": "b32b45ee626cfd18c03458c865791660f5a5301555f56bcf778a3a12dc9c1f04",
+        "size": 1264
+      },
+      "replay-rank3-sequence0004": {
+        "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/teacher3407%20four-A100%20compact%20witnesses%20sequence-verified%20storage%2020261020.2642a57055da45d19d817b131d84fac1/artifacts/replay-rank3-sequence0004/replay-rank3-sequence0004.tar.gz",
+        "hash": "8bb8b0fdcc657e24e03a3cbb5d42377048abdf691f69e9d661227e33d68a3c49",
+        "size": 982769525
+      },
+      "replay-rank3-sequence0004-byte-readback": {
+        "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/teacher3407%20four-A100%20compact%20witnesses%20sequence-verified%20storage%2020261020.2642a57055da45d19d817b131d84fac1/artifacts/replay-rank3-sequence0004-byte-readback/replay-rank3-sequence0004-byte-readback.json",
+        "hash": "bd3601769c540e70024200a2568346e8315bb32e85d75a1ace58cc4a1e58ecbb",
+        "size": 279
+      },
+      "replay-rank3-sequence0004-storage": {
+        "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/teacher3407%20four-A100%20compact%20witnesses%20sequence-verified%20storage%2020261020.2642a57055da45d19d817b131d84fac1/artifacts/replay-rank3-sequence0004-storage/replay-rank3-sequence0004-storage.json",
+        "hash": "7057d66a5ab8ba082b18a82defbff0252f61fc84a2d0a936ab31ea7b83cf54b1",
+        "size": 1263
+      },
+      "resource-before-inputs": {
+        "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/teacher3407%20four-A100%20compact%20witnesses%20sequence-verified%20storage%2020261020.2642a57055da45d19d817b131d84fac1/artifacts/resource-before-inputs/resource-before-inputs.json",
+        "hash": "0214f0c7f77bd5be8cf02ee5cd9e5d0f5b12a0a353936483919861cd00470bd6",
+        "size": 2029
+      },
+      "resource-inputs-verified": {
+        "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/teacher3407%20four-A100%20compact%20witnesses%20sequence-verified%20storage%2020261020.2642a57055da45d19d817b131d84fac1/artifacts/resource-inputs-verified/resource-inputs-verified.json",
+        "hash": "c6cf0d1b768fa61f54838ac4ed4e720927c54b87592a0ab9f7be4990d2e31d00",
+        "size": 2031
+      }
+    }
+  },
+  "diagnostic": {
+    "id": "310e8289968b4856843228f304d8a9ea",
+    "status": "completed",
+    "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+    "container": {
+      "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "arguments": "--user 0:0 --pid container:74b96c818a81 --security-opt no-new-privileges --env CUDA_VISIBLE_DEVICES= --env NVIDIA_VISIBLE_DEVICES=void --env OMP_NUM_THREADS=1 --env OPENBLAS_NUM_THREADS=1",
+      "setup_shell_script": ""
+    },
+    "artifacts": {
+      "rank2-readonly-samples": {
+        "url": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Diagnostics/rank2%20CPU%20readonly%20user-authorized%2020261021.310e8289968b4856843228f304d8a9ea/artifacts/rank2-readonly-samples/rank2-readonly-samples.json",
+        "hash": "a744da4a75e65c3cd1b1b5a244fd1de023d900365efb0f241dfcb6ac1e418615",
+        "size": 26798
+      }
+    }
+  },
+  "workers": {
+    "workers": [
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "ip": "10.100.34.27",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "last_activity_time": "2026-10-21T12:43:23.911928+00:00",
+        "last_report_time": "2026-10-21T12:43:23.911928+00:00",
+        "queues": [
+          {
+            "id": "f599c282a8a848d1a0c8d47519a679c3",
+            "name": "GPU8-3090",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-10-19T02:29:53.158258+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.34.27-3090:gpu0,1,2,3",
+        "ip": "10.100.34.27",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3",
+        "last_activity_time": "2026-10-21T12:43:21.102693+00:00",
+        "last_report_time": "2026-10-21T12:43:21.102693+00:00",
+        "project": {
+          "id": "c040504827104e4380c3c2befbf5e856",
+          "name": "VehiclePlateCharDet"
+        },
+        "queue": {
+          "id": "a42b106a00ce4ac09a42454df7541e89",
+          "name": "GPU4-3090",
+          "num_tasks": 0
+        },
+        "queues": [
+          {
+            "id": "a42b106a00ce4ac09a42454df7541e89",
+            "name": "GPU4-3090",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-10-19T02:29:37.614209+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "task": {
+          "id": "37fd3070a6944d78bc2be283a914b140",
+          "last_iteration": 43,
+          "name": "VehiclePlateChardet-15W-20261021",
+          "running_time": 32659000
+        },
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.34.26-V100:gpu4,5,6,7",
+        "ip": "10.100.34.26",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.26-V100:gpu4,5,6,7",
+        "last_activity_time": "2026-10-21T12:43:05.013286+00:00",
+        "last_report_time": "2026-10-21T12:43:05.013286+00:00",
+        "queues": [
+          {
+            "id": "3925e906ce484620a941e6ccedc4bdbd",
+            "name": "GPU4-V100",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-07-29T03:15:25.980101+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.34.27-3090:gpu4,5,6,7",
+        "ip": "10.100.34.27",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu4,5,6,7",
+        "last_activity_time": "2026-10-21T12:43:26.408214+00:00",
+        "last_report_time": "2026-10-21T12:43:26.408214+00:00",
+        "project": {
+          "id": "a04afb8b859149f7a7a93b74b1feeb6e",
+          "name": "SelfDetection/vehicle_feature_part_detection"
+        },
+        "queue": {
+          "id": "a42b106a00ce4ac09a42454df7541e89",
+          "name": "GPU4-3090",
+          "num_tasks": 0
+        },
+        "queues": [
+          {
+            "id": "a42b106a00ce4ac09a42454df7541e89",
+            "name": "GPU4-3090",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-10-19T02:30:02.328685+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "task": {
+          "id": "2a2890a8fadf41d383cd84b363075801",
+          "last_iteration": 22,
+          "name": "train_4cls_yolo26s-det_featurePart_20261019",
+          "running_time": 126506000
+        },
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+        "ip": "10.100.34.26",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+        "last_activity_time": "2026-10-21T12:43:14.134753+00:00",
+        "last_report_time": "2026-10-21T12:43:14.134753+00:00",
+        "project": {
+          "id": "eebfaf63bb2140d4a7aa1ae6762ea4de",
+          "name": "vision/train"
+        },
+        "queue": {
+          "id": "afc10238648c40808d68ea5b52c20c2a",
+          "name": "GPU8-V100",
+          "next_task": {
+            "id": "7ce60198b47149c79fdd4740e80fb705",
+            "name": "pose26n-retention-20261009-n04-balanced_kd-s0"
+          },
+          "num_tasks": 2
+        },
+        "queues": [
+          {
+            "id": "afc10238648c40808d68ea5b52c20c2a",
+            "name": "GPU8-V100",
+            "next_task": {
+              "id": "7ce60198b47149c79fdd4740e80fb705",
+              "name": "pose26n-retention-20261009-n04-balanced_kd-s0"
+            },
+            "num_tasks": 2
+          }
+        ],
+        "register_time": "2026-07-29T03:15:56.918176+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "task": {
+          "id": "e5755c964b29434291ad63686e86e6e4",
+          "last_iteration": 16,
+          "name": "pose26n-retention-20261009-n03-pose_grad-s0",
+          "running_time": 206548000
+        },
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.35.121-L40S:gpu0,1,2",
+        "ip": "10.100.35.121",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.35.121-L40S:gpu0,1,2",
+        "last_activity_time": "2026-10-21T12:43:20.129824+00:00",
+        "last_report_time": "2026-10-21T12:43:20.129824+00:00",
+        "queues": [
+          {
+            "id": "8d0f8b54037249eeb0f1cc70cbfe73ab",
+            "name": "GPU3-L40S",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-07-29T03:16:14.255435+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.34.130-5090:gpu0,1,2,3",
+        "ip": "10.100.34.130",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.130-5090:gpu0,1,2,3",
+        "last_activity_time": "2026-10-21T12:43:19.377300+00:00",
+        "last_report_time": "2026-10-21T12:43:19.377300+00:00",
+        "project": {
+          "id": "043b1cf89edf41acbc9d609ff0ef7865",
+          "name": "SelfDetection/InstanceSegmentation"
+        },
+        "queue": {
+          "id": "5a84454c072349069e7b61af38637c6d",
+          "name": "GPU4-5090",
+          "num_tasks": 0
+        },
+        "queues": [
+          {
+            "id": "5a84454c072349069e7b61af38637c6d",
+            "name": "GPU4-5090",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-10-21T01:08:11.278314+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "task": {
+          "id": "4bc3d58ae3774776932fdd6a6b1b84e8",
+          "last_iteration": 7,
+          "name": "train_6cls_yolo26s-seg_roadsidev3_20261016",
+          "running_time": 41660000
+        },
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "ip": "10.100.34.18",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "last_activity_time": "2026-10-21T12:43:25.420461+00:00",
+        "last_report_time": "2026-10-21T12:43:25.420461+00:00",
+        "queues": [
+          {
+            "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+            "name": "GPU8-A100",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-10-20T02:07:46.009282+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "ubuntu26-2:gpu0,1,2,3",
+        "ip": "10.100.34.212",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_bc2c93edf637055df5d6b4d31ee26f2b_ubuntu26-2:gpu0,1,2,3",
+        "last_activity_time": "2026-10-21T12:43:21.383316+00:00",
+        "last_report_time": "2026-10-21T12:43:21.383316+00:00",
+        "queues": [
+          {
+            "id": "fba9d89ec29e485a9f35df12dd7639ad",
+            "name": "GPU4-2080ti",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-10-19T02:35:56.194351+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "user": {
+          "id": "bc2c93edf637055df5d6b4d31ee26f2b",
+          "name": "\u674e\u5f6c"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.34.18-A100:gpu0,1,2,3",
+        "ip": "10.100.34.18",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu0,1,2,3",
+        "last_activity_time": "2026-10-21T12:43:29.148118+00:00",
+        "last_report_time": "2026-10-21T12:43:29.148118+00:00",
+        "project": {
+          "id": "8b764cc64f514cf3bafabc4db763c038",
+          "name": "Thesis/Recover-Before-Fuse/Inference"
+        },
+        "queue": {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        },
+        "queues": [
+          {
+            "id": "9350f33af13a448da8339eb7bea52fdf",
+            "name": "GPU4-A100",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-10-20T05:05:07.042822+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "task": {
+          "id": "2642a57055da45d19d817b131d84fac1",
+          "last_iteration": 0,
+          "name": "teacher3407 four-A100 compact witnesses sequence-verified storage 20261020",
+          "running_time": 77108000
+        },
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "clearml-services",
+        "ip": "172.18.0.9",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b___services_agent___clearml-services",
+        "last_activity_time": "2026-10-21T12:43:07.830558+00:00",
+        "last_report_time": "2026-10-21T12:43:07.830558+00:00",
+        "queues": [
+          {
+            "id": "85707f0acbd04a4d95b49202474866b3",
+            "name": "services",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-09-14T03:56:34.204223+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "user": {
+          "id": "__services_agent__",
+          "name": "services_agent"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.34.130-5090:gpu4,5,6,7",
+        "ip": "10.100.34.130",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.130-5090:gpu4,5,6,7",
+        "last_activity_time": "2026-10-21T12:43:09.426778+00:00",
+        "last_report_time": "2026-10-21T12:43:09.426778+00:00",
+        "project": {
+          "id": "c040504827104e4380c3c2befbf5e856",
+          "name": "VehiclePlateCharDet"
+        },
+        "queue": {
+          "id": "5a84454c072349069e7b61af38637c6d",
+          "name": "GPU4-5090",
+          "num_tasks": 0
+        },
+        "queues": [
+          {
+            "id": "5a84454c072349069e7b61af38637c6d",
+            "name": "GPU4-5090",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-10-21T01:08:32.606447+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "task": {
+          "id": "79bc726a39694d3bb0a04debc7e4bbe7",
+          "last_iteration": 57,
+          "name": "VehiclePlateChardet-15W-20261020",
+          "running_time": 32994000
+        },
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "ubuntu26-2:gpu4,5,6,7",
+        "ip": "10.100.34.212",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_bc2c93edf637055df5d6b4d31ee26f2b_ubuntu26-2:gpu4,5,6,7",
+        "last_activity_time": "2026-10-21T12:43:12.743699+00:00",
+        "last_report_time": "2026-10-21T12:43:12.743699+00:00",
+        "queues": [
+          {
+            "id": "fba9d89ec29e485a9f35df12dd7639ad",
+            "name": "GPU4-2080ti",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-10-19T02:35:31.681714+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "user": {
+          "id": "bc2c93edf637055df5d6b4d31ee26f2b",
+          "name": "\u674e\u5f6c"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+        "ip": "10.100.34.212",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_bc2c93edf637055df5d6b4d31ee26f2b_ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+        "last_activity_time": "2026-10-21T12:43:25.699769+00:00",
+        "last_report_time": "2026-10-21T12:43:25.699769+00:00",
+        "queues": [
+          {
+            "id": "9f096a047a6c426fae3650186aebd8ff",
+            "name": "GPU8-2080ti",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-10-19T02:35:45.720978+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "user": {
+          "id": "bc2c93edf637055df5d6b4d31ee26f2b",
+          "name": "\u674e\u5f6c"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.34.26-V100:gpu0,1,2,3",
+        "ip": "10.100.34.26",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.26-V100:gpu0,1,2,3",
+        "last_activity_time": "2026-10-21T12:43:33.214349+00:00",
+        "last_report_time": "2026-10-21T12:43:33.214349+00:00",
+        "queues": [
+          {
+            "id": "3925e906ce484620a941e6ccedc4bdbd",
+            "name": "GPU4-V100",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-07-29T03:16:04.011056+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.35.121-L40S:gpu3,4,5",
+        "ip": "10.100.35.121",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.35.121-L40S:gpu3,4,5",
+        "last_activity_time": "2026-10-21T12:43:21.750482+00:00",
+        "last_report_time": "2026-10-21T12:43:21.750482+00:00",
+        "queues": [
+          {
+            "id": "8d0f8b54037249eeb0f1cc70cbfe73ab",
+            "name": "GPU3-L40S",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-10-20T14:35:57.232955+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.34.18-A100:gpu4,5,6,7",
+        "ip": "10.100.34.18",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu4,5,6,7",
+        "last_activity_time": "2026-10-21T12:43:08.901598+00:00",
+        "last_report_time": "2026-10-21T12:43:08.901598+00:00",
+        "project": {
+          "id": "8b764cc64f514cf3bafabc4db763c038",
+          "name": "Thesis/Recover-Before-Fuse/Inference"
+        },
+        "queue": {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        },
+        "queues": [
+          {
+            "id": "9350f33af13a448da8339eb7bea52fdf",
+            "name": "GPU4-A100",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-10-20T05:05:17.940674+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "task": {
+          "id": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+          "last_iteration": 0,
+          "name": "V2V2027 full5979 official-test CUDA scorer four-A100 20261021",
+          "running_time": 11855000
+        },
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      },
+      {
+        "company": {
+          "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+          "name": "clearml"
+        },
+        "id": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+        "ip": "10.100.34.130",
+        "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+        "last_activity_time": "2026-10-21T12:43:16.735723+00:00",
+        "last_report_time": "2026-10-21T12:43:16.735723+00:00",
+        "queues": [
+          {
+            "id": "e02ffdb014bd40469d9df9d24d5c0138",
+            "name": "GPU8-5090",
+            "num_tasks": 0
+          }
+        ],
+        "register_time": "2026-10-21T01:08:23.532102+00:00",
+        "register_timeout": 600,
+        "system_tags": [],
+        "tags": [],
+        "user": {
+          "id": "98084d9e341946bbd6445bf2d44819d2",
+          "name": "Administrator"
+        }
+      }
+    ]
+  }
+}

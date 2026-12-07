@@ -1,0 +1,126 @@
+{
+  "at": "2026-10-31T00:46:16.766083+08:00",
+  "kind": "approved0010_actual_writer_collector_versioned_consumer_source_chain_review_v1",
+  "review_entry": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-scoped-parse-source-reader-candidate-20261031/review_actual_source_chain.py",
+    "bytes": 9966,
+    "sha256": "741c785a2ab9158182823b3c65226f24b204431d6eb1098862e0ae523df98004"
+  },
+  "actual_sources": {
+    "run_sequence0010_payload_cache_retry.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/prefix-jumps-once-candidate/sequence0010-preparation/run_sequence0010_payload_cache_retry.py",
+      "bytes": 17960,
+      "sha256": "767e373b5d9e94b1d8315a53f3da301c05eb133f55305e97d5b7837570ced5d7"
+    },
+    "control_retry0010_once.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/prefix-jumps-once-candidate/sequence0010-preparation/control_retry0010_once.py",
+      "bytes": 12302,
+      "sha256": "d87277ce5437912c7a527d8760c3a69f41185def278255368a5b01ce183cbaba"
+    },
+    "preflight_retry0010.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/prefix-jumps-once-candidate/sequence0010-preparation/preflight_retry0010.py",
+      "bytes": 5218,
+      "sha256": "23731a25306c43eb2d3f1765bd79c55c7529687a477744f44acddf464ad2ad26"
+    },
+    "collect_retry0010_once.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/prefix-jumps-once-candidate/sequence0010-preparation/collect_retry0010_once.py",
+      "bytes": 9178,
+      "sha256": "7df795e192c20b8ebdcfecacb8d854d13824e51161696c593f65f8ec700ca82e"
+    },
+    "sequence0010-payload-cache-retry-contract.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/prefix-jumps-once-candidate/sequence0010-preparation/sequence0010-payload-cache-retry-contract.json",
+      "bytes": 8311,
+      "sha256": "a9691827cc196a87e92b68f0adf7437727bee2b0763ced2632828335555ae469"
+    },
+    "source-stage-manifest.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/prefix-jumps-once-candidate/sequence0010-preparation/source-stage-manifest.json",
+      "bytes": 8216,
+      "sha256": "49f39b5609ffea3cf248987f5b4e39bb30b598789395c763a27a7f7b7a5893a1"
+    }
+  },
+  "source_consumer_preparation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-scoped-parse-source-reader-candidate-20261031/source-consumer-preparation.json",
+    "bytes": 3208,
+    "sha256": "ae80d8219863bba6e41ce243cc7fdf3b2d9c47f44d7de328df09838b559f42a1"
+  },
+  "runtime_written_report_fields": {
+    "terminal.json": {
+      "status": "'completed'",
+      "sequence_numeric_passed": "True",
+      "numeric_result_sha256": "sha(output / 'sequence-numeric-result.json')",
+      "independent_storage_sha256": "sha(output / 'independent-storage.json')",
+      "verified_scratch_released": "True",
+      "elapsed_seconds": "time.monotonic() - started"
+    },
+    "independent-storage.json": {
+      "witnesses": "count",
+      "all_raw_witness_SHA_pass": "True",
+      "typed_tables": "len(report['tables'])",
+      "original_database_sha256": "report['source_sha256']",
+      "compact_database_sha256": "sealed['decoded_sha256']"
+    },
+    "structural-parse-optimization.json": {
+      "source_SHA": "contract['optimization_sources']",
+      "complete0078_control": "contract['optimization']['complete0078_control']",
+      "stats": "parsed_stats",
+      "semantic_ATOL_RTOL": "[1e-08, 1e-08]",
+      "original_numeric_arithmetic_unchanged": "True",
+      "no_target_or_tree_validation_results_cached": "True",
+      "process_peak_RSS_KiB": "resource.getrusage(resource.RUSAGE_SELF).ru_maxrss",
+      "full_attempt_CPU_seconds": "time.process_time()"
+    },
+    "sequence-numeric-result.json": {
+      "status": "'numeric_checks_passed_pending_final_seal'",
+      "original_six_checks_complete_with_source_bound_parser": "True",
+      "original_database_sha256": "report['source_sha256']",
+      "compact_database_sha256": "sealed['decoded_sha256']",
+      "numeric": "result",
+      "elapsed_seconds": "time.monotonic() - started"
+    },
+    "original-factors.json": {
+      "sequence": "'0010'",
+      "source_task": "contract['task_id']",
+      "original_database_SHA": "report['source_sha256']",
+      "factor_report": "factor_result",
+      "original_ATOL_RTOL": "[0.0001, 0.0001]"
+    },
+    "failure.json": {
+      "status": "'failed'",
+      "error_type": "type(e).__name__",
+      "error": "str(e)",
+      "elapsed_seconds": "time.monotonic() - started"
+    }
+  },
+  "preflight_actual_declared_fields": {
+    "sequence": "'0010'",
+    "events": "len(events)",
+    "original_input_files_current_SHA": "32692",
+    "frozen_oracle_sources_current_SHA": "len(docs['sources']['files'])",
+    "actual_model_cache_constructor_binding_passed": "True",
+    "whole_schedule_order_and_SHA_passed": "True",
+    "stored_compact_SHA_passed": "True",
+    "resources": "m.runtime_contract()",
+    "real_sequence_numeric_oracle_called": "False",
+    "candidate_synthetic_control": "synthetic",
+    "model_forward_executed": "False",
+    "scratch_database_created": "False",
+    "full46_accepted": "False"
+  },
+  "source_stage_file_count": 20,
+  "source_stage_total_bytes": 186891,
+  "source_stage_all_member_SHA_reread": true,
+  "actual_controller_preflight_terminal_and_stdout_names_match": true,
+  "existing_collector_reads_all_stage_and_output_files": true,
+  "versioned_audit_uses_exact_actual_contract_filename": true,
+  "versioned_audit_demands_new_scoped_protocol_and_all_original_numerical_conditions": true,
+  "legacy_header_not_added": true,
+  "remaining_unresolved_source_schema_mismatch_observed": false,
+  "current0010_once_slot_not_started": true,
+  "real_collected0010_receipt_still_required": true,
+  "actual_model_numerical_oracle_receipt_audit_or_index_join_executed": false,
+  "original_controller_runner_collector_or_current_jobs_modified": false,
+  "full0010_or_Linux_runtime_qualification": false,
+  "new_qualified_sequences": 0,
+  "original14400second_once_budget_unchanged": true,
+  "next": "当前0080保持原任务；0010原一次授权须满足串行前驱、完整留证与新鲜112资源后首次执行。"
+}

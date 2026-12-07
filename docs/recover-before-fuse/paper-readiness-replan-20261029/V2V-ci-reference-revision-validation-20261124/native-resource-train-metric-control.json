@@ -1,0 +1,94 @@
+{
+  "kind": "v2v_frozen_train_metric_runtime_negative_control_v1",
+  "observed_at": "2026-11-29T21:33:02.236910+08:00",
+  "control": "synthetic_empty_predictions_on_full_frozen_train_GT",
+  "gt_geometry_readback_sha256": "4b1702c95be4df31ebfcd64b12832d2cf5be26cd5830faadfb994be9551cf715",
+  "gt_manifest_sha256": "54ca7e8a23c32b09c92acf3f039c46f60e389f591a0b3a9d14e4e50fc466b8b6",
+  "evaluator_source_sha256": "4c67a8aa268727e1332b36aa3f3f0dff15d2be4b421cbad6a28a7b94d54e789d",
+  "frames": 7105,
+  "sequences": 32,
+  "objects": 92218,
+  "aggregate_false_negatives": 92218,
+  "per_sequence_false_negatives": {
+    "testoutput_CAV_data_2022-03-15-09-54-40_0": 595,
+    "testoutput_CAV_data_2022-03-15-09-54-40_1": 1970,
+    "testoutput_CAV_data_2022-03-15-09-54-40_2": 974,
+    "testoutput_CAV_data_2022-03-15-10-09-50_0": 7240,
+    "testoutput_CAV_data_2022-03-15-10-09-50_2": 605,
+    "testoutput_CAV_data_2022-03-15-10-29-43_0": 2150,
+    "testoutput_CAV_data_2022-03-15-10-29-43_2": 970,
+    "testoutput_CAV_data_2022-03-15-16-00-17_0": 568,
+    "testoutput_CAV_data_2022-03-17-10-43-13": 6883,
+    "testoutput_CAV_data_2022-03-17-10-50-46_3": 8008,
+    "testoutput_CAV_data_2022-03-17-11-51-42_1": 2626,
+    "testoutput_CAV_data_2022-03-17-11-51-42_7": 1369,
+    "testoutput_CAV_data_2022-03-17-12-04-22_0": 1724,
+    "testoutput_CAV_data_2022-03-17-12-14-33_0": 1364,
+    "testoutput_CAV_data_2022-03-17-12-14-33_1": 1860,
+    "testoutput_CAV_data_2022-03-17-14-44-47_1": 2427,
+    "testoutput_CAV_data_2022-03-17-14-44-47_2": 6266,
+    "testoutput_CAV_data_2022-03-17-14-44-47_3": 1198,
+    "testoutput_CAV_data_2022-03-17-14-44-47_5": 2284,
+    "testoutput_CAV_data_2022-03-17-14-44-47_6": 3070,
+    "testoutput_CAV_data_2022-03-17-14-59-30_0": 4441,
+    "testoutput_CAV_data_2022-03-17-15-55-26_0": 2721,
+    "testoutput_CAV_data_2022-03-17-15-55-26_1": 7431,
+    "testoutput_CAV_data_2022-03-17-16-06-11_0": 4506,
+    "testoutput_CAV_data_2022-03-21-09-35-07_2": 2121,
+    "testoutput_CAV_data_2022-03-21-09-35-07_3": 5538,
+    "testoutput_CAV_data_2022-03-21-09-35-07_4": 1026,
+    "testoutput_CAV_data_2022-03-21-09-35-07_5": 2213,
+    "testoutput_CAV_data_2022-03-21-09-35-07_6": 1726,
+    "testoutput_CAV_data_2022-03-21-09-35-07_8": 3034,
+    "testoutput_CAV_data_2022-03-21-09-35-07_9": 1768,
+    "testoutput_CAV_data_2022-03-21-09-50-20_10": 1542
+  },
+  "diagnostic_scores": {
+    "HOTA": 0.0,
+    "AssA": 0.0,
+    "DetA": 0.0,
+    "IDF1": 0.0
+  },
+  "runtime": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "python": "3.10.19",
+    "interpreter_sha256": "9d489aee345536f6b2a50c25a5b55ac74657390930572832b49c869bdf112d11",
+    "package_versions": {
+      "motmetrics": "1.4.0",
+      "numpy": "1.26.4",
+      "nuscenes-devkit": "1.2.0",
+      "pandas": "2.3.3",
+      "pyquaternion": "0.9.9",
+      "scipy": "1.15.3",
+      "shapely": "2.0.7",
+      "trackeval": "1.0.0"
+    },
+    "package_source_sha256": {
+      "motmetrics": "d4a797e97023cb7147a98484030b454283f00e7e56a0bcd3ec737b1ee229c7e8",
+      "nuscenes": "49a8f50dcaae5cee5f025eafceab216a4e77d53771befb05a9624e7955af9d5a",
+      "trackeval": "90a4c6beb47735e74f1b785b55456f8e746daa938671dc9d3430f75cb96cbbf1"
+    }
+  },
+  "artifacts": {
+    "report.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-nine-cohort-native-evaluation/v2v-train-metric-negative-control-20261129/report.json",
+      "sha256": "6e44bf824ca967590fd36273aa3b25bcd6a238f5748bd69291576c1b57f2c0cb"
+    },
+    "control-receipt.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-nine-cohort-native-evaluation/v2v-train-metric-negative-control-20261129/control-receipt.json",
+      "sha256": "c268382cb164a0178b9e4d4a3bd6736bcca2f9389edc6238750785b30070e52d"
+    },
+    "control-plan.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-nine-cohort-native-evaluation/v2v-train-metric-negative-control-20261129/control-plan.json",
+      "sha256": "dedec0545c5406610f5fab9064d93c2183a522b38c3a5fa2ba4099a97916292f"
+    },
+    "control-predictions.jsonl": {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-nine-cohort-native-evaluation/v2v-train-metric-negative-control-20261129/control-predictions.jsonl",
+      "sha256": "733ebe8b6d71d282899d80c0771ee4ce30f0fd43b86f5b3439aa2653019cc55a"
+    }
+  },
+  "real_model_replay_measured": false,
+  "isolated_worker_runtime_admitted": false,
+  "paper_result": false
+}

@@ -1,0 +1,22 @@
+#!/bin/sh
+set -eu
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/0094-authorized-continuation-20261109/stage-wire.json
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/independent-reader-payload-cache-candidate-20261028/candidate_reader.py
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/tools/event_track_v2x/compact_teacher_oracle_adapter.py
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/tools/event_track_v2x/verify_compact_teacher_collection.py
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0094-complete-numeric-preparation-20261030/batch_source_admission.py
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0094-complete-numeric-preparation-20261030/run_first0094_complete_cache_candidate.py
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0094-complete-numeric-preparation-20261030/first0094-complete-cache-candidate-contract.json
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0094-complete-numeric-preparation-20261030/preflight_first0094_complete_cache_candidate.py
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0094-complete-numeric-preparation-20261030/sources.json
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0094-complete-numeric-preparation-20261030/constructor.json
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0094-complete-numeric-preparation-20261030/source_terminal.json
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0094-complete-numeric-preparation-20261030/storage.json
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0094-complete-numeric-preparation-20261030/sealed.json
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0094-complete-numeric-preparation-20261030/independent_storage.json
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0094-complete-numeric-preparation-20261030/Linux_transport.json
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0094-complete-numeric-preparation-20261030/Mac_transport.json
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-sequence0094-complete-numeric-preparation-20261030/source_preparation.json
+cat /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-remaining17-local-storage-preparation-20261030T075419/sequence0094/attempt-once/sequence0094.compact.sqlite.gz
+cat /Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/original/0094/plan.json
+cat /Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/original/0094/receipt.json

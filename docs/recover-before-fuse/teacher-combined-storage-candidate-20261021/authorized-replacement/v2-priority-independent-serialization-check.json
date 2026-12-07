@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-10-22T11:23:51.024741+08:00",
+  "source_member_sha256": "0624b1daf5e024fbf061544d48280462bb68f1f7dce8cd0ab7d9ce7555cde120",
+  "result": {
+    "events": 8,
+    "groups": 1265,
+    "labels": 26049,
+    "exact_export_features_and_targets_verified": true,
+    "priority_training_admitted": false,
+    "checkpoint_scores_verified": false,
+    "teacher_target_arithmetic_verified": false
+  },
+  "negative_checks": [
+    {
+      "case": "changed_target",
+      "rejected": true,
+      "reason": "feature/target value or order changed"
+    },
+    {
+      "case": "missing_group",
+      "rejected": true,
+      "reason": "missing exported group"
+    },
+    {
+      "case": "extra_group",
+      "rejected": true,
+      "reason": "extra exported groups"
+    },
+    {
+      "case": "changed_feature",
+      "rejected": true,
+      "reason": "feature/target value or order changed"
+    }
+  ],
+  "scope": "eight existing real events only; serialization comparison, no numerical recomputation",
+  "full46_accepted": false,
+  "files": {
+    "v2_priority_audit_reader_candidate": "f87b66d4ba67296436da2cc18f1c2f0e73f63ce00ce1ce6d01076c12d33598f4",
+    "verify_v2_priority_serialization_candidate": "8383fa595340d939e7b651999453d526af03f51be29ac11e162a866d93068487"
+  }
+}

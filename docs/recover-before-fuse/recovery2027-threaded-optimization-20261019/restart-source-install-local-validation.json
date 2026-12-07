@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-10-19T07:58:39.303655+00:00",
+  "passed": true,
+  "candidate_bootstrap_sha256": "2970c568fe6528c2981c1fbb65e438c75cc5403c141069730a39735dabf6528d",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "cases": [
+    {
+      "case": "valid",
+      "source_hashes_match": true,
+      "compiled_library_load_and_symbol_pass": true
+    },
+    {
+      "case": "wrong_original",
+      "rejected_before_source_write": true
+    },
+    {
+      "case": "existing_module",
+      "rejected_before_source_write": true
+    },
+    {
+      "case": "corrupt_payload",
+      "rejected_before_source_write": true
+    },
+    {
+      "case": "unselected_threads",
+      "rejected_before_source_write": true
+    }
+  ],
+  "local_compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "local_library_sha256": "c2eb89a0f1f03a3cf682a62312b72aed9c69620fb76cc3136c45a681508d3226",
+  "Linux_runtime_qualified": false,
+  "GPU_replay_qualified": false,
+  "live_sources_modified": false
+}

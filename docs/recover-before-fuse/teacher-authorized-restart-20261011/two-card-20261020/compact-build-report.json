@@ -1,0 +1,50 @@
+{
+  "original_recipe_sha256": "0945776245e56f919266d321aded7250169fb7ca807ef71f25223b9577101218",
+  "base_source_sha256": "b6ff5545c7f5d5dc835d0718b9a44aaa2040ddf9791058abb92da3d09e459cc8",
+  "compact_source_sha256": "973fe07f9fff5499e16ae59d9bc0a603424165cb4c37f71f20d749b9ace6f16f",
+  "original_module_hashes": {
+    "transvision/models/event_track_v2x/exclusive_completion_tracking.py": "cbecce4fbdf3a17b0d042b60d7c0f64016236be95a6dad467f55816ea5696038",
+    "transvision/models/event_track_v2x/residual_frontier.py": "2889adf162f8b4ee98d336355fbebc578b9f755aba099418d2919de907c6279d",
+    "transvision/models/event_track_v2x/exclusive_paper_runtime.py": "a0512672665a726e059fe8d6b0cfce4505ec40b381184267b664a6f9110b463c",
+    "transvision/models/event_track_v2x/exclusive_teacher_probe_witness.py": "6a6972ce97a851e4ae31c44631610ba0dd15e9eb7e2d7e1c45b27866d18ab43e",
+    "transvision/models/event_track_v2x/exclusive_witness_paper_runtime.py": "3be3630f22f74145f3768e54b1e174b66cb123fc3a737281ba02ed7fa4872a2c"
+  },
+  "storage_modules": {
+    "transvision/models/event_track_v2x/exclusive_witness_paper_runtime.py": "820684d915780d9dbe593e5ae116db6456f65c8e1709f97a79abcb12f3776c2f",
+    "transvision/models/event_track_v2x/compact_teacher_probe_witness.py": "1e95a0e00ed2a63aa8f985c0e386480c946fa8cd2384188bd779b6e5e2fc4860",
+    "transvision/models/event_track_v2x/compact_witness_storage.py": "bdd6606ac6fa4030ba9b3766c95c1a5ad336b964e8a38e1b099a02748f6b0194"
+  },
+  "runtime_change": "Only teacher class import changes; original frozen replay body and configuration preserved",
+  "logical_world_size": 4,
+  "physical_GPU_count": 2,
+  "scientific_acceptance": false,
+  "dispatched": false,
+  "remaining": "Full train target/readback qualification, real L40 CUDA and storage admission; finite checks do not qualify full cohort",
+  "storage_optimization": {
+    "writer": "content-addressed shared canonical list chunks; original witness SHA identity",
+    "archive_lifecycle": "upload, full remote size/SHA readback, receipt upload, then remove only new local compressed archive",
+    "raw_databases_preserved": true,
+    "historical_five_database_bytes_before": 37969231872,
+    "historical_five_database_bytes_after": 6616285184,
+    "historical_five_database_reduction_fraction": 0.8257461408146339,
+    "full_teacher3407_size_prediction": null
+  },
+  "validation": {
+    "generic_storage_tests_passed": 8,
+    "frozen_six_case_solver_storage_check": "frozen-compact-storage-check.json",
+    "archive_lifecycle_mock_controls": "archive-upload-checks.json"
+  },
+  "original_existing_plan_fields_changed": [
+    "bootstrap_sha256",
+    "exclusive_patches"
+  ],
+  "unchanged_functions_verified": [
+    "work",
+    "teacher_admission",
+    "select_admitted_devices",
+    "start_logical_rank",
+    "logical_rank_entry"
+  ],
+  "candidate_plan_sha256": "65180907c01addf636b8255ef0f87b8b0583d593662ace95e039d44f396b1b9e",
+  "software_controls_are_not_full_scientific_acceptance": true
+}

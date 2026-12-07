@@ -16,6 +16,8 @@
 | 完整计划与发表门槛 | [publication-readiness-current-20261102.md](paper-readiness-replan-20261029/publication-readiness-current-20261102.md) |
 | 任务与授权交接 | [next-authorized-actions-handoff.json](paper-readiness-replan-20261029/blanket-approved-remote-dispatch-20261101/next-authorized-actions-handoff.json) |
 | 硬件路由与存储约定 | [resource-routing-current.json](resource-routing-current.json)、[local-storage-policy-current.json](local-storage-policy-current.json) |
+| V2V 最终验收（2026-11-27） | **81/81**，17,937 个事件、2,084,455 条因子行，待验收 0。[逐单元结论](paper-readiness-replan-20261029/V2V-ci-reference-revision-validation-20261124/final-acceptance-81.md) · [总覆盖索引](paper-readiness-replan-20261029/V2V-ci-reference-revision-validation-20261124/revised-coverage-index.json) |
+| V2V 论文结果与后续实验 | 主方法、learned+CI、M0–M4 共 63 组正式回执、63 组辅助回执已归档。后续实验延期，恢复时每档延迟只跑一次。[论文主表](paper-readiness-replan-20261029/V2V-ci-reference-revision-validation-20261124/native-methods-comparison.md) · [辅助指标](paper-readiness-replan-20261029/V2V-ci-reference-revision-validation-20261124/native-methods-trackeval-comparison.md) · [剩余实验](paper-readiness-replan-20261029/V2V-ci-reference-revision-validation-20261124/remaining-experiments.md) |
 | V2V 正式协议与数据重叠 | [标称 10Hz 协议](v2v4real-nominal-10hz-formal-v1.md)、[重叠与发布边界](v2v4real-overlap-and-release.md) |
 | 概率跟踪与计算分配 | [probabilistic-tracking-v2.md](probabilistic-tracking-v2.md)、[learned-allocation.md](learned-allocation.md) |
 | Teacher 序列组装 | [teacher-sequence-assembly-20260913.md](teacher-sequence-assembly-20260913.md) |

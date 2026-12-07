@@ -1,0 +1,44 @@
+{
+  "at": "2026-10-27T09:59:18.686793+08:00",
+  "probe_task_id": "37c9a238368a49c9ae4432aeb71d8433",
+  "status": "failed",
+  "artifacts": [
+    "resource-admission"
+  ],
+  "events": [
+    {
+      "timestamp": 1793066244452,
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "message": "Process failed, exit code 1",
+      "original_message_sha256": "0c248abdffe7fd00675758297fe40ecff25862479e3fb000f1fa524e77fc3cf6"
+    },
+    {
+      "timestamp": 1793066224330,
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "message": "ClearML results page: http://10.100.34.118:8080/projects/554cc570cfe54f82acbc0577e4f74212/experiments/37c9a238368a49c9ae4432aeb71d8433/output/log\n{\"resource_admission_passed\": false, \"worker\": \"10.100.34.27-3090:gpu4,5,6,7\", \"numeric_execution\": false}\nTraceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/probe_readonly_3090_uuid_minor_fix.py\", line 66, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/root/.clearml/venvs-builds/code/probe_readonly_3090_uuid_minor_fix.py\", line 65, in main\n    if error:raise error\n             ^^^^^^^^^^^\n  File \"/root/.clearml/venvs-builds/code/probe_readonly_3090_uuid_minor_fix.py\", line 41, in main\n    mapping,selected_minors=checked_physical_map(observed,by_minor,requested)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.clearml/venvs-builds/code/probe_readonly_3090_uuid_minor_fix.py\", line 9, in checked_physical_map\n    assert set(by_minor)==set(range(8)) and len(set(by_minor.values()))==8\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError",
+      "original_message_sha256": "68fe4155ff45375d522f2c1eb174a15b133d604cc7c08a2206be29eaa94ae524"
+    },
+    {
+      "timestamp": 1793066219428,
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "message": "Successfully installed clearml-agent-3.0.3 distlib-0.4.4 filelock-3.32.7 virtualenv-20.39.1\n\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.0.1\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.1\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m\nUsing custom configuration file from env var: /tmp/clearml.conf\nEnvironment variables set from configuration: ['CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL']\nCurrent configuration (clearml_agent v3.0.3, location: /tmp/clearml.conf):\n----------------------\nsdk.storage.cache.default_base_dir = /clearml_agent_cache\nsdk.storage.cache.size.min_free_bytes = 10GB\nsdk.storage.cache.default_cache_manager_size = 1000\nsdk.storage.direct_access.0.url = file://*\nsdk.metrics.file_history_size = 100\nsdk.metrics.matplotlib_untitled_history_size = 100\nsdk.metrics.images.format = JPEG\nsdk.metrics.images.quality = 87\nsdk.metrics.images.subsampling = 0\nsdk.metrics.tensorboard_single_series_per_graph = false\nsdk.network.metrics.file_upload_threads = 4\nsdk.network.metrics.file_upload_starvation_warning_sec = 120\nsdk.network.iteration.max_retries_on_server_error = 5\nsdk.network.iteration.retry_backoff_factor_sec = 10\nsdk.aws.s3.key = \n[credential-related line redacted]\nsdk.aws.s3.region = us-east-1\nsdk.aws.s3.credentials.0.host = minio.zhht.ai.com:9000\n[credential-related",
+      "original_message_sha256": "c23502f3d4de0d8077d238bc4a08756f8a516eca4a49b8b254ec71681232197b"
+    },
+    {
+      "timestamp": 1793066214190,
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "message": "Installing collected packages: pip\n  Attempting uninstall: pip\n    Found existing installation: pip 24.3.1\n    Uninstalling pip-24.3.1:\n      Successfully uninstalled pip-24.3.1\nSuccessfully installed pip-25.0.1\n\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.0.1\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.1\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m\n\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/dill-0.3.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_utilities-0.11.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/igraph-0.11.8-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPREC",
+      "original_message_sha256": "e7c25448cb86f2cf2ac669607a3e71b9f813863c47252c043be91a6f75a27cae"
+    }
+  ],
+  "numeric_execution": false,
+  "resource_report_sha256": "6e9fb6bb867a69256c13799f40f08e7a7698628e96d5bbc3caacc0cef274e187",
+  "resource_admission_passed": false,
+  "resource_error": "",
+  "worker": "10.100.34.27-3090:gpu4,5,6,7",
+  "physical_mapping_count": 4,
+  "selected_host_device_minors": null,
+  "numpy": null,
+  "available_RAM_bytes": null,
+  "work_free_bytes": null
+}

@@ -1,0 +1,470 @@
+{
+  "at": "2026-10-27T07:26:15.027108+08:00",
+  "entry_sha256": "f4e766a3e7e559549d222e12f8765995f23030dcce974c4768728bf9397ecc77",
+  "source_table": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/K-stage1-component-table-20261027/stage1-thirteen-config-bound-component-table.json",
+    "sha256": "c395ff9cf2a230f58219b5757d87f4d787619661bc354d7acd93ee043ac037d3"
+  },
+  "source_original_paired_report": {
+    "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-full-paired-score-intervention-identification-20261007T100540604898Z/independent-complete-birth-only-counterfactual-and-observable-error-effect.json",
+    "sha256": "3ba1480e588d34ba1b37ac44fd53dd502f943d0c6f7574476dd3e477bfce6040"
+  },
+  "source_revalidation_sha256": "2815570632c225010e2ea2231f916055b71dd857842ed887b90ecf42e2b5c36b",
+  "source_component_files_rehashed": 65,
+  "scope": "SPD seen/exploratory validation, original M0-vs-M4 residual-birth-score conditional intervention; not Recover-Before-Fuse learned recovery method comparison",
+  "per_seed_differences": [
+    {
+      "seed": 1337,
+      "M0_run": "M0-seed-1337",
+      "M4_run": "M4-seed-1337",
+      "sequences": 21,
+      "frames": 3316,
+      "M4_minus_M0_original_full_cohort_metrics": {
+        "HOTA": -0.03620190581914684,
+        "AssA": -0.042387065801434975,
+        "DetA": -0.03023956368776165,
+        "IDF1": -0.047273041831403045,
+        "AMOTA": -0.07895454902234328,
+        "AMOTP_m": -0.002174438546805435,
+        "nusc_FP": -1612.0,
+        "nusc_FN": 2304.0,
+        "nusc_IDS": -25.0,
+        "nusc_Frag": -61.0
+      },
+      "source_reports": {
+        "M0": "b239b8bda323549c936e6a7b7552a0ba1990b92c28bb00295c27e9ee9616ab9a",
+        "M4": "aebd3d5c59ac0d3bd2173677754ee69f5d688202fbc3bc7c643b104231baadba"
+      },
+      "newly_aggregated_sequence_metrics": false
+    },
+    {
+      "seed": 2027,
+      "M0_run": "M0-seed-2027",
+      "M4_run": "M4-seed-2027",
+      "sequences": 21,
+      "frames": 3316,
+      "M4_minus_M0_original_full_cohort_metrics": {
+        "HOTA": -0.03595484596695153,
+        "AssA": -0.04161689135289651,
+        "DetA": -0.03015119424992299,
+        "IDF1": -0.04372498221465901,
+        "AMOTA": -0.07386743018764291,
+        "AMOTP_m": -0.001963905687604184,
+        "nusc_FP": -935.0,
+        "nusc_FN": 1635.0,
+        "nusc_IDS": 4.0,
+        "nusc_Frag": -63.0
+      },
+      "source_reports": {
+        "M0": "3d19d7ad14a2388fadb5925015b21bd06ee43c306cc6e398e0590073d772f010",
+        "M4": "996f377c635f0ef8fba1978bc0d8a633f0d96a13de0f32debeb02e3df125a43b"
+      },
+      "newly_aggregated_sequence_metrics": false
+    },
+    {
+      "seed": 3407,
+      "M0_run": "M0-seed-3407",
+      "M4_run": "M4-seed-3407",
+      "sequences": 21,
+      "frames": 3316,
+      "M4_minus_M0_original_full_cohort_metrics": {
+        "HOTA": -0.03397924201272462,
+        "AssA": -0.04298715286177657,
+        "DetA": -0.026364773566997943,
+        "IDF1": -0.041368631247439364,
+        "AMOTA": -0.06013563691635476,
+        "AMOTP_m": -0.001657478821277536,
+        "nusc_FP": -1075.0,
+        "nusc_FN": 1701.0,
+        "nusc_IDS": -5.0,
+        "nusc_Frag": -55.0
+      },
+      "source_reports": {
+        "M0": "d413e0faf9acb269a0d5e7a6b26dae3e0e73425ed0ec9f6855549183e502c3dc",
+        "M4": "2d19029b9e1dfd210821ed61caadcc829f5b0628e461e8d0f199cb26ad8c1ca2"
+      },
+      "newly_aggregated_sequence_metrics": false
+    }
+  ],
+  "descriptive_three_seed_summary": {
+    "HOTA": {
+      "three_seed_mean_difference": -0.035378664599607666,
+      "three_seed_sample_SD_of_paired_differences": 0.00121821481075815,
+      "definition": {
+        "unit": "raw fraction",
+        "higher_is_better": true,
+        "display_percent_conversion_applied": false
+      },
+      "descriptive_seed_SD_not_confidence_interval": true
+    },
+    "AssA": {
+      "three_seed_mean_difference": -0.04233037000536935,
+      "three_seed_sample_SD_of_paired_differences": 0.0006868878806968438,
+      "definition": {
+        "unit": "raw fraction",
+        "higher_is_better": true,
+        "display_percent_conversion_applied": false
+      },
+      "descriptive_seed_SD_not_confidence_interval": true
+    },
+    "DetA": {
+      "three_seed_mean_difference": -0.02891851050156086,
+      "three_seed_sample_SD_of_paired_differences": 0.0022120423905520187,
+      "definition": {
+        "unit": "raw fraction",
+        "higher_is_better": true,
+        "display_percent_conversion_applied": false
+      },
+      "descriptive_seed_SD_not_confidence_interval": true
+    },
+    "IDF1": {
+      "three_seed_mean_difference": -0.04412221843116714,
+      "three_seed_sample_SD_of_paired_differences": 0.0029721816136947044,
+      "definition": {
+        "unit": "raw fraction",
+        "higher_is_better": true,
+        "display_percent_conversion_applied": false
+      },
+      "descriptive_seed_SD_not_confidence_interval": true
+    },
+    "AMOTA": {
+      "three_seed_mean_difference": -0.07098587204211365,
+      "three_seed_sample_SD_of_paired_differences": 0.009734751985684064,
+      "definition": {
+        "unit": "raw fraction",
+        "higher_is_better": true,
+        "display_percent_conversion_applied": false
+      },
+      "descriptive_seed_SD_not_confidence_interval": true
+    },
+    "AMOTP_m": {
+      "three_seed_mean_difference": -0.0019319410185623849,
+      "three_seed_sample_SD_of_paired_differences": 0.00025995796680364306,
+      "definition": {
+        "unit": "meters",
+        "higher_is_better": false,
+        "engine": "nuScenes center-distance adapter",
+        "V2V_native_AMOTP_fraction": false
+      },
+      "descriptive_seed_SD_not_confidence_interval": true
+    },
+    "nusc_FP": {
+      "three_seed_mean_difference": -1207.3333333333333,
+      "three_seed_sample_SD_of_paired_differences": 357.3742202976221,
+      "definition": {
+        "unit": "count at standard nuScenes maximum-MOTA recall threshold",
+        "higher_is_better": false,
+        "not_TrackEval_thresholdless_output_count": true
+      },
+      "descriptive_seed_SD_not_confidence_interval": true
+    },
+    "nusc_FN": {
+      "three_seed_mean_difference": 1880.0,
+      "three_seed_sample_SD_of_paired_differences": 368.67465331915616,
+      "definition": {
+        "unit": "count at standard nuScenes maximum-MOTA recall threshold",
+        "higher_is_better": false,
+        "not_TrackEval_thresholdless_output_count": true
+      },
+      "descriptive_seed_SD_not_confidence_interval": true
+    },
+    "nusc_IDS": {
+      "three_seed_mean_difference": -8.666666666666666,
+      "three_seed_sample_SD_of_paired_differences": 14.843629385474879,
+      "definition": {
+        "unit": "count at standard nuScenes maximum-MOTA recall threshold",
+        "higher_is_better": false,
+        "not_TrackEval_thresholdless_output_count": true
+      },
+      "descriptive_seed_SD_not_confidence_interval": true
+    },
+    "nusc_Frag": {
+      "three_seed_mean_difference": -59.666666666666664,
+      "three_seed_sample_SD_of_paired_differences": 4.163331998932265,
+      "definition": {
+        "unit": "count at standard nuScenes maximum-MOTA recall threshold",
+        "higher_is_better": false,
+        "not_TrackEval_thresholdless_output_count": true
+      },
+      "descriptive_seed_SD_not_confidence_interval": true
+    }
+  },
+  "reused_original_sequence_cluster_bootstrap_intervals": {
+    "AMOTA": {
+      "original_interval": {
+        "available": true,
+        "high": -0.04199523249068433,
+        "low": -0.09639589576961337,
+        "total_replicates": 10000
+      },
+      "contains_zero": false,
+      "new_bootstrap_executed": false
+    },
+    "AMOTP_m": {
+      "original_interval": {
+        "available": true,
+        "high": 0.009658462056982496,
+        "low": -0.020297639771910077,
+        "total_replicates": 10000
+      },
+      "contains_zero": true,
+      "new_bootstrap_executed": false
+    },
+    "nusc_FP": {
+      "original_interval": {
+        "available": true,
+        "high": 307.04166666666606,
+        "low": -2188.016666666667,
+        "total_replicates": 10000
+      },
+      "contains_zero": true,
+      "new_bootstrap_executed": false
+    },
+    "nusc_FN": {
+      "original_interval": {
+        "available": true,
+        "high": 2904.3500000000004,
+        "low": 361.32499999999885,
+        "total_replicates": 10000
+      },
+      "contains_zero": false,
+      "new_bootstrap_executed": false
+    },
+    "nusc_IDS": {
+      "original_interval": {
+        "available": true,
+        "high": 30.666666666666664,
+        "low": -30.333333333333343,
+        "total_replicates": 10000
+      },
+      "contains_zero": true,
+      "new_bootstrap_executed": false
+    },
+    "nusc_Frag": {
+      "original_interval": {
+        "available": true,
+        "high": -7.0,
+        "low": -111.66666666666663,
+        "total_replicates": 10000
+      },
+      "contains_zero": false,
+      "new_bootstrap_executed": false
+    }
+  },
+  "paired_geometric_global_identity_label_marginals": [
+    {
+      "seed": 1337,
+      "paired_GT_frame_observations": 26648,
+      "M0_labels": {
+        "correct": 5598,
+        "unknown": 20654,
+        "wrong_under_unique_global_ID_assignment": 396
+      },
+      "M4_labels": {
+        "correct": 4633,
+        "unknown": 21575,
+        "wrong_under_unique_global_ID_assignment": 440
+      },
+      "M4_minus_M0_label_counts": {
+        "correct": -965,
+        "unknown": 921,
+        "wrong_under_unique_global_ID_assignment": 44
+      },
+      "source_transitions": [
+        {
+          "M0": "correct",
+          "M4": "correct",
+          "count": 4207
+        },
+        {
+          "M0": "correct",
+          "M4": "unknown",
+          "count": 1270
+        },
+        {
+          "M0": "correct",
+          "M4": "wrong_under_unique_global_ID_assignment",
+          "count": 121
+        },
+        {
+          "M0": "unknown",
+          "M4": "correct",
+          "count": 388
+        },
+        {
+          "M0": "unknown",
+          "M4": "unknown",
+          "count": 20186
+        },
+        {
+          "M0": "unknown",
+          "M4": "wrong_under_unique_global_ID_assignment",
+          "count": 80
+        },
+        {
+          "M0": "wrong_under_unique_global_ID_assignment",
+          "M4": "correct",
+          "count": 38
+        },
+        {
+          "M0": "wrong_under_unique_global_ID_assignment",
+          "M4": "unknown",
+          "count": 119
+        },
+        {
+          "M0": "wrong_under_unique_global_ID_assignment",
+          "M4": "wrong_under_unique_global_ID_assignment",
+          "count": 239
+        }
+      ],
+      "unknown_not_reclassified_as_wrong_or_FN": true
+    },
+    {
+      "seed": 2027,
+      "paired_GT_frame_observations": 26648,
+      "M0_labels": {
+        "correct": 5597,
+        "unknown": 20629,
+        "wrong_under_unique_global_ID_assignment": 422
+      },
+      "M4_labels": {
+        "correct": 4803,
+        "unknown": 21503,
+        "wrong_under_unique_global_ID_assignment": 342
+      },
+      "M4_minus_M0_label_counts": {
+        "correct": -794,
+        "unknown": 874,
+        "wrong_under_unique_global_ID_assignment": -80
+      },
+      "source_transitions": [
+        {
+          "M0": "correct",
+          "M4": "correct",
+          "count": 4396
+        },
+        {
+          "M0": "correct",
+          "M4": "unknown",
+          "count": 1149
+        },
+        {
+          "M0": "correct",
+          "M4": "wrong_under_unique_global_ID_assignment",
+          "count": 52
+        },
+        {
+          "M0": "unknown",
+          "M4": "correct",
+          "count": 375
+        },
+        {
+          "M0": "unknown",
+          "M4": "unknown",
+          "count": 20213
+        },
+        {
+          "M0": "unknown",
+          "M4": "wrong_under_unique_global_ID_assignment",
+          "count": 41
+        },
+        {
+          "M0": "wrong_under_unique_global_ID_assignment",
+          "M4": "correct",
+          "count": 32
+        },
+        {
+          "M0": "wrong_under_unique_global_ID_assignment",
+          "M4": "unknown",
+          "count": 141
+        },
+        {
+          "M0": "wrong_under_unique_global_ID_assignment",
+          "M4": "wrong_under_unique_global_ID_assignment",
+          "count": 249
+        }
+      ],
+      "unknown_not_reclassified_as_wrong_or_FN": true
+    },
+    {
+      "seed": 3407,
+      "paired_GT_frame_observations": 26648,
+      "M0_labels": {
+        "correct": 5620,
+        "unknown": 20675,
+        "wrong_under_unique_global_ID_assignment": 353
+      },
+      "M4_labels": {
+        "correct": 4791,
+        "unknown": 21446,
+        "wrong_under_unique_global_ID_assignment": 411
+      },
+      "M4_minus_M0_label_counts": {
+        "correct": -829,
+        "unknown": 771,
+        "wrong_under_unique_global_ID_assignment": 58
+      },
+      "source_transitions": [
+        {
+          "M0": "correct",
+          "M4": "correct",
+          "count": 4330
+        },
+        {
+          "M0": "correct",
+          "M4": "unknown",
+          "count": 1169
+        },
+        {
+          "M0": "correct",
+          "M4": "wrong_under_unique_global_ID_assignment",
+          "count": 121
+        },
+        {
+          "M0": "unknown",
+          "M4": "correct",
+          "count": 433
+        },
+        {
+          "M0": "unknown",
+          "M4": "unknown",
+          "count": 20205
+        },
+        {
+          "M0": "unknown",
+          "M4": "wrong_under_unique_global_ID_assignment",
+          "count": 37
+        },
+        {
+          "M0": "wrong_under_unique_global_ID_assignment",
+          "M4": "correct",
+          "count": 28
+        },
+        {
+          "M0": "wrong_under_unique_global_ID_assignment",
+          "M4": "unknown",
+          "count": 72
+        },
+        {
+          "M0": "wrong_under_unique_global_ID_assignment",
+          "M4": "wrong_under_unique_global_ID_assignment",
+          "count": 253
+        }
+      ],
+      "unknown_not_reclassified_as_wrong_or_FN": true
+    }
+  ],
+  "all_three_seeds_HOTA_AssA_DetA_IDF1_AMOTA_lower": true,
+  "all_three_seeds_nusc_FP_lower_FN_higher": true,
+  "nusc_counts_are_original_each_run_max_MOTA_recall_threshold_counts_not_common_fixed_threshold_causal_counts": true,
+  "SPD_AMOTP_units": "meters; lower is better; not native V2V AMOTP fraction",
+  "HOTA_AssA_DetA_IDF1_units": "raw fractions; changes here are not percentage point conversion",
+  "selection_or_protocol_changed": false,
+  "models_metric_engines_or_bootstrap_rerun": false,
+  "unknown_labels_equated_to_physical_identity_errors": false,
+  "M3_included_in_qualified_inference": false,
+  "physical_recovery_benefit_supported_by_this_contrast": false,
+  "overall_RBF_advantage_or_disadvantage_proven": false,
+  "full_E_G_K_or_paper_accepted": false,
+  "full_A_K_complete": false
+}

@@ -1,0 +1,29 @@
+{
+  "recorded_at": "2026-10-19T07:27:55.048584+00:00",
+  "task_id": "7c9beb09c18e48999fd94e0047c81b74",
+  "task_last_update_observed": "2026-10-19T07:27:13.726000+00:00",
+  "ClearML_last_metric_values": {
+    "cpu_usage": 3.506,
+    "memory_used_gb": 0.77,
+    "memory_free_gb": 221.418,
+    "disk_free_percent": 75.6,
+    "io_read_mbs": 0.0,
+    "io_write_mbs": 0.825,
+    "gpu_0_to_3_utilization": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "metric_sample_timestamp_unavailable": true,
+  "interpretation": [
+    "Task is a CUDA-disabled reference-factor CPU validation; GPU utilization is not a progress measure.",
+    "Inspected local ClearML SDK computes cpu_usage as mean host per-CPU utilization; deployed SDK implementation not independently read back. Do not attribute 3.506 percent to the replay process.",
+    "Last metrics do not identify CPU thread count, SQLite wait time, I/O latency or root cause.",
+    "No evidence here justifies stopping the task or claiming memory exhaustion."
+  ],
+  "next_needed": "Per-phase/process profiling in a separate admitted diagnostic if full timings warrant it; preserve current validation.",
+  "runtime_modified": false,
+  "root_cause_confirmed": false
+}

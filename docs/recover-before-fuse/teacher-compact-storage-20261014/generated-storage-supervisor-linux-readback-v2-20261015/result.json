@@ -1,0 +1,106 @@
+{
+  "status": "completed",
+  "scope": "exact generated supervisor, tiny synthetic job only",
+  "cases": [
+    {
+      "name": "natural",
+      "terminal": {
+        "scientific_acceptance": false,
+        "request_started": true,
+        "status": "container_terminal",
+        "outcome": "container_exited",
+        "container_id": "fa6336aa94bb41a7ec1a8db83371a52d710ce34bbe89c452d8fb7a6b339a8767",
+        "final_state": {
+          "Status": "exited",
+          "Running": false,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 0,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-10-15T09:30:53.190517115Z",
+          "FinishedAt": "2026-10-15T09:30:53.410512223Z"
+        },
+        "guard_PID": 971647,
+        "checked_at": "2026-10-15T09:30:53.431580+00:00"
+      },
+      "admission": {
+        "container_id": "fa6336aa94bb41a7ec1a8db83371a52d710ce34bbe89c452d8fb7a6b339a8767",
+        "client_PID": 971559,
+        "guard_PID": 971647,
+        "deadline_unix": 1792056658.190517,
+        "guard_ready_before_request": true,
+        "scientific_acceptance": false
+      },
+      "output_preserved": true,
+      "resource_contract": {
+        "CPU_affinity": [
+          0
+        ],
+        "CPU_quota": 1,
+        "RAM_bytes": 2147483648,
+        "swap_bytes": 0,
+        "wall_seconds": 5,
+        "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+        "CUDA_disabled": true
+      },
+      "supervisor_returncode": 0
+    },
+    {
+      "name": "timeout",
+      "terminal": {
+        "scientific_acceptance": false,
+        "request_started": true,
+        "status": "container_terminal",
+        "outcome": "deadline_reached",
+        "container_id": "75bd0730f6ea42000bfcc04be2646a4400170bac2772ab990cdbe2b4f51483c4",
+        "final_state": {
+          "Status": "exited",
+          "Running": false,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 0,
+          "ExitCode": 137,
+          "Error": "",
+          "StartedAt": "2026-10-15T09:30:53.512294683Z",
+          "FinishedAt": "2026-10-15T09:30:55.548357304Z"
+        },
+        "guard_PID": 971836,
+        "checked_at": "2026-10-15T09:30:55.581498+00:00"
+      },
+      "admission": {
+        "container_id": "75bd0730f6ea42000bfcc04be2646a4400170bac2772ab990cdbe2b4f51483c4",
+        "client_PID": 971743,
+        "guard_PID": 971836,
+        "deadline_unix": 1792056655.512294,
+        "guard_ready_before_request": true,
+        "scientific_acceptance": false
+      },
+      "output_preserved": true,
+      "resource_contract": {
+        "CPU_affinity": [
+          0
+        ],
+        "CPU_quota": 1,
+        "RAM_bytes": 2147483648,
+        "swap_bytes": 0,
+        "wall_seconds": 2,
+        "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+        "CUDA_disabled": true
+      },
+      "supervisor_returncode": 0
+    }
+  ],
+  "source_pins": {
+    "generated-supervisor.py": "18e89c5e56687ba34af6ac63d07f8c1f42cdd17eb839bbed08beaf0705df786c",
+    "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+    "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b"
+  },
+  "real_inputs_mounted": false,
+  "real_storage_retry_started": false,
+  "scientific_acceptance": false
+}

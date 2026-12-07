@@ -1,0 +1,14 @@
+{
+  "AST_identical_except_receipt_post_replay_assertion": true,
+  "old_assertion": [
+    "if receipt is not None:\n    assert committed == len(selected) and comparison['full_original_factor_row_numeric_parity']"
+  ],
+  "new_assertion": [
+    "if receipt is not None:\n    assert committed == len(selected) and comparison.get('committed_original_factor_rows_numerically_verified', False)"
+  ],
+  "plan_identical_except_bootstrap_hash": true,
+  "runtime_bytes_identical": true,
+  "source_hash_bound": true,
+  "submitted": false,
+  "scientific_acceptance": false
+}

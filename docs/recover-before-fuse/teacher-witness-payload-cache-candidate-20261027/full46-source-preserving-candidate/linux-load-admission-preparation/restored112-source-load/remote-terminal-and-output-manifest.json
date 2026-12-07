@@ -1,0 +1,47 @@
+{
+  "exit_code": 0,
+  "files": {
+    "source-load-admission.json": {
+      "bytes": 2479,
+      "sha256": "ff155071db9bdc35ce0094d24791a3892feea123c1c2470b014fc35eef03b5d5"
+    },
+    "import-0.log": {
+      "bytes": 392,
+      "sha256": "167f4e902cc836db86f95eb25509ecd21b532207827b0fa29feac4654169e366"
+    },
+    "import-1.log": {
+      "bytes": 392,
+      "sha256": "115ba44558595f4ccb3d8624e7a75a5294098c4e125f19234997b10a69ad8d53"
+    },
+    "container.stdout.log": {
+      "bytes": 1602,
+      "sha256": "b0de6b64b63247ec57f3ca1ce55c8e17c75abc480c39dc2c67de782a706f92ee"
+    },
+    "container.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--pull=never",
+    "--gpus",
+    "all",
+    "--network",
+    "none",
+    "--user",
+    "1000:1000",
+    "--env",
+    "PYTHONDONTWRITEBYTECODE=1",
+    "--mount",
+    "type=bind,src=/home/lbin/rbf-teacher-source-load-restored-20261027T1246,dst=/work",
+    "--workdir",
+    "/work",
+    "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "python",
+    "/work/run_112_source_load_only.py"
+  ],
+  "GPU_compute_processes_after": ""
+}

@@ -1,0 +1,118 @@
+{
+  "action_diagnostic_completed": true,
+  "actual_exit": 0,
+  "binding": {
+    "filter_sha256": "263833786c9f4d24c740bdfe764e507707af1409534c94e936ce108c899118cf",
+    "intent": "split-cpu-20261125-first",
+    "prep_sha256": "2cda9819e410447446b148aef68c971b0d25a60394fd0da0c4c7463743fde1c4",
+    "producer_entry_sha256": "cf965f8a26f6effed0359f6d7959a83f0e3ebfe78303c8cc991e9bd824f2d209",
+    "producer_id": "d05b6bfdb6774452bb979dd1afface9b",
+    "producer_receipt_sha256": "9c4de088335d18ae0f67f795799bc0812403302d6a78ba6a600ac3fb33268260",
+    "reader_entry_sha256": "b59b5814c03818a2b37b41d674028e2e6c4bc1292368c80ec5a4bebe6b0d9295",
+    "reader_id": "c76ed6d8104a43959f7c5c2e028f260a",
+    "reader_receipt_sha256": "3b1ba5b89e5e770f14a6ec417e654bf62fe4e3be6c6fef5fe4eed4b255e32477",
+    "stage_receipt_sha256": "dab8604c0128b5a3ecd091d11a0ee3d31a3d2626ea6a37703c1895506167ad70"
+  },
+  "build_id": "947293c63a6947244e5917909de136125fe62b01",
+  "child_started": true,
+  "diagnostic_oracle_sha256": "3ca3dc3a835561fceafdde2f439044101e21921d85fbae99d4e2f857203c5a09",
+  "execution_scope": "four assigned A100 cards in preparation; frozen CPU oracle in sealed child",
+  "final_report": {
+    "action": {
+      "action_domain_not_restricted_to_retained_posterior": true,
+      "actions_outside_retained_classes": 2,
+      "all_selected_actions_raw_support_legal": true,
+      "atol": 1e-08,
+      "bounded_search_gap_and_shared_budget_verified": true,
+      "capacity_undecided_component_decisions": 0,
+      "capacity_undecided_counted_as_optimal": false,
+      "complete_component_searches": 1176,
+      "complete_online_method_accepted": false,
+      "component_decisions": 1182,
+      "database_sha256": "9eb5b4517c3cea4879949540f8d0ae9c59c693cde671c04aa600b15ce914f9e0",
+      "elapsed_seconds": 30.29316357150674,
+      "events": 124,
+      "exact_conditional_Bayes_optimality_claimed_only_when_search_complete": true,
+      "formal_interval_certificate": false,
+      "fresh_selected_state_numeric_admission": false,
+      "full_model_posterior_regret_independently_computed": false,
+      "incomplete_component_searches": 6,
+      "kind": "rbf_independent_conditional_action_search_and_capacity_undecided_scope_v1",
+      "learned_Stage2_complete": false,
+      "max_abs_arithmetic_error": 0.0,
+      "own_selected_state_export_verified": true,
+      "paper_performance_complete": false,
+      "rtol": 1e-08,
+      "shared_action_search_steps": 13906,
+      "true_risk_guarantee": false
+    },
+    "action_diagnostic_completed": true,
+    "database_sha256": "9eb5b4517c3cea4879949540f8d0ae9c59c693cde671c04aa600b15ce914f9e0",
+    "sequence": "0010"
+  },
+  "gpu_preparation": {
+    "assigned_compute_processes": [],
+    "cuda_devices": 4,
+    "gpu_results": [
+      {
+        "name": "NVIDIA A100-PCIE-40GB",
+        "ordinal": 0,
+        "result": 4.0,
+        "uuid": "GPU-4c2f5864-985f-a768-63f4-8e018a8722fb"
+      },
+      {
+        "name": "NVIDIA A100-PCIE-40GB",
+        "ordinal": 1,
+        "result": 9.0,
+        "uuid": "GPU-decfb0b5-3433-6a46-d51f-e3e295928133"
+      },
+      {
+        "name": "NVIDIA A100-PCIE-40GB",
+        "ordinal": 2,
+        "result": 16.0,
+        "uuid": "GPU-fb345e2e-e231-9037-fbd3-ba0218db9997"
+      },
+      {
+        "name": "NVIDIA A100-PCIE-40GB",
+        "ordinal": 3,
+        "result": 25.0,
+        "uuid": "GPU-fca4bf43-c561-4454-5a83-74680cf58784"
+      }
+    ],
+    "phase": "preparation",
+    "physical_uuids": [
+      "GPU-4c2f5864-985f-a768-63f4-8e018a8722fb",
+      "GPU-decfb0b5-3433-6a46-d51f-e3e295928133",
+      "GPU-fb345e2e-e231-9037-fbd3-ba0218db9997",
+      "GPU-fca4bf43-c561-4454-5a83-74680cf58784"
+    ]
+  },
+  "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+  "logs": {
+    "action.stderr": {
+      "bytes": 904,
+      "sha256": "bebba5858d259d4481f9f4e5d529759927e4eea25f8f5d186707c4a1292fcadc"
+    },
+    "action.stdout": {
+      "bytes": 177473,
+      "sha256": "ea96334c03f1444f5fbecf545aa19b0ff6ae89a75c45ccc65370883e0608461e"
+    },
+    "prep.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "prep.stdout": {
+      "bytes": 757,
+      "sha256": "f1fe483d4ef8e3cb1e031b5d6549648779e8b01080084c129e4d9b68190c4f33"
+    }
+  },
+  "normalized_exit": 0,
+  "numerical_acceptance": false,
+  "preparation_exit": 0,
+  "python": "/usr/bin/python3.12",
+  "sequence": "0010",
+  "signal": null,
+  "task_id": "c49fd6ebdc3546639165b7f2473045ee",
+  "version": "Python 3.12.3",
+  "worker": "10.100.34.18-A100:gpu4,5,6,7"
+}

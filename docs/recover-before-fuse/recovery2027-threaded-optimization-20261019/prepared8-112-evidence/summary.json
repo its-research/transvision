@@ -1,0 +1,150 @@
+{
+  "recorded_at": "2026-10-20T01:20:10.612914+00:00",
+  "host": "10.100.35.112",
+  "event_id": "original-paired-train-v1:0002:000730",
+  "event_index": 313,
+  "resume_snapshot": {
+    "events": 313,
+    "database_sha256": "20e072b339fa135fd28f46ec1cde3389d95235078080716cd6723597072edfd3",
+    "expected_prediction_sha256": "135ac6a33923d8a77d0d9473febc293466b3670a006354b2099cf0096e6ceb35",
+    "snapshot_seconds": 2.1216108379885554,
+    "bytes": 935116800,
+    "method": "SQLite backup of read-only transaction; source untouched"
+  },
+  "results": {
+    "event313-prepared8-output": {
+      "passed": true,
+      "events": 1,
+      "resumed_after_events": 313,
+      "includes_event313": true,
+      "event_seconds": 127.06050492916256,
+      "process_CPU_seconds": 126.997741874,
+      "CPU_wall_ratio": 0.9995060380470111,
+      "native_metrics": {
+        "wrappers": 14,
+        "calls": 0,
+        "max_native_workers": 0,
+        "setup_wall_seconds": 0.001161547377705574,
+        "setup_CPU_seconds": 0.0011583749999743986
+      },
+      "database_sha256": "71f5ff9a4d2f7153d6f6ad83261d3556ee8979bd75f792822400faaa11aa5fe1",
+      "full_452_events_qualified": false,
+      "full_scientific_acceptance": false,
+      "native_threads": 8
+    },
+    "event313-indexed8-output": {
+      "passed": true,
+      "events": 1,
+      "resumed_after_events": 313,
+      "includes_event313": true,
+      "event_seconds": 21.576285688206553,
+      "process_CPU_seconds": 17.241537203999997,
+      "CPU_wall_ratio": 0.7990966310491568,
+      "native_metrics": {
+        "wrappers": 14,
+        "calls": 0,
+        "max_native_workers": 0,
+        "setup_wall_seconds": 0.001247079111635685,
+        "setup_CPU_seconds": 0.00105676800000154
+      },
+      "database_sha256": "71f5ff9a4d2f7153d6f6ad83261d3556ee8979bd75f792822400faaa11aa5fe1",
+      "full_452_events_qualified": false,
+      "full_scientific_acceptance": false,
+      "native_threads": 8
+    },
+    "event313-indexed-v2-8-output": {
+      "passed": true,
+      "events": 1,
+      "resumed_after_events": 313,
+      "includes_event313": true,
+      "event_seconds": 20.906188782304525,
+      "process_CPU_seconds": 17.011472675,
+      "CPU_wall_ratio": 0.8137051115408896,
+      "native_metrics": {
+        "wrappers": 14,
+        "calls": 0,
+        "max_native_workers": 0,
+        "setup_wall_seconds": 0.0010620653629302979,
+        "setup_CPU_seconds": 0.001062130999999411
+      },
+      "database_sha256": "71f5ff9a4d2f7153d6f6ad83261d3556ee8979bd75f792822400faaa11aa5fe1",
+      "full_452_events_qualified": false,
+      "full_scientific_acceptance": false,
+      "native_threads": 8
+    }
+  },
+  "parity": "exact prediction bytes and complete audit bytes versus existing original baseline",
+  "CPU_affinity": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "native_threads": 8,
+  "OPENBLAS_NUM_THREADS": 1,
+  "OMP_NUM_THREADS": 1,
+  "event313_native_calls": 0,
+  "event313_action_search_steps": 0,
+  "native_integration_max_workers": 8,
+  "native_equivalence_children_checks": 306,
+  "native_equivalence_invalid_prefix_rejections": 120,
+  "paired_tracker_events_per_version": 24,
+  "query_parity_cases": 395,
+  "controlled_call_benchmark": {
+    "original_adapter": {
+      "setup_seconds": 0.008004851639270782,
+      "call_seconds": 0.022984669543802738,
+      "call_CPU_seconds": 0.03695919099999978,
+      "total_seconds": 0.031041651032865047
+    },
+    "prepared_v1": {
+      "setup_seconds": 0.01025458425283432,
+      "call_seconds": 0.01454581506550312,
+      "call_CPU_seconds": 0.028511065000000002,
+      "total_seconds": 0.025781732983887196
+    },
+    "prepared_v2": {
+      "setup_seconds": 0.006056515499949455,
+      "call_seconds": 0.014070242643356323,
+      "call_CPU_seconds": 0.02795252700000006,
+      "total_seconds": 0.026312359608709812
+    }
+  },
+  "controlled_call_native_median_CPU_wall": 5.17819101289006,
+  "limitation": "event313 did not execute native children search; speedup is from serial work reduction. Resumed event test is not full-cohort acceptance. Benchmarks ran with other preserved tasks on host.",
+  "source_sha256": {
+    "incremental_projection_candidate.py": "c5a9e45590c5215f9509dbbc9187f444cec4fa0c9374e3d56c281f02cc0837db",
+    "indexed_observation_slots_candidate.py": "d4c7b75b6d214324e3c5897888e6b4331efee010f950448663f9558c5c627704",
+    "prepared_threaded_factors_candidate.py": "76eccc981db7450395fe01529b49dbf9e4ff2f848cbc72779804bf2e014f466a",
+    "prepared_threaded_factors_v2_candidate.py": "ed453db6fc90f18368202ece3799404f05fbbd3663239c59542741079e9b7aa6",
+    "replay_event313_indexed_v2_8thread.py": "66deb7b81dc1c469d5fe4db6dc051ee29b590714f651505d32432d7976c1711c",
+    "test_prepared_native_equivalence_v2.py": "50cdae9fee8a3dd3767e40d660f271ebd18726550b90d9b60818ca43845cf95d",
+    "validate_indexed_runtime_v2.py": "55c54455753e3e8af02e4a28ef0da642168d6eb642e7851da1e7a3177b9c2491",
+    "compare_prepared_versions.py": "938d7415d2f57f5e9a75f81e649cfef2a873d190a197ca31e7c49e41286d9722"
+  },
+  "evidence_sha256": {
+    "indexed-v2-validation/runtime-validation.json": "f40df6f1b1709abc3c7feafe1fae6e5f686fec75270fc9de10176c560fbe742b",
+    "output/prepared-comparison.json": "e49537db34383f3437d778f0c5f94505303e45c2dc1f924a93e863bc0796f9b6",
+    "output/prepared-multicore-scaling.json": "af1f06f874177e0fefcc04457497e17ebf7219635270bd177474cfd46c11eff0",
+    "event313-prepared8-output/profile.raw": "39aebcebf05e779355e87f135eb73882f9646a46ab7d073a9078a098128c82f6",
+    "event313-prepared8-output/result.json": "7ba779f7e9bde83f68ba4f6da87bb96d544739fa32b4da03596ada5472f55a20",
+    "event313-prepared8-output/thread-cpu-sample.json": "7101138b72489f41fd890db8c6621c7583520b226848c5dce2078e6ef6c13803",
+    "event313-sealed/receipt.json": "aefcdc3e6b704193d0b0dd2fd4836c35b5890d044e1c3b45d615bb30427feb35",
+    "indexed-validation/indexed-query-validation.json": "5e8d7245d20f7fb606412b52ee16dce0a1e7d9f21ead688c430a3d08263b62c8",
+    "indexed-validation/runtime-validation.json": "f40df6f1b1709abc3c7feafe1fae6e5f686fec75270fc9de10176c560fbe742b",
+    "event313-indexed8-output/result.json": "2efc570a1f3418f52587fcbb57933c48c841a65353b97f494b4e06d7f22ee44b",
+    "event313-indexed-v2-8-output/result.json": "db8cf783417dd50a7185d1467a05d1b1944d27e7415c2a9e4175cbf1052c5d53",
+    "event313-indexed-v2-8-output/native-equivalence.json": "e6690d0adad891f59bd5f38670167e2d71178932e1ea3d9c016dc2e64f3207be"
+  }
+}

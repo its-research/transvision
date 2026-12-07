@@ -1,0 +1,103 @@
+{
+  "at": "2026-11-02T07:27:17.946053+08:00",
+  "kind": "MHT_legacy_contract_current_model_identity_gap_static_source_audit",
+  "source_pins": {
+    "audit_full_mht_validation_linux_l40.py": {
+      "bytes": 13011,
+      "sha256": "3dba339fd3d6e67bc9162657544dc382d3745ceffe799cd9fd3d61f97b924fb9"
+    },
+    "audit_full_mht_validation.py": {
+      "bytes": 12975,
+      "sha256": "1a956508bfa4e6a0818eafe73d16e35775a0eed745a726559e72630b63335fe8"
+    },
+    "current-six-model-registry-and-limits.json": {
+      "bytes": 24869,
+      "sha256": "44ee9ccaa7afdd2703e4bc5a458b4c51903e419cdb40c3cb486b38757fc69200"
+    },
+    "current-model-seen-val-existing-receipt-join.json": {
+      "bytes": 7527,
+      "sha256": "d376b79afcaffcb05b92104d5cf0fdd64d6ab43bc7b28b29d9e1ad0c4a0124b7"
+    }
+  },
+  "three_seed_checkpoint_identity_comparison": [
+    {
+      "seed": 1337,
+      "old_linux_MHT_pinned_checkpoint": "70609d3a7bf330d0d56b92150d0f97db511dfe4545c07cc193e993d0b77a0e96",
+      "current_checkpoint": "ac5d41d918ff20d4779e3bbcdac37b203bcbfa9c779c53b8b67f222f98fe8dc4",
+      "current_model": "17d56a5bf106c950a924d546cecc71fc882c8d0153d683ba0df6a8d8adbe3d6e",
+      "same_pinned_checkpoint": false
+    },
+    {
+      "seed": 2027,
+      "old_linux_MHT_pinned_checkpoint": "0d0289fc153ea66b5e022c4cc1dd02f1d4f0e552599a9d4f01e924e5dda0a33f",
+      "current_checkpoint": "d8e0232501883401c70e66b3742ea1a1630f1405ed6faa28e800afbdabe84a3c",
+      "current_model": "026e46047d8c92d2fccbbcc9017ba362f7047cbe40b88ec85b91a9ac15d113b6",
+      "same_pinned_checkpoint": false
+    },
+    {
+      "seed": 3407,
+      "old_linux_MHT_pinned_checkpoint": "96d1db472bef678112de2187046c7d8002df35bfe0dfeb153c746948d59f5a36",
+      "current_checkpoint": "9b47bf45f5795b6c7b7a0f0f7e58184a4a88745e055e9e8f473129bafcdf2bab",
+      "current_model": "e72a2ac4cce3c9fb56cd2f667c99da937b5fb2092a4a063683c58d94eedccf29",
+      "same_pinned_checkpoint": false
+    }
+  ],
+  "legacy_linux_contract": {
+    "CACHE_SHA": "66c58025bd79ea674ff676f1df8d76e7812c8b1d2b62bc54e8de3ced0bc3aca8",
+    "SCHEDULE_SHA": "2c8999ecbe2ab98bedf13ba2da4b22bd6167eca07b368a99db148abf36de982a",
+    "CONFIG_SHA": "80df622ed0671807f8102bb907c0bb53360991038870b7f3dac066c2f2201f7f",
+    "CHECKPOINTS": {
+      "1337": "70609d3a7bf330d0d56b92150d0f97db511dfe4545c07cc193e993d0b77a0e96",
+      "2027": "0d0289fc153ea66b5e022c4cc1dd02f1d4f0e552599a9d4f01e924e5dda0a33f",
+      "3407": "96d1db472bef678112de2187046c7d8002df35bfe0dfeb153c746948d59f5a36"
+    },
+    "RUNTIME": {
+      "device": "cpu",
+      "numpy": "1.26.4",
+      "torch": "2.6.0+cu124",
+      "scipy": "1.14.1",
+      "sqlite_version": "3.45.1",
+      "assignment_binary_sha256": "bb5e2231cdf4381bc3e141e956e37e8ee74902f308f5dca5db458abdd06edb26",
+      "torch_threads": 1,
+      "torch_interop_threads": 1,
+      "exclusive_host": false,
+      "same_latency_or_memory_verified": false
+    }
+  },
+  "legacy_mac_contract": {
+    "CACHE_SHA": "66c58025bd79ea674ff676f1df8d76e7812c8b1d2b62bc54e8de3ced0bc3aca8",
+    "SCHEDULE_SHA": "2c8999ecbe2ab98bedf13ba2da4b22bd6167eca07b368a99db148abf36de982a",
+    "CONFIG_SHA": "80df622ed0671807f8102bb907c0bb53360991038870b7f3dac066c2f2201f7f",
+    "CHECKPOINTS": {
+      "1337": "70609d3a7bf330d0d56b92150d0f97db511dfe4545c07cc193e993d0b77a0e96",
+      "2027": "0d0289fc153ea66b5e022c4cc1dd02f1d4f0e552599a9d4f01e924e5dda0a33f",
+      "3407": "96d1db472bef678112de2187046c7d8002df35bfe0dfeb153c746948d59f5a36"
+    },
+    "RUNTIME": {
+      "device": "cpu",
+      "numpy": "1.26.4",
+      "torch": "2.9.1",
+      "scipy": "1.14.1",
+      "sqlite_version": "3.53.1",
+      "assignment_binary_sha256": "07c029807c038caa9d5637170a99c02165d666c7e55c561f630199e64a6d2b2b",
+      "torch_threads": 1,
+      "torch_interop_threads": 1,
+      "exclusive_host": false,
+      "same_latency_or_memory_verified": false
+    }
+  },
+  "existing_checkpoint_byte_bridge_to_old_MHT_not_proved": true,
+  "weight_numeric_inequality_not_inferred_from_checkpoint_metadata_difference": true,
+  "old_MHT_results_not_promoted_to_current_same_input_comparison": true,
+  "new_MHT_production_started": false,
+  "runtime_probe_started": false,
+  "source_contracts_modified": false,
+  "Mac_computation": false,
+  "new_GPU_disabling_or_resource_caps": false,
+  "next": [
+    "Retain historical MHT contract/results",
+    "Prepare current-model/cache/schedule contract and independent checks without changing budgets",
+    "Retain Linux full-execution contract decision gate; no silent checkpoint replacement",
+    "I0 train-only freeze before formal I1 same-input/model/hardware/thread/warmup comparison and3 isolated repeats"
+  ]
+}

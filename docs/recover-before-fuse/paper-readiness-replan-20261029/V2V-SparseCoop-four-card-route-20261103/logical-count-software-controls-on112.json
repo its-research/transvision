@@ -1,0 +1,31 @@
+{
+  "exact_full_logical_batch_mean": "9/2",
+  "logical_streams": 8,
+  "physical_rank_target": 4,
+  "collective_calls_per_stream": 3,
+  "rejections": [
+    "unsealed replay",
+    "changed optimizer step",
+    "source change",
+    "count change",
+    "site change",
+    "wrong order",
+    "second seal",
+    "post-seal mutation",
+    "missing logical rank",
+    "different collective count",
+    "duplicate stream",
+    "bool count",
+    "float count",
+    "negative count",
+    "unknown site",
+    "out-of-range physical rank",
+    "extra microstep",
+    "unproven integer accumulation"
+  ],
+  "all_controls_passed": true,
+  "synthetic_only": true,
+  "real_model_forward_or_optimizer_executed": false,
+  "actual_SparseCoop_four_card_qualified": false,
+  "actual_fp16_or_loss_implementation_qualified": false
+}

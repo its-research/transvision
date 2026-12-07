@@ -1,0 +1,69 @@
+{
+  "kind": "fresh_post_resume_execution_gate_audit",
+  "at": "2026-11-01T18:01:05.568030+08:00",
+  "fresh_consecutive_gate_audit": 3,
+  "previous_audit": "docs/recover-before-fuse/paper-readiness-replan-20261029/post-resume-gate-audit-02-20261101.json",
+  "all_three_specific_retry_permissions_still_pending": true,
+  "teacher_task_id": "18abed2123c14d63ac411ec7ea6ba611",
+  "teacher_status": "in_progress",
+  "teacher_registered_quartets": [
+    "0001",
+    "0004",
+    "0005",
+    "0008",
+    "0010",
+    "0016",
+    "0018",
+    "0022",
+    "0023",
+    "0025",
+    "0030",
+    "0032"
+  ],
+  "new_quartets": [],
+  "A100_workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "last_activity_time": "2026-11-01T10:01:00.270982+00:00",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 86,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 355826000
+      },
+      "queue": {
+        "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+        "name": "GPU8-A100",
+        "next_task": {
+          "id": "fdd46a65496440d592918546c23cd2c3",
+          "name": "ebike-fisheye-det-960-non-matmul-20261027"
+        },
+        "num_tasks": 1
+      }
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_activity_time": "2026-11-01T10:00:56.100963+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_activity_time": "2026-11-01T10:00:39.150118+00:00",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 93,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 444033000
+      },
+      "queue": {
+        "id": "9350f33af13a448da8339eb7bea52fdf",
+        "name": "GPU4-A100",
+        "num_tasks": 0
+      }
+    }
+  ],
+  "mainforest_resource_gate_still_unmet": true,
+  "same_required_human_authority_impasse_revalidated": true,
+  "live_remote_tasks_not_stopped_or_restarted": true,
+  "original46_five_reader_and694_file_mirror_proofs_preserved": true,
+  "full_A_K_complete": false
+}

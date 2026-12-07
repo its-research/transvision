@@ -1,0 +1,71 @@
+{
+  "checked_at": "2026-10-11T11:05:12.833011+00:00",
+  "author_environment_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-SparseCoop-complete-native-source-20261006T230625589928Z/SparseCoop/author-source/environment.yaml",
+  "author_environment_sha256": "e2870e26d7568f17fccc07f320d53909aea561867a40cff0da3189fe87d15d9c",
+  "author_python": "3.8.20",
+  "author_pip_pins": {
+    "torch": "1.13.0+cu116",
+    "torchvision": "0.14.0+cu116",
+    "mmcv-full": "1.7.1",
+    "mmdet": "2.28.2",
+    "numpy": "1.23.5",
+    "nuscenes-devkit": "1.1.10"
+  },
+  "preserved_receipts_full_SHA_match_now": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-35112-CUDA116-forward-gradient-qualification-20261007T022610163389Z/progress.json",
+      "sha256": "199e87d7919393cd25abd8c606174a84228f800cea0f14db796523d6d60d9bae"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-full-model-CPU-init-resource-observation-resume-20261007T052500372459Z/full-model-CPU-init-result.json",
+      "sha256": "3427ea52dc9177d836330fd1d8120fa94023647bc90671cff4f4c71e740351d5"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-full-model-CPU-init-resource-observation-resume-20261007T052500372459Z/full-model-CPU-process-exit.json",
+      "sha256": "8869ca5e7f3ae989b151917c32f706ea8b83fd8d2ab5fd425117c4860c4e595f"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-INF-only-config-exact-CPU-init-20261007T072925550050Z/independent-three-original-model-CPU-initialization-component-index.json",
+      "sha256": "aa5b6f7e32acf524c2f3ab518eee963179f0968d965d73d1d670220b652f2a34"
+    }
+  ],
+  "bounded_CUDA_operator_receipt": {
+    "source_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-CUDA116-ATen-math-development-headers-v1/native-original-build-and-GPU-v3-20261007T030209828949Z/CPU-receipts/original-native-CUDA116-real-GPU-operator-independent-acceptance.json",
+    "source_sha256": "d90df0499540531a3cca1876d07296c13de50f114f320b1d95f1c0b6b9012044",
+    "GPU": "NVIDIA GeForce RTX 3060",
+    "checks": {
+      "forward": {
+        "scalars": 16,
+        "max_error": 0.0
+      },
+      "feature_gradient": {
+        "scalars": 256,
+        "max_error": 0.0
+      },
+      "location_gradient": {
+        "scalars": 48,
+        "max_error": 0.0
+      },
+      "weight_gradient": {
+        "scalars": 96,
+        "max_error": 0.0
+      }
+    },
+    "frozen_tolerance": 1e-08,
+    "scope": "bounded original operator forward and gradients; not full model camera forward"
+  },
+  "all_three_CPU_initialization_historical_components_available": true,
+  "full_native_camera_model_forward_qualified": false,
+  "training_backward_optimizer_step_qualified": false,
+  "8GPU_distributed_training_qualified": false,
+  "current_remote_environment_verified": false,
+  "failed_probes_preserved": true,
+  "automatic_retry": false,
+  "required_admission_evidence": [
+    "Exact author dependencies and native extension loaded on selected GPU architecture",
+    "Full original camera model forward with actual qualified image/calibration metadata",
+    "Original losses/backward/optimizer step and original 8-GPU distributed contract",
+    "Vehicle trained checkpoint and INF native exports before cooperative training"
+  ],
+  "full_J_qualified": false
+}

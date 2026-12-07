@@ -1,0 +1,43 @@
+{
+  "kind": "rbf_independent_action_capacity_undecided_verifier_software_gate_v1",
+  "checked_at_utc": "2026-10-02T02:07:20.398417+00:00",
+  "sources": {
+    "decoder_capacity.py": "2f05714726a48280f64bdb559a330e1fb3582cf33d58d51ffc7a7a2e82c3d6cc",
+    "check_capacity.py": "ec41992f5aa3156f6ad802b89c2f0d1b6c9a31aa33f6209f98b37dcfd22dc656"
+  },
+  "accepted_software_cases": [
+    "outside_active",
+    "inside_active",
+    "empty_scope"
+  ],
+  "rejected_semantic_mutations": [
+    "false_complete",
+    "false_numeric_certificate",
+    "false_conditional_risk",
+    "false_lower_bound",
+    "false_gap",
+    "nonconservative_risk",
+    "wrong_required_nodes",
+    "wrong_declared_cap",
+    "wrong_fallback",
+    "missing_own_state",
+    "not_undecided",
+    "missing_component_limited",
+    "false_outside",
+    "charged_search",
+    "materialized_action",
+    "duplicate_loss_indices",
+    "nonfinite_weight",
+    "partial_fallback",
+    "same_frame_root_collision",
+    "outside_parent_support",
+    "not_actually_over_capacity"
+  ],
+  "atol": 1e-08,
+  "rtol": 1e-08,
+  "production_imports": false,
+  "production_rerun": false,
+  "real_cohort_admitted": false,
+  "full_Stage2_complete": false,
+  "paper_performance_complete": false
+}

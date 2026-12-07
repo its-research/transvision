@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-10-11T06:33:47.826347+00:00",
+  "input_full_SHA_verified": {
+    "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M3-seed-2027/predictions.jsonl": "c6d7b046b65f45d76197c4a37e2af30f2161844066f0c959b7c2955941a1cc0f",
+    "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/replay/M3-seed-2027/predictions.jsonl": "1d49ed779b1cf8af28a3deb7acdea91775e54b45137f06f08c958fdcebfb7c08"
+  },
+  "frames": 3316,
+  "first_predictions": 107938,
+  "frames_with_non_commit_difference": 2,
+  "difference_counts": {
+    "/predictions/*/mean/*": 2
+  },
+  "maximum_absolute_numeric_errors": {
+    "/predictions/*/mean/*": 4.440892098500626e-16
+  },
+  "first_different_frames": [
+    {
+      "sequence_id": "0003",
+      "frame_id": "000870",
+      "different_leaf_values": 1
+    },
+    {
+      "sequence_id": "0003",
+      "frame_id": "000871",
+      "different_leaf_values": 1
+    }
+  ],
+  "original_strict_failure_preserved": true,
+  "full_original_history_CPU_dispatch_proven": false,
+  "numeric_diagnosis_does_not_override_byte_parity": true,
+  "full_E_acceptance": false,
+  "auditor_source": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/audit_M3_seed2027_full_prediction_difference.py",
+    "sha256": "2ec89017de2fc7d8f338d870d255a6a846b2b9e27ff5b890677c881e59080a36"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "at": "2026-11-01T01:46:27.242283+08:00",
+  "kind": "readonly_frozen_source_log_granularity_diagnosis",
+  "frozen_driver_source": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-capacity-undecided-teacher-full-target-admission-v2-20261002/accept.py",
+  "frozen_driver_SHA_previously_checked_on112": "7811e1b4792a55bd759756777ba48b344c9267f813c90ff57ed1b98e18867e75",
+  "actual_action_reference": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-action-capacity-undecided-v1-20261002/decoder_capacity.py",
+  "action_reference_SHA_previously_checked_on112": "2f05714726a48280f64bdb559a330e1fb3582cf33d58d51ffc7a7a2e82c3d6cc",
+  "driver_order": [
+    "runtime_raw_cache203_context",
+    "structure",
+    "causal",
+    "fresh_state",
+    "action",
+    "targets"
+  ],
+  "action_and_targets_progress_every_completed_events": 25,
+  "expected_events": 124,
+  "no_action124_checkpoint_required_by_frozen_code": true,
+  "targets_initialization_before_first25_event_checkpoint_has_no_progress_record": true,
+  "last_reported_action_checkpoint": 100,
+  "last_reported_action_epoch": 1793468120.4408875,
+  "exact_current_phase_not_proven_by_last_log": true,
+  "spin_vs_useful_computation_not_resolved_by_CPU_only": true,
+  "live_thread_observation": {
+    "at": "2026-11-01T01:42:40.623046+08:00",
+    "cid": "6df35b02d4e69abc70eda246f400688ca1ab4e1a46490eb0455661fdef55bac1",
+    "pid": 481578,
+    "sample_wall_seconds": 5.0011412250460126,
+    "threads": [
+      {
+        "tid": 481578,
+        "CPU_seconds_delta": 5.0,
+        "cpu_ticks": 90310,
+        "start_ticks": 40318839,
+        "state": "R",
+        "name": "python3.12",
+        "wchan": "0"
+      },
+      {
+        "tid": 481616,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 9827,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481617,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 9827,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481618,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 9827,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481619,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 9827,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481620,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 9827,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481621,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 9827,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481622,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 9827,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481623,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 9827,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481624,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 7,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481625,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 6,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481626,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 6,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481627,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 7,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481628,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 7,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481629,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 6,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      },
+      {
+        "tid": 481630,
+        "CPU_seconds_delta": 0.0,
+        "cpu_ticks": 7,
+        "start_ticks": 40319319,
+        "state": "S",
+        "name": "python3.12",
+        "wchan": "futex_do_wait"
+      }
+    ],
+    "kernel_stack": {
+      "readable": false,
+      "reason": "PermissionError; no privilege escalation attempted"
+    },
+    "py_spy_on_PATH": null,
+    "signals_sent": false,
+    "ptrace_attach_called": false,
+    "new_permissions_or_resource_caps": false,
+    "Mac_numeric_or_SHA_work": false
+  },
+  "software_or_runtime_not_modified": true,
+  "Mac_numeric_or_SHA_work": false,
+  "metadata_locally_authored_not_remotely_sealed": true
+}

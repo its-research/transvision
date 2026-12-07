@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-10-14T14:12:20.835954+00:00",
+  "transport_tests": {
+    "command": "python3 -m unittest discover -s docs/recover-before-fuse/teacher-storage-candidate-20261014 -p test_transport.py -v",
+    "passed": 5,
+    "failed": 0,
+    "network": "mocked; no real archives read"
+  },
+  "historical_probe": {
+    "task": "5cad8b74387e4fe0ac021b3685a54200",
+    "status": "completed",
+    "overlay_mount": "/",
+    "total_bytes": 703419777024,
+    "available_bytes_at_probe": 501746020352,
+    "cpu_quota": 1,
+    "memory_bytes": 2147483648,
+    "swap_bytes": 0,
+    "cuda_available": false,
+    "current_capacity_proven": false
+  },
+  "conclusion": "Historical container filesystem mapping exists; fresh route capacity and full uncompressed size still required. Do not use old free space as current admission. No experiment or archive deletion performed."
+}

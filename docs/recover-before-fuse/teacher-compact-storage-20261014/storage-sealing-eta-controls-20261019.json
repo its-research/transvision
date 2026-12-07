@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-10-19T01:19:45.645524+00:00",
+  "kind": "sealing_ETA_local_byte_parity",
+  "controls_passed": 22,
+  "files": {
+    "seal_storage_eta_candidate.py": "fb33327dd6303e444a946925332dd134e81e7767a3625c61b3d547f640617ae8",
+    "test_seal_storage_eta_candidate.py": "785613ecdb41834f517caeb83611a2d75668929ab35505afe6695f19c7780343",
+    "run_virtual_teacher_storage_eta_candidate.py": "0c6ebe2c5dadd3037f150a6ec15a2d976d15658ec49e2f45bbedfdda42d3a771"
+  },
+  "verified": [
+    "gzip output bytes and receipt exactly match frozen sealer for synthetic input",
+    "wrong source SHA rejects before output creation",
+    "byte cap failure retains source and partial output",
+    "corrupt decoded bytes fail full readback"
+  ],
+  "stage_coverage": [
+    "source SHA before",
+    "gzip write",
+    "full decoded readback",
+    "source SHA after",
+    "output SHA"
+  ],
+  "scope": "Local synthetic controls only; not production or Linux resource qualification",
+  "remaining": [
+    "SQLite integrity estimation and unknown-stage policy",
+    "Full-stage coverage audit",
+    "Conditional wall guard",
+    "Full Linux entry controls"
+  ],
+  "deployment_ready": false,
+  "remote_mutation": false,
+  "scientific_acceptance": false
+}

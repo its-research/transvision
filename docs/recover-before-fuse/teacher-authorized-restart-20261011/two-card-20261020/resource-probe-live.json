@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-10-20T14:51:01.452490+00:00",
+  "task_id": "217cfecdacb8451b9dd3d4f8861a461d",
+  "status": "in_progress",
+  "worker": "10.100.35.121-L40S:gpu3,4,5",
+  "last_worker_report": "2026-10-20 14:35:57.234000+00:00",
+  "logs": [
+    {
+      "type": "log",
+      "level": "INFO",
+      "task": "217cfecdacb8451b9dd3d4f8861a461d",
+      "worker": "10.100.35.121-L40S:gpu3,4,5",
+      "msg": "Running Task 217cfecdacb8451b9dd3d4f8861a461d inside docker: gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb arguments: ['--shm-size', '16g', '-e', 'CLEARML_AGENT_FORCE_TASK_INIT=0', '-e', 'CLEARML_FILES_HOST=http://10.100.34.118:8081', '-e', 'NCCL_P2P_DISABLE=1', '-e', 'NVIDIA_DRIVER_CAPABILITIES=compute,utility', '-e', 'NVIDIA_TF32_OVERRIDE=0', '-e', 'TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0', '-e', 'OMP_NUM_THREADS=1', '-e', 'OPENBLAS_NUM_THREADS=1']\n",
+      "timestamp": 1792506956256,
+      "model_event": false,
+      "@timestamp": "2026-10-20T14:35:56.167Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "INFO",
+      "task": "217cfecdacb8451b9dd3d4f8861a461d",
+      "worker": "10.100.35.121-L40S:gpu3,4,5",
+      "msg": "task 217cfecdacb8451b9dd3d4f8861a461d pulled from 8d0f8b54037249eeb0f1cc70cbfe73ab by worker 10.100.35.121-L40S:gpu3,4,5\n",
+      "timestamp": 1792506956170,
+      "model_event": false,
+      "@timestamp": "2026-10-20T14:35:56.081Z",
+      "metric": "",
+      "variant": ""
+    }
+  ],
+  "scientific_acceptance": false
+}

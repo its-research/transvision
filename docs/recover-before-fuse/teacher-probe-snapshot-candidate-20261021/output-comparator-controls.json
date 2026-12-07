@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "measured_encoding_time_may_differ_with_both_chains_valid",
+    "target_difference_not_hidden_by_tolerance_or_timing_filter",
+    "unlisted_timing_like_field_not_ignored",
+    "changed_action_rejected",
+    "broken_original_audit_chain_rejected",
+    "missing_event_rejected",
+    "negative_timing_rejected",
+    "terminal_audit_hash_checked_before_state_comparison",
+    "incorrect_terminal_audit_hash_rejected",
+    "SQL_factor_difference_rejected",
+    "missing_witness_rejected"
+  ],
+  "passed": 11,
+  "comparator_sha256": "806a7a818027ef15c1bc89940de0da0657c1db0008d42b1dbf0f672075325007",
+  "scope": "synthetic comparison/storage controls; no scientific execution",
+  "real_event_comparison_executed": false,
+  "teacher_modified": false,
+  "post_test_change": "Added main-entry requirements for matching sequence identity, nonempty real teacher targets, witness references and positive probe execution count. Tested helper functions unchanged.",
+  "current_comparator_sha256": "9406c765c36d116c6380985df87c06518a00b69c1f3c1a3478f7f0f1b6e71cd8"
+}

@@ -1,0 +1,92 @@
+{
+  "at": "2026-10-31T13:57:58.122628+08:00",
+  "contract": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-fixed-output-GT-geometry-preparation-20261031/execution-contract.json",
+    "bytes": 2951,
+    "sha256": "7b96bc0d62a8f8751d8a401eb153fbb2af3a0b203c503280d4ae10faf35d46d0"
+  },
+  "authorization": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-fixed-output-GT-geometry-preparation-20261031/direct-human-fixed-output-GT-geometry-once-approval.json",
+    "bytes": 1321,
+    "sha256": "5f9a20a188c16f5f7ce43602ac57390f37ddcf62598058e40570f9d4412e7694"
+  },
+  "baseline_legacy_parity_passed_before_control": true,
+  "original_source_members": {
+    "GT": {
+      "member": "V2X-Seq-SPD/cooperative/label/014589.json",
+      "bytes": 10451,
+      "sha256": "ba89eae2ae2766b2983fe1fd813947cc727c626f51e2597fad85bfe809ab4835"
+    },
+    "lidar": {
+      "member": "V2X-Seq-SPD/vehicle-side/calib/lidar_to_novatel/014589.json",
+      "bytes": 425,
+      "sha256": "7363f133be1ae91a7e7c8fa24bad4f70243d4157f1e3a3120b289c69ca766a9a"
+    },
+    "world": {
+      "member": "V2X-Seq-SPD/vehicle-side/calib/novatel_to_world/014589.json",
+      "bytes": 296,
+      "sha256": "e0d13dede145349b75f46801e4f6cb8ba8acdd92ed76a11863593063bfc6b7cd"
+    }
+  },
+  "baseline_summary": {
+    "ROI_prediction_count": 8,
+    "ROI_GT_count": 3,
+    "distance_sum_m": 0.6535874381345048,
+    "unmatched_predictions": [
+      "0080:01412dbbbd106b37a817c099",
+      "0080:4f946e1517a89950805f75dc",
+      "0080:604c36cbdc085bae024565ac",
+      "0080:605f6932deb0904d5fb120ec",
+      "0080:a6718764144e295612bed0fa",
+      "0080:a8f555d857f496e8c2eec6ec",
+      "0080:d5c7a5d0f581f785de19eba9"
+    ],
+    "unmatched_GT": [
+      "006250",
+      "006251"
+    ]
+  },
+  "control_summary": {
+    "ROI_prediction_count": 8,
+    "ROI_GT_count": 3,
+    "distance_sum_m": 0.6535874381345048,
+    "unmatched_predictions": [
+      "0080:01412dbbbd106b37a817c099",
+      "0080:4f946e1517a89950805f75dc",
+      "0080:604c36cbdc085bae024565ac",
+      "0080:605f6932deb0904d5fb120ec",
+      "0080:a6718764144e295612bed0fa",
+      "0080:a8f555d857f496e8c2eec6ec",
+      "0080:d5c7a5d0f581f785de19eba9"
+    ],
+    "unmatched_GT": [
+      "006250",
+      "006251"
+    ]
+  },
+  "baseline_match_count": 1,
+  "control_match_count": 1,
+  "same_match_identity_pairs": true,
+  "changed_output_tracks_ROI": {
+    "0080:cb07ed9ee0ab59a1a889c570": {
+      "baseline": {
+        "track_id": "0080:cb07ed9ee0ab59a1a889c570",
+        "class_label": "car",
+        "ego_XY_distance_m": 61.083964830345906,
+        "in_legacy_car50m_ROI": false
+      },
+      "control": {
+        "track_id": "0080:cb07ed9ee0ab59a1a889c570",
+        "class_label": "car",
+        "ego_XY_distance_m": 61.083711386459214,
+        "in_legacy_car50m_ROI": false
+      }
+    }
+  },
+  "legacy_raw_Car_Truck_Van_Bus50m_and_XY2m_diagnostic_only": true,
+  "official_native_metrics_or_velocity_truth_or_identity_recovery_gain_proven": false,
+  "formal_full_F_H_I_K_A_K_accepted": false,
+  "new_search_state_model_or_full_sequence_execution": false,
+  "wall_seconds": 2.028132250001363,
+  "CPU_seconds": 0.8792819999999999
+}

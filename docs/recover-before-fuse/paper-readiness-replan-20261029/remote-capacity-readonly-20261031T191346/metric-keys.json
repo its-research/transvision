@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "id": "2907354a481a4d2e817b450aea1374ca",
+    "trx": "2907354a481a4d2e817b450aea1374ca",
+    "endpoint": {
+      "name": "workers.get_metric_keys",
+      "requested_version": "2.35",
+      "actual_version": "2.4"
+    },
+    "result_code": 200,
+    "result_subcode": 0,
+    "result_msg": "OK",
+    "error_stack": null,
+    "error_data": {}
+  },
+  "data": {
+    "categories": [
+      {
+        "metric_keys": [
+          "gpu_memory_free",
+          "gpu_memory_used",
+          "gpu_temperature",
+          "gpu_usage"
+        ],
+        "name": "gpu"
+      },
+      {
+        "metric_keys": [
+          "disk_free_home",
+          "disk_write",
+          "disk_read"
+        ],
+        "name": "disk"
+      },
+      {
+        "metric_keys": [
+          "cpu_temperature",
+          "cpu_usage"
+        ],
+        "name": "cpu"
+      },
+      {
+        "metric_keys": [
+          "memory_free",
+          "memory_used"
+        ],
+        "name": "memory"
+      },
+      {
+        "metric_keys": [
+          "network_tx",
+          "network_rx"
+        ],
+        "name": "network"
+      }
+    ]
+  }
+}

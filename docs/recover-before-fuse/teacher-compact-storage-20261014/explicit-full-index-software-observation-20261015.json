@@ -1,0 +1,44 @@
+{
+  "scope": "synthetic software IO-pattern comparison; oneMiB compressed cache intentionally smaller than deployed64MiB; not real-archive or hardware-cost qualification",
+  "compressed_bytes": 51245544,
+  "decoded_bytes": 201328640,
+  "full_decoded_file_created": false,
+  "variants": [
+    {
+      "variant": "buffered_decode_loop",
+      "index_input_read_bytes": 116418709,
+      "index_range_fetch_bytes": 119133624,
+      "index": {
+        "decoded_archive_bytes": 201328640,
+        "index_points": 13,
+        "index_spacing_bytes": 16777216,
+        "decoder_buffer_bytes": 67108864,
+        "compressed_read_buffer_bytes": 1048576,
+        "whole_process_memory_qualified": false
+      },
+      "post_index_random_reads_match": true,
+      "elapsed_seconds_including_random_reads": 0.15844158400432207
+    },
+    {
+      "variant": "native_full_index",
+      "index_input_read_bytes": 51245544,
+      "index_range_fetch_bytes": 51245544,
+      "index": {
+        "decoded_archive_bytes": 201328640,
+        "index_points": 13,
+        "index_spacing_bytes": 16777216,
+        "decoder_buffer_bytes": 67108864,
+        "CRC_checks_enabled": true,
+        "automatic_index_rebuild_disabled": true,
+        "completed_scan_binding_sha256": "2515c6d4ff1254bda609c5ead1be4e7e36d3c71c5409280bef8213630dda53a6",
+        "whole_process_memory_qualified": false,
+        "real_large_SQLite_qualified": false
+      },
+      "post_index_random_reads_match": true,
+      "elapsed_seconds_including_random_reads": 0.06853200000477955
+    }
+  ],
+  "candidate_sha256": "3e6bd386c7bd38cbe7e0412339187b3aa9331dc6e8c26a4ecfaca5a95df66763",
+  "scientific_acceptance": false,
+  "running_jobs_changed": false
+}

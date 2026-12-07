@@ -1,0 +1,65 @@
+{
+  "at": "2026-10-30T16:35:36.738318+08:00",
+  "package": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/zero-copy-batch-digest-candidate-20261030/linux-pair-control/frozen-pipeline-boundary-candidate.tar",
+  "name": "frozen-pipeline-boundary-candidate",
+  "bytes": 81920,
+  "sha256": "85998d0b47cf23b08328e2ca48a902c52ddde4a56ec3164649d8561627a02511",
+  "members": {
+    "lossless_image_loader.py": {
+      "bytes": 7079,
+      "sha256": "00cfb4ab78ac3a63dad186bcdbca15d8760b2bcb5258ef76d9c735389b45b4c4"
+    },
+    "compare_frozen_pipeline_boundary.py": {
+      "bytes": 11860,
+      "sha256": "dcbdce55ee5e1929eec304566b1e752ae0c1f4b2a25089438a275b8e0c3ab40d"
+    },
+    "frozen_original_boundary.py": {
+      "bytes": 11372,
+      "sha256": "365c31f2f514505f466f9f888ac28039f3f2f39404cb9ad4e953f6c8db23d953"
+    },
+    "pair-source-pins.json": {
+      "bytes": 563,
+      "sha256": "a62f4114837073b3700c3d1fa5b1cab4c3a3cf4ecf251c49b8b1d89f30976ba3"
+    },
+    "run_frozen_and_zero_copy_pair.py": {
+      "bytes": 3523,
+      "sha256": "35ee5f165ba09550af7ad89e6592269b794774dbef2f8fa5b5d7a2fb6a8b2059"
+    },
+    "execution-plan.json": {
+      "bytes": 31929,
+      "sha256": "eb1b14fe46aa99e7696e9fbfe1832fc00cb5b0a6ce1edc3ba6a0440000eb2c62"
+    }
+  },
+  "bootstrap": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/zero-copy-batch-digest-candidate-20261030/linux-pair-control/boundary-only-clearml-bootstrap.py",
+  "bootstrap_sha256": "2150689f358a7aed0e62768ed951ee3aec2eed112cb771c0359ce429b015eedf",
+  "entry": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/zero-copy-batch-digest-candidate-20261030/linux-pair-control/run_frozen_and_zero_copy_pair.py",
+    "bytes": 3523,
+    "sha256": "35ee5f165ba09550af7ad89e6592269b794774dbef2f8fa5b5d7a2fb6a8b2059"
+  },
+  "original_successful_control_bootstrap": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/boundary-only-clearml-bootstrap.py",
+    "bytes": 64478,
+    "sha256": "4ab0628d3be758731367d63484ad190f8dacccf24019a66a1d1774acae55d865"
+  },
+  "source_pins": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/zero-copy-batch-digest-candidate-20261030/linux-pair-control/pair-source-pins.json",
+    "bytes": 563,
+    "sha256": "a62f4114837073b3700c3d1fa5b1cab4c3a3cf4ecf251c49b8b1d89f30976ba3"
+  },
+  "independent_original_digest_source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/zero-copy-batch-digest-candidate-20261030/linux-pair-control/frozen_original_boundary.py",
+    "bytes": 11372,
+    "sha256": "365c31f2f514505f466f9f888ac28039f3f2f39404cb9ad4e953f6c8db23d953"
+  },
+  "full_tar_and_all_member_SHA_readback_passed": true,
+  "scope": "OriginalLinux64batches384samples;256original/candidate fingerprints including192completebatch comparisons;not model or192worker memory qualification",
+  "fresh_three_worker_and_empty_queues_gate_preserved": true,
+  "original_resource_runtime_input_gates_preserved": true,
+  "no_model_or_optimizer_launch": true,
+  "publication_and_CPU_pair_once_authority_required": true,
+  "published": false,
+  "submitted": false,
+  "OOM_fixed": false,
+  "full_training_admitted": false
+}

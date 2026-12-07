@@ -1,0 +1,87 @@
+{
+  "at": "2026-10-27T02:16:11.598872+08:00",
+  "remote_tasks": [
+    {
+      "task": "8e05134bd9fa4b3a88b6e0217b803be2",
+      "status": "in_progress",
+      "artifacts": [
+        "complete-unit-resource",
+        "nominal-original-path-readback",
+        "original-row-device-0",
+        "original-row-device-1",
+        "original-row-device-2",
+        "original-row-device-3",
+        "runtime-admission-result"
+      ],
+      "progress": [
+        {
+          "phase": "complete_original_sequence_running",
+          "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_1",
+          "wall_seconds": 1351.0816739033908,
+          "process_CPU_seconds": 1349.85,
+          "output_bytes": 116083120
+        }
+      ]
+    },
+    {
+      "task": "cf529ba944c04448bb371e1b45a98a7c",
+      "status": "in_progress",
+      "artifacts": [
+        "resource-admission"
+      ],
+      "progress": [
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0000",
+          "wall_seconds": 14760.158782141749,
+          "CPU_seconds": 14759.130000000001
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0004",
+          "wall_seconds": 14760.153420880903,
+          "CPU_seconds": 14757.52
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0001",
+          "wall_seconds": 14760.31117079826,
+          "CPU_seconds": 14757.94
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0002",
+          "wall_seconds": 14700.159868264105,
+          "CPU_seconds": 14698.630000000001
+        }
+      ]
+    }
+  ],
+  "local_state_check": {
+    "session_id": 42915,
+    "process": [
+      [
+        "66103",
+        "32:56",
+        "218:29.54",
+        "893.5"
+      ]
+    ],
+    "progress": {
+      "kind": "fresh_state",
+      "progress": {
+        "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_0",
+        "component": 233,
+        "states": 75896,
+        "events": 0,
+        "predictions": 0,
+        "max_abs_error": 1.0545342377099587e-11
+      }
+    },
+    "summary_exists": false
+  },
+  "accepted_V2V_units": 3,
+  "full81_accepted": false,
+  "teacher_modified": false,
+  "original_goal_fully_achieved": false
+}

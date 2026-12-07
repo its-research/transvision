@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "type": "log",
+      "level": "INFO",
+      "task": "125a90b87bf64b30b384facd782c6dea",
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "msg": "task 125a90b87bf64b30b384facd782c6dea pulled from a42b106a00ce4ac09a42454df7541e89 by worker 10.100.34.27-3090:gpu4,5,6,7\n",
+      "timestamp": 1795939385055,
+      "model_event": false,
+      "@timestamp": "2026-11-29T07:56:14.513Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "INFO",
+      "task": "125a90b87bf64b30b384facd782c6dea",
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "msg": "Running Task 125a90b87bf64b30b384facd782c6dea inside docker: gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb arguments: ['-e', 'CLEARML_AGENT_FORCE_TASK_INIT=0', '-e', 'CLEARML_FILES_HOST=http://10.100.34.118:8081', '-e', 'NVIDIA_DRIVER_CAPABILITIES=compute,utility']\n",
+      "timestamp": 1795939385149,
+      "model_event": false,
+      "@timestamp": "2026-11-29T07:56:14.607Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "INFO",
+      "task": "125a90b87bf64b30b384facd782c6dea",
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "msg": "Executing: ['docker', 'run', '-t', '--gpus', '\"device=4,5,6,7\"', '--shm-size', '96g', '-v', '/opt/clearml_ssh:/root/.ssh:ro', '--add-host', 'gitcenter.aipark.com:10.100.34.111', '--add-host', 'minio.zhht.ai.com:10.100.34.118', '-e', 'CLEARML_AGENT_FORCE_TASK_INIT=0', '-e', 'CLEARML_FILES_HOST=http://10.100.34.118:8081', '-e', 'NVIDIA_DRIVER_CAPABILITIES=compute,utility', '-l', 'clearml-worker-id=10.100.34.27-3090:gpu4,5,6,7', '-l', 'clearml-parent-worker-id=10.100.34.27-3090:gpu4,5,6,7', '-e', 'CLEARML_WORKER_ID=10.100.34.27-3090:gpu4,5,6,7', '-e', 'CLEARML_DOCKER_IMAGE=gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb', '-e', 'CLEARML_TASK_ID=125a90b87bf64b30b384facd782c6dea', '-v', '/home/yangping/.gitconfig:/.ssh.git/.gitconfig', '-v', '/tmp/.clearml_agent.jh2gmn3e.cfg:/tmp/clearml.conf', '-e', 'CLEARML_CONFIG_FILE=/tmp/clearml.conf', '-v', '/tmp/clearml_agent.ssh.3pbeqhl4:/.ssh', '-v', '/home/yangping/.clearml/apt-cache:/var/cache/apt/archives', '-v', '/home/yangping/.clearml/pip-cache:/root/.cache/pip', '-v', '/home/yangping/.clearml/pip-download-cache:/root/.clearml/pip-download-cache', '-v', '/ssd/.clearml/cache:/clearml_agent_cache', '-v', '/home/yangping/.clearml/vcs-cache:/root/.clearml/vcs-cache', '-v', '/home/yangping/.clearml/venvs-cache:/root/.clearml/venvs-cache', '--rm', 'gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb', 'bash', '-c', 'echo \\'Binary::apt::APT::Keep-Downloaded-Packages \"true\";\\' > /etc/apt/apt.conf.d/docker-clean ; chown -R $(whoami) $HOME/.cache/pip ; export DEBIAN_FRONTEND=noninteractive ; export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL\" ; cp -Rf /.ssh -T ~/.ssh ; cp -Rf /.ssh.git -T ~/ ; [ ! -z $(which git 2> /dev/null || command -v git) ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL git\" ; declare LOCAL_PYTHON ; [ ! -z $LOCAL_PYTHON ] || for i in {20..5}; do (which python3.$i 2> /dev/null || command -v python3.$i) && python3.$i -m pip --version && export LOCAL_PYTHON=$(which python3.$i 2> /dev/null || command -v python3.$i) && break ; done ; [ ! -z $LOCAL_PYTHON ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL python3-pip\" ; [ -z \"$CLEARML_APT_INSTALL\" ] || (apt-get update -y ; apt-get install -y $CLEARML_APT_INSTALL) || (dnf install -y $CLEARML_APT_INSTALL) ; rm -f /usr/lib/python3.*/EXTERNALLY-MANAGED ; [ ! -z $LOCAL_PYTHON ] || export LOCAL_PYTHON=python3 ; $LOCAL_PYTHON -m pip --version > /dev/null || export LOCAL_PYTHON=$(PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin command -v python3) ; $LOCAL_PYTHON -m pip install -U \"pip==25.0.1 ; python_version >= \\'3.12\\'\" ; $LOCAL_PYTHON -m pip install -U clearml-agent ; cp /tmp/clearml.conf ~/default_clearml.conf ; NVIDIA_VISIBLE_DEVICES=all $LOCAL_PYTHON -u -m clearml_agent execute --disable-monitoring  --id 125a90b87bf64b30b384facd782c6dea']\n",
+      "timestamp": 1795939385219,
+      "model_event": false,
+      "@timestamp": "2026-11-29T07:56:14.677Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "125a90b87bf64b30b384facd782c6dea",
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "msg": "docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: error running hook #0: error running hook: exit status 1, stdout: , stderr: Auto-detected mode as 'legacy'\nnvidia-container-cli: detection error: nvml error: unknown error: unknown.\n",
+      "timestamp": 1795939390280,
+      "model_event": false,
+      "@timestamp": "2026-11-29T07:56:19.737Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "125a90b87bf64b30b384facd782c6dea",
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "msg": "Process failed, exit code 125",
+      "timestamp": 1795939390335,
+      "model_event": false,
+      "@timestamp": "2026-11-29T07:56:19.794Z",
+      "metric": "",
+      "variant": ""
+    }
+  ],
+  "returned": 5,
+  "total": 5
+}

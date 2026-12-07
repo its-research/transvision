@@ -1,0 +1,41 @@
+{
+  "at": "2026-10-27T05:39:25.992630+08:00",
+  "full_file_SHA_readback": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/source-pins.json",
+      "bytes": 643,
+      "sha256": "32ff622ab1f40b2a036f2a3036d5f2f399acd22e1723ad0c18e1f5addadb7978"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/original_pose_attestation.py",
+      "bytes": 4314,
+      "sha256": "e448da579d51af8800358f2c065ad6ca17f5b1607951236c575eafd98367136c"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/check_original_pose_attestation_once.py",
+      "bytes": 4288,
+      "sha256": "49190cfa32f4f4e46b3de5aad7d95770c3f3c3756c8b73b5a2a189ca19c6c06b"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/source-attestation-controls-once.json",
+      "bytes": 2650,
+      "sha256": "05b35c93a9560c18c707d50fa7dd6f8a16277fcc9333620e203f9ec230d973f2"
+    }
+  ],
+  "records": 1993,
+  "inverse_identity_max_abs_error": 1.8189894035458565e-12,
+  "original_matrix_values_exact": true,
+  "negative_cases_rejected": 9,
+  "unchanged_generic_rigid_failures": 354,
+  "generic_rigid_transform_function_and_1e6_check_unchanged": true,
+  "candidate_semantics": "Explicit exact-original-source inverse attestation only. It does not reclassify original nonorthonormal matrices as proper rigid matrices, alter values, or grant metric input admission.",
+  "native_conversion_or_metrics_run": false,
+  "complete_native_input_admitted": false,
+  "existing_G_pose_gate_still_open": true,
+  "next_required": [
+    "Source-bound fixed-author-geometry equivalence controls for any explicitly named original-matrix conversion path",
+    "Explicitly review/source-qualify that distinct representation contract before converter integration; no silent substitution for current rigid_transform",
+    "Complete9sequence/1993frame qualified predictions and independent native metric readback for each frozen cohort"
+  ],
+  "full_G_K_A_K_complete": false
+}

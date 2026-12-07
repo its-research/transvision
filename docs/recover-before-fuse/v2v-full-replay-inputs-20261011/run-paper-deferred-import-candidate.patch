@@ -1,0 +1,17 @@
+--- tools/event_track_v2x/run_paper.py
++++ docs/recover-before-fuse/v2v-full-replay-inputs-20261011/run_paper_deferred_runtime_import_candidate.py
+@@ -71,12 +71,13 @@
+         result = preflight(json.loads(Path(a.manifest).read_text()))
+         print(json.dumps(result, indent=2))
+         return 0 if result['ready'] else 2
+-    from transvision.models.event_track_v2x.paper_runtime import default_configuration, replay
+     if a.command == 'configuration':
+         if a.backend == 'exclusive':
+             from transvision.models.event_track_v2x.exclusive_paper_runtime import default_configuration
+         elif a.backend == 'recovery-off':
+             from transvision.models.event_track_v2x.recovery_off_paper_runtime import default_configuration
++        else:
++            from transvision.models.event_track_v2x.paper_runtime import default_configuration
+         print(json.dumps(default_configuration(a.method, allocation=a.allocation, width=a.width), sort_keys=True, indent=2))
+         return 0
+     from transvision.models.event_track_v2x.detection_cache_v2 import sha_file

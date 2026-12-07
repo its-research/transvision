@@ -1,0 +1,116 @@
+{
+  "kind": "verified_wait_qualification_stage_transition",
+  "at": "2026-10-29T21:36:45.920124+08:00",
+  "classification": "verified_wait",
+  "task_id": "7e68c2d8dffe44dea5e14537a0c9f391",
+  "platform_status_observed": "in_progress",
+  "observed_at": "2026-10-29T21:36:02.433336+08:00",
+  "source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/linux-fourminute-observation-20261029T213602.json",
+    "bytes": 105092,
+    "sha256": "97ba8144d38ad6bbaa5ddfe15b08b213fe0fb813ae501bb19979de6a33c4b164"
+  },
+  "phase_summary": {
+    "baseline/numeric": {
+      "latest_record": {
+        "at": "2026-10-29T21:13:18.147021+08:00",
+        "mode": "baseline",
+        "phase": "numeric",
+        "status": "complete",
+        "wall_seconds": 576.510019145906,
+        "CPU_seconds": 576.321478697
+      },
+      "begin_BJT": "2026-10-29T21:03:41.634603+08:00",
+      "last_emitted_label_count": 16000,
+      "last_label_record_BJT": "2026-10-29T21:11:39.009752+08:00",
+      "latest_numerical_CPU_record": {
+        "at": "2026-10-29T21:13:18.147021+08:00",
+        "mode": "baseline",
+        "phase": "numeric",
+        "status": "complete",
+        "wall_seconds": 576.510019145906,
+        "CPU_seconds": 576.321478697
+      },
+      "complete": true,
+      "completion_BJT": "2026-10-29T21:13:18.147021+08:00",
+      "labels_at_complete": 17307,
+      "complete_label_basis": "Frozen pair requires result labels == counted labels ==17307 before emitting complete"
+    },
+    "baseline/trajectory": {
+      "latest_record": {
+        "at": "2026-10-29T21:28:14.627984+08:00",
+        "mode": "baseline",
+        "phase": "trajectory",
+        "status": "complete",
+        "wall_seconds": 896.4781990377232,
+        "CPU_seconds": 896.136064277
+      },
+      "begin_BJT": "2026-10-29T21:13:18.147087+08:00",
+      "last_emitted_label_count": 16000,
+      "last_label_record_BJT": "2026-10-29T21:25:36.207041+08:00",
+      "latest_numerical_CPU_record": {
+        "at": "2026-10-29T21:28:14.627984+08:00",
+        "mode": "baseline",
+        "phase": "trajectory",
+        "status": "complete",
+        "wall_seconds": 896.4781990377232,
+        "CPU_seconds": 896.136064277
+      },
+      "complete": true,
+      "completion_BJT": "2026-10-29T21:28:14.627984+08:00",
+      "labels_at_complete": 17307,
+      "complete_label_basis": "Frozen pair requires result labels == counted labels ==17307 before emitting complete"
+    },
+    "candidate/numeric": {
+      "latest_record": {
+        "at": "2026-10-29T21:34:55.415341+08:00",
+        "mode": "candidate",
+        "phase": "numeric",
+        "status": "complete",
+        "wall_seconds": 400.13977685943246,
+        "CPU_seconds": 400.004792776
+      },
+      "begin_BJT": "2026-10-29T21:28:15.272002+08:00",
+      "last_emitted_label_count": 16000,
+      "last_label_record_BJT": "2026-10-29T21:33:45.199835+08:00",
+      "latest_numerical_CPU_record": {
+        "at": "2026-10-29T21:34:55.415341+08:00",
+        "mode": "candidate",
+        "phase": "numeric",
+        "status": "complete",
+        "wall_seconds": 400.13977685943246,
+        "CPU_seconds": 400.004792776
+      },
+      "complete": true,
+      "completion_BJT": "2026-10-29T21:34:55.415341+08:00",
+      "labels_at_complete": 17307,
+      "complete_label_basis": "Frozen pair requires result labels == counted labels ==17307 before emitting complete"
+    },
+    "candidate/trajectory": {
+      "latest_record": {
+        "at": "2026-10-29T21:35:11.792635+08:00",
+        "mode": "candidate",
+        "phase": "trajectory",
+        "labels": 4000,
+        "wall_seconds": 16.37714542262256,
+        "CPU_seconds": 16.372524724000016
+      },
+      "begin_BJT": "2026-10-29T21:34:55.415651+08:00",
+      "last_emitted_label_count": 4000,
+      "last_label_record_BJT": "2026-10-29T21:35:11.792635+08:00",
+      "latest_numerical_CPU_record": {
+        "at": "2026-10-29T21:35:11.792635+08:00",
+        "mode": "candidate",
+        "phase": "trajectory",
+        "labels": 4000,
+        "wall_seconds": 16.37714542262256,
+        "CPU_seconds": 16.372524724000016
+      }
+    }
+  },
+  "new_scientific_acceptance": false,
+  "old_task_stop_requested": false,
+  "full45_replacement_started": false,
+  "next_action": "On same qualification completed, collect_linux_qualification.py once; only after full SHA and exact paired/actual-entry qualification run guarded dispatch_once.py replace --execute. No resubmission or automatic failure retry.",
+  "goal_complete": false
+}

@@ -1,0 +1,39 @@
+{
+  "modules": {
+    "oracle.py": {
+      "parent_sha256": "2aecc66e8c6667b8cf3dc1b6b70eda596049d9eab5cfc2a63ab29e9d5298eef5",
+      "sha256": "9739a20b52db010187bdf7942664df792942e56484db5ff01db27b47683963c1",
+      "exact_reversible_edits": [
+        [
+          "TEACHER_SCHEMA = 'persistent_exclusive_completion_teacher_raw_probe_witness_v1'",
+          "TEACHER_SCHEMA = 'persistent_exclusive_completion_teacher_shared_probe_witness_v2'"
+        ],
+        [
+          "'rbf_independent_exclusive_teacher_raw_probe_numeric_checks_v1'",
+          "'rbf_independent_exclusive_teacher_raw_probe_numeric_checks_v1_compact_storage_v2'"
+        ]
+      ],
+      "all_other_source_bytes_unchanged": true
+    },
+    "trajectory.py": {
+      "parent_sha256": "37ddf0a7437064d41f6df36a0879eb67b19a430e306c2fb1c8d6e48827c894a9",
+      "sha256": "c6d2e0ece285d7eaf160618bed3979bb9e849db97e337a3cdd30c7687d71de57",
+      "exact_reversible_edits": [
+        [
+          "NUMERIC_PATH = ROOT / 'source-freezes/rbf-independent-exclusive-teacher-capacity-model-bound-v1-20261002/oracle.py'",
+          "NUMERIC_PATH = Path(__file__).resolve().with_name('oracle.py')"
+        ],
+        [
+          "NUMERIC_SHA = '2aecc66e8c6667b8cf3dc1b6b70eda596049d9eab5cfc2a63ab29e9d5298eef5'",
+          "NUMERIC_SHA = '9739a20b52db010187bdf7942664df792942e56484db5ff01db27b47683963c1'"
+        ],
+        [
+          "'rbf_independent_exclusive_teacher_search_trajectory_checks_v1'",
+          "'rbf_independent_exclusive_teacher_search_trajectory_checks_v1_compact_storage_v2'"
+        ]
+      ],
+      "all_other_source_bytes_unchanged": true
+    }
+  },
+  "scientific_acceptance": false
+}

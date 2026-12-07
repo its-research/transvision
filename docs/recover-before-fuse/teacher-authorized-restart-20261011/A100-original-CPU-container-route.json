@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-10-12T02:03:20.775707+00:00",
+  "task_id": "5cad8b74387e4fe0ac021b3685a54200",
+  "status": "completed",
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "--memory 2g --memory-swap 2g --cpus 1 --shm-size 128m -e CUDA_VISIBLE_DEVICES= -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1",
+    "setup_shell_script": ""
+  },
+  "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+  "scope": "Historical completed CPU environment contract; not current worker availability or teacher memory admission",
+  "teacher_execution_started": false
+}

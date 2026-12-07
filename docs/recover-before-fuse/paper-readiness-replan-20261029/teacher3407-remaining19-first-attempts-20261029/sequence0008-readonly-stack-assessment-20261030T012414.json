@@ -1,0 +1,27 @@
+{
+  "at": "2026-10-30T01:24:14.684438+08:00",
+  "PID": 80833,
+  "sample": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0008-sample-20261030T0121.txt",
+    "bytes": 93771,
+    "sha256": "9b3ee46366a488c7d892f59b9a90db19aea1c2f1d123063d5b565465fff16231"
+  },
+  "progress_evidence": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/five-scope-progress-20261030T012320164739.json",
+    "bytes": 156323,
+    "sha256": "0dab806f8fe19b9ed3874377d022015402e8163cf4657ba7fe3f26bec9e47a0f"
+  },
+  "last_state_count": 22100,
+  "last_count_at": "2026-10-30T01:13:39.468011+08:00",
+  "observed_main_thread": [
+    "original_SQLite_index_lookup",
+    "Python_all_and_tuple_comparison",
+    "some_matrix_work"
+  ],
+  "observed_BLAS_worker_threads": "Most sampled worker stacks in blas_thread_server/gettimeofday, not GEMM kernels",
+  "interpretation": "High aggregate CPU is not evidence of efficient multi-core numerical progress; possible busy-wait overhead remains to be tested. No deadlock or numerical failure established.",
+  "existing_task_changed": false,
+  "thread_CPU_caps_added": false,
+  "GPU_disabled_by_this_diagnosis": false,
+  "same_resource_optimization_or_speedup_qualified": false
+}

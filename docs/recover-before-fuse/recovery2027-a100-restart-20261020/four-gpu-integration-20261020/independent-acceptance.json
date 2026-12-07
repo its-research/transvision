@@ -1,0 +1,43 @@
+{
+  "verified_at": "2026-10-20T05:46:05.883763+00:00",
+  "task_id": "cd4853a74c57448a98ccf72c0a7c4b07",
+  "report_path": "/Volumes/Data/test/recover-before-fuse/four-gpu-integration-20261020-readback/independent-prefix-verification.json",
+  "report_sha256": "34349f76eb533d985d53b402611ac9be2863b2f3a62ffdf66bd6a9907ff9f84f",
+  "result": {
+    "four_GPU_prefix_factor_parity": true,
+    "ranks": [
+      {
+        "rank": 0,
+        "sequence": "0000",
+        "events": 6,
+        "factor_rows": 207,
+        "max_absolute_error": 7.375321033009641e-06
+      },
+      {
+        "rank": 1,
+        "sequence": "0001",
+        "events": 6,
+        "factor_rows": 204,
+        "max_absolute_error": 5.6726838906229204e-06
+      },
+      {
+        "rank": 2,
+        "sequence": "0002",
+        "events": 6,
+        "factor_rows": 148,
+        "max_absolute_error": 7.399716984934912e-06
+      },
+      {
+        "rank": 3,
+        "sequence": "0004",
+        "events": 6,
+        "factor_rows": 294,
+        "max_absolute_error": 6.935244989847433e-06
+      }
+    ],
+    "atol": 0.0001,
+    "rtol": 0.0001,
+    "full_replay_accepted": false,
+    "full_scientific_acceptance": false
+  }
+}

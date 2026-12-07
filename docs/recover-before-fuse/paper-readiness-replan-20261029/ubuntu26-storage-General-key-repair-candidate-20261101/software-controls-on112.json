@@ -1,0 +1,54 @@
+{
+  "controls": [
+    {
+      "case": "real_prefixed_key",
+      "expected_rejection": false,
+      "passed": true
+    },
+    {
+      "case": "approval_false",
+      "expected_rejection": true,
+      "passed": true
+    },
+    {
+      "case": "human_reply_false",
+      "expected_rejection": true,
+      "passed": true
+    },
+    {
+      "case": "wrong_scope",
+      "expected_rejection": true,
+      "passed": true
+    },
+    {
+      "case": "wrong_count",
+      "expected_rejection": true,
+      "passed": true
+    },
+    {
+      "case": "automatic_retry",
+      "expected_rejection": true,
+      "passed": true
+    },
+    {
+      "case": "unprefixed_key",
+      "expected_rejection": true,
+      "passed": true
+    },
+    {
+      "case": "wrong_destination",
+      "expected_rejection": true,
+      "passed": true
+    }
+  ],
+  "probe_SHA256": "c33ae76106981e935303150b4208a749f3bc53bf4823965384aa1b161b8f1915",
+  "dispatcher_SHA256": "f6ac302db55b514ff151fdaa10e6e7700849a783daff16df0320d6a655900278",
+  "original_actual_task_parameter_keys": [
+    "General/authorization_json"
+  ],
+  "original_failed_task_unmodified": true,
+  "new_task_created": false,
+  "publication_or_numeric_or_model": false,
+  "new_retry_authorized": false,
+  "automatic_retry": false
+}

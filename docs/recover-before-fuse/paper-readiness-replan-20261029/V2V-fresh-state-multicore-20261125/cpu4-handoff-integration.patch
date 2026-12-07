@@ -1,0 +1,97 @@
+--- /Volumes/Data/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-clearml-readbacks-20261124/collect_verified_coverage.py
++++ /Volumes/Data/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-clearml-readbacks-20261124/collect_verified_coverage.py
+@@ -25,6 +25,9 @@
+     raise RuntimeError("Coverage collection requires enabled verification assertions")
+ 
+ ROOT = Path(__file__).resolve().parent
++CPU4_ROOT = ROOT.parent / 'V2V-fresh-state-multicore-20261125'
++sys.path.insert(0, str(CPU4_ROOT))
++import cpu4_registry_candidate as CPU4
+ INVENTORY = Path("/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/"
+                  "full81-original-execution-units-20261024/execution-units.json")
+ INVENTORY_SHA = "028f962f47ae98b02a432ddf76e8a3303d7ff53ef3823d03354e36b5301be87d"
+@@ -194,7 +197,7 @@
+         batches.pop(parent_id, None)
+         batches[child] = (units, child_sha)
+         claimed.update(units)
+-    return batches
++    return CPU4.overlay(root, api_get, batches, BATCHES, stage_frozen_semantic_entry)
+ 
+ 
+ def register_subset(root, record, api_get):
+--- /Volumes/Data/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-clearml-readbacks-20261124/handoff_independent_units81.py
++++ /Volumes/Data/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-clearml-readbacks-20261124/handoff_independent_units81.py
+@@ -5,6 +5,7 @@
+ import json
+ import os
+ import re
++import sys
+ from functools import lru_cache
+ from pathlib import Path
+ 
+@@ -14,6 +15,9 @@
+ )
+ 
+ ROOT = Path('/Volumes/Data/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-clearml-readbacks-20261124')
++CPU4_ROOT = ROOT.parent / 'V2V-fresh-state-multicore-20261125'
++sys.path.insert(0, str(CPU4_ROOT))
++import cpu4_registry_candidate as CPU4
+ PRIMARY = 'fba9d89ec29e485a9f35df12dd7639ad'
+ PAIR = '28732877488d49f1826393189f893987'
+ A = '663ee16c68c6493c8ba58ba3a5a986ac'
+@@ -32,8 +36,9 @@
+     shape = '24a2b26557584da0a9a8d1b00018be29' if n==41 else 'e1a36665840a4ef58a544bdb144cb91b'
+     semantics = PAIR if n==14 else '093bfff4818b4ec7b72b5944747c4685' if n==41 else EIGHT
+     state = PAIR if n in (14,41) else A if n in (50,53,59,68) else B
+-    return dict(raw=reference,factors=reference,structure=shape,causal=semantics,
++    base = dict(raw=reference,factors=reference,structure=shape,causal=semantics,
+                 conditional_action_search=semantics,fresh_state=state)
++    return CPU4.route(base, n)
+ 
+ def read_doc(client, artifact):
+     body = client.read_artifact(artifact)
+@@ -148,6 +153,10 @@
+ 
+ def advance(client,root,submit):
+     active = subset_batches(root,client.get_task)
++    cpu4_config = CPU4.load_config()
++    cpu4_units = set(cpu4_config['selected_units']) if cpu4_config else set()
++    if cpu4_config:
++        CPU4.validate_remote_config(cpu4_config, lambda tid: live(client, tid))
+     assert client._api('queues.get_by_id',{'queue':PRIMARY})['queue']['name']=='GPU4-2080ti'
+     for par,(units,pin) in BATCHES.items():
+         task=live(client,par)
+@@ -164,6 +173,8 @@
+         for child,(child_units,_) in active.items():
+             if child in BATCHES or not set(child_units).issubset(units):
+                 continue
++            if set(child_units).intersection(cpu4_units) and not CPU4.registered(root, child):
++                continue  # A legacy created join cannot consume CPU4 identities.
+             reserved.update(child_units)
+             if submit and set(child_units)<=complete:
+                 enqueue_created(client,child)
+@@ -172,11 +183,20 @@
+         if not submit or not eligible:
+             continue
+         assert live(client,par)['status']=='created'
+-        base = src if eligible == units else derived_subset_source(src,units,eligible)
+-        body = stage_frozen_semantic_entry(base)
++        use_cpu4 = set(eligible) <= cpu4_units
++        assert use_cpu4 or set(eligible).isdisjoint(cpu4_units), 'Split mixed receipt routes before registration'
++        if use_cpu4:
++            body = CPU4.derive_registered_source(src, eligible, cpu4_config, stage_frozen_semantic_entry)
++        else:
++            base = src if eligible == units else derived_subset_source(src,units,eligible)
++            body = stage_frozen_semantic_entry(base)
+         child=recover_or_create(client,task,eligible,body)
+-        record=dict(parent=par,parent_sha256=pin,task=child,source_sha256=digest(body.encode()),units=eligible)
+-        register_subset(root,record,lambda i:live(client,i))
++        if use_cpu4:
++            record = CPU4.make_record(par, pin, child, digest(body.encode()), eligible, cpu4_config)
++            CPU4.register(root, record, lambda i:live(client,i), active, BATCHES, stage_frozen_semantic_entry)
++        else:
++            record=dict(parent=par,parent_sha256=pin,task=child,source_sha256=digest(body.encode()),units=eligible)
++            register_subset(root,record,lambda i:live(client,i))
+         enqueue_created(client,child)
+ 
+ if __name__=='__main__':

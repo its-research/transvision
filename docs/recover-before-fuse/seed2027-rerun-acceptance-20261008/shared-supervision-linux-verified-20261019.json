@@ -1,0 +1,345 @@
+{
+  "source_sha256": {
+    "job.py": "a548644582a5f6de20ec24026b1cc8c328fb2138e2c6c3dfc11bed067500a0cc",
+    "harness.py": "1a041ea976594fb3f528a05468a7a8667f0725a66bd60de698887733ef56e4cb",
+    "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+    "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+    "rank/check_rank_http_stream_candidate.py": "817ddb4820ece1928cc60d5ddab321aa71c346b376cf1cba99d452ebd91e9618",
+    "rank/original_forest_rank_job_v3_candidate.py": "03099f65d1ce06bb6072af800d840ea29554d6c191b900bd1883e3c9ca25dafc",
+    "rank/check_bounded_rank_pipeline.py": "a5b9d5cef36c86c6fc5cffe5f2e4ea12be850feba039a845fe1896586647099a",
+    "rank/verify_original_forest_rank_candidate.py": "75aaf30214ca8c8f62acf18b041533484dd8162dad4f8dcbaf1c9b424bbac112",
+    "rank/verify_original_forest_rank_v2_candidate.py": "777894c73bb9d33e8cf19ff2f3e333e6230ac6138881c134f7aa16e83dd4a768",
+    "rank/bounded_rank_transport_candidate.py": "6b3f851e1bc81d6fabef5eea4215be4008e270542a718efca4fab8ff56da1245",
+    "teacher-storage-candidate-20261014/stream_archive.py": "baba19b7695588f12ea6ab6c6cf8a66c923fd2228ccbf0481e9e3ba39f0feff9",
+    "shared_storage_supervisor_candidate.py": "92d76d34d1ed7ee4d01c269cc658cbf32c55bcfddd8f1dfa201ff6bfbe31cc5b",
+    "shared_storage_lease_candidate.py": "f1d73b05d8ed569626ba2d4c46a196878cb19f7039ffc813d113c373baa07851",
+    "qualification-contract.json": "a5eb251abf83bbeb3468aaaaa68eeffdcec519f711c89cc45fc2db43f33bfd03"
+  },
+  "docker": {
+    "Id": "d6f5da9f9c54e0a8d2132b2fdb3a1c3b71a467421c9c90941283bb8eb7781f71",
+    "Image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "State": {
+      "Status": "exited",
+      "Running": false,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 0,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-10-19T02:07:06.663021648Z",
+      "FinishedAt": "2026-10-19T02:07:06.907991368Z"
+    },
+    "HostConfig": {
+      "Binds": null,
+      "ContainerIDFile": "/home/lbin/rbf-shared-supervision-controls-20261019/supervision/owned-container-id",
+      "LogConfig": {
+        "Type": "json-file",
+        "Config": {}
+      },
+      "NetworkMode": "none",
+      "PortBindings": {},
+      "RestartPolicy": {
+        "Name": "no",
+        "MaximumRetryCount": 0
+      },
+      "AutoRemove": false,
+      "VolumeDriver": "",
+      "VolumesFrom": null,
+      "ConsoleSize": [
+        0,
+        0
+      ],
+      "CapAdd": null,
+      "CapDrop": [
+        "ALL"
+      ],
+      "CgroupnsMode": "private",
+      "Dns": null,
+      "DnsOptions": [],
+      "DnsSearch": [],
+      "ExtraHosts": null,
+      "GroupAdd": null,
+      "IpcMode": "private",
+      "Cgroup": "",
+      "Links": null,
+      "OomScoreAdj": 0,
+      "PidMode": "",
+      "Privileged": false,
+      "PublishAllPorts": false,
+      "ReadonlyRootfs": true,
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "UTSMode": "",
+      "UsernsMode": "",
+      "ShmSize": 67108864,
+      "Runtime": "runc",
+      "Isolation": "",
+      "CpuShares": 0,
+      "Memory": 2147483648,
+      "NanoCpus": 1000000000,
+      "CgroupParent": "",
+      "BlkioWeight": 0,
+      "BlkioWeightDevice": [],
+      "BlkioDeviceReadBps": [],
+      "BlkioDeviceWriteBps": [],
+      "BlkioDeviceReadIOps": [],
+      "BlkioDeviceWriteIOps": [],
+      "CpuPeriod": 0,
+      "CpuQuota": 0,
+      "CpuRealtimePeriod": 0,
+      "CpuRealtimeRuntime": 0,
+      "CpusetCpus": "2",
+      "CpusetMems": "",
+      "Devices": [],
+      "DeviceCgroupRules": null,
+      "DeviceRequests": null,
+      "MemoryReservation": 0,
+      "MemorySwap": 2147483648,
+      "MemorySwappiness": null,
+      "OomKillDisable": null,
+      "PidsLimit": 64,
+      "Ulimits": [],
+      "CpuCount": 0,
+      "CpuPercent": 0,
+      "IOMaximumIOps": 0,
+      "IOMaximumBandwidth": 0,
+      "Mounts": [
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-shared-supervision-controls-20261019",
+          "Target": "/job",
+          "ReadOnly": true
+        },
+        {
+          "Type": "bind",
+          "Source": "/home/lbin/rbf-shared-supervision-controls-20261019/output",
+          "Target": "/output"
+        }
+      ],
+      "MaskedPaths": [
+        "/proc/acpi",
+        "/proc/asound",
+        "/proc/interrupts",
+        "/proc/kcore",
+        "/proc/keys",
+        "/proc/latency_stats",
+        "/proc/sched_debug",
+        "/proc/scsi",
+        "/proc/timer_list",
+        "/proc/timer_stats",
+        "/sys/devices/virtual/powercap",
+        "/sys/firmware",
+        "/sys/devices/system/cpu/cpu0/thermal_throttle",
+        "/sys/devices/system/cpu/cpu1/thermal_throttle",
+        "/sys/devices/system/cpu/cpu2/thermal_throttle",
+        "/sys/devices/system/cpu/cpu3/thermal_throttle",
+        "/sys/devices/system/cpu/cpu4/thermal_throttle",
+        "/sys/devices/system/cpu/cpu5/thermal_throttle",
+        "/sys/devices/system/cpu/cpu6/thermal_throttle",
+        "/sys/devices/system/cpu/cpu7/thermal_throttle",
+        "/sys/devices/system/cpu/cpu8/thermal_throttle",
+        "/sys/devices/system/cpu/cpu9/thermal_throttle",
+        "/sys/devices/system/cpu/cpu10/thermal_throttle",
+        "/sys/devices/system/cpu/cpu11/thermal_throttle",
+        "/sys/devices/system/cpu/cpu12/thermal_throttle",
+        "/sys/devices/system/cpu/cpu13/thermal_throttle",
+        "/sys/devices/system/cpu/cpu14/thermal_throttle",
+        "/sys/devices/system/cpu/cpu15/thermal_throttle"
+      ],
+      "ReadonlyPaths": [
+        "/proc/bus",
+        "/proc/fs",
+        "/proc/irq",
+        "/proc/sys",
+        "/proc/sysrq-trigger"
+      ]
+    },
+    "Mounts": [
+      {
+        "Type": "bind",
+        "Source": "/home/lbin/rbf-shared-supervision-controls-20261019",
+        "Destination": "/job",
+        "Mode": "",
+        "RW": false,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "/home/lbin/rbf-shared-supervision-controls-20261019/output",
+        "Destination": "/output",
+        "Mode": "",
+        "RW": true,
+        "Propagation": "rprivate"
+      }
+    ]
+  },
+  "checked_at": "2026-10-19T02:07:17.174625+00:00",
+  "files": {
+    "output/result.json": {
+      "controls": [
+        {
+          "case": "valid",
+          "verified_and_released": true
+        },
+        {
+          "case": "truncated",
+          "rejected": true,
+          "error_type": "ReadError"
+        },
+        {
+          "case": "corrupted",
+          "rejected": true,
+          "error_type": "ReadError"
+        },
+        {
+          "case": "bad-length",
+          "rejected": true,
+          "error_type": "ValueError"
+        },
+        {
+          "case": "duplicate-length",
+          "rejected": true,
+          "error_type": "ValueError"
+        },
+        {
+          "case": "transfer-encoding",
+          "rejected": true,
+          "error_type": "ValueError"
+        },
+        {
+          "case": "content-encoding",
+          "rejected": true,
+          "error_type": "ValueError"
+        },
+        {
+          "case": "http-error",
+          "rejected": true,
+          "error_type": "ValueError"
+        }
+      ],
+      "scientific_acceptance": false,
+      "real_archive_processed": false,
+      "scope": "HTTPResponse socketpair and actual archive verifier; no opener/authentication or full main qualification",
+      "status": "completed",
+      "source_pins": {
+        "job.py": "a548644582a5f6de20ec24026b1cc8c328fb2138e2c6c3dfc11bed067500a0cc",
+        "harness.py": "1a041ea976594fb3f528a05468a7a8667f0725a66bd60de698887733ef56e4cb",
+        "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+        "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+        "rank/check_rank_http_stream_candidate.py": "817ddb4820ece1928cc60d5ddab321aa71c346b376cf1cba99d452ebd91e9618",
+        "rank/original_forest_rank_job_v3_candidate.py": "03099f65d1ce06bb6072af800d840ea29554d6c191b900bd1883e3c9ca25dafc",
+        "rank/check_bounded_rank_pipeline.py": "a5b9d5cef36c86c6fc5cffe5f2e4ea12be850feba039a845fe1896586647099a",
+        "rank/verify_original_forest_rank_candidate.py": "75aaf30214ca8c8f62acf18b041533484dd8162dad4f8dcbaf1c9b424bbac112",
+        "rank/verify_original_forest_rank_v2_candidate.py": "777894c73bb9d33e8cf19ff2f3e333e6230ac6138881c134f7aa16e83dd4a768",
+        "rank/bounded_rank_transport_candidate.py": "6b3f851e1bc81d6fabef5eea4215be4008e270542a718efca4fab8ff56da1245",
+        "teacher-storage-candidate-20261014/stream_archive.py": "baba19b7695588f12ea6ab6c6cf8a66c923fd2228ccbf0481e9e3ba39f0feff9",
+        "shared_storage_supervisor_candidate.py": "92d76d34d1ed7ee4d01c269cc658cbf32c55bcfddd8f1dfa201ff6bfbe31cc5b",
+        "shared_storage_lease_candidate.py": "f1d73b05d8ed569626ba2d4c46a196878cb19f7039ffc813d113c373baa07851",
+        "qualification-contract.json": "a5eb251abf83bbeb3468aaaaa68eeffdcec519f711c89cc45fc2db43f33bfd03"
+      },
+      "CPU_affinity": [
+        2
+      ],
+      "RAM_bytes": 2147483648,
+      "swap_bytes": 0,
+      "CUDA_disabled": true,
+      "network_disabled": true,
+      "sqlite_version": "3.45.1",
+      "python_version": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+      "memory_peak_bytes": 15921152,
+      "real_inputs_mounted": false
+    },
+    "output/terminal.json": {
+      "status": "completed",
+      "result_sha256": "b2c268b8f74842b3c3a57490f0e4bcc1bf0be72d124dd95e70befd7d6c66ff37"
+    },
+    "supervision/supervisor-terminal.json": {
+      "scientific_acceptance": false,
+      "request_started": true,
+      "status": "container_terminal",
+      "outcome": "container_exited",
+      "container_id": "d6f5da9f9c54e0a8d2132b2fdb3a1c3b71a467421c9c90941283bb8eb7781f71",
+      "final_state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-19T02:07:06.663021648Z",
+        "FinishedAt": "2026-10-19T02:07:06.907991368Z"
+      },
+      "guard_PID": 1273795,
+      "checked_at": "2026-10-19T02:07:06.933506+00:00"
+    },
+    "supervision/input-admission.json": {
+      "container_id": "d6f5da9f9c54e0a8d2132b2fdb3a1c3b71a467421c9c90941283bb8eb7781f71",
+      "client_PID": 1273703,
+      "guard_PID": 1273795,
+      "deadline_unix": 1792375866.663021,
+      "guard_ready_before_request": true,
+      "scientific_acceptance": false
+    },
+    "shared-resource-admission.json": {
+      "resource_observation": {
+        "disk_free_bytes": 49983156224,
+        "required_bytes": 34359738368,
+        "MemAvailable_bytes": 13590188032,
+        "active_container_ids": [],
+        "CPU": 2
+      },
+      "admission_plan": {
+        "concurrent_storage_jobs": 1,
+        "scratch_bytes": 17179869184,
+        "free_floor_bytes": 8589934592,
+        "other_reserved_bytes": 6442450944,
+        "numeric_reserved_bytes": 2147483648,
+        "minimum_available_memory_bytes": 8589934592
+      },
+      "lease_slot": "/home/lbin/rbf-shared-supervision-controls-20261019/shared-slot",
+      "scientific_acceptance": false
+    },
+    "shared-resource-terminal.json": {
+      "container_id": "d6f5da9f9c54e0a8d2132b2fdb3a1c3b71a467421c9c90941283bb8eb7781f71",
+      "state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-19T02:07:06.663021648Z",
+        "FinishedAt": "2026-10-19T02:07:06.907991368Z"
+      },
+      "scientific_acceptance": false
+    },
+    "shared-slot/released-1792375626943674242.json": {
+      "attempt": "/home/lbin/rbf-shared-supervision-controls-20261019",
+      "container_name": "rbf-shared-supervision-controls-20261019",
+      "supervisor_pid": 1273662,
+      "started_at": 1792375626.5885723,
+      "released_at": 1792375626.9437234,
+      "terminal_container_confirmed": true
+    }
+  },
+  "file_sha256": {
+    "output/result.json": "b2c268b8f74842b3c3a57490f0e4bcc1bf0be72d124dd95e70befd7d6c66ff37",
+    "output/terminal.json": "752b5a5725049cef76673f9f065055f25a25c83995782cdf4a12cd5d6d33c971",
+    "supervision/supervisor-terminal.json": "f55252b4a2a3658d4fe2f598d3836de409b7cc86632665e3752884e262dd0679",
+    "supervision/input-admission.json": "df772d825e96a8a52f841523f1650d3f2d40f47cce35bfb2f19d4004d00267e5",
+    "shared-resource-admission.json": "c84fd7a4605266401f46ee326a9200880b8185bd9a95c17bd3a57ee42d196482",
+    "shared-resource-terminal.json": "80e7e464b2e48134c6a7b570b1406dc116bac8dc28139c9f5f0ab8ec4fd0a2ad",
+    "shared-slot/released-1792375626943674242.json": "6653c96e5ee1bd7f56103efde14533c41e68ce3dba6c3188950fe36f02435567"
+  },
+  "scientific_acceptance": false,
+  "real_archive_processed": false
+}

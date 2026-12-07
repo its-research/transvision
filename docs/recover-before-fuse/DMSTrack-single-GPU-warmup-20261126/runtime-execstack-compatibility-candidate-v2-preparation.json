@@ -1,0 +1,22 @@
+{
+  "prepared_utc": "2026-11-26T08:23:54.520190+00:00",
+  "status": "prepared_not_executed_pending_failure_retry_and_process_execstack_permission",
+  "new_attempt_directory": "/run/media/lbin/data/recover-before-fuse/DMSTrack-warmup-memory-20261126/original-runtime-CUDA-admission-v2",
+  "new_unit": "rbf-dmstrack-runtime-cuda-admission-20261126-v2.service",
+  "command_bytes": 6594,
+  "command_sha256": "6f2734e03a97323bd3cb0f570e5c64d279c74f3d0fc69da9e2d394a60d36a792",
+  "original_command_sha256": "1510ee28ee61ef890ab23c1622bf512925d686b6aa66ecccd6f4a1f5a99036f7",
+  "child_code_unchanged": true,
+  "exact_reversible_command_change": true,
+  "new_process_only_environment": "GLIBC_TUNABLES=glibc.rtld.execstack=2",
+  "effect": "new runtime-check process starts with an executable stack; host and existing process policies remain unchanged",
+  "CPU_cores": 2,
+  "RAM_bytes": 6442450944,
+  "swap_bytes": 0,
+  "network": "isolated",
+  "root": "read_only",
+  "models_loaded": false,
+  "warmup_scientific_attempt": false,
+  "automatic_retry": false,
+  "upstream_reference": "https://www.sourceware.org/glibc/manual/latest/html_node/Dynamic-Linking-Tunables.html"
+}

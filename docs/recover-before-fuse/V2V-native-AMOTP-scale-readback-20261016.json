@@ -1,0 +1,64 @@
+{
+  "checked_at": "2026-10-16T01:11:59.916685+00:00",
+  "status": "native_AMOTP_scale_and_fixed_denominator_source_bound_readback_passed",
+  "source": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-vehicle-coordinate-evaluator-code-v1-20261005/fixed-native-reference/AB3DMOT/scripts/KITTI/evaluate.py",
+  "source_sha256": "a009b926cffbc396c9a131392b47623e32aacc268acc3d4c3c99b3b9e64d39de",
+  "native_source_matches_current_wrapper_pin": true,
+  "wrapper_sha256": "062a896f1597c3257eafb321bcb625df2144690b52cdd92febf08252269ea7da",
+  "unit": "dimensionless mean3D IoU precision",
+  "raw_scale": "fraction; perfect40-threshold aggregate is1.0, not100",
+  "direction": "higher_is_better",
+  "original_recall_denominator": 40,
+  "summary_print_scaling": "original print_summary formats raw fraction with4decimals; no100 multiplier",
+  "return_scaling": "original evaluate returns stat_meter.amotp directly at source line1259",
+  "source_support_lines": {
+    "cost_is_one_minus_IoU": 588,
+    "accumulate_IoU": 627,
+    "mean_IoU_at_threshold": 936,
+    "aggregate_fixed_denominator": 1108,
+    "summary_raw_fraction": 1116,
+    "return_raw_AMOTP": 1259
+  },
+  "cases": [
+    {
+      "case": "forty_perfect_IoU_samples",
+      "samples_updated": 40,
+      "raw_AMOTP": 1.0,
+      "expected_raw_AMOTP": 1.0,
+      "exact_original_stat_methods_executed": true
+    },
+    {
+      "case": "forty_half_IoU_samples",
+      "samples_updated": 40,
+      "raw_AMOTP": 0.5,
+      "expected_raw_AMOTP": 0.5,
+      "exact_original_stat_methods_executed": true
+    },
+    {
+      "case": "one_available_perfect_sample",
+      "samples_updated": 1,
+      "raw_AMOTP": 0.025,
+      "expected_raw_AMOTP": 0.025,
+      "exact_original_stat_methods_executed": true
+    },
+    {
+      "case": "forty_zero_samples",
+      "samples_updated": 40,
+      "raw_AMOTP": 0.0,
+      "expected_raw_AMOTP": 0.0,
+      "exact_original_stat_methods_executed": true
+    }
+  ],
+  "scientific_acceptance": false,
+  "new_prediction_evaluated": false,
+  "matching_or_IoU_rerun": false,
+  "full_K_acceptance": false,
+  "scope": "exact original aggregation class and static source-locked matching/return semantics only; reuse existing matching fixture qualification, not a formal experiment metric",
+  "remaining": [
+    "Full protocol-matched predictions and per-sequence independent metrics",
+    "Three learned seeds and paired10000 sequence-cluster bootstrap recomputing native matched-score thresholds per draw",
+    "Formal tables and conclusions"
+  ],
+  "verification_source_path": "/Users/lbin/transvision/docs/recover-before-fuse/check_native_AMOTP_scale_readback_20261016.py",
+  "verification_source_sha256": "7e8fdaede74550260fd83c956ce67d58b1ec65b1f47ebbb336ba3c51003abc88"
+}

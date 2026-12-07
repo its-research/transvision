@@ -1,0 +1,29 @@
+{
+  "scope": "collector syntax and mock registration protocol controls only",
+  "positive": 1,
+  "rejected": [
+    "task-id",
+    "nonterminal",
+    "entry",
+    "worker",
+    "container",
+    "parameters",
+    "destination",
+    "SHA",
+    "oversize",
+    "other/x",
+    "runtime/",
+    "runtime/../escape",
+    "runtime//absolute",
+    "runtime/a//b",
+    "runtime/a/./b",
+    "runtime/a\\b"
+  ],
+  "source_bytes": 9089,
+  "source_sha256": "6dabd89877a6a0619803123e1e04b8d80b2df0d6b22014fe4dbaae5690f07437",
+  "SDK_imported": false,
+  "HTTP_executed": false,
+  "real_artifacts_read": false,
+  "model_executed": false,
+  "Mac_computation": false
+}

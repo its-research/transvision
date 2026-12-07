@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-10-15T02:19:44.000083+00:00",
+  "transport_sha256": "6b3f851e1bc81d6fabef5eea4215be4008e270542a718efca4fab8ff56da1245",
+  "verifier_sha256": "75aaf30214ca8c8f62acf18b041533484dd8162dad4f8dcbaf1c9b424bbac112",
+  "test_sha256": "a5b9d5cef36c86c6fc5cffe5f2e4ea12be850feba039a845fe1896586647099a",
+  "end_to_end_synthetic_controls_passed": true,
+  "progress_scope": "current rank only, whole_forest_accepted=false",
+  "real_archive_processed": false,
+  "deployed": false,
+  "input_loader_sha256": "f96f6bfb24152b7930a4f1dbad40ce79043198c9e8b79956beea620b80ebe38b",
+  "aggregator_sha256": "cc3db5c912c3471e8efde2fbd7e2b6a9af44013133bb6362de84156080a0b536",
+  "controls": [
+    "valid archive and factors produce durable verification and scratch release",
+    "bad factor despite valid archive hash rejects and preserves extraction",
+    "escaping receipt rejects and preserves extraction"
+  ],
+  "scientific_acceptance": false,
+  "remaining_gates": [
+    "Bind Linux-tested V2 source in reviewed real execution contract; original input/reference admission and all-rank verification still required",
+    "Bind original live producer recipe/script/container and registered artifacts",
+    "Per-rank unpacked bounds and shared CPU/RAM/disk admission",
+    "Process all eight real rank archives and independently verify frozen full state semantics before full forest claim"
+  ],
+  "updated_at": "2026-10-19T01:55:51.631092+00:00",
+  "baseline_candidate_has_known_coverage_gaps": true,
+  "baseline_candidate_admitted_for_real_acceptance": false,
+  "coverage_repair_candidate": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/rank-verifier-v2-coverage-controls-20261019.json",
+    "sha256": "2900455052922b3a484ef371fca0894bff606a8f323c49eeca1ccf38c6b962d7",
+    "candidate_verifier_sha256": "777894c73bb9d33e8cf19ff2f3e333e6230ac6138881c134f7aa16e83dd4a768",
+    "synthetic_controls_passed": true,
+    "Linux_qualification_complete": true,
+    "deployed": false,
+    "Linux_qualification_scope": "four synthetic rank pipeline controls only, no original input or archive",
+    "Linux_evidence": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/rank-v2-linux-verified-20261019.json",
+      "sha256": "d5653aeec3d9332d51404c398784313cdff3c9c375ae473413f4e060886765eb"
+    }
+  },
+  "execution_host_input_bytes": {
+    "evidence": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/forest2027-input-transfer-independent-readback-20261019.json",
+    "sha256": "d26bab7b5a64f348483d0bfa002222b00a095c9c98571bd98038f987aeea3fcd",
+    "files": 10,
+    "bytes": 94866519,
+    "remote_bundle": "/home/lbin/rbf-forest2027-original-inputs-20261019/output/bundle",
+    "independent_full_SHA_readback_passed": true,
+    "original_namespace_mount_and_loader_execution_verified": true,
+    "namespace_evidence": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/original-input-namespace-linux-verified-20261019.json",
+      "sha256": "217dc75f791502aa014a5db515131480a4df67debe5763b5d1e28b2a21d43fb6"
+    }
+  }
+}

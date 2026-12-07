@@ -1,0 +1,65 @@
+{
+  "at": "2026-11-10T12:00:39.902553+08:00",
+  "controller_process_exists": true,
+  "controller_pid": 1539679,
+  "controller": {
+    "at": "2026-11-10T12:00:05.782005+08:00",
+    "stage": "waiting_idle_four_card_for_preflight",
+    "unit_index": 10,
+    "automatic_retry": false,
+    "reason": "Hold: no idle four-card group"
+  },
+  "workers": [
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "last_activity_time": "2026-11-10 04:00:12.563942+00:00",
+      "task": {
+        "id": "5c26a913590b41f88e5088804de59f3e",
+        "name": "teacher1337 original0008 four-card isolated full verification once 20261110",
+        "running_time": 901000,
+        "last_iteration": 0
+      },
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "last_activity_time": "2026-11-10 04:00:14.089060+00:00",
+      "task": {
+        "id": "4c1df34213a244ccbe0d16c5325d6dcc",
+        "name": "teacher1337 original0001 Linux four-card lossless storage once 20261110",
+        "running_time": 1181000,
+        "last_iteration": 0
+      },
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "last_activity_time": "2026-11-10 04:00:37.615473+00:00",
+      "task": null,
+      "queues": [
+        {
+          "id": "9f096a047a6c426fae3650186aebd8ff",
+          "name": "GPU8-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "preflight_claim_exists": false,
+  "production_claim_exists": false,
+  "qualified_units": 9,
+  "total_units": 81,
+  "automatic_retry": false
+}

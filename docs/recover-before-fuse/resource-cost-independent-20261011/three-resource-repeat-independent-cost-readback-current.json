@@ -1,0 +1,424 @@
+{
+  "kind": "resource_repeat_independent_readback_v1",
+  "fixture": true,
+  "runtime_sha256": "bbaa7215224f16871b8023f49a0e87b1e1e79edd97ac59b4f217782160cc13a4",
+  "runtime": {
+    "device": "cpu",
+    "environment_lock": {
+      "path": "/private/tmp/rbf-world-BEV-scan-software-oaf33gd4/environment.json",
+      "sha256": "ffbc2dfc402782325da71132100e74ff511d1585dd80e4ea196ed4bcace3fef2"
+    },
+    "evaluator_environment": {
+      "PYTHONHOME": "removed",
+      "PYTHONNOUSERSITE": "1",
+      "PYTHONPATH": "removed"
+    },
+    "evaluator_python": {
+      "path": "/private/tmp/rbf-independent-evaluator-20261011-v1/bin/python",
+      "sha256": "9d489aee345536f6b2a50c25a5b55ac74657390930572832b49c869bdf112d11"
+    },
+    "evaluator_source_sha256": "557549b092a27a4fc26706e87b34d687b8576fb562280465a604ea7f8c224e6c",
+    "machine": "arm64",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": {
+      "path": "/Volumes/Data/test/recover-before-fuse/runtimes/batched-row-CPU-parity-torch260-v1/bin/python",
+      "sha256": "386f2851d8e73ea266b232bf1d10b72b30b700f8a8b606e4c1ceed37f1570441"
+    },
+    "runner_source_sha256": "a314110327007697958c6ee676e361fd741b18c0fbb23c6dbe6da0107dff6ebf",
+    "scan_source_sha256": "f52a9c934b6c0404db1603270808800495b2272c471576c88149613b6cf00957",
+    "source_sha256": {
+      "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/native-signed-GT-candidate/evaluate_paper.py": "557549b092a27a4fc26706e87b34d687b8576fb562280465a604ea7f8c224e6c",
+      "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/native-signed-GT-candidate/evaluation_pose_adapter.py": "969ae1d84d5ce1d488d5ad5075e5783be946499a91105e8d151f0356f13a0b35",
+      "/Users/lbin/transvision/tools/event_track_v2x/persistent_mht_tracking.py": "f58e3399586198ff65525d2a2babc5618c496dfc1e217502b1be0e0ad06d4376",
+      "/Users/lbin/transvision/tools/event_track_v2x/run_paper.py": "a314110327007697958c6ee676e361fd741b18c0fbb23c6dbe6da0107dff6ebf",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/__init__.py": "f3e331da0cb447770581f3a7d8e8d35390195bc49b4b7c502ab62ebe10b54914",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/ablation_registry.py": "aa37ecececa2542f02c48ee0ec6108d9364685cce9776c455aa4c2d272282591",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/allocation_policy.py": "a42ad263cc5d9d4c57a9a78fe104d8e668da1a08c77dfb8a41c84622c7ca2607",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/allocation_training.py": "e5d05460cf4a2998dd22d043667dd9fa500c177e3db2390c6ad1e90325f81a97",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/arrays.py": "c28bd7c17e81d8d8189417daad8d119d634e441079f499addc215c5d54c1954f",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/association.py": "5aba581c0944290023cf8b235f9f3f6b558e282d5cada037935c516efa6fe488",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/attempt_manifest.py": "138919e61d78e4f35daf90a8b3690f5f2d3c7487b45e9da8a4a49e37c44a2677",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/baseline_adapters.py": "0b17239900f3ef75744ef8e32fe7c645d76549a495d7565084bd424f5ac9af1f",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/batched_branch_states.py": "21eacc928a159c46eb4ed09741c610b17a7df3f142d882718b465602c2dc2b96",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/batched_persistent_cache_stream.py": "a2fb11908bb787544580fcdf17328b54cce8439642b4aaf8a44020e93f2a2b03",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/batched_row_context_scoring.py": "93b9940b079fa423f4bef90a338ab9a72835e62ddc8068983683c4540f277e5d",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/beam_recovery_allocation.py": "ecd01d804180da2bedd076f68ff7c5e93d6fbe50ba5f4d6bb1704ddb9a614070",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/beam_recovery_tracking.py": "f7a64b31a823d42fa5b356b4971de8009c5662b61f1134630c085f91a4a6b8e6",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/candidate_selection.py": "d1e980475237e3e67fa09018e608d4465f76a1660ad27d31de386c44011196ec",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/canonical_oof_association_hypotheses.py": "d1cbe1467fb6c97f932883d48d4dfd9141fadc34fe560cdc46ba9719efb45be6",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/canonical_oof_association_targets.py": "a0b3afab3f77eb5e27305a8c87df1f5a7f188d45d983e3fd30b5bbbd0b2062c3",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/canonical_oof_cache_arrivals.py": "f4a920fb6e694218a873555f681b803a2f57a2a3919d1282cf0ad5808eb6aa69",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/canonical_oof_predicted_features.py": "8610efbebd0bd4c7ab27ce845c81b9f0ca534bd45925f69155e07173e0806823",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/canonical_oof_prediction_gate.py": "7857a4ef242f38487ce1d175b69779d5e454649d2ec2233c20c775819476ed78",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/canonical_oof_v2_features.py": "643fe4e6edfd6ac4c49e15e18f7e64cd3abaf4166ec35ace73945b627dd173aa",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/clock.py": "3455033a7e71333034306e0c9b1e23e2a02adf7bd29070aadbc5a24878083df7",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/commit.py": "496d1eb736369b73c6d2c99a4ddb816289fdf97ad7a4037f5a07f92253daceb8",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/completion_component_tracking.py": "5192b41dea3b7bdb68972e3cfe44bddd52f9ded0a72bba82256a36200c7b52e3",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/contracts.py": "30c4ad3ea8d2b46d6827243aa4e04e57664b2ef37b368632167aa4a1b65e4670",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/covered_completion_tracking.py": "e5b203a4e307b3ea56191e26fd2115a0e2f8483c2b62814fd8bbd1b2f8826930",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/covered_proposal_capacity.py": "de7107e973bb3ee10c60ceca95e9c06ab39c8c152884edcaf42b4dbd933cab0a",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/dataset_release.py": "fb7497621cbee4982db056379eb71b2e8080ad9b03bd50df79f23cd5e98ba777",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/detection_cache.py": "5456c093a6ae9bff770491530dfed8cd3a91dea0523b45ca43d664d65b360f50",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/detection_cache_v2.py": "9578ffd664c530c6436a791d6fb2bdf606d739b916216a0d09253a5b92efc8f0",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/development_split.py": "011c8463f1b13c7fcd72a6df109089b37b745a5562e95e0da80642d8c819d760",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/diagnostics.py": "4205ffb64a5c88513af47730d4caab869301d6cc6780c2a4c5e3455326d6f62a",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/evaluator_adapter.py": "df8bf7de328c154fb366bce7ca00e15569e71b33fc24ba3eff06d361c3e214ca",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/evaluator_runtime.py": "a7e66ff3d88b923cc95dd6e4dee8f67ca6569aa8527c95b165be0321f73207bd",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/evidence.py": "bca5ac00b2850f4550abf6eb567d35f154b75d7c5b793280df5ff21a046a75d7",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/exclusive_completion_tracking.py": "cbecce4fbdf3a17b0d042b60d7c0f64016236be95a6dad467f55816ea5696038",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/exclusive_fixed_allocation.py": "3fd4c1e2ba330fec02e2633b77da75b4598dd9ccfbea57d446db785b56747e30",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/exclusive_fixed_paper_runtime.py": "33dea93508693400c470cc4a71e473253ab00855b6588f1523a9574f9776bb2b",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/exclusive_paper_runtime.py": "26a3fd5085b42049fb34bac267d6f89e7e2e4ca2921d328e45867e1393f4ee13",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/exclusive_teacher_probe_witness.py": "6a6972ce97a851e4ae31c44631610ba0dd15e9eb7e2d7e1c45b27866d18ab43e",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/exclusive_witness_paper_runtime.py": "d3298135aaa56758eb834ccf5f4d564e88fc136a313f72c4dc6748c3845d9f7b",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/experiment.py": "08df6b34d8ac0cdb68e63a1804f53cf0393606fc7d530ad3854674a56c0b97fe",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/experiment_progress.py": "3a1c83fce56e224bae151a30dca032325ab1119c5be520ef3a4ca5e0dafa2477",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/final_refit_resource_contract.py": "efc812fff360580cb51f16f4caec844d45bee75ae15c7b4b94ac0d4b9d1a1de1",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/forest_boundary.py": "82a1e65c34a53613cab81d57d381091656e6e576ca520e10b6483dc1b8a3d915",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/forest_boundary_prior.py": "62f57e0a9a7ca19f81e9328785197f1c969a3652886b5946000a9aa2cd20388a",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/forest_cache_stream.py": "40cb3dc37f1f69aeda3a19ce9d6438c159abafacec6ef7e6a2dad27bb2393bd7",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/forest_components.py": "1748d1d69356769871b30009955898cb3827e0a25464469f4272e8f9ec12ee55",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/forest_potentials.py": "6b798905752f130b1ed3b94d0e1b3e790927e28bb0cc602367cf3f3ce298cbf0",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/forest_row_context.py": "8090dbe48e631399f39e893c120abf08a1f36d345f7c367ff05e08c218cd5e7f",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/forest_supervision.py": "de120242ab199f59ac63d3d279733dcaadb88c55ca828f484b1606d0acbd48ac",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/forest_tracking.py": "2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/forest_training.py": "e136f87748f31b31e3afd82f9a8af82b64bb2492cde22ea69531ee7e7329f0fa",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/forest_training_checkpoint.py": "5b94a950c6bdeef7e0ab26a204996827b98de40516bf6c22cc0a588a449d6e1e",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/forest_training_data.py": "cf1bf2082cedf729da7b1b2f6eaf109a4759c2154dbaa26d2a5b170e0548f904",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/frontier_completion.py": "1a6ed80b533aefc94a784fbe65b920309db3cf0f52f9aca498c372a53ebeb7d1",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/fusion.py": "71b3dede3b0cddb376c31960e17d26559f6708ada96ddf848d24bafd69cb9a02",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/hypothesis_bank.py": "1ad1e862c3890a0d4a90f1a49735fb92c4cf0bdc5db863afe5e611b2658adfb7",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/identity_decision.py": "07905ada96f211943c248b140c6da1ed5a10b5e8e9e877b5d27b424080adcf37",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/identity_forest.py": "a37b66a4de30dab9c4e5b14dc7b850eaf1615a9d48877d7c5406c9ee968950d8",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/integrated_tracker.py": "ff37179ab4dd72bc1111066ebd73f0712daaf153a8eda32b6464395a3e3477e1",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/jpda_filter.py": "5cccadcb2d066cadd1be43881eb771ae71eafee7e2c314f78bab6999f2b701bc",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/jpda_forest_bridge.py": "aed7809dbd5b0b450b1fc14cdb1121878c29a5f7169e00c03e848a303c6c6753",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/jpda_marginals.py": "64e8c3dde52fbc3e9ae12699334b0a8a9ac9f2b83bcd18056778cf52fc7bddce",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/learned_association.py": "feedee1d03b11b9f6d4d6e08abb28b014e96c4671f79a732c6f3aa9dff5dbaed",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/learned_component_allocation.py": "3975aac1429dd2de089dc88c7e589e27d266e508a859f7d215eb0f6cd34ecbcf",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/learned_identity.py": "d375d1e23ad6312f842d31cc5c8ee2aa71286226901c0b198ab335ff6b4734ef",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/learning_contracts.py": "d1680b11f28f9b750b133065e60cd98243a2c634aab7133f3d9604108bf36385",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/measured_packet_trace.py": "fb55a407f00621d3fba17bd18c0df1b4bab2f2dd1c6be0fc6897210b48494735",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/measured_replay.py": "bfd52ecbc153a97237b2cdd63f2fc7e2888d771a94a6c6ed7c4c858ecebc3a0c",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/measured_trace.py": "f86265c23e0ec8382b1c539b517a0a7e6cfafa8e6dc925b031f2c3e8c29350a5",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/network.py": "dc7994d1f3759328b9b5cedd150cb062059f46a50b776c0d9b300082d93c734c",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/network_disturbance.py": "8a2a5ddf90a5a71ea0072b459236e23bbcbded4db3f55216168f8e3af016d2b2",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_calibration.py": "0e67065ecd859cda73717b83ef8f18d3e93817981be719d44244d7c1bb8f81ed",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_ddp.py": "e87fee368696f9426fc99221d762710cc2e22112d1671e1ae31f374920eba1bf",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_decision.py": "3b9ceb5767b83adb385842f798bc0cbdb9dbf4d8b08e376b8c226d27aaa8707e",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_evaluation_policy.py": "043cabc714c68f63f3ab57acb8b46da6edb7f565b681053c498ba2e728bfcfb8",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_exact_loss.py": "9a2b1df3c717f6964be218395427d007904ed475f8516acb3981a51cb82fe499",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_gpu_resources.py": "cf9faa743d68d34cf37cd77307dd5992a3f947de3daa5576d2d9baf14d129444",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_native_cache.py": "32eeeea76e48ed37e435c89ac8136538c2832863727c9a7dce9f3f1dc062bf8f",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_nominal_admission.py": "2a970c7005fba79215089c2326c1f3ebb4b057dc5d687c1c955b1c53f3537dad",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_nominal_clock.py": "d45dcf4d7572192a59384ddb55035dad47aa3204e91df29a592e5ab572b6ed3a",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_pair_baselines.py": "f9da219e83ad898713fc78b3b5f855f144f329362a82d0231b57175298b597d2",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_pointpillar.py": "a1d40a28b0c5380f1a2dab24fda1217fabcf283ea8f0c7a63d2bb4d74498d5d2",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_protocol.py": "51ce05eb42d556316a0eeaeef9ac93ab0005da674aef191a309329578e326568",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_reports.py": "297ffa273a2d2a794741e0ea7433c08fd32e946e731ab61d49b84082be1ac81c",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_resources.py": "07d9b05cb711bd14581ca701f852d3f982db7dd1c754dd82e635676c4e4bd282",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_runtime.py": "ff62d5e05acde2f019a8630ef74735b0d880e852fc09fc6374550cde5f48f364",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_runtime_selection.py": "26293085243772db1a88304a407864a1ebbbb7a145f6259baab350f6745f172f",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/persistent_beam_tracking.py": "aaaad34b5afaf0751818d988d024327268722c46f17c7b40f080e9a313845070",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/persistent_cache_stream.py": "3c89c8ea2fa042cf185427f4457f07128e1978af9d5e1e76a136e41645ee4624",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/persistent_class_bound_beam.py": "b6a59e176638d6764a2fb29e6f219dec9f1a407192c0015422f5e624d0ac896a",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/persistent_component_store.py": "72a5a0cbd46eabddd07be4b8187f79ec21a96aecfb0065bfc3bd1b5062ea9745",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/persistent_component_tracking.py": "5d39ae1578d7331968a4bf3ed60062135946d8f89975f1651ff7528454e8b5b1",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/persistent_forest.py": "c18a7cc808af096869748df2e947d3f7cf6599743054b63d65610d12460c002d",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/persistent_joint_beam.py": "8d4dadcf894fe7fc454daf541ca6f59190e9ad7246c52a9a131122108b07ef90",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/persistent_probabilistic_tracking.py": "a597c07e3698bd314d7034b77909d5235cf20f6d74972ead4934078d6c9acb3d",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/persistent_reachable_slot_bound_beam.py": "56ce4bcc18010ff62e37c505dfc0e1923509027e99e9b6fca736ffbaa9688c4c",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/persistent_slot_bound_beam.py": "27c6b33fe8e3f07033bd578b71af27e0bff12fde1f728657b30b3a6419d22d8a",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/persistent_sparse_slot_bound_beam.py": "d5cb1385c69a007323bf62dae5ae81ef3f6af8fff0365dc74476fd5483650361",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/pkf_filter.py": "66eca20f5a2e5cf9f136ceebda0808f28f6c223481b223da3833eb6452b840eb",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/predicted_association_v2.py": "6667b5d5cac6079a578c97437d7043dbeee331f65ef0c25605d06e83851f3cb4",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/prediction_archive.py": "237b6d91f755d1252213b549992abdea5a896b5b93a0cd9516bf5f5027c3e075",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/prediction_features.py": "770b35f013d8c0d0c0bf1be4a2d814240b64a5f853970709281899c2445cd278",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/preregistration.py": "616de4eaadbe0e44ae082d725f33d2ffed23cdead66aa9e630767636cedf981f",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/publication_gate.py": "dcd5774963e51279e462ba0ac86cc8fb7e3657ca3e2ab224afc603efd0a757a9",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/qualification.py": "1a2554192bfec16af16864ba31046b4a11370441159497d942d789dd63802f1c",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/recoverable_identity.py": "7fc3e44124fd4d8f1883d48e80c620a5a46cb7341027f9e30bc7f098aa0254b5",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/recoverable_states.py": "535cb49e22b1eb82055e16e49f2c6fe9828173dc6249d0358a5fd9580aae1863",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/recovery_off_allocation.py": "bde183fd70594b276488367526d2bb3bbb3e1dab927f25776dbc1c8b9eaf8f4f",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/recovery_off_paper_runtime.py": "6a9832f5328e74ff72048b6d96c05a67f9c590ff3d4180f3bd7c32ede033294e",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/recovery_off_tracking.py": "064c06d70974b53ab72e62ac0b5426858b97618ce9d113e7755d1905f70b6279",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/recovery_task_scope.py": "2e295d52fffb469e27aae0a37fc19f2648975e8e38f86e2427bc4326cb78c567",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/relaxed_identity_risk.py": "644ad272077b87d719c92f16b6f9ff1f752b28844aee584e7559b1be61368a94",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/replay.py": "ef3444b35fe7870303a70bb2d9eb59723a0d017ed2b4113727808e86da5bb3e0",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/residual_frontier.py": "2889adf162f8b4ee98d336355fbebc578b9f755aba099418d2919de907c6279d",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/resource_sweep.py": "bb5a20fe8e7bd14bce0c44ff39160c35074aeadf4519f8b009344077dadd938f",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/results_registry.py": "207f88b2a482f82d59bd5f58914eda55c9ad4e0a242d19bc1b214dbe4d649598",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/risk_budget.py": "86d49a8e2e6efa794087945e0637e0d2e2762f03d43ce0e2227dc106c26def4f",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/runner.py": "476a6ad7f41a843ea314fd12430686681b08770b32781bdc26172d03141d5bf5",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/scheduler.py": "3e3646b2cb2b04e770e8e916a6b81cfcc9ac2ec8d424277291d20d2950915a8c",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/schema.py": "40b716d0b873f4dd1244d3e2b29fd3b0a2542bd8c37aba096f3997dc1953bb19",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/scientific_gate.py": "da66c175c8feb3b84c2ef4562d9bd6cf4da3078a2d06e8f83aa6c0cc380a7b7a",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/source_mask_v2.py": "a954ab674ec3cb800acf95f20429f4ad37ef9094ae45f4e16b2ed257857c4372",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/source_time.py": "9647588926ebfbbbd68fe7e2b13b5e1be0a2e2ed37a55b3ec1c8b39e2dde15b1",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/statistics.py": "bb9fc6edf9c782b91781713511ec18c28bc4e6bac9a1f3a170ab5eb44bb23da0",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/supplemental_registry.py": "2d4e0fb6e24ee3725a955e2380d366f650d5c4bed0a364cc23fbdee4f4847f93",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/tracker.py": "ead0db8a74e950898af0631a72ccabba7cefeb88fd95b22ef358245a2f916d4d",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/tracking_birth_score_v2.py": "7f0f2748b72063c5ff255cdb8a27dab548badbcfc436ddf874c333fc9d4479a6",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/tracking_evaluation_v2.py": "659fbf0cafad0e942eb2bb72023f3a4b9cc4c4cfca6883503b48f3c5c3c9b7ec",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/tracking_mechanisms_v2.py": "d9063684f54aa3f6bd083a13a05a4c18bdbf23f49855b387930cc89acb1adcf6",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/tracking_v2.py": "c89214cf9071b8e1e3de1c2a0bdd50c9f9b857b36034b52c9c1ba8fde837d189",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/v2v4real_ground_truth.py": "3bbdbf7800f3c7c3eb5c68a880504de987f4e713caab057fc7231174932625c1",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/v2v4real_inputs.py": "fe1f93d037d40706936711a2be8c8f4d6446ebe2527ee1e2f11fb4835e7c9133",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/v2v4real_numpy_yaml.py": "08babaab516d640471c8e4a73f6023132f46009368247b05c156975a79b4bdf1",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/v2v4real_overlap.py": "bcdedbc576f347fc745336a90623a1e4bebf6b155017121e77faf03aca81da9a",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/v2v4real_pcd.py": "ce47fbadf0b1106cdc3a5f805153f6e0d7460c9fbf7d57f81d615de17331e7d0",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/v2v4real_vehicle_calibration.py": "8f80122e7cc7a52f6f3f5f09b5a017adc12a64acc58f723a52c9801c46ca507b",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/validation_registry.py": "9bd8321a34f5967b5d4136d8a95243a724d05cc831496684cd431894c0d2a4ac",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/verification_receipt.py": "60e548c8483c08e2f0e59da3e217f081f3a14194ae5e451d5d5bd54b3619ec3c",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/verification_report.py": "bf21c4cf979875647b599fa9e7c1c2e499e0146dc9957ebe8891b4dfe34875d1",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/voi.py": "4734a884ce000e07cf530c5fbc644be0ea1173bfd34b5481de22b5e3c9e62847",
+      "/Users/lbin/transvision/transvision/models/event_track_v2x/wire.py": "6bdc24747b2e4764052f1f2b1417362cf52f365b41ed173756ea520951881a3b"
+    },
+    "system": "Darwin",
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "groups": [
+    {
+      "candidate": "geometry",
+      "trained_seed": 1337,
+      "repeats": [
+        {
+          "resource_repeat": 1,
+          "configuration_sha256": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+          "latency": {
+            "events": 2,
+            "maximum_seconds": 0.004407040774822235,
+            "p50_seconds": 0.0038190619088709354,
+            "p95_seconds": 0.004348242888227105,
+            "scope": "complete_stream_step_including_scoring_replay_and_sql_commit",
+            "warmup_removed": false
+          },
+          "peak_rss_native_units": 222609408,
+          "peak_rss_bytes": 222609408,
+          "peak_rss_unit_system": "Darwin",
+          "peak_rss_scope": "process_lifetime_not_isolated_method",
+          "files": {
+            "configuration.json": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+            "evaluation/report.json": "e73b4fe53a7c64f074bf4e73812f51746a1d33b7857379bf0a4fb889254f413c",
+            "replay/plan.json": "de3377541dfb5c81b7df7a5585a64a48855e08ca433d5f627bb95f0fcb1569fc",
+            "replay/predictions.jsonl": "daebad083078d7b1860d0adb2391734c373d8a9fc0c9f320d767eb8ab790b74b",
+            "replay/receipt.json": "7ae28db58a9fc51895250f6615b226ce2e9d5731f76c920be7097d17362d83e5",
+            "replay/resources.json": "84aa8ec3ca1e8e7be734a100543c5010ba5231bf86cf01bf1586d39e3cdf83e0"
+          }
+        },
+        {
+          "resource_repeat": 2,
+          "configuration_sha256": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+          "latency": {
+            "events": 2,
+            "maximum_seconds": 0.004244540818035603,
+            "p50_seconds": 0.003621458075940609,
+            "p95_seconds": 0.004182232543826103,
+            "scope": "complete_stream_step_including_scoring_replay_and_sql_commit",
+            "warmup_removed": false
+          },
+          "peak_rss_native_units": 222543872,
+          "peak_rss_bytes": 222543872,
+          "peak_rss_unit_system": "Darwin",
+          "peak_rss_scope": "process_lifetime_not_isolated_method",
+          "files": {
+            "configuration.json": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+            "evaluation/report.json": "f3d0d1a218706f2a1182200f838456ac19196a86bef9c0626a5379b7af9243a1",
+            "replay/plan.json": "de3377541dfb5c81b7df7a5585a64a48855e08ca433d5f627bb95f0fcb1569fc",
+            "replay/predictions.jsonl": "daebad083078d7b1860d0adb2391734c373d8a9fc0c9f320d767eb8ab790b74b",
+            "replay/receipt.json": "feface97ed88cd935e7b0e92b20549ebd2d58414b7869c502fcbdaa084e5c2ef",
+            "replay/resources.json": "cf7ec3d112a3adb327bc07faee460faf502beabf950d22a5dfb19f765ffecc22"
+          }
+        },
+        {
+          "resource_repeat": 3,
+          "configuration_sha256": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+          "latency": {
+            "events": 2,
+            "maximum_seconds": 0.004446540959179401,
+            "p50_seconds": 0.0039200205355882645,
+            "p95_seconds": 0.0043938889168202875,
+            "scope": "complete_stream_step_including_scoring_replay_and_sql_commit",
+            "warmup_removed": false
+          },
+          "peak_rss_native_units": 222822400,
+          "peak_rss_bytes": 222822400,
+          "peak_rss_unit_system": "Darwin",
+          "peak_rss_scope": "process_lifetime_not_isolated_method",
+          "files": {
+            "configuration.json": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+            "evaluation/report.json": "cb3f4cab923557fbafff8e23fbd976f78cc81bed5981b664644f5b805a91f9a3",
+            "replay/plan.json": "de3377541dfb5c81b7df7a5585a64a48855e08ca433d5f627bb95f0fcb1569fc",
+            "replay/predictions.jsonl": "daebad083078d7b1860d0adb2391734c373d8a9fc0c9f320d767eb8ab790b74b",
+            "replay/receipt.json": "8a2f65fe82d8d84fc4c0676cd8b37ffe2c529ed9ae4e6f1daf88a26b3fc18ab7",
+            "replay/resources.json": "55fde6afb1b0043345b632671970058ddd491c53abfa443ec6c4236a39b6e9e1"
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "geometry",
+      "trained_seed": 2027,
+      "repeats": [
+        {
+          "resource_repeat": 1,
+          "configuration_sha256": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+          "latency": {
+            "events": 2,
+            "maximum_seconds": 0.004480916541069746,
+            "p50_seconds": 0.003982416819781065,
+            "p95_seconds": 0.004431066568940878,
+            "scope": "complete_stream_step_including_scoring_replay_and_sql_commit",
+            "warmup_removed": false
+          },
+          "peak_rss_native_units": 222707712,
+          "peak_rss_bytes": 222707712,
+          "peak_rss_unit_system": "Darwin",
+          "peak_rss_scope": "process_lifetime_not_isolated_method",
+          "files": {
+            "configuration.json": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+            "evaluation/report.json": "2803ee4a965bcf08b8994cc17be9cd674ea74ad52fd4782355daab8f27bd68ce",
+            "replay/plan.json": "2bcc7922f53049a60151994bf2ed6fd6ac135588c315a23c405fb957eb78f456",
+            "replay/predictions.jsonl": "daebad083078d7b1860d0adb2391734c373d8a9fc0c9f320d767eb8ab790b74b",
+            "replay/receipt.json": "9a5845bd454be1f08fa4979ef80b9f330ca75089b678dab4ba46a7008f5fe249",
+            "replay/resources.json": "5ee67228be64718b7c91dbbeae16d80a7de81e56311223660c62abe6d19b333c"
+          }
+        },
+        {
+          "resource_repeat": 2,
+          "configuration_sha256": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+          "latency": {
+            "events": 2,
+            "maximum_seconds": 0.004361208062618971,
+            "p50_seconds": 0.0038923330139368773,
+            "p95_seconds": 0.004314320557750761,
+            "scope": "complete_stream_step_including_scoring_replay_and_sql_commit",
+            "warmup_removed": false
+          },
+          "peak_rss_native_units": 222756864,
+          "peak_rss_bytes": 222756864,
+          "peak_rss_unit_system": "Darwin",
+          "peak_rss_scope": "process_lifetime_not_isolated_method",
+          "files": {
+            "configuration.json": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+            "evaluation/report.json": "3a10ce18cc9a2e494dddf7c811e618fdd000e3ee5c88aa1039cf31dc964be524",
+            "replay/plan.json": "2bcc7922f53049a60151994bf2ed6fd6ac135588c315a23c405fb957eb78f456",
+            "replay/predictions.jsonl": "daebad083078d7b1860d0adb2391734c373d8a9fc0c9f320d767eb8ab790b74b",
+            "replay/receipt.json": "ce35b5172a58dc8c51e8e4fb2792a911002a19ff48c9ee287b68152ae4c78dbb",
+            "replay/resources.json": "3474e1e770555cfe3b22e26b77c55181697830a0a4992d0e6b0a509c18f71297"
+          }
+        },
+        {
+          "resource_repeat": 3,
+          "configuration_sha256": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+          "latency": {
+            "events": 2,
+            "maximum_seconds": 0.004314500372856855,
+            "p50_seconds": 0.0037909585516899824,
+            "p95_seconds": 0.004262146190740168,
+            "scope": "complete_stream_step_including_scoring_replay_and_sql_commit",
+            "warmup_removed": false
+          },
+          "peak_rss_native_units": 222674944,
+          "peak_rss_bytes": 222674944,
+          "peak_rss_unit_system": "Darwin",
+          "peak_rss_scope": "process_lifetime_not_isolated_method",
+          "files": {
+            "configuration.json": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+            "evaluation/report.json": "15c292416e9e2bba277d69e7a791808a47ce529e30b9f5d14a5bedc72fa77274",
+            "replay/plan.json": "2bcc7922f53049a60151994bf2ed6fd6ac135588c315a23c405fb957eb78f456",
+            "replay/predictions.jsonl": "daebad083078d7b1860d0adb2391734c373d8a9fc0c9f320d767eb8ab790b74b",
+            "replay/receipt.json": "59ac8dfe375862e71424d1b0f74a5523a930660697ad478e0f2e2a698d89ba7e",
+            "replay/resources.json": "13dd16b867c980adc20dd69b6ca8071f19164e1816ab84cd5b82f7ef10af3fee"
+          }
+        }
+      ]
+    },
+    {
+      "candidate": "geometry",
+      "trained_seed": 3407,
+      "repeats": [
+        {
+          "resource_repeat": 1,
+          "configuration_sha256": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+          "latency": {
+            "events": 2,
+            "maximum_seconds": 0.004336165729910135,
+            "p50_seconds": 0.003785520326346159,
+            "p95_seconds": 0.004281101189553738,
+            "scope": "complete_stream_step_including_scoring_replay_and_sql_commit",
+            "warmup_removed": false
+          },
+          "peak_rss_native_units": 222543872,
+          "peak_rss_bytes": 222543872,
+          "peak_rss_unit_system": "Darwin",
+          "peak_rss_scope": "process_lifetime_not_isolated_method",
+          "files": {
+            "configuration.json": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+            "evaluation/report.json": "851c8a8e34464cb0ba55d13fd40d3584063190030522f5c8313e6622dd511d2c",
+            "replay/plan.json": "8e625820130aa4066b531d066ebca315bf7332d4ce637d478519989768283f79",
+            "replay/predictions.jsonl": "daebad083078d7b1860d0adb2391734c373d8a9fc0c9f320d767eb8ab790b74b",
+            "replay/receipt.json": "3f0fdfc6fc93b62950db43ba8a4763c71e91eb9a12c05dfe4ad57b436a07530b",
+            "replay/resources.json": "87b61017fde9b75d4256b1b610bf9ca1f67d23a007c58a3c7c094628aa6fc51b"
+          }
+        },
+        {
+          "resource_repeat": 2,
+          "configuration_sha256": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+          "latency": {
+            "events": 2,
+            "maximum_seconds": 0.004450915846973658,
+            "p50_seconds": 0.004044665955007076,
+            "p95_seconds": 0.0044102908577769995,
+            "scope": "complete_stream_step_including_scoring_replay_and_sql_commit",
+            "warmup_removed": false
+          },
+          "peak_rss_native_units": 222625792,
+          "peak_rss_bytes": 222625792,
+          "peak_rss_unit_system": "Darwin",
+          "peak_rss_scope": "process_lifetime_not_isolated_method",
+          "files": {
+            "configuration.json": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+            "evaluation/report.json": "0e6327b3e38ff4e9963b398190c1a5582db341a7d8e8c9a563f022867edd8e71",
+            "replay/plan.json": "8e625820130aa4066b531d066ebca315bf7332d4ce637d478519989768283f79",
+            "replay/predictions.jsonl": "daebad083078d7b1860d0adb2391734c373d8a9fc0c9f320d767eb8ab790b74b",
+            "replay/receipt.json": "7b26f92914661d0e3e761207b907aabbf48e85e0be2f07864b44845a052f37f9",
+            "replay/resources.json": "a9778f6088b694741590baa849e3bb696836e6fb9620d7c5718947ee163ad41c"
+          }
+        },
+        {
+          "resource_repeat": 3,
+          "configuration_sha256": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+          "latency": {
+            "events": 2,
+            "maximum_seconds": 0.004304083995521069,
+            "p50_seconds": 0.0037078545428812504,
+            "p95_seconds": 0.004244461050257086,
+            "scope": "complete_stream_step_including_scoring_replay_and_sql_commit",
+            "warmup_removed": false
+          },
+          "peak_rss_native_units": 222445568,
+          "peak_rss_bytes": 222445568,
+          "peak_rss_unit_system": "Darwin",
+          "peak_rss_scope": "process_lifetime_not_isolated_method",
+          "files": {
+            "configuration.json": "286ea2c113eba05f5845e9b95a878b2be4cddde77ea9f27784f0580c1cb380d0",
+            "evaluation/report.json": "340dc7e35dba69e567a1feb76bff3d3ea07912c0cde6c6e6730375322252ebfa",
+            "replay/plan.json": "8e625820130aa4066b531d066ebca315bf7332d4ce637d478519989768283f79",
+            "replay/predictions.jsonl": "daebad083078d7b1860d0adb2391734c373d8a9fc0c9f320d767eb8ab790b74b",
+            "replay/receipt.json": "74d2dfb4c15e823b0e336bee4b1b92d7898b397a24c2dd7efa629a3ab2592e61",
+            "replay/resources.json": "213dd1a5c5d8a3088a5469c374b7ff71efb221fd41aca162e2b7c2fc1e6a2a85"
+          }
+        }
+      ]
+    }
+  ],
+  "repeat_percentiles_retained_individually": true,
+  "pooled_percentiles_computed": false,
+  "same_hardware_isolation_verified": false,
+  "formal_I_complete": false,
+  "collector_sha256": "8b7addfbd33a99cf268f2f56cc257de39f3c56587d98fa43981ed82a6cef28b9"
+}

@@ -146,16 +146,26 @@ def validate_plan_summary(root, inventory):
     return plan, summary
 
 
-def validate_hypotheses(association, diagnostic, selected, mode):
+def validate_hypotheses(association, diagnostic, selected, mode, *, permit_binary64_underflow=False):
     hypotheses = association['hypotheses']
     require(1 <= len(hypotheses) <= 4, 'invalid retained hypothesis count')
     require(association['full_posterior_omitted_mass'] is None and association['moment_matching'] is True, 'association interpretation differs')
     expected = 'forced_all_unmatched_control' if mode == 'M1' else 'normalized_truncated_joint_energy_with_all_unmatched'
     require(association['posterior_interpretation'] == expected, 'association interpretation differs')
+    binary64_weights = []
+    if permit_binary64_underflow and any(h['weight'] == 0 for h in hypotheses):
+        energies = [h['energy'] for h in hypotheses]
+        require(all(math.isfinite(energy) for energy in energies), 'nonfinite association energy')
+        least = min(energies)
+        shifted = [least-energy for energy in energies]
+        log_total = math.log(math.fsum(math.exp(x) for x in shifted))
+        binary64_weights = [math.exp(x-log_total) for x in shifted]
     keys = set()
-    for h in hypotheses:
+    for index, h in enumerate(hypotheses):
         require(set(h) == {'pairs', 'unmatched_left', 'unmatched_right', 'weight', 'energy'}, 'unknown hypothesis fields')
-        require(isinstance(h['weight'], (int, float)) and 0 < h['weight'] <= 1, 'invalid hypothesis mass')
+        weight = h['weight']
+        underflow = bool(binary64_weights) and weight == 0 and binary64_weights[index] == 0
+        require(isinstance(weight, (int, float)) and (0 < weight <= 1 or underflow), 'invalid hypothesis mass')
         require(math.isfinite(h['energy']), 'nonfinite association energy')
         pairs = [tuple(pair) for pair in h['pairs']]
         require(all(len(pair) == 2 and all(type(i) is int for i in pair) for pair in pairs), 'invalid pair indices')

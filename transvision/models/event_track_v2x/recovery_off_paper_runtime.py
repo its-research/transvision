@@ -32,6 +32,12 @@ def make_backend(path, sequence, configuration, *, allocation_policy=None):
     config = RecoveryOffConfig(state=ForestTrackingConfig(**configuration['state']),
                                **configuration['limits'])
     cls = {'bound': RecoveryOffTracker, 'teacher': RecoveryOffTeacher, 'learned': RecoveryOffLearned}[policy]
+    if 'teacher_probe_witness' in configuration:
+        if policy != 'teacher' or configuration['teacher_probe_witness'] != 'restricted_raw_v1':
+            raise ValueError('raw restricted probe evidence requires the teacher runtime')
+        from .recovery_off_teacher_probe_witness import RecoveryOffWitnessTeacher
+
+        cls = RecoveryOffWitnessTeacher
     return cls(path, sequence_id=sequence, config=config,
                **({} if allocation_policy is None else {'allocation_policy': allocation_policy}))
 

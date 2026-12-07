@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-10-11T07:48:13.211725+00:00",
+  "volume": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-train-overlap-controlled-v1/extracted-official-train/train_03",
+  "yaml_files_reverified": 1902,
+  "invalid": [
+    {
+      "path": "testoutput_CAV_data_2022-03-17-10-43-13/1/000188.yaml",
+      "sha256": "5d0bbd84876642bb29951a84e972aa0a93f833ca1413e76890913b232380602a",
+      "error": "annotation half extents must be positive",
+      "nonpositive_extents": {
+        "142": {
+          "extent": [
+            11.738281312562592,
+            -2.4052892134684596,
+            2.008416780981623
+          ],
+          "obj_type": "Truck"
+        }
+      }
+    }
+  ],
+  "failure_retained": true,
+  "export_retried": false
+}

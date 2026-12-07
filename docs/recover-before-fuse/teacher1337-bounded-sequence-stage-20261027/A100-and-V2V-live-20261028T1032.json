@@ -1,0 +1,144 @@
+{
+  "at": "2026-10-28T10:33:58.748657+08:00",
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-28T02:32:56.725836+00:00",
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "task": {
+        "id": "d730774aadd849879a2f3e8244f87f2b",
+        "last_iteration": 0,
+        "name": "V2V complete qualified-output-prefilter unit5 four-card ubuntu26-2 20261028",
+        "running_time": 36731000
+      },
+      "last_activity_time": "2026-10-28T02:32:59.167658+00:00",
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "cf529ba944c04448bb371e1b45a98a7c",
+        "last_iteration": 0,
+        "name": "teacher3407 full46 independent numeric A100 four CPU lanes 20261026",
+        "running_time": 131060000
+      },
+      "last_activity_time": "2026-10-28T02:32:57.075776+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-28T02:33:00.441138+00:00",
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-28T02:32:56.584543+00:00",
+      "queues": [
+        {
+          "id": "9f096a047a6c426fae3650186aebd8ff",
+          "name": "GPU8-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 18,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 71549000
+      },
+      "last_activity_time": "2026-10-28T02:32:57.730089+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "cf529ba944c04448bb371e1b45a98a7c",
+      "status": "in_progress",
+      "last_update": "2026-10-28 02:32:59.303000+00:00",
+      "artifacts": [
+        "resource-admission"
+      ],
+      "recent_log": [
+        "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0002\", \"wall_seconds\": 130921.33705133107, \"CPU_seconds\": 130912.4, \"RSS_bytes\": 793735168}\n",
+        "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0004\", \"wall_seconds\": 130981.28850586107, \"CPU_seconds\": 130974.4, \"RSS_bytes\": 855277568}\n",
+        "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0001\", \"wall_seconds\": 130981.45636768918, \"CPU_seconds\": 130975.98, \"RSS_bytes\": 666697728}\n",
+        "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0000\", \"wall_seconds\": 130981.34580683801, \"CPU_seconds\": 130975.45, \"RSS_bytes\": 658132992}\n"
+      ]
+    },
+    {
+      "task_id": "92a82e0782c1499987fb9e9fcbbea248",
+      "status": "in_progress",
+      "last_update": "2026-10-28 02:33:17.648000+00:00",
+      "artifacts": [
+        "runtime_exp_yaml"
+      ],
+      "recent_log": [
+        "\u001b[K     19/120      22.9G     0.8591     0.5239    0.09527     0.5201   0.004344     0.8645          0      29.92        122        640: 98% \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578 2458/2507 1.5s/it 59:56<1:11\n",
+        "\u001b[K     19/120      22.9G     0.8591     0.5243    0.09529     0.5201   0.004344     0.8649          0      29.92        168        640: 98% \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578 2462/2507 1.5s/it 1:00:02<1:05\n",
+        "\u001b[K     19/120      22.9G     0.8591     0.5243    0.09528     0.5201   0.004343     0.8647          0      29.92        140        640: 98% \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578 2465/2507 1.5s/it 1:00:06<1:01\n",
+        "\u001b[K     19/120      22.9G     0.8592     0.5246    0.09528     0.5202   0.004344     0.8655          0      29.92        109        640: 98% \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2578 2469/2507 1.5s/it 1:00:12<55.3s\n"
+      ]
+    },
+    {
+      "task_id": "d730774aadd849879a2f3e8244f87f2b",
+      "status": "in_progress",
+      "last_update": "2026-10-28 02:33:35.010000+00:00",
+      "artifacts": [
+        "actual-production-runtime-manifest",
+        "complete-unit-resource",
+        "nominal-original-path-readback",
+        "original-row-device-0",
+        "original-row-device-1",
+        "original-row-device-2",
+        "original-row-device-3",
+        "production-runtime-overlay",
+        "runtime-admission-result"
+      ],
+      "recent_log": [
+        "{\"phase\": \"complete_original_sequence_running\", \"unit_index\": 5, \"sequence\": \"testoutput_CAV_data_2022-03-17-11-02-23_1\", \"wall_seconds\": 36243.44489334896, \"process_CPU_seconds\": 36269.83, \"native_process_memory\": {\"observational_only\": true, \"four_parallel_lane_capacity_admitted\": false, \"sampled_native_process_status\": {\"VmHWM\": \"977216 kB\", \"VmRSS\": \"977216 kB\", \"VmSwap\": \"0 kB\", \"Threads\": \"5\"}, \"completed_children_max_rss_bytes_upper_bound\": 963158016, \"completed_children_scope\": \"maximum individual reaped child, includes setup; not aggregate concurrent RSS or final native-only peak\", \"cgroup_memory_current\": \"3975548928\", \"cgroup_memory_peak\": \"3975557120\", \"cgroup_memory_max\": \"max\", \"cgroup_memory_events\": \"low 0\\nhigh 0\\nmax 0\\noom 0\\noom_kill 0\\noom_group_kill 0\\nsock_throttled 0\", \"cgroup_task_isolation_proven\": false}, \"output_bytes\": 1378426695}\n",
+        "{\"phase\": \"complete_original_sequence_running\", \"unit_index\": 5, \"sequence\": \"testoutput_CAV_data_2022-03-17-11-02-23_1\", \"wall_seconds\": 36273.44698667526, \"process_CPU_seconds\": 36299.83, \"native_process_memory\": {\"observational_only\": true, \"four_parallel_lane_capacity_admitted\": false, \"sampled_native_process_status\": {\"VmHWM\": \"977224 kB\", \"VmRSS\": \"977224 kB\", \"VmSwap\": \"0 kB\", \"Threads\": \"5\"}, \"completed_children_max_rss_bytes_upper_bound\": 963158016, \"completed_children_scope\": \"maximum individual reaped child, includes setup; not aggregate concurrent RSS or final native-only peak\", \"cgroup_memory_current\": \"3988611072\", \"cgroup_memory_peak\": \"3988635648\", \"cgroup_memory_max\": \"max\", \"cgroup_memory_events\": \"low 0\\nhigh 0\\nmax 0\\noom 0\\noom_kill 0\\noom_group_kill 0\\nsock_throttled 0\", \"cgroup_task_isolation_proven\": false}, \"output_bytes\": 1389489846}\n",
+        "{\"phase\": \"complete_original_sequence_running\", \"unit_index\": 5, \"sequence\": \"testoutput_CAV_data_2022-03-17-11-02-23_1\", \"wall_seconds\": 36303.4491758775, \"process_CPU_seconds\": 36329.85, \"native_process_memory\": {\"observational_only\": true, \"four_parallel_lane_capacity_admitted\": false, \"sampled_native_process_status\": {\"VmHWM\": \"977224 kB\", \"VmRSS\": \"977224 kB\", \"VmSwap\": \"0 kB\", \"Threads\": \"5\"}, \"completed_children_max_rss_bytes_upper_bound\": 963158016, \"completed_children_scope\": \"maximum individual reaped child, includes setup; not aggregate concurrent RSS or final native-only peak\", \"cgroup_memory_current\": \"3988873216\", \"cgroup_memory_peak\": \"3988873216\", \"cgroup_memory_max\": \"max\", \"cgroup_memory_events\": \"low 0\\nhigh 0\\nmax 0\\noom 0\\noom_kill 0\\noom_group_kill 0\\nsock_throttled 0\", \"cgroup_task_isolation_proven\": false}, \"output_bytes\": 1389489846}\n",
+        "{\"phase\": \"complete_original_sequence_running\", \"unit_index\": 5, \"sequence\": \"testoutput_CAV_data_2022-03-17-11-02-23_1\", \"wall_seconds\": 36333.45131992921, \"process_CPU_seconds\": 36359.87, \"native_process_memory\": {\"observational_only\": true, \"four_parallel_lane_capacity_admitted\": false, \"sampled_native_process_status\": {\"VmHWM\": \"977224 kB\", \"VmRSS\": \"977224 kB\", \"VmSwap\": \"0 kB\", \"Threads\": \"5\"}, \"completed_children_max_rss_bytes_upper_bound\": 963158016, \"completed_children_scope\": \"maximum individual reaped child, includes setup; not aggregate concurrent RSS or final native-only peak\", \"cgroup_memory_current\": \"3988869120\", \"cgroup_memory_peak\": \"3988873216\", \"cgroup_memory_max\": \"max\", \"cgroup_memory_events\": \"low 0\\nhigh 0\\nmax 0\\noom 0\\noom_kill 0\\noom_group_kill 0\\nsock_throttled 0\", \"cgroup_task_isolation_proven\": false}, \"output_bytes\": 1389489846}\n"
+      ]
+    }
+  ]
+}

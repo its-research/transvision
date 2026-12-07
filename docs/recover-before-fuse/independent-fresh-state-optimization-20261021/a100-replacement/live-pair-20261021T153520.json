@@ -1,0 +1,231 @@
+[
+  {
+    "checked_at": "2026-10-21T15:35:20.161725+08:00",
+    "task": "dd343428c89e4f80acf68b3c501043ff",
+    "status": "in_progress",
+    "worker": "10.100.34.18-A100:gpu4,5,6,7",
+    "log_count": 563,
+    "log_path": "/Users/lbin/transvision/docs/recover-before-fuse/independent-fresh-state-optimization-20261021/a100-replacement/live-dd343428-20261021T153520.events.json",
+    "log_sha256": "2d8bdaaf05d431a9ae16658c228c0e24e115be8b086dc4960ec9d49b2d3e05ed",
+    "artifacts": [
+      "full-output-input-admission",
+      "full-output-job",
+      "optimized-bundle"
+    ],
+    "recent_json": [
+      {
+        "stage": "fresh_state:0054:events",
+        "completed": 0,
+        "unit": "verified_events",
+        "rank": 2,
+        "log_timestamp": 1792568103653
+      },
+      {
+        "stage": "fresh_state:0054:states",
+        "completed": 37692,
+        "unit": "verified_states",
+        "rank": 2,
+        "log_timestamp": 1792568103653
+      },
+      {
+        "stage": "optimized_fresh_chunk",
+        "states": 37692,
+        "total_states": 37816,
+        "workers": 8,
+        "wall_seconds": 113.99717686278746,
+        "cpu_seconds": 835.589869067,
+        "log_timestamp": 1792568103653
+      },
+      {
+        "stage": "fresh_state:0054:events",
+        "completed": 0,
+        "unit": "verified_events",
+        "rank": 2,
+        "log_timestamp": 1792568103653
+      },
+      {
+        "stage": "fresh_state:0054:states",
+        "completed": 37816,
+        "unit": "verified_states",
+        "rank": 2,
+        "log_timestamp": 1792568103653
+      },
+      {
+        "stage": "optimized_fresh_chunk",
+        "states": 37816,
+        "total_states": 37816,
+        "workers": 8,
+        "wall_seconds": 113.9973258827813,
+        "cpu_seconds": 835.646179256,
+        "log_timestamp": 1792568103653
+      }
+    ],
+    "completed_phases": {
+      "0002": [
+        "runtime_raw_cache203_context",
+        "structure",
+        "causal",
+        "fresh_state",
+        "conditional_action_search"
+      ],
+      "0010": [
+        "runtime_raw_cache203_context",
+        "structure",
+        "causal",
+        "fresh_state",
+        "conditional_action_search"
+      ],
+      "0023": [
+        "runtime_raw_cache203_context",
+        "structure",
+        "causal",
+        "fresh_state",
+        "conditional_action_search"
+      ],
+      "0032": [
+        "runtime_raw_cache203_context",
+        "structure",
+        "causal",
+        "fresh_state",
+        "conditional_action_search"
+      ],
+      "0036": [
+        "runtime_raw_cache203_context",
+        "structure",
+        "causal",
+        "fresh_state",
+        "conditional_action_search"
+      ],
+      "0047": [
+        "runtime_raw_cache203_context",
+        "structure",
+        "causal",
+        "fresh_state",
+        "conditional_action_search"
+      ],
+      "0054": [
+        "runtime_raw_cache203_context",
+        "structure",
+        "causal"
+      ]
+    },
+    "reuse_logs": []
+  },
+  {
+    "checked_at": "2026-10-21T15:35:20.161725+08:00",
+    "task": "2642a57055da45d19d817b131d84fac1",
+    "status": "in_progress",
+    "worker": "10.100.34.18-A100:gpu0,1,2,3",
+    "log_count": 852,
+    "log_path": "/Users/lbin/transvision/docs/recover-before-fuse/independent-fresh-state-optimization-20261021/a100-replacement/live-2642a570-20261021T153520.events.json",
+    "log_sha256": "c45d7b56049ee70131882ffe046ba0b2294cadda892db8ab6fe702502fcb2f18",
+    "artifacts": [
+      "replay-rank0-sequence0000",
+      "replay-rank0-sequence0000-byte-readback",
+      "replay-rank0-sequence0000-storage",
+      "replay-rank3-sequence0004",
+      "replay-rank3-sequence0004-byte-readback",
+      "replay-rank3-sequence0004-storage",
+      "resource-before-inputs",
+      "resource-inputs-verified"
+    ],
+    "recent_json": [
+      {
+        "completed": 295,
+        "elapsed_seconds": 58132.04156282917,
+        "estimated_finish_utc": "2026-10-21T17:58:26.746989+00:00",
+        "eta_method": "conservative_cumulative_recent_window_rate",
+        "eta_seconds": 37583.75419030882,
+        "eta_status": "estimated",
+        "experiment_acceptance_proven": false,
+        "kind": "rbf_experiment_progress_v1",
+        "progress_percent": 65.26548672566372,
+        "recent_units_per_second": 0.00417733681433249,
+        "stage": "paper_replay_events",
+        "total": 452,
+        "units_per_second": 0.005074654047392499,
+        "log_timestamp": 1792567923921
+      },
+      {
+        "completed": 10,
+        "elapsed_seconds": 632.2203829241917,
+        "estimated_finish_utc": "2026-10-21T12:03:59.007679+00:00",
+        "eta_method": "conservative_cumulative_recent_window_rate",
+        "eta_seconds": 16302.026232398735,
+        "eta_status": "estimated",
+        "experiment_acceptance_proven": false,
+        "kind": "rbf_experiment_progress_v1",
+        "progress_percent": 4.901960784313726,
+        "recent_units_per_second": 0.011900361171940906,
+        "stage": "paper_replay_events",
+        "total": 204,
+        "units_per_second": 0.015817269215122855,
+        "log_timestamp": 1792567938994
+      },
+      {
+        "completed": 39,
+        "elapsed_seconds": 3806.369397301227,
+        "estimated_finish_utc": "2026-10-21T10:44:56.468057+00:00",
+        "eta_method": "conservative_cumulative_recent_window_rate",
+        "eta_seconds": 11509.463578085415,
+        "eta_status": "estimated",
+        "experiment_acceptance_proven": false,
+        "kind": "rbf_experiment_progress_v1",
+        "progress_percent": 27.272727272727273,
+        "recent_units_per_second": 0.009036042322425965,
+        "stage": "paper_replay_events",
+        "total": 143,
+        "units_per_second": 0.010245984015017456,
+        "log_timestamp": 1792567989178
+      },
+      {
+        "completed": 296,
+        "elapsed_seconds": 58211.38650170807,
+        "estimated_finish_utc": "2026-10-21T16:23:32.552489+00:00",
+        "eta_method": "conservative_cumulative_recent_window_rate",
+        "eta_seconds": 31810.2147492487,
+        "eta_status": "estimated",
+        "experiment_acceptance_proven": false,
+        "kind": "rbf_experiment_progress_v1",
+        "progress_percent": 65.48672566371681,
+        "recent_units_per_second": 0.004904085094354305,
+        "stage": "paper_replay_events",
+        "total": 452,
+        "units_per_second": 0.005084915817823969,
+        "log_timestamp": 1792568004257
+      },
+      {
+        "completed": 11,
+        "elapsed_seconds": 704.2561870170757,
+        "estimated_finish_utc": "2026-10-21T11:48:24.133836+00:00",
+        "eta_method": "conservative_cumulative_recent_window_rate",
+        "eta_seconds": 15295.116583723575,
+        "eta_status": "estimated",
+        "experiment_acceptance_proven": false,
+        "kind": "rbf_experiment_progress_v1",
+        "progress_percent": 5.392156862745098,
+        "recent_units_per_second": 0.012618406596873053,
+        "stage": "paper_replay_events",
+        "total": 204,
+        "units_per_second": 0.015619316099431426,
+        "log_timestamp": 1792568009308
+      },
+      {
+        "completed": 12,
+        "elapsed_seconds": 754.1284455982968,
+        "estimated_finish_utc": "2026-10-21T11:08:41.039212+00:00",
+        "eta_method": "conservative_cumulative_recent_window_rate",
+        "eta_seconds": 12862.149702101946,
+        "eta_status": "estimated",
+        "experiment_acceptance_proven": false,
+        "kind": "rbf_experiment_progress_v1",
+        "progress_percent": 5.882352941176471,
+        "recent_units_per_second": 0.014927520239375162,
+        "stage": "paper_replay_events",
+        "total": 204,
+        "units_per_second": 0.015912408648741074,
+        "log_timestamp": 1792568059467
+      }
+    ]
+  }
+]

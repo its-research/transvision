@@ -1,0 +1,283 @@
+{
+  "source_sha256": "355f993dc9e3a672348346195fb11fdff1da59aa61b5abee487fe4eb7ed61975",
+  "unique_transition_events": 3,
+  "all_three_events_have_indexed_recovery": true,
+  "counterfactual_available": false,
+  "formal_IDS_computed": false,
+  "records": [
+    {
+      "sequence": "0018",
+      "to_event": 19,
+      "database_sha256": "60ad619d4c70b0cca3e3edf7a3b6e69b5fcc2f6ab12a527080ea6add62b6f1e0",
+      "candidate": {
+        "event_ordinal": 19,
+        "decision_us": 1626160401099797,
+        "previous_component": 48,
+        "current_component": 48,
+        "output_handle": 1377,
+        "predecessor_handle": 1353,
+        "prior_residual_region_sha256": "b2d459531af6141299464697670029bfdf3a19d6d4fbd13cc50a0c7a4d17f2ac",
+        "previously_discovered": false,
+        "merge_projection": false,
+        "expired_output_only": false,
+        "scope": "actual model output class; physical correctness and emitted state checked separately",
+        "sequence_id": "0018",
+        "sequence_report_sha256": "73eb591d8e27925388e5a9a6f2fa3fa08f187d7102d499a76d1707685f28e6fd",
+        "database_sha256": "60ad619d4c70b0cca3e3edf7a3b6e69b5fcc2f6ab12a527080ea6add62b6f1e0"
+      },
+      "audit_pair": [
+        {
+          "event": 18,
+          "component": 48,
+          "output_handle": 711,
+          "output_sha256": "09ea639938f984aed8ae10e4f82fce3c4ad185f351619522863e60cfd87aab26",
+          "decision": {
+            "action_materialization_prefixes": 0,
+            "action_materialization_steps": 145,
+            "action_search_complete": true,
+            "action_search_steps": 0,
+            "action_space": "all_supported_legal_histories",
+            "conditional_risk": 0.010485377810262753,
+            "decision_rule": "conditional_Hamming",
+            "empty_loss_scope": false,
+            "loss": "mean_identity_root_Hamming",
+            "numeric_certificate": false,
+            "optimization_gap": 0.0,
+            "relaxed_bayes_lower": 0.010485377810262753,
+            "risk_bound": 1.0,
+            "selected_outside_active": false
+          },
+          "expired_output_only": false,
+          "merge_restart": false,
+          "recovery_events": [
+            {
+              "current_component": 48,
+              "output_handle": 711,
+              "predecessor_handle": 707,
+              "previous_component": 48,
+              "previously_discovered": false,
+              "previously_unexpanded": true,
+              "projection_nodes": 141,
+              "projection_recipe": "restrict_current_class_to_predecessor_member_map",
+              "projection_sha256": "9066415c74d6d6f61b2cac2198103aec9e0e687ef60c222ec6d27d0e2f2d0764",
+              "scope": "actual_output_class_outside_previous_active_and_output"
+            }
+          ]
+        },
+        {
+          "event": 19,
+          "component": 48,
+          "output_handle": 1377,
+          "output_sha256": "e657c439962016f8c1a56cfe93934be12742cba66f498ba269845429eb4ab10d",
+          "decision": {
+            "action_materialization_prefixes": 0,
+            "action_materialization_steps": 169,
+            "action_search_complete": true,
+            "action_search_steps": 0,
+            "action_space": "all_supported_legal_histories",
+            "conditional_risk": 0.01829166019597884,
+            "decision_rule": "conditional_Hamming",
+            "empty_loss_scope": false,
+            "loss": "mean_identity_root_Hamming",
+            "numeric_certificate": false,
+            "optimization_gap": 0.0,
+            "relaxed_bayes_lower": 0.01829166019597884,
+            "risk_bound": 1.0,
+            "selected_outside_active": false
+          },
+          "expired_output_only": false,
+          "merge_restart": false,
+          "recovery_events": [
+            {
+              "current_component": 48,
+              "output_handle": 1377,
+              "predecessor_handle": 1353,
+              "previous_component": 48,
+              "previously_discovered": false,
+              "previously_unexpanded": true,
+              "projection_nodes": 145,
+              "projection_recipe": "restrict_current_class_to_predecessor_member_map",
+              "projection_sha256": "02e324303b045df3234c3aa3b1a4eba14540f49f6ad61163701e1599cdd60354",
+              "scope": "actual_output_class_outside_previous_active_and_output"
+            }
+          ]
+        }
+      ],
+      "physical_causal_effect_proven": false
+    },
+    {
+      "sequence": "0025",
+      "to_event": 57,
+      "database_sha256": "f087563f3c2a1d0ef4e0e43d4935e08d1536339f2c3d85ad11578aa1a831aba2",
+      "candidate": {
+        "event_ordinal": 57,
+        "decision_us": 1626161043602563,
+        "previous_component": 18,
+        "current_component": 18,
+        "output_handle": 3873,
+        "predecessor_handle": 3867,
+        "prior_residual_region_sha256": "fd53368e5f528c1cfa80a5f6adbf307bafda9072dffd9cd0b2a2c20488eee654",
+        "previously_discovered": false,
+        "merge_projection": false,
+        "expired_output_only": false,
+        "scope": "actual model output class; physical correctness and emitted state checked separately",
+        "sequence_id": "0025",
+        "sequence_report_sha256": "d01a659ee6f5a9efd8319e8fb763412cedae0189dcb66c25ac206ee323246e2a",
+        "database_sha256": "f087563f3c2a1d0ef4e0e43d4935e08d1536339f2c3d85ad11578aa1a831aba2"
+      },
+      "audit_pair": [
+        {
+          "event": 56,
+          "component": 18,
+          "output_handle": 3400,
+          "output_sha256": "7c6b391c3a43e38d852aa58610b0cfe8d52bddd144020899e800758695a5a84d",
+          "decision": {
+            "action_materialization_prefixes": 0,
+            "action_materialization_steps": 410,
+            "action_search_complete": true,
+            "action_search_steps": 0,
+            "action_space": "all_supported_legal_histories",
+            "conditional_risk": 0.15855104489886335,
+            "decision_rule": "conditional_Hamming",
+            "empty_loss_scope": false,
+            "loss": "mean_identity_root_Hamming",
+            "numeric_certificate": false,
+            "optimization_gap": 0.0,
+            "relaxed_bayes_lower": 0.15855104489886335,
+            "risk_bound": 1.0,
+            "selected_outside_active": false
+          },
+          "expired_output_only": false,
+          "merge_restart": false,
+          "recovery_events": []
+        },
+        {
+          "event": 57,
+          "component": 18,
+          "output_handle": 3873,
+          "output_sha256": "8d9a61793aaa55f85a37e14bd3b24754d5a824f00c90f8abc9bca730403278c3",
+          "decision": {
+            "action_materialization_prefixes": 0,
+            "action_materialization_steps": 416,
+            "action_search_complete": true,
+            "action_search_steps": 0,
+            "action_space": "all_supported_legal_histories",
+            "conditional_risk": 0.008335635963558791,
+            "decision_rule": "conditional_Hamming",
+            "empty_loss_scope": false,
+            "loss": "mean_identity_root_Hamming",
+            "numeric_certificate": false,
+            "optimization_gap": 0.0,
+            "relaxed_bayes_lower": 0.008335635963558791,
+            "risk_bound": 1.0,
+            "selected_outside_active": false
+          },
+          "expired_output_only": false,
+          "merge_restart": false,
+          "recovery_events": [
+            {
+              "current_component": 18,
+              "output_handle": 3873,
+              "predecessor_handle": 3867,
+              "previous_component": 18,
+              "previously_discovered": false,
+              "previously_unexpanded": true,
+              "projection_nodes": 410,
+              "projection_recipe": "restrict_current_class_to_predecessor_member_map",
+              "projection_sha256": "e606f7b8db96499d0cb76320beffb342a76f34d958f4e2cb3e135ac28aaf18e8",
+              "scope": "actual_output_class_outside_previous_active_and_output"
+            }
+          ]
+        }
+      ],
+      "physical_causal_effect_proven": false
+    },
+    {
+      "sequence": "0055",
+      "to_event": 171,
+      "database_sha256": "d5962229aa974902259d0668b1bc70e1f5df2637c92ae56e36f854d80c03b591",
+      "candidate": {
+        "event_ordinal": 171,
+        "decision_us": 1626166660220949,
+        "previous_component": 75,
+        "current_component": 75,
+        "output_handle": 1543,
+        "predecessor_handle": 1543,
+        "prior_residual_region_sha256": "db19cfb7bb682633385639c882b1d21c8c6817778242fb240f0e6cdddd5f39c7",
+        "previously_discovered": false,
+        "merge_projection": false,
+        "expired_output_only": false,
+        "scope": "actual model output class; physical correctness and emitted state checked separately",
+        "sequence_id": "0055",
+        "sequence_report_sha256": "ae8e908948af7244bbd6a1fd3f521f3be1f5ee4aa35ee1ccaee45dd477608c70",
+        "database_sha256": "d5962229aa974902259d0668b1bc70e1f5df2637c92ae56e36f854d80c03b591"
+      },
+      "audit_pair": [
+        {
+          "event": 170,
+          "component": 75,
+          "output_handle": 696,
+          "output_sha256": "a7014a68c4051cb217eb199fa93dc80547dc68551f776bb5a77c7cda1401da05",
+          "decision": {
+            "action_materialization_prefixes": 0,
+            "action_materialization_steps": 63,
+            "action_search_complete": false,
+            "action_search_steps": 1983,
+            "action_space": "all_supported_legal_histories",
+            "conditional_risk": 0.3883768263862614,
+            "decision_rule": "conditional_Hamming",
+            "empty_loss_scope": false,
+            "loss": "mean_identity_root_Hamming",
+            "numeric_certificate": false,
+            "optimization_gap": 0.01167939978517063,
+            "relaxed_bayes_lower": 0.3766974266010908,
+            "risk_bound": 1.0,
+            "selected_outside_active": false
+          },
+          "expired_output_only": false,
+          "merge_restart": false,
+          "recovery_events": []
+        },
+        {
+          "event": 171,
+          "component": 75,
+          "output_handle": 1543,
+          "output_sha256": "23f58568a8e015790cd817e0bdd6d451eec94f607e9dbc37c4a27e9ef0ed9c12",
+          "decision": {
+            "action_materialization_prefixes": 0,
+            "action_materialization_steps": 63,
+            "action_search_complete": true,
+            "action_search_steps": 0,
+            "action_space": "all_supported_legal_histories",
+            "conditional_risk": 0.20454146611857002,
+            "decision_rule": "conditional_Hamming",
+            "empty_loss_scope": false,
+            "loss": "mean_identity_root_Hamming",
+            "numeric_certificate": false,
+            "optimization_gap": 0.0,
+            "relaxed_bayes_lower": 0.20454146611857002,
+            "risk_bound": 1.0,
+            "selected_outside_active": false
+          },
+          "expired_output_only": false,
+          "merge_restart": false,
+          "recovery_events": [
+            {
+              "current_component": 75,
+              "output_handle": 1543,
+              "predecessor_handle": 1543,
+              "previous_component": 75,
+              "previously_discovered": false,
+              "previously_unexpanded": true,
+              "projection_nodes": 63,
+              "projection_recipe": "restrict_current_class_to_predecessor_member_map",
+              "projection_sha256": "23f58568a8e015790cd817e0bdd6d451eec94f607e9dbc37c4a27e9ef0ed9c12",
+              "scope": "actual_output_class_outside_previous_active_and_output"
+            }
+          ]
+        }
+      ],
+      "physical_causal_effect_proven": false
+    }
+  ]
+}

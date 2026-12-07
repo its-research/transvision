@@ -1,0 +1,40 @@
+{
+  "at": "2026-11-03T22:52:18.386235+08:00",
+  "requested_physical_GPUs_per_task": 4,
+  "workers": [
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "task_id": "e9614d78fd5541f3bb98bd118d67ea46",
+      "last_activity_time": "2026-11-03T14:52:16.089115+00:00"
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "task_id": null,
+      "last_activity_time": "2026-11-03T14:51:49.306848+00:00"
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task_id": null,
+      "last_activity_time": "2026-11-03T14:51:53.922905+00:00"
+    }
+  ],
+  "declared_mask_nonoverlapping_idle_candidates": [
+    "ubuntu26-2:gpu4,5,6,7"
+  ],
+  "queues": [
+    {
+      "id": "9f096a047a6c426fae3650186aebd8ff",
+      "name": "GPU8-2080ti",
+      "queued_task_ids": []
+    },
+    {
+      "id": "fba9d89ec29e485a9f35df12dd7639ad",
+      "name": "GPU4-2080ti",
+      "queued_task_ids": []
+    }
+  ],
+  "actual_GPU_UUIDs_freshly_verified": false,
+  "runtime_and_complete_storage_admitted": false,
+  "task_created": false,
+  "task_queued": false
+}

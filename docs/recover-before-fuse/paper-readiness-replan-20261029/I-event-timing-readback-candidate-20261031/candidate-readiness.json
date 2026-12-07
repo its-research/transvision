@@ -1,0 +1,56 @@
+{
+  "at": "2026-10-31T16:52:24.886685+08:00",
+  "kind": "I_event_timing_additive_readback_candidate_ready_v1",
+  "entry": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/I-event-timing-readback-candidate-20261031/read_event_timings.py",
+    "bytes": 8728,
+    "sha256": "f88cbfb36d70e1e1d27f2e38353abd986f73e64c581c47ee437179340b2c405a"
+  },
+  "controls": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/I-event-timing-readback-candidate-20261031/test_event_timing_readback.py",
+    "bytes": 8483,
+    "sha256": "d923946280617f3f1d9a84e4aaa1a225bde057edf58b2606ab4aca3a45477411"
+  },
+  "test_log": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/I-event-timing-readback-candidate-20261031/software-controls-final.log",
+    "bytes": 1419,
+    "sha256": "f36070c01e0a674497a0d98c0bcdbc440559694d9524c6abd68115d42b1bbfff"
+  },
+  "source_contract": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/I-event-timing-readback-candidate-20261031/source-contract.json",
+    "bytes": 3060,
+    "sha256": "b668acfa3a5412d7118f79c44aa2f02c596a68ec7564739db3af85199e83e7e9"
+  },
+  "software_test_groups_passed": 10,
+  "source_pins_unchanged": true,
+  "actual_CLI_software_fixture_passed": true,
+  "new_capabilities": [
+    "receipt_and_schedule_SHA_bound_complete_event_readback",
+    "p50_p95_p99_max_and_sum_from_all_events",
+    "no_warmup_row_discard",
+    "three_distinct_same_input_model_source_attempts_mean_sample_standard_deviation",
+    "explicit_unknown_process_wall_CPU_end_to_end_throughput",
+    "no_isolation_or_full_I1_claim"
+  ],
+  "discovered_scope_distinctions": [
+    "paper_resources lacks p99; resource_sweep already has p99 and randomized repeats",
+    "GPU resource runtime already reports replay throughput",
+    "scan_paper_resources stage process_wall_seconds is elapsed wall rather than CPU",
+    "stream.step timer excludes external JSONL output, setup, final close/hash/report"
+  ],
+  "remaining_full_I_gates": [
+    "complete matched teacher and priority model qualification",
+    "train-only I0 selection and immutable configurations before G/H",
+    "all frozen configurations and full schedules at least3 isolated repetitions",
+    "same hardware threads batching and warmup with independent resource ownership evidence",
+    "complete RSS/cache/raw-factor/frontier/state/model/recomputation accounting",
+    "separate setup warmup measured replay total wall and CPU timing",
+    "complete prediction/factor and independent numerical equality",
+    "independent reporting of raw per-repeat costs and full K curves"
+  ],
+  "actual_replay_or_model_or_GT_execution": false,
+  "live_tasks_changed": false,
+  "new_numerical_qualification": 0,
+  "full_I_or_A_K_accepted": false,
+  "formal_timing_campaign_started": false
+}

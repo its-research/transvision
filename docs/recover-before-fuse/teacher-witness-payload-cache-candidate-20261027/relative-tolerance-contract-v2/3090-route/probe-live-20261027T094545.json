@@ -1,0 +1,57 @@
+{
+  "at": "2026-10-27T09:45:44.341246+08:00",
+  "task_id": "c8d3305453c345c38314a30a83b0c513",
+  "status": "in_progress",
+  "artifacts": [],
+  "events": [
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "c8d3305453c345c38314a30a83b0c513",
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "msg": "\n=============\n== PyTorch ==\n=============\n\nNVIDIA Release 24.12 (build 126674149)\nPyTorch Version 2.6.0a0+df5bbc0\nContainer image Copyright (c) 2024, NVIDIA CORPORATION & AFFILIATES. All rights reserved.\nCopyright (c) 2014-2024 Facebook Inc.\nCopyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)\nCopyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)\nCopyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)\nCopyright (c) 2011-2013 NYU                      (Clement Farabet)\nCopyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)\nCopyright (c) 2006      Idiap Research Institute (Samy Bengio)\nCopyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)\nCopyright (c) 2015      Google Inc.\nCopyright (c) 2015      Yangqing Jia\nCopyright (c) 2013-2016 The Caffe contributors\nAll rights reserved.\n\nVarious files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.\n\nThis container image and its contents are governed by the NVIDIA Deep Learning Container License.\nBy pulling and using the container, you accept the terms and conditions of this license:\nhttps://developer.nvidia.com/ngc/nvidia-deep-learning-container-license\n",
+      "timestamp": 1793065542468,
+      "model_event": false,
+      "@timestamp": "2026-10-27T01:44:26.660Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "INFO",
+      "task": "c8d3305453c345c38314a30a83b0c513",
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "msg": "Executing: ['docker', 'run', '-t', '--gpus', '\"device=4,5,6,7\"', '--shm-size', '96g', '-v', '/opt/clearml_ssh:/root/.ssh:ro', '--add-host', 'gitcenter.aipark.com:10.100.34.111', '--add-host', 'minio.zhht.ai.com:10.100.34.118', '-l', 'clearml-worker-id=10.100.34.27-3090:gpu4,5,6,7', '-l', 'clearml-parent-worker-id=10.100.34.27-3090:gpu4,5,6,7', '-e', 'CLEARML_WORKER_ID=10.100.34.27-3090:gpu4,5,6,7', '-e', 'CLEARML_DOCKER_IMAGE=gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb', '-e', 'CLEARML_TASK_ID=c8d3305453c345c38314a30a83b0c513', '-v', '/home/yangping/.gitconfig:/.ssh.git/.gitconfig', '-v', '/tmp/.clearml_agent.70375d8l.cfg:/tmp/clearml.conf', '-e', 'CLEARML_CONFIG_FILE=/tmp/clearml.conf', '-v', '/tmp/clearml_agent.ssh.n1_vvsat:/.ssh', '-v', '/home/yangping/.clearml/apt-cache.2:/var/cache/apt/archives', '-v', '/home/yangping/.clearml/pip-cache:/root/.cache/pip', '-v', '/home/yangping/.clearml/pip-download-cache:/root/.clearml/pip-download-cache', '-v', '/ssd/.clearml/cache:/clearml_agent_cache', '-v', '/home/yangping/.clearml/vcs-cache:/root/.clearml/vcs-cache', '-v', '/home/yangping/.clearml/venvs-cache:/root/.clearml/venvs-cache', '--rm', 'gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb', 'bash', '-c', 'echo \\'Binary::apt::APT::Keep-Downloaded-Packages \"true\";\\' > /etc/apt/apt.conf.d/docker-clean ; chown -R $(whoami) $HOME/.cache/pip ; export DEBIAN_FRONTEND=noninteractive ; export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL\" ; cp -Rf /.ssh -T ~/.ssh ; cp -Rf /.ssh.git -T ~/ ; [ ! -z $(which git 2> /dev/null || command -v git) ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL git\" ; declare LOCAL_PYTHON ; [ ! -z $LOCAL_PYTHON ] || for i in {20..5}; do (which python3.$i 2> /dev/null || command -v python3.$i) && python3.$i -m pip --version && export LOCAL_PYTHON=$(which python3.$i 2> /dev/null || command -v python3.$i) && break ; done ; [ ! -z $LOCAL_PYTHON ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL python3-pip\" ; [ -z \"$CLEARML_APT_INSTALL\" ] || (apt-get update -y ; apt-get install -y $CLEARML_APT_INSTALL) || (dnf install -y $CLEARML_APT_INSTALL) ; rm -f /usr/lib/python3.*/EXTERNALLY-MANAGED ; [ ! -z $LOCAL_PYTHON ] || export LOCAL_PYTHON=python3 ; $LOCAL_PYTHON -m pip --version > /dev/null || export LOCAL_PYTHON=$(PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin command -v python3) ; $LOCAL_PYTHON -m pip install -U \"pip==25.0.1 ; python_version >= \\'3.12\\'\" ; $LOCAL_PYTHON -m pip install -U clearml-agent ; cp /tmp/clearml.conf ~/default_clearml.conf ; NVIDIA_VISIBLE_DEVICES=all $LOCAL_PYTHON -u -m clearml_agent execute --disable-monitoring  --id c8d3305453c345c38314a30a83b0c513']\n",
+      "timestamp": 1793065517315,
+      "model_event": false,
+      "@timestamp": "2026-10-27T01:44:01.531Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "INFO",
+      "task": "c8d3305453c345c38314a30a83b0c513",
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "msg": "Running Task c8d3305453c345c38314a30a83b0c513 inside docker: gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb arguments: []\n",
+      "timestamp": 1793065517232,
+      "model_event": false,
+      "@timestamp": "2026-10-27T01:44:01.448Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "INFO",
+      "task": "c8d3305453c345c38314a30a83b0c513",
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "msg": "task c8d3305453c345c38314a30a83b0c513 pulled from a42b106a00ce4ac09a42454df7541e89 by worker 10.100.34.27-3090:gpu4,5,6,7\n",
+      "timestamp": 1793065517144,
+      "model_event": false,
+      "@timestamp": "2026-10-27T01:44:01.362Z",
+      "metric": "",
+      "variant": ""
+    }
+  ],
+  "numeric_execution": false
+}

@@ -1,0 +1,141 @@
+{
+  "at": "2026-10-30T20:00:32.071011+08:00",
+  "checks": 31,
+  "results": [
+    {
+      "name": "synthetic_full_scope_positive_not_Linux_evidence",
+      "passed": true
+    },
+    {
+      "name": "passed_false",
+      "passed": true
+    },
+    {
+      "name": "wrong_runtime",
+      "passed": true
+    },
+    {
+      "name": "wrong_manifest",
+      "passed": true
+    },
+    {
+      "name": "reduced24workers",
+      "passed": true
+    },
+    {
+      "name": "changed_prefetch",
+      "passed": true
+    },
+    {
+      "name": "false192claim",
+      "passed": true
+    },
+    {
+      "name": "false_modelclaim",
+      "passed": true
+    },
+    {
+      "name": "false_memoryclaim",
+      "passed": true
+    },
+    {
+      "name": "false_OOMclaim",
+      "passed": true
+    },
+    {
+      "name": "wrong_fetch_bound",
+      "passed": true
+    },
+    {
+      "name": "missing_batch",
+      "passed": true
+    },
+    {
+      "name": "duplicate_batch",
+      "passed": true
+    },
+    {
+      "name": "altered_batch_SHA",
+      "passed": true
+    },
+    {
+      "name": "altered_parent_rng",
+      "passed": true
+    },
+    {
+      "name": "missing_worker_init",
+      "passed": true
+    },
+    {
+      "name": "wrong_worker_pid",
+      "passed": true
+    },
+    {
+      "name": "altered_worker_rng",
+      "passed": true
+    },
+    {
+      "name": "missing_freeze",
+      "passed": true
+    },
+    {
+      "name": "changed_initializer",
+      "passed": true
+    },
+    {
+      "name": "worker_seed_changed",
+      "passed": true
+    },
+    {
+      "name": "wrong_memory_parent",
+      "passed": true
+    },
+    {
+      "name": "sum_memory_claim",
+      "passed": true
+    },
+    {
+      "name": "missing_source_bytes",
+      "passed": true
+    },
+    {
+      "name": "source_tamper",
+      "passed": true
+    },
+    {
+      "name": "missing_trace",
+      "passed": true
+    },
+    {
+      "name": "extra_file",
+      "passed": true
+    },
+    {
+      "name": "missing_parent_restore_receipt",
+      "passed": true
+    },
+    {
+      "name": "duplicate_json_key",
+      "passed": true
+    },
+    {
+      "name": "nonfinite_json",
+      "passed": true
+    },
+    {
+      "name": "missing_memory_stays_unknown_not_zero",
+      "passed": true
+    }
+  ],
+  "scope": "synthetic metadata and real8source bytes only",
+  "actual_Linux_workers_started": 0,
+  "model_or_optimizer_run": false,
+  "original192worker_gate_passed": false,
+  "OOM_fixed": false,
+  "source_SHA": {
+    "validate_gc_worker_evidence.py": "db60fc0cdecf3afdd4ce674405ba902dad70248dcf71b7f88b341d3c7931f519",
+    "collect_gc_control_directory.py": "7df5bb134661d6644f08bc395e5320614fe66d0c18de248e0e4c12d6be0794db",
+    "run_gc_fork_pipeline_control.py": "f0d01ed30cd96377185acc470ff180be345935ab8d76a92ed33cc81428d115d0",
+    "gc-control-source-pins.json": "d87f552de5310682fb57e453eefc5ea0ebd520eed0426b9d70cf44da23278923"
+  }
+}

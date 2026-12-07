@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-10-22T08:57:15.536275+08:00",
+  "scope": "Dependency and evidence-scope review; no new numerical qualification",
+  "evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/stage2-exact-matrix-boundary-coverage-current.json",
+      "sha256": "24ad23d80de9c35686f1e9333fa2d09a750f4c021853231d2ec6955dd1d9a034"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/stage2-expiry-paired-regret-independent-readback-current.json",
+      "sha256": "a4776ee6bcc163f0c3c3da085d2d1488835c46d623b919847f5aafacb600d7fd"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/F-recovery-witness-risk-boundary-reconciliation-20261019.json",
+      "sha256": "7aed72bd8f3cb3a79c4ca7c476d55d14ad7ff529b06e76cd01b373e81281d981"
+    }
+  ],
+  "reuse": [
+    "finite-model exact matrix192cases/1920snapshots",
+    "separate fixed event components for retransmission/conflict, gate/budget, empty-side/no-edge and late delivery",
+    "72 paired expiry regret records within their finite model scope"
+  ],
+  "do_not_infer": [
+    "absence of fields in matrix means missing project-wide boundary tests",
+    "model regret equals physical identity risk",
+    "final synthetic improvement implies superiority at every budget"
+  ],
+  "next_required_work": [
+    {
+      "item": "real-data causal recovery witness",
+      "requires": "qualified runtime output with retained/frontier history and matched recovery-off input",
+      "proof": "previously frontier-only history recovered, current legal decision changes, past output unchanged; independent physical-error evaluation",
+      "status": "not established by these synthetic receipts"
+    },
+    {
+      "item": "same-action-set full-search regret",
+      "requires": "explicit identical legal action support and independently enumerated posterior on tractable components",
+      "proof": "exact optimum and chosen-action risk under same support; preserve capacity-undecided decisions outside tractable scope",
+      "status": "existing complete cohort receipts explicitly do not establish general full-search regret"
+    },
+    {
+      "item": "same-resource superiority",
+      "requires": "train-frozen configuration and isolated measured repetitions",
+      "proof": "paired quality and total-resource curves; retain negative results",
+      "status": "not established by causal witness or expiry pairs"
+    }
+  ],
+  "running_tasks_modified": false,
+  "full_F_complete": false
+}

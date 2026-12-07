@@ -1,0 +1,11 @@
+# 主森林6291失败归档：单次完整流式保存待授权
+
+来源为Task 6291e52825e245a08c9a113fd80d1707已注册attempt-preservation，35,727,575,040字节，SHA256 15f649531899bb0419e3f2b1a457aeef6becde71d3d2f2baa15e48f381717482。原注册成员索引SHA256 6e673e34ce6286aefa17fb4d77f31acd3d85663bc4017b819362b4ffa5dd40ec，234成员。现有范围日志校验不能替代此整包读回。
+
+入口stream_failure_archive_to_external_once.py只编排与传输。archive_stream_worker.py在112读取既有文件服务器原资产，完整计算来源归档SHA，同时将字节经SSH存入Mac外置盘 /Volumes/Data/test/recover-before-fuse/mainforest2027-6291e528-full-failure-archive-readback-20261102。保存flush/fsync后再将同一文件反向流至112，独立核验完整保存字节和全部234成员SHA。Mac不计算SHA或解释归档，112不保存大载荷副本。两次传输合计约71.46GB，不解压数据库、不运行数值或模型、不删除来源和失败结果。
+
+执行前须具体传输授权、核对源Task终态/注册大小与SHA、核对实际远端脚本SHA、外置盘至少原归档大小加5GiB空闲。新目录与远端尝试目录排他创建，失败保留部分文件与进度，不自动重试。worker 6502字节，SHA256 1f43b2484d7c3662e99711f8e70d9936de37a5aeb07b7e47b111f64af5b9997e；controller 4871字节，SHA256 b8767735837b82aee496c72fc708d2452ebc1240320d353c74dddcbcce1e8a24。
+
+112已完成45项软件控制，包括篡改归档/成员/来源/收据拒绝、完整EOF、远端执行源码绑定和Mac无哈希/归档/数值库导入。实际大归档HTTP GET为0，尚未传输。这些软件检查不构成实际整包保存或实验数值验收。
+
+这项授权只覆盖原失败归档保存与SHA校验；不覆盖修复包发布、主森林新验收尝试或修改teacher。新验收入口与独立收集器应继续准备，原失败保全门槛不降低。

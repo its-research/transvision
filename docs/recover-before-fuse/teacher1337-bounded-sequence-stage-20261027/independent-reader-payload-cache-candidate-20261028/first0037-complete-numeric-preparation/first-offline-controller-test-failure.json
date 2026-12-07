@@ -1,0 +1,7 @@
+{
+  "scope": "local synthetic controller test only",
+  "failure": "AST selected the earlier stage-authorization check, which precedes the dependency guard; it did not select the actual stage block containing root.mkdir()",
+  "fix": "select the stage block that creates the destination",
+  "remote_attempt_started": false,
+  "experiment_retry": false
+}

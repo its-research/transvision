@@ -1,0 +1,101 @@
+{
+  "at": "2026-10-27T11:59:31.408793+08:00",
+  "fixed_case": {
+    "seed": 1337,
+    "sequence": "0001",
+    "event_ordinal": 135,
+    "frame": "000357"
+  },
+  "existing_off_task": "1b7f24ea882d4534b573e281f4631281",
+  "historical_terminal": "failed",
+  "registered_receipt": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-1337-failed-output-readback-20261011/registered-byte-readback.json",
+    "sha256": "6632ac1c66469360745d8927be5fb5a48e77a31b20f5c4e83307ef1833e16e1c"
+  },
+  "archive": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-1337-failed-output-readback-20261011/replay-rank1.tar.gz",
+    "bytes": 60100198,
+    "sha256": "20ca22f5fd16ab7ad8e1d0de46dddb8a4803d55ab67f617589cf0431d968ab86",
+    "inventory": [
+      {
+        "name": "rank-1",
+        "bytes": 0
+      },
+      {
+        "name": "rank-1/0001",
+        "bytes": 0
+      },
+      {
+        "name": "rank-1/0001/audit.jsonl",
+        "bytes": 18058456
+      },
+      {
+        "name": "rank-1/0001/plan.json",
+        "bytes": 18659
+      },
+      {
+        "name": "rank-1/0001/predictions.jsonl",
+        "bytes": 35496717
+      },
+      {
+        "name": "rank-1/0001/sequence-0.sqlite",
+        "bytes": 186970112
+      },
+      {
+        "name": "rank-1/0001/sequence-0.sqlite-journal",
+        "bytes": 591488
+      }
+    ]
+  },
+  "full_member_SHA_readback": [
+    {
+      "member": "rank-1/0001/audit.jsonl",
+      "bytes": 18058456,
+      "sha256": "6ce86485736141041451d79d9dbc125f8a2c90afea5699540b025d3f2b33967f",
+      "committed_records": 129,
+      "ordinal_range": [
+        0,
+        128
+      ],
+      "first_event_or_frame": "original-paired-train-v1:0001:000211",
+      "last_event_or_frame": "original-paired-train-v1:0001:000349"
+    },
+    {
+      "member": "rank-1/0001/predictions.jsonl",
+      "bytes": 35496717,
+      "sha256": "b777601fafc547016df3e471112baec0a8e08901cdd883998817f17001924bbd",
+      "committed_records": 129,
+      "ordinal_range": [
+        0,
+        128
+      ],
+      "first_event_or_frame": "000211",
+      "last_event_or_frame": "000349"
+    }
+  ],
+  "existing_fresh_state_report": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-1337-failed-output-readback-20261011/fresh-state-prefix-rank1.json",
+    "sha256": "53b3ccc9cdd9ddc4e755e629008ea036e396d2589fd4142552e3ee66d75572d5",
+    "result": {
+      "sequence": "0001",
+      "database_sha256": "75ed2e970fe110de25a34b2c0e1a0ea9ebefa8275837970525360274b9df495a",
+      "states": 21158,
+      "events": 129,
+      "predictions": 17835,
+      "max_abs_error": 1.318767317570746e-11,
+      "atol": 1e-08,
+      "rtol": 1e-08,
+      "stored_states_and_chosen_outputs_checked": true,
+      "identity_search_and_partition_bound_acceptance": false,
+      "paper_performance_complete": false
+    }
+  },
+  "fixed_event_135_covered_by_this_archive": false,
+  "next_missing_ordinal_after_sealed_prefix": 129,
+  "additional_events_needed_to_include_fixed_case": 7,
+  "scope": "This specific original failed archive ends at ordinal128. It cannot supply actual off output at event135. This is not a search-wide proof that no other admissible asset exists.",
+  "new_replay": false,
+  "journal_recovered": false,
+  "teacher_modified": false,
+  "full_F_accepted": false
+}

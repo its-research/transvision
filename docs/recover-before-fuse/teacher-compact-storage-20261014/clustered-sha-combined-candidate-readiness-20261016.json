@@ -1,0 +1,87 @@
+{
+  "checked_at": "2026-10-16T01:03:38.738583+00:00",
+  "status": "combined_software_candidate_qualified_reviewable_real_retry_contract_not_prepared",
+  "candidate_entry_sha256": "59c37497f865beb3680c44b8b53f675313773625f6702459f0f660aa9b0d2378",
+  "software_controls": {
+    "sequential_SHA_failure_controls": 13,
+    "window_admission_controls": 12,
+    "full_storage_entry": 14,
+    "original_production_prefix": 14,
+    "all_passed": true
+  },
+  "synthetic_performance": {
+    "manytable": {
+      "baseline_mean_seconds": 14.196524115744978,
+      "candidate_mean_seconds": 13.38777276640758,
+      "measured_reduction_fraction": 0.056968265100922455,
+      "baseline_range_bytes": 3797237956,
+      "candidate_range_bytes": 3797237956,
+      "baseline_SHA_range_bytes": 152112372,
+      "candidate_SHA_range_bytes": 152112372,
+      "all_rows_equal": true
+    },
+    "indexed_modeled_transfer": {
+      "baseline_mean_seconds": 10.84105614386499,
+      "candidate_mean_seconds": 9.985746087972075,
+      "measured_reduction_fraction": 0.07889545488397265,
+      "baseline_range_bytes": 708965136,
+      "candidate_range_bytes": 658633488,
+      "baseline_SHA_range_bytes": 118881200,
+      "candidate_SHA_range_bytes": 135658416,
+      "all_rows_equal": true
+    }
+  },
+  "modeled_transfer_condition": {
+    "bytes_per_second": 104857600,
+    "request_delay_seconds": 0.002,
+    "actual_network_measured": false
+  },
+  "source_SHA_extra_read_caveat": "Exact selective-cache candidate may fetch an extra compressed block when rereading SQLite header after full SHA. Plain-page phase-only profile did not include this exact header behavior; exact candidate results above take precedence.",
+  "resource_contract_required_unchanged": {
+    "host": "10.100.35.112",
+    "CPU_affinity": [
+      0
+    ],
+    "CPU_quota": 1,
+    "RAM_bytes": 2147483648,
+    "swap_bytes": 0,
+    "CUDA_disabled": true,
+    "wall_seconds": 14400,
+    "source_page_file_cap_bytes": 1073741824,
+    "max_compact_bytes": 8589934592,
+    "max_output_representations_bytes": 17179869184
+  },
+  "original_full_oracles_retained": true,
+  "all_prior_failures_preserved": true,
+  "scientific_acceptance": false,
+  "full_cohort_qualified": false,
+  "real_input_retried": false,
+  "real_retry_candidate_ready": false,
+  "user_new_retry_approval_obtained": false,
+  "four_hour_feasibility_proven": false,
+  "next_safe_action": "Prepare a frozen one-attempt contract/launcher preserving latest failed partial database and journal, exact original input hashes, dependency prefix and guard-before-input. Then request separate explicit approval; do not reuse historical112approval.",
+  "ETA_seconds": null,
+  "evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/clustered-sha-full-entry-controls-readback-20261016/readback-summary.json",
+      "sha256": "1913a46600c414b4ee1889104d256fa235b3eb23f2c6d705b4a66a9bb87be542"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/clustered-sha-production-prefix-controls-readback-20261016/readback-summary.json",
+      "sha256": "a8ca784b141097a0b8b120807fe835c19092a7415fc72b281587c78af08b34d8"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/clustered-sha-validation-profile-readback-20261016/readback-summary.json",
+      "sha256": "8edd938cef3520a3e8107231db6a201287f6acebcf1adc494c8742ba005daf06"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/window-admission-controls-v2-readback-20261016/readback-summary.json",
+      "sha256": "ef811ac03b86fbf04092d91a684c9e382222298885b42d03459e954da61890f2"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/sequential-sha-controls-readback-20261016/readback-summary.json",
+      "sha256": "96a1dfe9a35b324e62092f6a38be1849dcff74ae899e77278feb67b406c3d413"
+    }
+  ],
+  "latest_live_state_evidence": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/ClearML-heartbeat-readonly-20261016-090051.json"
+}

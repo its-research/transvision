@@ -1,0 +1,358 @@
+{
+  "authority": "User explicit reply 2026-10-11: \u6279\u51c6\u901a\u8def\u6838\u9a8c\u53ca\u9010\u4e2a\u91cd\u8dd1",
+  "created_at": "2026-10-11T02:10:24.354726+00:00",
+  "jobs": {
+    "probe": {
+      "name": "RBF V2V 3090 input route probe authorized 20261011",
+      "source_sha256": "fba9d463e622d16cf809cd4c7ce491cce687dd9dc2277a296926069196bff187",
+      "status": "completed",
+      "fleet": {
+        "checked_at": "2026-10-11T02:10:24.357079+00:00",
+        "workers": [
+          {
+            "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.088123+00:00",
+            "last_activity_time": "2026-10-11 02:10:00.729640+00:00",
+            "last_report_time": "2026-10-11 02:10:00.729640+00:00",
+            "queues": [
+              {
+                "id": "f599c282a8a848d1a0c8d47519a679c3",
+                "name": "GPU8-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3,4,5,6,7"
+          },
+          {
+            "id": "10.100.34.27-3090:gpu0,1,2,3",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.086463+00:00",
+            "last_activity_time": "2026-10-11 02:10:03.899378+00:00",
+            "last_report_time": "2026-10-11 02:10:03.899378+00:00",
+            "queues": [
+              {
+                "id": "a42b106a00ce4ac09a42454df7541e89",
+                "name": "GPU4-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3"
+          },
+          {
+            "id": "10.100.34.27-3090:gpu4,5,6,7",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.070505+00:00",
+            "last_activity_time": "2026-10-11 02:10:20.234894+00:00",
+            "last_report_time": "2026-10-11 02:10:20.234894+00:00",
+            "queues": [
+              {
+                "id": "a42b106a00ce4ac09a42454df7541e89",
+                "name": "GPU4-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu4,5,6,7"
+          }
+        ],
+        "queues": [
+          {
+            "id": "a42b106a00ce4ac09a42454df7541e89",
+            "name": "GPU4-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-03-23 06:30:05.832000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          },
+          {
+            "id": "f599c282a8a848d1a0c8d47519a679c3",
+            "name": "GPU8-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-04-22 01:35:04.476000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          },
+          {
+            "id": "f3abe3d95cd443e4bf15fac45ef7a6f1",
+            "name": "GPU3-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-05-14 06:56:22.537000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          }
+        ],
+        "active_tasks": [
+          {
+            "id": "dbbd57f63e824689afc9730a5953f09c",
+            "status": "in_progress",
+            "execution": {
+              "queue": "afc10238648c40808d68ea5b52c20c2a"
+            },
+            "last_worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7"
+          },
+          {
+            "id": "b7032738f7ad4a2398d3ac27e44a6b10",
+            "status": "in_progress",
+            "execution": {
+              "queue": "9350f33af13a448da8339eb7bea52fdf"
+            },
+            "last_worker": "10.100.34.18-A100:gpu0,1,2,3"
+          },
+          {
+            "id": "e7fb605d869b4362b558f35b40ff9c2b",
+            "status": "in_progress",
+            "execution": {
+              "queue": "fba9d89ec29e485a9f35df12dd7639ad"
+            },
+            "last_worker": "ubuntu26-2:gpu0,1,2,3"
+          },
+          {
+            "id": "fa0584efec5d47cbae385c2d184fc4f2",
+            "status": "in_progress",
+            "execution": {
+              "queue": "fba9d89ec29e485a9f35df12dd7639ad"
+            },
+            "last_worker": "ubuntu26-2:gpu4,5,6,7"
+          },
+          {
+            "id": "de1d7195de56413285750ebbf140ff54",
+            "status": "in_progress",
+            "execution": {
+              "queue": "5a84454c072349069e7b61af38637c6d"
+            },
+            "last_worker": "10.100.34.130-5090:gpu0,1,2,3"
+          },
+          {
+            "id": "3e214cd9e53e4930a5d4ebdbb6231b9d",
+            "status": "in_progress",
+            "execution": {
+              "queue": "5a84454c072349069e7b61af38637c6d"
+            },
+            "last_worker": "10.100.34.130-5090:gpu4,5,6,7"
+          },
+          {
+            "id": "bb9fb313fca94978973795cb3fd327e0",
+            "status": "queued",
+            "execution": {
+              "queue": "b4848a934ecc4aa6b48a80e6fc8ec602"
+            }
+          }
+        ]
+      },
+      "task_id": "5dd9cca8dec8426dbb40a0090be2dcab"
+    },
+    "1337": {
+      "name": "V2V native corrected-target joint identity seed1337 authorized transport repair 20261011",
+      "source_sha256": "e0e33ec0149b2a0dc0c15ee07ee95f15a7bcc1a12b42090c01a6762cc6898d75",
+      "status": "failed",
+      "fleet": {
+        "checked_at": "2026-10-11T02:11:18.132596+00:00",
+        "workers": [
+          {
+            "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.088123+00:00",
+            "last_activity_time": "2026-10-11 02:11:01.352342+00:00",
+            "last_report_time": "2026-10-11 02:11:01.352342+00:00",
+            "queues": [
+              {
+                "id": "f599c282a8a848d1a0c8d47519a679c3",
+                "name": "GPU8-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3,4,5,6,7"
+          },
+          {
+            "id": "10.100.34.27-3090:gpu0,1,2,3",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.086463+00:00",
+            "last_activity_time": "2026-10-11 02:11:04.472638+00:00",
+            "last_report_time": "2026-10-11 02:11:04.472638+00:00",
+            "queues": [
+              {
+                "id": "a42b106a00ce4ac09a42454df7541e89",
+                "name": "GPU4-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3"
+          },
+          {
+            "id": "10.100.34.27-3090:gpu4,5,6,7",
+            "user": {
+              "id": "98084d9e341946bbd6445bf2d44819d2",
+              "name": "Administrator"
+            },
+            "company": {
+              "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+              "name": "clearml"
+            },
+            "ip": "10.100.34.27",
+            "register_time": "2026-08-06 10:32:43.070505+00:00",
+            "last_activity_time": "2026-10-11 02:10:50.460625+00:00",
+            "last_report_time": "2026-10-11 02:10:50.460625+00:00",
+            "queues": [
+              {
+                "id": "a42b106a00ce4ac09a42454df7541e89",
+                "name": "GPU4-3090",
+                "num_tasks": 0
+              }
+            ],
+            "tags": [],
+            "system_tags": [],
+            "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu4,5,6,7"
+          }
+        ],
+        "queues": [
+          {
+            "id": "a42b106a00ce4ac09a42454df7541e89",
+            "name": "GPU4-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-03-23 06:30:05.832000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          },
+          {
+            "id": "f599c282a8a848d1a0c8d47519a679c3",
+            "name": "GPU8-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-04-22 01:35:04.476000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          },
+          {
+            "id": "f3abe3d95cd443e4bf15fac45ef7a6f1",
+            "name": "GPU3-3090",
+            "company": "d1bd92a3b039400cbafc60a7a5b1e52b",
+            "created": "2026-05-14 06:56:22.537000+00:00",
+            "tags": [],
+            "system_tags": [],
+            "entries": [],
+            "metadata": {}
+          }
+        ],
+        "active_tasks": [
+          {
+            "id": "e7fb605d869b4362b558f35b40ff9c2b",
+            "status": "in_progress",
+            "execution": {
+              "queue": "fba9d89ec29e485a9f35df12dd7639ad"
+            },
+            "last_worker": "ubuntu26-2:gpu0,1,2,3"
+          },
+          {
+            "id": "de1d7195de56413285750ebbf140ff54",
+            "status": "in_progress",
+            "execution": {
+              "queue": "5a84454c072349069e7b61af38637c6d"
+            },
+            "last_worker": "10.100.34.130-5090:gpu0,1,2,3"
+          },
+          {
+            "id": "dbbd57f63e824689afc9730a5953f09c",
+            "status": "in_progress",
+            "execution": {
+              "queue": "afc10238648c40808d68ea5b52c20c2a"
+            },
+            "last_worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7"
+          },
+          {
+            "id": "b7032738f7ad4a2398d3ac27e44a6b10",
+            "status": "in_progress",
+            "execution": {
+              "queue": "9350f33af13a448da8339eb7bea52fdf"
+            },
+            "last_worker": "10.100.34.18-A100:gpu0,1,2,3"
+          },
+          {
+            "id": "3e214cd9e53e4930a5d4ebdbb6231b9d",
+            "status": "in_progress",
+            "execution": {
+              "queue": "5a84454c072349069e7b61af38637c6d"
+            },
+            "last_worker": "10.100.34.130-5090:gpu4,5,6,7"
+          },
+          {
+            "id": "fa0584efec5d47cbae385c2d184fc4f2",
+            "status": "in_progress",
+            "execution": {
+              "queue": "fba9d89ec29e485a9f35df12dd7639ad"
+            },
+            "last_worker": "ubuntu26-2:gpu4,5,6,7"
+          },
+          {
+            "id": "bb9fb313fca94978973795cb3fd327e0",
+            "status": "queued",
+            "execution": {
+              "queue": "b4848a934ecc4aa6b48a80e6fc8ec602"
+            }
+          }
+        ]
+      },
+      "task_id": "8156c24cb057439a8eaea2ae37eb2fd3"
+    }
+  },
+  "scientific_acceptance": false,
+  "next_stage_blocked": "1337 failed before real training; later seeds not submitted"
+}

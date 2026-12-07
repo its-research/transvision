@@ -1,0 +1,39 @@
+--- original/verification-entry.py
++++ candidate/verification-entry.py
+@@ -182,12 +182,22 @@
+ def verify_targets(database, row, *, sequence, configuration, events, progress=print):
+     identity = bind_database(database, row, sequence=sequence, configuration=configuration, events=events)
+     trajectory, bind = load_oracles()
+-    with bind(database, row["sha256"], [
+-        (trajectory, PINS["trajectory.py"]), (trajectory.numeric, PINS["oracle.py"]),
+-    ]) as adapter:
+-        numeric = trajectory.numeric.verify_database(database, row["sha256"], progress=progress)
+-        trace = trajectory.verify_database(database, row["sha256"], progress=progress)
+-        assert adapter.open_count == 2
++    scope_path = ROOT / "teacher_jumps_scope.py"
++    assert sha(scope_path) == "8d60af6f26d864777f7c7b0841200f249ec3e05ace7f3afbc4b7438c4ad731c3"
++    assert sha(ROOT / "jumps_once.py") == "ea4c0b597f5ce49b36c9d331f12338f8049236acdb6f621f0e85f85fd41a8956"
++    scope_spec = importlib.util.spec_from_file_location("_teacher_structural_jumps_scope", scope_path)
++    scope_module = importlib.util.module_from_spec(scope_spec)
++    scope_spec.loader.exec_module(scope_module)
++    with scope_module.installed(trajectory.numeric, progress) as structural:
++        with bind(database, row["sha256"], [
++            (trajectory, PINS["trajectory.py"]), (trajectory.numeric, PINS["oracle.py"]),
++        ]) as adapter:
++            structural["current_phase"] = "numeric"
++            numeric = trajectory.numeric.verify_database(database, row["sha256"], progress=progress)
++            structural["current_phase"] = "trajectory"
++            trace = trajectory.verify_database(database, row["sha256"], progress=progress)
++            assert adapter.open_count == 2
++        structural["current_phase"] = "completed"
+     for result in (numeric, trace):
+         assert result["atol"] == result["rtol"] == 1e-8
+         assert result["events"] == len(events) and result["database_sha256"] == row["sha256"]
+@@ -198,6 +208,7 @@
+     for name, digest in PINS.items():
+         assert sha(ROOT / "independent-storage-v2" / name) == digest
+     return dict(identity, numeric=numeric, trajectory=trace, oracle_sources=PINS,
++                structural_optimization=structural,
+                 scientific_acceptance=False,
+                 remaining_gates=["qualified model/cache and independent factor parity",
+                                  "complete causal dataset/source admission and all 46 sequence join"])

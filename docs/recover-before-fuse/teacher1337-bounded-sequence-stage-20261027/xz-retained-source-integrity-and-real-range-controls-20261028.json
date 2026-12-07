@@ -1,0 +1,74 @@
+{
+  "at": "2026-10-28T06:15:08.150277+08:00",
+  "checks": [
+    {
+      "case": "valid",
+      "accept": true,
+      "passed": true
+    },
+    {
+      "case": "empty",
+      "accept": true,
+      "passed": true
+    },
+    {
+      "case": "truncated",
+      "accept": false,
+      "passed": true
+    },
+    {
+      "case": "trailing",
+      "accept": false,
+      "passed": true
+    },
+    {
+      "case": "concatenated_empty",
+      "accept": false,
+      "passed": true
+    },
+    {
+      "case": "wrong_crc",
+      "accept": false,
+      "passed": true
+    },
+    {
+      "case": "changed_raw",
+      "accept": false,
+      "passed": true
+    },
+    {
+      "case": "short_expected",
+      "accept": false,
+      "passed": true
+    },
+    {
+      "case": "long_expected",
+      "accept": false,
+      "passed": true
+    },
+    {
+      "case": "reserve_refused_before_write",
+      "passed": true
+    },
+    {
+      "case": "reserve_refused_during_encoded_write_partial_preserved",
+      "passed": true
+    },
+    {
+      "case": "same_original32MiB_ranges_all42_archive_and_selected7_byte_exact",
+      "passed": true
+    }
+  ],
+  "checks_passed": 12,
+  "candidate_sha256": "7378999bc35a06825dea1435e24800aac2e2e28b64b222ece93178a8ca2dd1b4",
+  "real_SQLite_sample_sha256": "3c69244e187ffa539e061c07dde09dc039b570e6f37c80cdcbcf36d8fe95124a",
+  "original_selected_payload_bytes": 33554543,
+  "candidate_retained_bytes": 9104332,
+  "all42_members_and_whole_archive_SHA_same": true,
+  "selected7_decoded_original_bytes_identical": true,
+  "source_not_modified": true,
+  "no_real_full_case_or_network_qualified": true,
+  "numeric_oracles_executed": false,
+  "formal_resource_comparison": false,
+  "output": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/xz-retention-readback-controls-20261028"
+}

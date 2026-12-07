@@ -1,0 +1,112 @@
+{
+  "at": "2026-10-31T03:55:23.599832+08:00",
+  "kind": "V2V_single272_conditional_preallocation_floor_scope_v1",
+  "analysis": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-unit5-preallocation-prefix-lower-bound-20261031/structural-lower-bound.json",
+    "bytes": 41118,
+    "sha256": "5ea7c7343684dff68808b1fe73568690a117cfb7b8f823d8e4be4779c1ed8121"
+  },
+  "independent_readback": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-unit5-preallocation-prefix-lower-bound-20261031/independent-readback.json",
+    "bytes": 1942,
+    "sha256": "200d543236d8c8535ba8d67cc7040dcb7490cb08a83569abaab56380f89bce7d"
+  },
+  "analyzer": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-unit5-preallocation-prefix-lower-bound-20261031/analyze_existing_snapshot.py",
+    "bytes": 8428,
+    "sha256": "7e6b9d41e0f72a5fceaab9852bb831205748ce5fa1452355111308c22265bd15"
+  },
+  "checker": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-unit5-preallocation-prefix-lower-bound-20261031/check_lower_bound_readback.py",
+    "bytes": 6671,
+    "sha256": "90938efcd3c0b8dd72611db34e74273292854e76fbc81c42dec361000b115bdf"
+  },
+  "preserved_readonly_schema_correction": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/V2V-unit5-preallocation-prefix-lower-bound-20261031/read-only-trace-index-schema-correction.json",
+    "bytes": 678,
+    "sha256": "83559286a78e84f0d2b0cdf47df5394d1e3854ee4804b7fa6be185a332710075"
+  },
+  "conditional_minimum_prefix_records": 1005180,
+  "original_cap": 1000000,
+  "necessary_difference": 5180,
+  "all38_live_prefix_tables_at_observation_member_count_plus_root": true,
+  "failure_guard_before_allocation": true,
+  "current_event_lower_work_or_GPU_batch_not_a_fix_for_fixed_snapshot": true,
+  "conditional_scope": "Qualified cold-cache single-event diagnostic snapshot only; archived records, membership partition and complete fallback-path materialization fixed; not all possible earlier trajectories or algorithms",
+  "all_namespace_one_chain_baseline": 910602,
+  "archived_surplus_over_one_chain_baseline": 94578,
+  "largest_archived_surplus_components": [
+    {
+      "component": 46,
+      "member_rows": 510,
+      "prefix_rows": 8338,
+      "surplus_over_one_complete_chain": 7827
+    },
+    {
+      "component": 136,
+      "member_rows": 14480,
+      "prefix_rows": 19840,
+      "surplus_over_one_complete_chain": 5359
+    },
+    {
+      "component": 84,
+      "member_rows": 2124,
+      "prefix_rows": 7475,
+      "surplus_over_one_complete_chain": 5350
+    },
+    {
+      "component": 147,
+      "member_rows": 18910,
+      "prefix_rows": 24016,
+      "surplus_over_one_complete_chain": 5105
+    },
+    {
+      "component": 99,
+      "member_rows": 9493,
+      "prefix_rows": 14473,
+      "surplus_over_one_complete_chain": 4979
+    },
+    {
+      "component": 177,
+      "member_rows": 25426,
+      "prefix_rows": 30061,
+      "surplus_over_one_complete_chain": 4634
+    },
+    {
+      "component": 77,
+      "member_rows": 1428,
+      "prefix_rows": 5503,
+      "surplus_over_one_complete_chain": 4074
+    },
+    {
+      "component": 94,
+      "member_rows": 2827,
+      "prefix_rows": 6758,
+      "surplus_over_one_complete_chain": 3930
+    },
+    {
+      "component": 115,
+      "member_rows": 10623,
+      "prefix_rows": 14353,
+      "surplus_over_one_complete_chain": 3729
+    },
+    {
+      "component": 144,
+      "member_rows": 16485,
+      "prefix_rows": 19891,
+      "surplus_over_one_complete_chain": 3405
+    }
+  ],
+  "surplus_rows_not_declared_prunable_or_unnecessary": true,
+  "not_universal_impossibility_proof_for_other_earlier_trajectories": true,
+  "new_lossless_representation_or_allocation_solution_validated": false,
+  "next_actions": [
+    "Investigate prevention of at least5180 counted allocations before this fixed snapshot, or an explicitly versioned lossless representation;retain full original support and complete historical cost accounting.",
+    "Any proposed earlier allocation/representation must independently preserve model inputs,budgets,scope and original tolerances and account for full source/state/prefix/membership/cache/model/recompute costs.",
+    "The94,578 historical surplus is only a comparison against a single chosen-chain baseline,not removable garbage or proof that earlier decisions can omit that work.",
+    "Do not reduce current GPU batch as a purported record-cap fix,raise the1million cap,unbill archived rows,reuse unrestricted teachers for restricted supports,or automatically replay the failed event."
+  ],
+  "new_failed_event_calls": 0,
+  "original_source_or_process_or_resource_limits_modified": false,
+  "full_unit5_or_A_K_accepted": false
+}

@@ -1,0 +1,74 @@
+{
+  "all81_consistency_proven": false,
+  "archive": {
+    "bytes": 285975642,
+    "key": "unit25-archive",
+    "sha256": "4502b07339f757904c244bd3e1d92b4e383055afb97764aca944184ccf6d60c1"
+  },
+  "census_sha256": "aa57de3110762ef2c359c009a1a22930a707421fdc571dfdb5f227cba1311311",
+  "census_source_sha256": "d50c08b0a724892da22d0c569eff75031527d957df56da38ce0498d116276550",
+  "database": {
+    "bytes": 815251456,
+    "sha256": "8fac05a526b2bb81afbbcba050d4eece1d98e818c9f47573a36437a224145c45"
+  },
+  "evidence": {
+    "all81_consistency_proven": false,
+    "blas": [
+      {
+        "RTLD_NOLOAD": true,
+        "interfaces": [
+          {
+            "symbol": "openblas_get_num_threads64_",
+            "threads": 1
+          },
+          {
+            "symbol": "openblas_get_num_threads_64_",
+            "threads": 1
+          }
+        ],
+        "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+        "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5"
+      }
+    ],
+    "census_sha256": "aa57de3110762ef2c359c009a1a22930a707421fdc571dfdb5f227cba1311311",
+    "complete_candidate_trajectory_replayed": false,
+    "database": {
+      "bytes": 815251456,
+      "sha256": "8fac05a526b2bb81afbbcba050d4eece1d98e818c9f47573a36437a224145c45"
+    },
+    "final_states_differing_at_bit_level": 0,
+    "full_unit_acceptance": false,
+    "intermediate_CI_calls": 69247,
+    "kind": "all_retained_late_histories_independently_recomputed",
+    "late_histories": 2835,
+    "max_abs_covariance_error": 0.0,
+    "max_abs_mean_error": 0.0,
+    "nonpositive_intermediates": 0,
+    "numerical_replay_executed": true,
+    "runtime_manifest_sha256": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57",
+    "sampled_trigger_witnesses": [],
+    "scope": "Every retained late root history reconciled to committed work",
+    "triggers_checked_with_independent_QR": 0,
+    "unit": 25,
+    "witness_controls": {
+      "34": {
+        "linear_QR_length": -0.3707164027355846,
+        "matches_frozen_full_mean_and_covariance": true,
+        "positive_equal_input_control": true
+      },
+      "43": {
+        "linear_QR_length": -0.3707164027355858,
+        "matches_frozen_full_mean_and_covariance": true,
+        "positive_equal_input_control": true
+      }
+    }
+  },
+  "full_unit_acceptance": false,
+  "package_sha256": "c8db727ddb18d87ae580cc2198e851a52eea78e5d843eb024d0580b0644c7ce3",
+  "producer": "4e6ffd6bf30d418c968467d2b3955f37",
+  "requires_recursive_candidate_replay": false,
+  "sample_sha256": "44f79d920c65e1a125b0028b330e57af14efffb4d9f5f7c6be2b3bf790bfcd1f",
+  "sample_task": "31be3a524b6c4db6ba141849aa8f0d54",
+  "unit": 25,
+  "worker": "10.100.34.27-3090:gpu4,5,6,7"
+}

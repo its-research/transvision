@@ -1,0 +1,95 @@
+{
+  "schema": "rank7_remote_reader_readonly_supplement_v1",
+  "local_query_started_at": "2026-10-29T20:18:33.483114+08:00",
+  "entry_path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/read_batch_once.py",
+  "entry_sha256": "7019c4f9bd9ddb6a7bb0d1b14762777d1005f8e8dbacfc44f5fe3dc8e9c591fc",
+  "remote_code_sha256": "4d042ba32b19083403036321ab1a3d39bba7a242b71a1db24832b28e7de23807",
+  "query_path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/progress-optimization-20261029T2014/rank7-remote-reader-readonly-query.py",
+  "query_sha256": "9ddb1fba6c708c51e7fcc5329f4aac2698f5b1346eaf1ad9f5ee864681a57f87",
+  "ssh_host": "lbin@10.100.35.112",
+  "maximum_attempts": 1,
+  "new_experiment_started": false,
+  "existing_process_signalled": false,
+  "new_resource_limits": false,
+  "source_data_deleted": false,
+  "remote_reader_terminal_initially_unknown": true,
+  "ssh_returncode": 0,
+  "remote_observation": {
+    "observed_utc": "2026-10-29T12:18:35.986878+00:00",
+    "remote_epoch_seconds": 1793276315.9868894,
+    "hostname": "Ununtu",
+    "target_remote_code_sha256": "4d042ba32b19083403036321ab1a3d39bba7a242b71a1db24832b28e7de23807",
+    "target_root": "/home/lbin/rbf-teacher1337-remaining23-rank7-source-once-20261028",
+    "matched_processes": [],
+    "read_errors": {},
+    "root_exists": true,
+    "read_only": true,
+    "root_small_records": {
+      "resource-admission.json": {
+        "exists": true,
+        "bytes": 376,
+        "mtime_utc": "2026-10-29T09:52:40.809097+00:00",
+        "sha256": "bed92d17697dd91fee4833ae610fcf5c123e1d661b0f1129787814082ce378cf",
+        "value": {
+          "at": 1793267560.808955,
+          "MemAvailable": 31175585792,
+          "disk_free_bytes": 14041907200,
+          "active_containers": [],
+          "CPU_affinity_observed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "no_new_resource_caps": true,
+          "sender_payload_files_created": false,
+          "numeric_execution": false
+        }
+      },
+      "source-contract.json": {
+        "exists": true,
+        "bytes": 7936,
+        "mtime_utc": "2026-10-29T09:52:40.809422+00:00",
+        "sha256": "ff6bab1a49b886abb06148bd28366b2f43af67e1bdfa22ee3c86d5dc6c6824d0",
+        "rank": 7,
+        "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+        "artifact_key": "replay-rank7"
+      },
+      "source-terminal.json": {
+        "exists": true,
+        "bytes": 168,
+        "mtime_utc": "2026-10-29T12:07:53.343478+00:00",
+        "sha256": "7185fc2a12bdc709a29e81c28ea9d4ae38cd86470f756dd57b21d12382674450",
+        "value": {
+          "at": 1793275673.3433907,
+          "exit_code": 1,
+          "credentials_persisted": false,
+          "sender_payload_files_created": false,
+          "numeric_execution": false,
+          "automatic_retry": false
+        }
+      }
+    }
+  },
+  "remote_probe_succeeded": true,
+  "local_query_finished_at": "2026-10-29T20:18:33.864328+08:00",
+  "interpretation": {
+    "exact_REMOTE_code_process_count": 0,
+    "rank7_terminal_present": true,
+    "local_missing_processes_not_used_as_remote_terminal_proof": true,
+    "remote_terminal_does_not_prove_local_full_archive_SHA_readback": true,
+    "no_auto_retry": true
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "at": "2026-10-29T08:02:11.444063+08:00",
+  "kind": "offline mocked routing and resource rejection controls, not actual Linux/CUDA qualification",
+  "passed": 43,
+  "cases": [
+    {
+      "case": "dispatch_all_idle_10.100.34.18-A100:gpu0,1,2,3",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "runtime_actual_claimant_10.100.34.18-A100:gpu0,1,2,3",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "resolve_physical_group_10.100.34.18-A100:gpu0,1,2,3",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "dispatch_all_idle_10.100.34.18-A100:gpu4,5,6,7",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "runtime_actual_claimant_10.100.34.18-A100:gpu4,5,6,7",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "resolve_physical_group_10.100.34.18-A100:gpu4,5,6,7",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "dispatch_eight_busy",
+      "expected": "reject",
+      "passed": true,
+      "reason": "another A100 task is active; preserve it"
+    },
+    {
+      "case": "dispatch_front_busy",
+      "expected": "reject",
+      "passed": true,
+      "reason": "another A100 task is active; preserve it"
+    },
+    {
+      "case": "dispatch_rear_busy",
+      "expected": "reject",
+      "passed": true,
+      "reason": "another A100 task is active; preserve it"
+    },
+    {
+      "case": "runtime_eight_became_busy",
+      "expected": "reject",
+      "passed": true,
+      "reason": "another A100 task is active; preserve it"
+    },
+    {
+      "case": "runtime_opposite_became_busy",
+      "expected": "reject",
+      "passed": true,
+      "reason": "another A100 task is active; preserve it"
+    },
+    {
+      "case": "runtime_wrong_claimant_task",
+      "expected": "reject",
+      "passed": true,
+      "reason": "claimant task differs"
+    },
+    {
+      "case": "missing_eight_worker",
+      "expected": "reject",
+      "passed": true,
+      "reason": "missing A100 worker evidence"
+    },
+    {
+      "case": "duplicate_four_worker",
+      "expected": "reject",
+      "passed": true,
+      "reason": "unknown or duplicate A100 worker"
+    },
+    {
+      "case": "unknown_A100_worker",
+      "expected": "reject",
+      "passed": true,
+      "reason": "unsupported shared-queue consumer"
+    },
+    {
+      "case": "foreign_host_on_shared_queue",
+      "expected": "reject",
+      "passed": true,
+      "reason": "unsupported shared-queue consumer"
+    },
+    {
+      "case": "stale_worker_120s",
+      "expected": "reject",
+      "passed": true,
+      "reason": "stale worker observation"
+    },
+    {
+      "case": "future_worker_clock",
+      "expected": "reject",
+      "passed": true,
+      "reason": "stale worker observation"
+    },
+    {
+      "case": "changed_four_queue",
+      "expected": "reject",
+      "passed": true,
+      "reason": "four-GPU queue binding changed"
+    },
+    {
+      "case": "unknown_claimant_rejected",
+      "expected": "reject",
+      "passed": true,
+      "reason": "not an authorized four-A100 worker"
+    },
+    {
+      "case": "tampered_plan_UUID_rejected",
+      "expected": "reject",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "case": "full_mocked_admission_original_floors_10.100.34.18-A100:gpu0,1,2,3",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "final_collected_worker_identity_10.100.34.18-A100:gpu0,1,2,3",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "unchanged_frozen_child_contract_10.100.34.18-A100:gpu0,1,2,3",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "full_mocked_admission_original_floors_10.100.34.18-A100:gpu4,5,6,7",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "final_collected_worker_identity_10.100.34.18-A100:gpu4,5,6,7",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "unchanged_frozen_child_contract_10.100.34.18-A100:gpu4,5,6,7",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "VRAM_below_39GiB",
+      "expected": "reject",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "case": "CPU_affinity_below32",
+      "expected": "reject",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "case": "RAM_below64GiB",
+      "expected": "reject",
+      "passed": true,
+      "reason": "four-rank start headroom not satisfied"
+    },
+    {
+      "case": "work_disk_below_floor",
+      "expected": "reject",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "case": "wrong_SM",
+      "expected": "reject",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "case": "wrong_GPU_model",
+      "expected": "reject",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "case": "same_host_wrong_physical_group",
+      "expected": "reject",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "case": "existing_selected_GPU_compute",
+      "expected": "reject",
+      "passed": true,
+      "reason": "selected GPU already has compute work"
+    },
+    {
+      "case": "wrong_collector_group",
+      "expected": "reject",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "case": "tampered_reserved_UUID",
+      "expected": "reject",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "case": "claimant_task_changed",
+      "expected": "reject",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "case": "duplicate_worker_evidence",
+      "expected": "reject",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "case": "false_teacher_binding_label",
+      "expected": "reject",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "case": "single_existing_once_marker_retained",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "ownership_check_before_create",
+      "expected": "pass",
+      "passed": true
+    },
+    {
+      "case": "original_full_attempt_unsubmitted",
+      "expected": "pass",
+      "passed": true
+    }
+  ],
+  "full_numeric_validation_executed": false,
+  "task_created": false,
+  "task_submitted": false,
+  "teacher_modified": false,
+  "original_tolerances_and_source_packages_unchanged": true,
+  "source_files": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/split-bootstrap-either-four-20261029.py",
+      "sha256": "971c5f8069c5def1a323fb248aedda476584a019c7b2902c219baa86f5e76884"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/dispatch_split_either_four_once_20261029.py",
+      "sha256": "e9edb93d964a1f37c2897eae28ad46beb2778aa9f5c8367451769c173221e028"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/collect_split_either_four_outputs_20261029.py",
+      "sha256": "18c03c07bd52a9890976bf53cfeafe89f0847fe56444477da947b7b0ecd541eb"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/verify_split_either_four_full46_scope_20261029.py",
+      "sha256": "96d4778d138f3ddbd09711b8479767e6a42f90db3c7a51d13f83e2e02672b1d6"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "explicit_user_conditional_wall_extension",
+  "authority": "112可以超过四小时，只要eta日志齐全",
+  "authority_date_Asia_Shanghai": "2026-10-19",
+  "host": "10.100.35.112",
+  "exceed_four_hours_allowed": true,
+  "condition": "Complete ETA logs are required",
+  "replacement_fixed_wall_seconds": null,
+  "replacement_fixed_wall_note": "User did not specify a new fixed time limit; do not invent one.",
+  "operational_interpretation": {
+    "required_logging": [
+      "Timestamp and current stage",
+      "Actual completed work and total work, with explicit units and scope",
+      "Recent processing rate and last actual progress timestamp",
+      "Remaining ETA and its calculation basis; explicitly mark unknown when not estimable",
+      "Stage transitions, failures, and terminal outcome"
+    ],
+    "heartbeat_or_cumulative_transport_bytes_alone_are_insufficient": true,
+    "unknown_ETA_alone_does_not_prove_condition_satisfied": true
+  },
+  "existing_clustered_sha_attempt": {
+    "container_id": "cbec522542a96daac3b82cd86f56a596155bc8842075b37aed0b76af26281806",
+    "historical_outcome": "deadline_reached",
+    "existing_logging_condition_verified": false,
+    "observed_gap": "Recorded range_transport_activity contains cumulative bytes without bounded work total, remaining ETA or calculation basis."
+  },
+  "resource_and_scientific_gates_other_than_wall_unchanged": true,
+  "historical_contracts_and_results_preserved": true,
+  "runtime_guard_changed": false,
+  "new_attempt_started": false,
+  "scientific_acceptance": false
+}

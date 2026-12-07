@@ -1,0 +1,81 @@
+{
+  "at": "2026-11-09T11:54:51.997963+08:00",
+  "original_controller_SHA256": "07b7e68e62eca34d35cefcb41459c01914a4fa8a3cc71a4c35c3fbdd07fd4b2e",
+  "static_AST_only": true,
+  "original_controller_executed": false,
+  "original_mounts": [
+    {
+      "source_expression": "namespace",
+      "target_expression": "R",
+      "readonly": true
+    },
+    {
+      "source_expression": "inputs / 'artifacts'",
+      "target_expression": "R + '/artifacts'",
+      "readonly": true
+    },
+    {
+      "source_expression": "inputs / 'receipts'",
+      "target_expression": "R + '/receipts'",
+      "readonly": true
+    },
+    {
+      "source_expression": "inputs",
+      "target_expression": "'/inputs'",
+      "readonly": true
+    },
+    {
+      "source_expression": "root / 'sample'",
+      "target_expression": "'/sample'",
+      "readonly": true
+    },
+    {
+      "source_expression": "root",
+      "target_expression": "'/job'",
+      "readonly": true
+    },
+    {
+      "source_expression": "root / 'runtime'",
+      "target_expression": "'/runtime'",
+      "readonly": true
+    },
+    {
+      "source_expression": "root / 'output'",
+      "target_expression": "'/output'",
+      "readonly": false
+    },
+    {
+      "source_expression": "factor",
+      "target_expression": "'/factor-source'",
+      "readonly": true
+    },
+    {
+      "source_expression": "reference",
+      "target_expression": "'/reference'",
+      "readonly": true
+    }
+  ],
+  "sequence": "0008",
+  "events": 196,
+  "factors": 10579,
+  "sequence_stage_and_decoded_scratch_plus_original_reserve_bytes": 11079696331,
+  "not_complete_storage_admission": true,
+  "must_also_account_for": [
+    "shared archives and decoded input namespace",
+    "report/log complete preservation",
+    "upload and independent readback temporary copies",
+    "per-device aggregation and fresh free-space evidence"
+  ],
+  "identified_porting_requirements": [
+    "Do not execute Mac-side original controller: it hashes original payload locally.",
+    "Do not call its SSH Docker route on A100; use authorized ClearML execution only.",
+    "Preserve unchanged numeric runner and preflight source bytes; restore ten logical mount targets.",
+    "Use actual ClearML Task/worker/script identity and real child exit codes; never synthesize SSH or Docker receipts.",
+    "Original controller active-container allowlist names historical112 containers; replace routing guard with admitted physical A100 worker intersection, not bypass.",
+    "Original read-only namespace and network-none numerical-child isolation need explicit enforcement or equivalent reviewed isolation in new ClearML wrapper.",
+    "Source-only shared preflight does not admit sequence scratch, full report preservation or current resource availability."
+  ],
+  "new_Task_created": false,
+  "numerical_oracle_called": false,
+  "Mac_computation": false
+}

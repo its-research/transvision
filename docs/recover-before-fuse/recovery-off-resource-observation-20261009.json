@@ -1,0 +1,118 @@
+{
+  "checked_at": "2026-10-09T07:50:43.540149+00:00",
+  "stats": {
+    "workers": [
+      {
+        "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  17.585875034332275,
+                  13.658999919891357,
+                  15.999375104904175,
+                  15.447999954223633,
+                  0.0
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "178d14e808504f8cabff65223939c38a",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      }
+    },
+    {
+      "id": "2a57ddaf3ea64a65b832a7025f3b66ad",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      }
+    },
+    {
+      "id": "bb9fb313fca94978973795cb3fd327e0",
+      "status": "queued",
+      "execution": {
+        "artifacts": []
+      }
+    },
+    {
+      "id": "dbbd57f63e824689afc9730a5953f09c",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      }
+    }
+  ],
+  "worker_bindings": [
+    {
+      "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "task": "dbbd57f63e824689afc9730a5953f09c",
+      "last_activity_time": "2026-10-09 07:50:28.916544+00:00"
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": "178d14e808504f8cabff65223939c38a",
+      "last_activity_time": "2026-10-09 07:50:32.724608+00:00"
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": "2a57ddaf3ea64a65b832a7025f3b66ad",
+      "last_activity_time": "2026-10-09 07:50:36.917558+00:00"
+    }
+  ],
+  "stop_performed": false,
+  "decision": "A100 exempt from stop rule. V100 has recent utilization samples above 10 percent; a single zero sample does not establish sustained low utilization or producer termination. No restart or migration performed.",
+  "producer_progress_proven_by_heartbeat": false,
+  "full_A_K_complete": false
+}

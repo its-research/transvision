@@ -1,0 +1,48 @@
+{
+  "at": "2026-10-30T05:02:07.702170+08:00",
+  "oracle_SHA": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58",
+  "previous_full_database_SHA": "7c6aaa9d4f3435653b127a853c1f0f573d9a69bc789517337292c14002de5471",
+  "new_full_database_SHA_recomputed": false,
+  "original_SQL_shapes_checked": true,
+  "query_only": true,
+  "plans": {
+    "prefix_row": {
+      "query": "SELECT h,parent,depth,choice,root,previous_root FROM pc138_prefixes WHERE h=?",
+      "plan": [
+        [
+          2,
+          0,
+          33,
+          "SEARCH pc138_prefixes USING INTEGER PRIMARY KEY (rowid=?)"
+        ]
+      ]
+    },
+    "potential_presence": {
+      "query": "SELECT 1 FROM pc138_potentials WHERE i=? AND p=?",
+      "plan": [
+        [
+          6,
+          0,
+          47,
+          "SEARCH a USING INDEX sqlite_autoindex_component_members_1 (component=? AND local_i=?)"
+        ],
+        [
+          14,
+          0,
+          55,
+          "SEARCH p USING COVERING INDEX sqlite_autoindex_potentials_1 (i=?)"
+        ],
+        [
+          19,
+          0,
+          47,
+          "SEARCH b USING INDEX sqlite_autoindex_component_members_2 (component=? AND global_i=?) LEFT-JOIN"
+        ]
+      ]
+    }
+  },
+  "source_indices_or_data_changed": false,
+  "state_rows_or_model_recomputed": false,
+  "scope": "Only two frozen point-lookup shapes, not proof of complete runtime performance",
+  "supersedes_failed_diagnostic_only": "docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0060-readonly-query-plan-20261030T0500.json"
+}

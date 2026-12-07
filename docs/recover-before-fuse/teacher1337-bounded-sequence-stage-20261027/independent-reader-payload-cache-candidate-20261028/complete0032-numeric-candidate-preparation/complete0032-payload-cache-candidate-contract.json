@@ -1,0 +1,91 @@
+{
+  "kind": "real_teacher_sequence0032_payload_cache_candidate_numeric_contract_v1",
+  "sequence_id": "0032",
+  "seed": 1337,
+  "task_id": "da292c8e4a084b689f8b1daedbc42cbd",
+  "artifact": "replay-rank6",
+  "archive_sha256": "129a4d691130fe0d07b5babc44c62e5a0101cbeccc4dcdd7c8499203322180bb",
+  "archive_bytes": 34284235654,
+  "expected_events": 138,
+  "input_manifest_sha256": "5fc8aaf8fe0d78d1aa864b5860952aba43c1631e35a5594a800c865e0bb0e7de",
+  "metadata": {
+    "sources": {
+      "name": "original-oracle-container-probe-files.json",
+      "bytes": 12509,
+      "sha256": "b0f8a69a11f9a677f55470af50834f59dc3d0f8f632aa488893cd6d864e19a47"
+    },
+    "source_bytes": {
+      "name": "sequence0032-original-member-source.json",
+      "bytes": 1385,
+      "sha256": "9745b1126be55564a51345025bdd5e0121c7c857ae621c101bbea5ccc6c0f1b2"
+    },
+    "storage": {
+      "name": "sequence0032-original-storage.json",
+      "bytes": 73086,
+      "sha256": "e3f1b1e90354b7c30b78e0a3c3ced2e1f29bf3940e5281666b89356186fec555"
+    },
+    "sealed": {
+      "name": "sequence0032-sealed-storage.json",
+      "bytes": 399,
+      "sha256": "d4450cd61c19ff87554ce3086fafc89f614ac16018237e2398b02cc02a0be1cf"
+    },
+    "constructor": {
+      "name": "seed1337-cache-admission-constructor-inputs.json",
+      "bytes": 6623,
+      "sha256": "85d9b2fcb8e02fc841dea9984d90fe23b9e2914a168eb25df383f08d88825b1f"
+    },
+    "current_source_binding": {
+      "name": "sequence0032-current-original-source-binding.json",
+      "bytes": 3471,
+      "sha256": "23a05c3e4be07da08011cfd1298679d382d189d3e661cf62404d4b62e00252f5"
+    },
+    "independent_storage": {
+      "name": "rank6-independent-storage.json",
+      "bytes": 2127,
+      "sha256": "c254d8560b30f872bda507247cf19fad6851011ca4f4a42ab267ffca14e98f88"
+    }
+  },
+  "reader_sources": {
+    "compact_teacher_reader.py": {
+      "name": "compact_teacher_reader.py",
+      "bytes": 8030,
+      "sha256": "99e985781b8b3edaafe45ac2d310684ba5a28d057ac3d89496912796b07b23cd"
+    },
+    "compact_teacher_oracle_adapter.py": {
+      "name": "compact_teacher_oracle_adapter.py",
+      "bytes": 3548,
+      "sha256": "8fe811b32ba8a1e41813184a90f5eebb58335f06799affc7b485fb65ed24cdcb"
+    },
+    "verify_compact_teacher_collection.py": {
+      "name": "verify_compact_teacher_collection.py",
+      "bytes": 9685,
+      "sha256": "ed4df7fc528e46406cbcb3f25a1fe744de336a6a21bcfbfd75240071acdc7aa4"
+    }
+  },
+  "runner": {
+    "name": "run_complete0032_payload_cache_candidate.py",
+    "bytes": 16105,
+    "sha256": "cbd4d3226dff536b67b8b1648a748db645ed3080ac701f75d14de2a6678f50dc"
+  },
+  "resources": {
+    "CPU_RAM_affinity_BLAS_limits_added": false,
+    "CUDA_global_limit_added": false,
+    "wall_deadline_added": false,
+    "expected_decoded_scratch_bytes": 1460817920,
+    "scratch_identity_max_bytes": 2147483648,
+    "free_reserve_bytes": 8589934592,
+    "process_peak_disk_not_yet_measured": true
+  },
+  "full_teacher_target_acceptance": false,
+  "scope": "First complete independent numerical qualification of the changed storage reader; original0032 full report reused for all-field comparison under original1e-8; no old0010 retry, no current0060/A100 changes, no full46 or training admission.",
+  "baseline_report_SHA": "441c252d0b8cb6d1b87d14fefa6e5fc11284c0c7479a350e2a4f72d267ee49e1",
+  "verification_source_chain": {
+    "original_runner_SHA": "23aed2b65be741c1a6efe695723fb22864348cc215f858efd46a4ee0288629fe",
+    "original_contract_SHA": "590ab0fe79c70ae2725981a68b8234133fb82eea43c4fd2917664fd9806f8792",
+    "original_reader_SHA": "56d315746ef08186622898e7bf19723951a87b73c89cfcb1c1f6719cbdf84b10",
+    "candidate_reader_SHA": "99e985781b8b3edaafe45ac2d310684ba5a28d057ac3d89496912796b07b23cd",
+    "complete_real_Linux_transport_proof_SHA": "f0c569d46bea98ebd398bc14e34bc4913d6005c70aa42d3be98ea01674c9e7d8",
+    "original_baseline_report_reused": true,
+    "original_baseline_numeric_not_reexecuted": true
+  }
+}

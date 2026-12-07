@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-10-20T03:48:10.957183+00:00",
+  "candidate_bootstrap_sha256": "2970c568fe6528c2981c1fbb65e438c75cc5403c141069730a39735dabf6528d",
+  "embedded_optimization_sources": {
+    "recovery_off_tracking.py": "57ae2c8684c81b145851f41171c2ad9d34967d6520e6fff4a1c919d5c01a3f5e",
+    "threaded_action_adapter.py": "7af2355210d3152a0dd7c787015739a45a26939ef5282a98ebd8f9df4befed1b",
+    "kernel_projection_candidate.py": "903f023f35f6af88d3d667203e17288fb2841e47f318a679191c6ee4a4239c2a",
+    "threaded_factors.py": "1fa3489bf51c591c43367eeb183a27bf9fb2b0ee05404e99d764ebb2b54fb2ed",
+    "restricted_children.cpp": "8ea57274e35c7874a9988830d4adde74ad78575f8c46249149f973dbee94f7e2"
+  },
+  "actual_112_optimization_files_missing_from_embedded_set": [
+    "incremental_projection_candidate.py",
+    "indexed_observation_slots_candidate.py",
+    "prepared_threaded_factors_candidate.py",
+    "prepared_threaded_factors_v2_candidate.py"
+  ],
+  "threads_per_rank": null,
+  "expected_GPU_UUIDs": null,
+  "deployment_ready": false,
+  "finding": "Existing full-replay bootstrap is an older candidate, not the currently validated 112 six-file integration. It must not be deployed as the validated version.",
+  "required_next_action": "Rebuild a separately versioned full-replay integration from the exact 112 sources and preserve model/configuration/budget/tolerance; validate installer and real output binding before deployment.",
+  "live_validation_tasks_unchanged": true,
+  "scientific_acceptance": false
+}

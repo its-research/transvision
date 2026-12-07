@@ -1,0 +1,37 @@
+{
+  "at": "2026-10-31T03:08:59.625843+08:00",
+  "kind": "storage_plan_terminal_counter_guard_controls_v1",
+  "validator": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/validate_current_dispatch_view.py",
+    "bytes": 4924,
+    "sha256": "601dc0f5433491fa93dad9bca7503e866a31c41d90c3c249ea631d6d859db1aa"
+  },
+  "previous_validator": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/rank0-held-storage-and-terminal-plan-guard-20261031T030859/validate_current_dispatch_view.before.py",
+    "bytes": 3997,
+    "sha256": "c29966d9428676e6dc77ab9db6b46850df005d16da45ef9536d1eebb276a4d31"
+  },
+  "checks": [
+    "actual15complete0005active0004pending accepted",
+    "synthetic17complete no active accepted only with final collection gate",
+    "missing_case rejected",
+    "duplicate_completed rejected",
+    "false_unstarted rejected",
+    "active_already_complete rejected",
+    "stale_queue_sequence rejected",
+    "stale_queue_count rejected",
+    "completed_still_in_progress rejected",
+    "negative_waiting_count rejected",
+    "stale_completed_list rejected"
+  ],
+  "passed": 11,
+  "current_full_dispatch_validation": {
+    "current_candidate_references_validated": 11,
+    "duplicate_attempt_metadata_consistent": true,
+    "storage_terminal_count": 15,
+    "no_execution": true
+  },
+  "only_synthetic_terminal_test_not_current_completion": true,
+  "all_existing_per_sequence_original_final_collector_checks_preserved": true,
+  "numerical_or_platform_calls": 0
+}

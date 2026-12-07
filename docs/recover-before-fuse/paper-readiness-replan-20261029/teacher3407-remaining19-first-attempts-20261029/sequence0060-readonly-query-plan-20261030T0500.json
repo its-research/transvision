@@ -1,0 +1,39 @@
+{
+  "at": "2026-10-30T05:00:44.730538+08:00",
+  "database": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0060/original-0060.sqlite",
+  "previous_full_source_SHA": "7c6aaa9d4f3435653b127a853c1f0f573d9a69bc789517337292c14002de5471",
+  "new_full_database_SHA_recomputed": false,
+  "database_stat_identity_unchanged": true,
+  "query_only": true,
+  "scope": "Planner only for two frozen lookup forms in component138; no state/numeric recomputation",
+  "plans": {
+    "state_row": {
+      "query": "SELECT h,parent,depth,choice,root,previous_root FROM pc138_states WHERE h=?",
+      "diagnostic_error": "no such column: parent"
+    },
+    "factor_presence": {
+      "query": "SELECT 1 FROM pc138_potentials WHERE i=? AND p=?",
+      "plan": [
+        [
+          6,
+          0,
+          47,
+          "SEARCH a USING INDEX sqlite_autoindex_component_members_1 (component=? AND local_i=?)"
+        ],
+        [
+          14,
+          0,
+          55,
+          "SEARCH p USING COVERING INDEX sqlite_autoindex_potentials_1 (i=?)"
+        ],
+        [
+          19,
+          0,
+          47,
+          "SEARCH b USING INDEX sqlite_autoindex_component_members_2 (component=? AND global_i=?) LEFT-JOIN"
+        ]
+      ]
+    }
+  },
+  "source_data_or_indices_changed": false
+}

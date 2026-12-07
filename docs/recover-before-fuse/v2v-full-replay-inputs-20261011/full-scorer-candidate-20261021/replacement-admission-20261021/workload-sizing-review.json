@@ -1,0 +1,42 @@
+{
+  "historical_snapshot_contract_sizing_only": {
+    "worker": "10.100.34.18-A100:gpu4,5,6,7",
+    "qualification_plan_sha256": "a226bc3aad6693b22e77feb138e34511ab3937209dafdc05c159e5210957006d",
+    "checked_at": "2026-10-21T09:04:15.205033+00:00",
+    "GPU_UUIDs": [
+      "GPU-4c2f5864-985f-a768-63f4-8e018a8722fb",
+      "GPU-decfb0b5-3433-6a46-d51f-e3e295928133",
+      "GPU-fb345e2e-e231-9037-fbd3-ba0218db9997",
+      "GPU-fca4bf43-c561-4454-5a83-74680cf58784"
+    ],
+    "compute_processes": [],
+    "CPU_RAM_contract_passed": true,
+    "disk_coexistence_contract_passed": true,
+    "runtime_contract_passed": true,
+    "GPU_memory_contract_passed": true,
+    "shared_teacher_reserve_accounted": true,
+    "evidence_files": [
+      {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-candidate-20261021/replacement-admission-20261021/resource-observation-readback.json",
+        "bytes": 7126,
+        "sha256": "03e9ba41d0f2c3f534f9941f82ee5019168862a6f5fe8c6a31a9440a2212e883"
+      }
+    ],
+    "accounting": {
+      "required_free_bytes": 470996483871,
+      "observed_free_bytes": 493447823360,
+      "teacher_reserve_bytes": 454501766510,
+      "output_three_copy_bytes": 7023495600,
+      "observed_available_RAM_bytes": 241951985664,
+      "RAM_admission_floor_bytes": 68719476736,
+      "peak_RAM_mathematically_proven": false,
+      "resource_caps_added": false,
+      "base_runtime_verified": true,
+      "offline_dependency_install_and_import_rechecked_in_runner": true,
+      "unchanged_GPU_batch64_maxnodes9": true,
+      "prefix_peak_GPU_tensor_bytes": 14379008
+    }
+  },
+  "current_submission_admitted": false,
+  "stale_report_rejected": true
+}

@@ -1,0 +1,69 @@
+{
+  "checked_at": "2026-10-15T04:17:57.040251+00:00",
+  "basis": "actual rank6 five-database original/compact receipts plus independent full storage readback; not extrapolated full-cohort compression",
+  "original_archives_compressed_bytes": 467094525944,
+  "original_decoded_file_bytes": 564334962396,
+  "original_databases_over_16GiB": 6,
+  "qualified_rank6_witnesses": 97128,
+  "rank6_original_witness_payload_bytes": 32305113891,
+  "rank6_compact_witness_payload_bytes": 729222297,
+  "witness_payload_reduction_factor": 44.3007763529754,
+  "receipts": [
+    {
+      "sequence_id": "0010",
+      "receipt_sha256": "01f384765373db59fd064197d9ab10c79028b0fdbf7e2261710ad61506561e52",
+      "source_bytes": 7334916096,
+      "output_bytes": 1039708160,
+      "witnesses": 24855,
+      "source_witness_payload_bytes": 6509498705,
+      "compact_witness_payload_bytes": 161763579,
+      "all_witness_raw_bytes_equal": true
+    },
+    {
+      "sequence_id": "0032",
+      "receipt_sha256": "e3f1b1e90354b7c30b78e0a3c3ced2e1f29bf3940e5281666b89356186fec555",
+      "source_bytes": 5601808384,
+      "output_bytes": 1460817920,
+      "witnesses": 21861,
+      "source_witness_payload_bytes": 4334606158,
+      "compact_witness_payload_bytes": 137179062,
+      "all_witness_raw_bytes_equal": true
+    },
+    {
+      "sequence_id": "0047",
+      "receipt_sha256": "b9551834e16afee014cb04d3ed653f3f6d9a672254b856b7ee79be43d48dc3c4",
+      "source_bytes": 6505820160,
+      "output_bytes": 1243869184,
+      "witnesses": 16331,
+      "source_witness_payload_bytes": 5424513591,
+      "compact_witness_payload_bytes": 126902378,
+      "all_witness_raw_bytes_equal": true
+    },
+    {
+      "sequence_id": "0060",
+      "receipt_sha256": "4e5fad536335ec8771218695f092e9d31db4eab8432f94bc583f78d327e38a47",
+      "source_bytes": 14728220672,
+      "output_bytes": 2073169920,
+      "witnesses": 18330,
+      "source_witness_payload_bytes": 12893197723,
+      "compact_witness_payload_bytes": 202059134,
+      "all_witness_raw_bytes_equal": true
+    },
+    {
+      "sequence_id": "0079",
+      "receipt_sha256": "45d37034f21ea28f333d679e1250cd71d126be12415a2be8cc845af2fc8eb44e",
+      "source_bytes": 3798466560,
+      "output_bytes": 798720000,
+      "witnesses": 15751,
+      "source_witness_payload_bytes": 3143297714,
+      "compact_witness_payload_bytes": 101318144,
+      "all_witness_raw_bytes_equal": true
+    }
+  ],
+  "independent_storage_result": "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/rank6-independent-storage-readback-only-20261015/independent-storage.json",
+  "mechanism": "legacy producer stores repeated full canonical witness snapshots as separate compressed blobs; shared list chunks preserve reconstructed raw bytes while reusing repeated list content",
+  "proposed_access_fix": "keep full raw archive and SQLite remote; bind full archive/member/block SHA and stream bounded pages into unchanged lossless compaction logic",
+  "full_cohort_compaction_qualified": false,
+  "full_teacher_target_acceptance": false,
+  "scientific_acceptance": false
+}

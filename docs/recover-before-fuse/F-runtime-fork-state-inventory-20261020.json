@@ -1,0 +1,115 @@
+{
+  "checked_at": "2026-10-20T05:48:57.429090+00:00",
+  "scope": "Static frozen-source audit for full runtime fork design; no failed continuation retried",
+  "sources": {
+    "persistent_component_tracking.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-final-refit-priority-export-consumer-v1-20261005/source/transvision/models/event_track_v2x/persistent_component_tracking.py",
+      "sha256": "5d39ae1578d7331968a4bf3ed60062135946d8f89975f1651ff7528454e8b5b1"
+    },
+    "persistent_component_store.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-final-refit-priority-export-consumer-v1-20261005/source/transvision/models/event_track_v2x/persistent_component_store.py",
+      "sha256": "72a5a0cbd46eabddd07be4b8187f79ec21a96aecfb0065bfc3bd1b5062ea9745"
+    },
+    "persistent_forest.py": {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-final-refit-priority-export-consumer-v1-20261005/source/transvision/models/event_track_v2x/persistent_forest.py",
+      "sha256": "c18a7cc808af096869748df2e947d3f7cf6599743054b63d65610d12460c002d"
+    }
+  },
+  "required_runtime_fork_state": [
+    {
+      "state": "shared LRU contents, global recency, namespace recency and counts",
+      "evidence": "persistent_component_tracking.py:150-153,164-168",
+      "status": "candidate capture/restore exists; full real continuation not verified"
+    },
+    {
+      "state": "materialized kernel IDs and insertion order",
+      "evidence": "persistent_component_tracking.py:156-162; _setup_store resets kernels to an empty dictionary",
+      "status": "must capture before source close and recreate independently"
+    },
+    {
+      "state": "owner and component n/revision/frontier/active/prefix_count/suffix arrays",
+      "evidence": "persistent_forest.py:197-210; persistent_component_store.py:321-337 reloads each kernel from database",
+      "status": "compare reconstructed values against source snapshot before stepping"
+    },
+    {
+      "state": "independent SQLite connection, namespace adapters and cache views",
+      "evidence": "persistent_component_store.py:325-337 binds new kernel to owner database and supplied cache views",
+      "status": "assert branch-local ownership and no mutable object sharing"
+    },
+    {
+      "state": "per-step state_updates",
+      "evidence": "persistent_component_tracking.py:520,279,369; persistent_component_store.py:380",
+      "status": "frozen component path statically verified: step calls _component_inference, which activates each active kernel; activate_kernel resets state_updates before inference; real continuation parity remains unverified"
+    }
+  ],
+  "required_order": [
+    "capture source runtime state before close",
+    "seal and copy database bytes",
+    "open each independent owner and recreate exactly the materialized kernels",
+    "restore branch-local shared cache after opening kernels",
+    "compare state values and alias isolation",
+    "only then request/execute authorized unchanged positive continuation"
+  ],
+  "prediction_or_audit_parity_claimed": false,
+  "rerun_executed": false,
+  "full_scientific_acceptance": false,
+  "runtime_reconstruction_candidate": {
+    "recorded_at": "2026-10-20T07:59:16.459548+00:00",
+    "files": {
+      "same_state_runtime_snapshot.py": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/same_state_runtime_snapshot.py",
+        "sha256": "ad72dcfb158026a4d79791b486d29da688e21ab4e68ee8f25bede3a1141bff40"
+      },
+      "same_state_cache_snapshot.py": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/same_state_cache_snapshot.py",
+        "sha256": "ec3ff16c651bca37bd7b09f5a829c6b2b1a8eb1bd8a73e2fec12f35cf7bd4e3e"
+      },
+      "check_same_state_runtime_snapshot.py": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/check_same_state_runtime_snapshot.py",
+        "sha256": "ec3c1b457eb8debb3b52e47b244ea6587aa2c8a57ef184bd9b91c6d5d363af05"
+      }
+    },
+    "controls": {
+      "state_and_ownership_negative_controls": [
+        "frontier",
+        "suffix",
+        "kernel_order",
+        "connection",
+        "cache",
+        "namespace",
+        "array_view",
+        "shared_frontier",
+        "source_alias"
+      ],
+      "snapshot_mutation_isolation": true,
+      "reopen_order_small_control": true,
+      "source_alias_rejected": true,
+      "nested_mutable_isolation": {
+        "rejected": [
+          "nested_meta",
+          "nested_cache_array"
+        ],
+        "independent_equal_nested_containers_pass": true,
+        "scope": "synthetic controls; unsupported value types rejected; actual runtime integration unverified"
+      }
+    },
+    "scope": "small synthetic controls and frozen source inspection only; no real replay retry",
+    "requires_before_real_continuation": [
+      "capture full live runtime before source close",
+      "independent database copy byte identity and source/config identity",
+      "independent SQLite owner and kernel namespace routing",
+      "restore kernels in captured order then shared cache",
+      "compare runtime states and inspect nested cached value aliasing",
+      "obtain applicable retry authorization; preserve failed positive control"
+    ],
+    "real_continuation_executed": false,
+    "scientific_acceptance": false
+  },
+  "state_updates_reset_static_audit": {
+    "checked_at": "2026-10-20T08:13:09.111618+00:00",
+    "source_hashes_verified": true,
+    "scope": "exact frozen component path only; no replay or retry executed",
+    "duplicate_event_behavior": "returns stored prediction/audit before inference; does not charge new state work",
+    "scientific_acceptance": false
+  }
+}

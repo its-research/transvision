@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-10-19T02:04:24.982604+00:00",
+  "scope": "concurrent forest rank plus teacher storage lower-bound disk admission",
+  "evidence_pins": {
+    "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/rank0-endpoint-resource-preflight-20261019.json": "4915c728c06de31059b108cb27ae61b9e23e2508751cf653457146978be7e5d8",
+    "/Users/lbin/transvision/docs/recover-before-fuse/teacher-compact-storage-20261014/eta-storage-reviewable-contract-v2-20261019.json": "1c35986663ea8944cbb5ba64f14f70030faef19e5ed3089a68cd940372869198",
+    "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/sequential-rank-execution-contract-v3-20261019.json": "64ed6255812d5462c63a1a0f56ff5465e46f3b676a0d5c4aa40f91e62d436844"
+  },
+  "reservation_components_bytes": {
+    "forest_rank_scratch_cap": 17179869184,
+    "teacher_output_representations_cap": 17179869184,
+    "free_floor": 8589934592,
+    "other_reserved": 6442450944,
+    "numeric_reserved": 2147483648
+  },
+  "required_lower_bound_bytes": 51539607552,
+  "free_bytes": 49983442944,
+  "shortfall_at_least_bytes": 1556164608,
+  "concurrent_admitted": false,
+  "why_lower_bound": "additional teacher source cache, any new logs or newly active reservations can only increase requirement",
+  "next_execution_policy": "serialize forest rank and teacher storage; establish shared exclusive resource admission before launch; recheck live processes, pending reservations, CPU, memory and disk; preserve all failed data and caps",
+  "single_job_admission_proven": false,
+  "real_output_archive_body_bytes_read_this_check": 0,
+  "scientific_acceptance": false
+}

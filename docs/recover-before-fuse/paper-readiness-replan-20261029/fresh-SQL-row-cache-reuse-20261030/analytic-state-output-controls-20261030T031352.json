@@ -1,0 +1,81 @@
+{
+  "kind": "fresh_SQL_analytic_state_output_software_control_v1",
+  "at": "2026-10-30T03:13:52.764830+08:00",
+  "entry_SHA": "b16446243c91aca9c5185eeb82ebd9cf05586b93c923199ec888cbd274f30208",
+  "candidate_SHA": "2cfbe3abf3e87a687792a6ecdec92262ab041a077294cfdb05405c084f08d405",
+  "original_oracle_SHA": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58",
+  "analytical_expectation": "equal diagonal I9 CI, zero time difference, equal weights; mean1 and covarianceI9",
+  "complete_original_report_equals_cached": true,
+  "report": {
+    "sequence": "analytic",
+    "database_sha256": "af0d8748a962288be16bede8866a10f2ae83fdc799a82e3bd9b84a44d8069baf",
+    "states": 2,
+    "events": 1,
+    "predictions": 1,
+    "max_abs_error": 0.0,
+    "atol": 1e-08,
+    "rtol": 1e-08,
+    "stored_states_and_chosen_outputs_checked": true,
+    "identity_search_and_partition_bound_acceptance": false,
+    "paper_performance_complete": false
+  },
+  "corruption_rejections": [
+    {
+      "corruption": "mean",
+      "mode": "original"
+    },
+    {
+      "corruption": "mean",
+      "mode": "cached"
+    },
+    {
+      "corruption": "covariance",
+      "mode": "original"
+    },
+    {
+      "corruption": "covariance",
+      "mode": "cached"
+    },
+    {
+      "corruption": "last_order",
+      "mode": "original"
+    },
+    {
+      "corruption": "last_order",
+      "mode": "cached"
+    },
+    {
+      "corruption": "output_identity",
+      "mode": "original"
+    },
+    {
+      "corruption": "output_identity",
+      "mode": "cached"
+    }
+  ],
+  "cache_proof": {
+    "original_source_SHA": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58",
+    "reused_cache_source_SHA": "c1c332bc7a7c0d9b1e136a9c57a4045eff7de9048a5c4915c5b16251bb30e9f4",
+    "original_groups_and_outputs_code_objects_unchanged": true,
+    "cached_data": "immutable prefix rows and potential existence rows only",
+    "cached_numeric_results": false,
+    "cached_groups_or_validation_results": false,
+    "parallel_worker_policy_imported": false,
+    "environment_policy_imported": false,
+    "connection_cache_stats": [
+      {
+        "raw_SQL_queries": 4,
+        "hits": 10,
+        "misses": 4,
+        "maxsize": 32768,
+        "currsize": 4
+      }
+    ],
+    "module_restored": true
+  },
+  "environment_unchanged": true,
+  "original_experiment_data_or_model_used": false,
+  "existing_jobs_modified": false,
+  "real_sequence_parity_or_performance_qualified": false,
+  "scientific_acceptance": false
+}

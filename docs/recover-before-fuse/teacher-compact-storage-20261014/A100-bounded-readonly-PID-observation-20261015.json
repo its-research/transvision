@@ -1,0 +1,350 @@
+{
+    "command_lines_exported": false,
+    "diagnostic_CPU_quota": 1,
+    "diagnostic_CUDA_disabled": true,
+    "diagnostic_RAM_bytes": 2147483648,
+    "diagnostic_child_deadline_seconds": 30,
+    "diagnostic_parent_deadline_seconds": 40,
+    "diagnostic_swap_bytes": 0,
+    "environment_values_exported": false,
+    "kind": "bounded_readonly_task_PID_namespace_observation_candidate_v1",
+    "namespace_hostname_equal": true,
+    "original_task_files_written": false,
+    "original_task_signalled": false,
+    "ptrace_used": false,
+    "reported_container_hostname": "0fe68a0c25d6",
+    "samples": [
+        {
+            "inaccessible_or_raced_entries": 1,
+            "matching_process_count": 4,
+            "observed_at_unix": 1792078375.4327722,
+            "process_sample_truncated": false,
+            "process_scan_truncated": false,
+            "processes": [
+                {
+                    "PID": 1,
+                    "PPID": 0,
+                    "RSS_pages": 131372,
+                    "comm": "python3.12",
+                    "io": {
+                        "rchar": 14045074372788,
+                        "read_bytes": 1580441600,
+                        "wchar": 27520357786,
+                        "write_bytes": 27473104896
+                    },
+                    "rank_selector_labels": {},
+                    "start_time_ticks": 271480885,
+                    "state": "S",
+                    "stime_ticks": 1097,
+                    "thread_sample_truncated": false,
+                    "thread_wait_samples": [
+                        {
+                            "TID": 1,
+                            "wchan": "poll_schedule_timeout.constprop.0"
+                        },
+                        {
+                            "TID": 637,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 654,
+                            "wchan": "poll_schedule_timeout.constprop.0"
+                        }
+                    ],
+                    "threads": 3,
+                    "utime_ticks": 5170,
+                    "wchan": "poll_schedule_timeout.constprop.0"
+                },
+                {
+                    "PID": 638,
+                    "PPID": 1,
+                    "RSS_pages": 77354,
+                    "comm": "python3.12",
+                    "io": {
+                        "rchar": 8910558802,
+                        "read_bytes": 0,
+                        "wchar": 114597779,
+                        "write_bytes": 0
+                    },
+                    "rank_selector_labels": {},
+                    "start_time_ticks": 271484083,
+                    "state": "S",
+                    "stime_ticks": 1064701,
+                    "thread_sample_truncated": true,
+                    "thread_wait_samples": [
+                        {
+                            "TID": 638,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 639,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 640,
+                            "wchan": "poll_schedule_timeout.constprop.0"
+                        },
+                        {
+                            "TID": 641,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 642,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 643,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 644,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 645,
+                            "wchan": "futex_do_wait"
+                        }
+                    ],
+                    "threads": 18,
+                    "utime_ticks": 894333,
+                    "wchan": "futex_do_wait"
+                },
+                {
+                    "PID": 656,
+                    "PPID": 1,
+                    "RSS_pages": 3801,
+                    "comm": "python3.12",
+                    "io": {
+                        "rchar": 1847480,
+                        "read_bytes": 0,
+                        "wchar": 0,
+                        "write_bytes": 0
+                    },
+                    "rank_selector_labels": {},
+                    "start_time_ticks": 271491119,
+                    "state": "S",
+                    "stime_ticks": 0,
+                    "thread_sample_truncated": false,
+                    "thread_wait_samples": [
+                        {
+                            "TID": 656,
+                            "wchan": "anon_pipe_read"
+                        }
+                    ],
+                    "threads": 1,
+                    "utime_ticks": 5,
+                    "wchan": "anon_pipe_read"
+                },
+                {
+                    "PID": 659,
+                    "PPID": 1,
+                    "RSS_pages": 300459,
+                    "comm": "python3.12",
+                    "io": {
+                        "rchar": 4959603802370,
+                        "read_bytes": 1245184,
+                        "wchar": 2522366918,
+                        "write_bytes": 2518872064
+                    },
+                    "rank_selector_labels": {},
+                    "start_time_ticks": 271491119,
+                    "state": "R",
+                    "stime_ticks": 167954,
+                    "thread_sample_truncated": false,
+                    "thread_wait_samples": [
+                        {
+                            "TID": 659,
+                            "wchan": "0"
+                        },
+                        {
+                            "TID": 665,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 676,
+                            "wchan": "poll_schedule_timeout.constprop.0"
+                        },
+                        {
+                            "TID": 685,
+                            "wchan": "poll_schedule_timeout.constprop.0"
+                        },
+                        {
+                            "TID": 691,
+                            "wchan": "poll_schedule_timeout.constprop.0"
+                        }
+                    ],
+                    "threads": 5,
+                    "utime_ticks": 24283658,
+                    "wchan": "0"
+                }
+            ]
+        },
+        {
+            "inaccessible_or_raced_entries": 1,
+            "matching_process_count": 4,
+            "observed_at_unix": 1792078380.4355428,
+            "process_sample_truncated": false,
+            "process_scan_truncated": false,
+            "processes": [
+                {
+                    "PID": 1,
+                    "PPID": 0,
+                    "RSS_pages": 131372,
+                    "comm": "python3.12",
+                    "io": {
+                        "rchar": 14045074372788,
+                        "read_bytes": 1580441600,
+                        "wchar": 27520357786,
+                        "write_bytes": 27473104896
+                    },
+                    "rank_selector_labels": {},
+                    "start_time_ticks": 271480885,
+                    "state": "S",
+                    "stime_ticks": 1097,
+                    "thread_sample_truncated": false,
+                    "thread_wait_samples": [
+                        {
+                            "TID": 1,
+                            "wchan": "poll_schedule_timeout.constprop.0"
+                        },
+                        {
+                            "TID": 637,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 654,
+                            "wchan": "poll_schedule_timeout.constprop.0"
+                        }
+                    ],
+                    "threads": 3,
+                    "utime_ticks": 5170,
+                    "wchan": "poll_schedule_timeout.constprop.0"
+                },
+                {
+                    "PID": 638,
+                    "PPID": 1,
+                    "RSS_pages": 77354,
+                    "comm": "python3.12",
+                    "io": {
+                        "rchar": 8910723285,
+                        "read_bytes": 0,
+                        "wchar": 114597779,
+                        "write_bytes": 0
+                    },
+                    "rank_selector_labels": {},
+                    "start_time_ticks": 271484083,
+                    "state": "S",
+                    "stime_ticks": 1064721,
+                    "thread_sample_truncated": true,
+                    "thread_wait_samples": [
+                        {
+                            "TID": 638,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 639,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 640,
+                            "wchan": "poll_schedule_timeout.constprop.0"
+                        },
+                        {
+                            "TID": 641,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 642,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 643,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 644,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 645,
+                            "wchan": "futex_do_wait"
+                        }
+                    ],
+                    "threads": 18,
+                    "utime_ticks": 894351,
+                    "wchan": "futex_do_wait"
+                },
+                {
+                    "PID": 656,
+                    "PPID": 1,
+                    "RSS_pages": 3801,
+                    "comm": "python3.12",
+                    "io": {
+                        "rchar": 1847480,
+                        "read_bytes": 0,
+                        "wchar": 0,
+                        "write_bytes": 0
+                    },
+                    "rank_selector_labels": {},
+                    "start_time_ticks": 271491119,
+                    "state": "S",
+                    "stime_ticks": 0,
+                    "thread_sample_truncated": false,
+                    "thread_wait_samples": [
+                        {
+                            "TID": 656,
+                            "wchan": "anon_pipe_read"
+                        }
+                    ],
+                    "threads": 1,
+                    "utime_ticks": 5,
+                    "wchan": "anon_pipe_read"
+                },
+                {
+                    "PID": 659,
+                    "PPID": 1,
+                    "RSS_pages": 300459,
+                    "comm": "python3.12",
+                    "io": {
+                        "rchar": 4959603802370,
+                        "read_bytes": 1245184,
+                        "wchar": 2522366918,
+                        "write_bytes": 2518872064
+                    },
+                    "rank_selector_labels": {},
+                    "start_time_ticks": 271491119,
+                    "state": "R",
+                    "stime_ticks": 167954,
+                    "thread_sample_truncated": false,
+                    "thread_wait_samples": [
+                        {
+                            "TID": 659,
+                            "wchan": "0"
+                        },
+                        {
+                            "TID": 665,
+                            "wchan": "futex_do_wait"
+                        },
+                        {
+                            "TID": 676,
+                            "wchan": "poll_schedule_timeout.constprop.0"
+                        },
+                        {
+                            "TID": 685,
+                            "wchan": "poll_schedule_timeout.constprop.0"
+                        },
+                        {
+                            "TID": 691,
+                            "wchan": "poll_schedule_timeout.constprop.0"
+                        }
+                    ],
+                    "threads": 5,
+                    "utime_ticks": 24284158,
+                    "wchan": "0"
+                }
+            ]
+        }
+    ],
+    "scientific_acceptance": false,
+    "target_task_id": "11359cd1a18c4083bb144ca3f6a6f352"
+}

@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "case": "original-route",
+      "expected_accept": true,
+      "passed": true
+    },
+    {
+      "case": "explicit-equivalent-route",
+      "expected_accept": true,
+      "passed": true
+    },
+    {
+      "case": "wrong-host",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "wrong-path",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "wrong-owner",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "unverified-bytes",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "corrupt-same-size",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "redirect",
+      "expected_accept": false,
+      "passed": true
+    }
+  ],
+  "live_3090_connectivity_proven": false,
+  "scientific_acceptance": false
+}

@@ -1,0 +1,7 @@
+{
+  "at": "2026-11-10T11:37:55.214387+08:00",
+  "entry": "run_0008_four_gpu_v2.py",
+  "actual_preflight_process_exit": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/home/lbin/rbf-teacher1337-full-acceptance-20261110/run_0008_four_gpu_v2.py\", line 127, in <module>\n    main()\n  File \"/home/lbin/rbf-teacher1337-full-acceptance-20261110/run_0008_four_gpu_v2.py\", line 71, in main\n    admission = fresh()\n                ^^^^^^^\n  File \"/home/lbin/rbf-teacher1337-full-acceptance-20261110/run_0008_four_gpu_v2.py\", line 67, in fresh\n    candidates = gate.gate(workers,queues,datetime.datetime.now(datetime.timezone.utc))\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/lbin/rbf-teacher1337-full-acceptance-20261110/frozen_physical_gate_5090.py\", line 31, in gate\n    assert candidates,\"no nonoverlapping idle four-card worker\"\n           ^^^^^^^^^^\nAssertionError: no nonoverlapping idle four-card worker\n"
+}

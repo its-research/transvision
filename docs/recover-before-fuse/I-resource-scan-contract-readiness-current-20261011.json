@@ -1,0 +1,99 @@
+{
+  "checked_at": "2026-10-11T06:49:49.147058+00:00",
+  "scope": "Static readiness audit of existing train resource scan, no production change or execution",
+  "source_sha256": {
+    "configs/event_track_v2x/paper/resource-scan.json": "c81a22812f9feaf3bbb125d23970f84054941825e6f35cf6ffcb9bc1c7e7391e",
+    "tools/event_track_v2x/scan_paper_resources.py": "9298db0dc73d6e91c8b2386329b6b6465e059d58ef194e80d2fb5b8ef6b6fe68",
+    "transvision/models/event_track_v2x/paper_resources.py": "07d9b05cb711bd14581ca701f852d3f982db7dd1c754dd82e635676c4e4bd282"
+  },
+  "frozen_candidates": {
+    "kind": "rbf_train_resource_scan_v1",
+    "selection_split": "train",
+    "seeds": [
+      1337,
+      2027,
+      3407
+    ],
+    "mht_widths": [
+      1,
+      4,
+      16,
+      64
+    ],
+    "configurations": [
+      "rbf-bound.json",
+      "rbf-fixed.json",
+      "rbf-learned.json",
+      "geometry.json",
+      "single_vehicle.json",
+      "single_remote.json",
+      "jpda.json",
+      "pkf.json",
+      "irreversible.json",
+      "topk-k1.json",
+      "topk-k4.json",
+      "topk-k16.json",
+      "topk-k64.json",
+      "mht-k1.json",
+      "mht-k4.json",
+      "mht-k16.json",
+      "mht-k64.json",
+      "rbf-no-history.json"
+    ],
+    "expansion_budgets": [
+      64,
+      256,
+      1024
+    ],
+    "action_search_budgets": [
+      1024,
+      4096
+    ],
+    "required_measurements": [
+      "raw_observation_and_factor_bytes",
+      "frontier_and_prefix_bytes",
+      "branch_state_bytes",
+      "all_other_sqlite_and_index_bytes",
+      "fresh_process_peak_rss",
+      "p50_latency",
+      "p95_latency",
+      "model_forward_calls",
+      "assignment_solves",
+      "posterior_search_steps",
+      "action_search_steps",
+      "state_updates",
+      "teacher_probe_work"
+    ],
+    "same_K_means_equal_resources": false,
+    "validation_selection_permitted": false,
+    "release_requires_train_selected_configuration_receipt": true
+  },
+  "observed_limits": [
+    "Plan constructs one job per candidate and seed; three seeds do not provide three resource repeats per trained configuration",
+    "CPU resource vector reports warmup_removed=false; isolate and specify warmup for formal repeated cost measurement",
+    "Explicit qualified identity and per-budget learned-priority checkpoint required",
+    "Formal Linux MHT contract remains separate admission gate",
+    "CPU resource vector records p50, p95 and maximum but omits required p99; original frozen source preserved, formal I acceptance requires separate qualified p99 readback"
+  ],
+  "full_I_complete": false,
+  "production_sources_modified": false,
+  "experiment_started": false,
+  "historical_complete_cost_evidence_reconciliation": {
+    "checked_at": "2026-10-12T00:41:49.276035+00:00",
+    "evidence_index_path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/original-cost-component-evidence-index.json",
+    "evidence_index_sha256": "dc587d93c8f67efab0d262f5a81b94ebe403411c712301f0ed07400b98d3a1c8",
+    "six_linked_evidence_hashes_verified": [
+      "six-cohort-original-full-timing-readback.json",
+      "six-cohort-SQLite-storage-independent-readback.json",
+      "six-cohort-storage-completion-validation.json",
+      "six-cohort-maximum-latency-attribution.json",
+      "six-cohort-original-resource-counter-scope.json",
+      "formal-scan-runtime-measurement-gap.json"
+    ],
+    "six_full_cohorts_have_p99": true,
+    "total_original_event_timings": 44670,
+    "scope": "Existing historical costs only; no matched hardware warmup or independent repetitions proven.",
+    "remaining_p99_gap": "Formal new isolated repeated cost runs need qualified p99; historical full-cohort p99 already exists and should not be treated as missing.",
+    "formal_I_accepted": false
+  }
+}

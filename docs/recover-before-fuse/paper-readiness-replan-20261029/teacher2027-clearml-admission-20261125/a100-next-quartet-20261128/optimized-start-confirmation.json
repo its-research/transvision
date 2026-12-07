@@ -1,0 +1,148 @@
+{
+  "observed_at": "2026-11-28T09:34:20.104395+00:00",
+  "task": "b69312b2a7494c2dad8ef35fd74be037",
+  "status": "in_progress",
+  "worker": "10.100.34.18-A100:gpu4,5,6,7",
+  "verified_native_members": 28,
+  "numerical_workers": [
+    {
+      "at": "2026-11-28T09:33:07.418303+00:00",
+      "phase": "numeric_worker_observed",
+      "variant": "optimized",
+      "sequence_id": "0008",
+      "pid": 701
+    },
+    {
+      "at": "2026-11-28T09:33:07.418367+00:00",
+      "phase": "numeric_worker_observed",
+      "variant": "optimized",
+      "sequence_id": "0005",
+      "pid": 702
+    },
+    {
+      "at": "2026-11-28T09:33:07.418391+00:00",
+      "phase": "numeric_worker_observed",
+      "variant": "optimized",
+      "sequence_id": "0004",
+      "pid": 703
+    },
+    {
+      "at": "2026-11-28T09:33:07.418409+00:00",
+      "phase": "numeric_worker_observed",
+      "variant": "optimized",
+      "sequence_id": "0001",
+      "pid": 704
+    }
+  ],
+  "latest_progress": {
+    "at": "2026-11-28T09:34:06.696848+00:00",
+    "phase": "progress",
+    "sequences": [
+      {
+        "sequence_id": "0008",
+        "pid": 697,
+        "started": "2026-11-28T09:33:06.438860+00:00",
+        "ended_observed": null,
+        "exit_code": null,
+        "observed_peak_rss_kib": 15392,
+        "step": {
+          "stage": "sequence_storage_admission",
+          "sequence_id": "0008",
+          "budget": {
+            "sequences": [
+              "0008"
+            ],
+            "active_sequences": [],
+            "required_additional_bytes": 23713054092,
+            "observed_free_bytes": 7671698722816
+          }
+        }
+      },
+      {
+        "sequence_id": "0005",
+        "pid": 698,
+        "started": "2026-11-28T09:33:06.468944+00:00",
+        "ended_observed": null,
+        "exit_code": null,
+        "observed_peak_rss_kib": 15388,
+        "step": {
+          "stage": "sequence_storage_admission",
+          "sequence_id": "0005",
+          "budget": {
+            "sequences": [
+              "0005"
+            ],
+            "active_sequences": [],
+            "required_additional_bytes": 24649495096,
+            "observed_free_bytes": 7671698722816
+          }
+        }
+      },
+      {
+        "sequence_id": "0004",
+        "pid": 699,
+        "started": "2026-11-28T09:33:06.472987+00:00",
+        "ended_observed": null,
+        "exit_code": null,
+        "observed_peak_rss_kib": 15452,
+        "step": {
+          "stage": "sequence_storage_admission",
+          "sequence_id": "0004",
+          "budget": {
+            "sequences": [
+              "0004"
+            ],
+            "active_sequences": [],
+            "required_additional_bytes": 34230242898,
+            "observed_free_bytes": 7671698624512
+          }
+        }
+      },
+      {
+        "sequence_id": "0001",
+        "pid": 700,
+        "started": "2026-11-28T09:33:06.476806+00:00",
+        "ended_observed": null,
+        "exit_code": null,
+        "observed_peak_rss_kib": 15464,
+        "step": {
+          "stage": "sequence_storage_admission",
+          "sequence_id": "0001",
+          "budget": {
+            "sequences": [
+              "0001"
+            ],
+            "active_sequences": [],
+            "required_additional_bytes": 36556600177,
+            "observed_free_bytes": 7671698722816
+          }
+        }
+      }
+    ],
+    "resources": {
+      "effective_logical_cpus": 104,
+      "available_memory_bytes": 235678015488,
+      "visible_finite_memory_limits": [],
+      "cgroup": "/sys/fs/cgroup",
+      "cgroup_current_bytes": 85528002560,
+      "cgroup_lifetime_peak_bytes": 85528018944
+    },
+    "elapsed_seconds": 60.27831653226167
+  },
+  "registered_artifacts": {
+    "0010-reused": {
+      "bytes": 5431,
+      "sha256": "402dcc614fca7f522feab3ccf57b00fb0b591e766893de2a8899d18cb126e6ce"
+    },
+    "isolation-proof": {
+      "bytes": 389,
+      "sha256": "c2a58adbb9c2d06c54c39abc969b7a7ab64f4694b3cdd0090c5df61bf8835de0"
+    },
+    "source-admission": {
+      "bytes": 6071,
+      "sha256": "1f3a97b2fac3fca3dfd15fae5e11213fc245005adbd6af92eb29c9a58a0b5fb6"
+    }
+  },
+  "full46_accepted": false,
+  "automatic_retry": false
+}

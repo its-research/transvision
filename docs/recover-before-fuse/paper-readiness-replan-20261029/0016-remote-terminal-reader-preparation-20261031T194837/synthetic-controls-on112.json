@@ -1,0 +1,35 @@
+{
+  "returncode": 0,
+  "stderr": "",
+  "result": {
+    "at": "2026-10-31T19:48:37.827626+08:00",
+    "checks": [
+      "syntax",
+      "original_callback_invoked_with_numeric_report",
+      "reject_report/seed",
+      "reject_report/original_database_sha256",
+      "reject_report/compact_database_sha256",
+      "reject_report/contract_sha256",
+      "reject_storage/witnesses",
+      "reject_storage/typed_tables",
+      "reject_storage/all_raw_witness_SHA_pass",
+      "reject_numeric/targets.events",
+      "reject_numeric/causal.observations",
+      "reject_numeric/runtime_raw_cache203_context.checkpoint_sha256",
+      "reject_factor/factor_report.rows",
+      "reject_factor/factor_report.atol",
+      "reject_numeric/structure.atol",
+      "reject_numeric/fresh_state.atol",
+      "reject_numeric/action.atol",
+      "reject_numeric/runtime_raw_cache203_context.atol",
+      "reject_numeric/targets.atol"
+    ],
+    "check_count": 19,
+    "reader_SHA256": "6f64afdc44de795501d6cc1be62b4aaedb8e8ed33d7e8078f6d1764f2f0072c8",
+    "reader_bytes": 4282,
+    "actual_frozen_postconditions_not_executed_on_real_reports": true,
+    "real_reports_not_processed": true,
+    "models_or_oracles_not_run": true,
+    "control_scope": "synthetic metadata guards and callback invocation only;not full terminal collector parity"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-10-19T07:21:16.126248+00:00",
+  "native_validation": {
+    "container_id": "f126bb5216fff80be2c90980f6ec9bddf190493306a6fdf66789c1dfdb09a3e1",
+    "running": true,
+    "pairs": 80,
+    "last_pair": {
+      "event_index": 79,
+      "baseline_seconds": 199.9764157421887,
+      "threaded_seconds": 199.8571708239615,
+      "prediction_sha256": "68a6e01ef4e07714aef2eb29dc15f1e2e8d921ccb62bb9daf804a3be09fcab32",
+      "action_search_steps": 0
+    },
+    "scope": "one CPU correctness validation; not multicore scaling"
+  },
+  "projection_validation": {
+    "task_id": "7c9beb09c18e48999fd94e0047c81b74",
+    "status": "in_progress",
+    "worker": "10.100.34.18-A100:gpu0,1,2,3",
+    "pairs_visible": 45,
+    "source_verified": true
+  },
+  "decision": "Preserve both live validations. No production restart before required validation passes.",
+  "finding": "Latest completed native pair has zero action search steps and approximately 200 seconds per arm; native action adapter has not improved this slow event.",
+  "root_cause_confirmed": false,
+  "next_evidence": [
+    "Complete real event equality and independent terminal artifact verification",
+    "Measure projection effect on slow events within the same A100 run",
+    "Qualify actual multithread performance and any combined candidate before four-rank restart"
+  ],
+  "ETA_seconds": null,
+  "ETA_reason": "Event costs grow irregularly; partial prefix is insufficient for reliable remaining time",
+  "scientific_acceptance": false
+}

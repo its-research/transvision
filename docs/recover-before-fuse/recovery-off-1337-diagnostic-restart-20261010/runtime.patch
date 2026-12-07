@@ -1,0 +1,23 @@
+--- transvision/models/event_track_v2x/recovery_off_paper_runtime.py
++++ transvision/models/event_track_v2x/recovery_off_paper_runtime.py
+@@ -126,7 +126,19 @@
+                 if side:
+                     deliveries = [d for d in deliveries if d.side == side]
+                 started = time.perf_counter()
+-                result = streams[sequence].step(deliveries, **{k: event[k] for k in ('frame_id', 'reference_us', 'decision_us', 'event_id')})
++                import faulthandler, os, resource
++                diagnostic_started = time.monotonic()
++                diagnostic_context = dict(pid=os.getpid(), sequence_id=sequence, event_index=index, event_id=event['event_id'], frame_id=event['frame_id'], deliveries=len(deliveries))
++                print(json.dumps(dict(kind='rbf_event_diagnostic_v1', phase='event_begin', **diagnostic_context)), flush=True)
++                faulthandler.dump_traceback_later(600, repeat=True)
++                try:
++                    result = streams[sequence].step(deliveries, **{k: event[k] for k in ('frame_id', 'reference_us', 'decision_us', 'event_id')})
++                except BaseException as diagnostic_error:
++                    print(json.dumps(dict(kind='rbf_event_diagnostic_v1', phase='event_exception', error_type=type(diagnostic_error).__name__, **diagnostic_context)), flush=True)
++                    raise
++                finally:
++                    faulthandler.cancel_dump_traceback_later()
++                print(json.dumps(dict(kind='rbf_event_diagnostic_v1', phase='event_end', elapsed_seconds=time.monotonic()-diagnostic_started, process_cpu_seconds=time.process_time(), peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss, **diagnostic_context)), flush=True)
+                 timings.append(dict(event=index, seconds=time.perf_counter() - started))
+                 predictions.write(result.prediction_json + b'\n')
+                 audits.write(result.tracking_audit_json + b'\n')

@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-28T22:07:54.087413+08:00",
+  "candidate_only_not_submitted": true,
+  "current_running_task_unchanged": true,
+  "source_sha256": "e5b895b9abf7547063ce996dc413990cac592e37a689a7e8a64bfe0833ad9b34",
+  "controls": [
+    "positive([0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7])",
+    "reject_bad_UUID_or_card_count",
+    "reject_bad_UUID_or_card_count",
+    "reject_bad_UUID_or_card_count",
+    "positive([4, 5, 6, 7], [4, 5, 6, 7])",
+    "reject_bad_UUID_or_card_count",
+    "reject_bad_UUID_or_card_count",
+    "reject_bad_UUID_or_card_count",
+    "positive([4, 5, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7])",
+    "reject_bad_UUID_or_card_count",
+    "reject_bad_UUID_or_card_count",
+    "reject_bad_UUID_or_card_count"
+  ],
+  "reason": "The earlier four-card3090 diagnostic demonstrated that /proc/driver/nvidia/gpus may expose only selected devices. Inventory must bind visible UUIDs to selected host Device Minor; unrelated device UUIDs stay unknown rather than requiring all8 to be container-visible.",
+  "automatic_retry": false,
+  "new_attempt_requires_separate_failure_retry_authority_if_current_attempt_fails": true
+}

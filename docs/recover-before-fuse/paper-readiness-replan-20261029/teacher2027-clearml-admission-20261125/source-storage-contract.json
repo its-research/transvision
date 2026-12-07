@@ -1,0 +1,217 @@
+{
+  "observed_at": "2026-11-25T04:16:36.683448+00:00",
+  "review_scope": "Read-only static producer/receipt/contract inspection and metadata arithmetic only; no database contents read, SHA computation, numerical validator execution, network calls, task dispatch or task changes.",
+  "production_task": "ee2b5167a542488e91292b7c68c47b8c",
+  "producer_source_matches_repository_reference_bytes": true,
+  "production_root_container_path": "/clearml_agent_cache/rbf-teacher2027-production-ee2b5167a542488e91292b7c68c47b8c",
+  "mount_host_source_path_currently_proven": false,
+  "source_retention_currently_proven": false,
+  "original_input_structure": {
+    "exact_relative_path_rule": "{rank_name}/{sequence_id}/{filename}",
+    "rank_sequences": {
+      "rank-0": [
+        "0000",
+        "0005",
+        "0018",
+        "0029",
+        "0034",
+        "0040",
+        "0049",
+        "0056",
+        "0066",
+        "0077",
+        "0081",
+        "0093"
+      ],
+      "rank-1": [
+        "0001",
+        "0008",
+        "0022",
+        "0030",
+        "0035",
+        "0041",
+        "0050",
+        "0057",
+        "0068",
+        "0078",
+        "0082",
+        "0094"
+      ],
+      "rank-2": [
+        "0002",
+        "0010",
+        "0023",
+        "0032",
+        "0036",
+        "0047",
+        "0054",
+        "0060",
+        "0070",
+        "0079",
+        "0084"
+      ],
+      "rank-3": [
+        "0004",
+        "0016",
+        "0025",
+        "0033",
+        "0037",
+        "0048",
+        "0055",
+        "0062",
+        "0072",
+        "0080",
+        "0087"
+      ]
+    },
+    "filenames_per_sequence": [
+      "audit.jsonl",
+      "plan.json",
+      "predictions.jsonl",
+      "receipt.json",
+      "resources.json",
+      "sequence-0.sqlite",
+      "timings.json"
+    ],
+    "sequence_count": 46,
+    "file_count": 322,
+    "expected_rank_rule": "sorted(all46sequence_ids)[rank::4]",
+    "exact_rank_membership_matches_rule": true,
+    "local_full_322_size_SHA_inventory_available": false,
+    "local_early_seal_sequences": 11,
+    "local_early_seal_members": 77,
+    "warning": "The local seal-report is only11 sequences/77 members, not the complete322-file final readback."
+  },
+  "current_registered_rank_archives": [
+    {
+      "name": "replay-rank0",
+      "bytes": 129422455101,
+      "sha256": "dad195370f0991c5b528b00932ce69d0fd2893c22a66605e5369a4874bf2c0fb"
+    },
+    {
+      "name": "replay-rank1",
+      "bytes": 118294962208,
+      "sha256": "14dae29383a861c2af974a7d509009ce1e76dce5b382dec752815ebf895d18a5"
+    },
+    {
+      "name": "replay-rank2",
+      "bytes": 197695383778,
+      "sha256": "607bed0622df813747320a13fa4e885fad29b8216c99b2a4158230910e61df33"
+    },
+    {
+      "name": "replay-rank3",
+      "bytes": 112490862237,
+      "sha256": "ed09a39ac04e0e9f1bcaa7fb27552c95be75a4859a5ab3e782a3d3811b208fcb"
+    }
+  ],
+  "current_registered_rank_archive_total_bytes": 557903663324,
+  "database_use": {
+    "preferred": "Retain original native production databases through an actual read-only XFS bind, open O_RDONLY/O_NOFOLLOW for admission metadata; numerical validator later verifies full SHA and consumes read-only original, creates independent assembled database in separate output.",
+    "alternative": "Fully read and SHA-verify all4 registered archives to exact EOF; validate all322 member names/types/sizes/SHA against pinned manifest before consuming separately staged immutable source.",
+    "sqlite_open_during_admission": false,
+    "original_database_write_or_repair_allowed": false
+  },
+  "historical_contract_numbers": {
+    "provenance": "2026-11-15 original final-oracle-dispatch-input-binding and native-readonly checker recorded in session01a111cb-b0ad-75f3-8d89-06ddd8840680; not refreshed from112 in this review",
+    "assembled_database_bytes": 602174676992,
+    "assembled_audit_plus_prediction_stream_bytes": 49276262081,
+    "assembled_payload_floor_bytes": 651450939073,
+    "existing_native_322_source_bytes": 651453698617,
+    "oracle_compressed_package_bytes": 3053823815,
+    "oracle_expanded_input_bytes": 3199895655,
+    "native_reuse_minimum_additional_bytes_before_explicit_reserve": 657704658543,
+    "separate_host_source_plus_assembly_bytes": 1302904637690,
+    "separate_host_source_assembly_and_oracle_bytes_before_explicit_reserve": 1309158357160,
+    "separate_host_with_all_compressed_rank_archives_before_explicit_reserve": 1867062020484,
+    "includes_scratch_or_failure_reserve": false,
+    "old_production_empirical_threshold_bytes": 4744193243984,
+    "warning": "Historical retain-all numbers, not current low-retention admission thresholds. Frozen historical runner still requires them. New candidate requires complete source-bound per-sequence peak and lifecycle admission; actual f_bavail and scratch budget must be checked remotely.",
+    "superseded_for_new_low_retention_runner": true
+  },
+  "historical_small_metadata_to_retrieve_or_rebuild": {
+    "root_on112": "/home/lbin/rbf-teacher2027-early-seal-shard-preparation-20261111",
+    "inventory_relative_path": "final-acceptance-reference-inputs-once/native-readonly-admission-preparation-20261115/inventory.json",
+    "inventory_bytes": 8129,
+    "inventory_sha256": "32bfc6b1b8774204a687501b0a82a2e6a9ff2c6252f465de5688b36d15fd1797",
+    "readonly_checker_sha256": "82af6a39bf5ee058494d879119e46d9dcb77f04dc3be522ac880ffedd7423dbd",
+    "full_readback_relative_root": "final-rank-readback-ee2b5167a542488e91292b7c68c47b8c",
+    "readback_files_sha256": {
+      "summary.json": "27011e0ba9404485d2c8d99a5a0b7945a0be4c5d0a83275997c3b17d21b96e61",
+      "receipt.json": "9c33cb5c4127e1a9a949c90696c4d456df3c360708528a3b28500f001157e046",
+      "exclusive-source-manifest.json": "ed8154589c23498ec4b40a7084444c80d7330f0f3e080db93f4906b93cb0a337",
+      "registered.json": "a44f5d33889a0443eddc155fdefc5976e318123ca5b1f22678840a40afeb65cb",
+      "replay-rank0.json": "0fe7d3d3bb73fe77c2fb5a73ef19d08f4800a83921d8a1049630996dceef485c",
+      "replay-rank1.json": "f6d7e68c2de2a4c5cfeed50a35512702e0f6dfc96311fe7eb5b9b21965c659d8",
+      "replay-rank2.json": "85b5459f4d158081abf89fac9b4d64aa9bbc46ba4bcac3e705ce85837d133e3b",
+      "replay-rank3.json": "c4460943177693ef4409a9f9531349ca916f643a286b5ee2eeb7b8255a210f28"
+    }
+  },
+  "readonly_mount_contract": {
+    "producer_input_target": "A dedicated actual RO bind of the original production root, e.g. /teacher2027-input; numerical validator must not retain a writable alias of same source via /clearml_agent_cache.",
+    "frozen_oracle_namespace_target": "/Volumes/Data/test/recover-before-fuse",
+    "frozen_runner_inputs": "Frozen runner/source/inputs mounted RO, preserve original source/input SHAs.",
+    "output_target": "New task-specific XFS output directory mounted RW, separate from originals; scratch and bytecode only outside RO roots.",
+    "host_path_resolution": "Actual host bind source must come from verified ClearML agent mount configuration; container path alone does not identify a usable host path.",
+    "no_privilege_expansion": "No Docker socket, privileged container, host SSH, source write tests, source chmod or source relocation."
+  },
+  "minimum_one_shot_clearml_admission_checks": [
+    "Bind this task to exact frozen image/source/plan/recipe and current completed producer/oracle artifact registrations; no automatic retry.",
+    "Refresh assigned4 GPU UUIDs and physical overlap against all workers including8GPU alias; record task/worker identity and current CPU/RAM/cgroup limits without changing them.",
+    "Obtain pinned full322-file manifest and four rank readback joins; do not substitute12 production downloads or77 early-seal files.",
+    "Verify actual RO XFS source mount and eliminate writable aliases for numerical stage; open every expected file O_RDONLY/O_NOFOLLOW and fstat regular file/size before and after; reject symlinks, extra files, unexpected sidecars and unstable metadata.",
+    "Verify current native-source identity via device+inode against known source mapping when safely available; unchanged size alone does not establish content SHA.",
+    "Check output XFS and current f_bavail against complete322-manifest-derived serial peak plus only unstaged required inputs and explicit bounded reserve. Bind exact low-retention runner/storage module SHA; historical fixed aggregate floor is superseded only for this candidate.",
+    "Do not open SQLite or execute numerical oracles in admission. Publish compact immutable gate report, inputs/entry identities, mount/space observations, actual exit code, stdout/stderr; independent full-SHA readback of gate artifacts is required.",
+    "Only an admission pass authorizes subsequent original-standard full byte/hash+numerical stage; metadata access alone does not prove full readback or acceptance."
+  ],
+  "preserve_evidence": [
+    "original four registered rank archives and producer receipt/source manifest",
+    "all322 native original files and historical final full-readback manifests",
+    "frozen oracle archive/member-SHA manifest and all input/source pins",
+    "Per-sequence small immutable receipts/bindings/reports/exit/log/source evidence and prune ledgers; successful derived large duplicates are removed only after the new release gate. Failed/incomplete payloads remain until separately reviewed.",
+    "per-sequence factor and six-stage independent reports including reconstructed target labels",
+    "source before/after hashes+metadata, runtime identity/mount/capacity reports, actual exit codes, stdout/stderr, failure evidence and final registered artifact joins"
+  ],
+  "acceptance_scope": {
+    "sequences": 46,
+    "events": 7445,
+    "factor_rows": 225177,
+    "factor_ATOL_RTOL": [
+      0.0001,
+      0.0001
+    ],
+    "semantic_ATOL_RTOL": [
+      1e-08,
+      1e-08
+    ],
+    "admission_currently_passed": false,
+    "independent_numeric_currently_accepted": false
+  },
+  "memory_sources": [
+    "MEMORY.md:425-440",
+    "rollout_summaries/2026-10-06T15-18-44-PJgQ-teacher2027_diagnostics_and_mac_storage_cleanup.md:62-78"
+  ],
+  "rollout_id": "01a111cb-b0ad-75f3-8d89-06ddd8840680",
+  "storage_policy_revision": {
+    "updated_at": "2026-11-25T06:37:55.709264+00:00",
+    "reason": "User authorized reducing disk reservation and removing unnecessary intermediate products",
+    "status": "candidate lifecycle implementation; not deployed or runtime admitted",
+    "policy": "teacher2027-sequence-release-v1",
+    "numeric_concurrency": 1,
+    "preferred_additional_bytes_formula": "oracle_pending_bytes + max46(per_sequence_DB_audit_predictions_bytes) + explicit_bounded_reserve",
+    "separate_host_additional_bytes_formula": "source_pending_bytes + oracle_pending_bytes + peak_unpruned_payload_bytes + explicit_bounded_reserve",
+    "source_pending_bytes_when_all_originals_must_be_staged": 651453698617,
+    "oracle_pending_bytes_default": 6253719470,
+    "max46_payload_bytes": null,
+    "complete_inventory_missing": true,
+    "historical_full_batch_reserve_removed_bytes": 651450939073,
+    "compressed_rank_archives_need_local_retention": false,
+    "streaming_scope": "Read complete registered archive and every member to EOF with full SHA/CRC checks. Retain ALL original expanded members; no per-sequence original pruning. Remote registered archives remain.",
+    "streaming_local_compressed_bytes_avoided_if_used": 557903663324,
+    "cleanup_after": "Original helper/checker semantics; actual child exit0 and no active process, all six stages and factors, complete independently read-back small evidence, exact source-bound duplicate bytes. Then remove only sequence-00.sqlite/audit.jsonl/predictions.jsonl.",
+    "failure_behavior": "Stop; retain failed slot and diagnostics. No automatic numerical retry or new sequence while an old slot is unpruned.",
+    "not_allowed": "Changing frozen tolerances, skipping hashes/stages, deleting original inputs/checkpoints/only-copy evidence, reducing a bound without complete coverage, claiming zero disk needs",
+    "actual_bytes_deleted_this_change": 0,
+    "real_runtime_admission_passed": false
+  }
+}

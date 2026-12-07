@@ -1,0 +1,99 @@
+{
+  "at": "2026-10-29T14:07:14.755185+08:00",
+  "kind": "bounded_existing_source_transfer_observation",
+  "state": "source_transfer_running",
+  "rank": 5,
+  "sequences": [
+    "0008",
+    "0041",
+    "0057",
+    "0094"
+  ],
+  "selected_original_bytes": 53308381058,
+  "actual_start": {
+    "at": "2026-10-29T11:36:02.300734+08:00",
+    "PID": 59759,
+    "rank": 5,
+    "numeric_execution": false
+  },
+  "wall_seconds": 9072.454451,
+  "latest_stream_progress": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 46059225115,
+    "expected_archive_bytes": 50298166260,
+    "verified_file_members": 40,
+    "wall_seconds": 9061.171887670003,
+    "numeric_use_admitted": false,
+    "observed_at": 1793254025.1637788
+  },
+  "progress_observation_BJT": "2026-10-29T14:07:05.163779+08:00",
+  "source_reader_session": 32744,
+  "source_child_PID": 59748,
+  "numeric_execution": false,
+  "source_complete": false,
+  "numeric_use_admitted": false,
+  "current_rank_once_grant_consumed": true,
+  "remaining_unconsumed_ranks": [
+    3,
+    7,
+    4,
+    2
+  ],
+  "authorization": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/direct-human-five-batch-source-read-once-authorization.json",
+    "bytes": 2169,
+    "sha256": "d74011bae5a55c17cec71b1536bec6fff30402e473b3f58ed389427b86f93adf"
+  },
+  "launch": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/advance-launch-20261029T113601.json",
+    "bytes": 271,
+    "sha256": "0063bb153eb879eb0d4a10abb7d30a95c2712a12e60089c7c769a574a3d8b1ae"
+  },
+  "actual_start_record": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/actual-start.json",
+    "bytes": 106,
+    "sha256": "a5b37bf21138c44468afe1e635a0f3a8c79095fb4e600af6686ef520ab07d375"
+  },
+  "resource_admission": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/resource-admission.json",
+    "bytes": 376,
+    "sha256": "8078e3880b333e088c6a05460c403f6dd75d4f85c4c4cbea02094f6b75a82029"
+  },
+  "terminal_receipts_present": {},
+  "ETA": null,
+  "next": "preserve currentstream; only after fullarchive and selectedfiles SHA and success receipt may original sequential controller advance another once-authorizedrank",
+  "source_data_deleted": false,
+  "other_jobs_changed": false,
+  "local_processes": {
+    "59748": {
+      "PID": 59748,
+      "parent_PID": 59746,
+      "elapsed_text": "02:31:13",
+      "CPU_seconds": 626.49,
+      "state": "S"
+    },
+    "59759": {
+      "PID": 59759,
+      "parent_PID": 59748,
+      "elapsed_text": "02:31:12",
+      "CPU_seconds": 100.47,
+      "state": "S"
+    }
+  },
+  "previous_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/source-contract-step-20261029T135605/rank5-transfer-observation.json",
+    "bytes": 3814,
+    "sha256": "ad6664420c1051ae03b6a10404c2aec0f50aa31e7d9ad135f310a2cb5652b651"
+  },
+  "compressed_byte_delta": 2179858432,
+  "comparable_stream_wall_delta_seconds": 667.4808148019947,
+  "new_transfer_started": false,
+  "SSH_CPU_delta_seconds": 8.5,
+  "SSH_CPU_delta_wall_seconds": 669.552546,
+  "transfer_process_CPU_delta_seconds": 46.73000000000002,
+  "current_sample": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/verified-wait-step-20261029T141234/original-readonly-transfer-sample.json",
+    "bytes": 1000,
+    "sha256": "2bdafb9b308fdce8c9679eb5fbf1b53c0fb0b36254c61284397e358c38010ac0"
+  }
+}

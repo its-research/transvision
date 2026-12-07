@@ -1,0 +1,71 @@
+{
+  "checked_at": "2026-10-11T11:20:25.501812+00:00",
+  "matrix_receipt_sha256": "83da8d533abe60605e25616ee56a28345e69db36588eacbe4a06a4a081285b9a",
+  "cases": 192,
+  "snapshots": 1920,
+  "decision_records": 3840,
+  "resource_limited_snapshots": 0,
+  "action_resource_limited_decisions": 0,
+  "action_resource_limit_field_absent": 1380,
+  "zero_expansion_budget_snapshots": 384,
+  "empty_action_decisions": 660,
+  "scope": "Observed finite-model matrix boundary outcomes; not physical event-stream counterexamples",
+  "does_not_prove": [
+    "empty sensor side",
+    "late delivery and retransmission event behavior",
+    "conflicting source IDs",
+    "wrong gate premise violation",
+    "actual expired-history handoff"
+  ],
+  "full_F_acceptance": false,
+  "separate_event_stream_evidence_rechecked_at": "2026-10-11T11:21:10.603019+00:00",
+  "separate_event_stream_evidence": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage2-sealed-baseline-protocol-boundary-20261007T103734879032Z/independent-combined-protocol-boundary-component.json",
+      "sha256": "5d124f70bbebccda6c520b125ecedf51399cc871227ca8508ea39c1c00d6bf96",
+      "kind": "complete30_same_input_sealed_baseline_protocol_boundary_component",
+      "qualified_runs": 30,
+      "actual_probes": 270,
+      "new_baseline_runs": null,
+      "reused_original_RBF_runs": null,
+      "all_new_runs_full_events_independently_verified": null
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage2-same-input-gate-budget-JPDA-PKF-local-MHT-20261007T104444601634Z/qualified48-same-input-gate-budget-comparison.json",
+      "sha256": "f95157e8d436b6a0e819ed92c358bc5f83b10d7a455a8221bbe4e955ecbc2a4c",
+      "kind": "qualified48_same_original_gate_budget_input_finite_comparison",
+      "qualified_runs": null,
+      "actual_probes": null,
+      "new_baseline_runs": 30,
+      "reused_original_RBF_runs": 18,
+      "all_new_runs_full_events_independently_verified": null
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage2-same-original-empty-edge-JPDA-PKF-local-MHT-20261007T105328274006Z/qualified54-same-original-empty-edge-input-comparison.json",
+      "sha256": "0e666dc82b54210bab2ea0250846ca0ebf339afc11c90f49ab2cd312092a2305",
+      "kind": "qualified54_same_original_empty_edge_input_finite_baseline_component",
+      "qualified_runs": null,
+      "actual_probes": null,
+      "new_baseline_runs": 45,
+      "reused_original_RBF_runs": null,
+      "all_new_runs_full_events_independently_verified": null
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage2-original-late-deadline-discrete-admission-20261007T110703695263Z/independent-original126-admission.json",
+      "sha256": "466978dd9244dd472fc0e7881e611ecef55a0ab1ab2299cd8b400536f7d57e87",
+      "kind": "rbf_stage2_original_late126_full_discrete_and_9D_supplement_v1",
+      "qualified_runs": null,
+      "actual_probes": null,
+      "new_baseline_runs": null,
+      "reused_original_RBF_runs": null,
+      "all_new_runs_full_events_independently_verified": true
+    }
+  ],
+  "matrix_missing_fields_do_not_imply_project_event_cases_missing": true,
+  "separate_event_components_cover": [
+    "exact retransmission and isolated node-ID conflict rejection",
+    "incorrect gate and exhausted-budget fixed inputs",
+    "empty-side and no-edge fixed inputs",
+    "original late-deadline discrete causal cases"
+  ]
+}

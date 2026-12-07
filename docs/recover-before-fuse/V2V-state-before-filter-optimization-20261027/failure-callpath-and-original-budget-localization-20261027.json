@@ -1,0 +1,70 @@
+{
+  "at": "2026-10-27T06:58:08.420389+08:00",
+  "source_files": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/ubuntu26-full-replay-20261025/remaining80-first-wave-20261026/unit4-failed-forensics-20261027/failure-preservation-and-forensics.json",
+      "bytes": 4494,
+      "sha256": "1d7e25f7e5cdb12c44ae35ce437414c7871623db0d734eab90568775e53a45b5"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/ubuntu26-full-replay-20261025/remaining80-first-wave-20261026/unit4-failed-collected-20261027/complete-unit-log.json",
+      "bytes": 77124,
+      "sha256": "674b04024d4e519c7edbe90817fe5475f91d638602e965ac46042c9c9f818096"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/packaged-runtime-admission-standalone-20261024/runtime/transvision/models/event_track_v2x/persistent_forest.py",
+      "bytes": 40259,
+      "sha256": "7a202dcffc1f973385a0351985d613c5bf71c0dc66e675621d0f37f7d3125ceb"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/persistent_forest_output_prefilter_candidate.py",
+      "bytes": 40847,
+      "sha256": "37ee9698021e1a7001c02b347a2096e92afec93c2af17de7266cec989d1a6efe"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/committed-event83-readonly-root-screen.json",
+      "bytes": 4717,
+      "sha256": "cc1e1bfbb1d0a213e81820fe8897ee7ebfe226ace197d98da1f54c05a6bf21ff"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-state-before-filter-optimization-20261027/candidate-preparation.json",
+      "bytes": 4204,
+      "sha256": "8e9f3552ec89b2171a2c8ac6e6ce2e124d8d4130a29c8cce5034ca5317463df8"
+    }
+  ],
+  "failed_unit_index": 4,
+  "committed_event_count": 84,
+  "last_committed_event_ordinal": 83,
+  "next_failed_event_ordinal_not_committed": 84,
+  "failure_call_path": [
+    "component_inference",
+    "_predict",
+    "_ensure_state late-observation history replay",
+    "_charge_state"
+  ],
+  "failing_ensure_state_source_line": 479,
+  "late_replay_charge_call_lines_in_frozen_AST": [
+    479
+  ],
+  "last_committed_total_state_updates": 11905,
+  "component23_last_committed_state_updates": 11858,
+  "component23_share_of_last_committed_state_updates": 0.9960520789584209,
+  "last_committed_branch_root_visits": 6863,
+  "not_emittable_root_visits": 5928,
+  "not_emittable_fraction": 0.8637622031181699,
+  "original_work_cap": 65536,
+  "cap_changed": false,
+  "state_algebra_or_charge_functions_changed": false,
+  "candidate_changes_only_output_prefilter_order": true,
+  "candidate_targets_observed_failure_call_path": true,
+  "actual_saved_state_operations_proven": false,
+  "failed_event84_replayed_or_fixed": false,
+  "committed_event83_numeric_comparison_completed": false,
+  "corrected_real_control_authorization": "awaiting_user_reply",
+  "production_retried": false,
+  "next_unit_started": false,
+  "teacher_modified": false,
+  "full81_accepted": false,
+  "full_A_K_complete": false,
+  "interpretation": "Direct traceback localizes the refusal to full late-history replay during output materialization; metadata shows many non-emittable root visits. The fraction is not a measured saved-operation count and does not prove event84 fits the original cap."
+}

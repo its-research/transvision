@@ -1,0 +1,76 @@
+{
+  "checked_at": "2026-10-29T00:26:11.330948+00:00",
+  "checked_at_Beijing": "2026-10-29T08:26:11.330948+08:00",
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "last_activity_time": "2026-10-29T00:26:06.947052+00:00",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 19,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 62130000
+      },
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "num_tasks": 0
+        }
+      ],
+      "task_status": "in_progress",
+      "task_started": "2026-10-28 07:10:35.487000+00:00",
+      "task_last_worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_activity_time": "2026-10-29T00:25:57.999502+00:00",
+      "task": null,
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_activity_time": "2026-10-29T00:25:46.007932+00:00",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 37,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 150337000
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "task_status": "in_progress",
+      "task_started": "2026-10-27 06:40:31.362000+00:00",
+      "task_last_worker": "10.100.34.18-A100:gpu4,5,6,7"
+    }
+  ],
+  "queues": [
+    {
+      "id": "9350f33af13a448da8339eb7bea52fdf",
+      "name": "GPU4-A100",
+      "entries": []
+    },
+    {
+      "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+      "name": "GPU8-A100",
+      "entries": []
+    }
+  ],
+  "physical_scheduling_admission_passed": false,
+  "rejection": "another A100 task is active; preserve it",
+  "existing_one_shot_submission_record": false,
+  "task_created": false,
+  "task_enqueued": false,
+  "task_stopped_or_modified": false
+}

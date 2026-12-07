@@ -1,0 +1,331 @@
+{
+  "at": "2026-10-29T22:31:03.017464+08:00",
+  "task_id": "18abed2123c14d63ac411ec7ea6ba611",
+  "status": "in_progress",
+  "platform_started": "2026-10-29 14:26:57.677000+00:00",
+  "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+  "last_update": "2026-10-29 14:30:54.601000+00:00",
+  "status_message": "",
+  "artifacts": {
+    "attempt": {
+      "bytes": 2506,
+      "sha256": "4d5ea7119895dcc4a8a85d8e16bf4add46395a318aad5ced2761f0bdc498aa89"
+    },
+    "predecessor-preservation": {
+      "bytes": 2328,
+      "sha256": "d4953704919ce9011748a486a51ef947651b212510f520f5a02684af67d72da1"
+    },
+    "predecessor-small-1": {
+      "bytes": 1503,
+      "sha256": "1a4d144372ac89f6ce3f490027e7fb4d05495eb811bc13faac2deb4510b04524"
+    },
+    "predecessor-small-2": {
+      "bytes": 1503,
+      "sha256": "8cbc7729a8f609de7de1373cf94e794ff8abd2c0fa61af94048a49eabdf8d64b"
+    },
+    "predecessor-small-3": {
+      "bytes": 2256,
+      "sha256": "e9ee3f4cd42c8e63e7c1e53eab3e5b0c1e38680f805e508aa8f3bbddecd18017"
+    },
+    "predecessor-small-4": {
+      "bytes": 2491,
+      "sha256": "57e9710b9c5668bec2acb76d115baedf055df11cad89b0ac3ed6f2b91126f33e"
+    },
+    "predecessor-small-5": {
+      "bytes": 1775,
+      "sha256": "b573a595b41acd3b7847ecdcea60f856883f401cd7c7f4cafb850d5d45fe6c94"
+    },
+    "resource-admission": {
+      "bytes": 3970,
+      "sha256": "31085d389be9b92d60134c5ff6826c96d96b211fc2739af6d8357149d7c5b19f"
+    },
+    "source-reuse-inventory": {
+      "bytes": 4554,
+      "sha256": "b1375faa8fdcac925ec0f37a82ae8043200dff5b95af617854a52d9ea4e14bbc"
+    }
+  },
+  "recent_logs": {
+    "events": [
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284327.7720215, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0016\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0016\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 8343, \"tree_verifications_completed\": 8343, \"prefix_rows\": 1507959, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 4172, \"completed\": 4171}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 60.0619778111577, \"CPU_seconds\": 60.03717728199999, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284327.7721167, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0016\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0016\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 9775, \"tree_verifications_completed\": 9775, \"prefix_rows\": 1948574, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 4888, \"completed\": 4887}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 75.26452896557748, \"CPU_seconds\": 75.23369624700001, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284327.7721806, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0016\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0016\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 11052, \"tree_verifications_completed\": 11052, \"prefix_rows\": 2380562, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 5526, \"completed\": 5525}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 90.2658407445997, \"CPU_seconds\": 90.22890688999999, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284327.772237, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0016\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0016\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 12269, \"tree_verifications_completed\": 12269, \"prefix_rows\": 2831146, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 6135, \"completed\": 6134}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 105.2704163454473, \"CPU_seconds\": 105.227480475, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284327.772488, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0016\", \"wall_seconds\": 180.00350901670754, \"CPU_seconds\": 179.92000000000002, \"CPU_increment_seconds\": 59.97000000000001, \"RSS_bytes\": 487583744, \"log_bytes\": 3592, \"last_log_write_epoch\": 1793284327.5217896}\n",
+        "timestamp": 1793284328050,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:30:54.542Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284322.2951307, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0010\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0010\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 11596, \"tree_verifications_completed\": 11596, \"prefix_rows\": 1927938, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 5798, \"completed\": 5798}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 75.06185651570559, \"CPU_seconds\": 75.03039091100001, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284322.2953267, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0010\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0010\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 12843, \"tree_verifications_completed\": 12843, \"prefix_rows\": 2325320, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 6422, \"completed\": 6421}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 90.07619645446539, \"CPU_seconds\": 90.03886474800001, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284322.295445, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0010\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0010\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 13962, \"tree_verifications_completed\": 13962, \"prefix_rows\": 2717857, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 6981, \"completed\": 6980}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 105.10412792861462, \"CPU_seconds\": 105.061020901, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284322.2955453, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0010\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0010\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 15146, \"tree_verifications_completed\": 15146, \"prefix_rows\": 3155275, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 7573, \"completed\": 7573}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 120.11345587857068, \"CPU_seconds\": 120.064491954, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284322.2960222, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0010\", \"wall_seconds\": 180.00416901148856, \"CPU_seconds\": 179.93, \"CPU_increment_seconds\": 59.980000000000004, \"RSS_bytes\": 485957632, \"log_bytes\": 4105, \"last_log_write_epoch\": 1793284311.7377903}\n",
+        "timestamp": 1793284322990,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:30:49.482Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284307.2085843, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0000\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0000\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 11414, \"tree_verifications_completed\": 11414, \"prefix_rows\": 95161, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 5707, \"completed\": 5706}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 15.00116085074842, \"CPU_seconds\": 14.995332010000013, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284307.2087812, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0000\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0000\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 23001, \"tree_verifications_completed\": 23001, \"prefix_rows\": 406900, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 11501, \"completed\": 11500}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 30.013715093955398, \"CPU_seconds\": 30.001393058000005, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284307.208909, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0000\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0000\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 30559, \"tree_verifications_completed\": 30559, \"prefix_rows\": 740430, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 15280, \"completed\": 15279}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 45.01394217647612, \"CPU_seconds\": 44.995503630000016, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284307.209015, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0000\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0000\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 37026, \"tree_verifications_completed\": 37026, \"prefix_rows\": 1102510, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 18513, \"completed\": 18513}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 60.01410856842995, \"CPU_seconds\": 59.989653477999994, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284307.2094998, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0000\", \"wall_seconds\": 180.02163287438452, \"CPU_seconds\": 179.94, \"CPU_increment_seconds\": 59.97999999999999, \"RSS_bytes\": 559271936, \"log_bytes\": 2067, \"last_log_write_epoch\": 1793284296.2817912}\n{\"observed_epoch\": 1793284307.2123141, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0001\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0001\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 26520, \"tree_verifications_completed\": 26520, \"prefix_rows\": 394457, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 13260, \"completed\": 13260}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 30.001877956092358, \"CPU_seconds\": 29.989417595999996, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284307.2126684, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0001\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0001\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 32074, \"tree_verifications_completed\": 32074, \"prefix_rows\": 776199, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 16037, \"completed\": 16037}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 45.00575989857316, \"CPU_seconds\": 44.986735014999994, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284307.2128127, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0001\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0001\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 34314, \"tree_verifications_completed\": 34314, \"prefix_rows\": 1174412, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 17157, \"completed\": 17156}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 60.01739378646016, \"CPU_seconds\": 59.99199277299999, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}{\"observed_epoch\": 1793284307.2131116, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0004\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0004\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 8623, \"tree_verifications_completed\": 8623, \"prefix_rows\": 77931, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 4312, \"completed\": 4311}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 15.005362579599023, \"CPU_seconds\": 15.000183355999994, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n\n{\"observed_epoch\": 1793284307.213291, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0001\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0001\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 36080, \"tree_verifications_completed\": 36080, \"prefix_rows\": 1551225, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 18040, \"completed\": 18040}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 75.01898679882288, \"CPU_seconds\": 74.987304354, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}{\"observed_epoch\": 1793284307.2134135, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0004\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0004\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 17074, \"tree_verifications_completed\": 17074, \"prefix_rows\": 385468, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 8537, \"completed\": 8536}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 30.01856718957424, \"CPU_seconds\": 30.00670052800001, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284307.213571, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0004\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0004\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 21123, \"tree_verifications_completed\": 21123, \"prefix_rows\": 729803, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 10562, \"completed\": 10561}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 45.02196838147938, \"CPU_seconds\": 45.003631600999995, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n\n{\"observed_epoch\": 1793284307.2140374, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0004\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0004\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 24320, \"tree_verifications_completed\": 24320, \"prefix_rows\": 1109738, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 12160, \"completed\": 12160}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 60.02217420563102, \"CPU_seconds\": 59.997419046999994, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284307.214982, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0001\", \"wall_seconds\": 180.02572578005493, \"CPU_seconds\": 179.95000000000002, \"CPU_increment_seconds\": 59.99000000000002, \"RSS_bytes\": 516268032, \"log_bytes\": 2579, \"last_log_write_epoch\": 1793284295.3697913}\n{\"observed_epoch\": 1793284307.2156188, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0004\", \"wall_seconds\": 180.0091574192047, \"CPU_seconds\": 179.94, \"CPU_increment_seconds\": 59.980000000000004, \"RSS_bytes\": 547143680, \"log_bytes\": 2062, \"last_log_write_epoch\": 1793284293.3897913}\n{\"observed_epoch\": 1793284307.2159715, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0002\", \"wall_seconds\": 180.0252817068249, \"CPU_seconds\": 177.28, \"CPU_increment_seconds\": 59.99000000000001, \"RSS_bytes\": 288759808, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284127.1897998}\n",
+        "timestamp": 1793284307878,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:30:34.360Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "ClearML Monitor: Could not detect iteration reporting, falling back to iterations as seconds-from-start\n",
+        "timestamp": 1793284292771,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:30:19.267Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284276.774218, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0008\", \"wall_seconds\": 120.00262809172273, \"CPU_seconds\": 119.89, \"CPU_increment_seconds\": 59.989999999999995, \"RSS_bytes\": 514580480, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284156.7697983}\n{\"observed_epoch\": 1793284276.90358, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0005\", \"wall_seconds\": 120.00256657972932, \"CPU_seconds\": 119.85, \"CPU_increment_seconds\": 59.989999999999995, \"RSS_bytes\": 505987072, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284156.8977983}\n",
+        "timestamp": 1793284277680,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:30:04.174Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284267.7713523, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0016\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0016\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 3170, \"tree_verifications_completed\": 3170, \"prefix_rows\": 247960, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 1585, \"completed\": 1584}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 15.004795275628567, \"CPU_seconds\": 14.998907156000001, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284267.7714434, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0016\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0016\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 5280, \"tree_verifications_completed\": 5280, \"prefix_rows\": 666682, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 2640, \"completed\": 2639}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 30.013118971139193, \"CPU_seconds\": 30.000774120000003, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284267.771499, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0016\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0016\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 6808, \"tree_verifications_completed\": 6808, \"prefix_rows\": 1073668, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 3404, \"completed\": 3403}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 45.033622682094574, \"CPU_seconds\": 45.01498162600001, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284267.7717264, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0016\", \"wall_seconds\": 120.00275494717062, \"CPU_seconds\": 119.95, \"CPU_increment_seconds\": 59.970000000000006, \"RSS_bytes\": 479477760, \"log_bytes\": 1542, \"last_log_write_epoch\": 1793284267.2857926}\n",
+        "timestamp": 1793284272608,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:29:59.102Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284262.2935913, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0010\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0010\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 4518, \"tree_verifications_completed\": 4518, \"prefix_rows\": 298400, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 2259, \"completed\": 2258}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 15.014960730448365, \"CPU_seconds\": 15.008651809999996, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284262.2937918, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0010\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0010\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 7109, \"tree_verifications_completed\": 7109, \"prefix_rows\": 710370, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 3555, \"completed\": 3554}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 30.01729400269687, \"CPU_seconds\": 30.004251087000007, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284262.2939348, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0010\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0010\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 8845, \"tree_verifications_completed\": 8845, \"prefix_rows\": 1116549, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 4423, \"completed\": 4422}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 45.03305140323937, \"CPU_seconds\": 45.013499237, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284262.2940702, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0010\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0010\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 10245, \"tree_verifications_completed\": 10245, \"prefix_rows\": 1529401, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 5123, \"completed\": 5122}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 60.03846671618521, \"CPU_seconds\": 60.012918172999996, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284262.2946563, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0010\", \"wall_seconds\": 120.00279795192182, \"CPU_seconds\": 119.95, \"CPU_increment_seconds\": 59.980000000000004, \"RSS_bytes\": 483794944, \"log_bytes\": 2051, \"last_log_write_epoch\": 1793284251.6657934}\n",
+        "timestamp": 1793284262510,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:29:49.001Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284247.2079995, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0000\", \"wall_seconds\": 120.02013133093715, \"CPU_seconds\": 119.96000000000001, \"CPU_increment_seconds\": 59.97000000000001, \"RSS_bytes\": 535212032, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284127.1857998}\n{\"observed_epoch\": 1793284247.2106066, \"phase\": \"sequence_internal_progress\", \"sequence\": \"0001\", \"child_record\": {\"phase\": \"frozen_target_progress\", \"sequence\": \"0001\", \"progress\": {\"stage\": \"independent_teacher_jumps_once_structure\", \"tree_verifications_started\": 13054, \"tree_verifications_completed\": 13054, \"prefix_rows\": 94069, \"current_phase\": \"numeric\", \"label_counts\": {\"numeric\": {\"started\": 6527, \"completed\": 6527}, \"trajectory\": {\"started\": 0, \"completed\": 0}}, \"wall_seconds\": 15.000272052362561, \"CPU_seconds\": 14.994305957999998, \"final\": false, \"numeric_results_cached\": false, \"tree_validation_cached\": false}}, \"child_text\": null, \"partial_line\": false}\n{\"observed_epoch\": 1793284247.2117412, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0001\", \"wall_seconds\": 120.02264956757426, \"CPU_seconds\": 119.96, \"CPU_increment_seconds\": 59.98, \"RSS_bytes\": 531116032, \"log_bytes\": 515, \"last_log_write_epoch\": 1793284235.3497941}\n{\"observed_epoch\": 1793284247.2120805, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0004\", \"wall_seconds\": 120.0056334566325, \"CPU_seconds\": 119.96, \"CPU_increment_seconds\": 59.98999999999999, \"RSS_bytes\": 536870912, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284127.2057998}\n{\"observed_epoch\": 1793284247.2134178, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0002\", \"wall_seconds\": 120.02273429557681, \"CPU_seconds\": 117.28999999999999, \"CPU_increment_seconds\": 57.42999999999999, \"RSS_bytes\": 138145792, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284127.1897998}\n",
+        "timestamp": 1793284247414,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:29:33.906Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284216.7734213, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0008\", \"wall_seconds\": 60.00182561017573, \"CPU_seconds\": 59.900000000000006, \"CPU_increment_seconds\": null, \"RSS_bytes\": 250200064, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284156.7697983}\n{\"observed_epoch\": 1793284216.9027689, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0005\", \"wall_seconds\": 60.001738185063004, \"CPU_seconds\": 59.86, \"CPU_increment_seconds\": null, \"RSS_bytes\": 165777408, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284156.8977983}\n",
+        "timestamp": 1793284217292,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:29:03.784Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284207.770959, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0016\", \"wall_seconds\": 60.001918852329254, \"CPU_seconds\": 59.98, \"CPU_increment_seconds\": null, \"RSS_bytes\": 487682048, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284147.7657988}\n",
+        "timestamp": 1793284212211,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:28:58.706Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284202.2931192, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0010\", \"wall_seconds\": 60.00133316591382, \"CPU_seconds\": 59.97, \"CPU_increment_seconds\": null, \"RSS_bytes\": 481443840, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284142.289799}\n",
+        "timestamp": 1793284207162,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:28:53.657Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284187.2071438, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0000\", \"wall_seconds\": 60.01919327117503, \"CPU_seconds\": 59.989999999999995, \"CPU_increment_seconds\": null, \"RSS_bytes\": 218882048, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284127.1857998}\n{\"observed_epoch\": 1793284187.2098799, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0001\", \"wall_seconds\": 60.02078643254936, \"CPU_seconds\": 59.98, \"CPU_increment_seconds\": null, \"RSS_bytes\": 187363328, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284127.1857998}\n{\"observed_epoch\": 1793284187.2103655, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0004\", \"wall_seconds\": 60.00399840064347, \"CPU_seconds\": 59.970000000000006, \"CPU_increment_seconds\": null, \"RSS_bytes\": 244551680, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284127.2057998}\n{\"observed_epoch\": 1793284187.2125478, \"phase\": \"sequence_CPU_sample\", \"sequence\": \"0002\", \"wall_seconds\": 60.02196911536157, \"CPU_seconds\": 59.86, \"CPU_increment_seconds\": null, \"RSS_bytes\": 44716032, \"log_bytes\": 0, \"last_log_write_epoch\": 1793284127.1897998}\n",
+        "timestamp": 1793284192093,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:28:38.584Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284156.7711809, \"phase\": \"sequence_download_complete\", \"sequence\": \"0008\", \"sha256\": \"650e6aaa297cb994a70faffed4b0f33483b8fdff01fb6ead3b442e2aaac08a1d\"}\n{\"observed_epoch\": 1793284156.7725925, \"phase\": \"sequence_numeric_begin\", \"sequence\": \"0008\", \"started_epoch\": 1793284156.7725906, \"PID\": 215}\n{\"observed_epoch\": 1793284156.9007535, \"phase\": \"sequence_download_complete\", \"sequence\": \"0005\", \"sha256\": \"8e98eaa05eed4e11b5fa528e205907d86e950ba6bf32ea2216f549e3ed1ae3fd\"}\n{\"observed_epoch\": 1793284156.9019167, \"phase\": \"sequence_numeric_begin\", \"sequence\": \"0005\", \"started_epoch\": 1793284156.901915, \"PID\": 216}\n",
+        "timestamp": 1793284156966,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:28:03.456Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284147.7686121, \"phase\": \"sequence_download_complete\", \"sequence\": \"0016\", \"sha256\": \"09df7b6c23f70da849a359e587cc758aa6a72fb42c58a4a7acd646dd30a3e7cb\"}\n{\"observed_epoch\": 1793284147.770052, \"phase\": \"sequence_numeric_begin\", \"sequence\": \"0016\", \"started_epoch\": 1793284147.7700498, \"PID\": 214}\n",
+        "timestamp": 1793284151904,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:27:58.397Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284142.2914965, \"phase\": \"sequence_download_complete\", \"sequence\": \"0010\", \"sha256\": \"02221b8295a1a7a1ac6f9847935cc3c386af13b887a4e7bc55490232c94efcff\"}\n{\"observed_epoch\": 1793284142.2926655, \"phase\": \"sequence_numeric_begin\", \"sequence\": \"0010\", \"started_epoch\": 1793284142.2926629, \"PID\": 213}\n",
+        "timestamp": 1793284146830,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:27:53.325Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"observed_epoch\": 1793284127.1913285, \"phase\": \"sequence_numeric_begin\", \"sequence\": \"0000\", \"started_epoch\": 1793284127.1913016, \"PID\": 203}\n{\"observed_epoch\": 1793284127.2068634, \"phase\": \"sequence_numeric_begin\", \"sequence\": \"0001\", \"started_epoch\": 1793284127.2068565, \"PID\": 205}{\"observed_epoch\": 1793284127.207728, \"phase\": \"sequence_download_begin\", \"sequence\": \"0005\", \"bytes\": 1097763389}\n\n{\"observed_epoch\": 1793284127.208587, \"phase\": \"sequence_numeric_begin\", \"sequence\": \"0004\", \"started_epoch\": 1793284127.2085853, \"PID\": 210}\n{\"observed_epoch\": 1793284127.2117684, \"phase\": \"sequence_numeric_begin\", \"sequence\": \"0002\", \"started_epoch\": 1793284127.2117646, \"PID\": 209}\n{\"observed_epoch\": 1793284127.2119832, \"phase\": \"sequence_download_begin\", \"sequence\": \"0008\", \"bytes\": 1045164028}\n{\"observed_epoch\": 1793284127.2150269, \"phase\": \"sequence_download_begin\", \"sequence\": \"0010\", \"bytes\": 424226717}\n{\"observed_epoch\": 1793284127.2192204, \"phase\": \"sequence_download_begin\", \"sequence\": \"0016\", \"bytes\": 587696103}\n",
+        "timestamp": 1793284131736,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:27:38.224Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "ClearML results page: http://10.100.34.118:8080/projects/8b764cc64f514cf3bafabc4db763c038/experiments/18abed2123c14d63ac411ec7ea6ba611/output/log\n",
+        "timestamp": 1793284111647,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:27:18.141Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "Collecting distlib<1,>=0.3.7 (from virtualenv<21,>=16->clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/cf0/9d55b1e85a895/distlib-0.4.4-py2.py3-none-any.whl (472 kB)\nCollecting filelock<4,>=3.24.2 (from virtualenv<21,>=16->clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/65f/f0d0190ea4203/filelock-3.32.7-py3-none-any.whl (100 kB)\nRequirement already satisfied: platformdirs<5,>=3.9.1 in /usr/local/lib/python3.12/dist-packages (from virtualenv<21,>=16->clearml-agent) (4.3.6)\nInstalling collected packages: distlib, filelock, virtualenv, clearml-agent\n  Attempting uninstall: filelock\n    Found existing installation: filelock 3.16.1\n    Uninstalling filelock-3.16.1:\n      Successfully uninstalled filelock-3.16.1\nSuccessfully installed clearml-agent-3.0.3 distlib-0.4.4 filelock-3.32.7 virtualenv-20.39.1\n\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.0.1\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.2\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m\nUsing custom configuration file from env var: /tmp/clearml.conf\nEnvironment variables set from configuration: ['CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL']\nCurrent configuration (clearml_agent v3.0.3, location: /tmp/clearml.conf):\n----------------------\nsdk.storage.cache.default_base_dir = /clearml_agent_cache\nsdk.storage.cache.size.min_free_bytes = 10GB\nsdk.storage.cache.default_cache_manager_size = 1000\nsdk.storage.direct_access.0.url = file://*\nsdk.metrics.file_history_size = 100\nsdk.metrics.matplotlib_untitled_history_size = 100\nsdk.metrics.images.format = JPEG\nsdk.metrics.images.quality = 87\nsdk.metrics.images.subsampling = 0\nsdk.metrics.tensorboard_single_series_per_graph = false\nsdk.network.metrics.file_upload_threads = 4\nsdk.network.metrics.file_upload_starvation_warning_sec = 120\nsdk.network.iteration.max_retries_on_server_error = 5\nsdk.network.iteration.retry_backoff_factor_sec = 10\nsdk.aws.s3.key = \nsdk.aws.s3.secret = ****\nsdk.aws.s3.region = us-east-1\nsdk.aws.s3.credentials.0.host = minio.zhht.ai.com:9000\nsdk.aws.s3.credentials.0.key = YXvAuvSTYJ6CRX8SQDZu\nsdk.aws.s3.credentials.0.secret = ****\nsdk.aws.s3.credentials.0.bucket = clearml\nsdk.aws.s3.credentials.0.multipart = false\nsdk.aws.s3.credentials.0.secure = false\nsdk.aws.s3.credentials.0.verify = false\nsdk.aws.s3.credentials.1.host = 10.100.34.118:9000\nsdk.aws.s3.credentials.1.key = YXvAuvSTYJ6CRX8SQDZu\nsdk.aws.s3.credentials.1.secret = ****\nsdk.aws.s3.credentials.1.bucket = clearml\nsdk.aws.s3.credentials.1.multipart = false\nsdk.aws.s3.credentials.1.secure = false\nsdk.aws.s3.credentials.1.verify = false\nsdk.aws.s3.use_credentials_chain = false\nsdk.aws.boto3.pool_connections = 512\nsdk.aws.boto3.max_multipart_concurrency = 16\nsdk.log.null_log_propagate = false\nsdk.log.task_log_buffer_capacity = 66\nsdk.log.disable_urllib3_info = true\nsdk.development.task_reuse_time_window_in_hours = 72.0\nsdk.development.vcs_repo_detect_async = true\nsdk.development.store_uncommitted_code_diff = true\nsdk.development.support_stopping = true\nsdk.development.default_output_uri = \nsdk.development.force_analyze_entire_repo = false\nsdk.development.suppress_update_message = false\nsdk.development.detect_with_pip_freeze = false\nsdk.development.worker.report_period_sec = 2\nsdk.development.worker.ping_period_sec = 30\nsdk.development.worker.log_stdout = true\nsdk.development.worker.report_global_mem_used = false\nagent.worker_id = 10.100.34.27-3090:gpu0,1,2,3,4,5,6,7\nagent.worker_name = 10.100.34.27-3090\nagent.force_git_ssh_protocol = false\nagent.git_fetch_args.0 = --all\nagent.git_fetch_args.1 = --tags\nagent.git_fetch_args.2 = --recurse-submodules\nagent.python_binary = \nagent.package_manager.type = pip\nagent.package_manager.pip_version.0 =  \\=\\=25.0.1 ; python_version >\\= '3.12'\nagent.package_manager.uv_sync_locked_if_lock_file = true\nagent.package_manager.system_site_packages = true\nagent.package_manager.force_upgrade = false\nagent.package_manager.pip_legacy_resolver.0 = >\\=20.3,<24.3\nagent.package_manager.conda_channels.0 = pytorch\nagent.package_manager.conda_channels.1 = conda-forge\nagent.package_manager.conda_channels.2 = nvidia\nagent.package_manager.conda_channels.3 = defaults\nagent.package_manager.priority_optional_packages.0 = pygobject\nagent.package_manager.torch_nightly = false\nagent.package_manager.poetry_files_from_repo_working_dir = false\nagent.package_manager.uv_files_from_repo_working_dir = false\nagent.package_manager.conda_env_as_base_docker = false\nagent.venvs_dir = /root/.clearml/venvs-builds\nagent.venvs_cache.max_entries = 10\nagent.venvs_cache.free_space_threshold_gb = 2.0\nagent.venvs_cache.path = /root/.clearml/venvs-cache\nagent.vcs_cache.enabled = true\nagent.vcs_cache.path = /root/.clearml/vcs-cache\nagent.pip_download_cache.enabled = true\nagent.pip_download_cache.path = /root/.clearml/pip-download-cache\nagent.translate_ssh = true\nagent.translate_ssl_replacement_scheme = https\nagent.reload_config = false\nagent.docker_pip_cache = /home/yangping/.clearml/pip-cache\nagent.docker_apt_cache = /home/yangping/.clearml/apt-cache.1\nagent.forbidden_docker_args.0 = entrypoint\nagent.bootstrap.use_bootstrap = true\nagent.bootstrap.check_for_latest = false\nagent.bootstrap.check_for_latest_timeout = 5\nagent.bootstrap.host_bootstrap_dir = ~/.clearml.bootstrap\nagent.bootstrap.host_bootstrap_cache_dir = ~/.clearml.bootstrap.cache\nagent.bootstrap.skip_git_installation = true\nagent.bootstrap.always_use_static_git = false\nagent.bootstrap.always_install_ca_cert = true\nagent.docker_force_pull = false\nagent.default_docker.image = nvidia/cuda:12.6.3-cudnn-runtime-ubuntu20.04\nagent.default_docker.update_back_task = true\nagent.default_docker.match_rules.0.image = python:3.6-bullseye\nagent.default_docker.match_rules.0.arguments = --ipc\\=host\nagent.default_docker.match_rules.0.update_back_task = true\nagent.default_docker.match_rules.0.match.script.binary = python3.6$\nagent.default_docker.match_rules.1.image = python:3.7-bullseye\nagent.default_docker.match_rules.1.arguments = --ipc\\=host\nagent.default_docker.match_rules.1.update_back_task = true\nagent.default_docker.match_rules.1.match.script.binary = python3.7$\nagent.default_docker.match_rules.2.image = python:3.8-bullseye\nagent.default_docker.match_rules.2.arguments = --ipc\\=host\nagent.default_docker.match_rules.2.match.script.binary = python3.8$\nagent.default_docker.match_rules.3.image = python:3.9-bullseye\nagent.default_docker.match_rules.3.arguments = --ipc\\=host\nagent.default_docker.match_rules.3.match.script.binary = python3.9$\nagent.default_docker.match_rules.4.image = python:3.10-bullseye\nagent.default_docker.match_rules.4.arguments = --ipc\\=host\nagent.default_docker.match_rules.4.match.script.binary = python3.10$\nagent.default_docker.match_rules.5.image = python:3.11-bullseye\nagent.default_docker.match_rules.5.arguments = --ipc\\=host\nagent.default_docker.match_rules.5.match.script.binary = python3.11$\nagent.default_docker.match_rules.6.image = python:3.12-bullseye\nagent.default_docker.match_rules.6.arguments = --ipc\\=host\nagent.default_docker.match_rules.6.match.script.binary = python3.12$\nagent.default_docker.match_rules.7.image = python:3.13-bullseye\nagent.default_docker.match_rules.7.arguments = --ipc\\=host\nagent.default_docker.match_rules.7.match.script.binary = python3.13$\nagent.enable_task_env = false\nagent.sanitize_config_printout = ****\nagent.hide_docker_command_env_vars.enabled = true\nagent.hide_docker_command_env_vars.parse_embedded_urls = true\nagent.abort_callback_max_timeout = 1800\nagent.docker_internal_mounts.bootstrap_folder = /.clearml.bootstrap\nagent.docker_internal_mounts.bootstrap_cache = /.clearml.bootstrap.cache\nagent.docker_internal_mounts.sdk_cache = /clearml_agent_cache\nagent.docker_internal_mounts.apt_cache = /var/cache/apt/archives\nagent.docker_internal_mounts.ssh_folder = ~/.ssh\nagent.docker_internal_mounts.ssh_ro_folder = /.ssh\nagent.docker_internal_mounts.pip_cache = /root/.cache/pip\nagent.docker_internal_mounts.poetry_cache = /root/.cache/pypoetry\nagent.docker_internal_mounts.vcs_cache = /root/.clearml/vcs-cache\nagent.docker_internal_mounts.venvs_cache = /root/.clearml/venvs-cache\nagent.docker_internal_mounts.venv_build = ~/.clearml/venvs-builds\nagent.docker_internal_mounts.pip_download = /root/.clearml/pip-download-cache\nagent.apply_environment = true\nagent.docker_apply_environment_from_vault = true\nagent.apply_files = true\nagent.custom_build_script = \nagent.disable_task_docker_override = false\nagent.venv_update.enabled = false\nagent.git_user = \nagent.git_pass = ****\nagent.extra_docker_arguments.0 = --shm-size\nagent.extra_docker_arguments.1 = 96g\nagent.extra_docker_arguments.2 = -v\nagent.extra_docker_arguments.3 = /opt/clearml_ssh:/root/.ssh:ro\nagent.extra_docker_arguments.4 = --add-host\nagent.extra_docker_arguments.5 = gitcenter.aipark.com:10.100.34.111\nagent.extra_docker_arguments.6 = --add-host\nagent.extra_docker_arguments.7 = minio.zhht.ai.com:10.100.34.118\nagent.docker_install_opencv_libs = false\nagent.default_python = 3.12\nagent.cuda_version = 126\nagent.cudnn_version = 96\napi.version = 1.5\napi.verify_certificate = true\napi.default_version = 1.5\napi.http.max_req_size = 15728640\napi.http.retries.total = 240\napi.http.retries.connect = 240\napi.http.retries.read = 240\napi.http.retries.redirect = 240\napi.http.retries.status = 240\napi.http.retries.backoff_factor = 1.0\napi.http.retries.backoff_max = 120.0\napi.http.wait_on_maintenance_forever = true\napi.http.pool_maxsize = 512\napi.http.pool_connections = 512\napi.auth.token_expiration_threshold_sec = ****\napi.api_server = http://10.100.34.118:8008\napi.web_server = http://10.100.34.118:8080\napi.files_server = http://10.100.34.118:8081\napi.credentials.access_key = ZLBDWH2K0JHQFTM4CVW23ELDCY4F8Z\napi.credentials.secret_key = ****\napi.host = http://10.100.34.118:8008\nenvironment.CLEARML_AGENT_SKIP_PYTHON_ENV_INSTALL = ****\n\nExecuting task id [18abed2123c14d63ac411ec7ea6ba611]:\nrepository = \nbranch = \nversion_num = \ntag = \ndocker_cmd = gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb --shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1\nentry_point = teacher3090_optimized_bootstrap.py\nworking_dir = .\n\n\n\nRunning task id [18abed2123c14d63ac411ec7ea6ba611]:\n[.]$ /usr/bin/python3.12 -u teacher3090_optimized_bootstrap.py\nNo freeze information available\nEnvironment setup completed successfully\n\nStarting Task Execution:\n\n",
+        "timestamp": 1793284106799,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:27:13.075Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "Installing collected packages: pip\n  Attempting uninstall: pip\n    Found existing installation: pip 24.3.1\n    Uninstalling pip-24.3.1:\n      Successfully uninstalled pip-24.3.1\nSuccessfully installed pip-25.0.1\n\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\n\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.0.1\u001b[0m\u001b[39;49m -> \u001b[0m\u001b[32;49m26.2.2\u001b[0m\n\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpython3.12 -m pip install --upgrade pip\u001b[0m\n\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/dill-0.3.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_utilities-0.11.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/igraph-0.11.8-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/opt_einsum-3.4.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/texttable-1.7.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/looseversion-1.3.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_thunder-0.2.0.dev0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/nvfuser-0.2.13a0+0d33366-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0mLooking in indexes: http://10.100.34.109:3141/root/pypi/+simple/\nCollecting clearml-agent\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/0f0/f071f516c26df/clearml_agent-3.0.3-py3-none-any.whl (1.4 MB)\nRequirement already satisfied: psutil<7.3,>=3.4.2 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (6.1.0)\nRequirement already satisfied: urllib3<3,>=1.21.1 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (2.0.7)\nCollecting virtualenv<21,>=16 (from clearml-agent)\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/a00/332e0b089ba64/virtualenv-20.39.1-py3-none-any.whl (5.8 MB)\nRequirement already satisfied: requests<2.33,>=2.20.0 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (2.32.3)\nRequirement already satisfied: setuptools<82.0.0 in /usr/local/lib/python3.12/dist-packages (from clearml-agent) (70.3.0)\nRequirement already satisfied: charset-normalizer<4,>=2 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (3.4.0)\nRequirement already satisfied: idna<4,>=2.5 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (3.7)\nRequirement already satisfied: certifi>=2017.4.17 in /usr/local/lib/python3.12/dist-packages (from requests<2.33,>=2.20.0->clearml-agent) (2024.8.30)\n",
+        "timestamp": 1793284101552,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:27:08.017Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "\n=============\n== PyTorch ==\n=============\n\nNVIDIA Release 24.12 (build 126674149)\nPyTorch Version 2.6.0a0+df5bbc0\nContainer image Copyright (c) 2024, NVIDIA CORPORATION & AFFILIATES. All rights reserved.\nCopyright (c) 2014-2024 Facebook Inc.\nCopyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)\nCopyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)\nCopyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)\nCopyright (c) 2011-2013 NYU                      (Clement Farabet)\nCopyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)\nCopyright (c) 2006      Idiap Research Institute (Samy Bengio)\nCopyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)\nCopyright (c) 2015      Google Inc.\nCopyright (c) 2015      Yangqing Jia\nCopyright (c) 2013-2016 The Caffe contributors\nAll rights reserved.\n\nVarious files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.\n\nThis container image and its contents are governed by the NVIDIA Deep Learning Container License.\nBy pulling and using the container, you accept the terms and conditions of this license:\nhttps://developer.nvidia.com/ngc/nvidia-deep-learning-container-license\n\ncp: cannot remove '/root/.ssh/id_rsa_mabo': Read-only file system\ncp: cannot remove '/root/.ssh/id_rsa.pub': Read-only file system\ncp: cannot create regular file '/root/.ssh/authorized_keys': Read-only file system\ncp: cannot remove '/root/.ssh/known_hosts': Read-only file system\ncp: cannot remove '/root/.ssh/id_rsa_mabo.pub': Read-only file system\ncp: cannot remove '/root/.ssh/id_rsa_wx.pub': Read-only file system\ncp: cannot remove '/root/.ssh/id_rsa_wx': Read-only file system\ncp: cannot remove '/root/.ssh/config': Read-only file system\ncp: cannot remove '/root/.ssh/id_rsa': Read-only file system\n/usr/bin/python3.12\npip 24.3.1 from /usr/local/lib/python3.12/dist-packages/pip (python 3.12)\n\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/dill-0.3.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_utilities-0.11.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/igraph-0.11.8-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/opt_einsum-3.4.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/texttable-1.7.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/looseversion-1.3.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_thunder-0.2.0.dev0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/nvfuser-0.2.13a0+0d33366-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0mLooking in indexes: http://10.100.34.109:3141/root/pypi/+simple/\nCollecting pip==25.0.1\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/c46/efd13b6aa8279/pip-25.0.1-py3-none-any.whl (1.8 MB)\n",
+        "timestamp": 1793284096512,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:27:02.956Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "INFO",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "Executing: ['docker', 'run', '-t', '--gpus', '\"device=0,1,2,3,4,5,6,7\"', '--shm-size', '96g', '-v', '/opt/clearml_ssh:/root/.ssh:ro', '--add-host', 'gitcenter.aipark.com:10.100.34.111', '--add-host', 'minio.zhht.ai.com:10.100.34.118', '--shm-size', '16g', '-e', 'CLEARML_AGENT_FORCE_TASK_INIT=0', '-e', 'CLEARML_FILES_HOST=http://10.100.34.118:8081', '-e', 'NCCL_P2P_DISABLE=1', '-e', 'NVIDIA_DRIVER_CAPABILITIES=compute,utility', '-e', 'NVIDIA_TF32_OVERRIDE=0', '-e', 'TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0', '-e', 'OMP_NUM_THREADS=1', '-e', 'OPENBLAS_NUM_THREADS=1', '-l', 'clearml-worker-id=10.100.34.27-3090:gpu0,1,2,3,4,5,6,7', '-l', 'clearml-parent-worker-id=10.100.34.27-3090:gpu0,1,2,3,4,5,6,7', '-e', 'CLEARML_WORKER_ID=10.100.34.27-3090:gpu0,1,2,3,4,5,6,7', '-e', 'CLEARML_DOCKER_IMAGE=gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb', '-e', 'CLEARML_TASK_ID=18abed2123c14d63ac411ec7ea6ba611', '-v', '/home/yangping/.gitconfig:/.ssh.git/.gitconfig', '-v', '/tmp/.clearml_agent.ky6qk4ic.cfg:/tmp/clearml.conf', '-e', 'CLEARML_CONFIG_FILE=/tmp/clearml.conf', '-v', '/tmp/clearml_agent.ssh.09m31p33:/.ssh', '-v', '/home/yangping/.clearml/apt-cache.1:/var/cache/apt/archives', '-v', '/home/yangping/.clearml/pip-cache:/root/.cache/pip', '-v', '/home/yangping/.clearml/pip-download-cache:/root/.clearml/pip-download-cache', '-v', '/ssd/.clearml/cache:/clearml_agent_cache', '-v', '/home/yangping/.clearml/vcs-cache:/root/.clearml/vcs-cache', '-v', '/home/yangping/.clearml/venvs-cache:/root/.clearml/venvs-cache', '--rm', 'gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb', 'bash', '-c', 'echo \\'Binary::apt::APT::Keep-Downloaded-Packages \"true\";\\' > /etc/apt/apt.conf.d/docker-clean ; chown -R $(whoami) $HOME/.cache/pip ; export DEBIAN_FRONTEND=noninteractive ; export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL\" ; cp -Rf /.ssh -T ~/.ssh ; cp -Rf /.ssh.git -T ~/ ; [ ! -z $(which git 2> /dev/null || command -v git) ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL git\" ; declare LOCAL_PYTHON ; [ ! -z $LOCAL_PYTHON ] || for i in {20..5}; do (which python3.$i 2> /dev/null || command -v python3.$i) && python3.$i -m pip --version && export LOCAL_PYTHON=$(which python3.$i 2> /dev/null || command -v python3.$i) && break ; done ; [ ! -z $LOCAL_PYTHON ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL python3-pip\" ; [ -z \"$CLEARML_APT_INSTALL\" ] || (apt-get update -y ; apt-get install -y $CLEARML_APT_INSTALL) || (dnf install -y $CLEARML_APT_INSTALL) ; rm -f /usr/lib/python3.*/EXTERNALLY-MANAGED ; [ ! -z $LOCAL_PYTHON ] || export LOCAL_PYTHON=python3 ; $LOCAL_PYTHON -m pip --version > /dev/null || export LOCAL_PYTHON=$(PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin command -v python3) ; $LOCAL_PYTHON -m pip install -U \"pip==25.0.1 ; python_version >= \\'3.12\\'\" ; $LOCAL_PYTHON -m pip install -U clearml-agent ; cp /tmp/clearml.conf ~/default_clearml.conf ; NVIDIA_VISIBLE_DEVICES=all $LOCAL_PYTHON -u -m clearml_agent execute --disable-monitoring  --id 18abed2123c14d63ac411ec7ea6ba611']\n",
+        "timestamp": 1793284091372,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:26:57.864Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "INFO",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "Running Task 18abed2123c14d63ac411ec7ea6ba611 inside docker: gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb arguments: ['--shm-size', '16g', '-e', 'CLEARML_AGENT_FORCE_TASK_INIT=0', '-e', 'CLEARML_FILES_HOST=http://10.100.34.118:8081', '-e', 'NCCL_P2P_DISABLE=1', '-e', 'NVIDIA_DRIVER_CAPABILITIES=compute,utility', '-e', 'NVIDIA_TF32_OVERRIDE=0', '-e', 'TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0', '-e', 'OMP_NUM_THREADS=1', '-e', 'OPENBLAS_NUM_THREADS=1']\n",
+        "timestamp": 1793284091305,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:26:57.797Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "INFO",
+        "task": "18abed2123c14d63ac411ec7ea6ba611",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "task 18abed2123c14d63ac411ec7ea6ba611 pulled from f599c282a8a848d1a0c8d47519a679c3 by worker 10.100.34.27-3090:gpu0,1,2,3,4,5,6,7\n",
+        "timestamp": 1793284091213,
+        "model_event": false,
+        "@timestamp": "2026-10-29T14:26:57.706Z",
+        "metric": "",
+        "variant": ""
+      }
+    ],
+    "returned": 23,
+    "total": 23
+  },
+  "read_only": true,
+  "complete_log_readback": false
+}

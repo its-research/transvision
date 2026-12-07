@@ -1,0 +1,73 @@
+{
+  "at": "2026-10-30T19:19:37.402566+08:00",
+  "kind": "same_attempt_resource_and_heartbeat_observation_gap_v1",
+  "task_id": "bee9ce794b6a409da94e810ea7c5529c",
+  "platform_state": "in_progress",
+  "platform_wall_seconds_at_observation": 916.013461,
+  "platform_source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/fused-image-prefix-candidate-20261030/native-eight-rank-candidate/bounded-platform-stage-20261030T191743.json",
+    "bytes": 143930,
+    "sha256": "ce2e0b271dcc175dc4b3e23448ef326a0ea53fe668d2a3662a3c475907b1ed1b"
+  },
+  "heartbeat_source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/fused-image-prefix-candidate-20261030/native-eight-rank-candidate/worker-heartbeat-resource-gap-20261030T191835.json",
+    "bytes": 3087,
+    "sha256": "6ba55ff7c1579b7a7743d66e11013907b662a1c3eaa751a18f28952a7fcd00d0"
+  },
+  "resource_stats_source": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/fused-image-prefix-candidate-20261030/native-eight-rank-candidate/worker-runtime-stats-20261030T191812.json",
+    "bytes": 5626,
+    "sha256": "1820f406ffd12d035f020324f6d41756540bfaf0336da83c16eb3328860895f8"
+  },
+  "worker_observations": [
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "last_actual_heartbeat": "2026-10-30T11:14:30.998850+00:00",
+      "age_seconds": 244.390792,
+      "task": null
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "last_actual_heartbeat": "2026-10-30T11:14:28.832306+00:00",
+      "age_seconds": 246.557336,
+      "task": null
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "last_actual_heartbeat": "2026-10-30T11:14:45.926071+00:00",
+      "age_seconds": 229.463571,
+      "task": {
+        "id": "bee9ce794b6a409da94e810ea7c5529c",
+        "last_iteration": 0,
+        "name": "SparseCoop fused prefix original8rank runtime qualification once 20261030",
+        "running_time": 740000
+      }
+    }
+  ],
+  "all3worker_heartbeats_older_than180s": true,
+  "last_first_batch_production": {
+    "at": "2026-10-30T19:13:32.605972+08:00",
+    "host_MemAvailable_bytes": 2931392512,
+    "host_SwapFree_bytes": 3663187968,
+    "task_cgroup_memory_current_bytes": 55224307712,
+    "task_cgroup_memory_peak_at_that_time_bytes": 57033551872,
+    "task_cgroup_swap_current_bytes": 3346997248,
+    "task_cgroup_oom_kill_at_that_old_sample": 0,
+    "old_zero_OOM_counter_does_not_prove_current_zero": true
+  },
+  "optimizer_step_completed_not_seen_in_saved_bounded_logs": true,
+  "actual_native_process_alive_or_terminal_currently_unproven": true,
+  "zero_resource_buckets_not_interpreted_as_actual_zero_RAM_or_GPU_utilization": true,
+  "host_or_task_OOM_not_confirmed_from_observation_gap": true,
+  "first8batch_source_control": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/fused-image-prefix-candidate-20261030/native-eight-rank-candidate/interim-old-versus-fused-first8batch-source-check.json",
+    "bytes": 6599,
+    "sha256": "ca9514cb7313db433c2337ffe97a19a059544a586a81064cfcaa411ec5f3b9d4"
+  },
+  "native_eight_rank_or_both_side_qualification": false,
+  "all_registered_final_artifacts_available": false,
+  "action": "Preserve same task and failed histories; no additional task on affected physical host. Await new authoritative worker/log/terminal evidence; collect original outputs if terminal. Do not retry or stop from stale observation alone.",
+  "signals_sent": 0,
+  "task_stop_restart_or_reconfiguration": 0,
+  "new_qualified_sequences": 0
+}

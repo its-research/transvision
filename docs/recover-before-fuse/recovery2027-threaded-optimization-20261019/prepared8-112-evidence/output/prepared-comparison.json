@@ -1,0 +1,481 @@
+{
+  "passed": true,
+  "scope": "same real historical prefix, controlled 130-parent fanout; not event313 latency",
+  "samples": [
+    {
+      "version": "prepared_v2",
+      "repetition": 0,
+      "setup_seconds": 0.00620386004447937,
+      "setup_CPU_seconds": 0.006006858000000115,
+      "call_seconds": 0.0229496993124485,
+      "call_CPU_seconds": 0.03710111000000005,
+      "total_seconds": 0.02915355935692787,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.006193435750901699,
+        "setup_CPU_seconds": 0.0060007519999998316,
+        "roots_wall_seconds": 0.019363016821444035,
+        "roots_CPU_seconds": 0.019365752999999764,
+        "prepare_wall_seconds": 0.0002740379422903061,
+        "prepare_CPU_seconds": 0.00027462899999974866,
+        "native_wall_seconds": 0.0032264813780784607,
+        "native_CPU_seconds": 0.017378029000000073,
+        "materialize_wall_seconds": 6.511993706226349e-05,
+        "materialize_CPU_seconds": 6.555799999974354e-05
+      }
+    },
+    {
+      "version": "prepared_v1",
+      "repetition": 0,
+      "setup_seconds": 0.011235917918384075,
+      "setup_CPU_seconds": 0.011236659000000149,
+      "call_seconds": 0.01454581506550312,
+      "call_CPU_seconds": 0.028511065000000002,
+      "total_seconds": 0.025781732983887196,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.010475882329046726,
+        "setup_CPU_seconds": 0.010478871000000112,
+        "roots_wall_seconds": 0.01080341823399067,
+        "roots_CPU_seconds": 0.010806248999999823,
+        "prepare_wall_seconds": 0.0002780146896839142,
+        "prepare_CPU_seconds": 0.000278569999999867,
+        "native_wall_seconds": 0.0033668307587504387,
+        "native_CPU_seconds": 0.01733241699999999,
+        "materialize_wall_seconds": 5.4916366934776306e-05,
+        "materialize_CPU_seconds": 5.5896000000110746e-05
+      }
+    },
+    {
+      "version": "original_adapter",
+      "repetition": 0,
+      "setup_seconds": 0.007964647375047207,
+      "setup_CPU_seconds": 0.007966013999999966,
+      "call_seconds": 0.02268053311854601,
+      "call_CPU_seconds": 0.03678596600000006,
+      "total_seconds": 0.030645180493593216,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 0,
+        "calls": 0,
+        "max_native_workers": 0
+      }
+    },
+    {
+      "version": "prepared_v1",
+      "repetition": 1,
+      "setup_seconds": 0.010289463214576244,
+      "setup_CPU_seconds": 0.010289698999999874,
+      "call_seconds": 0.020559064112603664,
+      "call_CPU_seconds": 0.03449360199999996,
+      "total_seconds": 0.03084852732717991,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.010214383713901043,
+        "setup_CPU_seconds": 0.010215826999999678,
+        "roots_wall_seconds": 0.0168908704072237,
+        "roots_CPU_seconds": 0.016893408999999693,
+        "prepare_wall_seconds": 0.0002712337300181389,
+        "prepare_CPU_seconds": 0.0002718719999998953,
+        "native_wall_seconds": 0.003305712714791298,
+        "native_CPU_seconds": 0.01724034200000002,
+        "materialize_wall_seconds": 5.1081180572509766e-05,
+        "materialize_CPU_seconds": 5.14469999997047e-05
+      }
+    },
+    {
+      "version": "prepared_v2",
+      "repetition": 1,
+      "setup_seconds": 0.006009501405060291,
+      "setup_CPU_seconds": 0.006010038999999967,
+      "call_seconds": 0.014070242643356323,
+      "call_CPU_seconds": 0.02794752299999992,
+      "total_seconds": 0.020079744048416615,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.005353018641471863,
+        "setup_CPU_seconds": 0.0053572230000003,
+        "roots_wall_seconds": 0.010389079339802265,
+        "roots_CPU_seconds": 0.010391912000000225,
+        "prepare_wall_seconds": 0.00027585774660110474,
+        "prepare_CPU_seconds": 0.0002763999999997324,
+        "native_wall_seconds": 0.003308304585516453,
+        "native_CPU_seconds": 0.017186056999999977,
+        "materialize_wall_seconds": 5.395151674747467e-05,
+        "materialize_CPU_seconds": 5.432399999971693e-05
+      }
+    },
+    {
+      "version": "original_adapter",
+      "repetition": 1,
+      "setup_seconds": 0.008004851639270782,
+      "setup_CPU_seconds": 0.008006343999999999,
+      "call_seconds": 0.02315180841833353,
+      "call_CPU_seconds": 0.03714132700000006,
+      "total_seconds": 0.031156660057604313,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 0,
+        "calls": 0,
+        "max_native_workers": 0
+      }
+    },
+    {
+      "version": "original_adapter",
+      "repetition": 2,
+      "setup_seconds": 0.007502350024878979,
+      "setup_CPU_seconds": 0.0075031299999999135,
+      "call_seconds": 0.01685552392154932,
+      "call_CPU_seconds": 0.030893934999999928,
+      "total_seconds": 0.0243578739464283,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 0,
+        "calls": 0,
+        "max_native_workers": 0
+      }
+    },
+    {
+      "version": "prepared_v1",
+      "repetition": 2,
+      "setup_seconds": 0.01025458425283432,
+      "setup_CPU_seconds": 0.010254852000000092,
+      "call_seconds": 0.022738018073141575,
+      "call_CPU_seconds": 0.03674541700000011,
+      "total_seconds": 0.032992602325975895,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.010177318938076496,
+        "setup_CPU_seconds": 0.010179657999999758,
+        "roots_wall_seconds": 0.019036145880818367,
+        "roots_CPU_seconds": 0.0190388330000002,
+        "prepare_wall_seconds": 0.00027116667479276657,
+        "prepare_CPU_seconds": 0.00027168599999960463,
+        "native_wall_seconds": 0.00334042776376009,
+        "native_CPU_seconds": 0.01734811500000033,
+        "materialize_wall_seconds": 5.101505666971207e-05,
+        "materialize_CPU_seconds": 5.1438000000292305e-05
+      }
+    },
+    {
+      "version": "prepared_v2",
+      "repetition": 2,
+      "setup_seconds": 0.006056515499949455,
+      "setup_CPU_seconds": 0.006057323000000281,
+      "call_seconds": 0.02226286195218563,
+      "call_CPU_seconds": 0.036297648999999765,
+      "total_seconds": 0.028319377452135086,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.005398848094046116,
+        "setup_CPU_seconds": 0.005400518000000076,
+        "roots_wall_seconds": 0.018553241156041622,
+        "roots_CPU_seconds": 0.01855679099999996,
+        "prepare_wall_seconds": 0.00026986002922058105,
+        "prepare_CPU_seconds": 0.0002702959999996146,
+        "native_wall_seconds": 0.0033485498279333115,
+        "native_CPU_seconds": 0.017384071999999584,
+        "materialize_wall_seconds": 4.975404590368271e-05,
+        "materialize_CPU_seconds": 5.019699999975202e-05
+      }
+    },
+    {
+      "version": "prepared_v2",
+      "repetition": 3,
+      "setup_seconds": 0.006096214056015015,
+      "setup_CPU_seconds": 0.0060964119999997735,
+      "call_seconds": 0.013848559930920601,
+      "call_CPU_seconds": 0.027697591999999993,
+      "total_seconds": 0.019944773986935616,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.005498417653143406,
+        "setup_CPU_seconds": 0.0054997819999997866,
+        "roots_wall_seconds": 0.010094532743096352,
+        "roots_CPU_seconds": 0.010096703999999956,
+        "prepare_wall_seconds": 0.0002786582335829735,
+        "prepare_CPU_seconds": 0.00027903900000003645,
+        "native_wall_seconds": 0.0033614933490753174,
+        "native_CPU_seconds": 0.017210979999999765,
+        "materialize_wall_seconds": 6.677210330963135e-05,
+        "materialize_CPU_seconds": 6.714000000007658e-05
+      }
+    },
+    {
+      "version": "original_adapter",
+      "repetition": 3,
+      "setup_seconds": 0.008190582506358624,
+      "setup_CPU_seconds": 0.008192595000000136,
+      "call_seconds": 0.023336834274232388,
+      "call_CPU_seconds": 0.037414356000000204,
+      "total_seconds": 0.03152741678059101,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 0,
+        "calls": 0,
+        "max_native_workers": 0
+      }
+    },
+    {
+      "version": "prepared_v1",
+      "repetition": 3,
+      "setup_seconds": 0.010194793343544006,
+      "setup_CPU_seconds": 0.010194954000000145,
+      "call_seconds": 0.02083428017795086,
+      "call_CPU_seconds": 0.03482279900000007,
+      "total_seconds": 0.031029073521494865,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.010117990896105766,
+        "setup_CPU_seconds": 0.010120018000000286,
+        "roots_wall_seconds": 0.01706322282552719,
+        "roots_CPU_seconds": 0.01706623900000004,
+        "prepare_wall_seconds": 0.00026510562747716904,
+        "prepare_CPU_seconds": 0.0002656480000000627,
+        "native_wall_seconds": 0.003413301892578602,
+        "native_CPU_seconds": 0.01740164799999988,
+        "materialize_wall_seconds": 5.245581269264221e-05,
+        "materialize_CPU_seconds": 5.285700000001725e-05
+      }
+    },
+    {
+      "version": "prepared_v2",
+      "repetition": 4,
+      "setup_seconds": 0.005903121083974838,
+      "setup_CPU_seconds": 0.005903603000000146,
+      "call_seconds": 0.013944127596914768,
+      "call_CPU_seconds": 0.02785101400000034,
+      "total_seconds": 0.019847248680889606,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.005263139493763447,
+        "setup_CPU_seconds": 0.005264759999999757,
+        "roots_wall_seconds": 0.010245642624795437,
+        "roots_CPU_seconds": 0.010248405000000016,
+        "prepare_wall_seconds": 0.0002809828147292137,
+        "prepare_CPU_seconds": 0.00028138200000027425,
+        "native_wall_seconds": 0.0033285655081272125,
+        "native_CPU_seconds": 0.017235948000000167,
+        "materialize_wall_seconds": 5.0370581448078156e-05,
+        "materialize_CPU_seconds": 5.077299999989293e-05
+      }
+    },
+    {
+      "version": "original_adapter",
+      "repetition": 4,
+      "setup_seconds": 0.00805698148906231,
+      "setup_CPU_seconds": 0.008059540000000087,
+      "call_seconds": 0.022984669543802738,
+      "call_CPU_seconds": 0.03695919099999978,
+      "total_seconds": 0.031041651032865047,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 0,
+        "calls": 0,
+        "max_native_workers": 0
+      }
+    },
+    {
+      "version": "prepared_v1",
+      "repetition": 4,
+      "setup_seconds": 0.010190431959927082,
+      "setup_CPU_seconds": 0.01019038700000019,
+      "call_seconds": 0.014346904121339321,
+      "call_CPU_seconds": 0.028290935999999878,
+      "total_seconds": 0.024537336081266403,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.010113220661878586,
+        "setup_CPU_seconds": 0.010115126000000085,
+        "roots_wall_seconds": 0.01063857227563858,
+        "roots_CPU_seconds": 0.010640264000000066,
+        "prepare_wall_seconds": 0.0002647601068019867,
+        "prepare_CPU_seconds": 0.0002652489999999119,
+        "native_wall_seconds": 0.003342181444168091,
+        "native_CPU_seconds": 0.017286284999999957,
+        "materialize_wall_seconds": 5.285348743200302e-05,
+        "materialize_CPU_seconds": 5.3330000000073596e-05
+      }
+    },
+    {
+      "version": "prepared_v2",
+      "repetition": 5,
+      "setup_seconds": 0.012336410582065582,
+      "setup_CPU_seconds": 0.012337655000000058,
+      "call_seconds": 0.01397594902664423,
+      "call_CPU_seconds": 0.02795252700000006,
+      "total_seconds": 0.026312359608709812,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.011723785661160946,
+        "setup_CPU_seconds": 0.011726289999999917,
+        "roots_wall_seconds": 0.010252313688397408,
+        "roots_CPU_seconds": 0.010254353000000105,
+        "prepare_wall_seconds": 0.00027247238904237747,
+        "prepare_CPU_seconds": 0.00027307400000031734,
+        "native_wall_seconds": 0.0033625084906816483,
+        "native_CPU_seconds": 0.0173388219999997,
+        "materialize_wall_seconds": 4.8191286623477936e-05,
+        "materialize_CPU_seconds": 4.8542999999678926e-05
+      }
+    },
+    {
+      "version": "original_adapter",
+      "repetition": 5,
+      "setup_seconds": 0.007906562648713589,
+      "setup_CPU_seconds": 0.007907882000000033,
+      "call_seconds": 0.023362258449196815,
+      "call_CPU_seconds": 0.037325259999999805,
+      "total_seconds": 0.031268821097910404,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 0,
+        "calls": 0,
+        "max_native_workers": 0
+      }
+    },
+    {
+      "version": "prepared_v1",
+      "repetition": 5,
+      "setup_seconds": 0.010254462249577045,
+      "setup_CPU_seconds": 0.010255082000000026,
+      "call_seconds": 0.014372083358466625,
+      "call_CPU_seconds": 0.02834334500000013,
+      "total_seconds": 0.02462654560804367,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.010177231393754482,
+        "setup_CPU_seconds": 0.010179089999999835,
+        "roots_wall_seconds": 0.01065446250140667,
+        "roots_CPU_seconds": 0.01065238699999993,
+        "prepare_wall_seconds": 0.000265561044216156,
+        "prepare_CPU_seconds": 0.000266149999999854,
+        "native_wall_seconds": 0.0033667441457509995,
+        "native_CPU_seconds": 0.0173421079999998,
+        "materialize_wall_seconds": 4.793889820575714e-05,
+        "materialize_CPU_seconds": 4.838999999989824e-05
+      }
+    },
+    {
+      "version": "original_adapter",
+      "repetition": 6,
+      "setup_seconds": 0.00802367553114891,
+      "setup_CPU_seconds": 0.008024617999999872,
+      "call_seconds": 0.02209340874105692,
+      "call_CPU_seconds": 0.036094417000000156,
+      "total_seconds": 0.03011708427220583,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 0,
+        "calls": 0,
+        "max_native_workers": 0
+      }
+    },
+    {
+      "version": "prepared_v2",
+      "repetition": 6,
+      "setup_seconds": 0.0055051539093256,
+      "setup_CPU_seconds": 0.00550565599999997,
+      "call_seconds": 0.022664427757263184,
+      "call_CPU_seconds": 0.03669158000000028,
+      "total_seconds": 0.028169581666588783,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.005431292578577995,
+        "setup_CPU_seconds": 0.005432512999999695,
+        "roots_wall_seconds": 0.01891008298844099,
+        "roots_CPU_seconds": 0.01891246800000035,
+        "prepare_wall_seconds": 0.0002645011991262436,
+        "prepare_CPU_seconds": 0.0002649390000000196,
+        "native_wall_seconds": 0.0033940887078642845,
+        "native_CPU_seconds": 0.01742147499999991,
+        "materialize_wall_seconds": 5.100574344396591e-05,
+        "materialize_CPU_seconds": 5.138900000023483e-05
+      }
+    },
+    {
+      "version": "prepared_v1",
+      "repetition": 6,
+      "setup_seconds": 0.010689985938370228,
+      "setup_CPU_seconds": 0.010690884000000622,
+      "call_seconds": 0.014441626146435738,
+      "call_CPU_seconds": 0.028437293999999724,
+      "total_seconds": 0.025131612084805965,
+      "max_native_workers": 8,
+      "stages": {
+        "wrappers": 1,
+        "calls": 1,
+        "max_native_workers": 8,
+        "setup_wall_seconds": 0.009943397715687752,
+        "setup_CPU_seconds": 0.009945591000000142,
+        "roots_wall_seconds": 0.01071082428097725,
+        "roots_CPU_seconds": 0.01071253499999969,
+        "prepare_wall_seconds": 0.0002644527703523636,
+        "prepare_CPU_seconds": 0.0002649750000003337,
+        "native_wall_seconds": 0.003376152366399765,
+        "native_CPU_seconds": 0.01737234899999951,
+        "materialize_wall_seconds": 5.202740430831909e-05,
+        "materialize_CPU_seconds": 5.246600000052837e-05
+      }
+    }
+  ],
+  "medians": {
+    "original_adapter": {
+      "setup_seconds": 0.008004851639270782,
+      "call_seconds": 0.022984669543802738,
+      "call_CPU_seconds": 0.03695919099999978,
+      "total_seconds": 0.031041651032865047
+    },
+    "prepared_v1": {
+      "setup_seconds": 0.01025458425283432,
+      "call_seconds": 0.01454581506550312,
+      "call_CPU_seconds": 0.028511065000000002,
+      "total_seconds": 0.025781732983887196
+    },
+    "prepared_v2": {
+      "setup_seconds": 0.006056515499949455,
+      "call_seconds": 0.014070242643356323,
+      "call_CPU_seconds": 0.02795252700000006,
+      "total_seconds": 0.026312359608709812
+    }
+  }
+}

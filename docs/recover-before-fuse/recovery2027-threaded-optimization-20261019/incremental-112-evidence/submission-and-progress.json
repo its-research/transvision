@@ -1,0 +1,51 @@
+{
+  "recorded_at": "2026-10-20T01:09:19.677000+00:00",
+  "host": "10.100.35.112",
+  "candidate_container": "fc723cedcd9f114a052206f091dd8afd18c4766bb05660425c6d1eba363b31a2",
+  "container_name": "rbf-incremental-multicore-20261020-v4",
+  "output": "/home/lbin/rbf-incremental-projection-20261020/replay-output-v4",
+  "allowed_cpus": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "native_threads": 4,
+  "BLAS_threads": 1,
+  "OMP_threads": 1,
+  "new_memory_or_cpu_quota": false,
+  "target_events": 314,
+  "last_observed_completed_events": 7,
+  "last_verified_utc": "2026-10-20T01:09:06.620988+00:00",
+  "parity": "exact prediction bytes and audit bytes against existing baseline",
+  "ETA_seconds": null,
+  "complete": false,
+  "event313_end_to_end_speedup_qualified": false,
+  "full_scientific_acceptance": false,
+  "preserved_failed_attempts": {
+    "v1": "input mount path before replay",
+    "v2": "8-thread rejected by existing adapter 1..4 gate",
+    "v3": "event1 float last-bit mismatch; BLAS environment differed from baseline"
+  },
+  "original_validation_preserved": true,
+  "source_sha256": {
+    "incremental_projection_candidate.py": "c5a9e45590c5215f9509dbbc9187f444cec4fa0c9374e3d56c281f02cc0837db",
+    "test_incremental_projection_candidate.py": "ea59d86c5f7b9964a9bba961086aee546bca7cf6e7a92e18c1b86115646bea05",
+    "benchmark_incremental_projection.py": "ca859debb7a261bf5c98a91ff92c696b3c0c228bb60e395e84a34f5feb2bb8a2",
+    "validate_incremental_runtime.py": "30fe41b5c9e821ef66b28d8a7534a459cddef137f1d085d09ff17d0fd1444052",
+    "validate_real_history_projection.py": "9eb0e6d4d26a60c7fdaeab76a323e6a2dd1ef73d6a2ed855ebbdfbc18cbd75db",
+    "measure_multicore_112.py": "50f8517e63ea5bcff033ffd8f3a3d6fbc575eeb60903a3dfde6339dc2b548a9e",
+    "replay_incremental_multicore_112_v3.py": "f4e7b314163ef373660a02b6a1592dfcbc6da78253e2d23842ff1a0b541b4d34"
+  }
+}

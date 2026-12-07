@@ -1,0 +1,180 @@
+{
+  "scope": "seed3407 complete official_test scorer on ubuntu26-2; 5979 events; no tracker",
+  "seed": 3407,
+  "recipe": {
+    "bootstrap_sha256": "24fe81b3d939b4c034af503dcadff6ff4c698124470f9b058b0eb37bdb4dc150",
+    "qualification_plan": {
+      "bytes": 1290938,
+      "sha256": "7302e821b9b024b959baafdffb00949bb903d483f4fb3ccddde2e37bd6462432"
+    },
+    "runtime_dependencies": {
+      "bytes": 62639311,
+      "sha256": "070fb618b8bc09a711a1b5d54ad4da920651fcdfbe4e3a186e3b9801949ada89"
+    },
+    "dependency_members": {
+      "runtime-wheels/cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+        "bytes": 221822,
+        "sha256": "c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf",
+        "distribution": "cffi",
+        "version": "2.1.1"
+      },
+      "runtime-wheels/cryptography-46.0.3-cp311-abi3-manylinux_2_28_x86_64.whl": {
+        "bytes": 4482541,
+        "sha256": "a2c0cd47381a3229c403062f764160d57d4d175e022c1df84e168c6251a22eec",
+        "distribution": "cryptography",
+        "version": "46.0.3"
+      },
+      "runtime-wheels/numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+        "bytes": 17950613,
+        "sha256": "675d61ffbfa78604709862923189bad94014bef562cc35cf61d3a07bba02a7ed",
+        "distribution": "numpy",
+        "version": "1.26.4"
+      },
+      "runtime-wheels/pycparser-3.0-py3-none-any.whl": {
+        "bytes": 48172,
+        "sha256": "b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992",
+        "distribution": "pycparser",
+        "version": "3.0"
+      },
+      "runtime-wheels/scipy-1.14.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+        "bytes": 40849331,
+        "sha256": "8f9ea80f2e65bdaa0b7627fb00cbeb2daf163caa015e59b7516395fe3bd1e066",
+        "distribution": "scipy",
+        "version": "1.14.1"
+      }
+    },
+    "dependency_pins": {
+      "numpy": "1.26.4",
+      "scipy": "1.14.1",
+      "cryptography": "46.0.3",
+      "cffi": "2.1.1",
+      "pycparser": "3.0"
+    },
+    "dependency_import_sha256": {
+      "cffi": "c47b2db28c5f197e242d4dd4af95b7ebb0da65763fc76972cafd06f93e942cda",
+      "cryptography": "9ad86e52b4dde0544e0a9518ad322a863cfab3a4fd763019ad5ee7675a0c9b6a",
+      "numpy": "22cd1535fa14d74ef6f457cca149ffdc80875f460be313b8f895273f78bc402e",
+      "pycparser": "a6156247202e52682a13890d99a0aaa66e56544048bf351215aa41bf85d7df1a",
+      "scipy": "099cd64551527a8f4c4dd5488fbf7f441d4dd877bb2632807fd4e1dd0a642eb8"
+    }
+  },
+  "upload_files": {
+    "qualification-plan": "/Volumes/Data/test/recover-before-fuse/v2v3407-ubuntu26-2-scorer-payload-20261021/plan.json",
+    "cache-archive": "/Volumes/Data/test/recover-before-fuse/v2v3407-A100-scorer-cache-20261021/official-test-cache.tar.gz",
+    "source-metadata": "/Volumes/Data/test/recover-before-fuse/v2v3407-ubuntu26-2-scorer-payload-20261021/source-metadata.tar.gz",
+    "runtime-dependencies": "/Volumes/Data/test/recover-before-fuse/V2V-A100-scorer-runtime-wheels-20261021/runtime-dependencies.tar.gz"
+  },
+  "input_assets": {
+    "qualification-plan": {
+      "bytes": 1290938,
+      "sha256": "7302e821b9b024b959baafdffb00949bb903d483f4fb3ccddde2e37bd6462432"
+    },
+    "cache-archive": {
+      "bytes": 92902688,
+      "sha256": "fb3a6803b43152e50c19f5890a098616b23f507d59b249d9e33f66a86aca34c2"
+    },
+    "source-metadata": {
+      "bytes": 1718254,
+      "sha256": "70d22314e8388e9b77c24c9383835700bf9a267163b2faf6a456ec6a222157e2"
+    },
+    "runtime-dependencies": {
+      "bytes": 62639311,
+      "sha256": "070fb618b8bc09a711a1b5d54ad4da920651fcdfbe4e3a186e3b9801949ada89"
+    }
+  },
+  "bootstrap_path": "/Users/lbin/transvision/docs/recover-before-fuse/ubuntu26-2-admission-20261021/scorer3407-route-candidate/bootstrap_complete_scorer.py",
+  "expected_worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+  "expected_GPU_UUIDs": [
+    "GPU-cb25f779-7739-80fd-839f-518b96d9fdce",
+    "GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de",
+    "GPU-1642eeac-6fb2-2254-4570-96e99452c91c",
+    "GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550"
+  ],
+  "storage_contract": {
+    "score_format": "gzip-jsonl-v1",
+    "transport_release_after_full_restore_verification": true,
+    "conservative_required_free_bytes": 16510653055,
+    "teacher_reserve_bytes": 0,
+    "RAM_floor_bytes": 42949672960,
+    "compression_savings_assumed_for_admission": false,
+    "extra_storage_metadata_allowance_bytes": 16777216
+  },
+  "checkpoint_qualification_sha256": "4b9a9a9c90d9af17e8d525a17b557e7dfb6932133a8e7ed785923d9d9e4ee5b3",
+  "model_binding": {
+    "checkpoint_sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3",
+    "weights_sha256": "19793aad025d4d74e07f616bead8fd3a28b46ceb6f251dc739ab9d7180b3df53",
+    "weights_archive": {
+      "task": "2a656949ec7c4b799a934aa2d47df3d2",
+      "key": "identity-training",
+      "bytes": 123224521,
+      "sha256": "4d1c491a622547f7c350ecf0e912e32348fbd4fd7ef2273df099ade5b7c687d8"
+    }
+  },
+  "preparation_evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/A100-complete-scorer-storage-payload-seed3407-20261021.json",
+      "bytes": 857,
+      "sha256": "d320a663cb217914c9800eec3a4632087016f751fd35078edcd52ccd76a87417"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/storage-entry-pins.json",
+      "bytes": 692,
+      "sha256": "7ba67f245a8a809b6b1370d55d677bc69d0ab6ced0e9b00453b1cdfd336c4269"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/local-restoration-import-control.json",
+      "bytes": 10413,
+      "sha256": "0222eaa8d0059a11b5476b50455900f5c6dfb39930eb5811867fca4b521768c5"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/full-weight-restoration-readback.json",
+      "bytes": 1126,
+      "sha256": "d082a07acb6008c499b5773cf5e1f895d3496beb82e6610cc946c224850bf1dc"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/storage-only-transform-evidence.json",
+      "bytes": 548,
+      "sha256": "931995f4e08763ba6bee2b310133b3ece09d1e37a8ff9d16f1449337bbe7c402"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/terminal-case-join-controls-20261021.json",
+      "bytes": 1167,
+      "sha256": "81bb0a0f4c9bc4b9a36149f7a27db8db7c374ce5b06495e6b729c92bf0af9d04"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-candidate-20261021/replacement-admission-20261021/prepared-submission.json",
+      "bytes": 4411,
+      "sha256": "06f3984424d3a69b63c7275032749926c81433c3a1fd2dd753ccc7cf2bc54826"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/current-teacher-binding/binding-evidence.json",
+      "bytes": 1492,
+      "sha256": "decbf4a04ade35a18aeb6abd4536d625e47561a2bc3df14afd3ff7ee34407d3f"
+    }
+  ],
+  "serial_resource_order": [
+    1337,
+    3407
+  ],
+  "observed_resource_predecessor": "978a8148efe5496fa1f785a5652cec60",
+  "resource_predecessor_is_scientific_qualification": false,
+  "pending_launch_conditions": [
+    "Fresh all three overlapping ubuntu26-2 workers idle and both queues empty",
+    "Exact eight worker reservation; runtime all8 GPU process check and CUDA selected4 UUID equality",
+    "Runtime available RAM >40GiB and disk >16510653055 bytes; original numeric and coverage checks",
+    "Full uploaded asset size and SHA readback, no existing same-plan attempt"
+  ],
+  "prepared_only": true,
+  "task_created": false,
+  "resource_admitted": false,
+  "dispatch_ready": false,
+  "automatic_retry": false,
+  "scientific_acceptance": false,
+  "numeric_tolerance": {
+    "atol": 0.0001,
+    "rtol": 0.0001
+  },
+  "teacher_modified": false,
+  "running_scorer_modified": false,
+  "coexisting_teacher_task_on_other_host": "75f081a82a3a4d4eb115437c2e27e69c"
+}

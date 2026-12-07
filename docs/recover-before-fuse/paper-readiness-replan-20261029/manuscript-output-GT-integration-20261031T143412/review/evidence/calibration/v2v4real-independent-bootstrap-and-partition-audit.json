@@ -1,0 +1,31 @@
+{
+  "kind": "rbf_V2V_calibration_full_offline_partition_and_independent_weighted_cluster_bootstrap_audit_v1",
+  "source_sha256": "4354aee1d819ab26d11e2489a61fa09d7c43b22ffa6cf50c19455c478546f73f",
+  "plan_sha256": "fa17381b6d95218bdccee11be6a0caa3c4b180f5dec752c4f3fbdba274fddc72",
+  "analysis_sha256": "c4a3baea323a020ffc4a908b73fa692a654483ed75d0ab50e90681031573641d",
+  "all_three_seed_events_partitioned_exactly_once": true,
+  "all_sequence_side_bin_sufficient_statistics_reconstructed": true,
+  "bootstrap_repeats": 10000,
+  "bootstrap_seed": 1337,
+  "independent_multinomial_count_weighting_matches_index_gather": true,
+  "checks": [
+    {
+      "scope": "both-sides",
+      "metric_count": 3,
+      "max_CI_difference": 2.0816681711721685e-17
+    },
+    {
+      "scope": "vehicle-side",
+      "metric_count": 3,
+      "max_CI_difference": 5.551115123125783e-17
+    },
+    {
+      "scope": "infrastructure-side",
+      "metric_count": 3,
+      "max_CI_difference": 5.551115123125783e-17
+    }
+  ],
+  "known_train_test_overlap": true,
+  "full_K_qualified": false,
+  "full_paper_qualified": false
+}

@@ -1,0 +1,366 @@
+{
+  "at": "2026-11-02T05:54:05.433840+08:00",
+  "asset": {
+    "name": "frozen-native-transport-candidate",
+    "bytes": 276480,
+    "sha256": "d696191a429fdab045fc260843dea29ebe6b341c437e6df976c0f408b4b602d0",
+    "members": {
+      "lossless_image_loader.py": {
+        "bytes": 7079,
+        "sha256": "00cfb4ab78ac3a63dad186bcdbca15d8760b2bcb5258ef76d9c735389b45b4c4"
+      },
+      "compare_frozen_pipeline_boundary.py": {
+        "bytes": 11860,
+        "sha256": "dcbdce55ee5e1929eec304566b1e752ae0c1f4b2a25089438a275b8e0c3ab40d"
+      },
+      "qualified_native_loader.py": {
+        "bytes": 10379,
+        "sha256": "af8953c655d9931b11980d7e090a9e7c806a010a83af93e31669f230e6acc79e"
+      },
+      "qualify_eight_rank.py": {
+        "bytes": 5209,
+        "sha256": "38216ef34affca6ab247a115ba283e307ce643661979e8cae5d93153fdba8ae4"
+      },
+      "validate_native_transport.py": {
+        "bytes": 3878,
+        "sha256": "3e2e6dab063fe1132f4b376e47615d2be55bb2001cade6e36941b9b257ccd195"
+      },
+      "native-integration-contract.json": {
+        "bytes": 2026,
+        "sha256": "66e51af9bdfe8672ee37013cb42561d86b3bcb5cd152b3f7c9853bb9b0a916ee"
+      },
+      "execution-plan.json": {
+        "bytes": 31929,
+        "sha256": "eb1b14fe46aa99e7696e9fbfe1832fc00cb5b0a6ce1edc3ba6a0440000eb2c62"
+      },
+      "readonly_memory_attribution.py": {
+        "bytes": 2570,
+        "sha256": "fcbaf08b78092e10ee092037b16ab705b5845bed67990cc823c833b59cb3e1dc"
+      },
+      "fused_prefix.py": {
+        "bytes": 1927,
+        "sha256": "fddf67c9e401e658da0c91dfeb54802b82aa484856f10c45f03c9777b99f53ec"
+      },
+      "fork_gc_lifecycle.py": {
+        "bytes": 3270,
+        "sha256": "28425478e4606acf6ecb315277c86134bf0d07c5ac5c2063ecbb2a8c813a82fb"
+      },
+      "gc_native_loader.py": {
+        "bytes": 4389,
+        "sha256": "a3384a0a41d168ebeb12aa57692a08d692be222e1c498b1ec85a90a50e12e2f9"
+      },
+      "complete-GC24-control-source-proof.json": {
+        "bytes": 168820,
+        "sha256": "d161f1e3ce4b0e16edee89e1d275e168e6c6e467619ad90646c76dc4043d3cca"
+      },
+      "validate_gc_rank_proof.py": {
+        "bytes": 6168,
+        "sha256": "1ad65eca4dcef226f2ea7e57e09b109e88b69cef3f98b226e1121e51af0b34f6"
+      }
+    }
+  },
+  "package_path": "/home/lbin/rbf-SparseCoop-GC-original8rank-candidate-20261102/frozen-native-transport-candidate.tar",
+  "complete_package_and_member_readback_passed": true,
+  "bootstrap_sha256": "c59ecbc08c069a0bdb6fc50b5885e28ec3860bb8909ceb404d8d7241165157f6",
+  "collector_sha256": "5e2db62bb9e495d105b7b780d4eedcdcc67641766a633f68967b280aee606abd",
+  "original_fused_collector_sha256": "a126bbca179822ee1f5a1f80d6dfd878dfe6f23b8e120ce28c613e532c4b0e57",
+  "original_collector_sha256": "51c23916b2d391e97193a0c47e350df099e36b2553ac09d0afc0edbbed0ee23e",
+  "prior_preparation_sha256": "d1e7940a1f7c7c0296ed267164c27d60fbae00cbebe59fdbd148976d561db9a7",
+  "GC24_complete_readback_SHA256": "d161f1e3ce4b0e16edee89e1d275e168e6c6e467619ad90646c76dc4043d3cca",
+  "scope": "both original sides one8rank optimizerstep each;batch6/rank,workers24/rank,prefetch2; only CPU-qualified GC fork lifecycle added",
+  "original_qualifier_AST_reverse_equal": true,
+  "original_bootstrap_AST_reverse_equal_except_asset_and_extra_GC_proof": true,
+  "all_original_collector_gates_retained": true,
+  "software_controls": {
+    "controls": [
+      {
+        "case": "all16_groups384_workers",
+        "passed": true
+      },
+      {
+        "case": "missing_vehicle-side/rank-0.json",
+        "rejected": true
+      },
+      {
+        "case": "missing_vehicle-side/gc-parent-rank-0.json",
+        "rejected": true
+      },
+      {
+        "case": "missing_vehicle-side/gc-worker-rank-0-id-0.json",
+        "rejected": true
+      },
+      {
+        "case": "worker_rank",
+        "rejected": true
+      },
+      {
+        "case": "worker_worker_id",
+        "rejected": true
+      },
+      {
+        "case": "worker_parent_pid",
+        "rejected": true
+      },
+      {
+        "case": "worker_pid",
+        "rejected": true
+      },
+      {
+        "case": "worker_original_initializer_keywords.seed",
+        "rejected": true
+      },
+      {
+        "case": "worker_original_initializer_keywords.num_workers",
+        "rejected": true
+      },
+      {
+        "case": "worker_original_initializer_source_sha256",
+        "rejected": true
+      },
+      {
+        "case": "worker_GC.enabled",
+        "rejected": true
+      },
+      {
+        "case": "worker_GC.frozen_objects",
+        "rejected": true
+      },
+      {
+        "case": "worker_GC.frozen_objects",
+        "rejected": true
+      },
+      {
+        "case": "worker_after_original_initializer_rng_sha256",
+        "rejected": true
+      },
+      {
+        "case": "worker_own_memory.PSS_USS_own_process.identity.pid",
+        "rejected": true
+      },
+      {
+        "case": "parent_rank",
+        "rejected": true
+      },
+      {
+        "case": "parent_before.frozen_objects",
+        "rejected": true
+      },
+      {
+        "case": "parent_before.frozen_objects",
+        "rejected": true
+      },
+      {
+        "case": "parent_after.enabled",
+        "rejected": true
+      },
+      {
+        "case": "parent_after.thresholds",
+        "rejected": true
+      },
+      {
+        "case": "parent_frozen_count_during_fork",
+        "rejected": true
+      },
+      {
+        "case": "parent_frozen_count_during_fork",
+        "rejected": true
+      },
+      {
+        "case": "parent_original_workers",
+        "rejected": true
+      },
+      {
+        "case": "parent_original_prefetch",
+        "rejected": true
+      },
+      {
+        "case": "parent_original_batch_size",
+        "rejected": true
+      },
+      {
+        "case": "parent_parent_enabled_and_unfrozen_status_restored",
+        "rejected": true
+      },
+      {
+        "case": "parent_generation_ages_or_counts_unchanged_not_claimed",
+        "rejected": true
+      },
+      {
+        "case": "rank_passed",
+        "rejected": true
+      },
+      {
+        "case": "rank_rank",
+        "rejected": true
+      },
+      {
+        "case": "rank_world_size",
+        "rejected": true
+      },
+      {
+        "case": "rank_batch_size",
+        "rejected": true
+      },
+      {
+        "case": "rank_gc_fork_binding.loader_class",
+        "rejected": true
+      },
+      {
+        "case": "rank_gc_fork_binding.gc_source_SHA256",
+        "rejected": true
+      },
+      {
+        "case": "rank_gc_fork_binding.lifecycle_source_SHA256",
+        "rejected": true
+      },
+      {
+        "case": "rank_gc_fork_binding.prior_control_task",
+        "rejected": true
+      },
+      {
+        "case": "rank_gc_fork_binding.prior_control_proof_SHA256",
+        "rejected": true
+      },
+      {
+        "case": "rank_gc_fork_binding.original_model_loss_optimizer_changed",
+        "rejected": true
+      },
+      {
+        "case": "extra_worker",
+        "rejected": true
+      },
+      {
+        "case": "noncanonical_parent_filename",
+        "rejected": true
+      },
+      {
+        "case": "path_escape",
+        "rejected": true
+      },
+      {
+        "case": "duplicate_actual_worker_pid",
+        "rejected": true
+      },
+      {
+        "case": "unknown_memory_not_zero_or_false_benefit",
+        "passed": true
+      }
+    ],
+    "control_count": 43,
+    "native_data_or_model_or_optimizer_executed": false,
+    "actual192worker_model_qualified": false
+  },
+  "new_specific_publication_and_model_retry_authority_required": true,
+  "publication_authorized": false,
+  "model_retry_authorized": false,
+  "remote_task_submitted": false,
+  "OOM_fixed": false,
+  "full_training_admitted": false,
+  "publisher_sha256": "356efd695335425e9239541fc0cdae308cac17a3fdfcacddedfd09e6f11cd534",
+  "dispatcher_sha256": "9c7a2266156c831a82cf32c1686569e08f3985d63d6aa4b736fcef0670047d03",
+  "release_guard_controls": {
+    "at": "2026-11-02T05:56:47.209401+08:00",
+    "source_reversal_pub_and_dispatch_AST_exact": true,
+    "original_worker_queue_attempt_and_source_guards_retained": true,
+    "controls": [
+      {
+        "case": "exact_original_model_scope",
+        "passed": true
+      },
+      {
+        "case": "grant_human_approved_False",
+        "rejected": true
+      },
+      {
+        "case": "grant_package_sha256_17a6828df53dd1d008cf0b6df09921bbdc42adcf9f09bb574538a30c98814c46",
+        "rejected": true
+      },
+      {
+        "case": "grant_package_bytes_276481",
+        "rejected": true
+      },
+      {
+        "case": "grant_destination_http://other:8081",
+        "rejected": true
+      },
+      {
+        "case": "grant_publication_once_False",
+        "rejected": true
+      },
+      {
+        "case": "grant_native_model_retry_once_False",
+        "rejected": true
+      },
+      {
+        "case": "grant_maximum_native_attempts_2",
+        "rejected": true
+      },
+      {
+        "case": "grant_maximum_native_attempts_True",
+        "rejected": true
+      },
+      {
+        "case": "grant_full_training_authorized_True",
+        "rejected": true
+      },
+      {
+        "case": "grant_automatic_retry_True",
+        "rejected": true
+      },
+      {
+        "case": "grant_GC24_complete_proof_SHA256_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "rejected": true
+      },
+      {
+        "case": "grant_preserve_all_live_tasks_False",
+        "rejected": true
+      },
+      {
+        "case": "grant_new_resource_limits_added_True",
+        "rejected": true
+      },
+      {
+        "case": "configuration_world_size",
+        "rejected": true
+      },
+      {
+        "case": "configuration_workers_per_rank",
+        "rejected": true
+      },
+      {
+        "case": "configuration_prefetch_factor",
+        "rejected": true
+      },
+      {
+        "case": "configuration_per_rank_batch",
+        "rejected": true
+      },
+      {
+        "case": "configuration_optimizer_steps_per_side",
+        "rejected": true
+      },
+      {
+        "case": "all_original_physical_aliases_idle",
+        "passed": true
+      },
+      {
+        "case": "physical_overlap",
+        "rejected": true
+      },
+      {
+        "case": "stale_worker",
+        "rejected": true
+      },
+      {
+        "case": "missing_alias",
+        "rejected": true
+      },
+      {
+        "case": "unintended_queue_consumer",
+        "rejected": true
+      }
+    ],
+    "control_count": 24,
+    "publication_or_model_executed": false
+  }
+}

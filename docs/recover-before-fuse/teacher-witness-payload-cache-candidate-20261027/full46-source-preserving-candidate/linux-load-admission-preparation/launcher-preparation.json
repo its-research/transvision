@@ -1,0 +1,31 @@
+{
+  "at": "2026-10-27T10:50:28.113018+08:00",
+  "launcher_sha256": "981dfc70f440ef371a2ad532330712058a8ff51aff1c828a142c0e35b00086b0",
+  "offline_package_and_prefix_proof_preflight_passed": true,
+  "invalid_authorization_cases": [
+    {
+      "case": "not_approved",
+      "rejected_before_ClearML_import_and_mutation": true,
+      "returncode": 1
+    },
+    {
+      "case": "old_8_event_scope",
+      "rejected_before_ClearML_import_and_mutation": true,
+      "returncode": 1
+    }
+  ],
+  "ClearML_contacted": false,
+  "publication_executed": false,
+  "task_created": false,
+  "publication_and_execution_authorized": false,
+  "worker_freshness_seconds": 180,
+  "freshness_cases_passed": [
+    "recent",
+    "stale",
+    "missing",
+    "invalid",
+    "unqualified_naive_time",
+    "large_future_clock_skew"
+  ],
+  "unknown_queue_entries_rejected": true
+}

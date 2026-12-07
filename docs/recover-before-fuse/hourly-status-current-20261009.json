@@ -1,0 +1,134 @@
+{
+  "checked_at": "2026-10-09T11:07:29.531117+00:00",
+  "workers": [
+    {
+      "id": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "task": "dbbd57f63e824689afc9730a5953f09c",
+      "last_activity_time": "2026-10-09 11:07:10.632297+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": "178d14e808504f8cabff65223939c38a",
+      "last_activity_time": "2026-10-09 11:07:15.061826+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": "2a57ddaf3ea64a65b832a7025f3b66ad",
+      "last_activity_time": "2026-10-09 11:07:15.651991+00:00"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "178d14e808504f8cabff65223939c38a",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      }
+    },
+    {
+      "id": "2a57ddaf3ea64a65b832a7025f3b66ad",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      }
+    },
+    {
+      "id": "bb9fb313fca94978973795cb3fd327e0",
+      "status": "queued",
+      "execution": {
+        "artifacts": []
+      }
+    },
+    {
+      "id": "dbbd57f63e824689afc9730a5953f09c",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      }
+    }
+  ],
+  "logs": [
+    {
+      "task": "dbbd57f63e824689afc9730a5953f09c",
+      "timestamp": 1791460336924,
+      "msg": "{\"completed\": 372, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 298396.2599859871, \"estimated_finish_utc\": \"2026-10-09T05:41:45.342556+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 64171.23870666389, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 82.30088495575221, \"recent_units_per_second\": 0.016376536209373217, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0012466644187077592, \"whole_experiment_eta_seconds\": null}\n",
+      "timestamp_iso": "2026-10-08T11:52:16.924000+00:00",
+      "age_hours": 23.25728878107336
+    },
+    {
+      "task": "2a57ddaf3ea64a65b832a7025f3b66ad",
+      "timestamp": 1791516827167,
+      "msg": "{\"completed\": 361, \"context\": {\"events_sha256\": \"797dd35fa4e24405c7efcbbe1c4e961983564bbef3755ffd85c5421a61f578fd\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 354716.9511347229, \"estimated_finish_utc\": \"2026-10-10T04:23:58.963101+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 89416.18435806035, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"624:1791162105827585360\", \"progress_percent\": 79.86725663716814, \"recent_units_per_second\": 0.02019397846506792, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0010177128520223741, \"whole_experiment_eta_seconds\": null}\n",
+      "timestamp_iso": "2026-10-09T03:33:47.167000+00:00",
+      "age_hours": 7.565554614398215
+    },
+    {
+      "task": "178d14e808504f8cabff65223939c38a",
+      "timestamp": 1791540232501,
+      "msg": "{\"completed\": 364, \"context\": {\"events_sha256\": \"33718f0bbaf11bb2f3684481aeeceeac8b93f12cb9a3ca1f6b0d40b4a1290ccb\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 378003.7916558669, \"estimated_finish_utc\": \"2026-11-03T23:15:48.160791+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 2207517.5855188915, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"624:1791162226783598720\", \"progress_percent\": 80.53097345132744, \"recent_units_per_second\": 3.9863782094997456e-05, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.000962953303736657, \"whole_experiment_eta_seconds\": null}\n",
+      "timestamp_iso": "2026-10-09T10:03:52.501000+00:00",
+      "age_hours": 1.0640729477670459
+    }
+  ],
+  "resource_stats": {
+    "workers": [
+      {
+        "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  15.703749656677246,
+                  15.703374981880188,
+                  15.494374990463257,
+                  14.64662480354309
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

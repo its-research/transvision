@@ -1,0 +1,83 @@
+{
+  "at": "2026-11-02T06:32:45.326846+08:00",
+  "task_id": "fb8dc175d0cb45f3bc8903a9cd6efebc",
+  "actual_terminal": {
+    "started": "2026-11-01 22:26:31.111000+00:00",
+    "completed": "2026-11-01 22:28:42.268000+00:00",
+    "status_changed": "2026-11-01 22:28:42.271000+00:00",
+    "last_update": "2026-11-01 22:28:42.271000+00:00",
+    "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+    "status": "failed"
+  },
+  "seven_registered_artifacts_complete_SHA_passed": true,
+  "all_archive_member_SHA_passed": true,
+  "all40_saved_files_full_SHA_on112_passed": true,
+  "full_collector_evidence": "/Volumes/Data/test/recover-before-fuse/mainforest2027-fb8dc175-failed-terminal-readback-20261102/original-collector-execution.json",
+  "resource_admission_verified": true,
+  "source_assets_SHA_verified": true,
+  "namespace_files_SHA_verified": 32696,
+  "failure_type": "five_original_gate_receipts_absent_in_frozen_BASE_namespace",
+  "same_failure_ranks": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "original_gate_receipts_present_in_published_job": true,
+  "gate_receipts": 5,
+  "gate_bytes": 18905,
+  "ranks_not_started": [
+    5,
+    6,
+    7
+  ],
+  "rank_terminals": [
+    {
+      "rank": 1,
+      "device": "cuda:0",
+      "exit_code": 1,
+      "error": "AssertionError('child failed with exit 1')",
+      "wall_seconds": 2.842788575217128,
+      "retried": false,
+      "complete": false
+    },
+    {
+      "rank": 2,
+      "device": "cuda:1",
+      "exit_code": 1,
+      "error": "AssertionError('child failed with exit 1')",
+      "wall_seconds": 2.792768284678459,
+      "retried": false,
+      "complete": false
+    },
+    {
+      "rank": 3,
+      "device": "cuda:2",
+      "exit_code": 1,
+      "error": "AssertionError('child failed with exit 1')",
+      "wall_seconds": 2.8292201943695545,
+      "retried": false,
+      "complete": false
+    },
+    {
+      "rank": 4,
+      "device": "cuda:3",
+      "exit_code": 1,
+      "error": "AssertionError('child failed with exit 1')",
+      "wall_seconds": 2.6941401176154613,
+      "retried": false,
+      "complete": false
+    }
+  ],
+  "no_fresh_sequence_numeric_acceptance": true,
+  "mainforest_qualified_sequences_unchanged": 6,
+  "mainforest_remaining_sequences": 40,
+  "repair_bootstrap_SHA256": "b398421c7496f467da1b93b432572f0f2d719f21956df21e87b3ceda9257612a",
+  "repair_controls": 31,
+  "new_retry_authorization_requested_not_received": true,
+  "repair_attempts_used": 0,
+  "no_new_package_publication": true,
+  "original_gate_assertions_tolerances_inputs_and_budget_retained": true,
+  "no_live_task_stopped_or_restarted": true,
+  "full_A_K_complete": false
+}

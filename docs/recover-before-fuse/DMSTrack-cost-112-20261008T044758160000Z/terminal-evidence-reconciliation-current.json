@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-10-11T14:05:11.285938+00:00",
+  "scope": "local authoritative terminal evidence reconciliation; no new remote resource observation",
+  "evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/DMSTrack-cost-112-20261008T044758160000Z/verified-continuation-dispatched.json",
+      "sha256": "f5f8151996d3bbca72d1209e0e0c22ee4bfcd13101d33095e831b7262546fa97"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/DMSTrack-cost-112-20261008T044758160000Z/first-pair-actual-failure-observed.json",
+      "sha256": "b97debb1f9549a1cff29fb63490cc6a0a6289bc6bdca4f41c8f6afe2a53acc02"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/DMSTrack-cost-112-20261008T044758160000Z/first-pair-failure-byte-readback/byte-readback.json",
+      "sha256": "2b73dcd9aa93605d0ee4e00167fc1b00c2af51c5d078433f09f0863910999ad1"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/DMSTrack-cost-112-20261008T044758160000Z/full-A-K-checkpoint-112-cost-failure-20261008T065235826080Z.json",
+      "sha256": "d4aec821925c67f01be27c91a8cef8c876c62336f0ff58d984b2f395b3c13458"
+    }
+  ],
+  "terminal_result": {
+    "observed_at_utc": "2026-10-08T06:50:32Z",
+    "supersedes_current_status_in": "latest_112_formal_cost_restoration_and_live_continuation",
+    "all_original_inputs_SHA_qualified": true,
+    "original_asset_transfer_exit_code": 0,
+    "first_pair_status": "failed_during_warmup",
+    "warmup_last_log_sequence": "0004",
+    "warmup_last_log_frame": 70,
+    "CPU_cgroup_hard_limit_bytes": 6442450944,
+    "CPU_memory_events_max": 5,
+    "CPU_memory_events_oom": 0,
+    "CPU_memory_events_oom_kill": 0,
+    "cause": "owned_cgroup_hard_limit_or_OOM_event",
+    "completed_formal_pairs": 0,
+    "formal_cost_accepted": false,
+    "independent_L40_cost_acceptance_complete": false,
+    "partial_outputs_preserved": true,
+    "automatic_retry": false,
+    "caps_increased": false,
+    "original_other_jobs_untouched": true,
+    "evidence": [
+      {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/DMSTrack-cost-112-20261008T044758160000Z/restored-inputs-observed-full-SHA-admission.json",
+        "SHA256": "34358773ead0e7273fc49c45c4373232c31bd88d6b38a13ee41b3f37996d0405"
+      },
+      {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/DMSTrack-cost-112-20261008T044758160000Z/first-pair-actual-failure-observed.json",
+        "SHA256": "b97debb1f9549a1cff29fb63490cc6a0a6289bc6bdca4f41c8f6afe2a53acc02"
+      },
+      {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/DMSTrack-cost-112-20261008T044758160000Z/first-pair-failure-byte-readback/byte-readback.json",
+        "SHA256": "2b73dcd9aa93605d0ee4e00167fc1b00c2af51c5d078433f09f0863910999ad1"
+      }
+    ]
+  },
+  "dispatch_is_historical_and_not_live_proof": true,
+  "completed_formal_pairs": 0,
+  "formal_cost_accepted": false,
+  "same_resource_comparison_complete": false,
+  "oom_not_proven": true,
+  "next_gate": "Diagnose preserved cgroup hard-limit violation under unchanged caps; any failed cost retry requires explicit authorization. No task started.",
+  "automatic_retry": false
+}

@@ -1,0 +1,57 @@
+{
+  "at": "2026-10-31T10:46:11.993635+08:00",
+  "kind": "source_aware17_downstream_current_byte_consumer_controls_v1",
+  "passed": 19,
+  "checks": [
+    "exact original full stat proof reusable",
+    "device change admitted only with collected complete expected byte proof",
+    "baseline no-stat case requires collected full byte proof",
+    "changed identity cannot reuse old proof",
+    "contradictory full-byte and reused flags rejected",
+    "original qualified stat provenance cannot be discarded",
+    "different original expected SHA rejected",
+    "post-index current bytes/stat change blocks release",
+    "deleted original file blocks release",
+    "actual source-aware predecessor keeps0005 and0004 missing gates",
+    "incomplete actual predecessor cannot be admitted by arbitrary index",
+    "no real complete-byte index fabricated",
+    "rank1 original source/authority/resource/predecessor/once-launch body byte-identical",
+    "rank1 immutable current-index reader bound",
+    "rank1 all6 original attempt slots remain unused",
+    "rank0 original source/authority/resource/predecessor/once-launch body byte-identical",
+    "rank0 immutable current-index reader bound",
+    "rank0 all6 original attempt slots remain unused",
+    "old entries and all existing attempts preserved"
+  ],
+  "reader": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-source-aware-storage-downstream-20261031/read_current_storage_index.py",
+    "bytes": 5607,
+    "sha256": "0872be4ba99b809c9cdc851e89599c7a39effa898d4db8005b4c36b1ee844f01"
+  },
+  "adapter_proof": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher1337-source-aware-storage-downstream-20261031/source-aware-downstream-adapter-proof.json",
+    "bytes": 2472,
+    "sha256": "15bcc109643757ed67cbbbc8f254401d9effcb60fb8bf6c71e3224370755c146"
+  },
+  "actual_predecessor": {
+    "admitted": false,
+    "held": "current_source17_original_terminal_and_final_collectors_required",
+    "missing": [
+      {
+        "sequence": "0004",
+        "state": "not_started",
+        "final_collector_exists": false
+      },
+      {
+        "sequence": "0005",
+        "state": "inspect_same_attempt_no_restart",
+        "final_collector_exists": false
+      }
+    ],
+    "new_storage_started": false,
+    "numeric_execution": false
+  },
+  "large_real_source_SHA_scans": 0,
+  "new_storage_or_numeric_or_transfer_execution": false,
+  "complete_real_index_consumption_not_yet_executed": true
+}

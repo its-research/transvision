@@ -1,5 +1,6 @@
 """Join six independently regenerated historical reports to their verified unchanged archive."""
 import argparse
+import ast
 import fcntl
 import json
 
@@ -30,16 +31,65 @@ def allow_both_3090_groups(source):
     return code
 
 
+def source_ready(task, unit):
+    if task['status'] == 'completed':
+        return True
+    path = ROOT/'a100-pending-quartets-20261127/historical-optimized.json'
+    if task['status'] != 'in_progress' or not path.is_file():
+        return False
+    group = json.loads(path.read_bytes())
+    if task['id'] != group['task'] or unit not in group['units']:
+        return False
+    assert digest(task['script']['diff'].encode()) == group['source_sha256']
+    assert task['last_worker'] in group['eligible_workers'] and task['parent'] == group['parent']
+    # The pinned quartet publishes each independent result only after that
+    # subprocess succeeded and the immutable database was hashed again.
+    artifacts = {a['key'] for a in task['execution'].get('artifacts', [])}
+    stages = ('structure', 'causal', 'conditional_action_search', 'fresh_state')
+    return all(f'unit{unit}-independent-{s}' in artifacts and f'unit{unit}-{s}-log' in artifacts for s in stages)
+
+
 def prepare(c, n):
     assert digest(CATALOG.read_bytes()) == CATALOG_SHA
     row,review = historical_source(c,n)
-    registrations = {}
-    for label in ('semantic', 'fresh-state'):
-        path = ROOT/f'historical-unit{n}-{label}-task.json'
-        if not path.exists():
+    group_path = ROOT/'a100-pending-quartets-20261127/historical-optimized.json'
+    grouped = n in (44,71,75,78) and group_path.exists()
+    if grouped:
+        from optimize_historical_quartet import BASE_PIN, UNITS
+        from queue_pending_a100_quartets import statement
+        from collect_revised_coverage import document
+        group = json.loads(group_path.read_bytes())
+        original = json.loads(group_path.with_name('historical.json').read_bytes())
+        assert tuple(group['units']) == UNITS and group['parent'] == original['task']
+        task = c.get_task(group['task'])
+        assert task['parent'] == original['task'] and digest(c.get_task(task['parent'])['script']['diff'].encode()) == BASE_PIN
+        program = task['script']['diff']
+        assert digest(program.encode()) == group['source_sha256']
+        def constant(name):
+            return ast.literal_eval(ast.parse(statement(program,name)).body[0].value)
+        assert constant('PARALLEL_UNITS') == UNITS and constant('SPECS') == group['specs']
+        assert constant('PROFILE_REF') == group['profile']
+        member, = [spec for spec in group['specs'] if spec['unit'] == n]
+        assert member['producer'] == row['producer'] and member['archive'] == row['archive']
+        if not source_ready(task,n):
+            print('unit', n, 'quartet', task['status'], flush=True)
             return None
-        registrations[label] = json.loads(path.read_bytes())
-    semantic, fresh = registrations.values()
+        plan,_ = document(c,task,'quartet-resource-plan')
+        assert plan['worker'] == task['last_worker'] and plan['worker'] in group['eligible_workers']
+        assert plan['profile'] == group['profile'] and tuple(plan['units']) == UNITS
+        semantic = fresh = dict(unit=n, task=task['id'], source_sha256=group['source_sha256'],
+                                raw_task=member['readback']['task'], readback=member['readback'],
+                                review_sha256=member['review'])
+        lock_path = group_path
+    else:
+        registrations = {}
+        for label in ('semantic', 'fresh-state'):
+            path = ROOT/f'historical-unit{n}-{label}-task.json'
+            if not path.exists():
+                return None
+            registrations[label] = json.loads(path.read_bytes())
+        semantic, fresh = registrations.values()
+        lock_path = ROOT/f'historical-unit{n}-fresh-state-task.json'
     assert all(semantic[k] == fresh[k] for k in ('unit','raw_task','readback','review_sha256'))
     assert semantic['unit'] == n
     _, review_task, review_sha = review
@@ -56,17 +106,21 @@ def prepare(c, n):
                 factor_rows=row['case']['expected_original_factor_rows'])
     parent = c.get_task(PARENT)
     hist = dict(review_task=review_task['id'],review_sha256=review_sha,readback=semantic['readback'])
+    if grouped:
+        loop, = [node for node in ast.walk(ast.parse(program)) if isinstance(node,ast.For)
+                 and ast.unparse(node.target) == '(name, text)']
+        hist['quartet_files'] = ast.literal_eval(loop.iter.func.value)
     src = build(parent['script']['diff'],spec,routes,pins,revision,historical=hist)
     missing = [k for k,tid in routes.items() if f'unit{n}-independent-{k}' not in
                {a['key'] for a in tasks[tid]['execution'].get('artifacts',[])}]
     print('unit',n,'missing',missing,flush=True)
-    if missing or any(t['status']!='completed' for t in tasks.values()):
+    if missing or any(not source_ready(t,n) for t in tasks.values()):
         return None
     from historical_worker_placement import verify_worker
     for item in (semantic, fresh):
         verify_worker(c, tasks[item['task']], item)
     registration = ROOT/f'historical-unit{n}-join-task.json'
-    with (ROOT/f'historical-unit{n}-fresh-state-task.json').open('rb') as lock:
+    with lock_path.open('rb') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         previous = json.loads(registration.read_bytes()) if registration.exists() else None
         placement = {}

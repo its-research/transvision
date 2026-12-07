@@ -1,0 +1,25 @@
+{
+  "task_id": "cd4853a74c57448a98ccf72c0a7c4b07",
+  "status": "in_progress",
+  "created_at": "2026-10-20T05:32:19.019553+00:00",
+  "scope": {
+    "events_per_rank": 6,
+    "sequences_per_rank": 1,
+    "full_replay": false,
+    "scientific_acceptance": false
+  },
+  "bootstrap_sha256": "678aae07de04d13db059f5fae8cf78926f60a23e2f12458b860d53b5019679c6",
+  "expected_GPU_UUIDs": [
+    "GPU-4c2f5864-985f-a768-63f4-8e018a8722fb",
+    "GPU-decfb0b5-3433-6a46-d51f-e3e295928133",
+    "GPU-fb345e2e-e231-9037-fbd3-ba0218db9997",
+    "GPU-fca4bf43-c561-4454-5a83-74680cf58784"
+  ],
+  "expected_worker": "10.100.34.18-A100:gpu4,5,6,7",
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "--shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1",
+    "setup_shell_script": ""
+  },
+  "source_readback_verified": true
+}

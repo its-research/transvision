@@ -1,0 +1,11 @@
+{
+  "at": "2026-10-31T03:25:23.218331+08:00",
+  "kind": "metadata_only_queue_path_shape_fix_v1",
+  "build_failure": "New queue entry and collector held SHA reference objects where existing renderer requires path strings",
+  "seal_failure": "Existing plan intentionally failed current operating reference SHA after incomplete build",
+  "correction": "Use path strings plus separate unchanged entry_source_pin and collector_source_pin; rebuild then seal sequentially",
+  "experimental_failures": 0,
+  "numerical_or_source_extraction_retries": 0,
+  "source_process_modified": false,
+  "all_live_experiments_preserved": true
+}

@@ -1,0 +1,56 @@
+{
+  "binding": {
+    "kind": "structure",
+    "manifest_sha256": "c7b1bcb9d9a7b4ad12992efb3a608c9fe9545ee43630df3cdd978518930bbc0b",
+    "database": "/clearml_agent_cache/v2v-independent-raw-factor-iindipgo/unit58-j0q4ddzz/sequence.sqlite",
+    "database_sha256": "ce141f7390408501bac14a1b96146087c01a4e168d09cb2f22e8e285b93da74a",
+    "entry_sha256": "1098ffb148e906b8b26269b51e2622fcb891d2a1eed92fb25cfdf76246fd345f",
+    "pid": 632,
+    "started_at": "2026-11-26T05:00:09.268569+00:00",
+    "resource_policy": "inherit_host_limits",
+    "automatic_retry": false
+  },
+  "result": {
+    "kind": "rbf_independent_exclusive_forest_structure_mass_recovery_scope_v1",
+    "database_sha256": "ce141f7390408501bac14a1b96146087c01a4e168d09cb2f22e8e285b93da74a",
+    "sequence_id": "testoutput_CAV_data_2022-03-17-10-50-46_1",
+    "events": 180,
+    "components": 61,
+    "prefixes": 178264,
+    "component_event_snapshots": 2614,
+    "strict_explicit_residual_partition_pass": true,
+    "declared_fixed_support_coverage_pass": true,
+    "all_padded_mass_arithmetic_independently_verified": true,
+    "retained_exclusion_references": 3146,
+    "output_class_recoveries_verified": 1,
+    "recoveries": [
+      {
+        "event_ordinal": 1,
+        "decision_us": 200000,
+        "previous_component": 1,
+        "current_component": 1,
+        "output_handle": 1425,
+        "predecessor_handle": 1352,
+        "prior_residual_region_sha256": "5bb1323ffd10c59a51572226ed622d97e9f397fd5cc2a9b1de10f26e30b971c6",
+        "previously_discovered": false,
+        "merge_projection": false,
+        "expired_output_only": false,
+        "scope": "actual model output class; physical correctness and emitted state checked separately"
+      }
+    ],
+    "max_abs_arithmetic_error": 1.4210854715202004e-14,
+    "atol": 1e-08,
+    "rtol": 1e-08,
+    "formal_interval_certificate": false,
+    "true_posterior_guarantee": false,
+    "fresh_branch_state_numeric_replay_admitted": false,
+    "all_203_features_independently_accepted": false,
+    "physical_recovery_correctness_or_metrics_admitted": false,
+    "complete_online_method_accepted": false,
+    "paper_performance_complete": false,
+    "elapsed_seconds": 639.0434966431931
+  },
+  "wall_seconds": 647.5860748309642,
+  "CPU_seconds": 647.5240115390001,
+  "full_tracker_accepted": false
+}

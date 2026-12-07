@@ -1,0 +1,192 @@
+{
+  "at": "2026-10-27T12:12:42.023354+08:00",
+  "accepted_control_task": "47a9824bebf44f5bb23223af188a4764",
+  "control_receipt": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher-cache-control-3090-full-readback-20261027T1034/complete-control-readback.json",
+    "sha256": "574831631f21fdf982548d4103053d9ea18e5e6474770142ec480af77507aea3"
+  },
+  "database": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher-hotpath-candidate-v2-20261022/readback/results/candidate/sequence-0.sqlite",
+    "bytes": 57012224,
+    "SHA_before_and_after": "673c6e7d287728d05a80fdcca9a19b9a1924dbff64f41442ec1b0c1b272f667f"
+  },
+  "frozen_oracle": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-witness-payload-cache-candidate-20261027/control-inputs/source/independent-storage-v2/oracle.py",
+    "sha256": "686e72bf8180d90405da8070525a1bcb294871fb636fa6165d5fbc7d10ca8f78",
+    "query_lines": [
+      347,
+      359,
+      361
+    ]
+  },
+  "derivation": "Follow only the frozen oracle loop request keys. nodes uses the stored causal context field whose equality to the before-witness nodes was checked by the previously accepted original control.",
+  "events": [
+    {
+      "event": 0,
+      "labels": 870,
+      "selections": 58,
+      "logical_requests": 3422
+    },
+    {
+      "event": 1,
+      "labels": 7770,
+      "selections": 222,
+      "logical_requests": 23532
+    },
+    {
+      "event": 2,
+      "labels": 7344,
+      "selections": 216,
+      "logical_requests": 22248
+    },
+    {
+      "event": 3,
+      "labels": 5406,
+      "selections": 159,
+      "logical_requests": 16377
+    },
+    {
+      "event": 4,
+      "labels": 1584,
+      "selections": 198,
+      "logical_requests": 4950
+    },
+    {
+      "event": 5,
+      "labels": 1528,
+      "selections": 191,
+      "logical_requests": 4775
+    },
+    {
+      "event": 6,
+      "labels": 721,
+      "selections": 103,
+      "logical_requests": 2266
+    },
+    {
+      "event": 7,
+      "labels": 826,
+      "selections": 118,
+      "logical_requests": 2596
+    }
+  ],
+  "families": {
+    "members": {
+      "logical_requests": 28068,
+      "distinct_query_parameter_keys": 65,
+      "repeated_logical_requests": 28003,
+      "repeated_fraction": 0.9976841955251532
+    },
+    "observations": {
+      "logical_requests": 26049,
+      "distinct_query_parameter_keys": 102,
+      "repeated_logical_requests": 25947,
+      "repeated_fraction": 0.9960843026603708
+    },
+    "potentials": {
+      "logical_requests": 26049,
+      "distinct_query_parameter_keys": 102,
+      "repeated_logical_requests": 25947,
+      "repeated_fraction": 0.9960843026603708
+    }
+  },
+  "total_logical_requests": 80166,
+  "distinct_keys": 269,
+  "key_only_LRU_scenarios_ignoring_byte_evictions": [
+    {
+      "entry_capacity": 64,
+      "key_only_hits": 16097,
+      "key_only_misses": 64069,
+      "key_only_hit_fraction": 0.2007958486141257
+    },
+    {
+      "entry_capacity": 128,
+      "key_only_hits": 79897,
+      "key_only_misses": 269,
+      "key_only_hit_fraction": 0.9966444627398149
+    },
+    {
+      "entry_capacity": 256,
+      "key_only_hits": 79897,
+      "key_only_misses": 269,
+      "key_only_hit_fraction": 0.9966444627398149
+    },
+    {
+      "entry_capacity": 512,
+      "key_only_hits": 79897,
+      "key_only_misses": 269,
+      "key_only_hit_fraction": 0.9966444627398149
+    }
+  ],
+  "repeated_logical_requests": 79897,
+  "most_repeated_keys": [
+    {
+      "family": "members",
+      "component": 13,
+      "prefix_nodes": null,
+      "requests": 1265
+    },
+    {
+      "family": "members",
+      "component": 14,
+      "prefix_nodes": null,
+      "requests": 1265
+    },
+    {
+      "family": "members",
+      "component": 28,
+      "prefix_nodes": null,
+      "requests": 1265
+    },
+    {
+      "family": "members",
+      "component": 30,
+      "prefix_nodes": null,
+      "requests": 1207
+    },
+    {
+      "family": "members",
+      "component": 32,
+      "prefix_nodes": null,
+      "requests": 1207
+    },
+    {
+      "family": "members",
+      "component": 35,
+      "prefix_nodes": null,
+      "requests": 1207
+    },
+    {
+      "family": "members",
+      "component": 34,
+      "prefix_nodes": null,
+      "requests": 986
+    },
+    {
+      "family": "members",
+      "component": 63,
+      "prefix_nodes": null,
+      "requests": 985
+    },
+    {
+      "family": "observations",
+      "component": 35,
+      "prefix_nodes": 4,
+      "requests": 985
+    },
+    {
+      "family": "potentials",
+      "component": 35,
+      "prefix_nodes": 4,
+      "requests": 985
+    }
+  ],
+  "interpretation": "Repeated request opportunity, not measured cache hits, cost share or speedup. Bounded LRU and byte capacity may cause additional misses.",
+  "actual_verifier_SQL_executions_observed": false,
+  "witnesses_loaded": false,
+  "numerical_oracle_executed": false,
+  "targets_or_states_recomputed": false,
+  "end_to_end_speedup_measured": false,
+  "teacher_changed": false,
+  "full46_qualified": false
+}

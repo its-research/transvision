@@ -1,0 +1,212 @@
+{
+  "kind": "Mac CPU actual torch transport controls, not full SparseCoop qualification",
+  "python": "3.12.12 (main, Jan 14 2026, 23:36:32) [Clang 21.1.4 ]",
+  "torch": "2.6.0",
+  "numpy": "1.26.4",
+  "candidate_sha256": "baac6110dd2101bd5891382dea67af9873981afa2d74f8088b05ffda9191d7a6",
+  "source_fixture": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/six-real-resized-image-fixtures.npy",
+    "bytes": 37601408,
+    "sha256": "a92665f7c53a30845fb568e80e29b154a8599b2255c8bb88fd29793e239a6314",
+    "shape": [
+      6,
+      1,
+      3,
+      544,
+      960
+    ],
+    "input_scope": "six original real JPEG samples, Pillow RGB decoded and frozen resize; not the original mmcv photometric/normalization pipeline",
+    "members": [
+      {
+        "member": "images/vehicle-side/image/000009.jpg",
+        "source_sha256": "4d232d79ee971ce0a58854d86754d482aa32273896d3301f6ba496f354a0ddd7",
+        "tensor_bytes_sha256": "4ca991390a913dfd8ed4926b71734db491a252a6984c882c42cfafa8ad73c858"
+      },
+      {
+        "member": "images/vehicle-side/image/007437.jpg",
+        "source_sha256": "5b2aa6258a8a78ac264c43af6213654e6541be1ada4402605df13148ca2d4504",
+        "tensor_bytes_sha256": "503d943287a4e69afe2fbddfaa1042aad92a5eff3bd1c6520e5dbf285dd3c8f8"
+      },
+      {
+        "member": "images/vehicle-side/image/017304.jpg",
+        "source_sha256": "abac1148204f133dcc2a96910633dc652e706a8d738395eee949d5e82be308c9",
+        "tensor_bytes_sha256": "cb2a62cfd426c3f1219990c484f7d2e12acaedd9826ed893dfc2f1d243ac7062"
+      },
+      {
+        "member": "images/infrastructure-side/image/000000.jpg",
+        "source_sha256": "774a8b85add49eaea3a71de4e2bd0391257e6fe46c80962bb00a6a48ed0a543d",
+        "tensor_bytes_sha256": "a0dae74924761ba163309eb10d88eda01b84ebd937ff19a76b1777823a82b8e0"
+      },
+      {
+        "member": "images/infrastructure-side/image/007638.jpg",
+        "source_sha256": "ce5cbb0df84d9f60c9f7bf8e1518a2c1450430e551de74f908f614a7da93104e",
+        "tensor_bytes_sha256": "fc17c9e28fb9e0b2fa24df63a5591974817b024250af0cc4216eef6a080389d3"
+      },
+      {
+        "member": "images/infrastructure-side/image/016252.jpg",
+        "source_sha256": "c7c2a33103805be77cf651e9f17cc1b204dd3d1d74cf2391dcff7a6170a79f02",
+        "tensor_bytes_sha256": "99d0337084a764bad595564ad6103e55847bf824f9d68ba18ef7ec1dc3f97d21"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "name": "special_float_payload_bits_and_RNG",
+      "passed": true
+    },
+    {
+      "name": "reject_hash",
+      "rejection": "image bytes do not match original SHA256",
+      "passed": true
+    },
+    {
+      "name": "reject_shape",
+      "rejection": "invalid shape or byte extent",
+      "passed": true
+    },
+    {
+      "name": "reject_extent",
+      "rejection": "invalid shape or byte extent",
+      "passed": true
+    },
+    {
+      "name": "reject_stride",
+      "rejection": "original tensor layout not reproduced",
+      "passed": true
+    },
+    {
+      "name": "reject_truncated",
+      "rejection": "incomplete compressed image",
+      "passed": true
+    },
+    {
+      "name": "reject_trailing",
+      "rejection": "trailing compressed image data",
+      "passed": true
+    },
+    {
+      "name": "reject_codec",
+      "rejection": "unrecognized image codec",
+      "passed": true
+    },
+    {
+      "name": "reject_transposed_tensor",
+      "rejection": "only original contiguous non-grad CPU float32 image tensors",
+      "passed": true
+    },
+    {
+      "name": "reject_float16",
+      "rejection": "only original contiguous non-grad CPU float32 image tensors",
+      "passed": true
+    },
+    {
+      "name": "reject_grad_tensor",
+      "rejection": "only original contiguous non-grad CPU float32 image tensors",
+      "passed": true
+    },
+    {
+      "name": "full6_real_image_batch_original_mmcv_collate_byte_exact",
+      "passed": true
+    },
+    {
+      "name": "non_image_fields_preserved_identity",
+      "passed": true
+    },
+    {
+      "name": "real_spawn_DataLoader4_batches_order_all_fields_and_parent_worker_RNG",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "original_virtual8_rank_construction": [
+    {
+      "rank": 0,
+      "workers": 24,
+      "prefetch": 2,
+      "batch": 6,
+      "sampler_code_unchanged": true,
+      "worker_seed_function_unchanged": true
+    },
+    {
+      "rank": 1,
+      "workers": 24,
+      "prefetch": 2,
+      "batch": 6,
+      "sampler_code_unchanged": true,
+      "worker_seed_function_unchanged": true
+    },
+    {
+      "rank": 2,
+      "workers": 24,
+      "prefetch": 2,
+      "batch": 6,
+      "sampler_code_unchanged": true,
+      "worker_seed_function_unchanged": true
+    },
+    {
+      "rank": 3,
+      "workers": 24,
+      "prefetch": 2,
+      "batch": 6,
+      "sampler_code_unchanged": true,
+      "worker_seed_function_unchanged": true
+    },
+    {
+      "rank": 4,
+      "workers": 24,
+      "prefetch": 2,
+      "batch": 6,
+      "sampler_code_unchanged": true,
+      "worker_seed_function_unchanged": true
+    },
+    {
+      "rank": 5,
+      "workers": 24,
+      "prefetch": 2,
+      "batch": 6,
+      "sampler_code_unchanged": true,
+      "worker_seed_function_unchanged": true
+    },
+    {
+      "rank": 6,
+      "workers": 24,
+      "prefetch": 2,
+      "batch": 6,
+      "sampler_code_unchanged": true,
+      "worker_seed_function_unchanged": true
+    },
+    {
+      "rank": 7,
+      "workers": 24,
+      "prefetch": 2,
+      "batch": 6,
+      "sampler_code_unchanged": true,
+      "worker_seed_function_unchanged": true
+    }
+  ],
+  "original_builder_code_object_unchanged": true,
+  "mmcv_collate_and_DataContainer_frozen_source_used": true,
+  "raw_image_batch_bytes": 37601280,
+  "compressed_image_batch_bytes": [
+    10753412,
+    10753412,
+    10753412
+  ],
+  "image_payload_reduction_fraction": 0.714014735668573,
+  "pack_with_original_collate_median_seconds": 0.2214635830023326,
+  "unpack_median_seconds": 0.05738549999659881,
+  "actual_two_worker_spawn_control": {
+    "batch_size": 6,
+    "prefetch": 2,
+    "batches": 4,
+    "original_wall_seconds": 11.89143925003009,
+    "candidate_wall_seconds": 11.37333850003779,
+    "entire_batch_and_rng_bitwise_equal": true
+  },
+  "original_linux_PyTorch_runtime_tested": false,
+  "original_full_photometric_pipeline_tested": false,
+  "eight_rank_model_loss_gradient_optimizer_parity_proven": false,
+  "actual_192_worker_peak_memory_measured": false,
+  "OOM_fixed": false,
+  "remote_task_submitted": false
+}

@@ -1,0 +1,45 @@
+{
+  "console_records": [
+    {
+      "docker_launch_requested": false,
+      "message_sha256": "ad9e68b0020e1295df71240432fcf5ddefae0fc497191aca3bf4b0a261eabb5e",
+      "pulled": true,
+      "server_timestamp": "2026-11-24T11:05:11.948Z"
+    },
+    {
+      "docker_launch_requested": true,
+      "message_sha256": "49d5bd1bc89659cfe3a650ae8e5e0fd3a52c4e3d63daf6c8b7a1d01fde4736b9",
+      "pulled": false,
+      "server_timestamp": "2026-11-24T11:05:12.037Z"
+    }
+  ],
+  "container_exit_independently_observed": false,
+  "cuda_admission_verified": false,
+  "last_update": "2026-11-24T13:09:36.466000+00:00",
+  "last_worker": "10.100.35.121-L40S:gpu3,4,5",
+  "observed_at": "2026-11-24T13:35:54.301546+00:00",
+  "previous_cutoff_readback": {
+    "path": "l40s-bounded-admission-20261124T191124.json",
+    "sha256": "2c6a4bfd369b5791ca5b3f989bf42d18d8effe5b2b2e7798dd0b0962bf7acf73"
+  },
+  "python_entry_marker_observed": false,
+  "queued_tasks": [],
+  "registered_artifacts": 0,
+  "registered_entry_source_sha256": "9409cc3ca88bce4d5a914fb5689bb961d44245c5db808e392c92d95a430c1117",
+  "status": "stopped",
+  "status_changed": "2026-11-24T13:09:36.466000+00:00",
+  "status_reason": "Forced stop (non-responsive)",
+  "task": "916dfc1b66bc430bb4b3312e6b39e77e",
+  "workers_at_observation": [
+    {
+      "allocated_task": null,
+      "id": "10.100.35.121-L40S:gpu0,1,2",
+      "last_report_time": "2026-11-24T13:35:34.813000+00:00"
+    },
+    {
+      "allocated_task": null,
+      "id": "10.100.35.121-L40S:gpu3,4,5",
+      "last_report_time": "2026-11-24T13:35:30.521886+00:00"
+    }
+  ]
+}

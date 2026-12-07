@@ -1,0 +1,191 @@
+{
+  "checked_at_epoch": 1792030736.920157,
+  "keys": {
+    "meta": {
+      "id": "926e8c6a64414f28b83fbd91b7e00eac",
+      "trx": "926e8c6a64414f28b83fbd91b7e00eac",
+      "endpoint": {
+        "name": "workers.get_metric_keys",
+        "requested_version": "2.35",
+        "actual_version": "2.4"
+      },
+      "result_code": 200,
+      "result_subcode": 0,
+      "result_msg": "OK",
+      "error_stack": null,
+      "error_data": {}
+    },
+    "data": {
+      "categories": [
+        {
+          "metric_keys": [
+            "gpu_memory_free",
+            "gpu_memory_used",
+            "gpu_temperature",
+            "gpu_usage"
+          ],
+          "name": "gpu"
+        },
+        {
+          "metric_keys": [
+            "disk_free_home",
+            "disk_write",
+            "disk_read"
+          ],
+          "name": "disk"
+        },
+        {
+          "metric_keys": [
+            "cpu_temperature",
+            "cpu_usage"
+          ],
+          "name": "cpu"
+        },
+        {
+          "metric_keys": [
+            "memory_free",
+            "memory_used"
+          ],
+          "name": "memory"
+        },
+        {
+          "metric_keys": [
+            "network_tx",
+            "network_rx"
+          ],
+          "name": "network"
+        }
+      ]
+    }
+  },
+  "stats": {
+    "meta": {
+      "id": "767207a62c1e49e8b3e34a663498f667",
+      "trx": "767207a62c1e49e8b3e34a663498f667",
+      "endpoint": {
+        "name": "workers.get_stats",
+        "requested_version": "2.35",
+        "actual_version": "2.4"
+      },
+      "result_code": 200,
+      "result_subcode": 0,
+      "result_msg": "OK",
+      "error_stack": null,
+      "error_data": {}
+    },
+    "data": {
+      "workers": [
+        {
+          "metrics": [
+            {
+              "metric": "gpu_usage",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1792030380000,
+                    1792030440000,
+                    1792030500000,
+                    1792030560000,
+                    1792030620000,
+                    1792030680000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    0.0,
+                    10.91337502002716,
+                    10.399437665939331,
+                    10.978750050067902,
+                    12.131625056266785,
+                    11.841562509536743
+                  ]
+                }
+              ]
+            },
+            {
+              "metric": "gpu_memory_used",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1792030380000,
+                    1792030440000,
+                    1792030500000,
+                    1792030560000,
+                    1792030620000,
+                    1792030680000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    0.0,
+                    9137.75,
+                    9137.75,
+                    9137.75,
+                    9137.75,
+                    9137.75
+                  ]
+                }
+              ]
+            }
+          ],
+          "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7"
+        },
+        {
+          "metrics": [
+            {
+              "metric": "gpu_usage",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1792030380000,
+                    1792030440000,
+                    1792030500000,
+                    1792030560000,
+                    1792030620000,
+                    1792030680000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    0.0,
+                    22.016124486923218,
+                    20.46649980545044,
+                    21.993124842643738,
+                    23.85474967956543,
+                    23.477750062942505
+                  ]
+                }
+              ]
+            },
+            {
+              "metric": "gpu_memory_used",
+              "stats": [
+                {
+                  "aggregation": "avg",
+                  "dates": [
+                    1792030380000,
+                    1792030440000,
+                    1792030500000,
+                    1792030560000,
+                    1792030620000,
+                    1792030680000
+                  ],
+                  "resource_series": [],
+                  "values": [
+                    0.0,
+                    17754.5,
+                    17754.5,
+                    17754.5,
+                    17754.5,
+                    17754.5
+                  ]
+                }
+              ]
+            }
+          ],
+          "worker": "10.100.34.18-A100:gpu0,1,2,3"
+        }
+      ]
+    }
+  }
+}

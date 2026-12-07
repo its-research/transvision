@@ -1,0 +1,258 @@
+{
+  "at": "2026-10-30T19:25:52.158720+08:00",
+  "kind": "same_original8rank_failed_runs_role_memory_comparison_v1",
+  "runs": [
+    {
+      "task_id": "52442f7a2d8a45ffa88d10acaedd56a0",
+      "label": "zero_copy",
+      "registered_readback": {
+        "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-zero-copy-native-memory-collection-20261030T1751/readback.json",
+        "bytes": 1202,
+        "sha256": "d396d2e27aa4742599a0bfc48c648d8133a1aacb18e073b9003ea2fd9ef1737d"
+      },
+      "memory_summary": {
+        "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-zero-copy-native-memory-collection-20261030T1751/memory-diagnostic-summary.json",
+        "bytes": 871,
+        "sha256": "df0c6da019db39b324e811118bbeb9dbd92ffe8e4fd1b6f9cdb538c5f296686b"
+      },
+      "actual_workers": 192,
+      "actual_rank_parents": 8,
+      "optimizer_completed_rank_report_files": 0,
+      "only_vehicle_transport_available": true,
+      "first_batches": {
+        "0": {
+          "complete_batch_sha256": "1490b2c7a475ea9a97aa04a9a8cce1b8f6445b1fd242d6cf19a4a4419e06bda8",
+          "worker_rng_sha256": "0c2185b13271893f8872f9dbdfe62f93cde6f41eb0bf126ae06613dd3b767e2b",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 11255248
+        },
+        "1": {
+          "complete_batch_sha256": "6a540d06ccb5f6facb0e394e17af05ecf10117dc9a89afa6787c736d86a6726e",
+          "worker_rng_sha256": "3bf7f8f6cafa7e15843a8e4cd8c22b3ebbf4aaf58d453ba08874179406f172af",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 12943628
+        },
+        "2": {
+          "complete_batch_sha256": "2a95a9997f992383bb058bd6375936fdeba0d5b40ce524789f8e98201217c71e",
+          "worker_rng_sha256": "89f7451eb80ed524f0b19a77b9246dde546f16c40f4b715076f0ee27fed8ef8f",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 10725843
+        },
+        "3": {
+          "complete_batch_sha256": "6350f714d625f1895655f109311270e2e9e194e5354e43bc48b43f60f9f5aa27",
+          "worker_rng_sha256": "053e335a7f5931ee3092f76664be212bd90e0604e9183a1e75067cfafb589c30",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 10396658
+        },
+        "4": {
+          "complete_batch_sha256": "9d9ccae3f54cc755478cd8d4426379442fe38fe8b37959c1a9c758e757fc3156",
+          "worker_rng_sha256": "6d6accf5825f8ddf659a5be7819c15dba124e843df53dc6201216bb943c4efb7",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 13258394
+        },
+        "5": {
+          "complete_batch_sha256": "2ff4e07bed70864f8c360c2c51f8d74d0021fe29810aa14c69c9373be1825f62",
+          "worker_rng_sha256": "70714791bfe0f3cf2118196552659524545627b29d4000b7825c6c9c63ff8fd1",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 12770529
+        },
+        "6": {
+          "complete_batch_sha256": "6f3a3fac8822e9cfe19a1e96cd2ae106d97ef28ba6f31c6ed4070013796d7afd",
+          "worker_rng_sha256": "1121560b1580e2fa168dfc12d62fb6fc089893c243534bc8996b8a758c9989b0",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 10961055
+        },
+        "7": {
+          "complete_batch_sha256": "10280919c371bfb79cfa0d68648c6b1a784ebd741c2a3e852a4169854d4b5798",
+          "worker_rng_sha256": "86584194f448d98fee9a9e7ee1c72dca455579c20175f5ba004f7c029d646d3a",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 13480743
+        }
+      },
+      "parent_own_USS_by_phase": {
+        "native_original_loader_iterator_begin": {
+          "samples": 8,
+          "minimum_bytes": 1969819648,
+          "median_bytes": 1971023872.0,
+          "maximum_bytes": 1974239232
+        },
+        "native_original24_workers_started": {
+          "samples": 8,
+          "minimum_bytes": 64708608,
+          "median_bytes": 65822720.0,
+          "maximum_bytes": 70242304
+        },
+        "native_complete_batch_transport_verified": {
+          "samples": 8,
+          "minimum_bytes": 198905856,
+          "median_bytes": 473927680.0,
+          "maximum_bytes": 665350144
+        }
+      },
+      "rotating_worker_USS_observations": {
+        "samples": 392,
+        "minimum_bytes": 3919872,
+        "median_bytes": 200253440.0,
+        "maximum_bytes": 245907456
+      },
+      "per_worker_median_USS_distribution": {
+        "samples": 192,
+        "minimum_bytes": 134475776.0,
+        "median_bytes": 200391680.0,
+        "maximum_bytes": 227717120.0
+      },
+      "distinct_stable_worker_PID_identities_sampled": 192,
+      "sampled_worker_pids": 192,
+      "unavailable_PSS_samples": 51,
+      "reparented_or_unmatched_worker_samples_excluded": 232,
+      "first_worker_sample_time": "2026-10-30T09:42:46.190384+00:00",
+      "last_worker_sample_time": "2026-10-30T09:46:36.270824+00:00",
+      "rotating_rank_parent_USS_observations": {
+        "samples": 103,
+        "minimum_bytes": 56643584,
+        "median_bytes": 259235840,
+        "maximum_bytes": 1712300032
+      },
+      "actual_task_container_memory_current_peak_bytes": 57714417664,
+      "actual_task_cgroup_OOM_kill_increment": 2,
+      "actual_host_OOM_kill_increment": 4,
+      "host_MemAvailable_min_bytes": 92471296,
+      "host_SwapFree_min_bytes": 53248,
+      "exact_OOM_victim_PID_not_proven": true,
+      "nonsimultaneous_PSS_USS_samples_not_summed_or_extrapolated_to_family_peak": true,
+      "raw_RSS_sum_not_unique_memory": true
+    },
+    {
+      "task_id": "bee9ce794b6a409da94e810ea7c5529c",
+      "label": "fused_prefix",
+      "registered_readback": {
+        "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-fused-prefix-native-failure-collection-20261030T1923/readback.json",
+        "bytes": 1213,
+        "sha256": "f7f430eca15f83111fe9d80bf047878587d68e2a8cf1ef12665c24b1679c8138"
+      },
+      "memory_summary": {
+        "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-fused-prefix-native-failure-collection-20261030T1923/memory-diagnostic-summary.json",
+        "bytes": 868,
+        "sha256": "bbff73a1847b1ccc9936b76b2cdf0b8c43ceb98c102c12d78d06e3ea5c45267e"
+      },
+      "actual_workers": 192,
+      "actual_rank_parents": 8,
+      "optimizer_completed_rank_report_files": 0,
+      "only_vehicle_transport_available": true,
+      "first_batches": {
+        "0": {
+          "complete_batch_sha256": "1490b2c7a475ea9a97aa04a9a8cce1b8f6445b1fd242d6cf19a4a4419e06bda8",
+          "worker_rng_sha256": "0c2185b13271893f8872f9dbdfe62f93cde6f41eb0bf126ae06613dd3b767e2b",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 11255248
+        },
+        "1": {
+          "complete_batch_sha256": "6a540d06ccb5f6facb0e394e17af05ecf10117dc9a89afa6787c736d86a6726e",
+          "worker_rng_sha256": "3bf7f8f6cafa7e15843a8e4cd8c22b3ebbf4aaf58d453ba08874179406f172af",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 12943628
+        },
+        "2": {
+          "complete_batch_sha256": "2a95a9997f992383bb058bd6375936fdeba0d5b40ce524789f8e98201217c71e",
+          "worker_rng_sha256": "89f7451eb80ed524f0b19a77b9246dde546f16c40f4b715076f0ee27fed8ef8f",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 10725843
+        },
+        "3": {
+          "complete_batch_sha256": "6350f714d625f1895655f109311270e2e9e194e5354e43bc48b43f60f9f5aa27",
+          "worker_rng_sha256": "053e335a7f5931ee3092f76664be212bd90e0604e9183a1e75067cfafb589c30",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 10396658
+        },
+        "4": {
+          "complete_batch_sha256": "9d9ccae3f54cc755478cd8d4426379442fe38fe8b37959c1a9c758e757fc3156",
+          "worker_rng_sha256": "6d6accf5825f8ddf659a5be7819c15dba124e843df53dc6201216bb943c4efb7",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 13258394
+        },
+        "5": {
+          "complete_batch_sha256": "2ff4e07bed70864f8c360c2c51f8d74d0021fe29810aa14c69c9373be1825f62",
+          "worker_rng_sha256": "70714791bfe0f3cf2118196552659524545627b29d4000b7825c6c9c63ff8fd1",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 12770529
+        },
+        "6": {
+          "complete_batch_sha256": "6f3a3fac8822e9cfe19a1e96cd2ae106d97ef28ba6f31c6ed4070013796d7afd",
+          "worker_rng_sha256": "1121560b1580e2fa168dfc12d62fb6fc089893c243534bc8996b8a758c9989b0",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 10961055
+        },
+        "7": {
+          "complete_batch_sha256": "10280919c371bfb79cfa0d68648c6b1a784ebd741c2a3e852a4169854d4b5798",
+          "worker_rng_sha256": "86584194f448d98fee9a9e7ee1c72dca455579c20175f5ba004f7c029d646d3a",
+          "raw_image_bytes": 37601280,
+          "wire_image_bytes": 13480743
+        }
+      },
+      "parent_own_USS_by_phase": {
+        "native_original_loader_iterator_begin": {
+          "samples": 8,
+          "minimum_bytes": 1965670400,
+          "median_bytes": 1970759680.0,
+          "maximum_bytes": 1975705600
+        },
+        "native_original24_workers_started": {
+          "samples": 8,
+          "minimum_bytes": 65667072,
+          "median_bytes": 74512384.0,
+          "maximum_bytes": 83963904
+        },
+        "native_complete_batch_transport_verified": {
+          "samples": 8,
+          "minimum_bytes": 265691136,
+          "median_bytes": 487333888.0,
+          "maximum_bytes": 791732224
+        }
+      },
+      "rotating_worker_USS_observations": {
+        "samples": 554,
+        "minimum_bytes": 3932160,
+        "median_bytes": 186114048.0,
+        "maximum_bytes": 230240256
+      },
+      "per_worker_median_USS_distribution": {
+        "samples": 192,
+        "minimum_bytes": 171753472,
+        "median_bytes": 186331136.0,
+        "maximum_bytes": 197885952
+      },
+      "distinct_stable_worker_PID_identities_sampled": 192,
+      "sampled_worker_pids": 192,
+      "unavailable_PSS_samples": 73,
+      "reparented_or_unmatched_worker_samples_excluded": 156,
+      "first_worker_sample_time": "2026-10-30T11:11:51.844573+00:00",
+      "last_worker_sample_time": "2026-10-30T11:18:54.973162+00:00",
+      "rotating_rank_parent_USS_observations": {
+        "samples": 104,
+        "minimum_bytes": 57417728,
+        "median_bytes": 266381312.0,
+        "maximum_bytes": 1793822720
+      },
+      "actual_task_container_memory_current_peak_bytes": 57591021568,
+      "actual_task_cgroup_OOM_kill_increment": 1,
+      "actual_host_OOM_kill_increment": 2,
+      "host_MemAvailable_min_bytes": 230240256,
+      "host_SwapFree_min_bytes": 0,
+      "exact_OOM_victim_PID_not_proven": true,
+      "nonsimultaneous_PSS_USS_samples_not_summed_or_extrapolated_to_family_peak": true,
+      "raw_RSS_sum_not_unique_memory": true
+    }
+  ],
+  "all8actual_first_batches_and_RNG_byte_exact": true,
+  "fused_prefix_alone_did_not_qualify_original192worker_model_step": true,
+  "worker_USS_reduction_claimed": false,
+  "formal_same_resource_performance_claimed": false,
+  "followup_hypotheses": [
+    "Parent Python/native allocator state inherited by forked workers and copy-on-write dirty pages; role samples alone do not isolate GC, annotation objects or buffers.",
+    "Inspect frozen parent/worker source and determine a fidelity-preserving memory lifecycle control before requesting another diagnostic."
+  ],
+  "new_model_or_worker_execution": false,
+  "new_native_retry_authorized": false,
+  "teacher_modified": false,
+  "full_training_admitted": false
+}

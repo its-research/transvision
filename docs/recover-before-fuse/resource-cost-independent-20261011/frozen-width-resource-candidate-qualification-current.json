@@ -1,0 +1,848 @@
+{
+  "checked_at": "2026-10-11T08:47:28.605686+00:00",
+  "source_grid_sha256": "c81a22812f9feaf3bbb125d23970f84054941825e6f35cf6ffcb9bc1c7e7391e",
+  "candidate_count": 8,
+  "resource_binding_count": 72,
+  "cases": [
+    {
+      "candidate": "topk-k1",
+      "width": 1,
+      "method": "topk",
+      "original_config": "/Users/lbin/transvision/configs/event_track_v2x/paper/topk-k1.json",
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k1.json",
+        "sha256": "8bb080d9ccc5af37c295c1810494f7f19a1ac4376241f509625cb8d9693297d9"
+      },
+      "constructor_passed": true,
+      "unsupported_expand64_rejected": "beam does not use expansion_budget; configure explicit beam work limits",
+      "allocation_priority_required": false,
+      "formal_Linux_MHT_admitted": null
+    },
+    {
+      "candidate": "topk-k4",
+      "width": 4,
+      "method": "topk",
+      "original_config": "/Users/lbin/transvision/configs/event_track_v2x/paper/topk-k4.json",
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k4.json",
+        "sha256": "252394d6ff5a529f8fb085e413ea44dda15f1ecdd10eb4696bfd6a208872c5e9"
+      },
+      "constructor_passed": true,
+      "unsupported_expand64_rejected": "beam does not use expansion_budget; configure explicit beam work limits",
+      "allocation_priority_required": false,
+      "formal_Linux_MHT_admitted": null
+    },
+    {
+      "candidate": "topk-k16",
+      "width": 16,
+      "method": "topk",
+      "original_config": "/Users/lbin/transvision/configs/event_track_v2x/paper/topk-k16.json",
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k16.json",
+        "sha256": "3f514236aafe3f063331a9744f1602583187babb6876c26531fdf59eb036ad64"
+      },
+      "constructor_passed": true,
+      "unsupported_expand64_rejected": "beam does not use expansion_budget; configure explicit beam work limits",
+      "allocation_priority_required": false,
+      "formal_Linux_MHT_admitted": null
+    },
+    {
+      "candidate": "topk-k64",
+      "width": 64,
+      "method": "topk",
+      "original_config": "/Users/lbin/transvision/configs/event_track_v2x/paper/topk-k64.json",
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k64.json",
+        "sha256": "6bcb6e025e4070e1e86486b2b0339e81c98237171785e07ec933421aa1a2cd15"
+      },
+      "constructor_passed": true,
+      "unsupported_expand64_rejected": "beam does not use expansion_budget; configure explicit beam work limits",
+      "allocation_priority_required": false,
+      "formal_Linux_MHT_admitted": null
+    },
+    {
+      "candidate": "mht-k1",
+      "width": 1,
+      "method": "mht",
+      "original_config": "/Users/lbin/transvision/configs/event_track_v2x/paper/mht-k1.json",
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k1.json",
+        "sha256": "8f097b75b09721225cfb621955d83ce150f8161e468b6505f0f846d918c07c96"
+      },
+      "constructor_passed": true,
+      "unsupported_expand64_rejected": "scan MHT does not use expansion_budget",
+      "allocation_priority_required": false,
+      "formal_Linux_MHT_admitted": false
+    },
+    {
+      "candidate": "mht-k4",
+      "width": 4,
+      "method": "mht",
+      "original_config": "/Users/lbin/transvision/configs/event_track_v2x/paper/mht-k4.json",
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k4.json",
+        "sha256": "437f2b50e04254a3e56cad75958ead378762f7e24e87cfdbbc0814f54e6e019c"
+      },
+      "constructor_passed": true,
+      "unsupported_expand64_rejected": "scan MHT does not use expansion_budget",
+      "allocation_priority_required": false,
+      "formal_Linux_MHT_admitted": false
+    },
+    {
+      "candidate": "mht-k16",
+      "width": 16,
+      "method": "mht",
+      "original_config": "/Users/lbin/transvision/configs/event_track_v2x/paper/mht-k16.json",
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k16.json",
+        "sha256": "f909c79cf89f639fc333e2379b730596405407bf18f2a66923358385efafb094"
+      },
+      "constructor_passed": true,
+      "unsupported_expand64_rejected": "scan MHT does not use expansion_budget",
+      "allocation_priority_required": false,
+      "formal_Linux_MHT_admitted": false
+    },
+    {
+      "candidate": "mht-k64",
+      "width": 64,
+      "method": "mht",
+      "original_config": "/Users/lbin/transvision/configs/event_track_v2x/paper/mht-k64.json",
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k64.json",
+        "sha256": "be678e72092178f76071f1fdca57b526e8372dfa617eb2ea0759c413966dac25"
+      },
+      "constructor_passed": true,
+      "unsupported_expand64_rejected": "scan MHT does not use expansion_budget",
+      "allocation_priority_required": false,
+      "formal_Linux_MHT_admitted": false
+    }
+  ],
+  "bindings": [
+    {
+      "job_id": "topk-k1-resource-repeat-1-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k1.json",
+        "sha256": "8bb080d9ccc5af37c295c1810494f7f19a1ac4376241f509625cb8d9693297d9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k1-resource-repeat-2-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k1.json",
+        "sha256": "8bb080d9ccc5af37c295c1810494f7f19a1ac4376241f509625cb8d9693297d9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k1-resource-repeat-3-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k1.json",
+        "sha256": "8bb080d9ccc5af37c295c1810494f7f19a1ac4376241f509625cb8d9693297d9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k1-resource-repeat-1-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k1.json",
+        "sha256": "8bb080d9ccc5af37c295c1810494f7f19a1ac4376241f509625cb8d9693297d9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k1-resource-repeat-2-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k1.json",
+        "sha256": "8bb080d9ccc5af37c295c1810494f7f19a1ac4376241f509625cb8d9693297d9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k1-resource-repeat-3-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k1.json",
+        "sha256": "8bb080d9ccc5af37c295c1810494f7f19a1ac4376241f509625cb8d9693297d9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k1-resource-repeat-1-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k1.json",
+        "sha256": "8bb080d9ccc5af37c295c1810494f7f19a1ac4376241f509625cb8d9693297d9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k1-resource-repeat-2-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k1.json",
+        "sha256": "8bb080d9ccc5af37c295c1810494f7f19a1ac4376241f509625cb8d9693297d9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k1-resource-repeat-3-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k1.json",
+        "sha256": "8bb080d9ccc5af37c295c1810494f7f19a1ac4376241f509625cb8d9693297d9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k4-resource-repeat-1-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k4.json",
+        "sha256": "252394d6ff5a529f8fb085e413ea44dda15f1ecdd10eb4696bfd6a208872c5e9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k4-resource-repeat-2-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k4.json",
+        "sha256": "252394d6ff5a529f8fb085e413ea44dda15f1ecdd10eb4696bfd6a208872c5e9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k4-resource-repeat-3-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k4.json",
+        "sha256": "252394d6ff5a529f8fb085e413ea44dda15f1ecdd10eb4696bfd6a208872c5e9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k4-resource-repeat-1-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k4.json",
+        "sha256": "252394d6ff5a529f8fb085e413ea44dda15f1ecdd10eb4696bfd6a208872c5e9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k4-resource-repeat-2-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k4.json",
+        "sha256": "252394d6ff5a529f8fb085e413ea44dda15f1ecdd10eb4696bfd6a208872c5e9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k4-resource-repeat-3-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k4.json",
+        "sha256": "252394d6ff5a529f8fb085e413ea44dda15f1ecdd10eb4696bfd6a208872c5e9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k4-resource-repeat-1-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k4.json",
+        "sha256": "252394d6ff5a529f8fb085e413ea44dda15f1ecdd10eb4696bfd6a208872c5e9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k4-resource-repeat-2-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k4.json",
+        "sha256": "252394d6ff5a529f8fb085e413ea44dda15f1ecdd10eb4696bfd6a208872c5e9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k4-resource-repeat-3-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k4.json",
+        "sha256": "252394d6ff5a529f8fb085e413ea44dda15f1ecdd10eb4696bfd6a208872c5e9"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k16-resource-repeat-1-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k16.json",
+        "sha256": "3f514236aafe3f063331a9744f1602583187babb6876c26531fdf59eb036ad64"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k16-resource-repeat-2-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k16.json",
+        "sha256": "3f514236aafe3f063331a9744f1602583187babb6876c26531fdf59eb036ad64"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k16-resource-repeat-3-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k16.json",
+        "sha256": "3f514236aafe3f063331a9744f1602583187babb6876c26531fdf59eb036ad64"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k16-resource-repeat-1-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k16.json",
+        "sha256": "3f514236aafe3f063331a9744f1602583187babb6876c26531fdf59eb036ad64"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k16-resource-repeat-2-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k16.json",
+        "sha256": "3f514236aafe3f063331a9744f1602583187babb6876c26531fdf59eb036ad64"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k16-resource-repeat-3-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k16.json",
+        "sha256": "3f514236aafe3f063331a9744f1602583187babb6876c26531fdf59eb036ad64"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k16-resource-repeat-1-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k16.json",
+        "sha256": "3f514236aafe3f063331a9744f1602583187babb6876c26531fdf59eb036ad64"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k16-resource-repeat-2-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k16.json",
+        "sha256": "3f514236aafe3f063331a9744f1602583187babb6876c26531fdf59eb036ad64"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k16-resource-repeat-3-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k16.json",
+        "sha256": "3f514236aafe3f063331a9744f1602583187babb6876c26531fdf59eb036ad64"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k64-resource-repeat-1-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k64.json",
+        "sha256": "6bcb6e025e4070e1e86486b2b0339e81c98237171785e07ec933421aa1a2cd15"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k64-resource-repeat-2-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k64.json",
+        "sha256": "6bcb6e025e4070e1e86486b2b0339e81c98237171785e07ec933421aa1a2cd15"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k64-resource-repeat-3-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k64.json",
+        "sha256": "6bcb6e025e4070e1e86486b2b0339e81c98237171785e07ec933421aa1a2cd15"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k64-resource-repeat-1-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k64.json",
+        "sha256": "6bcb6e025e4070e1e86486b2b0339e81c98237171785e07ec933421aa1a2cd15"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k64-resource-repeat-2-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k64.json",
+        "sha256": "6bcb6e025e4070e1e86486b2b0339e81c98237171785e07ec933421aa1a2cd15"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k64-resource-repeat-3-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k64.json",
+        "sha256": "6bcb6e025e4070e1e86486b2b0339e81c98237171785e07ec933421aa1a2cd15"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k64-resource-repeat-1-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k64.json",
+        "sha256": "6bcb6e025e4070e1e86486b2b0339e81c98237171785e07ec933421aa1a2cd15"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k64-resource-repeat-2-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k64.json",
+        "sha256": "6bcb6e025e4070e1e86486b2b0339e81c98237171785e07ec933421aa1a2cd15"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "topk-k64-resource-repeat-3-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/topk-k64.json",
+        "sha256": "6bcb6e025e4070e1e86486b2b0339e81c98237171785e07ec933421aa1a2cd15"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k1-resource-repeat-1-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k1.json",
+        "sha256": "8f097b75b09721225cfb621955d83ce150f8161e468b6505f0f846d918c07c96"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k1-resource-repeat-2-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k1.json",
+        "sha256": "8f097b75b09721225cfb621955d83ce150f8161e468b6505f0f846d918c07c96"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k1-resource-repeat-3-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k1.json",
+        "sha256": "8f097b75b09721225cfb621955d83ce150f8161e468b6505f0f846d918c07c96"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k1-resource-repeat-1-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k1.json",
+        "sha256": "8f097b75b09721225cfb621955d83ce150f8161e468b6505f0f846d918c07c96"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k1-resource-repeat-2-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k1.json",
+        "sha256": "8f097b75b09721225cfb621955d83ce150f8161e468b6505f0f846d918c07c96"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k1-resource-repeat-3-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k1.json",
+        "sha256": "8f097b75b09721225cfb621955d83ce150f8161e468b6505f0f846d918c07c96"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k1-resource-repeat-1-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k1.json",
+        "sha256": "8f097b75b09721225cfb621955d83ce150f8161e468b6505f0f846d918c07c96"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k1-resource-repeat-2-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k1.json",
+        "sha256": "8f097b75b09721225cfb621955d83ce150f8161e468b6505f0f846d918c07c96"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k1-resource-repeat-3-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k1.json",
+        "sha256": "8f097b75b09721225cfb621955d83ce150f8161e468b6505f0f846d918c07c96"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k4-resource-repeat-1-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k4.json",
+        "sha256": "437f2b50e04254a3e56cad75958ead378762f7e24e87cfdbbc0814f54e6e019c"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k4-resource-repeat-2-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k4.json",
+        "sha256": "437f2b50e04254a3e56cad75958ead378762f7e24e87cfdbbc0814f54e6e019c"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k4-resource-repeat-3-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k4.json",
+        "sha256": "437f2b50e04254a3e56cad75958ead378762f7e24e87cfdbbc0814f54e6e019c"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k4-resource-repeat-1-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k4.json",
+        "sha256": "437f2b50e04254a3e56cad75958ead378762f7e24e87cfdbbc0814f54e6e019c"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k4-resource-repeat-2-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k4.json",
+        "sha256": "437f2b50e04254a3e56cad75958ead378762f7e24e87cfdbbc0814f54e6e019c"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k4-resource-repeat-3-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k4.json",
+        "sha256": "437f2b50e04254a3e56cad75958ead378762f7e24e87cfdbbc0814f54e6e019c"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k4-resource-repeat-1-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k4.json",
+        "sha256": "437f2b50e04254a3e56cad75958ead378762f7e24e87cfdbbc0814f54e6e019c"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k4-resource-repeat-2-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k4.json",
+        "sha256": "437f2b50e04254a3e56cad75958ead378762f7e24e87cfdbbc0814f54e6e019c"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k4-resource-repeat-3-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k4.json",
+        "sha256": "437f2b50e04254a3e56cad75958ead378762f7e24e87cfdbbc0814f54e6e019c"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k16-resource-repeat-1-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k16.json",
+        "sha256": "f909c79cf89f639fc333e2379b730596405407bf18f2a66923358385efafb094"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k16-resource-repeat-2-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k16.json",
+        "sha256": "f909c79cf89f639fc333e2379b730596405407bf18f2a66923358385efafb094"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k16-resource-repeat-3-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k16.json",
+        "sha256": "f909c79cf89f639fc333e2379b730596405407bf18f2a66923358385efafb094"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k16-resource-repeat-1-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k16.json",
+        "sha256": "f909c79cf89f639fc333e2379b730596405407bf18f2a66923358385efafb094"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k16-resource-repeat-2-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k16.json",
+        "sha256": "f909c79cf89f639fc333e2379b730596405407bf18f2a66923358385efafb094"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k16-resource-repeat-3-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k16.json",
+        "sha256": "f909c79cf89f639fc333e2379b730596405407bf18f2a66923358385efafb094"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k16-resource-repeat-1-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k16.json",
+        "sha256": "f909c79cf89f639fc333e2379b730596405407bf18f2a66923358385efafb094"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k16-resource-repeat-2-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k16.json",
+        "sha256": "f909c79cf89f639fc333e2379b730596405407bf18f2a66923358385efafb094"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k16-resource-repeat-3-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k16.json",
+        "sha256": "f909c79cf89f639fc333e2379b730596405407bf18f2a66923358385efafb094"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k64-resource-repeat-1-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k64.json",
+        "sha256": "be678e72092178f76071f1fdca57b526e8372dfa617eb2ea0759c413966dac25"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k64-resource-repeat-2-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k64.json",
+        "sha256": "be678e72092178f76071f1fdca57b526e8372dfa617eb2ea0759c413966dac25"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k64-resource-repeat-3-1337",
+      "trained_seed": 1337,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k64.json",
+        "sha256": "be678e72092178f76071f1fdca57b526e8372dfa617eb2ea0759c413966dac25"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k64-resource-repeat-1-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k64.json",
+        "sha256": "be678e72092178f76071f1fdca57b526e8372dfa617eb2ea0759c413966dac25"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k64-resource-repeat-2-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k64.json",
+        "sha256": "be678e72092178f76071f1fdca57b526e8372dfa617eb2ea0759c413966dac25"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k64-resource-repeat-3-2027",
+      "trained_seed": 2027,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k64.json",
+        "sha256": "be678e72092178f76071f1fdca57b526e8372dfa617eb2ea0759c413966dac25"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k64-resource-repeat-1-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 1,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k64.json",
+        "sha256": "be678e72092178f76071f1fdca57b526e8372dfa617eb2ea0759c413966dac25"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k64-resource-repeat-2-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 2,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k64.json",
+        "sha256": "be678e72092178f76071f1fdca57b526e8372dfa617eb2ea0759c413966dac25"
+      },
+      "deployment_admitted": false
+    },
+    {
+      "job_id": "mht-k64-resource-repeat-3-3407",
+      "trained_seed": 3407,
+      "resource_repeat": 3,
+      "configuration": {
+        "path": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/frozen-width-candidates/mht-k64.json",
+        "sha256": "be678e72092178f76071f1fdca57b526e8372dfa617eb2ea0759c413966dac25"
+      },
+      "deployment_admitted": false
+    }
+  ],
+  "unsupported_budget_cross_product_generated": false,
+  "original_bytes_preserved": true,
+  "Linux_MHT_authorization_gate_preserved": true,
+  "experiment_started": false,
+  "formal_I_accepted": false,
+  "producer_sha256": "0cc62d78e6e568f7b6d52819da90cbb09a023addcbc9494d903c823fa6d99338"
+}

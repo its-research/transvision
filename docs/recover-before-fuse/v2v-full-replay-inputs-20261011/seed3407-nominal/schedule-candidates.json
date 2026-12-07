@@ -1,0 +1,65 @@
+{
+  "protocol_id": "v2v4real-nominal-10hz-formal-v1",
+  "protocol_document_sha256": "570156ccbadd11b52b18abd275a50af46fcdf2471805990bca26d55b52f8028a",
+  "producer_sha256": "83a294bea304c8d62a9bb3b0d32171342945c5654ff0ed0f28f6425ec56c2dfa",
+  "support_audit_sha256": "cd5a353c2160a0889cc6363c3788f1266a4871e0027d11cb239d173d0546b137",
+  "outputs": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/train-seed3407-delay0us-candidate.jsonl",
+      "sha256": "362587723be072e1190483610355f7abfa7b458f419e4157370fb6b4635757d7",
+      "split": "train",
+      "cav1_injected_delay_us": 0,
+      "events": 7105,
+      "missing_source_observations": 0
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/train-seed3407-delay100000us-candidate.jsonl",
+      "sha256": "79ed02e375d8c1678a18f3e44ab9115c32cefcf9ff36b60c90a3c6ca50963ff1",
+      "split": "train",
+      "cav1_injected_delay_us": 100000,
+      "events": 7105,
+      "missing_source_observations": 0
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/train-seed3407-delay200000us-candidate.jsonl",
+      "sha256": "685b438427969b457f31c3ff21b34b6bf836bfcc70f8cb5f0785b72eff59ab55",
+      "split": "train",
+      "cav1_injected_delay_us": 200000,
+      "events": 7105,
+      "missing_source_observations": 32
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/official_test-seed3407-delay0us-candidate.jsonl",
+      "sha256": "36ff3025db5c808fbd2598bab177e37125af129778d895f820564b9234611a6c",
+      "split": "official_test",
+      "cav1_injected_delay_us": 0,
+      "events": 1993,
+      "missing_source_observations": 0
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/official_test-seed3407-delay100000us-candidate.jsonl",
+      "sha256": "c6ace719b91c8ce74ce7dfb0a92ce3b2c07cd3d4ccb926b4b0645edf08b892f0",
+      "split": "official_test",
+      "cav1_injected_delay_us": 100000,
+      "events": 1993,
+      "missing_source_observations": 0
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/official_test-seed3407-delay200000us-candidate.jsonl",
+      "sha256": "65657410769f0e0c4375b18028eab87cdf835a55b0ad04e002bbd4dc0b39af67",
+      "split": "official_test",
+      "cav1_injected_delay_us": 200000,
+      "events": 1993,
+      "missing_source_observations": 9
+    }
+  ],
+  "formal_variant_validator_passed": false,
+  "ready_to_launch": false,
+  "scientific_acceptance": false,
+  "remaining": [
+    "Locate and validate frozen machine protocol configuration",
+    "Independently compare schedules against original frame mapping",
+    "Bind exclusive runtime and qualified resource configuration",
+    "Verify full transported cache arrays"
+  ]
+}

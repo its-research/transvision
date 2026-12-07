@@ -1,0 +1,21 @@
+{
+  "synthetic_single_owned_process_only": true,
+  "expected_device": 66306,
+  "expected_inode": 26219861,
+  "real_ZIP_accessed": false,
+  "unrelated_processes_scanned": false,
+  "results": [
+    {
+      "label": "default-profile",
+      "exit_code": 0,
+      "stdout": "{\"error\": \"PermissionError\", \"errno\": 13}\n",
+      "stderr": ""
+    },
+    {
+      "label": "AppArmor-fix",
+      "exit_code": 0,
+      "stdout": "{\"device\": 66306, \"inode\": 26219861, \"size\": 27}\n",
+      "stderr": ""
+    }
+  ]
+}

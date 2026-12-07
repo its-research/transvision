@@ -1,0 +1,93 @@
+{
+  "at": "2026-11-03T22:43:08.211218+08:00",
+  "workers": [
+    {
+      "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "task_id": "18abed2123c14d63ac411ec7ea6ba611",
+      "task_name": "teacher3407-teacher3407-jumps-once-20261029-replace"
+    },
+    {
+      "worker": "10.100.34.27-3090:gpu0,1,2,3",
+      "task_id": null,
+      "task_name": null
+    },
+    {
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "task_id": null,
+      "task_name": null
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu0,1,2,3",
+      "task_id": "413f78b9f6214903b45e0b4ca00cc039",
+      "task_name": "train_19cls_yolo26s-sem-960_datav3_20261027"
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task_id": null,
+      "task_name": null
+    },
+    {
+      "worker": "ubuntu26-2:gpu0,1,2,3",
+      "task_id": "e9614d78fd5541f3bb98bd118d67ea46",
+      "task_name": "sam3_infer_roadside_lanzhou_20261103"
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "task_id": null,
+      "task_name": null
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu4,5,6,7",
+      "task_id": "1ed534148a0f4c4baf4f1f4da638c72a",
+      "task_name": "cartype_efficientnet_v2_s_20261103-1"
+    },
+    {
+      "worker": "ubuntu26-2:gpu4,5,6,7",
+      "task_id": null,
+      "task_name": null
+    },
+    {
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task_id": null,
+      "task_name": null
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "task_id": "e675fd67c27d4aeca86b3cc9f232d282",
+      "task_name": "cartype_resnet34_20261103-1"
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+      "task_id": null,
+      "task_name": null
+    }
+  ],
+  "owner_statuses": {
+    "18abed2123c14d63ac411ec7ea6ba611": {
+      "status": "in_progress",
+      "started_UTC": "2026-10-29 14:26:57.677000+00:00",
+      "last_update_UTC": "2026-11-03 14:42:57.536000+00:00"
+    },
+    "413f78b9f6214903b45e0b4ca00cc039": {
+      "status": "in_progress",
+      "started_UTC": "2026-10-27 02:09:14.893000+00:00",
+      "last_update_UTC": "2026-11-03 14:43:05.506000+00:00"
+    },
+    "e9614d78fd5541f3bb98bd118d67ea46": {
+      "status": "in_progress",
+      "started_UTC": "2026-11-03 07:51:22.523000+00:00",
+      "last_update_UTC": "2026-11-03 14:43:05.103000+00:00"
+    },
+    "1ed534148a0f4c4baf4f1f4da638c72a": {
+      "status": "in_progress",
+      "started_UTC": "2026-11-03 13:11:52.991000+00:00",
+      "last_update_UTC": "2026-11-03 14:43:07.048000+00:00"
+    },
+    "e675fd67c27d4aeca86b3cc9f232d282": {
+      "status": "in_progress",
+      "started_UTC": "2026-11-03 07:31:20.532000+00:00",
+      "last_update_UTC": "2026-11-03 14:43:04.228000+00:00"
+    }
+  },
+  "scope": "platform registrations only; not actual physical/runtime resource admission"
+}

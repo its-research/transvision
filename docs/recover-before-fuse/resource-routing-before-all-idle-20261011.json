@@ -1,0 +1,30 @@
+{
+  "effective_at": "2026-10-11T00:53:49.847911+00:00",
+  "authority": "User 2026-10-11: 恢复3090GPU的使用",
+  "L40_dispatch_allowed": false,
+  "CPU_allowed_host": "A100",
+  "multi_GPU": [
+    "A100",
+    "3090"
+  ],
+  "single_GPU": "10.100.35.112",
+  "CPU_must_not_claim_GPU": true,
+  "shared_CPU_RAM_disk_contract_required": true,
+  "existing_GPU_tasks_preserved": true,
+  "updated_at": "2026-10-11T00:53:49.847961+00:00",
+  "CPU_execution": "reuse existing A100 ClearML GPU worker",
+  "independent_CPU_worker_required": false,
+  "SSH_deployment_required": false,
+  "CPU_payload_must_disable_CUDA": true,
+  "GPU_worker_overlap_must_not_be_forced": true,
+  "GPU_3090_dispatch_allowed": true,
+  "GPU_3090_host": "10.100.34.27",
+  "GPU_3090_queues": {
+    "4": "a42b106a00ce4ac09a42454df7541e89",
+    "8": "f599c282a8a848d1a0c8d47519a679c3"
+  },
+  "prior_route": "resource-routing-CPU-A100-no-L40-20261010.json",
+  "explicit_A100_task_bindings_preserved": true,
+  "physical_GPU_intersection_admission_required": true,
+  "hardware_runtime_memory_qualification_required": true
+}

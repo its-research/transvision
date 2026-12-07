@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="0.861" timestamp="2026-10-11T15:31:22.386233+08:00" hostname="LIs-Mac-mini-2.local"><testcase classname="tests.event_track_v2x.test_paper_resource_scan" name="test_fresh_process_scan_and_independent_train_freeze[1000000000000.0]" time="0.187"><failure message="RuntimeError: geometry-1337 replay failed: 1">tmp_path = PosixPath('/private/tmp/rbf-scan-candidate-full-pytest-temp/test_fresh_process_scan_and_in0')
+spec = {'cache_manifest': {'path': '/private/tmp/rbf-scan-candidate-full-pytest-temp/test_fresh_process_scan_and_in0/cache/ma..._and_in0/fixture-environment.json', 'sha256': '617a073827776feed83ccf0c4bb695ebc4f0f332dd1facd2dd27bdf51bd8ac14'}, ...}
+max_rss = 1000000000000.0
+
+    @pytest.mark.parametrize('max_rss', [1e12, 1.])
+    def test_fresh_process_scan_and_independent_train_freeze(tmp_path, spec, max_rss):
+        spec['constraints']['peak_rss_bytes'] = max_rss
+        evaluator = os.environ.get('RBF_EVALUATOR_PYTHON')
+        if not evaluator:
+            pytest.skip('independent evaluator environment not supplied')
+        plan_scan(spec, tmp_path / 'plan')
+        plan_path = tmp_path / 'plan/plan.json'
+&gt;       receipt = run_scan(plan_path, sha_file(plan_path), tmp_path / 'run', python=sys.executable, evaluator_python=evaluator, timeout=60)
+
+tests/event_track_v2x/test_paper_resource_scan.py:182: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+plan_path = PosixPath('/private/tmp/rbf-scan-candidate-full-pytest-temp/test_fresh_process_scan_and_in0/plan/plan.json')
+plan_sha256 = '34580541e163c64f0ee9be29286d577a2deacc9e492f0a01842bcbe81a032d7b'
+output = PosixPath('/private/tmp/rbf-scan-candidate-full-pytest-temp/test_fresh_process_scan_and_in0/run')
+
+    def run_scan(plan_path, plan_sha256, output, *, python, evaluator_python, timeout=3600):
+        plan_path = checked(dict(path=str(Path(plan_path).absolute()), sha256=plan_sha256))
+        plan = json.loads(plan_path.read_bytes())
+        PaperProtocol(**plan['protocol']).require_train()
+        validate_plan_source(plan)
+        for asset in bindings(plan):
+            checked(asset)
+        gpu = gpu_contract(plan)
+        if platform.system() not in ('Darwin', 'Linux'):
+            raise ValueError('ru_maxrss units not defined on this platform')
+        for executable in (python, evaluator_python):
+            if not Path(executable).is_absolute() or not Path(executable).is_file():
+                raise ValueError('explicit existing Python executables required')
+        if type(timeout) is not int or timeout &lt;= 0:
+            raise ValueError('positive subprocess timeout required')
+        output = fresh_directory(output)
+        source_hashes = {str(p): sha_file(p) for p in source_files(gpu is not None)}
+        runtime = dict(
+            source_sha256=source_hashes,
+            device=gpu['device'] if gpu else 'cpu',
+            system=platform.system(),
+            machine=platform.machine(),
+            platform=platform.platform(),
+            python=dict(path=python, sha256=sha_file(python)),
+            evaluator_python=dict(path=evaluator_python, sha256=sha_file(evaluator_python)),
+            environment_lock=plan['environment_lock'],
+            scan_source_sha256=sha_file(__file__),
+            runner_source_sha256=sha_file(ROOT / 'tools/event_track_v2x/run_paper.py'),
+            evaluator_source_sha256=sha_file(ROOT / 'tools/event_track_v2x/evaluate_paper.py'),
+            evaluator_environment=dict(PYTHONPATH='removed', PYTHONHOME='removed', PYTHONNOUSERSITE='1'),
+            threads={
+                'OMP_NUM_THREADS': str(gpu['OMP_NUM_THREADS']) if gpu else '1',
+                'OPENBLAS_NUM_THREADS': str(gpu['OPENBLAS_NUM_THREADS']) if gpu else '1'
+            })
+        if gpu:
+            runtime.update(GPU_runtime=plan['GPU_runtime'], GPU_contract=gpu, actual_device_identity_in_trial_bindings=True)
+        write(output / 'runtime.json', runtime)
+        completed = []
+        progress = ExperimentProgress('paper_resource_scan_jobs', len(plan['jobs']))
+        try:
+            for job in plan['jobs']:
+                inputs = inputs_for_seed(plan, job['seed'])
+                root = fresh_directory(output / job['id'])
+                configuration = root / 'configuration.json'
+                write(configuration, job['configuration'])
+                run = root / 'replay'
+                command = [
+                    python,
+                    str(ROOT / 'tools/event_track_v2x/run_paper.py'), 'replay', '--cache',
+                    str(checked(inputs['cache_manifest']).parent), '--cache-sha256', inputs['cache_manifest']['sha256'], '--schedule',
+                    str(checked(inputs['schedule'])), '--schedule-sha256', inputs['schedule']['sha256'], '--configuration',
+                    str(configuration), '--configuration-sha256',
+                    sha_file(configuration), '--dataset', plan['protocol']['dataset'], '--split', 'train', '--output',
+                    str(run)
+                ]
+                for field in ('checkpoint', 'priority'):
+                    if job[field] is not None:
+                        command += ['--' + field, str(checked(job[field]).parent), '--' + field + '-sha256', job[field]['sha256']]
+                if gpu:
+                    command += ['--device', gpu['device'], '--resource-contract', str(checked(plan['GPU_runtime'])),
+                                '--resource-contract-sha256', plan['GPU_runtime']['sha256']]
+                if plan['fixture']:
+                    command.append('--fixture')
+                env = dict(os.environ, **runtime['threads'], PYTHONDONTWRITEBYTECODE='1')
+                # A fresh process for every trial makes process-lifetime peak RSS
+                # method-specific. No process pool or reused GPU model instance.
+                stage_seconds = {}
+                for stage, argv in [('replay', command),
+                                    ('evaluation', [
+                                        evaluator_python,
+                                        str(ROOT / 'tools/event_track_v2x/evaluate_paper.py'), '--gt-manifest',
+                                        str(checked(inputs['gt_manifest'])), '--gt-sha256', inputs['gt_manifest']['sha256'], '--replay',
+                                        str(run), '--receipt-sha256', 'PENDING', '--output',
+                                        str(root / 'evaluation')
+                                    ])]:
+                    if stage == 'evaluation':
+                        argv[argv.index('PENDING')] = sha_file(run / 'receipt.json')
+                    stage_env = dict(env)
+                    if stage == 'evaluation':
+                        # Keep the independent interpreter's own numerical/binary
+                        # packages; the research/test PYTHONPATH may have another ABI.
+                        stage_env.pop('PYTHONPATH', None)
+                        stage_env.pop('PYTHONHOME', None)
+                        stage_env['PYTHONNOUSERSITE'] = '1'
+                    stage_started = time.monotonic()
+                    returncode = run_stage_with_eta(argv, stage_env, root / (stage + '.stdout'),
+                                                    root / (stage + '.stderr'), timeout,
+                                                    job_id=job['id'], stage=stage)
+                    stage_seconds[stage] = time.monotonic()-stage_started
+                    if returncode:
+&gt;                       raise RuntimeError(job['id'] + ' ' + stage + ' failed: ' + str(returncode))
+E                       RuntimeError: geometry-1337 replay failed: 1
+
+docs/recover-before-fuse/resource-cost-independent-20261011/per-seed-scan-candidate/scan_paper_resources.py:323: RuntimeError</failure></testcase><testcase classname="tests.event_track_v2x.test_paper_resource_scan" name="test_fresh_process_scan_and_independent_train_freeze[1.0]" time="0.162"><failure message="RuntimeError: geometry-1337 replay failed: 1">tmp_path = PosixPath('/private/tmp/rbf-scan-candidate-full-pytest-temp/test_fresh_process_scan_and_in1')
+spec = {'cache_manifest': {'path': '/private/tmp/rbf-scan-candidate-full-pytest-temp/test_fresh_process_scan_and_in1/cache/ma..._and_in1/fixture-environment.json', 'sha256': '617a073827776feed83ccf0c4bb695ebc4f0f332dd1facd2dd27bdf51bd8ac14'}, ...}
+max_rss = 1.0
+
+    @pytest.mark.parametrize('max_rss', [1e12, 1.])
+    def test_fresh_process_scan_and_independent_train_freeze(tmp_path, spec, max_rss):
+        spec['constraints']['peak_rss_bytes'] = max_rss
+        evaluator = os.environ.get('RBF_EVALUATOR_PYTHON')
+        if not evaluator:
+            pytest.skip('independent evaluator environment not supplied')
+        plan_scan(spec, tmp_path / 'plan')
+        plan_path = tmp_path / 'plan/plan.json'
+&gt;       receipt = run_scan(plan_path, sha_file(plan_path), tmp_path / 'run', python=sys.executable, evaluator_python=evaluator, timeout=60)
+
+tests/event_track_v2x/test_paper_resource_scan.py:182: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+plan_path = PosixPath('/private/tmp/rbf-scan-candidate-full-pytest-temp/test_fresh_process_scan_and_in1/plan/plan.json')
+plan_sha256 = '268bfe557f322e14ccdf4a44560d8c090d08b6ffcc6e1ad55c6e21333e1c3d9b'
+output = PosixPath('/private/tmp/rbf-scan-candidate-full-pytest-temp/test_fresh_process_scan_and_in1/run')
+
+    def run_scan(plan_path, plan_sha256, output, *, python, evaluator_python, timeout=3600):
+        plan_path = checked(dict(path=str(Path(plan_path).absolute()), sha256=plan_sha256))
+        plan = json.loads(plan_path.read_bytes())
+        PaperProtocol(**plan['protocol']).require_train()
+        validate_plan_source(plan)
+        for asset in bindings(plan):
+            checked(asset)
+        gpu = gpu_contract(plan)
+        if platform.system() not in ('Darwin', 'Linux'):
+            raise ValueError('ru_maxrss units not defined on this platform')
+        for executable in (python, evaluator_python):
+            if not Path(executable).is_absolute() or not Path(executable).is_file():
+                raise ValueError('explicit existing Python executables required')
+        if type(timeout) is not int or timeout &lt;= 0:
+            raise ValueError('positive subprocess timeout required')
+        output = fresh_directory(output)
+        source_hashes = {str(p): sha_file(p) for p in source_files(gpu is not None)}
+        runtime = dict(
+            source_sha256=source_hashes,
+            device=gpu['device'] if gpu else 'cpu',
+            system=platform.system(),
+            machine=platform.machine(),
+            platform=platform.platform(),
+            python=dict(path=python, sha256=sha_file(python)),
+            evaluator_python=dict(path=evaluator_python, sha256=sha_file(evaluator_python)),
+            environment_lock=plan['environment_lock'],
+            scan_source_sha256=sha_file(__file__),
+            runner_source_sha256=sha_file(ROOT / 'tools/event_track_v2x/run_paper.py'),
+            evaluator_source_sha256=sha_file(ROOT / 'tools/event_track_v2x/evaluate_paper.py'),
+            evaluator_environment=dict(PYTHONPATH='removed', PYTHONHOME='removed', PYTHONNOUSERSITE='1'),
+            threads={
+                'OMP_NUM_THREADS': str(gpu['OMP_NUM_THREADS']) if gpu else '1',
+                'OPENBLAS_NUM_THREADS': str(gpu['OPENBLAS_NUM_THREADS']) if gpu else '1'
+            })
+        if gpu:
+            runtime.update(GPU_runtime=plan['GPU_runtime'], GPU_contract=gpu, actual_device_identity_in_trial_bindings=True)
+        write(output / 'runtime.json', runtime)
+        completed = []
+        progress = ExperimentProgress('paper_resource_scan_jobs', len(plan['jobs']))
+        try:
+            for job in plan['jobs']:
+                inputs = inputs_for_seed(plan, job['seed'])
+                root = fresh_directory(output / job['id'])
+                configuration = root / 'configuration.json'
+                write(configuration, job['configuration'])
+                run = root / 'replay'
+                command = [
+                    python,
+                    str(ROOT / 'tools/event_track_v2x/run_paper.py'), 'replay', '--cache',
+                    str(checked(inputs['cache_manifest']).parent), '--cache-sha256', inputs['cache_manifest']['sha256'], '--schedule',
+                    str(checked(inputs['schedule'])), '--schedule-sha256', inputs['schedule']['sha256'], '--configuration',
+                    str(configuration), '--configuration-sha256',
+                    sha_file(configuration), '--dataset', plan['protocol']['dataset'], '--split', 'train', '--output',
+                    str(run)
+                ]
+                for field in ('checkpoint', 'priority'):
+                    if job[field] is not None:
+                        command += ['--' + field, str(checked(job[field]).parent), '--' + field + '-sha256', job[field]['sha256']]
+                if gpu:
+                    command += ['--device', gpu['device'], '--resource-contract', str(checked(plan['GPU_runtime'])),
+                                '--resource-contract-sha256', plan['GPU_runtime']['sha256']]
+                if plan['fixture']:
+                    command.append('--fixture')
+                env = dict(os.environ, **runtime['threads'], PYTHONDONTWRITEBYTECODE='1')
+                # A fresh process for every trial makes process-lifetime peak RSS
+                # method-specific. No process pool or reused GPU model instance.
+                stage_seconds = {}
+                for stage, argv in [('replay', command),
+                                    ('evaluation', [
+                                        evaluator_python,
+                                        str(ROOT / 'tools/event_track_v2x/evaluate_paper.py'), '--gt-manifest',
+                                        str(checked(inputs['gt_manifest'])), '--gt-sha256', inputs['gt_manifest']['sha256'], '--replay',
+                                        str(run), '--receipt-sha256', 'PENDING', '--output',
+                                        str(root / 'evaluation')
+                                    ])]:
+                    if stage == 'evaluation':
+                        argv[argv.index('PENDING')] = sha_file(run / 'receipt.json')
+                    stage_env = dict(env)
+                    if stage == 'evaluation':
+                        # Keep the independent interpreter's own numerical/binary
+                        # packages; the research/test PYTHONPATH may have another ABI.
+                        stage_env.pop('PYTHONPATH', None)
+                        stage_env.pop('PYTHONHOME', None)
+                        stage_env['PYTHONNOUSERSITE'] = '1'
+                    stage_started = time.monotonic()
+                    returncode = run_stage_with_eta(argv, stage_env, root / (stage + '.stdout'),
+                                                    root / (stage + '.stderr'), timeout,
+                                                    job_id=job['id'], stage=stage)
+                    stage_seconds[stage] = time.monotonic()-stage_started
+                    if returncode:
+&gt;                       raise RuntimeError(job['id'] + ' ' + stage + ' failed: ' + str(returncode))
+E                       RuntimeError: geometry-1337 replay failed: 1
+
+docs/recover-before-fuse/resource-cost-independent-20261011/per-seed-scan-candidate/scan_paper_resources.py:323: RuntimeError</failure></testcase></testsuite></testsuites>

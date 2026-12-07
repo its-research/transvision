@@ -1,0 +1,120 @@
+{
+  "checked_at": "2026-10-21T23:48:49.415368+00:00",
+  "scorer_terminal_status_verified_at": "2026-10-21T23:47:11.828750+00:00",
+  "collections": [
+    {
+      "seed": 3407,
+      "task_id": "a335103095d0497bb274955fd7ee7c92",
+      "session_id": 88882,
+      "status": "complete_byte_readback_passed",
+      "accepted": true,
+      "acceptance_scope": "complete cached scorer only",
+      "receipt": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/full-scorer-seed3407-candidate-20261021/storage-optimized/A100-complete-scorer-terminal-readback-a335103095d0497bb274955fd7ee7c92.json",
+      "receipt_sha256": "6a8d945b2e7a7e62b12b4d0f42c0f605172dc996c84711a9b8423c1bad250c30",
+      "collector_exit_code": 0
+    },
+    {
+      "seed": 1337,
+      "task_id": "978a8148efe5496fa1f785a5652cec60",
+      "session_id": 10797,
+      "status": "complete_byte_readback_passed",
+      "accepted": true,
+      "previous_session": 88540,
+      "previous_exit_code": 1,
+      "GPU_retry": false,
+      "acceptance_scope": "complete cached scorer only",
+      "collector_exit_code": 0,
+      "receipt": "/Users/lbin/transvision/docs/recover-before-fuse/ubuntu26-2-admission-20261021/scorer1337-route-candidate/A100-complete-scorer-terminal-readback-978a8148efe5496fa1f785a5652cec60.json",
+      "receipt_sha256": "a0450fcba801b2e2959002403a5cb06ac4a61df9151771259b699ed1213d12a5"
+    }
+  ],
+  "SSH112": {
+    "original_download_PID_absent": true,
+    "wheel_files": 26,
+    "cudnn_bytes": 664752741,
+    "tail_transfer_executed": false,
+    "wheelhouse_verifier_session": 90801,
+    "installer_attempt_precheck_absent": true,
+    "installation_started": true,
+    "wheelhouse_all26_SHA_verified": true,
+    "installer_session": 69198,
+    "installation_success_unproven": false,
+    "installation_status": "installed_and_import_verified",
+    "installation_receipt": "docs/recover-before-fuse/branch-state-SSH112-runtime-preparation-20261021/offline-install-readback.json",
+    "raw_cache_probe_transfer_session": 37028,
+    "raw_cache_probe_executed": true,
+    "raw_cache_probe_transfer_exit_code": 0,
+    "raw_cache_probe_session": 51864,
+    "raw_cache_probe_status": "completed",
+    "raw_cache_probe_exit_code": 0,
+    "raw_cache_object_sum_bytes": 48332800,
+    "workload_resource_admitted": false,
+    "prefix_cache_probe": {
+      "transfer_session": 29647,
+      "source_sha256": "c2bb1684d01e21b00fe0d744ad96de3baa198cc0a3c656dc765760d184fbc49d",
+      "status": "completed",
+      "entry": "measure_prefix_cache_heap.py",
+      "scope": "reference values only, not candidate peak or resource admission",
+      "transfer_exit_code": 0,
+      "execution_session": 39190,
+      "exit_code": 0,
+      "reference_value_sum_bytes": 11067392
+    }
+  },
+  "teacher": {
+    "task_id": "75f081a82a3a4d4eb115437c2e27e69c",
+    "checked_at": "2026-10-22T00:00:13.758537+00:00",
+    "status": "in_progress",
+    "current_schedule_counts": {
+      "201": 98,
+      "195": 156,
+      "183": 104,
+      "452": 209
+    },
+    "modified": false
+  },
+  "browser_asset": {
+    "official_folder_visible": true,
+    "target": "V2X-Seq-SPD.zip",
+    "display_size": "223.5 MB",
+    "download_observed": false,
+    "payload_verified": false
+  },
+  "goal_complete": false,
+  "updated_at": "2026-10-22T00:00:27.303117+00:00",
+  "previous_goal_turn_classification": "verified_wait",
+  "current_turn_classification": "progress",
+  "collection_partial_bytes_observation": {
+    "checked_at": "2026-10-21T23:58:58.896813+00:00",
+    "3407": 367001600,
+    "1337": 417333248,
+    "full_readback_verified": false,
+    "both_sessions_live": true
+  },
+  "collection_expected_output_archive_bytes": {
+    "3407": 570978946,
+    "1337": 611105190
+  },
+  "latest_download_observation": {
+    "checked_at": "2026-10-22T00:01:16.335760+00:00",
+    "rows": [
+      {
+        "seed": 3407,
+        "downloaded_bytes": 470810624,
+        "total_bytes": 570978946,
+        "verified": false
+      },
+      {
+        "seed": 1337,
+        "downloaded_bytes": 484442112,
+        "total_bytes": 611105190,
+        "verified": false
+      }
+    ]
+  },
+  "three_seed_summary_entry": "docs/recover-before-fuse/collect_three_seed_scorer_summary_20261022.py",
+  "three_seed_summary_executed": true,
+  "summary_precondition": "Both active collectors exit0 and all three terminal receipts present; aggregator does not recompute numerical scores",
+  "three_seed_summary": "docs/recover-before-fuse/three-seed-complete-scorer-summary-20261022.json",
+  "three_seed_summary_sha256": "70722691344341db3613de060e76424f26705c9aa781d94a0293c905ed5eb906"
+}

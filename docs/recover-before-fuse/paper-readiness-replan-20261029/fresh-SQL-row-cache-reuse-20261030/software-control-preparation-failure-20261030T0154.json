@@ -1,0 +1,11 @@
+{
+  "at": "2026-10-30T01:57:10.675825+08:00",
+  "kind": "synthetic_preparation_signature_failure",
+  "candidate_SHA": "b72e7f673a1bcd72407c8f3de7c291e16681771c81eecf21f830fba44ec52c62",
+  "failed_gate": "Kernel.__init__/outputs code equality after extracting class compilation",
+  "diagnosis": "Full-module imports influence Python3.12 compilation; groups code equal, selected method bytecode differs in isolated class compile context. Recompile the entire exact SHA-pinned source for the comparison.",
+  "real_database_used": false,
+  "actual_state_numerical_oracle_executed": false,
+  "existing_tasks_modified": false,
+  "original_source_changed": false
+}

@@ -1,0 +1,249 @@
+{
+  "checked_at": "2026-10-11T06:37:56.498478+00:00",
+  "evidence": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-35112-CUDA116-forward-gradient-qualification-20261007T022610163389Z/progress.json",
+      "sha256": "199e87d7919393cd25abd8c606174a84228f800cea0f14db796523d6d60d9bae",
+      "content": {
+        "state": "original_environment_dependency_failed_preserved",
+        "dependency": {
+          "ready": false,
+          "dependency_failure": true,
+          "GPU_query_returncode": 0,
+          "GPU_processes": "",
+          "ready_receipt": null
+        },
+        "automatic_retry": false,
+        "checked_at_utc": "2026-10-07T02:51:30.243485+00:00"
+      }
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-full-model-CPU-init-resource-observation-resume-20261007T052500372459Z/full-model-CPU-init-result.json",
+      "sha256": "3427ea52dc9177d836330fd1d8120fa94023647bc90671cff4f4c71e740351d5",
+      "content": {
+        "kind": "original_SparseCoop_three_native_full_model_CPU_construction_initialization_qualification_v1",
+        "models": {
+          "vehicle-side": {
+            "config": "projects/configs/V2X-Seq-SPD-2hz/vehicle-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py",
+            "model_class": "projects.mmdet3d_plugin.models.sparsecoop.SparseCoop",
+            "state_tensors": 813,
+            "parameter_elements": 48000487,
+            "backbone_265_tensor_values_bitwise_equal_independent_original_decode": true,
+            "original_fc_two_classifier_tensors_not_in_detection_backbone": true,
+            "anchor_first360_native_rows_bitwise_equal": true,
+            "all_model_values_finite_CPU": true,
+            "original_full_model_constructed_and_initialized": true,
+            "trained_full_model_checkpoint_loaded": false,
+            "forward_executed": false,
+            "original_load_from": null,
+            "original_total_batch_size": 48,
+            "original_num_gpus": 8,
+            "original_num_epochs": 800
+          },
+          "infrastructure-side": {
+            "error_type": "AssertionError",
+            "error": "",
+            "traceback": "Traceback (most recent call last):\n  File \"/run/worker.py\", line 18, in <module>\n    assert len(matched)==265;actual=model.head.instance_bank.anchor.detach().numpy();expected=np.load(anchor,allow_pickle=False)[:cfg.model.head.instance_bank.num_anchor].astype(np.float32);assert np.array_equal(actual,expected);assert tuple(actual.shape)==(360,11)\nAssertionError\n",
+            "original_full_model_constructed_and_initialized": false
+          },
+          "cooperative": {
+            "config": "projects/configs/V2X-Seq-SPD-2hz/cooperative/sparsecoop_v1-4_r50_544x960_bs4x8_48e_no_aug_co153CT.py",
+            "model_class": "projects.mmdet3d_plugin.models.sparsecoop.SparseCoop",
+            "state_tensors": 1039,
+            "parameter_elements": 62696333,
+            "backbone_265_tensor_values_bitwise_equal_independent_original_decode": true,
+            "original_fc_two_classifier_tensors_not_in_detection_backbone": true,
+            "anchor_first360_native_rows_bitwise_equal": true,
+            "all_model_values_finite_CPU": true,
+            "original_full_model_constructed_and_initialized": true,
+            "trained_full_model_checkpoint_loaded": false,
+            "forward_executed": false,
+            "original_load_from": "work_dirs/V2X-Seq-SPD-2hz/vehicle-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e/iter_23200.pth",
+            "original_total_batch_size": 32,
+            "original_num_gpus": 8,
+            "original_num_epochs": 48
+          }
+        },
+        "torch": "1.13.0+cu116",
+        "mmcv": "1.7.1",
+        "mmdet": "2.28.2",
+        "numpy": "1.23.5",
+        "all132_author_source_unchanged": true,
+        "all_three_initialized": false,
+        "actual_trained_checkpoints_qualified": false,
+        "GPU_forward_qualified": false,
+        "full_J_qualified": false
+      }
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-full-model-CPU-init-resource-observation-resume-20261007T052500372459Z/full-model-CPU-process-exit.json",
+      "sha256": "8869ca5e7f3ae989b151917c32f706ea8b83fd8d2ab5fd425117c4860c4e595f",
+      "content": {
+        "returncode": 1
+      }
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-INF-only-config-exact-CPU-init-20261007T072925550050Z/independent-three-original-model-CPU-initialization-component-index.json",
+      "sha256": "aa5b6f7e32acf524c2f3ab518eee963179f0968d965d73d1d670220b652f2a34",
+      "content": {
+        "kind": "independently_qualified_SparseCoop_three_original_native_config_full_CPU_initialization_components",
+        "checked_at_utc": "2026-10-07T07:32:17.629388+00:00",
+        "models": {
+          "vehicle-side": {
+            "config": "projects/configs/V2X-Seq-SPD-2hz/vehicle-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py",
+            "model_class": "projects.mmdet3d_plugin.models.sparsecoop.SparseCoop",
+            "state_tensors": 813,
+            "parameter_elements": 48000487,
+            "backbone_265_tensor_values_bitwise_equal_independent_original_decode": true,
+            "original_fc_two_classifier_tensors_not_in_detection_backbone": true,
+            "anchor_first360_native_rows_bitwise_equal": true,
+            "all_model_values_finite_CPU": true,
+            "original_full_model_constructed_and_initialized": true,
+            "trained_full_model_checkpoint_loaded": false,
+            "forward_executed": false,
+            "original_load_from": null,
+            "original_total_batch_size": 48,
+            "original_num_gpus": 8,
+            "original_num_epochs": 800
+          },
+          "cooperative": {
+            "config": "projects/configs/V2X-Seq-SPD-2hz/cooperative/sparsecoop_v1-4_r50_544x960_bs4x8_48e_no_aug_co153CT.py",
+            "model_class": "projects.mmdet3d_plugin.models.sparsecoop.SparseCoop",
+            "state_tensors": 1039,
+            "parameter_elements": 62696333,
+            "backbone_265_tensor_values_bitwise_equal_independent_original_decode": true,
+            "original_fc_two_classifier_tensors_not_in_detection_backbone": true,
+            "anchor_first360_native_rows_bitwise_equal": true,
+            "all_model_values_finite_CPU": true,
+            "original_full_model_constructed_and_initialized": true,
+            "trained_full_model_checkpoint_loaded": false,
+            "forward_executed": false,
+            "original_load_from": "work_dirs/V2X-Seq-SPD-2hz/vehicle-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e/iter_23200.pth",
+            "original_total_batch_size": 32,
+            "original_num_gpus": 8,
+            "original_num_epochs": 48
+          },
+          "infrastructure-side": {
+            "config": "projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py",
+            "model_class": "projects.mmdet3d_plugin.models.sparsecoop.SparseCoop",
+            "state_tensors": 813,
+            "parameter_elements": 48096607,
+            "backbone_265_tensor_values_bitwise_equal_independent_original_decode": true,
+            "original_fc_two_classifier_tensors_not_in_detection_backbone": true,
+            "anchor_all720_native_rows_bitwise_equal": true,
+            "native_num_anchors": 720,
+            "all_model_values_finite_CPU": true,
+            "original_full_model_constructed_and_initialized": true,
+            "trained_full_model_checkpoint_loaded": false,
+            "forward_executed": false,
+            "original_load_from": null,
+            "original_total_batch_size": 48,
+            "original_num_gpus": 8,
+            "original_num_epochs": 800
+          }
+        },
+        "INF_all7920_anchor_values_independently_recomputed": {
+          "shape": [
+            720,
+            11
+          ],
+          "all7920_scalar_values_bitwise_equal": true,
+          "dtype": "float32"
+        },
+        "old_failure_preserved": true,
+        "old_result_sha256": "3427ea52dc9177d836330fd1d8120fa94023647bc90671cff4f4c71e740351d5",
+        "vehicle_cooperative_not_rerun": true,
+        "source_files_132_unchanged": true,
+        "original_training_recipes_preserved": true,
+        "CPU_memory_cap_bytes": 4294967296,
+        "CPU_cores": 2,
+        "GPU_used": false,
+        "actual_trained_checkpoints_qualified": false,
+        "full_forward_qualified": false,
+        "full_J_qualified": false,
+        "references": {
+          "final-preexecution-binding.json": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-INF-only-config-exact-CPU-init-20261007T072925550050Z/final-preexecution-binding.json",
+            "bytes": 94093,
+            "sha256": "dbd9fef530093f094e3b1e6e8bcd3e944d7243c0ee1fc5b6f711408f5184b1a2"
+          },
+          "source-locked-checker-defect-diagnosis.json": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-INF-only-config-exact-CPU-init-20261007T072925550050Z/source-locked-checker-defect-diagnosis.json",
+            "bytes": 1638,
+            "sha256": "ae7151aee539f38d96edfba9e1cff2acf3f775f3e5283be7fecfdf26acfe831f"
+          },
+          "full-model-CPU-init-result.json": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-INF-only-config-exact-CPU-init-20261007T072925550050Z/full-model-CPU-init-result.json",
+            "bytes": 1285,
+            "sha256": "a3d3d8be8fa28a16de30242971f421a09e22b6799cfcaa0a51f6b4d5a848bba8"
+          },
+          "infrastructure-side-actual-native-anchors.npy": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-INF-only-config-exact-CPU-init-20261007T072925550050Z/infrastructure-side-actual-native-anchors.npy",
+            "bytes": 31808,
+            "sha256": "5e072ebde0521f734b2be215b257b0c11b39480b23404c0c340df9adfcbda94d"
+          },
+          "preexecution-all132-author-backbone-INF-anchor-byte-readback.json": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-INF-only-config-exact-CPU-init-20261007T072925550050Z/preexecution-all132-author-backbone-INF-anchor-byte-readback.json",
+            "bytes": 31604,
+            "sha256": "9c8618b2c13cf63398b9a29aa5ad6bce565a69d0f62df01c957a08922d8842d7"
+          },
+          "postexecution-all132-author-backbone-INF-anchor-byte-readback.json": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-INF-only-config-exact-CPU-init-20261007T072925550050Z/postexecution-all132-author-backbone-INF-anchor-byte-readback.json",
+            "bytes": 31604,
+            "sha256": "9c8618b2c13cf63398b9a29aa5ad6bce565a69d0f62df01c957a08922d8842d7"
+          },
+          "INF-only-original-config720-CPU-completion.json": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-INF-only-config-exact-CPU-init-20261007T072925550050Z/INF-only-original-config720-CPU-completion.json",
+            "bytes": 369,
+            "sha256": "60953d3b37f84c8ef977f66ccb67adea689461c25e9dab524d2577f4f7d52914"
+          },
+          "actual-CPU-supervisor-terminal.json": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-INF-only-config-exact-CPU-init-20261007T072925550050Z/actual-CPU-supervisor-terminal.json",
+            "bytes": 101,
+            "sha256": "64d09805e6c729978caabd72cbf346c3e7126bda4a8019e3d9d956c206b3aa8f"
+          },
+          "INF-only-original-model-CPU-process.log": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-INF-only-config-exact-CPU-init-20261007T072925550050Z/INF-only-original-model-CPU-process.log",
+            "bytes": 114168,
+            "sha256": "47260ff084f8080447d4de1763cd3129506f144ec46c9f4a51dbc466246b3b3a"
+          }
+        },
+        "legacy_INF_worker_all_three_initialized_field_scope": "Only one selected INF config; actual combined three-model acceptance uses this index plus preserved original vehicle/cooperative receipts."
+      }
+    }
+  ],
+  "scope": "current local preserved SparseCoop preparation evidence, not live remote process status",
+  "full_native_checkpoint_or_predictions_proven": false,
+  "initialization_does_not_qualify_training_or_GPU_forward": true,
+  "preserve_failed_forward_dependency": true,
+  "next_required_gate": "revalidate preserved exact environment and extension on eligible hardware,full native model camera forward/training contract,trained checkpoint and complete label-cleaned2Hz independent evaluation",
+  "automatic_failed_probe_retry": false,
+  "full_J_acceptance": false,
+  "later_exact_INF_initialization_supersedes_old_checker_failure": true,
+  "later_original_CUDA_operator_qualified": {
+    "source_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-exact-mmdetection3d-native-source-20261006T232725831265Z/original-SparseCoop-CUDA116-ATen-math-development-headers-v1/native-original-build-and-GPU-v3-20261007T030209828949Z/CPU-receipts/original-native-CUDA116-real-GPU-operator-independent-acceptance.json",
+    "source_sha256": "d90df0499540531a3cca1876d07296c13de50f114f320b1d95f1c0b6b9012044",
+    "GPU": "NVIDIA GeForce RTX 3060",
+    "checks": {
+      "forward": {
+        "scalars": 16,
+        "max_error": 0.0
+      },
+      "feature_gradient": {
+        "scalars": 256,
+        "max_error": 0.0
+      },
+      "location_gradient": {
+        "scalars": 48,
+        "max_error": 0.0
+      },
+      "weight_gradient": {
+        "scalars": 96,
+        "max_error": 0.0
+      }
+    },
+    "frozen_tolerance": 1e-08,
+    "scope": "bounded original operator forward and gradients; not full model camera forward"
+  },
+  "old_missing_cusparse_header_build_failure_superseded_for_operator": true
+}

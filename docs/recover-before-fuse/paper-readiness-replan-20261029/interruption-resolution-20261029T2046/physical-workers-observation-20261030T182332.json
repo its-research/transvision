@@ -1,0 +1,117 @@
+{
+  "at": "2026-10-30T18:23:32.749710+08:00",
+  "read_only": true,
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "ip": "10.100.34.18",
+      "last_activity_time": "2026-10-30T10:23:15.539909+00:00",
+      "last_report_time": "2026-10-30T10:23:15.539909+00:00",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 52,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 184376000
+      },
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "next_task": {
+            "id": "fdd46a65496440d592918546c23cd2c3",
+            "name": "ebike-fisheye-det-960-non-matmul-20261027"
+          },
+          "num_tasks": 1
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "ip": "10.100.34.212",
+      "last_activity_time": "2026-10-30T10:23:14.951419+00:00",
+      "last_report_time": "2026-10-30T10:23:14.951419+00:00",
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "ip": "10.100.34.18",
+      "last_activity_time": "2026-10-30T10:23:22.528095+00:00",
+      "last_report_time": "2026-10-30T10:23:22.528095+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "ip": "10.100.34.212",
+      "last_activity_time": "2026-10-30T10:23:16.887073+00:00",
+      "last_report_time": "2026-10-30T10:23:16.887073+00:00",
+      "queues": [
+        {
+          "id": "fba9d89ec29e485a9f35df12dd7639ad",
+          "name": "GPU4-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "ip": "10.100.34.212",
+      "last_activity_time": "2026-10-30T10:23:22.028701+00:00",
+      "last_report_time": "2026-10-30T10:23:22.028701+00:00",
+      "queues": [
+        {
+          "id": "9f096a047a6c426fae3650186aebd8ff",
+          "name": "GPU8-2080ti",
+          "num_tasks": 0
+        }
+      ]
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "ip": "10.100.34.18",
+      "last_activity_time": "2026-10-30T10:23:05.581752+00:00",
+      "last_report_time": "2026-10-30T10:23:05.581752+00:00",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 62,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 272581000
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ]
+    }
+  ],
+  "task_platform_states": [
+    {
+      "id": "92a82e0782c1499987fb9e9fcbbea248",
+      "last_update": "2026-10-30T10:23:32.511000+00:00",
+      "last_worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "started": "2026-10-27T06:40:31.362000+00:00",
+      "status": "in_progress"
+    },
+    {
+      "id": "f445ea5c48594506ad227cc34ed8e37d",
+      "last_update": "2026-10-30T10:23:31.541000+00:00",
+      "last_worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "started": "2026-10-28T07:10:35.487000+00:00",
+      "status": "in_progress"
+    }
+  ],
+  "actual_container_UUID_and_environment_admission_still_required_before_execution": true
+}

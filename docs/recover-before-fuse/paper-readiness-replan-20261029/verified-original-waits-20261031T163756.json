@@ -1,0 +1,31 @@
+{
+  "at": "2026-10-31T16:37:56.974442+08:00",
+  "kind": "bounded_goal_step_evidence_v1",
+  "classification": "verified_wait",
+  "previous_goal_turn_classification": "progress",
+  "reason": "Previous turn prepared and source-qualified four complete rank1 entries. Current original0016 Docker exit wait45681 and local0068 kqueue exit wait87121 each remained live through a55second bounded wait; no terminal inferred, no duplicate attempts.",
+  "verified_wait_handles": [
+    {
+      "session_id": 45681,
+      "sequence": "0016",
+      "scope": "112 original Docker exit wait",
+      "confirmed_live_this_turn": true,
+      "bounded_wait_seconds": 55.002666292
+    },
+    {
+      "session_id": 87121,
+      "sequence": "0068",
+      "scope": "Mac original kqueue process exit wait",
+      "confirmed_live_this_turn": true,
+      "bounded_wait_seconds": 55.002649042
+    }
+  ],
+  "new_numeric_acceptance": false,
+  "new_numeric_run_started": false,
+  "new_source_transfer_started": false,
+  "new_qualified_sequences": 0,
+  "existing_remote_task_start_stop_restart_calls": 0,
+  "other_ready_entries_dependency_wait": true,
+  "specific_pending_approvals_not_inferred": true,
+  "goal_complete": false
+}

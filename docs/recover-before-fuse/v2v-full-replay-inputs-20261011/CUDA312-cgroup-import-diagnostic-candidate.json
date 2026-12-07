@@ -1,0 +1,24 @@
+{
+  "kind": "CUDA312_import_diagnostic_resource_candidate_v1",
+  "host": "10.100.35.112",
+  "environment": "/home/lbin/rbf-independent-native-20261011/cuda312-torch241/site",
+  "CPU_affinity": [
+    0
+  ],
+  "CPU_quota_percent": 100,
+  "memory_max_bytes": 2147483648,
+  "memory_swap_max_bytes": 0,
+  "address_space_limit": "no RLIMIT_AS; use verified cgroup physical memory limit",
+  "CUDA_VISIBLE_DEVICES": "",
+  "GPU_execution": false,
+  "full_replay": false,
+  "existing_failed_probe_preserved": true,
+  "approval_pending": false,
+  "reason": "Prior 2GiB virtual-address probe failed mapping CUDA library; this changes resource isolation semantics and must not silently replace failed probe",
+  "explicit_user_authority": {
+    "answer": "批准仅执行隔离导入诊断",
+    "question_item_id": "call_2badccff2d664cf5a1cec791e90ddf30",
+    "recorded_at": "2026-10-11T08:37:15.737948+00:00",
+    "scope": "import_only_no_GPU_no_full_replay"
+  }
+}

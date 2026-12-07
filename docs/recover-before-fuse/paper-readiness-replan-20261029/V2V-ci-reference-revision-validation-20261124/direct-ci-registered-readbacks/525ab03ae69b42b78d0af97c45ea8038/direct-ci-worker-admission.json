@@ -1,0 +1,218 @@
+{
+  "catalog_sha256": "6a42b4569dfb42d9d7edefc6fe3f9613d9af45743d0183df678b5382851f5e76",
+  "package_sha256": "8abf20e0d3d7e0edd48b76c6a71036cd25b3fc3230fce617f10a905449e1a1c9",
+  "sample_sha256": "44f79d920c65e1a125b0028b330e57af14efffb4d9f5f7c6be2b3bf790bfcd1f",
+  "sample_task": "31be3a524b6c4db6ba141849aa8f0d54",
+  "task": "525ab03ae69b42b78d0af97c45ea8038",
+  "units": [
+    17,
+    44,
+    71
+  ],
+  "variants": {
+    "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57": {
+      "blas": [
+        {
+          "RTLD_NOLOAD": true,
+          "interfaces": [
+            {
+              "symbol": "openblas_get_num_threads64_",
+              "threads": 1
+            },
+            {
+              "symbol": "openblas_get_num_threads_64_",
+              "threads": 1
+            }
+          ],
+          "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+          "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5"
+        }
+      ],
+      "full_witnesses": {
+        "all81_consistency_proven": false,
+        "blas": [
+          {
+            "RTLD_NOLOAD": true,
+            "interfaces": [
+              {
+                "symbol": "openblas_get_num_threads64_",
+                "threads": 1
+              },
+              {
+                "symbol": "openblas_get_num_threads_64_",
+                "threads": 1
+              }
+            ],
+            "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+            "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5"
+          }
+        ],
+        "frozen_acceptance_redefined": false,
+        "full_unit_acceptance": false,
+        "inventory_impact": {
+          "factor_rows": 2084455,
+          "path_consistency_pending_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "same_sequence_units": [
+            7,
+            16,
+            25,
+            34,
+            43,
+            52,
+            61,
+            70,
+            79
+          ],
+          "source_binding_complete": false,
+          "total_events": 17937,
+          "units": 81
+        },
+        "numpy": "1.26.4",
+        "plan_sha256": "49cc0fbb56649c3be797a59e07fcfa0af4a172329940aa1a64fd5d5599849ce5",
+        "reports": {
+          "34": {
+            "all_nine_means_and_full_covariance_match_QR": true,
+            "candidate_dimensions": [
+              3.3504971044394622,
+              1.795898610241596,
+              1.8673322406635988
+            ],
+            "frozen_length": -0.37071640273557827,
+            "independent_controls": {
+              "dimensions": [
+                3.350497104439462,
+                1.795898610241595,
+                1.8673322406635973
+              ],
+              "equal_input_equivalent": true,
+              "formal_acceptance": false,
+              "metre_centimetre_equivalent": true,
+              "min_eigenvalue": 0.01693898689750239,
+              "swap_equivalent": true
+            }
+          },
+          "43": {
+            "all_nine_means_and_full_covariance_match_QR": true,
+            "candidate_dimensions": [
+              3.3504971044394654,
+              1.7958986102415948,
+              1.8673322406635977
+            ],
+            "frozen_length": -0.3707164027355813,
+            "independent_controls": {
+              "dimensions": [
+                3.3504971044394622,
+                1.7958986102415944,
+                1.8673322406635962
+              ],
+              "equal_input_equivalent": true,
+              "formal_acceptance": false,
+              "metre_centimetre_equivalent": true,
+              "min_eigenvalue": 0.01693898689750249,
+              "swap_equivalent": true
+            }
+          }
+        },
+        "scipy": "1.14.1",
+        "scope": "isolated event 000047 witnesses",
+        "witness_sha256": "cb3895d6d89b86069b2b2e8367db4da1c7b8300651e1f948de00dc8b98e0cedf"
+      },
+      "manifest": "dd224176f3a3ddec4ffb7c9e3b2bb4f76c52605df2874af9aaed48d4ee0a0f57",
+      "witnesses": {
+        "34": {
+          "linear_QR_length": -0.3707164027355846,
+          "matches_frozen_full_mean_and_covariance": true,
+          "positive_equal_input_control": true
+        },
+        "43": {
+          "linear_QR_length": -0.3707164027355858,
+          "matches_frozen_full_mean_and_covariance": true,
+          "positive_equal_input_control": true
+        }
+      }
+    }
+  },
+  "worker": "10.100.34.18-A100:gpu4,5,6,7"
+}

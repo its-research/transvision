@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-10-19T08:31:50.867867+00:00",
+  "kind": "M3 single-run execution scope versus registered plan identity",
+  "source_diagnostic": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M3-seed-2027/diagnostics.jsonl.gz",
+  "first_record_plan_sha256": "8b8874d43e5a6901c2288bbee780f96862b35412b9573225a0f89adf1e01ef4a",
+  "first_record_commit_recomputed": true,
+  "changing_only_plan_sha_changes_diagnostic_commit": true,
+  "registered_plan_must_remain_original": true,
+  "candidate_execution_scope": [
+    "M3-seed-2027"
+  ],
+  "implementation_requirements": [
+    "Preserve exact original registered plan bytes and bind its SHA before tracker construction",
+    "Keep selected execution scope in a separate attempt manifest",
+    "Compare original prediction, association and diagnostic bytes with original strict criterion",
+    "Retain original failure; qualify new controlled repeat separately; do not claim historical CPU dispatch proved"
+  ],
+  "wrapper_implemented": false,
+  "rerun_executed": false
+}

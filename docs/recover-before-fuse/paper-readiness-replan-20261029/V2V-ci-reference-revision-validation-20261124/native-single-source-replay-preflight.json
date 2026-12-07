@@ -1,0 +1,93 @@
+{
+  "observed_at": "2026-11-30T00:04:03.138175+08:00",
+  "inputs": {
+    "base": {
+      "task": "374830f4b0714ecf864b6b0bac71459f",
+      "key": "m1-inputs",
+      "sha256": "8cb980e9968b2d15141d5abda47ff331b158542186dd7dba673d788d38d86a5b",
+      "bytes": 303355843
+    },
+    "identity": {
+      "task": "374b5667dabe471d8eebf82528917414",
+      "key": "identity-baseline-inputs",
+      "sha256": "71251b9da23ca0b118266664cfe9b434275704f671a1e8d591de9e3ccbb756f7",
+      "bytes": 551438
+    },
+    "checkpoints": {
+      "1337": {
+        "task": "166327b707434299bc0b09e09cb93b6f",
+        "key": "identity-training",
+        "sha256": "214c138cb0c5c92873fb98d04ea4380a6f1c9bc712eb75d1bd76ef0f8f938b94",
+        "bytes": 126828206
+      },
+      "2027": {
+        "task": "ab40ed422d2e485c9c638d83b20a11c5",
+        "key": "identity-training",
+        "sha256": "3e08f7ecc7cc790a976664074b3697f2c5c2a9b5ce94f920b3f138ca5192109a",
+        "bytes": 126692139
+      },
+      "3407": {
+        "task": "2a656949ec7c4b799a934aa2d47df3d2",
+        "key": "identity-training",
+        "sha256": "4d1c491a622547f7c350ecf0e912e32348fbd4fd7ef2273df099ade5b7c687d8",
+        "bytes": 123224521
+      }
+    },
+    "ci_sha256": "323904b83484305915c93384f89aee19b461dc1e1e7441e771716564d1ddf0ea"
+  },
+  "batches": [
+    {
+      "method": "single_vehicle",
+      "task": "5ceda8bf3ca444d88aed446db37414ec",
+      "groups": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "created",
+      "source_sha256": "11ea85347fd0ed3f99bc4fd7784821431d659e2805de680531ccc2f85b7d1c33"
+    },
+    {
+      "method": "single_vehicle",
+      "task": "7c6288e7f19843be8642e33203bbe887",
+      "groups": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "status": "created",
+      "source_sha256": "5c7675144e143763d182bd9cb7bc3931bdb03ae06642ed19225656b7eba4dd25"
+    },
+    {
+      "method": "single_remote",
+      "task": "18d0449a43ed411ab3d5a3f9f77e5f80",
+      "groups": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "created",
+      "source_sha256": "0c8dc204410799dbf4d71f36eb8ae70dd5a3db8eb15e12eb691871bae2175c2e"
+    },
+    {
+      "method": "single_remote",
+      "task": "57bfdab6d38e4b74920fb647de88930e",
+      "groups": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "status": "created",
+      "source_sha256": "f22cd04c1ec48521d8698c7c8ec76799cc5d717493bb70056d75d73d74ce67cd"
+    }
+  ],
+  "input_readback_sha256": "95b574856bd6f32d3e8b8fffccac6bbb8f3cd4f7bb2c1e1c79b2184a7592753a",
+  "identity_checkpoint_readback_sha256": "65b69da38cb445840379e61c5131506d026f53c7ccb60497742862669d8fdcf2",
+  "checkpoint_selection_certified": false
+}

@@ -1,0 +1,120 @@
+{
+  "at": "2026-10-30T10:36:51.982224+08:00",
+  "read_only": true,
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.18",
+      "register_time": "2026-10-20 02:07:46.009282+00:00",
+      "last_activity_time": "2026-10-30 02:36:44.034309+00:00",
+      "last_report_time": "2026-10-30 02:36:44.034309+00:00",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 156371000,
+        "last_iteration": 46
+      },
+      "project": {
+        "id": "df9df3883e1748f0b504c41b3d867200",
+        "name": "SelfDetection"
+      },
+      "queue": {
+        "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+        "name": "GPU8-A100",
+        "next_task": {
+          "id": "fdd46a65496440d592918546c23cd2c3",
+          "name": "ebike-fisheye-det-960-non-matmul-20261027"
+        },
+        "num_tasks": 1
+      },
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "next_task": {
+            "id": "fdd46a65496440d592918546c23cd2c3",
+            "name": "ebike-fisheye-det-960-non-matmul-20261027"
+          },
+          "num_tasks": 1
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu0,1,2,3,4,5,6,7"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.18",
+      "register_time": "2026-10-20 05:05:07.042822+00:00",
+      "last_activity_time": "2026-10-30 02:36:33.601423+00:00",
+      "last_report_time": "2026-10-30 02:36:33.601423+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu0,1,2,3"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.18",
+      "register_time": "2026-10-20 05:05:17.940674+00:00",
+      "last_activity_time": "2026-10-30 02:36:46.413845+00:00",
+      "last_report_time": "2026-10-30 02:36:46.413845+00:00",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 244576000,
+        "last_iteration": 57
+      },
+      "project": {
+        "id": "4da31558a23c4e3e919928a1c7e9fb89",
+        "name": "VehicleKeypointDet"
+      },
+      "queue": {
+        "id": "9350f33af13a448da8339eb7bea52fdf",
+        "name": "GPU4-A100",
+        "num_tasks": 0
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu4,5,6,7"
+    }
+  ],
+  "task_mutations": 0
+}

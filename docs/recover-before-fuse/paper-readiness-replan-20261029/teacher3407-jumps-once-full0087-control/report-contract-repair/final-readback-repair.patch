@@ -1,0 +1,42 @@
+--- preserved/independent_readback.py
++++ prepared/independent_readback.py
+@@ -14,7 +14,7 @@
+ BASE=Path('/Volumes/Data/test/recover-before-fuse')
+ ARCHIVE_SHA='74e32853cf9510d958461b2793e19df98881b9daf261d961843b0d78f4799c36'
+ DB_SHA='6fa8f386718155f26b7f5e1605633bd9f62cd7cd851285bbdc90830921ec04f9'
+-ENTRY_SHA='9312fbd6c9500746e2dedb24c546be9e3ec339525bfae2efe3884a2e461214b2'
++ENTRY_SHA='81e6420286945664bba9f841147c6fa96de86f12445455c0354097145d0bedae'
+ REFERENCE=BASE/'teacher3407-full0087-reference-complete-observation-20261028T0935/readback/output/independent-targets.json'
+ REFERENCE_SHA='e9da0d0696c9034ab5cbb06883f5e19c7ce3d8821a1e89c54e9a3aa17a514de3'
+ 
+@@ -39,7 +39,7 @@
+     assert not list(out.glob('*failure.json'))
+     entry=Path(__file__).with_name('compare_once.py');assert sha(entry)==ENTRY_SHA
+     attempt=read(out/'attempt.json');assert attempt['entry_SHA']==ENTRY_SHA
+-    assert attempt['scope']=='first local full0087 two-phase paired structural-parser qualification'
++    assert attempt['scope']=='approved once local full0087 report-contract-repair paired qualification'
+     assert attempt['expected_events']==20 and attempt['expected_labels_per_phase']==17307
+     assert attempt['semantic_ATOL_RTOL']==[1e-8,1e-8]
+     assert not attempt['source_publication'] and not attempt['remote_execution']
+@@ -80,8 +80,11 @@
+             assert sha(path)==r['per_label_digest_sha256']
+             assert r['mode']==arm and r['phase']==phase
+             assert r['events']==20 and r['labels']==17307
+-            assert {k:v for k,v in r['frozen_result'].items() if k!='elapsed_seconds'}=={
+-                k:v for k,v in historical[phase].items() if k!='elapsed_seconds'}
++            before=read(out/(arm+'-'+phase+'-returned-before-summary-check.json'))
++            assert before['frozen_result']==r['frozen_result'] and before['full_original_oracle_returned']
++            assert before['timings']==r['timings'] and before['structural']==r['structural']
++            assert {k:v for k,v in r['frozen_result'].items() if k not in ['elapsed_seconds','max_abs_error']}=={
++                k:v for k,v in historical[phase].items() if k not in ['elapsed_seconds','max_abs_error']}
+             assert r['frozen_result']['atol']==r['frozen_result']['rtol']==1e-8
+             assert r['timing_rows_are_inclusive_and_must_not_be_added']
+             t=r['structural']['trees'];assert t['tree_verifications_started']==t['tree_verifications_completed']
+@@ -89,6 +92,7 @@
+             assert p['original_assert_count']==p['candidate_assert_count']==12
+             assert not r['full46_qualified'] and not r['running_tasks_modified']
+         assert a['structural']==b['structural']
++        assert {k:v for k,v in a['frozen_result'].items() if k!='elapsed_seconds'}=={k:v for k,v in b['frozen_result'].items() if k!='elapsed_seconds'}
+         v=complete['phases'][phase]
+         assert v['digest_SHA']==sha(paths[0])==sha(paths[1])
+         assert v['baseline_wall_seconds']==a['wall_seconds'] and v['candidate_wall_seconds']==b['wall_seconds']

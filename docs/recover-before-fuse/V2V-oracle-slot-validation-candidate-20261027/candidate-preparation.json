@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-27T05:01:21.727299+08:00",
+  "qualified_query_cache_source": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-fresh-state-query-cache-candidate-20261027/oracle_query_cache_candidate.py",
+  "qualified_query_cache_SHA256": "323d158666c892b70e469ab3d897539e6a4638efa991373b39924349b3910865",
+  "candidate_source": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-oracle-slot-validation-candidate-20261027/oracle_query_cache_slot_sets_candidate.py",
+  "candidate_SHA256": "d9fd9d788db8bb3effe498a4d198d77d75a90a4b233b8a1209a96727b68c7060",
+  "changed_methods": [
+    "Kernel.groups"
+  ],
+  "all_top_level_numeric_functions_and_verify_database_AST_identical": true,
+  "all_other_Kernel_methods_including_outputs_AST_identical": true,
+  "operation": "Per-call root_slots set checks each original (source_id,frame_id) for duplicate membership; groups and labels data/ordering remain original. For admitted JSON int source_id and string frame_id this is the same equality predicate as original all scan. Full histories and independent fresh_history reconstruction remain unchanged.",
+  "original_active_source_or_manifest_modified": false,
+  "real_database_control_executed": false,
+  "full_sequence_qualified": false,
+  "producer_retry_executed": false,
+  "ATOL_RTOL": [
+    1e-08,
+    1e-08
+  ],
+  "cache_limits_unchanged": 65536,
+  "GC_policy_unchanged": true
+}

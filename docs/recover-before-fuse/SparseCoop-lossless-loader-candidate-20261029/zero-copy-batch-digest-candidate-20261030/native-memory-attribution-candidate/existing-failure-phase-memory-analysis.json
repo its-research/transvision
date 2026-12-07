@@ -1,0 +1,73 @@
+{
+  "kind": "SparseCoop_failed_native_phase_memory_correlation_v1",
+  "at": "2026-10-30T17:09:53.264614+08:00",
+  "source_task": "1ca6bdac80bf4ba5acd18b04e173d1ae",
+  "phase_samples": {
+    "before_first_loader": {
+      "samples": 98,
+      "first_at": "2026-10-30T08:12:15.060899+00:00",
+      "last_at": "2026-10-30T08:15:29.787399+00:00",
+      "min_host_MemAvailable_bytes": 40731922432,
+      "min_host_SwapFree_bytes": 7049621504,
+      "max_task_memory_current_bytes": 23553277952,
+      "max_task_oom_kill_counter": 0
+    },
+    "loader_prefetch_until_first_verified_batch": {
+      "samples": 12,
+      "first_at": "2026-10-30T08:15:31.799928+00:00",
+      "last_at": "2026-10-30T08:16:08.199285+00:00",
+      "min_host_MemAvailable_bytes": 7118184448,
+      "min_host_SwapFree_bytes": 7041126400,
+      "max_task_memory_current_bytes": 50377773056,
+      "max_task_oom_kill_counter": 0
+    },
+    "first_verified_batch_until_all8verified": {
+      "samples": 36,
+      "first_at": "2026-10-30T08:16:11.242927+00:00",
+      "last_at": "2026-10-30T08:17:55.594945+00:00",
+      "min_host_MemAvailable_bytes": 1073344512,
+      "min_host_SwapFree_bytes": 1528233984,
+      "max_task_memory_current_bytes": 55472652288,
+      "max_task_oom_kill_counter": 0
+    },
+    "after_all8first_batches_until_terminal": {
+      "samples": 36,
+      "first_at": "2026-10-30T08:17:57.672872+00:00",
+      "last_at": "2026-10-30T08:19:23.256466+00:00",
+      "min_host_MemAvailable_bytes": 160657408,
+      "min_host_SwapFree_bytes": 0,
+      "max_task_memory_current_bytes": 56552763392,
+      "max_task_oom_kill_counter": 1
+    }
+  },
+  "all8first_batches_verified_at_UTC": "2026-10-30T08:17:56.575709+00:00",
+  "first_task_cgroup_oom_kill_sample_UTC": "2026-10-30T08:18:45.821663+00:00",
+  "root_failure_from_TorchElastic": {
+    "rank": 1,
+    "pid": 295,
+    "signal": "SIGKILL"
+  },
+  "exact_OOM_victim_PID_confirmed": false,
+  "unique_memory_PSS_USS_measured": false,
+  "phase_forward_backward_optimizer_location_known": false,
+  "RSS_is_not_unique_memory": true,
+  "new_runtime_attempt_started": false,
+  "OOM_fixed": false,
+  "sources": {
+    "memory-watch.jsonl": {
+      "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-original8rank-native-collection-20261030T1623/memory-watch.jsonl",
+      "bytes": 2964578,
+      "sha256": "838b1cbdad2ff419dd08cc4fa4df669da81fc93fd1b1802bbebb77a0a812c7e8"
+    },
+    "partial-or-complete-rank-reports.tar.gz": {
+      "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-original8rank-native-collection-20261030T1623/partial-or-complete-rank-reports.tar.gz",
+      "bytes": 4153,
+      "sha256": "10cb80b2f11ce22c477711aba2f7d37825c5627f1d513bfde329bb6de19684b6"
+    },
+    "terminal-console-observation.json": {
+      "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-original8rank-native-collection-20261030T1623/terminal-console-observation.json",
+      "bytes": 55865,
+      "sha256": "8fc1c18a9cb428480b2dafd6b0da74ec2c4c6026d96355c847b3686441baeceb"
+    }
+  }
+}

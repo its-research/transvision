@@ -21,6 +21,8 @@ TREE_SHA = '24be6bf660cbecadc3102320e18e5b12ff06063b050e4dfc44307d4defeea8a8'
 ATOL = RTOL = 1e-8
 EPS = 2.220446049250313e-16
 SCHEMA = 'persistent_exclusive_event_boundary_recovery_off_v1'
+TEACHER_SCHEMA = 'persistent_exclusive_recovery_off_allocation_teacher_v1'
+WITNESSED_TEACHER_SCHEMA = 'persistent_exclusive_recovery_off_teacher_raw_probe_witness_v1'
 RECIPE = 'history_restriction_intersect_prefix_minus_retained_v1'
 
 
@@ -85,9 +87,9 @@ class ComponentContext:
                     clauses=self.clauses, cartesian_product_materialized=False)
 
 
-def _load(db):
+def _load(db, expected_schema):
     meta = {k: json.loads(v) for k, v in db.execute('SELECT k,v FROM meta')}
-    assert meta['schema'] == SCHEMA
+    assert expected_schema in (SCHEMA, TEACHER_SCHEMA, WITNESSED_TEACHER_SCHEMA) and meta['schema'] == expected_schema
     assert meta['state']['revision'] == 0, 'mutable raw factor histories require a separate oracle'
     config = meta['config']
     assert config['recovery_off_version'] == config['residual_partition_version'] == 1
@@ -123,14 +125,14 @@ def _load(db):
     return meta, catalogs, members, trees
 
 
-def replay_contexts(db):
+def replay_contexts(db, *, expected_schema=SCHEMA):
     """Yield (ordinal, prediction, audit, contexts) with derived history support.
 
     The caller must bind the database bytes. Iterating to exhaustion validates
     the entire immutable chain, causal component lineage and final ownership.
     Per-event region/mass validation is provided separately by verify_database.
     """
-    meta, catalogs, members, trees = _load(db)
+    meta, catalogs, members, trees = _load(db, expected_schema)
     count = db.execute('SELECT count(*) FROM observations').fetchone()[0]
     assert [i for i, in db.execute('SELECT i FROM observations ORDER BY i')] == list(range(count))
     edges = defaultdict(list)
@@ -154,7 +156,7 @@ def replay_contexts(db):
     for ordinal, event_id, pb, ab in db.execute('SELECT ordinal,event_id,prediction,audit FROM events ORDER BY ordinal'):
         p, a = json.loads(pb), json.loads(ab)
         assert ordinal == events and event_id == a['event_id'] and a['sequence_id'] == meta['sequence_id']
-        assert a['kind'] == SCHEMA and a['configuration_sha256'] == digest(meta['config'])
+        assert a['kind'] == expected_schema and a['configuration_sha256'] == digest(meta['config'])
         assert p['previous_commit_sha256'] == previous_prediction and a['previous_audit_sha256'] == previous_audit
         assert digest({k: v for k, v in p.items() if k != 'commit_sha256'}) == p['commit_sha256'] == a['prediction_sha256']
         previous_prediction, previous_audit = p['commit_sha256'], digest(a)
@@ -350,7 +352,8 @@ def verify_regions(ctx, width):
     return dict(max_abs_error=maximum, references=references, retained=retained, upper=upper, eta=eta, active=bool(active))
 
 
-def verify_database(path, expected_sha, progress=lambda v: None):
+def verify_database(path, expected_sha, progress=lambda v: None, *,
+                    expected_schema=SCHEMA, event_witness=None):
     path = Path(path)
     assert sha(path) == expected_sha
     started = time.monotonic()
@@ -361,7 +364,7 @@ def verify_database(path, expected_sha, progress=lambda v: None):
         config, state = meta['config'], meta['config']['state']
         events = components = restriction_clauses = 0
         maximum = 0.
-        for ordinal, prediction, a, contexts in replay_contexts(db):
+        for ordinal, prediction, a, contexts in replay_contexts(db, expected_schema=expected_schema):
             assert a['recovery_enabled'] is False and a['recovery_policy'] == 'prune_to_previous_commit_active_union_output'
             assert a['historical_raw_evidence_preserved'] is True and a['original_model_risk_certified'] is False
             assert a['partition_bound_scope'] == 'current_irreversibly_pruned_support'
@@ -389,6 +392,8 @@ def verify_database(path, expected_sha, progress=lambda v: None):
                                ('weighted_truncation_risk_upper', weighted_eta), ('product_omitted_mass_upper', omitted)]:
                 assert a[key] == 1., 'restricted risk was promoted to original-model risk'
                 maximum = max(maximum, close(a['restricted_support_'+key], value))
+            if event_witness is not None:
+                event_witness(ordinal, prediction, a, contexts)
             components += len(contexts)
             restriction_clauses += sum(len(c.clauses) for c in contexts)
             events += 1

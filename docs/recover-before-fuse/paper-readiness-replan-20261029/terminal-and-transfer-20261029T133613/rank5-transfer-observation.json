@@ -1,0 +1,71 @@
+{
+  "at": "2026-10-29T13:36:13.764207+08:00",
+  "kind": "bounded_existing_source_transfer_observation",
+  "state": "source_transfer_running",
+  "rank": 5,
+  "sequences": [
+    "0008",
+    "0041",
+    "0057",
+    "0094"
+  ],
+  "selected_original_bytes": 53308381058,
+  "actual_start": {
+    "at": "2026-10-29T11:36:02.300734+08:00",
+    "PID": 59759,
+    "rank": 5,
+    "numeric_execution": false
+  },
+  "wall_seconds": 7211.463473,
+  "latest_stream_progress": {
+    "phase": "original_archive_stream",
+    "compressed_bytes": 38523764763,
+    "expected_archive_bytes": 50298166260,
+    "verified_file_members": 37,
+    "wall_seconds": 7182.176021574007,
+    "numeric_use_admitted": false,
+    "observed_at": 1793252146.1679082
+  },
+  "progress_observation_BJT": "2026-10-29T13:35:46.167908+08:00",
+  "source_reader_session": 32744,
+  "source_child_PID": 59748,
+  "local_SSH_process_readonly": "59759 59748 02:00:11   1:16.93 ssh",
+  "local_SSH_ps_returncode": 0,
+  "numeric_execution": false,
+  "source_complete": false,
+  "numeric_use_admitted": false,
+  "current_rank_once_grant_consumed": true,
+  "remaining_unconsumed_ranks": [
+    3,
+    7,
+    4,
+    2
+  ],
+  "authorization": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/direct-human-five-batch-source-read-once-authorization.json",
+    "bytes": 2169,
+    "sha256": "d74011bae5a55c17cec71b1536bec6fff30402e473b3f58ed389427b86f93adf"
+  },
+  "launch": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/advance-launch-20261029T113601.json",
+    "bytes": 271,
+    "sha256": "0063bb153eb879eb0d4a10abb7d30a95c2712a12e60089c7c769a574a3d8b1ae"
+  },
+  "actual_start_record": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/actual-start.json",
+    "bytes": 106,
+    "sha256": "a5b37bf21138c44468afe1e635a0f3a8c79095fb4e600af6686ef520ab07d375"
+  },
+  "resource_admission": {
+    "path": "/Volumes/Data/test/recover-before-fuse/teacher1337-remaining23-rank5-source-once-20261028/resource-admission.json",
+    "bytes": 376,
+    "sha256": "8078e3880b333e088c6a05460c403f6dd75d4f85c4c4cbea02094f6b75a82029"
+  },
+  "progress_log_bytes_read": 56438,
+  "progress_log_SHA_at_observation": "893c3978af143b37ab44a5dbfa1a0ae8a4db28e0f2af8870a0bdbded1e60348e",
+  "terminal_receipts_present": {},
+  "ETA": null,
+  "next": "preserve currentstream; only after fullarchive and selectedfiles SHA and success receipt may original sequential controller advance another once-authorizedrank",
+  "source_data_deleted": false,
+  "other_jobs_changed": false
+}

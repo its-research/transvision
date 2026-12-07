@@ -1,0 +1,92 @@
+{
+  "observed_utc": "2026-11-09T05:49:19.890278+00:00",
+  "complete": true,
+  "events": 20,
+  "candidates": 15160,
+  "factors": 436,
+  "semantic_tolerance": 1e-08,
+  "factor_tolerance": 0.0001,
+  "complete_pair_sha256": "172673fd60824027f0fabb245615ed80d003a0c9ffaddd2261754e9bece361b1",
+  "full_file_readback": {
+    "baseline": {
+      "seal_sha256": "d548e20ed45a97351690e208ef9316780042380f6fb242ed8deca2a5aa3012e6",
+      "files": {
+        "arm-result.json": {
+          "bytes": 10909,
+          "sha256": "654647bf937340b0a330c77b9c7ede88098a97fca69e07214aefef0a8d2c4571"
+        },
+        "complete-candidates.jsonl": {
+          "bytes": 94847227,
+          "sha256": "c326c198b9bd5019909c9620a34e4a501fbdd756a3589a5dd846eff95d5c967a"
+        },
+        "outer-cost.json": {
+          "bytes": 990,
+          "sha256": "ea163983cd4c552ef689d3c2041bdb7957b5b78d200e650165c1a1cff68b8b36"
+        }
+      },
+      "terminal": {
+        "mode": "baseline",
+        "exit_code": 0,
+        "fresh_process": true,
+        "child_joined": true,
+        "process_identity": "1:6:1138030066514124",
+        "started": "2026-11-09T05:34:59.017767+00:00",
+        "finished": "2026-11-09T05:42:08.006770+00:00",
+        "wall_seconds": 428.989015899,
+        "CPU_time_not_inferred_from_wall": true,
+        "automatic_retry": false,
+        "stop_or_restart_signal_sent": false
+      }
+    },
+    "candidate8": {
+      "seal_sha256": "f1833d544923b9b0049a63b438ed716f81447bb74266f7f54280ff1a7b602389",
+      "files": {
+        "arm-result.json": {
+          "bytes": 205044,
+          "sha256": "687e7227af3ce3b3c6edfd9f32508f9ca10735a5fcbace49c7743f27c1b2a3ce"
+        },
+        "complete-candidates.jsonl": {
+          "bytes": 94847227,
+          "sha256": "c326c198b9bd5019909c9620a34e4a501fbdd756a3589a5dd846eff95d5c967a"
+        },
+        "outer-cost.json": {
+          "bytes": 1018,
+          "sha256": "b7eda0747db81800f0ce54208b4bc3aba0651a0e9163ffa3e64268e410cf2cce"
+        }
+      },
+      "terminal": {
+        "mode": "candidate8",
+        "exit_code": 0,
+        "fresh_process": true,
+        "child_joined": true,
+        "process_identity": "1:28:1138459117174196",
+        "started": "2026-11-09T05:42:08.068420+00:00",
+        "finished": "2026-11-09T05:48:44.406528+00:00",
+        "wall_seconds": 396.338121431,
+        "CPU_time_not_inferred_from_wall": true,
+        "automatic_retry": false,
+        "stop_or_restart_signal_sent": false
+      }
+    }
+  },
+  "baseline_wall_seconds": 428.989015899,
+  "candidate_wall_seconds": 396.338121431,
+  "wall_reduction_percent": 7.611125986425538,
+  "baseline_total_CPU_seconds": 463.819053,
+  "candidate_total_CPU_seconds": 487.257399,
+  "baseline_average_logical_CPU_equivalent": 1.0816821016386013,
+  "candidate_average_logical_CPU_equivalent": 1.230007561455227,
+  "worker_observation": {
+    "qualified_windows": 75,
+    "observed_wall_seconds": 376.6774322951678,
+    "worker_CPU_seconds": 257.4,
+    "average_worker_CPU_equivalent": 0.6833433010085378,
+    "relative_to_eight_logical_CPUs_percent": 8.541791262606722,
+    "max_window_worker_CPU_equivalent": 1.204530811112256,
+    "discarded_samples": 0,
+    "errors": []
+  },
+  "all_numeric_reports_and_full_ordered_stream_equal": true,
+  "formal_paper_performance_evidence": false,
+  "sequence0094_restarted": false
+}

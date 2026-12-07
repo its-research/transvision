@@ -1,0 +1,42 @@
+
+\subsection{Later output differences do not isolate a recovery effect}
+The absence of an event-3 output difference does not imply that the two runs remain identical later. In the same sequence 0002 diagnostic, event 4 merges components 38 and 39 into component 40. The main and recovery-off traces then emit 34 and 38 predictions, respectively, and two common track payloads differ in mean, covariance, and score (Fig.~\ref{fig:fixed0002-delayed-output-guards}). Independent recursive-SQL checks bind each selected class to its committed event 3 projection. However, the main run's component 38 history also differs. The recorded class-membership checks are not a same-prestate intervention, a counterfactual replay, or a posterior computation. The observed delayed difference therefore does not identify an isolated component 39 recovery effect or establish GT tracking-quality benefit. The earlier byte-identical event 3 result remains a negative current-output example.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.94\textwidth]{figures/fixed0002-delayed-output-and-history-guards.pdf}
+\caption{A fixed delayed-output observation in SPD train sequence 0002, seed 3407.
+At event 3, the main and recovery-off runs select different C 39 history classes,
+yet all 28 emitted predictions are byte-identical. At event 4, C 38 and C 39 merge
+into C 40: the main run emits 34 predictions and recovery-off emits 38, with two
+common track payloads differing in mean, covariance and score. Stored integer
+root paths, original hashes and committed event bytes were independently checked
+using recursive SQL. Each event 4 class preserves its own event 3 C 39 projection;
+the main run also changes its selected C 38 history. Panel B evaluates only the
+historical-support membership of these two recorded classes. Either original
+off-history clause excludes the recorded main class; singly removing one clause
+does not admit it. These cells are not counterfactual replay or posterior results.
+Cumulative factor commitments match over events 0--5 and no old-row rescore is
+logged. This observational, failure-prefix comparison does not identify an
+isolated C 39 causal effect, evaluate GT quality or establish a same-resource
+advantage or complete F/H acceptance.}
+\label{fig:fixed0002-delayed-output-guards}
+
+\end{figure*}
+
+\subsection{A complete source chain with a zero-improvement teacher label}
+A separate qualified SPD training source (seed 1337, sequence 0080, event 10) links a restored historical class to a final committed output root. Component 41 has 188 nodes; its final root 667 projects to 175 prior nodes that were covered only by an unresolved depth 33 region at event 9 and were not among that event's three explicit classes. Event 9 itself contained a merge, whereas event 10 does not merge the component and preserves those 175 members. Source tracing accounts for 33 stored prefix nodes,142 reconstructed historical nodes, and 13 new nodes (Fig.~\ref{fig:0080-recorded-recovery-source}).
+
+The first four selected proposals spend 13,13,13, and 155 search steps, respectively. The fourth reconstruction materializes the final root 667. The remaining 62 selected refinements also belong to component 41: all 66 recorded selections together consume the original shared 256-step budget. The selected fourth-proposal probe's model bound remains 1.0 before and after expansion, with teacher target 0.0. This target is a model-improvement label, not a true-identity risk label.
+
+An independently executed original 66-step baseline verifies all 396 candidate records, each with 18 features and its target, together with all seven components' final action roots under the original absolute and relative tolerances of$10^{-8}$. The maximum absolute discrepancy is$4.44\times 10^{-16}$. The original action-search budget remains 4096; all final roots in this case are resolved with zero additional charged action-search steps. The factor qualification is inherited from the existing complete sequence report at$10^{-4}$; it was not recomputed by this local baseline. Reconstructed history costs remain charged. The source snapshots begin after append/partition/activation and proposal preparation, rather than at a complete online event 9 checkpoint.
+
+These results qualify the recorded source reconstruction and the local numerical baseline. They do not include a recovery-disabled same-prestate control, conditional 9D state replay, model inference, GT adjudication, or an isolated same-resource measurement. A search-promotion control must retain the common legal action domain, allow late action recovery, and charge its reconstruction costs; it has not been executed. No full-sequence, accuracy, or causal recovery advantage follows from this case.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.94\textwidth]{figures/0080-recorded-recovery-source-and-cost.pdf}
+\caption{Recorded source reconstruction for SPD train sequence 0080, seed 1337, event 10, component 41. The final class was previously represented only by an unresolved depth 33 region and was not one of the three explicit event 9 classes. The fourth proposal reconstructs 142 historical nodes and 13 newly appended nodes, materializing output root 667. The first four proposals consume 194 search steps; the remaining 62 refinements also belong to component 41, using the original 256-step shared budget. The selected probe model bound remains 1.0 and its teacher target is 0.0. This provenance view does not establish an isolated recovery-off effect, physical correctness, or a GT quality improvement.}
+\label{fig:0080-recorded-recovery-source}
+\end{figure*}
+

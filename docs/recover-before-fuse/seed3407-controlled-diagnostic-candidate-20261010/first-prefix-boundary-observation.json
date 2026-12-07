@@ -1,0 +1,163 @@
+{
+  "checked_at": "2026-10-11T01:57:29.459512+00:00",
+  "tasks": [
+    {
+      "id": "4b153c2d129e4ea1bf2fd78f8e528623",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      },
+      "last_update": "2026-10-11 01:57:20.160000+00:00"
+    }
+  ],
+  "logs": {
+    "events": [
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "4b153c2d129e4ea1bf2fd78f8e528623",
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 105.15629205107689, \"process_cpu_seconds\": 4238.876173383, \"peak_rss_kib\": 1250304, \"pid\": 624, \"sequence_id\": \"0000\", \"event_index\": 88, \"event_id\": \"original-paired-train-v1:0000:000101\", \"frame_id\": \"000101\", \"deliveries\": 1}\n{\"completed\": 89, \"context\": {\"events_sha256\": \"9a3acf92390fa87868d82263f75bb83be68e80106b9703ecf82f4dae148fe947\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-0/0000\", \"sequence_ids\": [\"0000\"]}, \"elapsed_seconds\": 4060.539977210108, \"estimated_finish_utc\": \"2026-10-11T02:25:24.492725+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 1703.6566588887945, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"624:1791679760296049349\", \"progress_percent\": 85.57692307692308, \"recent_units_per_second\": 0.008804590949554185, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.021918267151540174, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 624, \"sequence_id\": \"0000\", \"event_index\": 89, \"event_id\": \"original-paired-train-v1:0000:000102\", \"frame_id\": \"000102\", \"deliveries\": 2}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 97.0971372439526, \"process_cpu_seconds\": 4239.860456182, \"peak_rss_kib\": 1222232, \"pid\": 626, \"sequence_id\": \"0002\", \"event_index\": 80, \"event_id\": \"original-paired-train-v1:0002:000496\", \"frame_id\": \"000496\", \"deliveries\": 1}\n{\"completed\": 81, \"context\": {\"events_sha256\": \"5765011118d1ddb92fb5f3ddd20d9bd24a88475a663941d7f712e723be110107\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 4062.8852438312024, \"estimated_finish_utc\": \"2026-10-11T02:34:37.531134+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 2255.33167330424, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"626:1791679759314183822\", \"progress_percent\": 77.88461538461539, \"recent_units_per_second\": 0.010198056575112597, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.019936570968373934, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 626, \"sequence_id\": \"0002\", \"event_index\": 81, \"event_id\": \"original-paired-train-v1:0002:000497\", \"frame_id\": \"000497\", \"deliveries\": 2}\n",
+        "timestamp": 1791683823655,
+        "model_event": false,
+        "@timestamp": "2026-10-11T01:57:03.649Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "4b153c2d129e4ea1bf2fd78f8e528623",
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 66.36959756305441, \"process_cpu_seconds\": 4195.400726306, \"peak_rss_kib\": 1206632, \"pid\": 627, \"sequence_id\": \"0004\", \"event_index\": 74, \"event_id\": \"original-paired-train-v1:0004:001160\", \"frame_id\": \"001160\", \"deliveries\": 1}\n{\"completed\": 75, \"context\": {\"events_sha256\": \"299bee4555c9bc2a0ac56834af965f441553453b6086612e2155998c59b58169\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-3/0004\", \"sequence_ids\": [\"0004\"]}, \"elapsed_seconds\": 4019.4679363160394, \"estimated_finish_utc\": \"2026-10-11T03:13:15.290462+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 4617.233013045043, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"627:1791679758589478948\", \"progress_percent\": 72.11538461538461, \"recent_units_per_second\": 0.006280817952671321, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.01865918603862274, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 627, \"sequence_id\": \"0004\", \"event_index\": 75, \"event_id\": \"original-paired-train-v1:0004:001161\", \"frame_id\": \"001161\", \"deliveries\": 2}\n",
+        "timestamp": 1791683778505,
+        "model_event": false,
+        "@timestamp": "2026-10-11T01:56:18.502Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "4b153c2d129e4ea1bf2fd78f8e528623",
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 109.89932414609939, \"process_cpu_seconds\": 4142.738511979, \"peak_rss_kib\": 1221400, \"pid\": 626, \"sequence_id\": \"0002\", \"event_index\": 79, \"event_id\": \"original-paired-train-v1:0002:000495\", \"frame_id\": \"000495\", \"deliveries\": 2}\n{\"completed\": 80, \"context\": {\"events_sha256\": \"5765011118d1ddb92fb5f3ddd20d9bd24a88475a663941d7f712e723be110107\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 3965.7876576432027, \"estimated_finish_utc\": \"2026-10-11T02:35:51.890546+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 2426.78867046535, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"626:1791679759314183822\", \"progress_percent\": 76.92307692307692, \"recent_units_per_second\": 0.00988961267706836, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.0201725374392694, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 626, \"sequence_id\": \"0002\", \"event_index\": 80, \"event_id\": \"original-paired-train-v1:0002:000496\", \"frame_id\": \"000496\", \"deliveries\": 1}\n",
+        "timestamp": 1791683728322,
+        "model_event": false,
+        "@timestamp": "2026-10-11T01:55:28.319Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "4b153c2d129e4ea1bf2fd78f8e528623",
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 75.30144773516804, \"process_cpu_seconds\": 4131.061853868, \"peak_rss_kib\": 1218900, \"pid\": 625, \"sequence_id\": \"0001\", \"event_index\": 102, \"event_id\": \"original-paired-train-v1:0001:000320\", \"frame_id\": \"000320\", \"deliveries\": 2}\n{\"completed\": 103, \"context\": {\"events_sha256\": \"4376df68a9f9cf4a362219117cda2317d994174462b4c471ca9a78cb238ba591\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-1/0001\", \"sequence_ids\": [\"0001\"]}, \"elapsed_seconds\": 3951.8450157297775, \"estimated_finish_utc\": \"2026-10-11T01:56:27.112801+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 73.33117065097517, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"625:1791679761936585642\", \"progress_percent\": 99.03846153846153, \"recent_units_per_second\": 0.013636765799902063, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.02606377517084365, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 625, \"sequence_id\": \"0001\", \"event_index\": 103, \"event_id\": \"original-paired-train-v1:0001:000321\", \"frame_id\": \"000321\", \"deliveries\": 1}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 130.7316620219499, \"process_cpu_seconds\": 4133.695810723, \"peak_rss_kib\": 1250304, \"pid\": 624, \"sequence_id\": \"0000\", \"event_index\": 87, \"event_id\": \"original-paired-train-v1:0000:000100\", \"frame_id\": \"000100\", \"deliveries\": 2}\n{\"completed\": 88, \"context\": {\"events_sha256\": \"9a3acf92390fa87868d82263f75bb83be68e80106b9703ecf82f4dae148fe947\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-0/0000\", \"sequence_ids\": [\"0000\"]}, \"elapsed_seconds\": 3955.383162332233, \"estimated_finish_utc\": \"2026-10-11T02:26:52.353188+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 1896.6739383315046, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"624:1791679760296049349\", \"progress_percent\": 84.61538461538461, \"recent_units_per_second\": 0.008435820030339599, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.022248160642953263, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 624, \"sequence_id\": \"0000\", \"event_index\": 88, \"event_id\": \"original-paired-train-v1:0000:000101\", \"frame_id\": \"000101\", \"deliveries\": 1}\n",
+        "timestamp": 1791683718233,
+        "model_event": false,
+        "@timestamp": "2026-10-11T01:55:18.228Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "4b153c2d129e4ea1bf2fd78f8e528623",
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 333.86602946091443, \"process_cpu_seconds\": 4129.026426373, \"peak_rss_kib\": 1206632, \"pid\": 627, \"sequence_id\": \"0004\", \"event_index\": 73, \"event_id\": \"original-paired-train-v1:0004:001159\", \"frame_id\": \"001159\", \"deliveries\": 2}\n{\"completed\": 74, \"context\": {\"events_sha256\": \"299bee4555c9bc2a0ac56834af965f441553453b6086612e2155998c59b58169\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-3/0004\", \"sequence_ids\": [\"0004\"]}, \"elapsed_seconds\": 3953.0977297141217, \"estimated_finish_utc\": \"2026-10-11T03:14:05.147902+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 4733.460661452264, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"627:1791679758589478948\", \"progress_percent\": 71.15384615384616, \"recent_units_per_second\": 0.00633785767869797, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.018719496723738096, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 627, \"sequence_id\": \"0004\", \"event_index\": 74, \"event_id\": \"original-paired-train-v1:0004:001160\", \"frame_id\": \"001160\", \"deliveries\": 1}\n",
+        "timestamp": 1791683713179,
+        "model_event": false,
+        "@timestamp": "2026-10-11T01:55:13.176Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "4b153c2d129e4ea1bf2fd78f8e528623",
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 71.43195974081755, \"process_cpu_seconds\": 4055.748237722, \"peak_rss_kib\": 1218900, \"pid\": 625, \"sequence_id\": \"0001\", \"event_index\": 101, \"event_id\": \"original-paired-train-v1:0001:000319\", \"frame_id\": \"000319\", \"deliveries\": 1}\n{\"completed\": 102, \"context\": {\"events_sha256\": \"4376df68a9f9cf4a362219117cda2317d994174462b4c471ca9a78cb238ba591\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-1/0001\", \"sequence_ids\": [\"0001\"]}, \"elapsed_seconds\": 3876.5430862628855, \"estimated_finish_utc\": \"2026-10-11T01:56:21.108445+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 142.62873857126883, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"625:1791679761936585642\", \"progress_percent\": 98.07692307692308, \"recent_units_per_second\": 0.014022419464928793, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.026312102749857822, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 625, \"sequence_id\": \"0001\", \"event_index\": 102, \"event_id\": \"original-paired-train-v1:0001:000320\", \"frame_id\": \"000320\", \"deliveries\": 2}\n",
+        "timestamp": 1791683642905,
+        "model_event": false,
+        "@timestamp": "2026-10-11T01:54:02.902Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "4b153c2d129e4ea1bf2fd78f8e528623",
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 87.17587996600196, \"process_cpu_seconds\": 4032.810681605, \"peak_rss_kib\": 1221400, \"pid\": 626, \"sequence_id\": \"0002\", \"event_index\": 78, \"event_id\": \"original-paired-train-v1:0002:000494\", \"frame_id\": \"000494\", \"deliveries\": 1}\n{\"completed\": 79, \"context\": {\"events_sha256\": \"5765011118d1ddb92fb5f3ddd20d9bd24a88475a663941d7f712e723be110107\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 3855.8879144708626, \"estimated_finish_utc\": \"2026-10-11T02:31:50.033695+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 2294.8315641920394, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"626:1791679759314183822\", \"progress_percent\": 75.96153846153847, \"recent_units_per_second\": 0.010894045728712103, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.020488147413081907, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 626, \"sequence_id\": \"0002\", \"event_index\": 79, \"event_id\": \"original-paired-train-v1:0002:000495\", \"frame_id\": \"000495\", \"deliveries\": 2}\n",
+        "timestamp": 1791683617815,
+        "model_event": false,
+        "@timestamp": "2026-10-11T01:53:37.815Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "4b153c2d129e4ea1bf2fd78f8e528623",
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 104.84183818334714, \"process_cpu_seconds\": 4002.928942487, \"peak_rss_kib\": 1250304, \"pid\": 624, \"sequence_id\": \"0000\", \"event_index\": 86, \"event_id\": \"original-paired-train-v1:0000:000099\", \"frame_id\": \"000099\", \"deliveries\": 1}\n{\"completed\": 87, \"context\": {\"events_sha256\": \"9a3acf92390fa87868d82263f75bb83be68e80106b9703ecf82f4dae148fe947\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-0/0000\", \"sequence_ids\": [\"0000\"]}, \"elapsed_seconds\": 3824.6510143009946, \"estimated_finish_utc\": \"2026-10-11T02:23:18.781169+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 1813.834067991469, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"624:1791679760296049349\", \"progress_percent\": 83.65384615384616, \"recent_units_per_second\": 0.009372411898087667, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.022747173447902252, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 624, \"sequence_id\": \"0000\", \"event_index\": 87, \"event_id\": \"original-paired-train-v1:0000:000100\", \"frame_id\": \"000100\", \"deliveries\": 2}\n",
+        "timestamp": 1791683587709,
+        "model_event": false,
+        "@timestamp": "2026-10-11T01:53:07.705Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "4b153c2d129e4ea1bf2fd78f8e528623",
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 73.25871421396732, \"process_cpu_seconds\": 3984.300791195, \"peak_rss_kib\": 1218900, \"pid\": 625, \"sequence_id\": \"0001\", \"event_index\": 100, \"event_id\": \"original-paired-train-v1:0001:000318\", \"frame_id\": \"000318\", \"deliveries\": 2}\n{\"completed\": 101, \"context\": {\"events_sha256\": \"4376df68a9f9cf4a362219117cda2317d994174462b4c471ca9a78cb238ba591\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-1/0001\", \"sequence_ids\": [\"0001\"]}, \"elapsed_seconds\": 3805.1106858998537, \"estimated_finish_utc\": \"2026-10-11T01:56:20.674909+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 213.62759734503925, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"625:1791679761936585642\", \"progress_percent\": 97.11538461538461, \"recent_units_per_second\": 0.014043129433106758, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.026543248892670505, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 625, \"sequence_id\": \"0001\", \"event_index\": 101, \"event_id\": \"original-paired-train-v1:0001:000319\", \"frame_id\": \"000319\", \"deliveries\": 1}\n",
+        "timestamp": 1791683567628,
+        "model_event": false,
+        "@timestamp": "2026-10-11T01:52:47.625Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "4b153c2d129e4ea1bf2fd78f8e528623",
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 106.27200087392703, \"process_cpu_seconds\": 3945.606910883, \"peak_rss_kib\": 1221400, \"pid\": 626, \"sequence_id\": \"0002\", \"event_index\": 77, \"event_id\": \"original-paired-train-v1:0002:000493\", \"frame_id\": \"000493\", \"deliveries\": 2}\n{\"completed\": 78, \"context\": {\"events_sha256\": \"5765011118d1ddb92fb5f3ddd20d9bd24a88475a663941d7f712e723be110107\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 3768.711547313258, \"estimated_finish_utc\": \"2026-10-11T02:30:57.782428+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 2329.7566654191664, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"626:1791679759314183822\", \"progress_percent\": 75.0, \"recent_units_per_second\": 0.011159963779016431, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.020696728582373668, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 626, \"sequence_id\": \"0002\", \"event_index\": 78, \"event_id\": \"original-paired-train-v1:0002:000494\", \"frame_id\": \"000494\", \"deliveries\": 1}\n",
+        "timestamp": 1791683532511,
+        "model_event": false,
+        "@timestamp": "2026-10-11T01:52:12.507Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "4b153c2d129e4ea1bf2fd78f8e528623",
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 69.25106812734157, \"process_cpu_seconds\": 3911.021155975, \"peak_rss_kib\": 1218900, \"pid\": 625, \"sequence_id\": \"0001\", \"event_index\": 99, \"event_id\": \"original-paired-train-v1:0001:000317\", \"frame_id\": \"000317\", \"deliveries\": 1}\n{\"completed\": 100, \"context\": {\"events_sha256\": \"4376df68a9f9cf4a362219117cda2317d994174462b4c471ca9a78cb238ba591\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-1/0001\", \"sequence_ids\": [\"0001\"]}, \"elapsed_seconds\": 3731.851503776852, \"estimated_finish_utc\": \"2026-10-11T01:56:08.878691+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 275.0905694173028, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"625:1791679761936585642\", \"progress_percent\": 96.15384615384616, \"recent_units_per_second\": 0.01454066567411891, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.026796350256379213, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 625, \"sequence_id\": \"0001\", \"event_index\": 100, \"event_id\": \"original-paired-train-v1:0001:000318\", \"frame_id\": \"000318\", \"deliveries\": 2}\n",
+        "timestamp": 1791683497340,
+        "model_event": false,
+        "@timestamp": "2026-10-11T01:51:37.337Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "4b153c2d129e4ea1bf2fd78f8e528623",
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "msg": "{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_end\", \"elapsed_seconds\": 120.05122834770009, \"process_cpu_seconds\": 3898.055326811, \"peak_rss_kib\": 1250304, \"pid\": 624, \"sequence_id\": \"0000\", \"event_index\": 85, \"event_id\": \"original-paired-train-v1:0000:000098\", \"frame_id\": \"000098\", \"deliveries\": 2}\n{\"completed\": 86, \"context\": {\"events_sha256\": \"9a3acf92390fa87868d82263f75bb83be68e80106b9703ecf82f4dae148fe947\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-0/0000\", \"sequence_ids\": [\"0000\"]}, \"elapsed_seconds\": 3719.8086454323493, \"estimated_finish_utc\": \"2026-10-11T02:23:57.205731+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 1957.1009917203337, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"624:1791679760296049349\", \"progress_percent\": 82.6923076923077, \"recent_units_per_second\": 0.009197277031768102, \"stage\": \"paper_replay_events\", \"total\": 104, \"units_per_second\": 0.0231194688214948, \"whole_experiment_eta_seconds\": null}\n{\"kind\": \"rbf_event_diagnostic_v1\", \"phase\": \"event_begin\", \"pid\": 624, \"sequence_id\": \"0000\", \"event_index\": 86, \"event_id\": \"original-paired-train-v1:0000:000099\", \"frame_id\": \"000099\", \"deliveries\": 1}\n",
+        "timestamp": 1791683482269,
+        "model_event": false,
+        "@timestamp": "2026-10-11T01:51:22.267Z",
+        "metric": "",
+        "variant": ""
+      }
+    ],
+    "returned": 12,
+    "total": 273
+  }
+}

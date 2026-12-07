@@ -1,0 +1,57 @@
+{
+  "kind": "user_requested_current_progress_readonly_v1",
+  "at": "2026-10-31T15:03:24.330235+08:00",
+  "sequence": "0050",
+  "actual_start": "2026-10-31T14:38:38.688670+08:00",
+  "wall_seconds": 1485.641565,
+  "stage": "independent_original_storage_readback",
+  "stage_start": "2026-10-31T15:00:51.530947+08:00",
+  "stage_wall_seconds": 152.799288,
+  "lossless_compaction_exit": {
+    "at": "2026-10-31T15:00:50.990114+08:00",
+    "exit_code": 0
+  },
+  "CPU_before": {
+    "at": "2026-10-31T15:03:19.306256+08:00",
+    "monotonic": 25597.038676375,
+    "processes": [
+      {
+        "PID": 53786,
+        "PPID": 1,
+        "elapsed": "24:41",
+        "CPU_seconds": 4.07,
+        "state": "Ss"
+      },
+      {
+        "PID": 62731,
+        "PPID": 53786,
+        "elapsed": "02:28",
+        "CPU_seconds": 5.9,
+        "state": "U"
+      }
+    ]
+  },
+  "CPU_after": {
+    "at": "2026-10-31T15:03:24.330199+08:00",
+    "monotonic": 25602.06259775,
+    "processes": [
+      {
+        "PID": 53786,
+        "PPID": 1,
+        "elapsed": "24:46",
+        "CPU_seconds": 4.07,
+        "state": "Ss"
+      },
+      {
+        "PID": 62731,
+        "PPID": 53786,
+        "elapsed": "02:33",
+        "CPU_seconds": 6.0,
+        "state": "U"
+      }
+    ]
+  },
+  "terminal_exists": false,
+  "read_only": true,
+  "numeric_acceptance": false
+}

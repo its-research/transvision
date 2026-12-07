@@ -1,0 +1,43 @@
+{
+  "seed": 1337,
+  "checked_at": "2026-10-21T11:06:36.620049+00:00",
+  "plan_sha256": "6a36e6d7b0efe83af708b76e2147fed7f0a58905249dcfafe99c44754e764c03",
+  "source_frames": 3986,
+  "raw_detections": 235801,
+  "per_sequence_detection_upper_bounds": {
+    "testoutput_CAV_data_2022-03-15-09-54-40_0": 12189,
+    "testoutput_CAV_data_2022-03-15-10-29-43_3": 9508,
+    "testoutput_CAV_data_2022-03-15-10-29-43_4": 11194,
+    "testoutput_CAV_data_2022-03-17-10-50-46_0": 25344,
+    "testoutput_CAV_data_2022-03-17-10-50-46_1": 23040,
+    "testoutput_CAV_data_2022-03-17-11-02-23_1": 39484,
+    "testoutput_CAV_data_2022-03-17-11-02-23_2": 38754,
+    "testoutput_CAV_data_2022-03-17-11-51-42_0": 28288,
+    "testoutput_CAV_data_2022-03-21-09-35-07_7": 48000
+  },
+  "max_single_case_rows_upper_bound": 48000,
+  "raw_rows_all_three_delays_upper_bound": 707403,
+  "numeric_array_bytes_per_row": 2464,
+  "JSON_bytes_per_row_envelope": 936,
+  "uncompressed_numeric_and_score_bytes_envelope": 2405170200,
+  "input_coexistence_bytes": 351881834,
+  "dependency_coexistence_bytes": 544600168,
+  "wheel_archive_sha256": "070fb618b8bc09a711a1b5d54ad4da920651fcdfbe4e3a186e3b9801949ada89",
+  "wheel_unpacked_bytes": 209204189,
+  "output_three_copy_bytes": 7215510600,
+  "teacher_reserve_bytes": 454501766510,
+  "safety_reserve_bytes": 8589934592,
+  "required_free_bytes": 471203693704,
+  "RAM_admission_floor_bytes": 68719476736,
+  "existing_48k_case_RAM_floor_assumption_supported": true,
+  "peak_RAM_or_disk_mathematically_proven": false,
+  "resource_admitted": false,
+  "resource_caps_added": false,
+  "scientific_acceptance": false,
+  "exclusions": [
+    "NPZ/tar/gzip headers and compression overhead",
+    "Receipt/report sizes and distribution metadata",
+    "Remote staging and shared live filesystem consumption"
+  ],
+  "next_requirement": "Fresh complete resource observation and worker physical intersection after predecessors release GPUs; preserve existing teacher reserve, admission floors and caps."
+}

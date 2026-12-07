@@ -1,0 +1,47 @@
+{
+  "kind": "bounded_native_CUDA_checkpoint_parity_candidate_v1",
+  "host": "10.100.35.112",
+  "gpu_uuid": "GPU-68c03b8c-acc3-421c-0e7a-8da0bb9ad3fa",
+  "CPU_affinity": [
+    0
+  ],
+  "CPU_quota_percent": 100,
+  "memory_max_bytes": 2147483648,
+  "memory_swap_max_bytes": 0,
+  "GPU_allocator_limit_bytes": 1073741824,
+  "timeout_seconds": 120,
+  "checkpoints": [
+    {
+      "seed": 1337,
+      "path": "/home/lbin/rbf-independent-native-20261011/seed1337-input-1fbc7d3cef6f/checkpoint-166327b707434299bc0b09e09cb93b6f/training/final/checkpoint.json",
+      "expected": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b"
+    },
+    {
+      "seed": 2027,
+      "path": "/home/lbin/rbf-independent-native-20261011/seed2027-input-282a208a5563/checkpoint-ab40ed422d2e485c9c638d83b20a11c5/training/final/checkpoint.json",
+      "expected": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645"
+    },
+    {
+      "seed": 3407,
+      "path": "/home/lbin/rbf-independent-native-20261011/seed3407-input-1dee2f35c2bf/checkpoint-2a656949ec7c4b799a934aa2d47df3d2/training/final/checkpoint.json",
+      "expected": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3"
+    }
+  ],
+  "script_sha256": "eb3f9b006d6455d18a2f3298f174c57c4c4a463ea72a72e60467e70e4e0fabbd",
+  "atol": 0.0001,
+  "rtol": 0.0001,
+  "approval_pending": false,
+  "source_deployment": false,
+  "uses_existing_frozen_remote_sources": true,
+  "GPU_execution": true,
+  "full_replay": false,
+  "automatic_retry": false,
+  "script_name": "probe_cuda_native_checkpoint_parity_uuid_visibility.py",
+  "physical_GPU_binding": "CUDA_VISIBLE_DEVICES=exact_UUID_before_Torch_import; system_UUID_match; exactly_one_visible_device",
+  "prior_failure_preserved": true,
+  "explicit_user_authority": {
+    "answer": "批准修正 UUID 后重跑一次",
+    "question_item_id": "call_BdvO94jU6tcGGdVN8SO9iK9F",
+    "recorded_at": "2026-10-11T08:45:22.751488+00:00"
+  }
+}

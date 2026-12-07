@@ -1,0 +1,104 @@
+{
+  "observed": "2026-11-26T18:34:52+08:00",
+  "service": [
+    "ActiveState=active",
+    "ActiveEnterTimestamp=Thu 2026-11-26 18:34:21 CST",
+    "InvocationID=794ad446f1994558b3f35d09fbe83861",
+    "Restart=no",
+    "MainPID=43382",
+    "MemoryPeak=1116131328",
+    "CPUUsageNSec=84117005000"
+  ],
+  "stage_started": "2026-11-26T10:34:31.728045+00:00",
+  "source_gate": {
+    "frozen_preflight": {
+      "complete_original_control_and_source_gate_passed": true,
+      "Linux_runtime_passed": true,
+      "numeric_attempt_consumed": false
+    },
+    "unit": 77,
+    "input_sha256": "46522a16769a2f55ecbccfc20dbc2aaea97e7c1ac4064c8b28b948fb9c15489d",
+    "archive": {
+      "bytes": 516760869,
+      "key": "unit77-complete-resume",
+      "sha256": "cd1f353650b3d2bc767de5000da32b24317673edb1cdc89047629866e679b31d",
+      "task": "f52c6ced44f34150b40cbcf46d021a87"
+    },
+    "route_sha256": "186cdd38e9fbe9b956a0300c913c0ff6cbe1a540dd5e6b19453c63fd49e1b807",
+    "engine_sha256": "2ce22dc8892ee9179814caf37ab797f081e0293e0cc4cef719e7af673035eb30",
+    "entry_sha256": "1895d1a9cd61dbf6e694ac0b78ee5e7dab7b99f4864b1aae577f1a486f943424",
+    "negative_controls_passed": 3,
+    "comparison_sha256": "f4eefbbd3ebc4d01633a70b51c8239df70eb74eb2e3a6b46c5121ca022ec7ef9",
+    "invocation_id": "794ad446f1994558b3f35d09fbe83861"
+  },
+  "resources": {
+    "cpu_slots": 16.0,
+    "available_memory_bytes": 30483460096,
+    "required_memory_bytes": 16385100084,
+    "empirical_workload_ratio": 3.406721560574207,
+    "control_cgroup_peak_bytes": 1774452736,
+    "free_disk_bytes": 1172139667456,
+    "inventory": {
+      "unit0": {
+        "components": 477,
+        "database_bytes": 1667805184,
+        "events": 147,
+        "max_depth": 11923,
+        "max_event_bytes": 2989952,
+        "max_obs_rows": 11923,
+        "top3_obs_bytes": 178383366
+      },
+      "unit77": {
+        "components": 394,
+        "database_bytes": 1283219456,
+        "events": 310,
+        "max_depth": 38982,
+        "max_event_bytes": 3478842,
+        "max_obs_rows": 38982,
+        "top3_obs_bytes": 607702459
+      }
+    },
+    "original_cpu4_gate_bytes": 38654705664
+  },
+  "pids": [
+    [
+      0,
+      9
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      3,
+      13
+    ]
+  ],
+  "last": {
+    "0": {
+      "states": 1901,
+      "events": 0,
+      "predictions": 0
+    },
+    "3": {
+      "states": 1926,
+      "events": 0,
+      "predictions": 0
+    },
+    "2": {
+      "states": 1908,
+      "events": 0,
+      "predictions": 0
+    },
+    "1": {
+      "states": 1970,
+      "events": 0,
+      "predictions": 0
+    }
+  },
+  "terminal": null
+}

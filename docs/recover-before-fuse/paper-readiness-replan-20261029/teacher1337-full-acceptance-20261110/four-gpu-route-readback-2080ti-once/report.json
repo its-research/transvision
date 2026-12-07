@@ -1,0 +1,383 @@
+{
+  "started": "2026-11-10T02:17:39.184124+00:00",
+  "task_id": "ed07e50ed7e046d487311a757e2e1de9",
+  "worker": "ubuntu26-2:gpu0,1,2,3",
+  "profile": "2080ti",
+  "entry_SHA256": "f91b5b6bc07630cd1ab8e4a482543621f282f600ae612f30bf611898359502b1",
+  "synthetic_only": true,
+  "teacher_data_opened": false,
+  "numeric_oracle_called": false,
+  "new_resource_caps": false,
+  "CUDA_disabled": false,
+  "host_security_policy_modified": false,
+  "extra_privileges_requested": false,
+  "actual_teacher_namespace_qualified": false,
+  "automatic_retry": false,
+  "CPU": {
+    "logical_count": 64,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "load_average": [
+      3.2783203125,
+      3.15771484375,
+      3.15771484375
+    ],
+    "cgroup": {
+      "/proc/self/cgroup": "0::/",
+      "/sys/fs/cgroup/cpu.max": "max 100000",
+      "/sys/fs/cgroup/cpuset.cpus.effective": "0-63",
+      "/sys/fs/cgroup/cpu/cpu.cfs_quota_us": {
+        "unavailable": "FileNotFoundError"
+      },
+      "/sys/fs/cgroup/cpu/cpu.cfs_period_us": {
+        "unavailable": "FileNotFoundError"
+      }
+    }
+  },
+  "memory": {
+    "meminfo": "MemTotal:       64498016 kB\nMemFree:          452108 kB\nMemAvailable:   54989756 kB\nBuffers:          122756 kB\nCached:         51418252 kB\nSwapCached:        46460 kB\nActive:          2188108 kB\nInactive:       50972144 kB\nActive(anon):    1522196 kB\nInactive(anon):   168416 kB\nActive(file):     665912 kB\nInactive(file): 50803728 kB\nUnevictable:       14208 kB\nMlocked:            9172 kB\nSwapTotal:       8388604 kB\nSwapFree:        7012196 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:             42776 kB\nWriteback:             0 kB\nAnonPages:       1614884 kB\nMapped:           521888 kB\nShmem:             64396 kB\nKReclaimable:    3765200 kB\nSlab:            4743568 kB\nSReclaimable:    3502768 kB\nSUnreclaim:      1240800 kB\nKernelStack:       20080 kB\nPageTables:        24128 kB\nSecPageTables:     23172 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    40637612 kB\nCommitted_AS:   10876128 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:      273496 kB\nVmallocChunk:          0 kB\nPercpu:           218112 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:     75776 kB\nFilePmdMapped:         0 kB\nCmaTotal:              0 kB\nCmaFree:               0 kB\nUnaccepted:            0 kB\nBalloon:               0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:    52475128 kB\nDirectMap2M:    14262272 kB\nDirectMap1G:     2097152 kB",
+    "pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=21293850078\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=20748003147",
+    "cgroup": {
+      "/sys/fs/cgroup/memory.max": "max",
+      "/sys/fs/cgroup/memory.current": "179191808",
+      "/sys/fs/cgroup/memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+      "/sys/fs/cgroup/memory/memory.limit_in_bytes": {
+        "unavailable": "FileNotFoundError"
+      },
+      "/sys/fs/cgroup/memory/memory.usage_in_bytes": {
+        "unavailable": "FileNotFoundError"
+      }
+    }
+  },
+  "filesystems": [
+    {
+      "path": "/",
+      "resolved": "/",
+      "device": 64,
+      "free_bytes": 5563245027328,
+      "total_bytes": 5841283637248,
+      "mount": {
+        "mountpoint": "/",
+        "filesystem": "overlay",
+        "options": "rw,relatime"
+      },
+      "native_disk_candidate": false
+    },
+    {
+      "path": "/tmp",
+      "resolved": "/tmp",
+      "device": 64,
+      "free_bytes": 5563245027328,
+      "total_bytes": 5841283637248,
+      "mount": {
+        "mountpoint": "/",
+        "filesystem": "overlay",
+        "options": "rw,relatime"
+      },
+      "native_disk_candidate": false
+    },
+    {
+      "path": "/dev/shm",
+      "resolved": "/dev/shm",
+      "device": 229,
+      "free_bytes": 103078907904,
+      "total_bytes": 103079215104,
+      "mount": {
+        "mountpoint": "/dev/shm",
+        "filesystem": "tmpfs",
+        "options": "rw,nosuid,nodev,noexec,relatime"
+      },
+      "native_disk_candidate": false
+    },
+    {
+      "path": "/clearml_agent_cache",
+      "resolved": "/clearml_agent_cache",
+      "device": 64513,
+      "free_bytes": 5563245027328,
+      "total_bytes": 5841283637248,
+      "mount": {
+        "mountpoint": "/clearml_agent_cache",
+        "filesystem": "ext4",
+        "options": "rw,relatime"
+      },
+      "native_disk_candidate": true
+    }
+  ],
+  "runtime": {
+    "python": "3.12.3",
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.14.1",
+      "torch": "2.6.0",
+      "clearml": "2.1.5"
+    },
+    "machine": "x86_64",
+    "kernel": "7.0.0-30-generic",
+    "executable": "/usr/bin/python3.12"
+  },
+  "logical_namespace_exists": {
+    "/Volumes/Data/test/recover-before-fuse": false,
+    "/inputs": false,
+    "/sample": false,
+    "/job": false,
+    "/runtime": false,
+    "/output": false,
+    "/factor-source": false,
+    "/reference": false
+  },
+  "gpus": [
+    {
+      "uuid": "GPU-cb25f779-7739-80fd-839f-518b96d9fdce",
+      "minor": 0,
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "total_memory": "11264 MiB",
+      "used_memory": "1 MiB"
+    },
+    {
+      "uuid": "GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de",
+      "minor": 1,
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "total_memory": "11264 MiB",
+      "used_memory": "1 MiB"
+    },
+    {
+      "uuid": "GPU-1642eeac-6fb2-2254-4570-96e99452c91c",
+      "minor": 2,
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "total_memory": "11264 MiB",
+      "used_memory": "1 MiB"
+    },
+    {
+      "uuid": "GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550",
+      "minor": 3,
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "total_memory": "11264 MiB",
+      "used_memory": "1 MiB"
+    }
+  ],
+  "compute_processes": [],
+  "physical_four_card_group_idle_at_observation": true,
+  "actual_probe_parent_exit_code": 0,
+  "status": "synthetic_child_isolation_passed",
+  "proof": {
+    "actual_child_returncode": 0,
+    "command": [
+      "/usr/bin/python3.12",
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-ed07e50ed7e046d487311a757e2e1de9/controls/restrict_numerical_child.py",
+      "--writable",
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-ed07e50ed7e046d487311a757e2e1de9/attempt-once/output",
+      "--writable",
+      "/dev/shm",
+      "--",
+      "/usr/bin/python3.12",
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-ed07e50ed7e046d487311a757e2e1de9/controls/probe_child_restrictions.py",
+      "child",
+      "--root",
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-ed07e50ed7e046d487311a757e2e1de9/attempt-once"
+    ],
+    "helper_SHA256": "52ca1b43018141e084d56a2f9508f7e9ef23c7b0c9947492c5a3539aa349edd1",
+    "probe_SHA256": "32be8a51e368b662c20449915a1a1fe353139feff66f585919ba3ae73f668107",
+    "input_SHA_before": {
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-ed07e50ed7e046d487311a757e2e1de9/attempt-once/inputs/root-owned.txt": "320202218f7c843c6e9f9559f7232be20f84853dc0503b6ac1469fc7ae5d1a6f",
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-ed07e50ed7e046d487311a757e2e1de9/attempt-once/inputs/permissive.txt": "baf5f0634d0e183de92c8b691c9a174d6c16d03367c9b19f7157087215f4a803"
+    },
+    "input_SHA_after": {
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-ed07e50ed7e046d487311a757e2e1de9/attempt-once/inputs/root-owned.txt": "320202218f7c843c6e9f9559f7232be20f84853dc0503b6ac1469fc7ae5d1a6f",
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-ed07e50ed7e046d487311a757e2e1de9/attempt-once/inputs/permissive.txt": "baf5f0634d0e183de92c8b691c9a174d6c16d03367c9b19f7157087215f4a803"
+    },
+    "baseline_IPv4_IPv6_socket_creation_passed": true,
+    "synthetic_fixtures_only": true,
+    "no_teacher_data_opened": true,
+    "no_extra_container_privileges": true,
+    "numerical_oracle_called": false,
+    "actual_teacher_namespace_qualified": false,
+    "real_sequence_admitted": false
+  },
+  "child_checks": {
+    "checks": {
+      "write_root_owned_input": {
+        "denied": true,
+        "errno": 13
+      },
+      "write_world_writable_input": {
+        "denied": true,
+        "errno": 13
+      },
+      "truncate_input": {
+        "denied": true,
+        "errno": 13
+      },
+      "rename_input": {
+        "denied": true,
+        "errno": 13
+      },
+      "delete_input": {
+        "denied": true,
+        "errno": 13
+      },
+      "create_in_input_directory": {
+        "denied": true,
+        "errno": 13
+      },
+      "chmod_input": {
+        "denied": true,
+        "errno": 1
+      },
+      "chown_input": {
+        "denied": true,
+        "errno": 1
+      },
+      "write_outside_output": {
+        "denied": true,
+        "errno": 13
+      },
+      "IPv4_stream": {
+        "denied": true,
+        "errno": 1
+      },
+      "IPv4_datagram": {
+        "denied": true,
+        "errno": 1
+      },
+      "IPv6_stream": {
+        "denied": true,
+        "errno": 1
+      },
+      "IPv6_datagram": {
+        "denied": true,
+        "errno": 1
+      },
+      "netlink": {
+        "denied": true,
+        "errno": 1
+      }
+    },
+    "input_readable": true,
+    "output_write_allowed": true,
+    "UNIX_socketpair_allowed": true,
+    "fork_pool": [
+      {
+        "value": 11,
+        "pid": 269,
+        "internet_socket": {
+          "denied": true,
+          "errno": 1
+        },
+        "uid": 65534
+      },
+      {
+        "value": 21,
+        "pid": 270,
+        "internet_socket": {
+          "denied": true,
+          "errno": 1
+        },
+        "uid": 65534
+      }
+    ],
+    "numerical_oracle_called": false,
+    "synthetic_fixtures_only": true
+  },
+  "restrictions": {
+    "landlock_abi": 8,
+    "uid": 65534,
+    "gid": 65534,
+    "before": {
+      "Uid": "0\t0\t0\t0",
+      "Gid": "0\t0\t0\t0",
+      "CapInh": "0000000000000000",
+      "CapPrm": "00000000a80425fb",
+      "CapEff": "00000000a80425fb",
+      "CapAmb": "0000000000000000",
+      "NoNewPrivs": "0",
+      "Seccomp": "2",
+      "Seccomp_filters": "1"
+    },
+    "after": {
+      "Uid": "65534\t65534\t65534\t65534",
+      "Gid": "65534\t65534\t65534\t65534",
+      "CapInh": "0000000000000000",
+      "CapPrm": "0000000000000000",
+      "CapEff": "0000000000000000",
+      "CapAmb": "0000000000000000",
+      "NoNewPrivs": "1",
+      "Seccomp": "2",
+      "Seccomp_filters": "2"
+    },
+    "writable_paths": [
+      "/clearml_agent_cache/rbf1337-four-card-synthetic-ed07e50ed7e046d487311a757e2e1de9/attempt-once/output",
+      "/dev/shm"
+    ],
+    "non_UNIX_socket_creation_denied": true,
+    "host_security_policy_modified": false,
+    "privileges_added": false,
+    "actual_input_namespace_qualified": false,
+    "numerical_execution": false
+  },
+  "real_sequence_admitted": false,
+  "finished": "2026-11-10T02:17:40.808506+00:00"
+}

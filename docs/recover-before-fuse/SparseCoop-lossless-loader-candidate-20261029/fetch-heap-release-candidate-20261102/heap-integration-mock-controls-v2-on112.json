@@ -1,0 +1,30 @@
+{
+  "kind": "mock_heap_loader_integration_software_controls_only",
+  "checks": [
+    "original author-builder code defaults closure and parent globals preserved",
+    "original superclass receives exact original arguments once",
+    "reject altered original configuration {'_prefetch': 1}",
+    "reject altered original configuration {'_persistent': True}",
+    "reject worker count change",
+    "reject unbound original GC loader class",
+    "real fork mock original initializer invoked once and return identity retained",
+    "real fork mock original fetch payload identity preserved across three calls",
+    "heap release invoked on each fetch, evidence limited to first two",
+    "child install evidence PID parent RNG and source hashes recorded",
+    "parent factory and Python RNG unchanged after child exits"
+  ],
+  "control_count": 11,
+  "child": {
+    "mock_child_passed": true,
+    "original_initializer_calls": 1,
+    "fetch_calls": 3,
+    "recorded_calls": 2,
+    "pid": 615919
+  },
+  "actual_Torch_or_native_pipeline_imported": false,
+  "actual_Py38_runtime_qualified": false,
+  "pipeline_or_model_executed": false,
+  "child_RNG_compared_with_same_child_after_original_initializer": true,
+  "memory_benefit_proven": false,
+  "native_eight_rank_qualified": false
+}

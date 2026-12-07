@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-10-21T16:00:27.551955+00:00",
+  "scope": "Static frozen-source cache lifetime review; no execution or resource admission",
+  "source_sha256": "21eacc928a159c46eb4ed09741c610b17a7df3f142d882718b465602c2dc2b96",
+  "raw_observation_cache": {
+    "ownership": "one shared cache on BatchedStateExclusiveTracker, assigned to each kernel",
+    "entry_limit": "config.prefix_cache_entries",
+    "lifetime": "cleared before and in finally after each event",
+    "entries_are_not_bytes": true,
+    "measured_object_envelope": {
+      "report": "raw-cache-heap-readback.json",
+      "sha256": "3192b05baee7da8f9ee08f6c848715eb3cb2b90ea8ae1d26f42b74cc228d0e41",
+      "max_object_heap_bytes": 11800,
+      "4096_object_sum_bytes": 48332800,
+      "excludes": "cache keys, containers, allocator, runtime, construction transients"
+    }
+  },
+  "SQL_template_cache": {
+    "ownership": "one shared cache on tracker",
+    "entry_limit": 256,
+    "key": "component namespace and SQL text"
+  },
+  "ancestor_cache": {
+    "ownership": "per call",
+    "entry_limit": "config.prefix_cache_entries"
+  },
+  "prefix_and_row_cache_ownership": "PersistentComponentStore accepts externally supplied caches; caller sharing must still be checked",
+  "remaining": [
+    "Prefix and row cache per-entry heap on target Python",
+    "Torch runtime and serialization transients",
+    "Candidate commit and SQLite peak",
+    "Cache keys, containers and allocator overhead"
+  ],
+  "workload_resource_admitted": false,
+  "prefix_row_cache_owner_evidence": {
+    "frozen_source_sha256": "5d39ae1578d7331968a4bf3ed60062135946d8f89975f1651ff7528454e8b5b1",
+    "global_entry_limit_from_stored_config": 8192,
+    "ownership": "PersistentComponentTracker owner and component prefix/row views share one _GlobalLRU",
+    "eviction": "_CacheView.__setitem__ removes oldest until global count<=cap",
+    "remaining_inheritance_check": null,
+    "frozen_inheritance_review": {
+      "completion_component_tracking.py": {
+        "sha256": "5192b41dea3b7bdb68972e3cfe44bddd52f9ded0a72bba82256a36200c7b52e3",
+        "cache_owner_reassignment_found": false
+      },
+      "covered_completion_tracking.py": {
+        "sha256": "e5b203a4e307b3ea56191e26fd2115a0e2f8483c2b62814fd8bbd1b2f8826930",
+        "cache_owner_reassignment_found": false
+      },
+      "exclusive_completion_tracking.py": {
+        "sha256": "cbecce4fbdf3a17b0d042b60d7c0f64016236be95a6dad467f55816ea5696038",
+        "cache_owner_reassignment_found": false
+      }
+    },
+    "global_entry_limit_confirmed": 8192
+  }
+}

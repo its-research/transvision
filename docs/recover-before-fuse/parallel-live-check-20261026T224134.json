@@ -1,0 +1,69 @@
+{
+  "at": "2026-10-26T22:41:34.773739+08:00",
+  "tasks": [
+    {
+      "task": "cf529ba944c04448bb371e1b45a98a7c",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "artifacts": [
+        "resource-admission"
+      ],
+      "latest": [
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0002",
+          "wall_seconds": 1860.021813313011,
+          "CPU_seconds": 1859.13,
+          "RSS_bytes": 631664640
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0000",
+          "wall_seconds": 1860.0215431707911,
+          "CPU_seconds": 1859.36,
+          "RSS_bytes": 545091584
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0001",
+          "wall_seconds": 1860.1925451019779,
+          "CPU_seconds": 1858.19,
+          "RSS_bytes": 523485184
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0004",
+          "wall_seconds": 1860.023495095782,
+          "CPU_seconds": 1857.95,
+          "RSS_bytes": 518627328
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task": "b2542cbe4eba4a1aa8f54768d1ecd991",
+      "status": "in_progress",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "artifacts": [
+        "complete-unit-resource",
+        "nominal-original-path-readback",
+        "original-row-device-0",
+        "original-row-device-1",
+        "original-row-device-2",
+        "original-row-device-3",
+        "runtime-admission-result"
+      ],
+      "latest": [
+        {
+          "phase": "complete_original_sequence_running",
+          "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_0",
+          "wall_seconds": 14701.439773121849,
+          "process_CPU_seconds": 14704.14,
+          "output_bytes": 1423455504
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "tasks_modified": false
+}

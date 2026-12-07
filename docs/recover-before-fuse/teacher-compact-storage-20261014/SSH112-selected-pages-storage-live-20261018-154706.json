@@ -1,0 +1,126 @@
+{
+  "checked_at": "2026-10-18T07:47:06.522448+00:00",
+  "root": "/home/lbin/rbf-teacher-rank2-0002-selected-pages-candidate-20261015",
+  "supervisor_PID": 1008906,
+  "supervisor_alive": false,
+  "free_bytes": 50499956736,
+  "input_admission": {
+    "container_id": "b2a64e7fcd8c9dd95afd1a8b5c8683be3705330c54e89c9f898b81b9e62e17bb",
+    "container_PID": null,
+    "guard_PID": 1009023,
+    "deadline_unix": 1792103224.436161,
+    "guard_ready_before_request": true,
+    "client_PID": 1008934
+  },
+  "container_state": {
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 137,
+    "Error": "",
+    "StartedAt": "2026-10-15T18:27:04.436161386Z",
+    "FinishedAt": "2026-10-15T22:27:04.527992487Z"
+  },
+  "resources": {
+    "CpusetCpus": "0",
+    "NanoCpus": 1000000000,
+    "Memory": 2147483648,
+    "MemorySwap": 2147483648
+  },
+  "CUDA_env": [
+    "CUDA_VISIBLE_DEVICES=",
+    "NVIDIA_VISIBLE_DEVICES=void"
+  ],
+  "guard_alive": false,
+  "supervision/supervisor-terminal.json": {
+    "scientific_acceptance": false,
+    "request_started": true,
+    "status": "container_terminal",
+    "outcome": "deadline_reached",
+    "container_id": "b2a64e7fcd8c9dd95afd1a8b5c8683be3705330c54e89c9f898b81b9e62e17bb",
+    "final_state": {
+      "Status": "exited",
+      "Running": false,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 0,
+      "ExitCode": 137,
+      "Error": "",
+      "StartedAt": "2026-10-15T18:27:04.436161386Z",
+      "FinishedAt": "2026-10-15T22:27:04.527992487Z"
+    },
+    "guard_PID": 1009023,
+    "checked_at": "2026-10-15T22:27:04.555744+00:00"
+  },
+  "supervision/guard/terminal.json": {
+    "policy_sha256": "c1be5b41323f985db70875f399fcce797491e37d370bf2c4b54d53624756ffe6",
+    "container_id": "b2a64e7fcd8c9dd95afd1a8b5c8683be3705330c54e89c9f898b81b9e62e17bb",
+    "wall_seconds": 14400,
+    "deadline_unix": 1792103224.436161,
+    "scientific_acceptance": false,
+    "experiment_restarted": false,
+    "output_files_deleted_by_guard": false,
+    "action": "stopped_at_original_wall",
+    "checked_at": "2026-10-15T22:27:04.555717+00:00",
+    "final_state": {
+      "Status": "exited",
+      "Running": false,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 0,
+      "ExitCode": 137,
+      "Error": "",
+      "StartedAt": "2026-10-15T18:27:04.436161386Z",
+      "FinishedAt": "2026-10-15T22:27:04.527992487Z"
+    }
+  },
+  "progress": [
+    {
+      "stage": "range_transport_activity",
+      "observed_at": 1792103204.535048,
+      "bytes_received": 1112401024415
+    },
+    {
+      "stage": "table_verified",
+      "observed_at": 1792103207.2634735,
+      "rows": 1
+    },
+    {
+      "stage": "table_verified",
+      "observed_at": 1792103214.3332384,
+      "rows": 1
+    },
+    {
+      "stage": "range_transport_activity",
+      "observed_at": 1792103215.994295,
+      "bytes_received": 1113474766239
+    },
+    {
+      "stage": "table_verified",
+      "observed_at": 1792103222.9493577,
+      "rows": 380
+    }
+  ],
+  "output_files": [
+    {
+      "name": "qualified/selected-source-cache.json",
+      "bytes": 470
+    },
+    {
+      "name": "qualified/compact.sqlite",
+      "bytes": 5814738944
+    },
+    {
+      "name": "qualified/compact.sqlite-journal",
+      "bytes": 12824
+    }
+  ]
+}

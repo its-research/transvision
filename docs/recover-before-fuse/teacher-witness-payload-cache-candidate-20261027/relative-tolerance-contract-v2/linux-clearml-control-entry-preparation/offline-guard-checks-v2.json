@@ -1,0 +1,105 @@
+{
+  "at": "2026-10-27T09:32:23.839534+08:00",
+  "entry_sha256": "f9bbbd51865b628e6a52422a4ec8427f2afdb248ae19c5ba2fb08ca48d889a26",
+  "launch_inputs_canonical_sha256": "66f1590f748515d9c77d3a1a45693f34d1a8fef50b8324e15ae1813470fa8405",
+  "synthetic_guard_checks": [
+    {
+      "case": "synthetic_once_only_compute_scope",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "expected_rejection_type": null
+    },
+    {
+      "case": "publication_scope_rejected",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "expected_rejection_type": "AssertionError"
+    },
+    {
+      "case": "missing_human_grant_rejected",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "expected_rejection_type": "AssertionError"
+    },
+    {
+      "case": "second_execution_rejected",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "expected_rejection_type": "AssertionError"
+    },
+    {
+      "case": "changed_entry_rejected",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "expected_rejection_type": "AssertionError"
+    },
+    {
+      "case": "changed_inputs_rejected",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "expected_rejection_type": "AssertionError"
+    },
+    {
+      "case": "teacher_mutation_rejected",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "expected_rejection_type": "AssertionError"
+    },
+    {
+      "case": "deletion_scope_rejected",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "expected_rejection_type": "AssertionError"
+    },
+    {
+      "case": "disjoint_active_peer_permitted",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "expected_rejection_type": null
+    },
+    {
+      "case": "wrong_visible_UUID_rejected",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "expected_rejection_type": "AssertionError"
+    },
+    {
+      "case": "eight_card_intersection_rejected",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "expected_rejection_type": "AssertionError"
+    },
+    {
+      "case": "four_card_map_overlap_rejected",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "expected_rejection_type": "AssertionError"
+    },
+    {
+      "case": "duplicate_UUID_rejected",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "expected_rejection_type": "AssertionError"
+    },
+    {
+      "case": "duplicate_execution_worker_rejected",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "expected_rejection_type": "AssertionError"
+    },
+    {
+      "case": "missing_current_owner_rejected",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "expected_rejection_type": "AssertionError"
+    }
+  ],
+  "checks_passed": 15,
+  "approved_package19_members_fit_extraction_contract": true,
+  "module_import_had_no_ClearML_or_network_call": true,
+  "synthetic_grants_are_not_real_authorization": true,
+  "real_execution_authorized": false,
+  "resource_admitted": false,
+  "task_created": false,
+  "numeric_execution": false
+}

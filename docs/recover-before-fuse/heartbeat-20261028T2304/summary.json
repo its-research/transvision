@@ -1,0 +1,390 @@
+{
+  "checked_at": "2026-10-28T23:07:32.509973+08:00",
+  "teacher3407": {
+    "task": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+    "status": "in_progress",
+    "started_UTC": "2026-10-28 14:09:03.833000+00:00",
+    "platform_elapsed_seconds": 3508.676973,
+    "latest_numeric_CPU_samples": [
+      {
+        "sequence": "0000",
+        "numeric_wall_seconds": 3420.0426444634795,
+        "CPU_seconds": 3418.94,
+        "wall_delta_seconds": 60.000695656985044,
+        "CPU_delta_seconds": 59.99000000000024,
+        "child_log_bytes": 250,
+        "CPU_delta_since_previous_check": 1619.5300000000002,
+        "numeric_wall_delta_since_previous_check": 1620.0195234678686
+      },
+      {
+        "sequence": "0001",
+        "numeric_wall_seconds": 3420.0438670087606,
+        "CPU_seconds": 3418.86,
+        "wall_delta_seconds": 60.000769048929214,
+        "CPU_delta_seconds": 59.98000000000002,
+        "child_log_bytes": 250,
+        "CPU_delta_since_previous_check": 1619.4900000000002,
+        "numeric_wall_delta_since_previous_check": 1620.0193080604076
+      },
+      {
+        "sequence": "0002",
+        "numeric_wall_seconds": 3420.043017320335,
+        "CPU_seconds": 3415.31,
+        "wall_delta_seconds": 60.000748386606574,
+        "CPU_delta_seconds": 59.97999999999956,
+        "child_log_bytes": 250,
+        "CPU_delta_since_previous_check": 1619.54,
+        "numeric_wall_delta_since_previous_check": 1620.0195553544909
+      },
+      {
+        "sequence": "0004",
+        "numeric_wall_seconds": 3420.0450426079333,
+        "CPU_seconds": 3418.94,
+        "wall_delta_seconds": 60.00096512399614,
+        "CPU_delta_seconds": 59.98000000000002,
+        "child_log_bytes": 250,
+        "CPU_delta_since_previous_check": 1619.5500000000002,
+        "numeric_wall_delta_since_previous_check": 1620.0202187784016
+      }
+    ],
+    "latest_internal_progress": {
+      "0000": {
+        "phase": "sequence_internal_progress",
+        "sequence": "0000",
+        "observed_at": 1793198946.1476104,
+        "child_record": {
+          "phase": "frozen_target_progress",
+          "sequence": "0000",
+          "progress": {
+            "stage": "independent_exclusive_teacher_raw_labels",
+            "completed_events": 25,
+            "total_events": 195,
+            "ETA_seconds": null,
+            "ETA_reason": "label count and prefix sizes vary per event"
+          }
+        },
+        "child_text": null,
+        "partial_line": false
+      },
+      "0002": {
+        "phase": "sequence_internal_progress",
+        "sequence": "0002",
+        "observed_at": 1793199157.1037903,
+        "child_record": {
+          "phase": "frozen_target_progress",
+          "sequence": "0002",
+          "progress": {
+            "stage": "independent_exclusive_teacher_raw_labels",
+            "completed_events": 25,
+            "total_events": 452,
+            "ETA_seconds": null,
+            "ETA_reason": "label count and prefix sizes vary per event"
+          }
+        },
+        "child_text": null,
+        "partial_line": false
+      },
+      "0001": {
+        "phase": "sequence_internal_progress",
+        "sequence": "0001",
+        "observed_at": 1793199479.4643636,
+        "child_record": {
+          "phase": "frozen_target_progress",
+          "sequence": "0001",
+          "progress": {
+            "stage": "independent_exclusive_teacher_raw_labels",
+            "completed_events": 25,
+            "total_events": 183,
+            "ETA_seconds": null,
+            "ETA_reason": "label count and prefix sizes vary per event"
+          }
+        },
+        "child_text": null,
+        "partial_line": false
+      },
+      "0004": {
+        "phase": "sequence_internal_progress",
+        "sequence": "0004",
+        "observed_at": 1793200084.4519637,
+        "child_record": {
+          "phase": "frozen_target_progress",
+          "sequence": "0004",
+          "progress": {
+            "stage": "independent_exclusive_teacher_raw_labels",
+            "completed_events": 25,
+            "total_events": 201,
+            "ETA_seconds": null,
+            "ETA_reason": "label count and prefix sizes vary per event"
+          }
+        },
+        "child_text": null,
+        "partial_line": false
+      }
+    },
+    "finished_sequences_reported": 0,
+    "resource_artifact_SHA_full_readback": "b573a595b41acd3b7847ecdcea60f856883f401cd7c7f4cafb850d5d45fe6c94",
+    "ETA": null,
+    "internal_counts_are_stage_only_not_full_sequence_acceptance": true,
+    "worker_timestamps_may_be_ahead_of_client_use_monotonic_durations": true
+  },
+  "teacher1337_qualified_sequences": 10,
+  "teacher1337_remaining_sequences": 36,
+  "new_completed_numeric_acceptance_this_round": false,
+  "112": {
+    "at": "2026-10-28T23:07:07.748762+08:00",
+    "SSH_exit_code": 0,
+    "stderr": "",
+    "data": {
+      "at": "2026-10-28T23:07:07.170317+08:00",
+      "MemAvailable": 31260749824,
+      "SwapFree": 8589930496,
+      "disk": {
+        "total": 501809635328,
+        "used": 461392891904,
+        "free": 14850940928
+      },
+      "active_container_names": [],
+      "active_RBF": [],
+      "0037_state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-28T10:56:34.214772019Z",
+        "FinishedAt": "2026-10-28T14:35:03.54462085Z"
+      }
+    }
+  },
+  "archive_transfers": [
+    {
+      "rank": 0,
+      "first": {
+        "phase": "registered_archive_readback",
+        "bytes": 47407169536,
+        "expected_bytes": 61393088813,
+        "wall_seconds": 98983.38842800003
+      },
+      "last": {
+        "phase": "registered_archive_readback",
+        "bytes": 48370810880,
+        "expected_bytes": 61393088813,
+        "wall_seconds": 100684.00392729201
+      },
+      "percent": 78.78869073900948,
+      "sample_window_seconds": 1700.6154992919764,
+      "bytes_per_second": 566642.6916614581,
+      "remaining_transport_hours": 6.383739663573561,
+      "final_SHA_complete": false
+    },
+    {
+      "rank": 1,
+      "first": {
+        "phase": "registered_archive_readback",
+        "bytes": 42086694912,
+        "expected_bytes": 52923689372,
+        "wall_seconds": 93774.553636459
+      },
+      "last": {
+        "phase": "registered_archive_readback",
+        "bytes": 43000004608,
+        "expected_bytes": 52923689372,
+        "wall_seconds": 95479.92591095902
+      },
+      "percent": 81.24906845732818,
+      "sample_window_seconds": 1705.3722745000268,
+      "bytes_per_second": 535548.577666281,
+      "remaining_transport_hours": 5.147206464674492,
+      "final_SHA_complete": false
+    }
+  ],
+  "resource_metrics": [
+    {
+      "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "gpu_usage": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "dates_ms": [
+          1793199600000,
+          1793199660000,
+          1793199720000,
+          1793199780000,
+          1793199840000,
+          1793199900000,
+          1793199960000
+        ]
+      },
+      "gpu_memory_used": {
+        "last": 451.0,
+        "min": 0.0,
+        "max": 451.0,
+        "dates_ms": [
+          1793199600000,
+          1793199660000,
+          1793199720000,
+          1793199780000,
+          1793199840000,
+          1793199900000,
+          1793199960000
+        ]
+      },
+      "memory_free": {
+        "last": 249378.515625,
+        "min": 0.0,
+        "max": 249378.8046875,
+        "dates_ms": [
+          1793199600000,
+          1793199660000,
+          1793199720000,
+          1793199780000,
+          1793199840000,
+          1793199900000,
+          1793199960000
+        ]
+      },
+      "cpu_usage": {
+        "last": 3.833500027656555,
+        "min": 0.0,
+        "max": 3.8424999713897705,
+        "dates_ms": [
+          1793199600000,
+          1793199660000,
+          1793199720000,
+          1793199780000,
+          1793199840000,
+          1793199900000,
+          1793199960000
+        ]
+      }
+    },
+    {
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "gpu_usage": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "dates_ms": [
+          1793199600000,
+          1793199660000,
+          1793199720000,
+          1793199780000,
+          1793199840000,
+          1793199900000,
+          1793199960000
+        ]
+      },
+      "gpu_memory_used": {
+        "last": 443.0,
+        "min": 0.0,
+        "max": 443.0,
+        "dates_ms": [
+          1793199600000,
+          1793199660000,
+          1793199720000,
+          1793199780000,
+          1793199840000,
+          1793199900000,
+          1793199960000
+        ]
+      },
+      "memory_free": {
+        "last": 55072.962890625,
+        "min": 0.0,
+        "max": 55072.962890625,
+        "dates_ms": [
+          1793199600000,
+          1793199660000,
+          1793199720000,
+          1793199780000,
+          1793199840000,
+          1793199900000,
+          1793199960000
+        ]
+      },
+      "cpu_usage": {
+        "last": 0.7935000061988831,
+        "min": 0.0,
+        "max": 0.8364999890327454,
+        "dates_ms": [
+          1793199600000,
+          1793199660000,
+          1793199720000,
+          1793199780000,
+          1793199840000,
+          1793199900000,
+          1793199960000
+        ]
+      }
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu4,5,6,7",
+      "gpu_usage": {
+        "last": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "dates_ms": [
+          1793199600000,
+          1793199660000,
+          1793199720000,
+          1793199780000,
+          1793199840000,
+          1793199900000,
+          1793199960000
+        ]
+      },
+      "gpu_memory_used": {
+        "last": 497.0,
+        "min": 0.0,
+        "max": 497.0,
+        "dates_ms": [
+          1793199600000,
+          1793199660000,
+          1793199720000,
+          1793199780000,
+          1793199840000,
+          1793199900000,
+          1793199960000
+        ]
+      },
+      "memory_free": {
+        "last": 276758.359375,
+        "min": 0.0,
+        "max": 277061.78125,
+        "dates_ms": [
+          1793199600000,
+          1793199660000,
+          1793199720000,
+          1793199780000,
+          1793199840000,
+          1793199900000,
+          1793199960000
+        ]
+      },
+      "cpu_usage": {
+        "last": 13.864500045776367,
+        "min": 0.0,
+        "max": 14.083000183105469,
+        "dates_ms": [
+          1793199600000,
+          1793199660000,
+          1793199720000,
+          1793199780000,
+          1793199840000,
+          1793199900000,
+          1793199960000
+        ]
+      }
+    }
+  ],
+  "mainforest2027_qualified_sequences": 6,
+  "mainforest2027_remaining_sequences": 40,
+  "5090_blocker": "Frozen torch2.6.0+cu124 has no sm120 kernel; batch comparison not started",
+  "V2V_status": "failed",
+  "SparseCoop_status": "failed",
+  "no_tasks_started_stopped_restarted_or_modified": true
+}

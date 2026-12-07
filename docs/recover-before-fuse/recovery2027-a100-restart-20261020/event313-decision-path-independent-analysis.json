@@ -1,0 +1,172 @@
+{
+  "at": "2026-10-20T04:42:07.349556+00:00",
+  "audit_sha256_excluding_transport_newline": "4a4d911a54b295ae45c735f233b916d892fe02a772dc40e18a49d694aeaee437",
+  "audit_hash_matches_frozen_event313": true,
+  "components": [
+    {
+      "component": 16,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": true,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 33,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": true,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 34,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": true,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 50,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": true,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 66,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": true,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 72,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": true,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 73,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": false,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 74,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": true,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 77,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": true,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 78,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": true,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 79,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": true,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 82,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": true,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 83,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": true,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 84,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": false,
+      "action_search_steps": 0,
+      "conditional_risk": 0.0,
+      "required_nodes": null,
+      "available_nodes": null,
+      "resource_limited": false
+    },
+    {
+      "component": 86,
+      "decision_rule": "conditional_Hamming_capacity_undecided",
+      "empty_loss_scope": false,
+      "action_search_steps": 0,
+      "conditional_risk": null,
+      "required_nodes": 15589,
+      "available_nodes": 4096,
+      "resource_limited": true
+    }
+  ],
+  "total_components": 15,
+  "zero_search_steps_all_components": true,
+  "capacity_undecided_components": 1,
+  "event_work": {
+    "expansions": 211,
+    "proposal_steps": 45,
+    "search_steps": 256,
+    "state_updates": 17773,
+    "action_search_steps": 0,
+    "action_materialization_steps": 302,
+    "observation_count": 15891
+  },
+  "conclusion": "Event313 has fourteen conditional decisions with zero action-search steps and one capacity-undecided component requiring15589 nodes against original4096 cap. No children search is invoked. The audit does not measure where wall time is spent; it cannot identify the dominant runtime hotspot.",
+  "original_limits_preserved": true,
+  "full_scientific_acceptance": false
+}

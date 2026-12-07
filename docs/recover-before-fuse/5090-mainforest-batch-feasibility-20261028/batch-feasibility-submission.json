@@ -1,0 +1,130 @@
+{
+  "at": "2026-10-28T22:24:52.960492+08:00",
+  "authority": "User: GPU入口的39 GiB，检查降低batch是否可以",
+  "scope": "One bounded frozen-runtime feasibility control on admitted5090 rear4; synthetic histories only, no model or full sequence replay",
+  "task_id": "8d0f21e0f2e04ecea5f45aa0f42022ae",
+  "stage": "submitted",
+  "source_sha256": "bc94edd4b5a0038f9e5b1f8bbb1a459279f0bcb1dd92d9dc64699f42018a7467",
+  "plan": {
+    "at": "2026-10-28T22:16:39.263575+08:00",
+    "authority": "User: GPU入口的39 GiB，检查降低batch是否可以",
+    "scope": "One bounded frozen-runtime feasibility control on admitted5090 rear4; synthetic histories only, no model or full sequence replay",
+    "worker": "10.100.34.130-5090:gpu4,5,6,7",
+    "GPU_UUIDs": [
+      "GPU-70f01ad9-8d06-c427-2d90-c68e6d82c0e0",
+      "GPU-e34cab2c-2030-08db-43b6-743630203048",
+      "GPU-01f8fd8f-596a-f565-50d6-6aa8ac344153",
+      "GPU-5a40cfa6-2067-4ff9-a79a-ef5664ba80f6"
+    ],
+    "registered_job_task": "10c53b56a66745ca83d2194ee5675e2c",
+    "job_sha256": "a50686900955d7ebf3a202c830257a96b8d4b7639692e4295d1b09d682da0b14",
+    "job_bytes": 1791255,
+    "source_files": {
+      "cuda-fresh/oracle.py": {
+        "bytes": 9628,
+        "sha256": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58"
+      },
+      "cuda-fresh/independent_batched_history.py": {
+        "bytes": 3493,
+        "sha256": "97ead2aff30e45a2acac4f9aea62ee9677de5a0b89d97abb75e8b86f1bfed005"
+      }
+    },
+    "batch_sizes": [
+      128,
+      64,
+      32,
+      16
+    ],
+    "histories": 128,
+    "history_length": 32,
+    "ATOL": 1e-08,
+    "RTOL": 1e-08,
+    "frozen_image_unchanged": true,
+    "full46_accepted": false,
+    "existing_tasks_modified": false,
+    "automatic_retry": false,
+    "entry_sha256": "bc94edd4b5a0038f9e5b1f8bbb1a459279f0bcb1dd92d9dc64699f42018a7467"
+  },
+  "resource_snapshot": [
+    {
+      "worker": "10.100.34.130-5090:gpu0,1,2,3",
+      "task": "413f78b9f6214903b45e0b4ca00cc039",
+      "devices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu4,5,6,7",
+      "task": null,
+      "devices": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "parent_task": "5a0b6707277c41d592382e9858ea3e76",
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "--shm-size 16g -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NCCL_P2P_DISABLE=1 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility -e NVIDIA_TF32_OVERRIDE=0 -e TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1",
+    "setup_shell_script": ""
+  },
+  "automatic_retry": false,
+  "full46_execution": false,
+  "existing_tasks_modified": false,
+  "final_resource_snapshot": [
+    {
+      "worker": "10.100.34.130-5090:gpu0,1,2,3",
+      "task": "413f78b9f6214903b45e0b4ca00cc039",
+      "devices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu4,5,6,7",
+      "task": null,
+      "devices": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "worker": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "status": "queued"
+}

@@ -1,0 +1,205 @@
+{
+  "progress": {
+    "attempt": "8a52f21f6a004c4f8c993118033b29e2",
+    "observed_at": "2026-11-26T19:15:14.927451+08:00",
+    "completed": {
+      "states": 4524,
+      "events": 0,
+      "predictions": 0
+    },
+    "total_states": 83753,
+    "total_events": 310,
+    "by_rank": {
+      "0": {
+        "attempt": "8a52f21f6a004c4f8c993118033b29e2",
+        "rank": 0,
+        "pid": 9,
+        "kind": "state",
+        "unix_ns": 1795691714898501157,
+        "step": 569,
+        "states": 569,
+        "events": 0,
+        "predictions": 0,
+        "component": 119,
+        "handle": 3712
+      },
+      "1": {
+        "attempt": "8a52f21f6a004c4f8c993118033b29e2",
+        "rank": 1,
+        "pid": 12,
+        "kind": "state",
+        "unix_ns": 1795691714889679076,
+        "step": 594,
+        "states": 594,
+        "events": 0,
+        "predictions": 0,
+        "component": 119,
+        "handle": 3665
+      },
+      "2": {
+        "attempt": "8a52f21f6a004c4f8c993118033b29e2",
+        "rank": 2,
+        "pid": 13,
+        "kind": "state",
+        "unix_ns": 1795691714910374509,
+        "step": 574,
+        "states": 574,
+        "events": 0,
+        "predictions": 0,
+        "component": 119,
+        "handle": 3690
+      },
+      "3": {
+        "attempt": "8a52f21f6a004c4f8c993118033b29e2",
+        "rank": 3,
+        "pid": 14,
+        "kind": "state",
+        "unix_ns": 1795691714913763197,
+        "step": 569,
+        "states": 569,
+        "events": 0,
+        "predictions": 0,
+        "component": 119,
+        "handle": 3715
+      },
+      "4": {
+        "attempt": "8a52f21f6a004c4f8c993118033b29e2",
+        "rank": 4,
+        "pid": 15,
+        "kind": "state",
+        "unix_ns": 1795691714906475064,
+        "step": 536,
+        "states": 536,
+        "events": 0,
+        "predictions": 0,
+        "component": 119,
+        "handle": 3732
+      },
+      "5": {
+        "attempt": "8a52f21f6a004c4f8c993118033b29e2",
+        "rank": 5,
+        "pid": 17,
+        "kind": "state",
+        "unix_ns": 1795691714910699246,
+        "step": 575,
+        "states": 575,
+        "events": 0,
+        "predictions": 0,
+        "component": 119,
+        "handle": 3701
+      },
+      "6": {
+        "attempt": "8a52f21f6a004c4f8c993118033b29e2",
+        "rank": 6,
+        "pid": 18,
+        "kind": "state",
+        "unix_ns": 1795691714905721423,
+        "step": 540,
+        "states": 540,
+        "events": 0,
+        "predictions": 0,
+        "component": 119,
+        "handle": 3806
+      },
+      "7": {
+        "attempt": "8a52f21f6a004c4f8c993118033b29e2",
+        "rank": 7,
+        "pid": 16,
+        "kind": "state",
+        "unix_ns": 1795691714918417116,
+        "step": 567,
+        "states": 567,
+        "events": 0,
+        "predictions": 0,
+        "component": 119,
+        "handle": 3759
+      }
+    }
+  },
+  "service": [
+    "ActiveState=active",
+    "InvocationID=8a52f21f6a004c4f8c993118033b29e2",
+    "MemoryPeak=2938122240",
+    "CPUUsageNSec=89469048000"
+  ],
+  "source_gate": {
+    "frozen_preflight": {
+      "complete_original_control_and_source_gate_passed": true,
+      "Linux_runtime_passed": true,
+      "numeric_attempt_consumed": false
+    },
+    "unit": 77,
+    "input_sha256": "46522a16769a2f55ecbccfc20dbc2aaea97e7c1ac4064c8b28b948fb9c15489d",
+    "archive": {
+      "bytes": 516760869,
+      "key": "unit77-complete-resume",
+      "sha256": "cd1f353650b3d2bc767de5000da32b24317673edb1cdc89047629866e679b31d",
+      "task": "f52c6ced44f34150b40cbcf46d021a87"
+    },
+    "route_sha256": "186cdd38e9fbe9b956a0300c913c0ff6cbe1a540dd5e6b19453c63fd49e1b807",
+    "engine_sha256": "2ce22dc8892ee9179814caf37ab797f081e0293e0cc4cef719e7af673035eb30",
+    "entry_sha256": "6c4c7bc30cb56d78ef47cb4f393199804ac2691cc3ad5b97302dca57238e93e0",
+    "negative_controls_passed": 4,
+    "workers": 8,
+    "comparison_sha256": "f4eefbbd3ebc4d01633a70b51c8239df70eb74eb2e3a6b46c5121ca022ec7ef9",
+    "invocation_id": "8a52f21f6a004c4f8c993118033b29e2"
+  },
+  "admission": {
+    "workers": 8,
+    "cpu_hierarchy": [
+      {
+        "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/rbf-v2v-unit77-bounded-steps-cpu8-cgroup.service",
+        "cpu_controller_delegated": false
+      },
+      {
+        "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice",
+        "quota": "max",
+        "period": 100000
+      },
+      {
+        "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service",
+        "quota": "max",
+        "period": 100000
+      },
+      {
+        "path": "/sys/fs/cgroup/user.slice/user-1000.slice",
+        "quota": "max",
+        "period": 100000
+      },
+      {
+        "path": "/sys/fs/cgroup/user.slice",
+        "quota": "max",
+        "period": 100000
+      }
+    ],
+    "cpu_slots": 16.0,
+    "available_memory_bytes": 31047684096,
+    "required_memory_bytes": 28475232872,
+    "empirical_workload_ratio": 3.406721560574207,
+    "control_cgroup_peak_bytes": 1774452736,
+    "free_disk_bytes": 1171005063168,
+    "inventory": {
+      "unit0": {
+        "components": 477,
+        "database_bytes": 1667805184,
+        "events": 147,
+        "max_depth": 11923,
+        "max_event_bytes": 2989952,
+        "max_obs_rows": 11923,
+        "top3_obs_bytes": 178383366
+      },
+      "unit77": {
+        "components": 394,
+        "database_bytes": 1283219456,
+        "events": 310,
+        "max_depth": 38982,
+        "max_event_bytes": 3478842,
+        "max_obs_rows": 38982,
+        "top3_obs_bytes": 607702459
+      }
+    },
+    "original_cpu4_gate_bytes": 38654705664
+  },
+  "numeric_started": "2026-11-26T11:15:03.094796+00:00",
+  "terminal": null
+}

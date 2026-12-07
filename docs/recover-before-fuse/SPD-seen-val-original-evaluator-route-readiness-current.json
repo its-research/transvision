@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-10-11T10:47:00.786209+00:00",
+  "sources": [
+    {
+      "path": "/Users/lbin/transvision/tools/event_track_v2x/evaluate_source_ablation_v2.py",
+      "sha256": "a9e80719682477c3f1a4ab6030d906d20f848d2584578e3fb8dfe45c6f399356",
+      "original_pin": "a9e80719682477c3f1a4ab6030d906d20f848d2584578e3fb8dfe45c6f399356",
+      "original_pin_matches": true
+    },
+    {
+      "path": "/Users/lbin/transvision/transvision/models/event_track_v2x/tracking_evaluation_v2.py",
+      "sha256": "659fbf0cafad0e942eb2bb72023f3a4b9cc4c4cfca6883503b48f3c5c3c9b7ec",
+      "original_pin": "659fbf0cafad0e942eb2bb72023f3a4b9cc4c4cfca6883503b48f3c5c3c9b7ec",
+      "original_pin_matches": true
+    }
+  ],
+  "preferred_route": "original sealed car-only source-ablation evaluator",
+  "GT_manifest_adapter_required_for_this_route": false,
+  "GT_labels_or_stream_conversion_required": false,
+  "metric_protocol": {
+    "class": "car",
+    "ROI": "strict world XY distance from vehicle ego origin < 50m",
+    "timestamps": "native reference timestamps; no interpolation or resampling",
+    "AMOTP": "nuScenes center distance in meters, lower better",
+    "HOTA": "TrackEval oriented BEV IoU, 19 alphas, official combine_sequences"
+  },
+  "required_before_execution": [
+    "complete independently accepted new replay predictions with original world state fields, full 3316 frames and commit SHA chains",
+    "exact sealed metric library versions and source tree digests",
+    "create-once physical output directory",
+    "full prediction/GT order validation, not only key-set equality"
+  ],
+  "runtime_verified_now": true,
+  "predictions_qualified_now": false,
+  "metrics_executed": false,
+  "paper_eligible": false,
+  "golden_cases_verified": true,
+  "environment_evidence": {
+    "SPD-seen-val-original-evaluator-SSH112-runtime-current.json": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/SPD-seen-val-original-evaluator-SSH112-runtime-current.json",
+      "sha256": "ab5369c91d4dd35d2557689958dc097f269f9f962807e349aa384c974895c97d"
+    },
+    "SPD-seen-val-original-evaluator-golden-cases-current.json": {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/SPD-seen-val-original-evaluator-golden-cases-current.json",
+      "sha256": "4b733d87fb1bb17cd6ac17211028198c728f828ec01b82f7058e5c51ec90de95"
+    }
+  },
+  "updated_at": "2026-10-11T10:50:37.208979+00:00"
+}

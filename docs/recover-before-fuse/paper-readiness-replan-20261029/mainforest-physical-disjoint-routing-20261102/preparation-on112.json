@@ -1,0 +1,144 @@
+{
+  "at": "2026-11-01T22:26:10.180735+00:00",
+  "original_pins": {
+    "bootstrap": "971c5f8069c5def1a323fb248aedda476584a019c7b2902c219baa86f5e76884",
+    "dispatch": "956070ad52f157eccfa7c648c2c6a16c3499241e662da2c2288bcd9d40267136",
+    "collector": "18c03c07bd52a9890976bf53cfeafe89f0847fe56444477da947b7b0ecd541eb",
+    "verifier": "96d4778d138f3ddbd09711b8479767e6a42f90db3c7a51d13f83e2e02672b1d6"
+  },
+  "files": [
+    {
+      "name": "split-bootstrap-disjoint-four-20261102.py",
+      "bytes": 16085,
+      "sha256": "aa2eaa110a0e13197dfe6c63e1ff80433552a7d6ba14a86b4957c00035a7009f"
+    },
+    {
+      "name": "dispatch_split_disjoint_remote_SHA_once_20261102.py",
+      "bytes": 6821,
+      "sha256": "362dd4d1c42e796011a77ac2cd25720a92ad89faea70fa843b548a4fbd8aec2c"
+    },
+    {
+      "name": "collect_split_disjoint_four_outputs_20261102.py",
+      "bytes": 10294,
+      "sha256": "0810790c54307a9871001cecf6afe868ae5190f4be6305cca3d4468dd6f5bcea"
+    },
+    {
+      "name": "verify_split_disjoint_four_full46_scope_20261102.py",
+      "bytes": 14069,
+      "sha256": "fd2cf94178aa2f109d80e666861f38c805b889d59a8cfb21f2510591880826aa"
+    }
+  ],
+  "routing_controls": [
+    {
+      "name": "both idle",
+      "expected_pass": true
+    },
+    {
+      "name": "front idle rear busy",
+      "expected_pass": true
+    },
+    {
+      "name": "rear idle front busy",
+      "expected_pass": true
+    },
+    {
+      "name": "front claimant rear busy",
+      "expected_pass": true
+    },
+    {
+      "name": "rear claimant front busy",
+      "expected_pass": true
+    },
+    {
+      "name": "both busy before dispatch",
+      "expected_pass": false
+    },
+    {
+      "name": "eight active with aliases idle",
+      "expected_pass": false
+    },
+    {
+      "name": "claimant plus eight overlap",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong claimant",
+      "expected_pass": false
+    },
+    {
+      "name": "missing worker",
+      "expected_pass": false
+    },
+    {
+      "name": "duplicate worker",
+      "expected_pass": false
+    },
+    {
+      "name": "stale",
+      "expected_pass": false
+    },
+    {
+      "name": "future heartbeat",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong queue",
+      "expected_pass": false
+    },
+    {
+      "name": "unsupported queue consumer",
+      "expected_pass": false
+    },
+    {
+      "name": "unknown A100 worker",
+      "expected_pass": false
+    },
+    {
+      "name": "UUID overlap rejected",
+      "expected_pass": false
+    },
+    {
+      "name": "collected disjoint 10.100.34.18-A100:gpu0,1,2,3",
+      "expected_pass": true
+    },
+    {
+      "name": "collected rejects selected 10.100.34.18-A100:gpu0,1,2,3",
+      "expected_pass": false
+    },
+    {
+      "name": "collected rejects eight 10.100.34.18-A100:gpu0,1,2,3",
+      "expected_pass": false
+    },
+    {
+      "name": "collected rejects reserved_UUID 10.100.34.18-A100:gpu0,1,2,3",
+      "expected_pass": false
+    },
+    {
+      "name": "collected disjoint 10.100.34.18-A100:gpu4,5,6,7",
+      "expected_pass": true
+    },
+    {
+      "name": "collected rejects selected 10.100.34.18-A100:gpu4,5,6,7",
+      "expected_pass": false
+    },
+    {
+      "name": "collected rejects eight 10.100.34.18-A100:gpu4,5,6,7",
+      "expected_pass": false
+    },
+    {
+      "name": "collected rejects reserved_UUID 10.100.34.18-A100:gpu4,5,6,7",
+      "expected_pass": false
+    }
+  ],
+  "control_count": 25,
+  "all_other_bootstrap_AST_identical": true,
+  "all_other_verifier_functions_AST_identical": true,
+  "dispatch_only_source_path_and_pin_changed": true,
+  "collector_only_source_path_and_pin_changed": true,
+  "original_once_lock_and_marker_retained": true,
+  "original_all_resource_and_numeric_gates_retained": true,
+  "actual_dispatch_executed": false,
+  "live_tasks_modified": false,
+  "authority_basis": "Existing human instruction: mainforest2027 on an idle non-overlapping A100 four-GPU group; no new numerical retry or package publication count",
+  "Mac_computation": false
+}

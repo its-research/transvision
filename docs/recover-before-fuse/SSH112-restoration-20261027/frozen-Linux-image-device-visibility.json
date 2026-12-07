@@ -1,0 +1,12 @@
+{
+  "image_ID": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+  "exit_code": 0,
+  "stdout": "\n=============\n== PyTorch ==\n=============\n\nNVIDIA Release 24.12 (build 126674149)\nPyTorch Version 2.6.0a0+df5bbc0\nContainer image Copyright (c) 2024, NVIDIA CORPORATION & AFFILIATES. All rights reserved.\nCopyright (c) 2014-2024 Facebook Inc.\nCopyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)\nCopyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)\nCopyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)\nCopyright (c) 2011-2013 NYU                      (Clement Farabet)\nCopyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)\nCopyright (c) 2006      Idiap Research Institute (Samy Bengio)\nCopyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)\nCopyright (c) 2015      Google Inc.\nCopyright (c) 2015      Yangqing Jia\nCopyright (c) 2013-2016 The Caffe contributors\nAll rights reserved.\n\nVarious files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.\n\nThis container image and its contents are governed by the NVIDIA Deep Learning Container License.\nBy pulling and using the container, you accept the terms and conditions of this license:\nhttps://developer.nvidia.com/ngc/nvidia-deep-learning-container-license\n\nNOTE: The SHMEM allocation limit is set to the default of 64MB.  This may be\n   insufficient for PyTorch.  NVIDIA recommends the use of the following flags:\n   docker run --gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864 ...\n\n{\"python\": \"3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]\", \"numpy\": \"1.26.4\", \"torch\": \"2.6.0+cu124\", \"compiled_CUDA\": \"12.4\", \"CUDA_available\": true, \"GPU_count\": 1, \"GPU_name\": \"NVIDIA GeForce RTX 3060\", \"platform\": \"Linux-7.0.0-38-generic-x86_64-with-glibc2.39\"}\n",
+  "stderr": "",
+  "model_executed": false,
+  "CPU_affinity_or_memory_or_thread_caps_added": false,
+  "network_disabled_only_for_metadata_container": true,
+  "host_CUDA_globally_disabled": false,
+  "at": "2026-10-27T12:43:19.467703+08:00",
+  "scope": "Restored host frozen-image version and device visibility only; not model/input/operator or numerical qualification."
+}

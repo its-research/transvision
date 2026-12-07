@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "observed_at": "2026-11-04T13:52:26.738721+08:00",
+  "authorization_controls": 10,
+  "reader_controls": {
+    "Mac_computation": false,
+    "original_runtime_or_model_executed": false,
+    "positive": 1,
+    "real_artifacts_read": false,
+    "rejected": [
+      "missing-duplicate-count",
+      "wrong-duplicate-digest",
+      "wrong-torch",
+      "wrong-python",
+      "missing-source-pins",
+      "failed-stage",
+      "model-claim",
+      "wrong-UUID",
+      "entry_sha256",
+      "status",
+      "registration_stable_across_transport",
+      "component_package_sha256"
+    ],
+    "synthetic_only": true
+  },
+  "files": {
+    "candidate-worker-bindings.json": {
+      "bytes": 607,
+      "sha256": "5efa477751f1b5ddd7581e3c0efca8ea509f40335990a07e4e04be93f1c7521c"
+    },
+    "check_runtime_component_outputs.py": {
+      "bytes": 5396,
+      "sha256": "b1025d038c40b43aabd01288ff004b95cc785281769389f81af3bbf344a28a22"
+    },
+    "collect_runtime_components_once.py": {
+      "bytes": 9089,
+      "sha256": "976f608fd1aa9fe75dac140991dd059654e93734b4ca2ee5ef7656a555b7e72a"
+    },
+    "dispatch_runtime_components_once.py": {
+      "bytes": 7631,
+      "sha256": "18aa0bdead77590eb5cd6eeca18c357f1e1a2b660bd52fdfe09c3c73af39c51f"
+    },
+    "four-card-runtime-components.tar.gz": {
+      "bytes": 10824,
+      "sha256": "28ad027a66227e255def53e97378cd4cba98ec7202c2a0f62d219e985d1b1e29"
+    },
+    "four_card_queue_guard.py": {
+      "bytes": 2236,
+      "sha256": "353f3f2167d498e0b9feacd047d3d03118e3d8efcba82c5317f0aee5049c9b27"
+    },
+    "original_runtime_components_bootstrap.py": {
+      "bytes": 17887,
+      "sha256": "23da65d10bb2d220cdad58201bb5fa5dbbd556bbac30c590819ca861c4f272eb"
+    },
+    "verify_runtime_component_outputs.py": {
+      "bytes": 8443,
+      "sha256": "20ea47f1cfe0906ed05fe1a62df43a89dbd0c2fc971de3284f8573abbb0636d7"
+    }
+  },
+  "Task_submitted": false,
+  "actual_grant_created": false,
+  "original_config_and_package_unchanged": true
+}

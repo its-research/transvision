@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-10-12T00:54:09.042318+00:00",
+  "source": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/per-seed-scan-candidate/scan_paper_resources_world_BEV.py",
+  "sha256": "f52a9c934b6c0404db1603270808800495b2272c471576c88149613b6cf00957",
+  "finding": "Current planner accepts any nonempty subset of allowed positive constraints; it does not itself require both peak_rss_bytes and p95_seconds for formal nonfixture selection. Therefore a nonempty constraint set alone is insufficient to prove the requested memory and p95 contract.",
+  "formal_execution_admitted": false,
+  "required_next_action": "Before formal nonfixture selection, bind both prospectively declared ceilings and enforce their presence. Do not infer ceilings from observed results. Preserve measurement-only freeze rejection.",
+  "source_modified": false,
+  "experiment_started": false,
+  "candidate_fix": {
+    "checked_at": "2026-10-12T00:55:02.393026+00:00",
+    "sha256": "abae15670660ec2b84aa0b54d85ef6372a1e4ecd237b876a641c9a9924d9641e",
+    "test_report": "/Users/lbin/transvision/docs/recover-before-fuse/resource-cost-independent-20261011/formal-resource-ceiling-gate-20261012.xml",
+    "tests_passed": 7,
+    "scope": "Presence gate only; existing positive finite constraint validation still applies. No numeric caps selected. Prior source-bound plans must be regenerated, not reused. Full end-to-end qualification predates this edit and must be rerun before formal use."
+  }
+}

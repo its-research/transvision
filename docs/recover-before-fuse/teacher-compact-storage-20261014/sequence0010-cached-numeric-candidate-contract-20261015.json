@@ -1,0 +1,96 @@
+{
+  "kind": "real_teacher_sequence0010_frozen_numeric_contract_v1",
+  "sequence_id": "0010",
+  "seed": 1337,
+  "task_id": "da292c8e4a084b689f8b1daedbc42cbd",
+  "artifact": "replay-rank6",
+  "archive_sha256": "129a4d691130fe0d07b5babc44c62e5a0101cbeccc4dcdd7c8499203322180bb",
+  "archive_bytes": 34284235654,
+  "expected_events": 124,
+  "input_manifest_sha256": "5fc8aaf8fe0d78d1aa864b5860952aba43c1631e35a5594a800c865e0bb0e7de",
+  "metadata": {
+    "sources": {
+      "name": "original-oracle-container-probe-files.json",
+      "bytes": 12509,
+      "sha256": "b0f8a69a11f9a677f55470af50834f59dc3d0f8f632aa488893cd6d864e19a47"
+    },
+    "source_bytes": {
+      "name": "real-source-byte-receipt.json",
+      "bytes": 28256,
+      "sha256": "023cfbbef804b03965c572ec52e939789a9645a52247ce6da049cfc44647875d"
+    },
+    "storage": {
+      "name": "real-database-storage-readback.json",
+      "bytes": 49037,
+      "sha256": "e681a5760edc23e0801b01b711f0d17ab69533ac4d15fba05844e651313c5888"
+    },
+    "sealed": {
+      "name": "real-sealed-storage.json",
+      "bytes": 336,
+      "sha256": "ba4572ade88e892bac5bbf1352f28285f78db149f83e22854f92651aafb3a3e2"
+    },
+    "constructor": {
+      "name": "seed1337-cache-admission-constructor-inputs.json",
+      "bytes": 6623,
+      "sha256": "85d9b2fcb8e02fc841dea9984d90fe23b9e2914a168eb25df383f08d88825b1f"
+    }
+  },
+  "reader_sources": {
+    "compact_teacher_reader.py": {
+      "name": "compact_teacher_reader.py",
+      "bytes": 6723,
+      "sha256": "56d315746ef08186622898e7bf19723951a87b73c89cfcb1c1f6719cbdf84b10"
+    },
+    "compact_teacher_oracle_adapter.py": {
+      "name": "compact_teacher_oracle_adapter.py",
+      "bytes": 3548,
+      "sha256": "8fe811b32ba8a1e41813184a90f5eebb58335f06799affc7b485fb65ed24cdcb"
+    },
+    "verify_compact_teacher_collection.py": {
+      "name": "verify_compact_teacher_collection.py",
+      "bytes": 9685,
+      "sha256": "ed4df7fc528e46406cbcb3f25a1fe744de336a6a21bcfbfd75240071acdc7aa4"
+    },
+    "compact_teacher_cached_reader_candidate.py": {
+      "name": "compact_teacher_cached_reader_candidate.py",
+      "bytes": 3031,
+      "sha256": "cc3938b81c2468bf44d3e600c3b8fc083eb7f56aaa22a43d97247996817f3466"
+    },
+    "compact_teacher_cached_oracle_adapter_candidate.py": {
+      "name": "compact_teacher_cached_oracle_adapter_candidate.py",
+      "bytes": 1966,
+      "sha256": "17b9ea281cdfddff574ff630badba11d0b7c7652d666dc7b0bd8ed0821c872f4"
+    }
+  },
+  "runner": {
+    "name": "run_sequence0010_cached_numeric_candidate.py",
+    "bytes": 13093,
+    "sha256": "9ebd71be4ebf60142b1eddcff0c28695c94f5620ae321f16bf8f3bbd913c9896"
+  },
+  "resources": {
+    "CPU_affinity": [
+      1
+    ],
+    "RAM_bytes": 2147483648,
+    "swap_bytes": 0,
+    "wall_seconds": 14400,
+    "scratch_bytes": 2147483648,
+    "free_reserve_bytes": 8589934592
+  },
+  "full_teacher_target_acceptance": false,
+  "scope": "complete real original sequence0010 only; full46sequence7445event cohort provenance and aggregate admission remain mandatory",
+  "deployment_ready": false,
+  "approval_pending": true,
+  "transport_candidate": {
+    "scope": "one globally bounded64MiB exact legacy payload cache shared by all pinned oracle connections",
+    "max_cache_bytes": 67108864,
+    "max_cache_entries": 1024,
+    "original_runner_sha256": "0c20435784586811e549b9d9c0945c3d7d533379c6c56a8b958677d360f22974",
+    "only_runner_AST_change": "oracle adapter import module",
+    "original_frozen_oracle_sources_changed": false,
+    "original_resources_changed": false,
+    "full_real_numeric_pass_or_speedup_proven": false,
+    "full_teacher_final_model_reference_export_gate_preserved": true,
+    "Linux_synthetic_integration_result_sha256": "dd61b80859efca1d16229c284089dba7beaf86262a2eafc828578d979396f306"
+  }
+}

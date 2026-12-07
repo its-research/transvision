@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-10-11T08:39:34.198670+00:00",
+  "kind": "SSH112_GPU_replay_admission_gap_v1",
+  "source_contract": {
+    "path": "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_gpu_resources.py",
+    "sha256": "cf9faa743d68d34cf37cd77307dd5992a3f947de3daa5576d2d9baf14d129444",
+    "required_fields": [
+      "OMP_NUM_THREADS",
+      "OPENBLAS_NUM_THREADS",
+      "TF32",
+      "device",
+      "forward_batch_protocol",
+      "gpu_uuid",
+      "kind",
+      "memory_target_percent",
+      "torch_interop_threads",
+      "torch_threads",
+      "warmup_events"
+    ]
+  },
+  "approved_import_diagnostic": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/CUDA312-cgroup-import-rbf-cuda312-import-7a8687fb8c9d.json",
+    "sha256": "b63da8b9e167b31b86b4f20322f2880f8da887c1a7bd28eed74bf625d2029d75",
+    "scope": "CPU_import_only_CUDA_disabled"
+  },
+  "required_before_GPU_execution": {
+    "runtime_contract": [
+      "physical GPU UUID and indexed device bound",
+      "predeclared positive warmup event count",
+      "torch intra/inter-op and OMP/OpenBLAS thread counts",
+      "native causal batching and TF32 disabled"
+    ],
+    "host_isolation": [
+      "explicit replay-specific CPU affinity/quota",
+      "replay-specific physical memory and zero-swap policy",
+      "fresh GPU/process/RAM/disk admission observation"
+    ],
+    "runtime_qualification": [
+      "actual CUDA model numerical parity at original tolerance",
+      "source deployment authorization for any newly required gated modules"
+    ],
+    "measurement": [
+      "exclusive physical GPU verified independently",
+      "warmup separate from fresh forest measured replay",
+      "all events with p50/p95/p99/max and process/device memory",
+      "three resource repeats per trained seed; retain failed runs"
+    ]
+  },
+  "existing_memory_target_percent": [
+    75,
+    80
+  ],
+  "memory_target_is_not_a_hard_limit": true,
+  "import_2GiB_limit_is_not_full_replay_memory_authorization": true,
+  "replay_started": false,
+  "ready_to_launch": false,
+  "formal_I_accepted": false
+}

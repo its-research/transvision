@@ -1,0 +1,70 @@
+{
+  "prepared_at": "2026-10-19T02:47:37.333789+00:00",
+  "scope": "Exact seed2027 raw-cache and metadata dependency transfer for five frozen semantic oracles; excludes teacher restart and seed1337 reference export",
+  "destination": "lbin@10.100.35.112:/home/lbin/rbf-forest2027-semantic-inputs-retry-20261019",
+  "manifest_path": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/semantic-input-bundle-manifest-20261019.json",
+  "manifest_sha256": "d5c4e24285366dc0230b79ac4ef3ca9a11aad0e1508b27083a2936b2ba129234",
+  "manifest_frame_bytes": 16270303,
+  "setup_message_max_bytes": 1048576,
+  "expected_files": 32692,
+  "expected_bytes": 3096849673,
+  "max_input_bytes": 3096849673,
+  "resource_contract": {
+    "CPU_affinity": [
+      0
+    ],
+    "CPU_quota": 1,
+    "RAM_bytes": 2147483648,
+    "swap_bytes": 0,
+    "CUDA_disabled": true,
+    "network": "none inside receiver; SSH stdin transport",
+    "wall_seconds": 14400
+  },
+  "shared_admission_plan": {
+    "concurrent_storage_jobs": 1,
+    "scratch_bytes": 17179869184,
+    "free_floor_bytes": 8589934592,
+    "other_reserved_bytes": 9555570920,
+    "numeric_reserved_bytes": 2147483648,
+    "minimum_available_memory_bytes": 8589934592
+  },
+  "input_cap_basis": "Exact size of new semantic dependency set; separate from prior completed 94866519-byte transfer, no failed attempt cap raised",
+  "required_gates": [
+    "fresh host-process and CPU inventory",
+    "serialized lease plus fresh no-live-container, memory and disk admission",
+    "metadata frame exact size and SHA readback before payload admission",
+    "independent owned-container guard ready before payload",
+    "all manifest ordered payload bytes and exact stored set verified",
+    "independent full stored byte reread after container terminal",
+    "preserve partial output on failure; no automatic retry"
+  ],
+  "source_pins": {
+    "receive_semantic_input_bundle_candidate.py": "e4229d1c60dfc30e236bb7128b9fe9a1180e07a2ee2afcdb8e2297356fb2846a",
+    "receive_pinned_manifest_frame_candidate.py": "13035a6e6f4a14e3ecdab1fa714cc125bda1a3cb156ec78ec5ff17f536c88293",
+    "guard_first_input_supervisor_candidate.py": "e487bd7a9098ef7aa50e168591d20a69167676144821a56c230c8fe13895e3ec",
+    "guarded_input_stream_candidate.py": "cc84e07e61c151d690a0ccfdb3c2886d4e121e4de3013663af902d7010ffe1a4",
+    "shared_storage_lease_candidate.py": "f1d73b05d8ed569626ba2d4c46a196878cb19f7039ffc813d113c373baa07851"
+  },
+  "receiver_Linux_qualified": true,
+  "manifest_frame_local_qualified": true,
+  "combined_entry_Linux_qualified": true,
+  "entry_implemented": true,
+  "remote_transfer_completed": false,
+  "scientific_acceptance": false,
+  "combined_entry_evidence": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/semantic-input-entry-independent-readback-20261019.json",
+    "sha256": "0fad43b5b8e0de17fbe1171b2809497a94cdff23220430e74acbf0d1a52f41ce"
+  },
+  "real_transfer_authorization_pending": false,
+  "explicit_authorization": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/semantic-input-transfer-explicit-user-authorization-20261019.json",
+    "sha256": "97533bdb96642a61d5566788f7fbab8550a81b829ff69cee594950daa2903fc2"
+  },
+  "real_attempt_status": "retry_prepared",
+  "combined_entry_Linux_qualification_scope": "16.27MB metadata and 2MB synthetic payload only; insufficient for real payload size",
+  "real_payload_entry_qualified": false,
+  "existing_stream_max_bytes": null,
+  "retry_started": false,
+  "retry_authorized": true,
+  "fixed_entry_cap_removed": true
+}

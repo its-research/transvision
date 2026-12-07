@@ -1,0 +1,22 @@
+{
+  "bytes": 9478,
+  "SHA256": "9b5a91be6aa87b52c2be450612f941d46e8e26bd5e0ee3f143126e193ad15849",
+  "original_controller_SHA256": "6a21960f543f3900d6668275f9e6b8ec9aef057ff3a6c62e5cea10e8a59d5313",
+  "checks": [
+    "if not proof.is_file()",
+    "root.mkdir(exist_ok=False)",
+    "original.checked_prior(index,sha)",
+    "prior18_unchanged=True",
+    "len(complete)==19",
+    "remaining_sequences=27",
+    "if seq!='0050':assert before[seq]==after[seq]",
+    "len(old['Mounts'])==8",
+    "PROOF_SHA=sys.argv[1]",
+    "hashlib.sha256(proof.read_bytes()).hexdigest()==p['proof_sha256']"
+  ],
+  "nested_sources_compile": true,
+  "actual_index_written": false,
+  "original18_mounts_retained_readonly": true,
+  "completed0050_source_join_and_saved_SHA_required": true,
+  "numeric_or_model_executed": false
+}

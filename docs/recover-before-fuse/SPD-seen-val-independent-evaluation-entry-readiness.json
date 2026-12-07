@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-10-11T10:39:42.016650+00:00",
+  "source_pins": {
+    "/Users/lbin/transvision/tools/event_track_v2x/evaluate_paper.py": "803424121b0130a21a51e5914d2cddb28f347d718a4468c08d4c62da232a6f46",
+    "/Users/lbin/transvision/transvision/models/event_track_v2x/tracking_evaluation_v2.py": "659fbf0cafad0e942eb2bb72023f3a4b9cc4c4cfca6883503b48f3c5c3c9b7ec",
+    "/Users/lbin/transvision/transvision/models/event_track_v2x/paper_evaluation_policy.py": "043cabc714c68f63f3ab57acb8b46da6edb7f565b681053c498ba2e728bfcfb8",
+    "/Users/lbin/transvision/transvision/models/event_track_v2x/experiment_progress.py": "3a1c83fce56e224bae151a30dca032325ab1119c5be520ef3a4ca5e0dafa2477"
+  },
+  "required_protocol": {
+    "dataset": "spd",
+    "split": "val",
+    "evaluation_class": "car",
+    "candidates": "rbf-all-class-top64-v1",
+    "maximum_detections": 64,
+    "minimum_raw_score": 0.05
+  },
+  "scope": "Exploratory seen SPD val; no unseen generalization claim",
+  "required_evidence": [
+    "Independent full 21-sequence/3316-event replay receipt and output SHA",
+    "Separately bound GT manifest with identical protocol, frame coverage and explicit ROI",
+    "Unchanged evaluator environment and per-sequence metrics",
+    "Fixed seed1337 10000 shared sequence-level paired bootstrap"
+  ],
+  "guarded_command_template": [
+    "python",
+    "tools/event_track_v2x/evaluate_paper.py",
+    "--gt-manifest",
+    "<sealed GT manifest>",
+    "--gt-sha256",
+    "<SHA>",
+    "--replay",
+    "<independently accepted replay physical directory>",
+    "--receipt-sha256",
+    "<SHA>",
+    "--output",
+    "<new physical output directory>"
+  ],
+  "native_V2V_metrics_entry": false,
+  "AMOTP_definition": "nuScenes center distance metres lower is better; does not reproduce V2V native IoU AMOTP",
+  "evaluator_executed": false,
+  "ready_to_evaluate": false,
+  "missing": [
+    "Qualified bound forest predictions",
+    "GT-to-new-replay frame/protocol binding",
+    "Evaluator runtime admission"
+  ]
+}

@@ -1,0 +1,634 @@
+{
+  "at": "2026-10-29T23:39:53.442400+08:00",
+  "task_id": "18abed2123c14d63ac411ec7ea6ba611",
+  "status": "in_progress",
+  "platform_started": "2026-10-29 14:26:57.677000+00:00",
+  "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+  "last_update": "2026-10-29 15:39:36.310000+00:00",
+  "status_message": "",
+  "artifacts": {
+    "attempt": {
+      "bytes": 2506,
+      "sha256": "4d5ea7119895dcc4a8a85d8e16bf4add46395a318aad5ced2761f0bdc498aa89"
+    },
+    "predecessor-preservation": {
+      "bytes": 2328,
+      "sha256": "d4953704919ce9011748a486a51ef947651b212510f520f5a02684af67d72da1"
+    },
+    "predecessor-small-1": {
+      "bytes": 1503,
+      "sha256": "1a4d144372ac89f6ce3f490027e7fb4d05495eb811bc13faac2deb4510b04524"
+    },
+    "predecessor-small-2": {
+      "bytes": 1503,
+      "sha256": "8cbc7729a8f609de7de1373cf94e794ff8abd2c0fa61af94048a49eabdf8d64b"
+    },
+    "predecessor-small-3": {
+      "bytes": 2256,
+      "sha256": "e9ee3f4cd42c8e63e7c1e53eab3e5b0c1e38680f805e508aa8f3bbddecd18017"
+    },
+    "predecessor-small-4": {
+      "bytes": 2491,
+      "sha256": "57e9710b9c5668bec2acb76d115baedf055df11cad89b0ac3ed6f2b91126f33e"
+    },
+    "predecessor-small-5": {
+      "bytes": 1775,
+      "sha256": "b573a595b41acd3b7847ecdcea60f856883f401cd7c7f4cafb850d5d45fe6c94"
+    },
+    "resource-admission": {
+      "bytes": 3970,
+      "sha256": "31085d389be9b92d60134c5ff6826c96d96b211fc2739af6d8357149d7c5b19f"
+    },
+    "source-reuse-inventory": {
+      "bytes": 4554,
+      "sha256": "b1375faa8fdcac925ec0f37a82ae8043200dff5b95af617854a52d9ea4e14bbc"
+    }
+  },
+  "read_only": true,
+  "complete_log_readback": false,
+  "sequences": {
+    "0000": {
+      "latest_internal_by_phase": {
+        "production/frozen_target_progress": {
+          "phase": "frozen_target_progress",
+          "sequence": "0000",
+          "progress": {
+            "stage": "independent_teacher_jumps_once_structure",
+            "tree_verifications_started": 113876,
+            "tree_verifications_completed": 113876,
+            "prefix_rows": 58340924,
+            "current_phase": "numeric",
+            "label_counts": {
+              "numeric": {
+                "started": 56938,
+                "completed": 56938
+              },
+              "trajectory": {
+                "started": 0,
+                "completed": 0
+              }
+            },
+            "wall_seconds": 4199.549715619534,
+            "CPU_seconds": 4198.059011036,
+            "final": false,
+            "numeric_results_cached": false,
+            "tree_validation_cached": false
+          }
+        }
+      },
+      "numeric_begin": {
+        "observed_epoch": 1793284127.1913285,
+        "phase": "sequence_numeric_begin",
+        "sequence": "0000",
+        "started_epoch": 1793284127.1913016,
+        "PID": 203
+      },
+      "last_CPU_samples": [
+        {
+          "observed_epoch": 1793288387.3011408,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0000",
+          "wall_seconds": 4260.11327284947,
+          "CPU_seconds": 4258.59,
+          "CPU_increment_seconds": 59.98999999999978,
+          "RSS_bytes": 566878208,
+          "log_bytes": 141567,
+          "last_log_write_epoch": 1793288374.8135843
+        },
+        {
+          "observed_epoch": 1793288447.3020263,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0000",
+          "wall_seconds": 4320.114212419838,
+          "CPU_seconds": 4318.570000000001,
+          "CPU_increment_seconds": 59.98000000000047,
+          "RSS_bytes": 566878208,
+          "log_bytes": 143639,
+          "last_log_write_epoch": 1793288435.8175812
+        }
+      ],
+      "CPU_scope": "direct_process_only",
+      "comparable_CPU_delta": {
+        "wall_seconds": 60.000939570367336,
+        "CPU_seconds": 59.98000000000047,
+        "equivalent_cores": 0.9996510126255223,
+        "proves_numerical_progress_alone": false
+      }
+    },
+    "0004": {
+      "latest_internal_by_phase": {
+        "production/frozen_target_progress": {
+          "phase": "frozen_target_progress",
+          "sequence": "0004",
+          "progress": {
+            "stage": "independent_teacher_jumps_once_structure",
+            "tree_verifications_started": 151548,
+            "tree_verifications_completed": 151548,
+            "prefix_rows": 47367711,
+            "current_phase": "numeric",
+            "label_counts": {
+              "numeric": {
+                "started": 75774,
+                "completed": 75774
+              },
+              "trajectory": {
+                "started": 0,
+                "completed": 0
+              }
+            },
+            "wall_seconds": 4204.42087816447,
+            "CPU_seconds": 4203.030470903001,
+            "final": false,
+            "numeric_results_cached": false,
+            "tree_validation_cached": false
+          }
+        }
+      },
+      "numeric_begin": {
+        "observed_epoch": 1793284127.208587,
+        "phase": "sequence_numeric_begin",
+        "sequence": "0004",
+        "started_epoch": 1793284127.2085853,
+        "PID": 210
+      },
+      "last_CPU_samples": [
+        {
+          "observed_epoch": 1793288387.3813062,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0004",
+          "wall_seconds": 4260.174692014232,
+          "CPU_seconds": 4258.76,
+          "CPU_increment_seconds": 59.99000000000069,
+          "RSS_bytes": 569909248,
+          "log_bytes": 142012,
+          "last_log_write_epoch": 1793288376.1735842
+        },
+        {
+          "observed_epoch": 1793288447.3841026,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0004",
+          "wall_seconds": 4320.17758805491,
+          "CPU_seconds": 4318.74,
+          "CPU_increment_seconds": 59.97999999999956,
+          "RSS_bytes": 569909248,
+          "log_bytes": 144081,
+          "last_log_write_epoch": 1793288437.789581
+        }
+      ],
+      "CPU_scope": "direct_process_only",
+      "comparable_CPU_delta": {
+        "wall_seconds": 60.002896040678024,
+        "CPU_seconds": 59.97999999999956,
+        "equivalent_cores": 0.999618417739988,
+        "proves_numerical_progress_alone": false
+      }
+    },
+    "0002": {
+      "latest_internal_by_phase": {
+        "production/frozen_target_progress": {
+          "phase": "frozen_target_progress",
+          "sequence": "0002",
+          "progress": {
+            "stage": "independent_teacher_jumps_once_structure",
+            "tree_verifications_started": 89756,
+            "tree_verifications_completed": 89756,
+            "prefix_rows": 38654819,
+            "current_phase": "numeric",
+            "label_counts": {
+              "numeric": {
+                "started": 44878,
+                "completed": 44878
+              },
+              "trajectory": {
+                "started": 0,
+                "completed": 0
+              }
+            },
+            "wall_seconds": 3920.968203296885,
+            "CPU_seconds": 3919.8136250639996,
+            "final": false,
+            "numeric_results_cached": false,
+            "tree_validation_cached": false
+          }
+        }
+      },
+      "numeric_begin": {
+        "observed_epoch": 1793284127.2117684,
+        "phase": "sequence_numeric_begin",
+        "sequence": "0002",
+        "started_epoch": 1793284127.2117646,
+        "PID": 209
+      },
+      "last_CPU_samples": [
+        {
+          "observed_epoch": 1793288387.3817396,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0002",
+          "wall_seconds": 4260.191143244505,
+          "CPU_seconds": 4256.25,
+          "CPU_increment_seconds": 59.98999999999978,
+          "RSS_bytes": 632446976,
+          "log_bytes": 130242,
+          "last_log_write_epoch": 1793288373.2375844
+        },
+        {
+          "observed_epoch": 1793288447.3845406,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0002",
+          "wall_seconds": 4320.193868851289,
+          "CPU_seconds": 4316.2300000000005,
+          "CPU_increment_seconds": 59.98000000000047,
+          "RSS_bytes": 632446976,
+          "log_bytes": 132312,
+          "last_log_write_epoch": 1793288435.9535813
+        }
+      ],
+      "CPU_scope": "direct_process_only",
+      "comparable_CPU_delta": {
+        "wall_seconds": 60.002725606784225,
+        "CPU_seconds": 59.98000000000047,
+        "equivalent_cores": 0.9996212570920081,
+        "proves_numerical_progress_alone": false
+      }
+    },
+    "0008": {
+      "latest_internal_by_phase": {
+        "production/frozen_target_progress": {
+          "phase": "frozen_target_progress",
+          "sequence": "0008",
+          "progress": {
+            "stage": "independent_teacher_jumps_once_structure",
+            "tree_verifications_started": 70968,
+            "tree_verifications_completed": 70968,
+            "prefix_rows": 42525107,
+            "current_phase": "numeric",
+            "label_counts": {
+              "numeric": {
+                "started": 35484,
+                "completed": 35484
+              },
+              "trajectory": {
+                "started": 0,
+                "completed": 0
+              }
+            },
+            "wall_seconds": 4146.281415967271,
+            "CPU_seconds": 4145.109439605,
+            "final": false,
+            "numeric_results_cached": false,
+            "tree_validation_cached": false
+          }
+        }
+      },
+      "sequence_download_begin": {
+        "observed_epoch": 1793284127.2119832,
+        "phase": "sequence_download_begin",
+        "sequence": "0008",
+        "bytes": 1045164028
+      },
+      "sequence_download_complete": {
+        "observed_epoch": 1793284156.7711809,
+        "phase": "sequence_download_complete",
+        "sequence": "0008",
+        "sha256": "650e6aaa297cb994a70faffed4b0f33483b8fdff01fb6ead3b442e2aaac08a1d"
+      },
+      "numeric_begin": {
+        "observed_epoch": 1793284156.7725925,
+        "phase": "sequence_numeric_begin",
+        "sequence": "0008",
+        "started_epoch": 1793284156.7725906,
+        "PID": 215
+      },
+      "last_CPU_samples": [
+        {
+          "observed_epoch": 1793288356.8715649,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0008",
+          "wall_seconds": 4200.099971516058,
+          "CPU_seconds": 4198.84,
+          "CPU_increment_seconds": 59.99000000000069,
+          "RSS_bytes": 550813696,
+          "log_bytes": 138347,
+          "last_log_write_epoch": 1793288348.3215857
+        },
+        {
+          "observed_epoch": 1793288416.8727221,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0008",
+          "wall_seconds": 4260.101134929806,
+          "CPU_seconds": 4258.82,
+          "CPU_increment_seconds": 59.97999999999956,
+          "RSS_bytes": 550813696,
+          "log_bytes": 140407,
+          "last_log_write_epoch": 1793288408.9415827
+        }
+      ],
+      "CPU_scope": "direct_process_only",
+      "comparable_CPU_delta": {
+        "wall_seconds": 60.001163413748145,
+        "CPU_seconds": 59.97999999999956,
+        "equivalent_cores": 0.9996472832767818,
+        "proves_numerical_progress_alone": false
+      }
+    },
+    "0010": {
+      "latest_internal_by_phase": {
+        "production/frozen_target_progress": {
+          "phase": "frozen_target_progress",
+          "sequence": "0010",
+          "progress": {
+            "stage": "independent_teacher_jumps_once_structure",
+            "tree_verifications_started": 88983,
+            "tree_verifications_completed": 88983,
+            "prefix_rows": 60410716,
+            "current_phase": "numeric",
+            "label_counts": {
+              "numeric": {
+                "started": 44492,
+                "completed": 44491
+              },
+              "trajectory": {
+                "started": 0,
+                "completed": 0
+              }
+            },
+            "wall_seconds": 4204.245134787634,
+            "CPU_seconds": 4202.8363589420005,
+            "final": false,
+            "numeric_results_cached": false,
+            "tree_validation_cached": false
+          }
+        }
+      },
+      "sequence_download_begin": {
+        "observed_epoch": 1793284127.2150269,
+        "phase": "sequence_download_begin",
+        "sequence": "0010",
+        "bytes": 424226717
+      },
+      "sequence_download_complete": {
+        "observed_epoch": 1793284142.2914965,
+        "phase": "sequence_download_complete",
+        "sequence": "0010",
+        "sha256": "02221b8295a1a7a1ac6f9847935cc3c386af13b887a4e7bc55490232c94efcff"
+      },
+      "numeric_begin": {
+        "observed_epoch": 1793284142.2926655,
+        "phase": "sequence_numeric_begin",
+        "sequence": "0010",
+        "started_epoch": 1793284142.2926629,
+        "PID": 213
+      },
+      "last_CPU_samples": [
+        {
+          "observed_epoch": 1793288342.3880775,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0010",
+          "wall_seconds": 4200.096219334751,
+          "CPU_seconds": 4198.679999999999,
+          "CPU_increment_seconds": 59.97999999999956,
+          "RSS_bytes": 513060864,
+          "log_bytes": 141930,
+          "last_log_write_epoch": 1793288335.4215863
+        },
+        {
+          "observed_epoch": 1793288402.389506,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0010",
+          "wall_seconds": 4260.097651615739,
+          "CPU_seconds": 4258.66,
+          "CPU_increment_seconds": 59.98000000000047,
+          "RSS_bytes": 513060864,
+          "log_bytes": 143994,
+          "last_log_write_epoch": 1793288395.8695834
+        }
+      ],
+      "CPU_scope": "direct_process_only",
+      "comparable_CPU_delta": {
+        "wall_seconds": 60.0014322809875,
+        "CPU_seconds": 59.98000000000047,
+        "equivalent_cores": 0.9996428038436372,
+        "proves_numerical_progress_alone": false
+      }
+    },
+    "0016": {
+      "latest_internal_by_phase": {
+        "production/frozen_target_progress": {
+          "phase": "frozen_target_progress",
+          "sequence": "0016",
+          "progress": {
+            "stage": "independent_teacher_jumps_once_structure",
+            "tree_verifications_started": 128847,
+            "tree_verifications_completed": 128847,
+            "prefix_rows": 115902415,
+            "current_phase": "numeric",
+            "label_counts": {
+              "numeric": {
+                "started": 64424,
+                "completed": 64423
+              },
+              "trajectory": {
+                "started": 0,
+                "completed": 0
+              }
+            },
+            "wall_seconds": 4172.568752659485,
+            "CPU_seconds": 4171.101798211001,
+            "final": false,
+            "numeric_results_cached": false,
+            "tree_validation_cached": false
+          }
+        }
+      },
+      "sequence_download_begin": {
+        "observed_epoch": 1793284127.2192204,
+        "phase": "sequence_download_begin",
+        "sequence": "0016",
+        "bytes": 587696103
+      },
+      "sequence_download_complete": {
+        "observed_epoch": 1793284147.7686121,
+        "phase": "sequence_download_complete",
+        "sequence": "0016",
+        "sha256": "09df7b6c23f70da849a359e587cc758aa6a72fb42c58a4a7acd646dd30a3e7cb"
+      },
+      "numeric_begin": {
+        "observed_epoch": 1793284147.770052,
+        "phase": "sequence_numeric_begin",
+        "sequence": "0016",
+        "started_epoch": 1793284147.7700498,
+        "PID": 214
+      },
+      "last_CPU_samples": [
+        {
+          "observed_epoch": 1793288347.856815,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0016",
+          "wall_seconds": 4200.087781818584,
+          "CPU_seconds": 4198.6,
+          "CPU_increment_seconds": 59.98000000000047,
+          "RSS_bytes": 516497408,
+          "log_bytes": 141391,
+          "last_log_write_epoch": 1793288334.5895865
+        },
+        {
+          "observed_epoch": 1793288407.8581004,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0016",
+          "wall_seconds": 4260.08907180652,
+          "CPU_seconds": 4258.59,
+          "CPU_increment_seconds": 59.98999999999978,
+          "RSS_bytes": 516497408,
+          "log_bytes": 143466,
+          "last_log_write_epoch": 1793288394.8215833
+        }
+      ],
+      "CPU_scope": "direct_process_only",
+      "comparable_CPU_delta": {
+        "wall_seconds": 60.001289987936616,
+        "CPU_seconds": 59.98999999999978,
+        "equivalent_cores": 0.9998118375798403,
+        "proves_numerical_progress_alone": false
+      }
+    },
+    "0005": {
+      "latest_internal_by_phase": {
+        "production/frozen_target_progress": {
+          "phase": "frozen_target_progress",
+          "sequence": "0005",
+          "progress": {
+            "stage": "independent_teacher_jumps_once_structure",
+            "tree_verifications_started": 112618,
+            "tree_verifications_completed": 112618,
+            "prefix_rows": 37425424,
+            "current_phase": "numeric",
+            "label_counts": {
+              "numeric": {
+                "started": 56309,
+                "completed": 56309
+              },
+              "trajectory": {
+                "started": 0,
+                "completed": 0
+              }
+            },
+            "wall_seconds": 4142.255578633398,
+            "CPU_seconds": 4141.2018290060005,
+            "final": false,
+            "numeric_results_cached": false,
+            "tree_validation_cached": false
+          }
+        }
+      },
+      "sequence_download_complete": {
+        "observed_epoch": 1793284156.9007535,
+        "phase": "sequence_download_complete",
+        "sequence": "0005",
+        "sha256": "8e98eaa05eed4e11b5fa528e205907d86e950ba6bf32ea2216f549e3ed1ae3fd"
+      },
+      "numeric_begin": {
+        "observed_epoch": 1793284156.9019167,
+        "phase": "sequence_numeric_begin",
+        "sequence": "0005",
+        "started_epoch": 1793284156.901915,
+        "PID": 216
+      },
+      "last_CPU_samples": [
+        {
+          "observed_epoch": 1793288356.992946,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0005",
+          "wall_seconds": 4200.091931164265,
+          "CPU_seconds": 4198.89,
+          "CPU_increment_seconds": 59.98000000000047,
+          "RSS_bytes": 570937344,
+          "log_bytes": 137682,
+          "last_log_write_epoch": 1793288350.2455857
+        },
+        {
+          "observed_epoch": 1793288416.9943306,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0005",
+          "wall_seconds": 4260.093312129378,
+          "CPU_seconds": 4258.89,
+          "CPU_increment_seconds": 60.0,
+          "RSS_bytes": 570937344,
+          "log_bytes": 139758,
+          "last_log_write_epoch": 1793288411.4975824
+        }
+      ],
+      "CPU_scope": "direct_process_only",
+      "comparable_CPU_delta": {
+        "wall_seconds": 60.00138096511364,
+        "CPU_seconds": 60.0,
+        "equivalent_cores": 0.9999769844445007,
+        "proves_numerical_progress_alone": false
+      }
+    },
+    "0001": {
+      "latest_internal_by_phase": {
+        "production/frozen_target_progress": {
+          "phase": "frozen_target_progress",
+          "sequence": "0001",
+          "progress": {
+            "stage": "independent_teacher_jumps_once_structure",
+            "tree_verifications_started": 135831,
+            "tree_verifications_completed": 135831,
+            "prefix_rows": 65081971,
+            "current_phase": "numeric",
+            "label_counts": {
+              "numeric": {
+                "started": 67916,
+                "completed": 67915
+              },
+              "trajectory": {
+                "started": 0,
+                "completed": 0
+              }
+            },
+            "wall_seconds": 4219.996535014361,
+            "CPU_seconds": 4218.524157778001,
+            "final": false,
+            "numeric_results_cached": false,
+            "tree_validation_cached": false
+          }
+        }
+      },
+      "last_CPU_samples": [
+        {
+          "observed_epoch": 1793288387.311132,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0001",
+          "wall_seconds": 4260.122101264074,
+          "CPU_seconds": 4258.62,
+          "CPU_increment_seconds": 59.98000000000047,
+          "RSS_bytes": 561278976,
+          "log_bytes": 143090,
+          "last_log_write_epoch": 1793288379.6775842
+        },
+        {
+          "observed_epoch": 1793288447.312538,
+          "phase": "sequence_CPU_sample",
+          "sequence": "0001",
+          "wall_seconds": 4320.1235020421445,
+          "CPU_seconds": 4318.599999999999,
+          "CPU_increment_seconds": 59.97999999999956,
+          "RSS_bytes": 561278976,
+          "log_bytes": 145169,
+          "last_log_write_epoch": 1793288440.345581
+        }
+      ],
+      "CPU_scope": "direct_process_only",
+      "comparable_CPU_delta": {
+        "wall_seconds": 60.00140077807009,
+        "CPU_seconds": 59.97999999999956,
+        "equivalent_cores": 0.999643328692447,
+        "proves_numerical_progress_alone": false
+      }
+    }
+  },
+  "raw_path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-3090-optimized-restart-20261029/dispatch/attempt-observation-20261029T233953442400.raw.json",
+  "raw_sha256": "156ee3fa74146c9feaf62e99e660a1223f17ca45f210fe7747458d9fd6940173",
+  "scientific_acceptance": false,
+  "absent_recent_sequence_is_not_proof_of_absence": true
+}

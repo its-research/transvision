@@ -1,0 +1,61 @@
+{
+  "at": "2026-10-28T06:07:58.887549+08:00",
+  "original_maker": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/prepare_sequence0077_only_after_complete_source.py",
+  "original_maker_sha256": "9ab73b7e78b2a85dcaede5e8634f066309f6cab46422a9dcabebbce53ec563d2",
+  "candidate": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/prepare_sequence0077_known0084_identity_guard.py",
+  "candidate_sha256": "eaacb13d450f4a5a2f5447adf8b123e424a1dc62f82d2625a83295e45d274142",
+  "change": "Only generated launch admission: permit exact frozen running0084 identity; unknown containers still refused",
+  "checks": [
+    {
+      "case": "known0060-only",
+      "expected_accept": true,
+      "passed": true
+    },
+    {
+      "case": "known0084-exact",
+      "expected_accept": true,
+      "passed": true
+    },
+    {
+      "case": "unknown-refused",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "wrong-image",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "wrong-output-command",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "wrong-entrypoint",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "wrong-user",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "not-running",
+      "expected_accept": false,
+      "passed": true
+    },
+    {
+      "case": "writable-root",
+      "expected_accept": false,
+      "passed": true
+    }
+  ],
+  "numerical_runner_generation_unchanged": true,
+  "source_full_archive_and_all7_SHA_gates_unchanged": true,
+  "input_preflight_and_8GiB_free_guards_unchanged": true,
+  "actual_numeric_started": false,
+  "existing_live_entries_modified": false,
+  "teacher_modified": false
+}

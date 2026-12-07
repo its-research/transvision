@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "checks": [
+    "no CPU0 or single-core requirement",
+    "legacy explicit unavailable CPU rejected",
+    "active container rejected",
+    "insufficient scratch rejected"
+  ],
+  "scope": "mocked shared-resource admission; no Linux execution",
+  "source_sha256": "04fbcc9b9c1106350e10836a735f927fd8160943751e5c4db2714d5363925bf7",
+  "resource_observation": {
+    "disk_free_bytes": 107374182400,
+    "required_bytes": 34359738368,
+    "MemAvailable_bytes": 17179869184,
+    "active_container_ids": [],
+    "CPU": null,
+    "observed_CPU_affinity": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "live_jobs_modified": false
+}

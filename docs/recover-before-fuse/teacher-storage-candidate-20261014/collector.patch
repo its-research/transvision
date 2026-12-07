@@ -1,0 +1,37 @@
+--- frozen-collector
++++ stream-candidate
+@@ -308,6 +308,8 @@
+     parser.add_argument('--seed',type=int,choices=(1337,2027,3407),required=True)
+     for name in ('main-admission','main-byte-admission','published-prerequisite','job-journal','readback','output'):
+         parser.add_argument('--'+name,type=Path,required=True)
++    parser.add_argument('--max-unpacked-bytes-per-rank', type=int, required=True)
++    parser.add_argument('--max-members-per-rank', type=int, required=True)
+     args = parser.parse_args()
+     own = Path(__file__).resolve().parent
+     frozen = json.loads((own/'source-freeze.json').read_bytes())
+@@ -331,8 +333,14 @@
+         reader = load(helper,pinned,'teacher_exact_cloud_byte_reader')
+         inventory = {}
+         for key in sorted(task.artifacts):
+-            path = args.readback/(key+('.tar.gz' if key.startswith('replay-rank') else '.json'))
+-            inventory[key] = reader.read_artifact(task,key,path)
++            if key.startswith('replay-rank'):
++                from clearml_stream_transport import read_rank
++                rank = int(key.removeprefix('replay-rank'))
++                inventory[key] = read_rank(task, key, args.readback/f'rank{rank}-unpack',
++                    max_unpacked_bytes=args.max_unpacked_bytes_per_rank,
++                    max_members=args.max_members_per_rank)
++            else:
++                inventory[key] = reader.read_artifact(task,key,args.readback/(key+'.json'))
+         report = json.loads((args.readback/'receipt.json').read_bytes())
+         event_path = R/f'artifacts/rbf-original-cache-CPU-metadata-export-v1-20261001/seed{args.seed}/events.json'
+         assert sha(event_path) == plan['events']['sha256'] and event_path.stat().st_size == plan['events']['bytes']
+@@ -363,7 +371,7 @@
+         natives = {}; factors = {}
+         for rank in range(plan['world_size']):
+             dest = args.readback/f'rank{rank}-unpack'
+-            reader.unpack(args.readback/f'replay-rank{rank}.tar.gz',dest)
++            assert dest.is_dir() and (dest/'archive-byte-binding.json').is_file()
+             for sequence in sequences[rank::plan['world_size']]:
+                 assert sequence and '/' not in sequence and '\\' not in sequence and sequence not in ('.','..')
+                 native = dest/f'rank-{rank}'/sequence; natives[sequence] = native

@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-10-21T15:25:56.798865+00:00",
+  "scope": "Complete seed1337 scorer resource lifecycle review, not numeric qualification",
+  "capacity_task": "8ec590b6ed54416887d64dd06ac3c0eb",
+  "measured_four_process_peak_RSS_sum_bytes": 12851060736,
+  "simultaneous_MemAvailable_bytes": 45736583168,
+  "capacity_retains_cases_per_rank": 3,
+  "producer_cases_per_rank_simultaneously": 1,
+  "case_transition_note": "Previous current/batch loop variables can remain until rebound; triple retained-case probe provides additional object headroom, but does not prove allocator upper bound.",
+  "independent_verifier": {
+    "starts_after_all_producer_processes_join": true,
+    "Torch_import_forbidden": true,
+    "loads_one_case_per_iteration": true,
+    "assignment_transition_can_temporarily_hold_two_case_arrays": true,
+    "two_max_case_arrays_bytes": 236544000,
+    "reference_batch_rows": 64,
+    "numeric_tolerance_unchanged": {
+      "atol": 0.0001,
+      "rtol": 0.0001
+    }
+  },
+  "disk": {
+    "original_full_floor_bytes": 471220470920,
+    "A100_teacher_reserve_bytes": 454501766510,
+    "separate_host_scorer_exclusive_floor_bytes": 16718704410,
+    "compressed_probe_archive_not_used_as_disk_bound": true
+  },
+  "candidate_RAM_floor_bytes": 42949672960,
+  "candidate_RAM_floor_is_limit": false,
+  "candidate_RAM_floor_is_proven_peak": false,
+  "RAM_floor_ratio_to_measured_RSS": 3.3421111176981677,
+  "existing_plan_RAM_floor_not_changed": true,
+  "remaining_checks": [
+    "Inspect actual independent reference temporary-array dimensions and cache retention before adopting RAM floor",
+    "Bind exact four UUID Docker visibility with whole eight-worker reservation",
+    "Fresh resource admission at dispatch and within runtime"
+  ],
+  "resource_admitted": false,
+  "dispatch_ready": false
+}

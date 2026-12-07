@@ -1,0 +1,126 @@
+{
+  "at": "2026-10-29T10:00:33.017224+08:00",
+  "scope": "original8-rank native-loader integration candidate, local validation only",
+  "source_files": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/native-eight-rank-integration/qualified_native_loader.py",
+      "bytes": 8371,
+      "sha256": "6ba514a56495655d98d7ba334f6e87ed709cd39c82678eeaf8d351ecae8288b7"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/native-eight-rank-integration/qualify_eight_rank.py",
+      "bytes": 3837,
+      "sha256": "5cd9438d1364d6be4c5650fde65e79fc7d87c63557f92795caa4cbf60e749a2f"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/native-eight-rank-integration/lossless_image_loader.py",
+      "bytes": 7079,
+      "sha256": "00cfb4ab78ac3a63dad186bcdbca15d8760b2bcb5258ef76d9c735389b45b4c4"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/native-eight-rank-integration/compare_frozen_pipeline_boundary.py",
+      "bytes": 11372,
+      "sha256": "365c31f2f514505f466f9f888ac28039f3f2f39404cb9ad4e953f6c8db23d953"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/native-eight-rank-integration/test_native_integration.py",
+      "bytes": 6857,
+      "sha256": "e8dd2f9e43a29a4517f7f5337fbfc1baf6deb66f64566e357a47513c1c83fc94"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/native-eight-rank-integration/local-native-integration-controls.json",
+      "bytes": 4101,
+      "sha256": "8942ea17492ef65e8bd4d875d51c8b99151f1a69db35188d0f47d54cd1f4fa8b"
+    }
+  ],
+  "original_entry_sha256": "eb49076afc774364e050d658fc5f7f7b38a02f0f4dd7a57248b8a869d38a3cfb",
+  "preserved_original_training_lines_byte_exact": true,
+  "all_controls_passed": true,
+  "controls_count": 12,
+  "model_batch_shape": [
+    6,
+    1,
+    3,
+    544,
+    960
+  ],
+  "world_size": 8,
+  "workers_per_rank": 24,
+  "prefetch": 2,
+  "global_batch": 48,
+  "original_FP16_loss_scale": 32,
+  "no_model_input_budget_or_numeric_tolerance_change": true,
+  "code_changes": [
+    "replace only the original DataLoader global in the unchanged frozen builder function",
+    "encode only image transport after original collate; verify complete original batch digest after decode",
+    "worker and parent transport RNG attestation without altering RNG state",
+    "record actual24-worker PIDs and readonly memory observations in each native rank own output"
+  ],
+  "qualified_existing_Linux_boundary": {
+    "task_id": "b102d97a7f324f06a3f7de7cd44fedb3",
+    "batches": 64,
+    "samples": 384,
+    "complete_byte_layout_and_rng_parity": true
+  },
+  "native_eight_rank_qualification_complete": false,
+  "actual192_worker_memory_peak_measured": false,
+  "OOM_fixed": false,
+  "native_model_step_executed": false,
+  "remote_task_created": false,
+  "publication_started": false,
+  "original_eight_rank_once_authorization_consumed": false,
+  "release_ready": true,
+  "before_release": [
+    "specific new internal-source package publication approval and full registered SHA readback",
+    "fresh physical worker/queue intersection and original runtime/input admission",
+    "actual192-worker/modelmemory and zero cgroupOOM delta to be measured; original minimum admission is not proof of success"
+  ],
+  "limits": [
+    "local controls executed zero new workers and no native model",
+    "8-rank constructor checks do not prove distributed execution",
+    "current CPU pressure/latency and full training efficiency remain unmeasured",
+    "success would qualify a native one-step environment only, not full training or independent native metrics"
+  ],
+  "local_controls_total": 40,
+  "release_preparation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/SparseCoop-lossless-loader-candidate-20261029/native-eight-rank-integration/release-preparation.json",
+    "sha256": "3203bdc2b02a71faaf97ddda52e0e3c59bb7019a236b51426b7c083985992180"
+  },
+  "package": {
+    "name": "frozen-native-transport-candidate",
+    "bytes": 81920,
+    "sha256": "2200ea3fe0f42233cb2ee090c935de3932a01810e0acb3dd9e444896299c0417",
+    "members": {
+      "lossless_image_loader.py": {
+        "bytes": 7079,
+        "sha256": "00cfb4ab78ac3a63dad186bcdbca15d8760b2bcb5258ef76d9c735389b45b4c4"
+      },
+      "compare_frozen_pipeline_boundary.py": {
+        "bytes": 11372,
+        "sha256": "365c31f2f514505f466f9f888ac28039f3f2f39404cb9ad4e953f6c8db23d953"
+      },
+      "qualified_native_loader.py": {
+        "bytes": 8371,
+        "sha256": "6ba514a56495655d98d7ba334f6e87ed709cd39c82678eeaf8d351ecae8288b7"
+      },
+      "qualify_eight_rank.py": {
+        "bytes": 3837,
+        "sha256": "5cd9438d1364d6be4c5650fde65e79fc7d87c63557f92795caa4cbf60e749a2f"
+      },
+      "validate_native_transport.py": {
+        "bytes": 3878,
+        "sha256": "3e2e6dab063fe1132f4b376e47615d2be55bb2001cade6e36941b9b257ccd195"
+      },
+      "native-integration-contract.json": {
+        "bytes": 879,
+        "sha256": "6f5cdc90eafbd7420b30f25f22c2c1677c45680ac2ca79e0fb66d863a25ae307"
+      },
+      "execution-plan.json": {
+        "bytes": 31929,
+        "sha256": "eb1b14fe46aa99e7696e9fbfe1832fc00cb5b0a6ce1edc3ba6a0440000eb2c62"
+      }
+    }
+  },
+  "specific_package_publication_approval_pending": true,
+  "release_scope": "Prepared for one original-config8-rank runtime qualification, not full training; no publication or execution yet"
+}

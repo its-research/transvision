@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-10-19T06:45:56.880905+00:00",
+  "candidate_source_sha256": "6588fc9b7482abe863351550223b61e5e2353ba2d500f733f982428318064d80",
+  "exact_change": "wrap RestrictedFactors only inside _RecoveryOffKernel._decode before conditional_action",
+  "accelerated": [
+    "RestrictedFactors.children candidate history checks",
+    "bounded last-expansion root reuse"
+  ],
+  "unchanged_paths": [
+    "HistoryRestriction.kernel_choice repeated ancestor projections",
+    "_RecoveryOffKernel._admitted_handle ancestry reconstruction",
+    "active-path reconstruction before conditional_action",
+    "output-path materialization and final ancestry reconstruction",
+    "SQLite factor/state serialization"
+  ],
+  "root_cause_confirmed": false,
+  "whole_replay_speedup_qualified": false,
+  "current_validation_continues_unchanged": true,
+  "next_evidence_needed": [
+    "complete paired replay with late slow events",
+    "separate actual multicore resource and performance measurement",
+    "phase-level attribution if late-event timings do not improve"
+  ],
+  "interpretation": "Repeated ancestry reconstruction is a source-based bottleneck hypothesis, not measured root cause. One-CPU partial-prefix timings cannot establish multicore scaling."
+}

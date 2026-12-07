@@ -1,0 +1,70 @@
+{
+  "reports": [
+    {
+      "member": "CPU-candidate-admission/acceptance.json",
+      "sha256": "a26c27c62f3eba4b76640d2ece2cbee5d5e1a151242da59e8271da79170069f1",
+      "keys": [
+        "kind",
+        "candidate_database_sha256",
+        "reference_acceptance_sha256",
+        "source_sha256",
+        "fresh_oracle_sha256",
+        "correspondence_sha256",
+        "fresh_state_sha256",
+        "events",
+        "states",
+        "predictions",
+        "max_fresh_state_abs_error",
+        "branch_commitments_independently_bound",
+        "request_commitments_independently_bound",
+        "max_branch_projection_abs_difference",
+        "complete_audit_and_raw_structural_table_correspondence",
+        "atol",
+        "rtol",
+        "actual_GPU_execution",
+        "full_cohort_accepted",
+        "production_promotion_allowed",
+        "paper_performance_complete"
+      ],
+      "resource_fields": {}
+    },
+    {
+      "member": "CPU-candidate-admission/fresh-state-independent.json",
+      "sha256": "437c9ed7a6836b2964ef4fe8a3387d0948f066705a0750861a9932a6e2a33b20",
+      "keys": [
+        "sequence",
+        "database_sha256",
+        "states",
+        "events",
+        "predictions",
+        "max_abs_error",
+        "atol",
+        "rtol",
+        "stored_states_and_chosen_outputs_checked",
+        "identity_search_and_partition_bound_acceptance",
+        "paper_performance_complete"
+      ],
+      "resource_fields": {}
+    },
+    {
+      "member": "CPU-candidate-admission/structural-and-event-correspondence.json",
+      "sha256": "a89ff9560e7aa5cb0528427c16eb8ad65a17cdaf1bd4186f029a5d38557c2d88",
+      "keys": [
+        "tables",
+        "events",
+        "predictions",
+        "max_output_state_abs_difference",
+        "branch_commitments_independently_bound",
+        "branch_prediction_pairs_checked",
+        "max_branch_projection_abs_difference",
+        "stored_component_summaries_bound",
+        "request_commitments_independently_bound",
+        "original_default_decision_scope_exactly_preserved",
+        "final_commit_hashes"
+      ],
+      "resource_fields": {}
+    }
+  ],
+  "full_GPU_workload_peak_memory_proven": false,
+  "scope": "SHA verified historical CPU report field review; numeric acceptance does not prove GPU resource capacity"
+}

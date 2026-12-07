@@ -1,0 +1,33 @@
+{
+  "kind": "A100_independent_CPU_worker_startup_candidate",
+  "host": "10.100.34.18",
+  "environment": {
+    "CLEARML_WORKER_ID": "10.100.34.18-A100:cpu-rbf",
+    "CLEARML_CPU_ONLY": "1"
+  },
+  "argv": [
+    "clearml-agent",
+    "daemon",
+    "--foreground",
+    "--queue",
+    "CPU-A100-RBF",
+    "--create-queue",
+    "--cpu-only",
+    "--docker"
+  ],
+  "primary_reference": "https://www.clear.ml/docs/latest/docs/clearml_agent/clearml_agent_ref/",
+  "sequential_worker": true,
+  "use_existing_authenticated_agent_configuration": true,
+  "no_services_mode": true,
+  "GPU_workers_not_modified": true,
+  "required_before_execution": [
+    "trusted host identity and SSH access or administrator deployment",
+    "check host agent version supports specified CLI options",
+    "check independent Docker CPU memory swap disk contract",
+    "verify test task has no GPU device exposure and bounded shared resource usage"
+  ],
+  "task_resource_caps_not_increased": true,
+  "queue_created": false,
+  "worker_started": false,
+  "scientific_task_started": false
+}

@@ -1,0 +1,34 @@
+{
+  "created_at": "2026-10-20T05:05:14.169362+00:00",
+  "original_sha256": "d125c05272d49798eafb70e62ee6ccf5a0a640e83dce4f03e678a626781ae2a0",
+  "candidate_sha256": "b4b03a8898bb1b7f2403441da0ed1a62814e02408c3aa7063b55d2ce6ca1f4cf",
+  "change": "Replace stale fixed PidsLimit assertion with observation, consistent with observe_without_added_limits contract",
+  "checks": [
+    {
+      "daemon_pids_limit": null,
+      "recorded_unchanged": true
+    },
+    {
+      "daemon_pids_limit": 0,
+      "recorded_unchanged": true
+    },
+    {
+      "daemon_pids_limit": -1,
+      "recorded_unchanged": true
+    },
+    {
+      "daemon_pids_limit": 64,
+      "recorded_unchanged": true
+    },
+    {
+      "daemon_pids_limit": 4096,
+      "recorded_unchanged": true
+    }
+  ],
+  "syntax_passed": true,
+  "original_frozen_package_unchanged": true,
+  "remote_deployed": false,
+  "retry_launched": false,
+  "full_supervisor_runtime_verified": false,
+  "scientific_acceptance": false
+}

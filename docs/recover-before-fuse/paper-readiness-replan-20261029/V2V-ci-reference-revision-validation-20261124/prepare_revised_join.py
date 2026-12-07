@@ -34,6 +34,19 @@ def build(source, spec, routes, pins, revision, *, historical=None):
                             ('expected,4,dbsha','expected,8,dbsha')]:
                 assert old in helper
                 helper=helper.replace(old,new)
+    if historical and 'quartet_files' in historical:
+        assert spec['unit'] in (44,71,75,78)
+        bundled = historical['quartet_files']
+        assert bundled['revised_oracle.py'] == files['revised_oracle.py']
+        assert bundled['runtime_readonly.py'] == files['runtime_readonly.py']
+        files.update(bundled)
+        helper = replace_once(helper, "    assert e['source_sha256']", """    assert e['kernel_adapter_sha256'] == files['quartet_prefix_kernel.py']
+    assert e['kernel_loader_sha256'] == files['bounded_kernel_oracle.py']
+    assert e['source_sha256']""")
+        assert helper.count('== 4') == 2
+        helper = helper.replace('== 4', '== 16')
+        helper = replace_once(helper, 'expected_coverage(db,4)', 'expected_coverage(db,16)')
+        helper = replace_once(helper, 'expected,4,dbsha', 'expected,16,dbsha')
     compile(helper,'revised_fresh_source_binding.py','exec')
     start = source.index('        raw_task=')
     end = source.index('        missing=', start)

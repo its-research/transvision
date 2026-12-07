@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-10-19T06:49:14.121172+00:00",
+  "source_sha256": "903f023f35f6af88d3d667203e17288fb2841e47f318a679191c6ee4a4239c2a",
+  "tests_passed": 6,
+  "reference": "exact frozen HistoryRestriction class extracted from SHA-pinned original source",
+  "scope": "isolated immutable-prefix projection reuse; not integrated into running candidate",
+  "synthetic_reuse_check": {
+    "depth": 99,
+    "candidate_queries": 100,
+    "observed_ancestor_calls": 99
+  },
+  "Linux_verified": false,
+  "real_tracker_verified": false,
+  "memory_contract_verified": false,
+  "production_deployed": false,
+  "running_paired_replay_modified": false,
+  "remaining": [
+    "full actual tracker/store lifecycle and audit parity",
+    "Linux and real-event validation before integration",
+    "measure bounded projection storage across actual components"
+  ],
+  "broader_checks": [
+    "24 randomized correlated disjoint-history fixtures",
+    "weak kernel ownership and owner invalidation",
+    "SHA-pinned frozen SQLite prefix and binary-lifting ancestor methods with 8-entry LRU; exact choices, reduced SELECTs, unchanged DB bytes"
+  ]
+}

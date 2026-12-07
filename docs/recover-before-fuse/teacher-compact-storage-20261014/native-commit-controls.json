@@ -1,0 +1,38 @@
+{
+  "controls": [
+    {
+      "control": "positive_frozen_reference",
+      "passed": true
+    },
+    {
+      "control": "truncated_jsonl",
+      "rejected": "native event stream truncated or extended"
+    },
+    {
+      "control": "sql_mismatch",
+      "rejected": "native JSONL differs from SQLite"
+    },
+    {
+      "control": "timing_order",
+      "rejected": "native event timing differs"
+    },
+    {
+      "control": "final_chain",
+      "rejected": "final native chain differs"
+    },
+    {
+      "control": "event_timestamp",
+      "rejected": "native timestamp differs"
+    },
+    {
+      "control": "causal_request",
+      "rejected": "original causal deliveries differ"
+    }
+  ],
+  "scientific_acceptance": false,
+  "source_sha256": {
+    "tools/event_track_v2x/verify_compact_teacher_native_rows.py": "cb05b45f28347c9bd813551d35a599dad147faf10a66b2087cebee1bf0630141",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/check_native_commit_controls.py": "67cbf9d9a49cc29c63c0cb5cc85c85df73a1be4b0fa815a95fcce74515bea01c"
+  },
+  "scope": "Synthetic controls against unchanged frozen collector; not real archive or numerical acceptance"
+}

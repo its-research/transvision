@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-10-21T15:41:23.689715+08:00",
+  "tasks": [
+    {
+      "task": "dd343428c89e4f80acf68b3c501043ff",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "artifacts": [
+        "full-output-input-admission",
+        "full-output-job",
+        "optimized-bundle"
+      ],
+      "latest_log_timestamp": 1792568481841,
+      "latest_log": "nk\", \"states\": 38555, \"total_states\": 88354, \"workers\": 8, \"wall_seconds\": 87.69783066771924, \"cpu_seconds\": 647.355926825}\n{\"stage\": \"fresh_state:0060:events\", \"completed\": 0, \"unit\": \"verified_events\", \"rank\": 2}\n{\"stage\": \"fresh_state:0060:states\", \"completed\": 38811, \"unit\": \"verified_states\", \"rank\": 2}\n{\"stage\": \"optimized_fresh_chunk\", \"states\": 38811, \"total_states\": 88354, \"workers\": 8, \"wall_seconds\": 87.69805535394698, \"cpu_seconds\": 648.714445912}\n{\"stage\": \"fresh_state:0060:events\", \"completed\": 0, \"unit\": \"verified_events\", \"rank\": 2}\n{\"stage\": \"fresh_state:0060:states\", \"completed\": 39067, \"unit\": \"verified_states\", \"rank\": 2}\n{\"stage\": \"optimized_fresh_chunk\", \"states\": 39067, \"total_states\": 88354, \"workers\": 8, \"wall_seconds\": 87.69829661399126, \"cpu_seconds\": 650.529157297}\n{\"stage\": \"fresh_state:0060:events\", \"completed\": 0, \"unit\": \"verified_events\", \"rank\": 2}\n{\"stage\": \"fresh_state:0060:states\", \"completed\": 39323, \"unit\": \"verified_states\", \"rank\": 2}\n{\"stage\": \"optimized_fresh_chunk\", \"states\": 39323, \"total_states\": 88354, \"workers\": 8, \"wall_seconds\": 87.6985131856054, \"cpu_seconds\": 652.890266307}\n{\"stage\": \"fresh_state:0060:events\", \"completed\": 0, \"unit\": \"verified_events\", \"rank\": 2}\n{\"stage\": \"fresh_state:0060:states\", \"completed\": 39579, \"unit\": \"verified_states\", \"rank\": 2}\n{\"stage\": \"optimized_fresh_chunk\", \"states\": 39579, \"total_states\": 88354, \"workers\": 8, \"wall_seconds\": 87.6987348087132, \"cpu_seconds\": 655.8123368}\n{\"stage\": \"fresh_state:0060:events\", \"completed\": 0, \"unit\": \"verified_events\", \"rank\": 2}\n{\"stage\": \"fresh_state:0060:states\", \"completed\": 39835, \"unit\": \"verified_states\", \"rank\": 2}\n{\"stage\": \"optimized_fresh_chunk\", \"states\": 39835, \"total_states\": 88354, \"workers\": 8, \"wall_seconds\": 87.69895812263712, \"cpu_seconds\": 659.147352047}\n{\"stage\": \"fresh_state:0060:events\", \"completed\": 0, \"unit\": \"verified_events\", \"rank\": 2}\n{\"stage\": \"fresh_state:0060:states\", \"completed\": 40091, \"unit\": \"verified_states\", \"rank\": 2}\n{\"stage\": \"optimized_fresh_chunk\", \"states\": 40091, \"total_states\": 88354, \"workers\": 8, \"wall_seconds\": 88.05505738267675, \"cpu_seconds\": 663.136615348}\n{\"stage\": \"fresh_state:0060:events\", \"completed\": 0, \"unit\": \"verified_events\", \"rank\": 2}\n{\"stage\": \"fresh_state:0060:states\", \"completed\": 40347, \"unit\": \"verified_states\", \"rank\": 2}\n{\"stage\": \"optimized_fresh_chunk\", \"states\": 40347, \"total_states\": 88354, \"workers\": 8, \"wall_seconds\": 89.11079306760803, \"cpu_seconds\": 668.148675819}\n"
+    },
+    {
+      "task": "2642a57055da45d19d817b131d84fac1",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "artifacts": [
+        "replay-rank0-sequence0000",
+        "replay-rank0-sequence0000-byte-readback",
+        "replay-rank0-sequence0000-storage",
+        "replay-rank3-sequence0004",
+        "replay-rank3-sequence0004-byte-readback",
+        "replay-rank3-sequence0004-storage",
+        "resource-before-inputs",
+        "resource-inputs-verified"
+      ],
+      "latest_log_timestamp": 1792568325214,
+      "latest_log": "{\"completed\": 41, \"elapsed_seconds\": 4141.232201430015, \"estimated_finish_utc\": \"2026-10-21T12:31:00.812507+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_seconds\": 17538.94522216823, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_percent\": 28.67132867132867, \"recent_units_per_second\": 0.00581562908760772, \"stage\": \"paper_replay_events\", \"total\": 143, \"units_per_second\": 0.009900434944421187}\n"
+    }
+  ],
+  "previous_turn_classification": "verified_wait",
+  "consecutive_wait_turns": 3,
+  "blocker": "Existing independent audit and teacher have not published terminal complete artifacts required by downstream collection and qualification; current preparation is ready and no additional authorized independent dispatch can bypass these evidence/resource gates.",
+  "remote_tasks_modified": false,
+  "goal_achieved": false
+}

@@ -1,0 +1,719 @@
+{
+  "at": "2026-10-28T17:22:13.041433+08:00",
+  "kind": "original_diagnostic_anchor_readback_only",
+  "entry_sha256": "4a7edc2c9c0a1571231a0611666256835b81d70b40b9b530e55d683c33871531",
+  "lifecycle_report_sha256": "b32dff56c8105e70accd3c3c2644e62ac39b257c4f66d471f15114366b19a5a2",
+  "followup_sha256": "aae48d1fba8f632f57e495b97766ac1466a80e3fe1f3c0f3dddbcb8aa6e70750",
+  "sources": [
+    {
+      "seed": 1337,
+      "method": "M0",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M0-seed-1337/diagnostics.jsonl.gz",
+      "sha256": "5c5acce29befa42e5c6af72e417870359975df4c950e2f834f4a47a1e0dd277a",
+      "original_frame_records": 3316,
+      "receipt_sha256": "bf48eae89005d4805c6a23b186a04df73fd7acc2dccb98d7451f91c8ba876d95"
+    },
+    {
+      "seed": 1337,
+      "method": "M4",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/birth/first/M4-seed-1337/diagnostics.jsonl.gz",
+      "sha256": "25e6bdb183768e12823aaf7affcdd8096c06bf51b11e845934d259a22a3999a2",
+      "original_frame_records": 3316,
+      "receipt_sha256": "4d14b06f0a1e8090260433e6cb0fda2abedff3471c8484aa94ed30c158660e7f"
+    },
+    {
+      "seed": 2027,
+      "method": "M0",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M0-seed-2027/diagnostics.jsonl.gz",
+      "sha256": "c2cdcfff2cb056da7e2976c9d0ad1412c96d37f22f9086bcf7ffda563caf4f6a",
+      "original_frame_records": 3316,
+      "receipt_sha256": "f453701bd22d6229fcfb41ee55f0bc7be5ee7853b325c78533a65ba30766d2c4"
+    },
+    {
+      "seed": 2027,
+      "method": "M4",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/birth/first/M4-seed-2027/diagnostics.jsonl.gz",
+      "sha256": "0035f86201de1b61d4665b1912128b14d3d03d55386987de4122c198731fda84",
+      "original_frame_records": 3316,
+      "receipt_sha256": "64057e5ad1f13dcff48eab0c775b72b8f82570a2502d7e13bd404291c3cc7879"
+    },
+    {
+      "seed": 3407,
+      "method": "M0",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/M0-seed-3407/diagnostics.jsonl.gz",
+      "sha256": "50fdd11637f3f2b86eaa54a1f4f7bb7884daa1146efeba7c790e3af810840b8c",
+      "original_frame_records": 3316,
+      "receipt_sha256": "1c3fe996b3bab22aabed719cb7594af357d7471a51f37a669c0172d015fb4ac4"
+    },
+    {
+      "seed": 3407,
+      "method": "M4",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/birth/first/M4-seed-3407/diagnostics.jsonl.gz",
+      "sha256": "e0683d9cbac72659eebed917bbe2da9159e422a63c8cefcc848cd8e249924a6b",
+      "original_frame_records": 3316,
+      "receipt_sha256": "946c7545fdc508adb1015c0d3b55a8ba16c08d29c09299b43d9353e6a9bca237"
+    }
+  ],
+  "original_frames_per_stream": 3316,
+  "fixed_birth_records": 21,
+  "M0_original_birth_rejection_events_verified": 21,
+  "M4_original_birth_events_verified": 21,
+  "all_42_diagnostic_and_prediction_commits_match": true,
+  "original_event_bytes": [
+    {
+      "seed": 1337,
+      "sequence_id": "0007",
+      "frame_id": "001757",
+      "node_index": 23,
+      "method": "M0",
+      "prediction_commit_sha256": "af739fa4b0b31737d3c93e0661b6264cea947c0bcab63a0b05f2a386ae4395f3",
+      "diagnostic_commit_sha256": "6fce133a4f404f27a0bb40d53006a65df671377859bc16740d0db577d8b2dfff",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 23,
+        "score": 0.13066103618144467
+      }
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0007",
+      "frame_id": "001757",
+      "node_index": 23,
+      "method": "M4",
+      "prediction_commit_sha256": "94e464776db0920af8aeef76d64f3e270acc9124905117c438a21801e857caa6",
+      "diagnostic_commit_sha256": "c35285a06b3450744ff82f5dec79df759c2bb86bc1ea7316d843901bab7ac009",
+      "original_event": {
+        "birth_effective_score": 0.9941022643044157,
+        "event": "birth",
+        "node_index": 23,
+        "node_score": 0.13066103618144467,
+        "score": 0.9941022643044157,
+        "track_id": "0007:000031"
+      }
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0015",
+      "frame_id": "003073",
+      "node_index": 33,
+      "method": "M0",
+      "prediction_commit_sha256": "7184a753f6e90e88fce7f4c1f4e62e7e54c55695527c0e79b4338e5a3b9cfbc8",
+      "diagnostic_commit_sha256": "b8312f8b203a5209d239c657e402eb381eb02d51f58564148b5bce6347e85d99",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 33,
+        "score": 0.00359081430557182
+      }
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0015",
+      "frame_id": "003073",
+      "node_index": 33,
+      "method": "M4",
+      "prediction_commit_sha256": "60ad3a9393f6c5ece858b2994962ad997beec1d56e5105eb184b029a30c1a75d",
+      "diagnostic_commit_sha256": "362ad81343f2014c57d0d8eb87134230465a2c2c6e6839f2c010d63b223921d4",
+      "original_event": {
+        "birth_effective_score": 0.9932290480706466,
+        "event": "birth",
+        "node_index": 33,
+        "node_score": 0.00359081430557182,
+        "score": 0.9932290480706466,
+        "track_id": "0015:000017"
+      }
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0020",
+      "frame_id": "003873",
+      "node_index": 6,
+      "method": "M0",
+      "prediction_commit_sha256": "e8ede307195cf6dd6032a910418a1c6c2b6f572455b7921f705af7f5343dd02a",
+      "diagnostic_commit_sha256": "fbb511f91ee1728fef228f96f325e18a89c3dfca357a0e86d286c89555ff8c3b",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 6,
+        "score": 8.900526787664782e-06
+      }
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0020",
+      "frame_id": "003873",
+      "node_index": 6,
+      "method": "M4",
+      "prediction_commit_sha256": "78ffea5b550f7dbc6fd6565c543d7a0cc3bc4b3a58e7bd81d3cadeffd1611abb",
+      "diagnostic_commit_sha256": "ea276259841ae824de4b11e6b43e97ce16216ffaec1ab2bd76f736a12eefd6f2",
+      "original_event": {
+        "birth_effective_score": 0.9937131524896545,
+        "event": "birth",
+        "node_index": 6,
+        "node_score": 8.900526787664782e-06,
+        "score": 0.9937131524896545,
+        "track_id": "0020:000008"
+      }
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0021",
+      "frame_id": "004097",
+      "node_index": 19,
+      "method": "M0",
+      "prediction_commit_sha256": "787c67208c7e5fd03fa76a39792fd2d22036711551e4a865951013ad8008f945",
+      "diagnostic_commit_sha256": "5641f63ffd670ad02a5c3372ccbe571afc924e2b162512d4990448ce45a95966",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 19,
+        "score": 0.006375567419007896
+      }
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0021",
+      "frame_id": "004097",
+      "node_index": 19,
+      "method": "M4",
+      "prediction_commit_sha256": "c59b2e4695f0e96a5910a82deb5019d92b8de366e8bc484397f3fb3c8c98d7e4",
+      "diagnostic_commit_sha256": "121896e6c7bdb13992f3e56fd5b48c045695e492c32bb751ea37f6555e2c38dd",
+      "original_event": {
+        "birth_effective_score": 0.9807841395799693,
+        "event": "birth",
+        "node_index": 19,
+        "node_score": 0.006375567419007896,
+        "score": 0.9807841395799693,
+        "track_id": "0021:000014"
+      }
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0042",
+      "frame_id": "007663",
+      "node_index": 20,
+      "method": "M0",
+      "prediction_commit_sha256": "f4f062c6f22935bdad5a39c26267604db84830447e9d9ece7ce28696a6bdcf4b",
+      "diagnostic_commit_sha256": "a8c8adb4540edf0be312aac9b1cbcd3d114750f1e17c9d071d6cf68a25dc79ec",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 20,
+        "score": 0.11257850819678522
+      }
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0042",
+      "frame_id": "007663",
+      "node_index": 20,
+      "method": "M4",
+      "prediction_commit_sha256": "b7b0cc56e0b7c9058e5f3df8b9cb7be2d1a52f8f7ca1d25c0747382f5e596c32",
+      "diagnostic_commit_sha256": "7c473fcec066c56ec19a8df03eb6f3874fbd1f6adbf3051592a245bc3d191b02",
+      "original_event": {
+        "birth_effective_score": 0.9956987104897551,
+        "event": "birth",
+        "node_index": 20,
+        "node_score": 0.11257850819678522,
+        "score": 0.9956987104897551,
+        "track_id": "0042:000013"
+      }
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0058",
+      "frame_id": "010512",
+      "node_index": 42,
+      "method": "M0",
+      "prediction_commit_sha256": "7fa6909f5cec2b95d53a78009a7b4c3e984cb2bf0f90429be3b5cc7066bc7834",
+      "diagnostic_commit_sha256": "9cbc5208e21a6697d93111863b00d9731b6b4be80cdd4370ddc0cc41e1c6a1bd",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 42,
+        "score": 0.000359758466988872
+      }
+    },
+    {
+      "seed": 1337,
+      "sequence_id": "0058",
+      "frame_id": "010512",
+      "node_index": 42,
+      "method": "M4",
+      "prediction_commit_sha256": "4e188cac97f42340dfa97a449d3567cafc52290e1da4a52b60b243158b8a6d19",
+      "diagnostic_commit_sha256": "8825346f1aabaddc4061cbe1e121bcc87004f4d6e180f86e53ad7c10a01bae94",
+      "original_event": {
+        "birth_effective_score": 0.7152476194994508,
+        "event": "birth",
+        "node_index": 42,
+        "node_score": 0.000359758466988872,
+        "score": 0.7152476194994508,
+        "track_id": "0058:000036"
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0003",
+      "frame_id": "000949",
+      "node_index": 49,
+      "method": "M0",
+      "prediction_commit_sha256": "d351171204a50e32faef08eb4a4127c4272484c3bd9c2866650f0706b2d7aab0",
+      "diagnostic_commit_sha256": "f69865688e9548ba030cd8ebba94c42ac6b77842433e0221bc1ba0dfee966329",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 49,
+        "score": 0.00585726033058903
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0003",
+      "frame_id": "000949",
+      "node_index": 49,
+      "method": "M4",
+      "prediction_commit_sha256": "afe103b1165ce5573a28f7d9342177ff55d50f2d5f0e61bb6462f7a9c954f0f6",
+      "diagnostic_commit_sha256": "e25a68a46eb2f98f91eddc3552809261ddbb85b460137720803b9b27a429cb6b",
+      "original_event": {
+        "birth_effective_score": 0.992952883362089,
+        "event": "birth",
+        "node_index": 49,
+        "node_score": 0.00585726033058903,
+        "score": 0.992952883362089,
+        "track_id": "0003:000055"
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0003",
+      "frame_id": "000949",
+      "node_index": 50,
+      "method": "M0",
+      "prediction_commit_sha256": "d351171204a50e32faef08eb4a4127c4272484c3bd9c2866650f0706b2d7aab0",
+      "diagnostic_commit_sha256": "f69865688e9548ba030cd8ebba94c42ac6b77842433e0221bc1ba0dfee966329",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 50,
+        "score": 0.20666114848196954
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0003",
+      "frame_id": "000949",
+      "node_index": 50,
+      "method": "M4",
+      "prediction_commit_sha256": "afe103b1165ce5573a28f7d9342177ff55d50f2d5f0e61bb6462f7a9c954f0f6",
+      "diagnostic_commit_sha256": "e25a68a46eb2f98f91eddc3552809261ddbb85b460137720803b9b27a429cb6b",
+      "original_event": {
+        "birth_effective_score": 0.9886344084976332,
+        "event": "birth",
+        "node_index": 50,
+        "node_score": 0.20666114848196954,
+        "score": 0.9886344084976332,
+        "track_id": "0003:000056"
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0007",
+      "frame_id": "001757",
+      "node_index": 23,
+      "method": "M0",
+      "prediction_commit_sha256": "523320609ba2d44904fae976136d3f14c79f4e5c5ffff368daf3734ee9c6aeb8",
+      "diagnostic_commit_sha256": "19733b3f4f3c7f03075331391d03d24a35e99fcaea453e0675d20df5e9bbdcca",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 23,
+        "score": 0.03302170249617263
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0007",
+      "frame_id": "001757",
+      "node_index": 23,
+      "method": "M4",
+      "prediction_commit_sha256": "20d472b79e74fafc3f90bcc38c053b7fae1468093f0bc09ce9b7b56ef6579bce",
+      "diagnostic_commit_sha256": "5cc5ab5a4cd627a673f5b115429057f69f47a7a0aa28f881bd5952d699dc7649",
+      "original_event": {
+        "birth_effective_score": 0.9941022643044157,
+        "event": "birth",
+        "node_index": 23,
+        "node_score": 0.03302170249617263,
+        "score": 0.9941022643044157,
+        "track_id": "0007:000031"
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0014",
+      "frame_id": "002899",
+      "node_index": 15,
+      "method": "M0",
+      "prediction_commit_sha256": "bc32e7344b5b4541b4d5771d001abf1040b916811c0318e01c56891939574f9a",
+      "diagnostic_commit_sha256": "3220bdbf336351148137b68db1ac53c47c60c3a2c719e2f18580d916c8f2f305",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 15,
+        "score": 0.0037810242135873752
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0014",
+      "frame_id": "002899",
+      "node_index": 15,
+      "method": "M4",
+      "prediction_commit_sha256": "20eb7f88f4b6104ccca8fb76bfb8b2f87bd27332413c999fc0bca07533bd3efa",
+      "diagnostic_commit_sha256": "19d2162372db122b743f8a2d9d79c968302ff74d4d2294fef4f5f2d6d20862af",
+      "original_event": {
+        "birth_effective_score": 0.997148843548736,
+        "event": "birth",
+        "node_index": 15,
+        "node_score": 0.0037810242135873752,
+        "score": 0.997148843548736,
+        "track_id": "0014:000022"
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0014",
+      "frame_id": "002899",
+      "node_index": 21,
+      "method": "M0",
+      "prediction_commit_sha256": "bc32e7344b5b4541b4d5771d001abf1040b916811c0318e01c56891939574f9a",
+      "diagnostic_commit_sha256": "3220bdbf336351148137b68db1ac53c47c60c3a2c719e2f18580d916c8f2f305",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 21,
+        "score": 0.12183984175886965
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0014",
+      "frame_id": "002899",
+      "node_index": 21,
+      "method": "M4",
+      "prediction_commit_sha256": "20eb7f88f4b6104ccca8fb76bfb8b2f87bd27332413c999fc0bca07533bd3efa",
+      "diagnostic_commit_sha256": "19d2162372db122b743f8a2d9d79c968302ff74d4d2294fef4f5f2d6d20862af",
+      "original_event": {
+        "birth_effective_score": 0.9290300077489209,
+        "event": "birth",
+        "node_index": 21,
+        "node_score": 0.12183984175886965,
+        "score": 0.9290300077489209,
+        "track_id": "0014:000023"
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0015",
+      "frame_id": "003073",
+      "node_index": 33,
+      "method": "M0",
+      "prediction_commit_sha256": "18114e8179a79447c450501f66cfeb227920adf2569289de6ca80e5198facaee",
+      "diagnostic_commit_sha256": "39d90dc91fcb5bb3d7905cb04f54f56aae8f0f4c73aeab0d4b37f6fb0b76122a",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 33,
+        "score": 0.0014648918867140078
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0015",
+      "frame_id": "003073",
+      "node_index": 33,
+      "method": "M4",
+      "prediction_commit_sha256": "12bfe30ffbdfc2c9390f3cefaac96547af9fffeafe88a88aada39e73025f0ad0",
+      "diagnostic_commit_sha256": "a60421cc8145e9efcdd3d09d29d6ac3a2ff5adf1a7744bf2401a5fa94d9f9c41",
+      "original_event": {
+        "birth_effective_score": 0.9932290480706466,
+        "event": "birth",
+        "node_index": 33,
+        "node_score": 0.0014648918867140078,
+        "score": 0.9932290480706466,
+        "track_id": "0015:000017"
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0020",
+      "frame_id": "003873",
+      "node_index": 6,
+      "method": "M0",
+      "prediction_commit_sha256": "cfe8ca7534161a64bb3211ff8aa214743d479c5ddd98eb95ceb64d9280f4a9db",
+      "diagnostic_commit_sha256": "fd785af33c2565a882298bfacf2471d38c4c31e14ecb42a38970efc30b7a4d36",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 6,
+        "score": 7.9163175950544e-05
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0020",
+      "frame_id": "003873",
+      "node_index": 6,
+      "method": "M4",
+      "prediction_commit_sha256": "8659b60f1cd80e8cb92c5c251fffe1b9cf942a8f2deb0c79e41e415e8f857469",
+      "diagnostic_commit_sha256": "e0c8450a8b5a09b2b032e02c09b3bd7fe8510cb431aedcaa1cc1d2acb0feaac2",
+      "original_event": {
+        "birth_effective_score": 0.9937131524896545,
+        "event": "birth",
+        "node_index": 6,
+        "node_score": 7.9163175950544e-05,
+        "score": 0.9937131524896545,
+        "track_id": "0020:000008"
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0021",
+      "frame_id": "004097",
+      "node_index": 19,
+      "method": "M0",
+      "prediction_commit_sha256": "88d8a43b1d462f03714a4f986ac2b17b8c482a4f06ea9572a18e1890cf9f1ca4",
+      "diagnostic_commit_sha256": "1b33ecdf57cbd8bf452667269f8e9bf02e301de0825fe8f2134ab148c47fdfdb",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 19,
+        "score": 0.04816400977771942
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0021",
+      "frame_id": "004097",
+      "node_index": 19,
+      "method": "M4",
+      "prediction_commit_sha256": "2750f37f74d3956db9df7328e94782d259a717a71a70e93602c83ff2a926add4",
+      "diagnostic_commit_sha256": "fdca5f81ca72cc398ad2b4ce6ef36048dc28faf9d2ee23cd05e5599e392de8dc",
+      "original_event": {
+        "birth_effective_score": 0.9807841395799693,
+        "event": "birth",
+        "node_index": 19,
+        "node_score": 0.04816400977771942,
+        "score": 0.9807841395799693,
+        "track_id": "0021:000014"
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0042",
+      "frame_id": "007663",
+      "node_index": 20,
+      "method": "M0",
+      "prediction_commit_sha256": "e3e329762e6991be704abf06a21e4f025f1bd81a8d7fabc00d6ee8504eb45603",
+      "diagnostic_commit_sha256": "cd0dc8dc966d9bbcc2867fcc9b7e8ef891d99feea81b1b2e6eb55dc626648894",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 20,
+        "score": 0.0005566302800554861
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0042",
+      "frame_id": "007663",
+      "node_index": 20,
+      "method": "M4",
+      "prediction_commit_sha256": "63793af5a55275dddbd36f5d665f2b4536b9b4464174f6756486ed34f39be330",
+      "diagnostic_commit_sha256": "f7ff80ffd3b1cf4aa814f7dad46b83f68a25696bd1c01b6ad94a1af0c331a2ed",
+      "original_event": {
+        "birth_effective_score": 0.9956987104897551,
+        "event": "birth",
+        "node_index": 20,
+        "node_score": 0.0005566302800554861,
+        "score": 0.9956987104897551,
+        "track_id": "0042:000013"
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0058",
+      "frame_id": "010512",
+      "node_index": 42,
+      "method": "M0",
+      "prediction_commit_sha256": "945086a2196e9ea31bd5a8d49b8e408aa43409108f9a706065b0a05f7b187233",
+      "diagnostic_commit_sha256": "126c7a9470e0602f9078bc3cafd6c6ffd799fa32405a87e96ddb5f0f940a9dcc",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 42,
+        "score": 6.637053955470125e-05
+      }
+    },
+    {
+      "seed": 2027,
+      "sequence_id": "0058",
+      "frame_id": "010512",
+      "node_index": 42,
+      "method": "M4",
+      "prediction_commit_sha256": "42040796617b0aff7e2c06bb5ee45200a61a1f10db82f8c3c4ec6e397ab6bb3f",
+      "diagnostic_commit_sha256": "79e03b418bb12fdfd1f6f2b279d8380418f32dcca459dfd08646f2bfc13335ff",
+      "original_event": {
+        "birth_effective_score": 0.7152476194994508,
+        "event": "birth",
+        "node_index": 42,
+        "node_score": 6.637053955470125e-05,
+        "score": 0.7152476194994508,
+        "track_id": "0058:000036"
+      }
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0007",
+      "frame_id": "001757",
+      "node_index": 23,
+      "method": "M0",
+      "prediction_commit_sha256": "b0ce559b30a1e2cb2f81800e39cff8346346ab0466efdd3cfd69ef231eda9e05",
+      "diagnostic_commit_sha256": "3ed3a0b6227d0129cc7d3b5bb774975c7baa4c3bab56583194677a5a0059e112",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 23,
+        "score": 0.17806566783577177
+      }
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0007",
+      "frame_id": "001757",
+      "node_index": 23,
+      "method": "M4",
+      "prediction_commit_sha256": "921993ba8520f905fbe295e767de7db2608a756c62b93409ca221062c1e6ce4d",
+      "diagnostic_commit_sha256": "d41c43283c797ee1fca1a3ed687772f7718bade978e7db53946db845adfbd696",
+      "original_event": {
+        "birth_effective_score": 0.9941022643044157,
+        "event": "birth",
+        "node_index": 23,
+        "node_score": 0.17806566783577177,
+        "score": 0.9941022643044157,
+        "track_id": "0007:000031"
+      }
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0015",
+      "frame_id": "003073",
+      "node_index": 33,
+      "method": "M0",
+      "prediction_commit_sha256": "b430e7574b8da3d5c3b335765f5e3cc613d0c10bd122a24e19a76c01b9d4a06d",
+      "diagnostic_commit_sha256": "c980a8f3c5e2ec96ab26a0532363b4f8c46f5f9e7f7b916c26cc98749ec61ee1",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 33,
+        "score": 0.008914260750552615
+      }
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0015",
+      "frame_id": "003073",
+      "node_index": 33,
+      "method": "M4",
+      "prediction_commit_sha256": "3753b4b24886c1068a91e24e890a2fa790843b15835012caf6e24c3bb00649ec",
+      "diagnostic_commit_sha256": "8fa2dcc8a7828734aed9bfd19ff3236c99acbdf66a9eb68ffbd33e15053e653c",
+      "original_event": {
+        "birth_effective_score": 0.9932290480706466,
+        "event": "birth",
+        "node_index": 33,
+        "node_score": 0.008914260750552615,
+        "score": 0.9932290480706466,
+        "track_id": "0015:000017"
+      }
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0020",
+      "frame_id": "003873",
+      "node_index": 6,
+      "method": "M0",
+      "prediction_commit_sha256": "863e952c7738dd8e6089c6495e71a28d66ced0ad54d3252cb85a222e8cacdd1f",
+      "diagnostic_commit_sha256": "861846b98352338fea16ed8a1df5443cc898e49df48cc8b7144a15e74dd8ff30",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 6,
+        "score": 0.0004625545665945602
+      }
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0020",
+      "frame_id": "003873",
+      "node_index": 6,
+      "method": "M4",
+      "prediction_commit_sha256": "2151eec6b9e53948efebc6532aaa823adc81caff2aa9610462b5d0a1425e2df8",
+      "diagnostic_commit_sha256": "d99575971085d802f6142801c0c817ec6fbc9f093894a2d0879132a9a39f21dd",
+      "original_event": {
+        "birth_effective_score": 0.9937131524896545,
+        "event": "birth",
+        "node_index": 6,
+        "node_score": 0.0004625545665945602,
+        "score": 0.9937131524896545,
+        "track_id": "0020:000008"
+      }
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0021",
+      "frame_id": "004103",
+      "node_index": 23,
+      "method": "M0",
+      "prediction_commit_sha256": "09c36c08a4a3f64b6840f59dca8cb6ae3a2e92cb7957be7dee10dfb3224f35d9",
+      "diagnostic_commit_sha256": "be5e4fdaa50ce355d84144f6e95469f5e42b1d39f54da9bc3ffbfd783dddbd77",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 23,
+        "score": 0.11163768291911509
+      }
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0021",
+      "frame_id": "004103",
+      "node_index": 23,
+      "method": "M4",
+      "prediction_commit_sha256": "6d937fd3a6f939e2b622d41804be655b309a31603b195d2efd1799551fb57a40",
+      "diagnostic_commit_sha256": "64f6a7750f2ea79b139d4f2658ae100c8e166b6f808d201c4c97aac3dad4c8b0",
+      "original_event": {
+        "birth_effective_score": 0.9836552205590401,
+        "event": "birth",
+        "node_index": 23,
+        "node_score": 0.11163768291911509,
+        "score": 0.9836552205590401,
+        "track_id": "0021:000014"
+      }
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0042",
+      "frame_id": "007663",
+      "node_index": 20,
+      "method": "M0",
+      "prediction_commit_sha256": "3a83e60d4f230ae7dbe1c5fccbd4c2d77f300656ff585e06287391d32c389822",
+      "diagnostic_commit_sha256": "899c2aaea0498552ccdcc0e80d5807563c15a24160c4263854787f0a0f4f1fa9",
+      "original_event": {
+        "event": "birth_rejected_score",
+        "node_index": 20,
+        "score": 0.0031457589954348845
+      }
+    },
+    {
+      "seed": 3407,
+      "sequence_id": "0042",
+      "frame_id": "007663",
+      "node_index": 20,
+      "method": "M4",
+      "prediction_commit_sha256": "8c61c02e5bb4e5512da827b82f8f85ac8016412270ea19b946eb2b6c40610e4d",
+      "diagnostic_commit_sha256": "4ecd8fb26ca44985666c9f67562830bcae39ba551601caef7e366301b3613862",
+      "original_event": {
+        "birth_effective_score": 0.9956987104897551,
+        "event": "birth",
+        "node_index": 20,
+        "node_score": 0.0031457589954348845,
+        "score": 0.9956987104897551,
+        "track_id": "0042:000013"
+      }
+    }
+  ],
+  "no_new_GT_matching_replay_or_inference": true,
+  "later_causal_effect_proven": false,
+  "physical_identity_or_recovery_truth_proven": false,
+  "full_E_F_K_or_A_K_accepted": false
+}

@@ -1,0 +1,45 @@
+{
+  "at": "2026-10-28T11:17:32.679874+08:00",
+  "entry_SHA": "cbd4d3226dff536b67b8b1648a748db645ed3080ac701f75d14de2a6678f50dc",
+  "baseline_report_SHA": "441c252d0b8cb6d1b87d14fefa6e5fc11284c0c7479a350e2a4f72d267ee49e1",
+  "software_checks": [
+    {
+      "name": "same_complete_report_accepts",
+      "expected_success": true,
+      "observed_success": true
+    },
+    {
+      "name": "only_three_explicit_elapsed_clocks_excluded",
+      "expected_success": true,
+      "observed_success": true
+    },
+    {
+      "name": "changed_teacher_label_count_rejected",
+      "expected_success": false,
+      "observed_success": false
+    },
+    {
+      "name": "changed_model_binding_rejected",
+      "expected_success": false,
+      "observed_success": false
+    },
+    {
+      "name": "outside_original_tolerance_rejected",
+      "expected_success": false,
+      "observed_success": false
+    },
+    {
+      "name": "within_original_tolerance_accepted",
+      "expected_success": true,
+      "observed_success": true
+    },
+    {
+      "name": "missing_causal_gate_rejected",
+      "expected_success": false,
+      "observed_success": false
+    }
+  ],
+  "numerical_oracles_executed": false,
+  "teacher_targets_recomputed": false,
+  "all_checks_passed": true
+}

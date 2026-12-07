@@ -1,0 +1,140 @@
+{
+  "at": "2026-10-27T05:06:18.397606+08:00",
+  "read_only": true,
+  "remote": {
+    "V2V_unit4": {
+      "id": "8e05134bd9fa4b3a88b6e0217b803be2",
+      "status": "failed",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "artifacts": [
+        "complete-unit-log",
+        "complete-unit-resource",
+        "failed-partial-unit",
+        "nominal-original-path-readback",
+        "original-row-device-0",
+        "original-row-device-1",
+        "original-row-device-2",
+        "original-row-device-3",
+        "runtime-admission-failure",
+        "runtime-admission-result"
+      ],
+      "progress": [
+        {
+          "phase": "complete_original_sequence_running",
+          "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_1",
+          "wall_seconds": 8791.372065292671,
+          "process_CPU_seconds": 8792.14,
+          "output_bytes": 692805254
+        }
+      ]
+    },
+    "teacher3407_numeric": {
+      "id": "cf529ba944c04448bb371e1b45a98a7c",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "artifacts": [
+        "resource-admission"
+      ],
+      "progress": [
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0000",
+          "wall_seconds": 24960.26778691495,
+          "CPU_seconds": 24958.98
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0001",
+          "wall_seconds": 24960.41090211831,
+          "CPU_seconds": 24957.579999999998
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0004",
+          "wall_seconds": 24960.258211165667,
+          "CPU_seconds": 24957.269999999997
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0002",
+          "wall_seconds": 24900.268132674973,
+          "CPU_seconds": 24898.3
+        }
+      ]
+    }
+  },
+  "local_unit3": {
+    "existing_session_id": 42915,
+    "state_process": [
+      {
+        "pid": "66103",
+        "ppid": "63479",
+        "elapsed": "03:23:05",
+        "CPU_time": "759:30.28",
+        "CPU_percent": "98.7"
+      }
+    ],
+    "last_state_progress": {
+      "kind": "fresh_state",
+      "progress": {
+        "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_0",
+        "component": 293,
+        "states": 240921,
+        "events": 0,
+        "predictions": 0,
+        "max_abs_error": 1.0545342377099587e-11
+      }
+    },
+    "state_report_exists": false,
+    "six_checks_summary_exists": false,
+    "log_only_is_not_liveness": true
+  },
+  "query_cache_full_unit0_control": {
+    "existing_session_id": 83508,
+    "process": [],
+    "last_log_record": {
+      "executed": true,
+      "complete_control_passed": true,
+      "result_path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-fresh-state-query-cache-candidate-20261027/full-unit0-control-once/result.json",
+      "full81_accepted": false
+    },
+    "result_exists": true,
+    "original_checker_replaced": false,
+    "scope": "full340873-state147-event control, not full81 acceptance"
+  },
+  "local_unit3_qualified_remaining": {
+    "existing_session_id": 89666,
+    "process": [
+      {
+        "pid": "40623",
+        "ppid": "40337",
+        "elapsed": "01:23:08",
+        "CPU_time": "79:55.47",
+        "CPU_percent": "96.1",
+        "RSS_KiB": "3604512"
+      }
+    ],
+    "last_state_progress": {
+      "kind": "fresh_state",
+      "qualified_query_cache": true,
+      "progress": {
+        "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_0",
+        "component": 306,
+        "states": 364772,
+        "events": 0,
+        "predictions": 0,
+        "max_abs_error": 1.0545342377099587e-11
+      }
+    },
+    "state_report_exists": false,
+    "action_report_exists": false,
+    "summary_exists": false,
+    "terminal_readback_exists": false,
+    "failure_exists": false,
+    "original_checker_replaced": false
+  },
+  "existing_qualified_session_89666_waited_seconds": 60.002592959,
+  "existing_qualified_session_still_running_confirmed": true,
+  "check_kind": "specific_live_session_verified_wait",
+  "task_mutations": false
+}

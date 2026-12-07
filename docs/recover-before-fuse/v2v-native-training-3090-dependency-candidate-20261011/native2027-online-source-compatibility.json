@@ -1,0 +1,72 @@
+{
+  "checked_at": "2026-10-11T04:24:51.316467+00:00",
+  "checkpoint_sha256": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645",
+  "checkpoint_kind": "persistent_forest_row_identity_checkpoint_v1",
+  "row_protocol": {
+    "arrival_policy": "scheduled_pair_snapshot_at_reference_plus_100ms",
+    "candidate_protocol": "rbf-all-class-top64-v1",
+    "class_scope": [
+      "car",
+      "bicycle",
+      "pedestrian"
+    ],
+    "context_recipe": "persistent-forest-arrival-row-parent-context-v1",
+    "evaluation_class": "car",
+    "feature_recipe": "recover-before-fuse-physical-world-cache203-v1",
+    "gate_distance_m": 8.0,
+    "max_parent_gap_us": 2000000,
+    "maximum_detections": 64,
+    "minimum_raw_score": 0.05,
+    "old_row_rescoring": false,
+    "parent_limit": 8,
+    "process_noise": 0.1
+  },
+  "scoring_sources": [
+    {
+      "path": "transvision/models/event_track_v2x/learned_identity.py",
+      "checkpoint_source_sha256": "d375d1e23ad6312f842d31cc5c8ee2aa71286226901c0b198ab335ff6b4734ef",
+      "working_source_sha256": "d375d1e23ad6312f842d31cc5c8ee2aa71286226901c0b198ab335ff6b4734ef",
+      "match": true
+    },
+    {
+      "path": "transvision/models/event_track_v2x/forest_potentials.py",
+      "checkpoint_source_sha256": "6b798905752f130b1ed3b94d0e1b3e790927e28bb0cc602367cf3f3ce298cbf0",
+      "working_source_sha256": "6b798905752f130b1ed3b94d0e1b3e790927e28bb0cc602367cf3f3ce298cbf0",
+      "match": true
+    },
+    {
+      "path": "transvision/models/event_track_v2x/forest_row_context.py",
+      "checkpoint_source_sha256": "8090dbe48e631399f39e893c120abf08a1f36d345f7c367ff05e08c218cd5e7f",
+      "working_source_sha256": "8090dbe48e631399f39e893c120abf08a1f36d345f7c367ff05e08c218cd5e7f",
+      "match": true
+    },
+    {
+      "path": "transvision/models/event_track_v2x/forest_training.py",
+      "checkpoint_source_sha256": "e136f87748f31b31e3afd82f9a8af82b64bb2492cde22ea69531ee7e7329f0fa",
+      "working_source_sha256": "e136f87748f31b31e3afd82f9a8af82b64bb2492cde22ea69531ee7e7329f0fa",
+      "match": true
+    },
+    {
+      "path": "transvision/models/event_track_v2x/forest_tracking.py",
+      "checkpoint_source_sha256": "2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb",
+      "working_source_sha256": "2357e1e1981ec0bbabec57f8269700658ecade8700ded07c911eb862413949bb",
+      "match": true
+    },
+    {
+      "path": "transvision/models/event_track_v2x/prediction_features.py",
+      "checkpoint_source_sha256": "770b35f013d8c0d0c0bf1be4a2d814240b64a5f853970709281899c2445cd278",
+      "working_source_sha256": "770b35f013d8c0d0c0bf1be4a2d814240b64a5f853970709281899c2445cd278",
+      "match": true
+    },
+    {
+      "path": "transvision/models/event_track_v2x/tracking_v2.py",
+      "checkpoint_source_sha256": "c89214cf9071b8e1e3de1c2a0bdd50c9f9b857b36034b52c9c1ba8fde837d189",
+      "working_source_sha256": "c89214cf9071b8e1e3de1c2a0bdd50c9f9b857b36034b52c9c1ba8fde837d189",
+      "match": true
+    }
+  ],
+  "all_current_scoring_sources_match": true,
+  "runtime_load_executed": false,
+  "full_online_RBF_accepted": false,
+  "registered_checkpoint_bytes_verified": true
+}

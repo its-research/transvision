@@ -1,0 +1,87 @@
+{
+  "at": "2026-10-30T17:59:53.869258+08:00",
+  "task_id": "52442f7a2d8a45ffa88d10acaedd56a0",
+  "memory": {
+    "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-zero-copy-native-memory-collection-20261030T1751/memory-watch.jsonl",
+    "bytes": 2346320,
+    "sha256": "d146a19309ba748c9ca5cf576d904eecd158beae3940a6b56192883367be4d26"
+  },
+  "role_PID_mapping": {
+    "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-zero-copy-native-memory-collection-20261030T1751/partial-or-complete-rank-reports.tar.gz",
+    "bytes": 10569,
+    "sha256": "299e999bcc5acd3a1228b72b754a4f5b604ef7caaaab854fc2f414b7c550e12d"
+  },
+  "process_roles": {
+    "rank": {
+      "samples": 103,
+      "distinct_pid_start_identities": 8,
+      "USS_bytes": {
+        "min": 56643584,
+        "median": 259235840,
+        "max": 1712300032
+      }
+    },
+    "worker": {
+      "samples": 624,
+      "distinct_pid_start_identities": 192,
+      "USS_bytes": {
+        "min": 3919872,
+        "median": 200644608.0,
+        "max": 245907456
+      }
+    },
+    "other": {
+      "samples": 245,
+      "distinct_pid_start_identities": 25,
+      "USS_bytes": {
+        "min": 122880,
+        "median": 36446208,
+        "max": 1399353344
+      }
+    }
+  },
+  "samples_not_simultaneous": true,
+  "role_medians_not_summable_as_host_peak": true,
+  "allocation_site_causality_proven": false,
+  "frozen_sources": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-runtime-restoration-20261024/author-source/projects/configs/V2X-Seq-SPD-2hz/vehicle-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py",
+      "bytes": 13007,
+      "sha256": "78b087a67297cb2ecffdfc95f21082d476a44a7250af150f49f34a798903ccc5"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-runtime-restoration-20261024/author-source/projects/mmdet3d_plugin/datasets/pipelines/loading.py",
+      "bytes": 8403,
+      "sha256": "4881cda9912b866865649b60dade35f233f7f2a339d8718eed8e597109dd93f9"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/SparseCoop-runtime-restoration-20261024/author-source/projects/mmdet3d_plugin/datasets/pipelines/augment.py",
+      "bytes": 14892,
+      "sha256": "ba7d980380e459fe9074d9edc5ba721e5fb6a14d7f61c9237bd335ca780b1a2e"
+    }
+  ],
+  "original_pipeline_first_two": [
+    {
+      "type": "LoadMultiViewImageFromFiles",
+      "to_float32": true
+    },
+    {
+      "type": "ResizeCropFlipImage"
+    }
+  ],
+  "confirmed_call_path": "imread/stack -> full-resolution float32 cast -> immediately ResizeCropFlipImage np.uint8 -> original PIL transform -> float32 output",
+  "candidate_boundary": "Avoid temporary full-resolution float32 roundtrip only for verified uint8 decoder output and active augmentation. Preserve all downstream matrices,image bytes/layout,metadata,RNG; no-augmentation and nonuint8 paths must retain original behavior.",
+  "rejected_unproved_shortcut": "Deleting the local collate argument alone cannot prove release because the original PyTorch fetch caller may still own the sample list.",
+  "needed_before_deployment": [
+    "frozen source identity and exact full-field synthetic byte/RNG controls",
+    "original Linux complete pipeline both sides byte/RNG control",
+    "original192worker whole cgroup memory measurement and original8rank optimizer qualification",
+    "specific new package publication and retry authority"
+  ],
+  "source_or_config_modified": false,
+  "new_model_run_started": false,
+  "teacher_modified": false,
+  "OOM_fixed": false,
+  "full_training_admitted": false,
+  "analysis_tool_correction": "AST dict keyword calls parsed without executing config; initial literal_eval attempt rejected Call before any output or experiment."
+}

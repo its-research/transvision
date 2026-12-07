@@ -1,0 +1,38 @@
+{
+  "status": "phase_costs_verified_from_retained_failed_log",
+  "source_log_sha256": "ee2c6510787d483ebd8ff6142c61bee8f8e93b1f9f265399847ce98af6feebae",
+  "phases": [
+    {
+      "phase": "index_build",
+      "seconds": 1159.5395550727844,
+      "start_CST": "2026-10-16T02:27:04.705711+08:00",
+      "end_CST": "2026-10-16T02:46:24.245266+08:00"
+    },
+    {
+      "phase": "full_member_SHA",
+      "seconds": 984.9483788013458,
+      "start_CST": "2026-10-16T02:46:24.247504+08:00",
+      "end_CST": "2026-10-16T03:02:49.195883+08:00"
+    },
+    {
+      "phase": "full_integrity_schema_and_selected_cache_until_release",
+      "seconds": 8511.852859020233,
+      "start_CST": "2026-10-16T03:02:49.195883+08:00",
+      "end_CST": "2026-10-16T05:24:41.048742+08:00"
+    },
+    {
+      "phase": "partial_compaction_until_last_table",
+      "seconds": 3741.90061545372,
+      "start_CST": "2026-10-16T05:24:41.048742+08:00",
+      "end_CST": "2026-10-16T06:27:02.949358+08:00"
+    }
+  ],
+  "full_storage_passed": false,
+  "partial_database_opened": false,
+  "scientific_acceptance": false,
+  "notes": [
+    "Integrity/schema interval includes selected-cache operations; log does not isolate their individual CPU and I/O costs.",
+    "196 tables are a partial count; no full-table denominator or witness completion is implied.",
+    "No real-run ETA from partial counts."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "at": "2026-10-30T10:03:58.119887+08:00",
+  "kind": "approved_local_0087_lexical_control_assessment",
+  "terminal": {
+    "at": "2026-10-30T09:53:13.846442+08:00",
+    "numerical_exit_code": 0,
+    "readback_exit_code": 0,
+    "wall_seconds": 1168.306897250004,
+    "child_CPU_seconds": 984.381724,
+    "success": true,
+    "automatic_retry": false,
+    "output_preserved": true,
+    "collected_report": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-jumps-lexical-cache-candidate-20261030/full0087-control/once-output/independent-paired-readback.json",
+      "bytes": 16617,
+      "sha256": "ecbf6fc21f1e2420d9827df3d9a4ec6e37de84410f9dc86d24549e953c23bbb4"
+    }
+  },
+  "independent_report": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher-jumps-lexical-cache-candidate-20261030/full0087-control/once-output/independent-paired-readback.json",
+    "bytes": 16617,
+    "sha256": "ecbf6fc21f1e2420d9827df3d9a4ec6e37de84410f9dc86d24549e953c23bbb4"
+  },
+  "scope": {
+    "distinct_events": 20,
+    "labels_per_phase": 17307,
+    "phases": 2,
+    "exact_per_label_results": true,
+    "ATOL_RTOL": [
+      1e-08,
+      1e-08
+    ],
+    "independent_recomputation_preserved": true
+  },
+  "performance": {
+    "phases": {
+      "numeric": {
+        "baseline_wall_seconds": 287.17590591707267,
+        "candidate_wall_seconds": 156.1640388329979,
+        "baseline_CPU_seconds": 212.32556399999999,
+        "candidate_CPU_seconds": 150.999757,
+        "observed_wall_reduction_fraction": 0.45620772629130957
+      },
+      "trajectory": {
+        "baseline_wall_seconds": 346.3888870830415,
+        "candidate_wall_seconds": 375.6410199999809,
+        "baseline_CPU_seconds": 277.237543,
+        "candidate_CPU_seconds": 342.66278,
+        "observed_wall_reduction_fraction": -0.08444882040897195
+      }
+    },
+    "total_baseline_CPU_seconds": 489.563107,
+    "total_candidate_CPU_seconds": 493.662537,
+    "CPU_increase_fraction": 0.008373649773409042,
+    "total_wall_reduction_fraction": 0.1606145658524889,
+    "shared_load_single_pair_only": true
+  },
+  "decision": "Do not deploy the both-phase candidate or interrupt existing jobs on this mixed performance result. Consider numeric-phase-only candidate preparation; integrated and Linux qualification remain missing.",
+  "new_scientifically_qualified_sequences": 0,
+  "remote_tasks_changed": false,
+  "automatic_retry": false
+}

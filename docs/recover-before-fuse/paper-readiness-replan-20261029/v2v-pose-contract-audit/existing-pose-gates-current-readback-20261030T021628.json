@@ -1,0 +1,79 @@
+{
+  "at": "2026-10-30T02:16:28.469507+08:00",
+  "rehashed_existing_sources": [
+    {
+      "role": "wrapper",
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/tools/event_track_v2x/evaluate_v2v4real_native_vehicle.py",
+      "bytes": 37195,
+      "sha256": "062a896f1597c3257eafb321bcb625df2144690b52cdd92febf08252269ea7da"
+    },
+    {
+      "role": "input",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-official-test-vehicle-GT-native-identity-fix-v3-20261005/source-snapshot/v2v4real_inputs.py",
+      "bytes": 18540,
+      "sha256": "fe1f93d037d40706936711a2be8c8f4d6446ebe2527ee1e2f11fb4835e7c9133"
+    },
+    {
+      "role": "transform",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-vehicle-gt-calibration-raw-cache-code-v1-20261005/fixed-reference/rbf-vehicle-gt-oracle-pinned-20261005/transformation_utils.py",
+      "bytes": 3455,
+      "sha256": "09a5b0f3ce37a95d9d084de2edb5ea2c72263da0cbe965344416e0cb04a89741"
+    },
+    {
+      "role": "box",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-vehicle-coordinate-evaluator-code-v1-20261005/fixed-native-reference/V2V4Real/opencood/utils/box_utils.py",
+      "bytes": 24495,
+      "sha256": "961914a1291f57e86d9a7416e7318a3e911f0de8fb98a0c4492e2a9d5785de86"
+    },
+    {
+      "role": "common",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-vehicle-coordinate-evaluator-code-v1-20261005/fixed-native-reference/V2V4Real/opencood/utils/common_utils.py",
+      "bytes": 4176,
+      "sha256": "12d89510b0e8f2c29def3b2cf1963ae790e226fa056d8d7cc0b0f70cd9d5be21"
+    },
+    {
+      "role": "export",
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-native-vehicle-coordinate-evaluator-code-v1-20261005/fixed-native-reference/V2V4Real/opencood/tools/inference.py",
+      "bytes": 27043,
+      "sha256": "1a3c3b6c9afda4d66edcda9a9df790114376e39933fd960abb0551703cf623e5"
+    },
+    {
+      "role": "locked_inverse",
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/historical-locked-inverse-result.json",
+      "bytes": 836703,
+      "sha256": "d1af0f6857cfa22d175eeba415f87c7429b69e20023f17b5c0f264dddd018919"
+    },
+    {
+      "role": "extra_roundtrip",
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/fixed-author-GT-geometry-roundtrip-once.json",
+      "bytes": 903525,
+      "sha256": "ebdafa53e3596d2287e16929bc4b2f16c8675495f4821b5f5899aa7041c21a99"
+    },
+    {
+      "role": "attestation",
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-original-pose-attestation-candidate-20261027/source-attestation-controls-once.json",
+      "bytes": 2650,
+      "sha256": "05b35c93a9560c18c707d50fa7dd6f8a16277fcc9333620e203f9ec230d973f2"
+    }
+  ],
+  "existing_attestation_control_records": 1993,
+  "existing_negative_controls": [
+    "one_ULP_translation_change",
+    "unattested_proper_identity",
+    "transposed_original_matrix",
+    "changed_clock",
+    "changed_ego",
+    "unknown_source_sequence",
+    "nonfinite_matrix",
+    "contract_not_explicit",
+    "extra_unbound_field"
+  ],
+  "generic_rigid_rejections_preserved": 354,
+  "source_identity_and_old_inverse_diagnostic_rerun_needed": false,
+  "actual_oneway_conversion_full1993_qualified": false,
+  "native_full_prediction_cohort_qualified": false,
+  "explicit_protocol_source_contract_still_required": true,
+  "old_and_current_numerical_gates_changed": false,
+  "new_numerical_or_metric_execution": false,
+  "full_A_K_complete": false
+}

@@ -1,0 +1,19 @@
+{
+  "status": "queued",
+  "task_id": "d19f19d2925641ca9f7a3155a83d8688",
+  "source_sha256": "93622b3007fa24957985a69bde563cf76cf9b9203c8e3a86819c9d2c708fe485",
+  "authority": "User 2026-10-21 explicitly requested ubuntu26-2 also be used and clarified ClearML runtime; necessary read-only CUDA-visible resource admission, no replay or tensor workload",
+  "teacher_modified": false,
+  "production_modified": false,
+  "automatic_retry": false,
+  "scorer_started": false,
+  "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+  "resources": {
+    "checked_at": "2026-10-21T14:11:46.951560+00:00",
+    "overlapping_workers": [
+      "ubuntu26-2:gpu0,1,2,3",
+      "ubuntu26-2:gpu4,5,6,7",
+      "ubuntu26-2:gpu0,1,2,3,4,5,6,7"
+    ]
+  }
+}

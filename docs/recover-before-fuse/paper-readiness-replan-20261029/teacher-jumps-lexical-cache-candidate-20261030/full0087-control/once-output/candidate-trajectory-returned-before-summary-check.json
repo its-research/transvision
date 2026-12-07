@@ -1,0 +1,114 @@
+{
+  "at": "2026-10-30T09:53:12.976031+08:00",
+  "mode": "candidate",
+  "phase": "trajectory",
+  "frozen_result": {
+    "kind": "rbf_independent_exclusive_teacher_search_trajectory_checks_v1_compact_storage_v2",
+    "database_sha256": "6fa8f386718155f26b7f5e1605633bd9f62cd7cd851285bbdc90830921ec04f9",
+    "events": 20,
+    "observations": 442,
+    "labels": 17307,
+    "actual_selected_operations": 2247,
+    "actual_selected_charged_steps": 4821,
+    "merge_events": 6,
+    "maximum_archived_components": 40,
+    "zero_loss_scope_component_events": 0,
+    "max_abs_error": 1.7763568394002505e-15,
+    "all_initial_live_states_and_archived_prefix_counts_reconstructed": true,
+    "all_raw_parent_component_partitions_and_causal_loss_windows_reconstructed": true,
+    "all_candidate_sets_proposal_orders_and_selected_state_transitions_reconstructed": true,
+    "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+    "all_18_features_and_signed_targets_independently_recomputed": true,
+    "all_probe_operations_and_charged_steps_reconstructed": true,
+    "actual_dataset_and_full_causal_trajectory_accepted": false,
+    "full_real_teacher_target_admission": false,
+    "learned_Stage2_complete": false,
+    "paper_performance_complete": false,
+    "formal_interval_certificate": false,
+    "atol": 1e-08,
+    "rtol": 1e-08,
+    "elapsed_seconds": 375.5165212089196
+  },
+  "full_original_oracle_returned": true,
+  "historical_differences": {
+    "elapsed_seconds": {
+      "actual": 375.5165212089196,
+      "historical": 568.7136185999989
+    },
+    "max_abs_error": {
+      "actual": 1.7763568394002505e-15,
+      "historical": 2.0816681711721685e-16
+    }
+  },
+  "timings": {
+    "canonical": {
+      "calls": 69969,
+      "inclusive_wall_seconds": 18.95383531227708,
+      "inclusive_CPU_seconds": 17.39788100000044
+    },
+    "legacy_payload": {
+      "calls": 69527,
+      "inclusive_wall_seconds": 17.578177357208915,
+      "inclusive_CPU_seconds": 16.133686999998076
+    },
+    "root_verify": {
+      "calls": 37499,
+      "inclusive_wall_seconds": 125.29111552925315,
+      "inclusive_CPU_seconds": 114.60343399999937
+    },
+    "snapshot": {
+      "calls": 37499,
+      "inclusive_wall_seconds": 149.67320939328056,
+      "inclusive_CPU_seconds": 136.7661809999961
+    },
+    "decision": {
+      "calls": 34614,
+      "inclusive_wall_seconds": 47.11629968928173,
+      "inclusive_CPU_seconds": 42.82905299999857
+    },
+    "operation_result": {
+      "calls": 17307,
+      "inclusive_wall_seconds": 25.028850903036073,
+      "inclusive_CPU_seconds": 22.803722999998598
+    }
+  },
+  "structural": {
+    "proof": {
+      "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+      "generated_method_source_sha256": "de37abc05b889d1564c18d4f3a1dcfa8125059271604cf382b992bccb33e3c2b",
+      "repeated_ancestor_parse_sites": 2,
+      "current_parse_sites": 1,
+      "added_per_tree_parse_map": 1,
+      "reverse_transform_full_AST_equals_original": true,
+      "original_assert_count": 12,
+      "candidate_assert_count": 12,
+      "all_numeric_expressions_and_traversal_statements_unchanged": true
+    },
+    "lexical_proof": {
+      "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+      "reverse_transform_full_AST_equals_original": true,
+      "original_assert_count": 12,
+      "candidate_assert_count": 12,
+      "original_globals_mutated": false,
+      "per_tree_checks_skipped": false,
+      "numeric_results_cached": false
+    },
+    "trees": {
+      "tree_verifications_started": 37499,
+      "tree_verifications_completed": 37499,
+      "prefix_rows": 16368436
+    },
+    "lexical_cache_stats": {
+      "hits": 16363733,
+      "misses": 4703,
+      "maxsize": 65536,
+      "currsize": 4703,
+      "numeric_results_cached": false,
+      "tree_validation_cached": false,
+      "lexical_decoding_cached": true
+    }
+  },
+  "labels": 17307,
+  "wall_seconds": 375.6404358330183,
+  "CPU_seconds": 342.662396
+}

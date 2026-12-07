@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-10-11T05:19:00.201362+00:00",
+  "task_id": "63172afc57e44d2fa75ab3906b4ad264",
+  "receipt_sha256": "994e1abdebfffdf8060a81b6aee7330cd5c09d4e12405f47862af53890e6df40",
+  "registered_receipt_verified": true,
+  "reported_failure": "Process 6: CUDA error out of memory at torch.cuda.set_device(rank)",
+  "phase": "worker CUDA initialization",
+  "ranks_with_returned_receipts": 0,
+  "full_replay_accepted": false,
+  "physical_occupancy_root_cause_proven": false,
+  "automatic_retry": false,
+  "post_failure_observation": {
+    "worker_task_fields_empty": true,
+    "recent_worker_group_mean_used_MB_latest": 20552.83349609375,
+    "recent_worker_group_mean_free_MB_latest": 12215.166625022888,
+    "recent_worker_group_mean_GPU_usage_percent_latest": 15.56837511062622,
+    "per_card_or_PID_occupancy_known": false,
+    "idle_GPU_admission_proven": false,
+    "evidence": "V100-post-failure-worker-memory.json"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-10-21T15:19:40+08:00",
+  "host": "10.100.35.112",
+  "transport": "SSH read-only",
+  "commands": [
+    "date -Is",
+    "lsblk -J -o NAME,TYPE,SIZE,FSTYPE,MOUNTPOINTS,TRAN",
+    "df -B1 / /mnt /media",
+    "free -b",
+    "cat /proc/pressure/memory"
+  ],
+  "non_loop_block_devices": [
+    {
+      "name": "nvme0n1",
+      "size": "476.9G",
+      "transport": "nvme",
+      "partitions": [
+        {
+          "name": "nvme0n1p1",
+          "mountpoint": "/boot/efi",
+          "fstype": "vfat"
+        },
+        {
+          "name": "nvme0n1p2",
+          "mountpoint": "/",
+          "fstype": "ext4"
+        }
+      ]
+    }
+  ],
+  "external_block_device_observed": false,
+  "root_available_bytes": 54171619328,
+  "mnt_media_same_root_filesystem": true,
+  "mem_available_bytes": 13516390400,
+  "swap_total_bytes": 8589930496,
+  "swap_used_bytes": 8589930496,
+  "memory_PSI_some_avg10": 0.0,
+  "memory_PSI_full_avg10": 0.0,
+  "writes_or_cleanup_performed": false,
+  "new_task_started": false,
+  "teacher_modified": false,
+  "full_new_cohort_execution_admitted": false,
+  "scope": "Block device and selected path capacity observation only; no complete CPU/runtime/disk execution contract or network storage inventory."
+}

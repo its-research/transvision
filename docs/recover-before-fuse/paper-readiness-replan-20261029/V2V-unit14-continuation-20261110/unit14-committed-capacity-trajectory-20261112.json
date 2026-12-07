@@ -1,0 +1,5038 @@
+{
+  "at": "2026-11-12T08:34:11.297081+08:00",
+  "database_path": "/home/lbin/rbf-V2V-unit14-failure-readback-20261112/committed.sqlite",
+  "database_sha256": "80a648fc8b1e09d54e2f6eeb9919db827dd0e046b886981139ef0c0b9b6486eb",
+  "committed_events": 272,
+  "prefix_limit": 1000000,
+  "frontier_limit": 65536,
+  "last_committed": {
+    "ordinal": 271,
+    "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000271",
+    "prefixes": 968753,
+    "live_prefixes": 35313,
+    "archived_prefixes": 933440,
+    "prefix_increment": 384,
+    "archive_increment": 0,
+    "frontier": 240,
+    "member_rows": 875986,
+    "observations": 34620,
+    "search_steps": 256,
+    "merges": []
+  },
+  "final_archived_fraction": 0.9635479838514048,
+  "total_prefix_growth_in_merge_events": 881188,
+  "total_prefix_growth_in_nonmerge_events": 87565,
+  "merge_event_count": 74,
+  "top_ten_committed_increments": [
+    {
+      "ordinal": 270,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000270",
+      "prefixes": 968369,
+      "live_prefixes": 34929,
+      "archived_prefixes": 933440,
+      "prefix_increment": 34627,
+      "archive_increment": 35018,
+      "frontier": 240,
+      "member_rows": 875858,
+      "observations": 34492,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 259,
+          "predecessors": [
+            247,
+            257
+          ],
+          "nodes": 34228,
+          "prefix_nodes": 34627
+        }
+      ]
+    },
+    {
+      "ordinal": 267,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000267",
+      "prefixes": 932967,
+      "live_prefixes": 34545,
+      "archived_prefixes": 898422,
+      "prefix_increment": 34237,
+      "archive_increment": 34934,
+      "frontier": 240,
+      "member_rows": 841374,
+      "observations": 34108,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 257,
+          "predecessors": [
+            234,
+            249,
+            253,
+            254,
+            255,
+            256
+          ],
+          "nodes": 33838,
+          "prefix_nodes": 34237
+        }
+      ]
+    },
+    {
+      "ordinal": 264,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000264",
+      "prefixes": 897722,
+      "live_prefixes": 34234,
+      "archived_prefixes": 863488,
+      "prefix_increment": 33770,
+      "archive_increment": 35940,
+      "frontier": 313,
+      "member_rows": 807280,
+      "observations": 33724,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 253,
+          "predecessors": [
+            246,
+            251,
+            252
+          ],
+          "nodes": 33277,
+          "prefix_nodes": 33747
+        }
+      ]
+    },
+    {
+      "ordinal": 256,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000256",
+      "prefixes": 860702,
+      "live_prefixes": 33168,
+      "archived_prefixes": 827534,
+      "prefix_increment": 32827,
+      "archive_increment": 33293,
+      "frontier": 271,
+      "member_rows": 773072,
+      "observations": 32700,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 246,
+          "predecessors": [
+            242,
+            245
+          ],
+          "nodes": 32386,
+          "prefix_nodes": 32814
+        }
+      ]
+    },
+    {
+      "ordinal": 253,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000253",
+      "prefixes": 827006,
+      "live_prefixes": 32773,
+      "archived_prefixes": 794233,
+      "prefix_increment": 32449,
+      "archive_increment": 33526,
+      "frontier": 260,
+      "member_rows": 740413,
+      "observations": 32316,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 242,
+          "predecessors": [
+            231,
+            235
+          ],
+          "nodes": 32020,
+          "prefix_nodes": 32438
+        },
+        {
+          "component": 243,
+          "predecessors": [
+            240,
+            241
+          ],
+          "nodes": 3,
+          "prefix_nodes": 4
+        }
+      ]
+    },
+    {
+      "ordinal": 248,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000248",
+      "prefixes": 792800,
+      "live_prefixes": 32121,
+      "archived_prefixes": 760679,
+      "prefix_increment": 31832,
+      "archive_increment": 31702,
+      "frontier": 248,
+      "member_rows": 707849,
+      "observations": 31676,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 231,
+          "predecessors": [
+            227,
+            228,
+            229,
+            230
+          ],
+          "nodes": 31421,
+          "prefix_nodes": 31827
+        }
+      ]
+    },
+    {
+      "ordinal": 247,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000247",
+      "prefixes": 760968,
+      "live_prefixes": 31991,
+      "archived_prefixes": 728977,
+      "prefix_increment": 31697,
+      "archive_increment": 31573,
+      "frontier": 246,
+      "member_rows": 676425,
+      "observations": 31548,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 230,
+          "predecessors": [
+            210,
+            226
+          ],
+          "nodes": 31293,
+          "prefix_nodes": 31696
+        }
+      ]
+    },
+    {
+      "ordinal": 246,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000246",
+      "prefixes": 729271,
+      "live_prefixes": 31867,
+      "archived_prefixes": 697404,
+      "prefix_increment": 31577,
+      "archive_increment": 33030,
+      "frontier": 250,
+      "member_rows": 645131,
+      "observations": 31420,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 226,
+          "predecessors": [
+            221,
+            225
+          ],
+          "nodes": 31164,
+          "prefix_nodes": 31570
+        }
+      ]
+    },
+    {
+      "ordinal": 239,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000239",
+      "prefixes": 695322,
+      "live_prefixes": 30960,
+      "archived_prefixes": 664362,
+      "prefix_increment": 30679,
+      "archive_increment": 30820,
+      "frontier": 239,
+      "member_rows": 613185,
+      "observations": 30524,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 221,
+          "predecessors": [
+            207,
+            220
+          ],
+          "nodes": 30280,
+          "prefix_nodes": 30679
+        }
+      ]
+    },
+    {
+      "ordinal": 237,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000237",
+      "prefixes": 664253,
+      "live_prefixes": 30711,
+      "archived_prefixes": 633542,
+      "prefix_increment": 30430,
+      "archive_increment": 31674,
+      "frontier": 246,
+      "member_rows": 582777,
+      "observations": 30268,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 220,
+          "predecessors": [
+            211,
+            214
+          ],
+          "nodes": 30023,
+          "prefix_nodes": 30428
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "ordinal": 0,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000000",
+      "prefixes": 1467,
+      "live_prefixes": 1467,
+      "archived_prefixes": 0,
+      "prefix_increment": 1467,
+      "archive_increment": 0,
+      "frontier": 1132,
+      "member_rows": 128,
+      "observations": 128,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 1,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000001",
+      "prefixes": 2557,
+      "live_prefixes": 1131,
+      "archived_prefixes": 1426,
+      "prefix_increment": 1090,
+      "archive_increment": 1426,
+      "frontier": 721,
+      "member_rows": 354,
+      "observations": 256,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 44,
+          "predecessors": [
+            2,
+            12
+          ],
+          "nodes": 56,
+          "prefix_nodes": 57
+        },
+        {
+          "component": 45,
+          "predecessors": [
+            6,
+            13,
+            20,
+            24
+          ],
+          "nodes": 72,
+          "prefix_nodes": 926
+        },
+        {
+          "component": 46,
+          "predecessors": [
+            14,
+            15
+          ],
+          "nodes": 4,
+          "prefix_nodes": 5
+        },
+        {
+          "component": 47,
+          "predecessors": [
+            8,
+            9
+          ],
+          "nodes": 4,
+          "prefix_nodes": 5
+        },
+        {
+          "component": 48,
+          "predecessors": [
+            4,
+            26,
+            27,
+            29,
+            31
+          ],
+          "nodes": 29,
+          "prefix_nodes": 30
+        },
+        {
+          "component": 50,
+          "predecessors": [
+            19,
+            22,
+            25
+          ],
+          "nodes": 4,
+          "prefix_nodes": 5
+        },
+        {
+          "component": 51,
+          "predecessors": [
+            17,
+            42
+          ],
+          "nodes": 12,
+          "prefix_nodes": 13
+        },
+        {
+          "component": 53,
+          "predecessors": [
+            30,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "nodes": 15,
+          "prefix_nodes": 16
+        },
+        {
+          "component": 54,
+          "predecessors": [
+            28,
+            32
+          ],
+          "nodes": 4,
+          "prefix_nodes": 5
+        }
+      ]
+    },
+    {
+      "ordinal": 2,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000002",
+      "prefixes": 3574,
+      "live_prefixes": 2092,
+      "archived_prefixes": 1482,
+      "prefix_increment": 1017,
+      "archive_increment": 56,
+      "frontier": 1302,
+      "member_rows": 532,
+      "observations": 384,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 55,
+          "predecessors": [
+            18,
+            48
+          ],
+          "nodes": 58,
+          "prefix_nodes": 59
+        },
+        {
+          "component": 56,
+          "predecessors": [
+            3,
+            47
+          ],
+          "nodes": 12,
+          "prefix_nodes": 13
+        },
+        {
+          "component": 57,
+          "predecessors": [
+            23,
+            46
+          ],
+          "nodes": 10,
+          "prefix_nodes": 11
+        }
+      ]
+    },
+    {
+      "ordinal": 3,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000003",
+      "prefixes": 4197,
+      "live_prefixes": 2715,
+      "archived_prefixes": 1482,
+      "prefix_increment": 623,
+      "archive_increment": 0,
+      "frontier": 1542,
+      "member_rows": 660,
+      "observations": 512,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 4,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000004",
+      "prefixes": 4623,
+      "live_prefixes": 3101,
+      "archived_prefixes": 1522,
+      "prefix_increment": 426,
+      "archive_increment": 40,
+      "frontier": 1546,
+      "member_rows": 821,
+      "observations": 640,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 67,
+          "predecessors": [
+            58,
+            59,
+            60
+          ],
+          "nodes": 4,
+          "prefix_nodes": 5
+        },
+        {
+          "component": 68,
+          "predecessors": [
+            53,
+            63
+          ],
+          "nodes": 37,
+          "prefix_nodes": 38
+        },
+        {
+          "component": 69,
+          "predecessors": [
+            64,
+            66
+          ],
+          "nodes": 3,
+          "prefix_nodes": 4
+        }
+      ]
+    },
+    {
+      "ordinal": 5,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000005",
+      "prefixes": 5751,
+      "live_prefixes": 4229,
+      "archived_prefixes": 1522,
+      "prefix_increment": 1128,
+      "archive_increment": 0,
+      "frontier": 2293,
+      "member_rows": 949,
+      "observations": 768,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 6,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000006",
+      "prefixes": 6750,
+      "live_prefixes": 5228,
+      "archived_prefixes": 1522,
+      "prefix_increment": 999,
+      "archive_increment": 0,
+      "frontier": 2908,
+      "member_rows": 1077,
+      "observations": 896,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 7,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000007",
+      "prefixes": 7752,
+      "live_prefixes": 6230,
+      "archived_prefixes": 1522,
+      "prefix_increment": 1002,
+      "archive_increment": 0,
+      "frontier": 3526,
+      "member_rows": 1205,
+      "observations": 1024,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 8,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000008",
+      "prefixes": 8722,
+      "live_prefixes": 7200,
+      "archived_prefixes": 1522,
+      "prefix_increment": 970,
+      "archive_increment": 0,
+      "frontier": 4122,
+      "member_rows": 1333,
+      "observations": 1152,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 9,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000009",
+      "prefixes": 9270,
+      "live_prefixes": 7748,
+      "archived_prefixes": 1522,
+      "prefix_increment": 548,
+      "archive_increment": 0,
+      "frontier": 4292,
+      "member_rows": 1461,
+      "observations": 1280,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 10,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000010",
+      "prefixes": 9903,
+      "live_prefixes": 8369,
+      "archived_prefixes": 1534,
+      "prefix_increment": 633,
+      "archive_increment": 12,
+      "frontier": 4529,
+      "member_rows": 1599,
+      "observations": 1408,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 73,
+          "predecessors": [
+            52,
+            70
+          ],
+          "nodes": 11,
+          "prefix_nodes": 12
+        }
+      ]
+    },
+    {
+      "ordinal": 11,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000011",
+      "prefixes": 10414,
+      "live_prefixes": 8880,
+      "archived_prefixes": 1534,
+      "prefix_increment": 511,
+      "archive_increment": 0,
+      "frontier": 4656,
+      "member_rows": 1727,
+      "observations": 1536,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 12,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000012",
+      "prefixes": 10828,
+      "live_prefixes": 9294,
+      "archived_prefixes": 1534,
+      "prefix_increment": 414,
+      "archive_increment": 0,
+      "frontier": 4686,
+      "member_rows": 1855,
+      "observations": 1664,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 13,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000013",
+      "prefixes": 11264,
+      "live_prefixes": 9730,
+      "archived_prefixes": 1534,
+      "prefix_increment": 436,
+      "archive_increment": 0,
+      "frontier": 4738,
+      "member_rows": 1983,
+      "observations": 1792,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 14,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000014",
+      "prefixes": 11688,
+      "live_prefixes": 10154,
+      "archived_prefixes": 1534,
+      "prefix_increment": 424,
+      "archive_increment": 0,
+      "frontier": 4778,
+      "member_rows": 2111,
+      "observations": 1920,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 15,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000015",
+      "prefixes": 12223,
+      "live_prefixes": 10570,
+      "archived_prefixes": 1653,
+      "prefix_increment": 535,
+      "archive_increment": 119,
+      "frontier": 4810,
+      "member_rows": 2356,
+      "observations": 2048,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 76,
+          "predecessors": [
+            68,
+            72
+          ],
+          "nodes": 128,
+          "prefix_nodes": 129
+        }
+      ]
+    },
+    {
+      "ordinal": 16,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000016",
+      "prefixes": 14215,
+      "live_prefixes": 2979,
+      "archived_prefixes": 11236,
+      "prefix_increment": 1992,
+      "archive_increment": 9583,
+      "frontier": 581,
+      "member_rows": 3568,
+      "observations": 2176,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 77,
+          "predecessors": [
+            44,
+            45
+          ],
+          "nodes": 1017,
+          "prefix_nodes": 1796
+        },
+        {
+          "component": 78,
+          "predecessors": [
+            61,
+            76
+          ],
+          "nodes": 139,
+          "prefix_nodes": 140
+        }
+      ]
+    },
+    {
+      "ordinal": 17,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000017",
+      "prefixes": 15053,
+      "live_prefixes": 3817,
+      "archived_prefixes": 11236,
+      "prefix_increment": 838,
+      "archive_increment": 0,
+      "frontier": 1035,
+      "member_rows": 3696,
+      "observations": 2304,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 18,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000018",
+      "prefixes": 15697,
+      "live_prefixes": 4461,
+      "archived_prefixes": 11236,
+      "prefix_increment": 644,
+      "archive_increment": 0,
+      "frontier": 1295,
+      "member_rows": 3824,
+      "observations": 2432,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 19,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000019",
+      "prefixes": 16177,
+      "live_prefixes": 4941,
+      "archived_prefixes": 11236,
+      "prefix_increment": 480,
+      "archive_increment": 0,
+      "frontier": 1393,
+      "member_rows": 3952,
+      "observations": 2560,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 20,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000020",
+      "prefixes": 16784,
+      "live_prefixes": 5548,
+      "archived_prefixes": 11236,
+      "prefix_increment": 607,
+      "archive_increment": 0,
+      "frontier": 1616,
+      "member_rows": 4080,
+      "observations": 2688,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 21,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000021",
+      "prefixes": 17264,
+      "live_prefixes": 6028,
+      "archived_prefixes": 11236,
+      "prefix_increment": 480,
+      "archive_increment": 0,
+      "frontier": 1712,
+      "member_rows": 4208,
+      "observations": 2816,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 22,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000022",
+      "prefixes": 17770,
+      "live_prefixes": 6534,
+      "archived_prefixes": 11236,
+      "prefix_increment": 506,
+      "archive_increment": 0,
+      "frontier": 1834,
+      "member_rows": 4336,
+      "observations": 2944,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 23,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000023",
+      "prefixes": 18478,
+      "live_prefixes": 7101,
+      "archived_prefixes": 11377,
+      "prefix_increment": 708,
+      "archive_increment": 141,
+      "frontier": 2017,
+      "member_rows": 4603,
+      "observations": 3072,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 83,
+          "predecessors": [
+            1,
+            56
+          ],
+          "nodes": 145,
+          "prefix_nodes": 146
+        }
+      ]
+    },
+    {
+      "ordinal": 24,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000024",
+      "prefixes": 21190,
+      "live_prefixes": 4020,
+      "archived_prefixes": 17170,
+      "prefix_increment": 2712,
+      "archive_increment": 5793,
+      "frontier": 598,
+      "member_rows": 6517,
+      "observations": 3200,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 84,
+          "predecessors": [
+            67,
+            77
+          ],
+          "nodes": 1493,
+          "prefix_nodes": 2289
+        },
+        {
+          "component": 85,
+          "predecessors": [
+            54,
+            78
+          ],
+          "nodes": 268,
+          "prefix_nodes": 269
+        },
+        {
+          "component": 86,
+          "predecessors": [
+            11,
+            79
+          ],
+          "nodes": 95,
+          "prefix_nodes": 96
+        }
+      ]
+    },
+    {
+      "ordinal": 25,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000025",
+      "prefixes": 22970,
+      "live_prefixes": 4895,
+      "archived_prefixes": 18075,
+      "prefix_increment": 1780,
+      "archive_increment": 905,
+      "frontier": 1089,
+      "member_rows": 7546,
+      "observations": 3328,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 87,
+          "predecessors": [
+            74,
+            85
+          ],
+          "nodes": 286,
+          "prefix_nodes": 287
+        },
+        {
+          "component": 88,
+          "predecessors": [
+            43,
+            55
+          ],
+          "nodes": 660,
+          "prefix_nodes": 661
+        }
+      ]
+    },
+    {
+      "ordinal": 26,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000026",
+      "prefixes": 24615,
+      "live_prefixes": 5592,
+      "archived_prefixes": 19023,
+      "prefix_increment": 1645,
+      "archive_increment": 948,
+      "frontier": 1404,
+      "member_rows": 8620,
+      "observations": 3456,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 89,
+          "predecessors": [
+            87,
+            88
+          ],
+          "nodes": 993,
+          "prefix_nodes": 994
+        }
+      ]
+    },
+    {
+      "ordinal": 27,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000027",
+      "prefixes": 25199,
+      "live_prefixes": 6176,
+      "archived_prefixes": 19023,
+      "prefix_increment": 584,
+      "archive_increment": 0,
+      "frontier": 1604,
+      "member_rows": 8748,
+      "observations": 3584,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 28,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000028",
+      "prefixes": 25739,
+      "live_prefixes": 6716,
+      "archived_prefixes": 19023,
+      "prefix_increment": 540,
+      "archive_increment": 0,
+      "frontier": 1760,
+      "member_rows": 8876,
+      "observations": 3712,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 29,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000029",
+      "prefixes": 26217,
+      "live_prefixes": 7194,
+      "archived_prefixes": 19023,
+      "prefix_increment": 478,
+      "archive_increment": 0,
+      "frontier": 1854,
+      "member_rows": 9004,
+      "observations": 3840,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 30,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000030",
+      "prefixes": 28066,
+      "live_prefixes": 7674,
+      "archived_prefixes": 20392,
+      "prefix_increment": 1849,
+      "archive_increment": 1369,
+      "frontier": 1950,
+      "member_rows": 10498,
+      "observations": 3968,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 91,
+          "predecessors": [
+            7,
+            10,
+            89
+          ],
+          "nodes": 1416,
+          "prefix_nodes": 1417
+        }
+      ]
+    },
+    {
+      "ordinal": 31,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000031",
+      "prefixes": 28567,
+      "live_prefixes": 8175,
+      "archived_prefixes": 20392,
+      "prefix_increment": 501,
+      "archive_increment": 0,
+      "frontier": 2067,
+      "member_rows": 10626,
+      "observations": 4096,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 32,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000032",
+      "prefixes": 29003,
+      "live_prefixes": 8611,
+      "archived_prefixes": 20392,
+      "prefix_increment": 436,
+      "archive_increment": 0,
+      "frontier": 2119,
+      "member_rows": 10754,
+      "observations": 4224,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 33,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000033",
+      "prefixes": 29469,
+      "live_prefixes": 9077,
+      "archived_prefixes": 20392,
+      "prefix_increment": 466,
+      "archive_increment": 0,
+      "frontier": 2201,
+      "member_rows": 10882,
+      "observations": 4352,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 34,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000034",
+      "prefixes": 31704,
+      "live_prefixes": 9533,
+      "archived_prefixes": 22171,
+      "prefix_increment": 2235,
+      "archive_increment": 1779,
+      "frontier": 2275,
+      "member_rows": 12787,
+      "observations": 4480,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 94,
+          "predecessors": [
+            51,
+            91
+          ],
+          "nodes": 1837,
+          "prefix_nodes": 1838
+        }
+      ]
+    },
+    {
+      "ordinal": 35,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000035",
+      "prefixes": 32109,
+      "live_prefixes": 9938,
+      "archived_prefixes": 22171,
+      "prefix_increment": 405,
+      "archive_increment": 0,
+      "frontier": 2296,
+      "member_rows": 12915,
+      "observations": 4608,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 36,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000036",
+      "prefixes": 35331,
+      "live_prefixes": 5521,
+      "archived_prefixes": 29810,
+      "prefix_increment": 3222,
+      "archive_increment": 7639,
+      "frontier": 568,
+      "member_rows": 15372,
+      "observations": 4736,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 95,
+          "predecessors": [
+            83,
+            84
+          ],
+          "nodes": 2390,
+          "prefix_nodes": 3155
+        }
+      ]
+    },
+    {
+      "ordinal": 37,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000037",
+      "prefixes": 36130,
+      "live_prefixes": 6320,
+      "archived_prefixes": 29810,
+      "prefix_increment": 799,
+      "archive_increment": 0,
+      "frontier": 983,
+      "member_rows": 15500,
+      "observations": 4864,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 38,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000038",
+      "prefixes": 36684,
+      "live_prefixes": 6874,
+      "archived_prefixes": 29810,
+      "prefix_increment": 554,
+      "archive_increment": 0,
+      "frontier": 1153,
+      "member_rows": 15628,
+      "observations": 4992,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 39,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000039",
+      "prefixes": 37225,
+      "live_prefixes": 7415,
+      "archived_prefixes": 29810,
+      "prefix_increment": 541,
+      "archive_increment": 0,
+      "frontier": 1310,
+      "member_rows": 15756,
+      "observations": 5120,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 40,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000040",
+      "prefixes": 37837,
+      "live_prefixes": 8027,
+      "archived_prefixes": 29810,
+      "prefix_increment": 612,
+      "archive_increment": 0,
+      "frontier": 1540,
+      "member_rows": 15884,
+      "observations": 5248,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 41,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000041",
+      "prefixes": 38295,
+      "live_prefixes": 8485,
+      "archived_prefixes": 29810,
+      "prefix_increment": 458,
+      "archive_increment": 0,
+      "frontier": 1614,
+      "member_rows": 16012,
+      "observations": 5376,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 42,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000042",
+      "prefixes": 38865,
+      "live_prefixes": 9055,
+      "archived_prefixes": 29810,
+      "prefix_increment": 570,
+      "archive_increment": 0,
+      "frontier": 1800,
+      "member_rows": 16140,
+      "observations": 5504,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 43,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000043",
+      "prefixes": 39394,
+      "live_prefixes": 9584,
+      "archived_prefixes": 29810,
+      "prefix_increment": 529,
+      "archive_increment": 0,
+      "frontier": 1945,
+      "member_rows": 16268,
+      "observations": 5632,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 44,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000044",
+      "prefixes": 45150,
+      "live_prefixes": 6199,
+      "archived_prefixes": 38951,
+      "prefix_increment": 5756,
+      "archive_increment": 9141,
+      "frontier": 237,
+      "member_rows": 21605,
+      "observations": 5760,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 97,
+          "predecessors": [
+            94,
+            95
+          ],
+          "nodes": 5335,
+          "prefix_nodes": 5754
+        }
+      ]
+    },
+    {
+      "ordinal": 45,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000045",
+      "prefixes": 45554,
+      "live_prefixes": 6603,
+      "archived_prefixes": 38951,
+      "prefix_increment": 404,
+      "archive_increment": 0,
+      "frontier": 257,
+      "member_rows": 21733,
+      "observations": 5888,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 46,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000046",
+      "prefixes": 45981,
+      "live_prefixes": 7030,
+      "archived_prefixes": 38951,
+      "prefix_increment": 427,
+      "archive_increment": 0,
+      "frontier": 300,
+      "member_rows": 21861,
+      "observations": 6016,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 47,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000047",
+      "prefixes": 46423,
+      "live_prefixes": 7472,
+      "archived_prefixes": 38951,
+      "prefix_increment": 442,
+      "archive_increment": 0,
+      "frontier": 358,
+      "member_rows": 21989,
+      "observations": 6144,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 48,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000048",
+      "prefixes": 52725,
+      "live_prefixes": 6704,
+      "archived_prefixes": 46021,
+      "prefix_increment": 6302,
+      "archive_increment": 7070,
+      "frontier": 233,
+      "member_rows": 27878,
+      "observations": 6272,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 98,
+          "predecessors": [
+            50,
+            97
+          ],
+          "nodes": 5885,
+          "prefix_nodes": 6298
+        }
+      ]
+    },
+    {
+      "ordinal": 49,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000049",
+      "prefixes": 53158,
+      "live_prefixes": 7137,
+      "archived_prefixes": 46021,
+      "prefix_increment": 433,
+      "archive_increment": 0,
+      "frontier": 282,
+      "member_rows": 28006,
+      "observations": 6400,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 50,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000050",
+      "prefixes": 53567,
+      "live_prefixes": 7546,
+      "archived_prefixes": 46021,
+      "prefix_increment": 409,
+      "archive_increment": 0,
+      "frontier": 307,
+      "member_rows": 28134,
+      "observations": 6528,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 51,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000051",
+      "prefixes": 53972,
+      "live_prefixes": 7951,
+      "archived_prefixes": 46021,
+      "prefix_increment": 405,
+      "archive_increment": 0,
+      "frontier": 328,
+      "member_rows": 28262,
+      "observations": 6656,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 52,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000052",
+      "prefixes": 54368,
+      "live_prefixes": 8347,
+      "archived_prefixes": 46021,
+      "prefix_increment": 396,
+      "archive_increment": 0,
+      "frontier": 340,
+      "member_rows": 28390,
+      "observations": 6784,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 53,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000053",
+      "prefixes": 54769,
+      "live_prefixes": 8748,
+      "archived_prefixes": 46021,
+      "prefix_increment": 401,
+      "archive_increment": 0,
+      "frontier": 357,
+      "member_rows": 28518,
+      "observations": 6912,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 54,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000054",
+      "prefixes": 55161,
+      "live_prefixes": 9140,
+      "archived_prefixes": 46021,
+      "prefix_increment": 392,
+      "archive_increment": 0,
+      "frontier": 365,
+      "member_rows": 28646,
+      "observations": 7040,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 55,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000055",
+      "prefixes": 62340,
+      "live_prefixes": 7599,
+      "archived_prefixes": 54741,
+      "prefix_increment": 7179,
+      "archive_increment": 8720,
+      "frontier": 232,
+      "member_rows": 35412,
+      "observations": 7168,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 99,
+          "predecessors": [
+            96,
+            98
+          ],
+          "nodes": 6763,
+          "prefix_nodes": 7176
+        }
+      ]
+    },
+    {
+      "ordinal": 56,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000056",
+      "prefixes": 62727,
+      "live_prefixes": 7986,
+      "archived_prefixes": 54741,
+      "prefix_increment": 387,
+      "archive_increment": 0,
+      "frontier": 235,
+      "member_rows": 35540,
+      "observations": 7296,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 57,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000057",
+      "prefixes": 63125,
+      "live_prefixes": 8384,
+      "archived_prefixes": 54741,
+      "prefix_increment": 398,
+      "archive_increment": 0,
+      "frontier": 249,
+      "member_rows": 35668,
+      "observations": 7424,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 58,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000058",
+      "prefixes": 63529,
+      "live_prefixes": 8788,
+      "archived_prefixes": 54741,
+      "prefix_increment": 404,
+      "archive_increment": 0,
+      "frontier": 269,
+      "member_rows": 35796,
+      "observations": 7552,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 59,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000059",
+      "prefixes": 63921,
+      "live_prefixes": 9180,
+      "archived_prefixes": 54741,
+      "prefix_increment": 392,
+      "archive_increment": 0,
+      "frontier": 277,
+      "member_rows": 35924,
+      "observations": 7680,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 60,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000060",
+      "prefixes": 64326,
+      "live_prefixes": 9585,
+      "archived_prefixes": 54741,
+      "prefix_increment": 405,
+      "archive_increment": 0,
+      "frontier": 298,
+      "member_rows": 36052,
+      "observations": 7808,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 61,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000061",
+      "prefixes": 72412,
+      "live_prefixes": 8358,
+      "archived_prefixes": 64054,
+      "prefix_increment": 8086,
+      "archive_increment": 9313,
+      "frontier": 225,
+      "member_rows": 43733,
+      "observations": 7936,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 100,
+          "predecessors": [
+            5,
+            99
+          ],
+          "nodes": 7679,
+          "prefix_nodes": 8084
+        }
+      ]
+    },
+    {
+      "ordinal": 62,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000062",
+      "prefixes": 72802,
+      "live_prefixes": 8748,
+      "archived_prefixes": 64054,
+      "prefix_increment": 390,
+      "archive_increment": 0,
+      "frontier": 231,
+      "member_rows": 43861,
+      "observations": 8064,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 63,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000063",
+      "prefixes": 73223,
+      "live_prefixes": 9169,
+      "archived_prefixes": 64054,
+      "prefix_increment": 421,
+      "archive_increment": 0,
+      "frontier": 268,
+      "member_rows": 43989,
+      "observations": 8192,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 64,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000064",
+      "prefixes": 73619,
+      "live_prefixes": 9565,
+      "archived_prefixes": 64054,
+      "prefix_increment": 396,
+      "archive_increment": 0,
+      "frontier": 280,
+      "member_rows": 44117,
+      "observations": 8320,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 65,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000065",
+      "prefixes": 74034,
+      "live_prefixes": 9980,
+      "archived_prefixes": 64054,
+      "prefix_increment": 415,
+      "archive_increment": 0,
+      "frontier": 311,
+      "member_rows": 44245,
+      "observations": 8448,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 66,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000066",
+      "prefixes": 74466,
+      "live_prefixes": 10412,
+      "archived_prefixes": 64054,
+      "prefix_increment": 432,
+      "archive_increment": 0,
+      "frontier": 359,
+      "member_rows": 44373,
+      "observations": 8576,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 67,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000067",
+      "prefixes": 74871,
+      "live_prefixes": 10817,
+      "archived_prefixes": 64054,
+      "prefix_increment": 405,
+      "archive_increment": 0,
+      "frontier": 380,
+      "member_rows": 44501,
+      "observations": 8704,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 68,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000068",
+      "prefixes": 75295,
+      "live_prefixes": 11241,
+      "archived_prefixes": 64054,
+      "prefix_increment": 424,
+      "archive_increment": 0,
+      "frontier": 420,
+      "member_rows": 44629,
+      "observations": 8832,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 69,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000069",
+      "prefixes": 75702,
+      "live_prefixes": 11644,
+      "archived_prefixes": 64058,
+      "prefix_increment": 407,
+      "archive_increment": 4,
+      "frontier": 439,
+      "member_rows": 44759,
+      "observations": 8960,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 109,
+          "predecessors": [
+            105,
+            106
+          ],
+          "nodes": 3,
+          "prefix_nodes": 4
+        }
+      ]
+    },
+    {
+      "ordinal": 70,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000070",
+      "prefixes": 76114,
+      "live_prefixes": 12056,
+      "archived_prefixes": 64058,
+      "prefix_increment": 412,
+      "archive_increment": 0,
+      "frontier": 467,
+      "member_rows": 44887,
+      "observations": 9088,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 71,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000071",
+      "prefixes": 76538,
+      "live_prefixes": 12480,
+      "archived_prefixes": 64058,
+      "prefix_increment": 424,
+      "archive_increment": 0,
+      "frontier": 507,
+      "member_rows": 45015,
+      "observations": 9216,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 72,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000072",
+      "prefixes": 76975,
+      "live_prefixes": 12917,
+      "archived_prefixes": 64058,
+      "prefix_increment": 437,
+      "archive_increment": 0,
+      "frontier": 560,
+      "member_rows": 45143,
+      "observations": 9344,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 73,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000073",
+      "prefixes": 77415,
+      "live_prefixes": 13353,
+      "archived_prefixes": 64062,
+      "prefix_increment": 440,
+      "archive_increment": 4,
+      "frontier": 612,
+      "member_rows": 45273,
+      "observations": 9472,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 114,
+          "predecessors": [
+            112,
+            113
+          ],
+          "nodes": 4,
+          "prefix_nodes": 5
+        }
+      ]
+    },
+    {
+      "ordinal": 74,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000074",
+      "prefixes": 77851,
+      "live_prefixes": 13779,
+      "archived_prefixes": 64072,
+      "prefix_increment": 436,
+      "archive_increment": 10,
+      "frontier": 654,
+      "member_rows": 45407,
+      "observations": 9600,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 115,
+          "predecessors": [
+            102,
+            104,
+            107,
+            108
+          ],
+          "nodes": 7,
+          "prefix_nodes": 8
+        }
+      ]
+    },
+    {
+      "ordinal": 75,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000075",
+      "prefixes": 78271,
+      "live_prefixes": 14199,
+      "archived_prefixes": 64072,
+      "prefix_increment": 420,
+      "archive_increment": 0,
+      "frontier": 690,
+      "member_rows": 45535,
+      "observations": 9728,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 76,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000076",
+      "prefixes": 78715,
+      "live_prefixes": 14643,
+      "archived_prefixes": 64072,
+      "prefix_increment": 444,
+      "archive_increment": 0,
+      "frontier": 750,
+      "member_rows": 45663,
+      "observations": 9856,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 77,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000077",
+      "prefixes": 88778,
+      "live_prefixes": 10427,
+      "archived_prefixes": 78351,
+      "prefix_increment": 10063,
+      "archive_increment": 14279,
+      "frontier": 246,
+      "member_rows": 55304,
+      "observations": 9984,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 116,
+          "predecessors": [
+            100,
+            109
+          ],
+          "nodes": 9614,
+          "prefix_nodes": 10035
+        },
+        {
+          "component": 117,
+          "predecessors": [
+            114,
+            115
+          ],
+          "nodes": 19,
+          "prefix_nodes": 20
+        }
+      ]
+    },
+    {
+      "ordinal": 78,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000078",
+      "prefixes": 89253,
+      "live_prefixes": 10902,
+      "archived_prefixes": 78351,
+      "prefix_increment": 475,
+      "archive_increment": 0,
+      "frontier": 337,
+      "member_rows": 55432,
+      "observations": 10112,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 79,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000079",
+      "prefixes": 89709,
+      "live_prefixes": 11358,
+      "archived_prefixes": 78351,
+      "prefix_increment": 456,
+      "archive_increment": 0,
+      "frontier": 409,
+      "member_rows": 55560,
+      "observations": 10240,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 80,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000080",
+      "prefixes": 90145,
+      "live_prefixes": 11794,
+      "archived_prefixes": 78351,
+      "prefix_increment": 436,
+      "archive_increment": 0,
+      "frontier": 461,
+      "member_rows": 55688,
+      "observations": 10368,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 81,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000081",
+      "prefixes": 90603,
+      "live_prefixes": 12252,
+      "archived_prefixes": 78351,
+      "prefix_increment": 458,
+      "archive_increment": 0,
+      "frontier": 535,
+      "member_rows": 55816,
+      "observations": 10496,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 82,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000082",
+      "prefixes": 91046,
+      "live_prefixes": 12695,
+      "archived_prefixes": 78351,
+      "prefix_increment": 443,
+      "archive_increment": 0,
+      "frontier": 594,
+      "member_rows": 55944,
+      "observations": 10624,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 83,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000083",
+      "prefixes": 91541,
+      "live_prefixes": 13190,
+      "archived_prefixes": 78351,
+      "prefix_increment": 495,
+      "archive_increment": 0,
+      "frontier": 705,
+      "member_rows": 56072,
+      "observations": 10752,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 84,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000084",
+      "prefixes": 91999,
+      "live_prefixes": 13644,
+      "archived_prefixes": 78355,
+      "prefix_increment": 458,
+      "archive_increment": 4,
+      "frontier": 775,
+      "member_rows": 56202,
+      "observations": 10880,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 121,
+          "predecessors": [
+            119,
+            120
+          ],
+          "nodes": 3,
+          "prefix_nodes": 4
+        }
+      ]
+    },
+    {
+      "ordinal": 85,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000085",
+      "prefixes": 92672,
+      "live_prefixes": 14127,
+      "archived_prefixes": 78545,
+      "prefix_increment": 673,
+      "archive_increment": 190,
+      "frontier": 875,
+      "member_rows": 56518,
+      "observations": 11008,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 123,
+          "predecessors": [
+            75,
+            111
+          ],
+          "nodes": 195,
+          "prefix_nodes": 196
+        }
+      ]
+    },
+    {
+      "ordinal": 86,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000086",
+      "prefixes": 93136,
+      "live_prefixes": 14591,
+      "archived_prefixes": 78545,
+      "prefix_increment": 464,
+      "archive_increment": 0,
+      "frontier": 955,
+      "member_rows": 56646,
+      "observations": 11136,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 87,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000087",
+      "prefixes": 104329,
+      "live_prefixes": 11721,
+      "archived_prefixes": 92608,
+      "prefix_increment": 11193,
+      "archive_increment": 14063,
+      "frontier": 260,
+      "member_rows": 67405,
+      "observations": 11264,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 124,
+          "predecessors": [
+            110,
+            116
+          ],
+          "nodes": 10746,
+          "prefix_nodes": 11180
+        }
+      ]
+    },
+    {
+      "ordinal": 88,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000088",
+      "prefixes": 104777,
+      "live_prefixes": 12169,
+      "archived_prefixes": 92608,
+      "prefix_increment": 448,
+      "archive_increment": 0,
+      "frontier": 324,
+      "member_rows": 67533,
+      "observations": 11392,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 89,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000089",
+      "prefixes": 105263,
+      "live_prefixes": 12655,
+      "archived_prefixes": 92608,
+      "prefix_increment": 486,
+      "archive_increment": 0,
+      "frontier": 426,
+      "member_rows": 67661,
+      "observations": 11520,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 90,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000090",
+      "prefixes": 105749,
+      "live_prefixes": 13127,
+      "archived_prefixes": 92622,
+      "prefix_increment": 486,
+      "archive_increment": 14,
+      "frontier": 514,
+      "member_rows": 67801,
+      "observations": 11648,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 125,
+          "predecessors": [
+            118,
+            121
+          ],
+          "nodes": 13,
+          "prefix_nodes": 14
+        }
+      ]
+    },
+    {
+      "ordinal": 91,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000091",
+      "prefixes": 117462,
+      "live_prefixes": 12250,
+      "archived_prefixes": 105212,
+      "prefix_increment": 11713,
+      "archive_increment": 12590,
+      "frontier": 277,
+      "member_rows": 79061,
+      "observations": 11776,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 126,
+          "predecessors": [
+            101,
+            124
+          ],
+          "nodes": 11243,
+          "prefix_nodes": 11696
+        }
+      ]
+    },
+    {
+      "ordinal": 92,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000092",
+      "prefixes": 117923,
+      "live_prefixes": 12695,
+      "archived_prefixes": 105228,
+      "prefix_increment": 461,
+      "archive_increment": 16,
+      "frontier": 338,
+      "member_rows": 79203,
+      "observations": 11904,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 127,
+          "predecessors": [
+            122,
+            125
+          ],
+          "nodes": 15,
+          "prefix_nodes": 16
+        }
+      ]
+    },
+    {
+      "ordinal": 93,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000093",
+      "prefixes": 118398,
+      "live_prefixes": 13170,
+      "archived_prefixes": 105228,
+      "prefix_increment": 475,
+      "archive_increment": 0,
+      "frontier": 429,
+      "member_rows": 79331,
+      "observations": 12032,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 94,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000094",
+      "prefixes": 130425,
+      "live_prefixes": 12608,
+      "archived_prefixes": 117817,
+      "prefix_increment": 12027,
+      "archive_increment": 12589,
+      "frontier": 251,
+      "member_rows": 90930,
+      "observations": 12160,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 129,
+          "predecessors": [
+            126,
+            128
+          ],
+          "nodes": 11588,
+          "prefix_nodes": 12016
+        }
+      ]
+    },
+    {
+      "ordinal": 95,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000095",
+      "prefixes": 130909,
+      "live_prefixes": 13092,
+      "archived_prefixes": 117817,
+      "prefix_increment": 484,
+      "archive_increment": 0,
+      "frontier": 351,
+      "member_rows": 91058,
+      "observations": 12288,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 96,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000096",
+      "prefixes": 131408,
+      "live_prefixes": 13591,
+      "archived_prefixes": 117817,
+      "prefix_increment": 499,
+      "archive_increment": 0,
+      "frontier": 466,
+      "member_rows": 91186,
+      "observations": 12416,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 97,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000097",
+      "prefixes": 144047,
+      "live_prefixes": 13019,
+      "archived_prefixes": 131028,
+      "prefix_increment": 12639,
+      "archive_increment": 13211,
+      "frontier": 278,
+      "member_rows": 103369,
+      "observations": 12544,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 131,
+          "predecessors": [
+            123,
+            129,
+            130
+          ],
+          "nodes": 12164,
+          "prefix_nodes": 12620
+        }
+      ]
+    },
+    {
+      "ordinal": 98,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000098",
+      "prefixes": 156803,
+      "live_prefixes": 13120,
+      "archived_prefixes": 143683,
+      "prefix_increment": 12756,
+      "archive_increment": 12655,
+      "frontier": 251,
+      "member_rows": 115695,
+      "observations": 12672,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 132,
+          "predecessors": [
+            127,
+            131
+          ],
+          "nodes": 12315,
+          "prefix_nodes": 12743
+        }
+      ]
+    },
+    {
+      "ordinal": 99,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000099",
+      "prefixes": 157283,
+      "live_prefixes": 13596,
+      "archived_prefixes": 143687,
+      "prefix_increment": 480,
+      "archive_increment": 4,
+      "frontier": 343,
+      "member_rows": 115825,
+      "observations": 12800,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 136,
+          "predecessors": [
+            133,
+            134
+          ],
+          "nodes": 3,
+          "prefix_nodes": 4
+        }
+      ]
+    },
+    {
+      "ordinal": 100,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000100",
+      "prefixes": 170403,
+      "live_prefixes": 13346,
+      "archived_prefixes": 157057,
+      "prefix_increment": 13120,
+      "archive_increment": 13370,
+      "frontier": 221,
+      "member_rows": 128546,
+      "observations": 12928,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 137,
+          "predecessors": [
+            117,
+            132
+          ],
+          "nodes": 12721,
+          "prefix_nodes": 13120
+        }
+      ]
+    },
+    {
+      "ordinal": 101,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000101",
+      "prefixes": 170794,
+      "live_prefixes": 13737,
+      "archived_prefixes": 157057,
+      "prefix_increment": 391,
+      "archive_increment": 0,
+      "frontier": 228,
+      "member_rows": 128674,
+      "observations": 13056,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 102,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000102",
+      "prefixes": 171224,
+      "live_prefixes": 14167,
+      "archived_prefixes": 157057,
+      "prefix_increment": 430,
+      "archive_increment": 0,
+      "frontier": 283,
+      "member_rows": 128793,
+      "observations": 13175,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 103,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000103",
+      "prefixes": 171608,
+      "live_prefixes": 14551,
+      "archived_prefixes": 157057,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 283,
+      "member_rows": 128921,
+      "observations": 13303,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 104,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000104",
+      "prefixes": 171992,
+      "live_prefixes": 14935,
+      "archived_prefixes": 157057,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 283,
+      "member_rows": 129049,
+      "observations": 13431,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 105,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000105",
+      "prefixes": 172393,
+      "live_prefixes": 15336,
+      "archived_prefixes": 157057,
+      "prefix_increment": 401,
+      "archive_increment": 0,
+      "frontier": 300,
+      "member_rows": 129177,
+      "observations": 13559,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 106,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000106",
+      "prefixes": 172785,
+      "live_prefixes": 15728,
+      "archived_prefixes": 157057,
+      "prefix_increment": 392,
+      "archive_increment": 0,
+      "frontier": 308,
+      "member_rows": 129305,
+      "observations": 13687,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 107,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000107",
+      "prefixes": 173237,
+      "live_prefixes": 16180,
+      "archived_prefixes": 157057,
+      "prefix_increment": 452,
+      "archive_increment": 0,
+      "frontier": 393,
+      "member_rows": 129416,
+      "observations": 13798,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 108,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000108",
+      "prefixes": 173633,
+      "live_prefixes": 16576,
+      "archived_prefixes": 157057,
+      "prefix_increment": 396,
+      "archive_increment": 0,
+      "frontier": 408,
+      "member_rows": 129541,
+      "observations": 13923,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 109,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000109",
+      "prefixes": 174094,
+      "live_prefixes": 17037,
+      "archived_prefixes": 157057,
+      "prefix_increment": 461,
+      "archive_increment": 0,
+      "frontier": 506,
+      "member_rows": 129648,
+      "observations": 14030,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 110,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000110",
+      "prefixes": 174514,
+      "live_prefixes": 17457,
+      "archived_prefixes": 157057,
+      "prefix_increment": 420,
+      "archive_increment": 0,
+      "frontier": 552,
+      "member_rows": 129766,
+      "observations": 14148,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 111,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000111",
+      "prefixes": 174954,
+      "live_prefixes": 17897,
+      "archived_prefixes": 157057,
+      "prefix_increment": 440,
+      "archive_increment": 0,
+      "frontier": 622,
+      "member_rows": 129880,
+      "observations": 14262,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 112,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000112",
+      "prefixes": 175379,
+      "live_prefixes": 18322,
+      "archived_prefixes": 157057,
+      "prefix_increment": 425,
+      "archive_increment": 0,
+      "frontier": 675,
+      "member_rows": 129996,
+      "observations": 14378,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 113,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000113",
+      "prefixes": 175836,
+      "live_prefixes": 18779,
+      "archived_prefixes": 157057,
+      "prefix_increment": 457,
+      "archive_increment": 0,
+      "frontier": 769,
+      "member_rows": 130103,
+      "observations": 14485,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 114,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000114",
+      "prefixes": 176328,
+      "live_prefixes": 19271,
+      "archived_prefixes": 157057,
+      "prefix_increment": 492,
+      "archive_increment": 0,
+      "frontier": 904,
+      "member_rows": 130205,
+      "observations": 14587,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 115,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000115",
+      "prefixes": 176797,
+      "live_prefixes": 19740,
+      "archived_prefixes": 157057,
+      "prefix_increment": 469,
+      "archive_increment": 0,
+      "frontier": 1011,
+      "member_rows": 130311,
+      "observations": 14693,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 116,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000116",
+      "prefixes": 191846,
+      "live_prefixes": 15281,
+      "archived_prefixes": 176565,
+      "prefix_increment": 15049,
+      "archive_increment": 19508,
+      "frontier": 274,
+      "member_rows": 144909,
+      "observations": 14810,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 140,
+          "predecessors": [
+            137,
+            138
+          ],
+          "nodes": 14594,
+          "prefix_nodes": 15042
+        }
+      ]
+    },
+    {
+      "ordinal": 117,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000117",
+      "prefixes": 192271,
+      "live_prefixes": 15697,
+      "archived_prefixes": 176574,
+      "prefix_increment": 425,
+      "archive_increment": 9,
+      "frontier": 312,
+      "member_rows": 145036,
+      "observations": 14932,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 144,
+          "predecessors": [
+            139,
+            141,
+            142,
+            143
+          ],
+          "nodes": 6,
+          "prefix_nodes": 7
+        }
+      ]
+    },
+    {
+      "ordinal": 118,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000118",
+      "prefixes": 192672,
+      "live_prefixes": 16098,
+      "archived_prefixes": 176574,
+      "prefix_increment": 401,
+      "archive_increment": 0,
+      "frontier": 329,
+      "member_rows": 145164,
+      "observations": 15060,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 119,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000119",
+      "prefixes": 193061,
+      "live_prefixes": 16487,
+      "archived_prefixes": 176574,
+      "prefix_increment": 389,
+      "archive_increment": 0,
+      "frontier": 334,
+      "member_rows": 145292,
+      "observations": 15188,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 120,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000120",
+      "prefixes": 208593,
+      "live_prefixes": 15762,
+      "archived_prefixes": 192831,
+      "prefix_increment": 15532,
+      "archive_increment": 16257,
+      "frontier": 263,
+      "member_rows": 160383,
+      "observations": 15302,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 145,
+          "predecessors": [
+            140,
+            144
+          ],
+          "nodes": 15091,
+          "prefix_nodes": 15532
+        }
+      ]
+    },
+    {
+      "ordinal": 121,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000121",
+      "prefixes": 208977,
+      "live_prefixes": 16146,
+      "archived_prefixes": 192831,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 263,
+      "member_rows": 160511,
+      "observations": 15430,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 122,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000122",
+      "prefixes": 209361,
+      "live_prefixes": 16530,
+      "archived_prefixes": 192831,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 263,
+      "member_rows": 160639,
+      "observations": 15558,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 123,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000123",
+      "prefixes": 209745,
+      "live_prefixes": 16914,
+      "archived_prefixes": 192831,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 263,
+      "member_rows": 160767,
+      "observations": 15686,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 124,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000124",
+      "prefixes": 210137,
+      "live_prefixes": 17306,
+      "archived_prefixes": 192831,
+      "prefix_increment": 392,
+      "archive_increment": 0,
+      "frontier": 271,
+      "member_rows": 160895,
+      "observations": 15814,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 125,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000125",
+      "prefixes": 210521,
+      "live_prefixes": 17690,
+      "archived_prefixes": 192831,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 271,
+      "member_rows": 161023,
+      "observations": 15942,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 126,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000126",
+      "prefixes": 210953,
+      "live_prefixes": 18122,
+      "archived_prefixes": 192831,
+      "prefix_increment": 432,
+      "archive_increment": 0,
+      "frontier": 329,
+      "member_rows": 161141,
+      "observations": 16060,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 127,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000127",
+      "prefixes": 211343,
+      "live_prefixes": 18512,
+      "archived_prefixes": 192831,
+      "prefix_increment": 390,
+      "archive_increment": 0,
+      "frontier": 335,
+      "member_rows": 161269,
+      "observations": 16188,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 128,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000128",
+      "prefixes": 211737,
+      "live_prefixes": 18906,
+      "archived_prefixes": 192831,
+      "prefix_increment": 394,
+      "archive_increment": 0,
+      "frontier": 345,
+      "member_rows": 161397,
+      "observations": 16316,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 129,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000129",
+      "prefixes": 212121,
+      "live_prefixes": 19290,
+      "archived_prefixes": 192831,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 345,
+      "member_rows": 161525,
+      "observations": 16444,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 130,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000130",
+      "prefixes": 212505,
+      "live_prefixes": 19674,
+      "archived_prefixes": 192831,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 345,
+      "member_rows": 161653,
+      "observations": 16572,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 131,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000131",
+      "prefixes": 212889,
+      "live_prefixes": 20058,
+      "archived_prefixes": 192831,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 345,
+      "member_rows": 161781,
+      "observations": 16700,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 132,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000132",
+      "prefixes": 229904,
+      "live_prefixes": 17247,
+      "archived_prefixes": 212657,
+      "prefix_increment": 17015,
+      "archive_increment": 19826,
+      "frontier": 222,
+      "member_rows": 178397,
+      "observations": 16828,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 148,
+          "predecessors": [
+            145,
+            147
+          ],
+          "nodes": 16616,
+          "prefix_nodes": 17015
+        }
+      ]
+    },
+    {
+      "ordinal": 133,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000133",
+      "prefixes": 230288,
+      "live_prefixes": 17631,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 178525,
+      "observations": 16956,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 134,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000134",
+      "prefixes": 230672,
+      "live_prefixes": 18015,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 178653,
+      "observations": 17084,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 135,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000135",
+      "prefixes": 231056,
+      "live_prefixes": 18399,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 178781,
+      "observations": 17212,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 136,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000136",
+      "prefixes": 231440,
+      "live_prefixes": 18783,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 178909,
+      "observations": 17340,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 137,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000137",
+      "prefixes": 231824,
+      "live_prefixes": 19167,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 179037,
+      "observations": 17468,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 138,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000138",
+      "prefixes": 232208,
+      "live_prefixes": 19551,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 179165,
+      "observations": 17596,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 139,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000139",
+      "prefixes": 232592,
+      "live_prefixes": 19935,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 179293,
+      "observations": 17724,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 140,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000140",
+      "prefixes": 232976,
+      "live_prefixes": 20319,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 179421,
+      "observations": 17852,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 141,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000141",
+      "prefixes": 233360,
+      "live_prefixes": 20703,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 179549,
+      "observations": 17980,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 142,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000142",
+      "prefixes": 233744,
+      "live_prefixes": 21087,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 179677,
+      "observations": 18108,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 143,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000143",
+      "prefixes": 234128,
+      "live_prefixes": 21471,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 179805,
+      "observations": 18236,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 144,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000144",
+      "prefixes": 234512,
+      "live_prefixes": 21855,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 179933,
+      "observations": 18364,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 145,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000145",
+      "prefixes": 234896,
+      "live_prefixes": 22239,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 180061,
+      "observations": 18492,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 146,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000146",
+      "prefixes": 235280,
+      "live_prefixes": 22623,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 180189,
+      "observations": 18620,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 147,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000147",
+      "prefixes": 235664,
+      "live_prefixes": 23007,
+      "archived_prefixes": 212657,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 180317,
+      "observations": 18748,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 148,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000148",
+      "prefixes": 236063,
+      "live_prefixes": 23406,
+      "archived_prefixes": 212657,
+      "prefix_increment": 399,
+      "archive_increment": 0,
+      "frontier": 237,
+      "member_rows": 180445,
+      "observations": 18876,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 149,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000149",
+      "prefixes": 236483,
+      "live_prefixes": 23820,
+      "archived_prefixes": 212663,
+      "prefix_increment": 420,
+      "archive_increment": 6,
+      "frontier": 267,
+      "member_rows": 180576,
+      "observations": 19004,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 152,
+          "predecessors": [
+            149,
+            150,
+            151
+          ],
+          "nodes": 5,
+          "prefix_nodes": 6
+        }
+      ]
+    },
+    {
+      "ordinal": 150,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000150",
+      "prefixes": 236886,
+      "live_prefixes": 24223,
+      "archived_prefixes": 212663,
+      "prefix_increment": 403,
+      "archive_increment": 0,
+      "frontier": 286,
+      "member_rows": 180704,
+      "observations": 19132,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 151,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000151",
+      "prefixes": 256332,
+      "live_prefixes": 19687,
+      "archived_prefixes": 236645,
+      "prefix_increment": 19446,
+      "archive_increment": 23982,
+      "frontier": 230,
+      "member_rows": 199744,
+      "observations": 19260,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 155,
+          "predecessors": [
+            148,
+            153,
+            154
+          ],
+          "nodes": 19038,
+          "prefix_nodes": 19443
+        }
+      ]
+    },
+    {
+      "ordinal": 152,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000152",
+      "prefixes": 275907,
+      "live_prefixes": 19807,
+      "archived_prefixes": 256100,
+      "prefix_increment": 19575,
+      "archive_increment": 19455,
+      "frontier": 222,
+      "member_rows": 218920,
+      "observations": 19388,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 157,
+          "predecessors": [
+            152,
+            155,
+            156
+          ],
+          "nodes": 19176,
+          "prefix_nodes": 19575
+        }
+      ]
+    },
+    {
+      "ordinal": 153,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000153",
+      "prefixes": 276291,
+      "live_prefixes": 20191,
+      "archived_prefixes": 256100,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 219048,
+      "observations": 19516,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 154,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000154",
+      "prefixes": 276675,
+      "live_prefixes": 20575,
+      "archived_prefixes": 256100,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 219176,
+      "observations": 19644,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 155,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000155",
+      "prefixes": 277059,
+      "live_prefixes": 20959,
+      "archived_prefixes": 256100,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 222,
+      "member_rows": 219304,
+      "observations": 19772,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 156,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000156",
+      "prefixes": 277450,
+      "live_prefixes": 21350,
+      "archived_prefixes": 256100,
+      "prefix_increment": 391,
+      "archive_increment": 0,
+      "frontier": 229,
+      "member_rows": 219432,
+      "observations": 19900,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 157,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000157",
+      "prefixes": 277834,
+      "live_prefixes": 21734,
+      "archived_prefixes": 256100,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 229,
+      "member_rows": 219560,
+      "observations": 20028,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 158,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000158",
+      "prefixes": 278218,
+      "live_prefixes": 22118,
+      "archived_prefixes": 256100,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 229,
+      "member_rows": 219688,
+      "observations": 20156,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 159,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000159",
+      "prefixes": 278610,
+      "live_prefixes": 22510,
+      "archived_prefixes": 256100,
+      "prefix_increment": 392,
+      "archive_increment": 0,
+      "frontier": 237,
+      "member_rows": 219816,
+      "observations": 20284,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 160,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000160",
+      "prefixes": 279016,
+      "live_prefixes": 22912,
+      "archived_prefixes": 256104,
+      "prefix_increment": 406,
+      "archive_increment": 4,
+      "frontier": 255,
+      "member_rows": 219946,
+      "observations": 20412,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 161,
+          "predecessors": [
+            159,
+            160
+          ],
+          "nodes": 4,
+          "prefix_nodes": 5
+        }
+      ]
+    },
+    {
+      "ordinal": 161,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000161",
+      "prefixes": 279412,
+      "live_prefixes": 23308,
+      "archived_prefixes": 256104,
+      "prefix_increment": 396,
+      "archive_increment": 0,
+      "frontier": 267,
+      "member_rows": 220074,
+      "observations": 20540,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 162,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000162",
+      "prefixes": 279803,
+      "live_prefixes": 23699,
+      "archived_prefixes": 256104,
+      "prefix_increment": 391,
+      "archive_increment": 0,
+      "frontier": 274,
+      "member_rows": 220202,
+      "observations": 20668,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 163,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000163",
+      "prefixes": 280199,
+      "live_prefixes": 24095,
+      "archived_prefixes": 256104,
+      "prefix_increment": 396,
+      "archive_increment": 0,
+      "frontier": 286,
+      "member_rows": 220330,
+      "observations": 20796,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 164,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000164",
+      "prefixes": 301305,
+      "live_prefixes": 21345,
+      "archived_prefixes": 279960,
+      "prefix_increment": 21106,
+      "archive_increment": 23856,
+      "frontier": 224,
+      "member_rows": 241037,
+      "observations": 20924,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 163,
+          "predecessors": [
+            157,
+            158
+          ],
+          "nodes": 20707,
+          "prefix_nodes": 21106
+        }
+      ]
+    },
+    {
+      "ordinal": 165,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000165",
+      "prefixes": 301689,
+      "live_prefixes": 21729,
+      "archived_prefixes": 279960,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 224,
+      "member_rows": 241165,
+      "observations": 21052,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 166,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000166",
+      "prefixes": 302082,
+      "live_prefixes": 22122,
+      "archived_prefixes": 279960,
+      "prefix_increment": 393,
+      "archive_increment": 0,
+      "frontier": 233,
+      "member_rows": 241293,
+      "observations": 21180,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 167,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000167",
+      "prefixes": 302466,
+      "live_prefixes": 22506,
+      "archived_prefixes": 279960,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 233,
+      "member_rows": 241421,
+      "observations": 21308,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 168,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000168",
+      "prefixes": 302850,
+      "live_prefixes": 22890,
+      "archived_prefixes": 279960,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 233,
+      "member_rows": 241549,
+      "observations": 21436,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 169,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000169",
+      "prefixes": 303240,
+      "live_prefixes": 23280,
+      "archived_prefixes": 279960,
+      "prefix_increment": 390,
+      "archive_increment": 0,
+      "frontier": 239,
+      "member_rows": 241677,
+      "observations": 21564,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 170,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000170",
+      "prefixes": 303631,
+      "live_prefixes": 23671,
+      "archived_prefixes": 279960,
+      "prefix_increment": 391,
+      "archive_increment": 0,
+      "frontier": 246,
+      "member_rows": 241805,
+      "observations": 21692,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 171,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000171",
+      "prefixes": 304027,
+      "live_prefixes": 24067,
+      "archived_prefixes": 279960,
+      "prefix_increment": 396,
+      "archive_increment": 0,
+      "frontier": 258,
+      "member_rows": 241933,
+      "observations": 21820,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 172,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000172",
+      "prefixes": 304459,
+      "live_prefixes": 24499,
+      "archived_prefixes": 279960,
+      "prefix_increment": 432,
+      "archive_increment": 0,
+      "frontier": 306,
+      "member_rows": 242061,
+      "observations": 21948,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 173,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000173",
+      "prefixes": 326718,
+      "live_prefixes": 22509,
+      "archived_prefixes": 304209,
+      "prefix_increment": 22259,
+      "archive_increment": 24249,
+      "frontier": 236,
+      "member_rows": 263912,
+      "observations": 22076,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 168,
+          "predecessors": [
+            161,
+            163
+          ],
+          "nodes": 21847,
+          "prefix_nodes": 22253
+        }
+      ]
+    },
+    {
+      "ordinal": 174,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000174",
+      "prefixes": 327127,
+      "live_prefixes": 22918,
+      "archived_prefixes": 304209,
+      "prefix_increment": 409,
+      "archive_increment": 0,
+      "frontier": 261,
+      "member_rows": 264040,
+      "observations": 22204,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 175,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000175",
+      "prefixes": 349636,
+      "live_prefixes": 22763,
+      "archived_prefixes": 326873,
+      "prefix_increment": 22509,
+      "archive_increment": 22664,
+      "frontier": 234,
+      "member_rows": 286145,
+      "observations": 22332,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 173,
+          "predecessors": [
+            166,
+            168,
+            171
+          ],
+          "nodes": 22104,
+          "prefix_nodes": 22507
+        }
+      ]
+    },
+    {
+      "ordinal": 176,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000176",
+      "prefixes": 350023,
+      "live_prefixes": 23150,
+      "archived_prefixes": 326873,
+      "prefix_increment": 387,
+      "archive_increment": 0,
+      "frontier": 237,
+      "member_rows": 286273,
+      "observations": 22460,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 177,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000177",
+      "prefixes": 350407,
+      "live_prefixes": 23534,
+      "archived_prefixes": 326873,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 237,
+      "member_rows": 286401,
+      "observations": 22588,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 178,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000178",
+      "prefixes": 373300,
+      "live_prefixes": 23142,
+      "archived_prefixes": 350158,
+      "prefix_increment": 22893,
+      "archive_increment": 23285,
+      "frontier": 229,
+      "member_rows": 308895,
+      "observations": 22716,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 175,
+          "predecessors": [
+            167,
+            173
+          ],
+          "nodes": 22494,
+          "prefix_nodes": 22893
+        }
+      ]
+    },
+    {
+      "ordinal": 179,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000179",
+      "prefixes": 373690,
+      "live_prefixes": 23532,
+      "archived_prefixes": 350158,
+      "prefix_increment": 390,
+      "archive_increment": 0,
+      "frontier": 235,
+      "member_rows": 309023,
+      "observations": 22844,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 180,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000180",
+      "prefixes": 374074,
+      "live_prefixes": 23916,
+      "archived_prefixes": 350158,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 235,
+      "member_rows": 309151,
+      "observations": 22972,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 181,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000181",
+      "prefixes": 397358,
+      "live_prefixes": 23530,
+      "archived_prefixes": 373828,
+      "prefix_increment": 23284,
+      "archive_increment": 23670,
+      "frontier": 233,
+      "member_rows": 332031,
+      "observations": 23100,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 176,
+          "predecessors": [
+            170,
+            175
+          ],
+          "nodes": 22879,
+          "prefix_nodes": 23282
+        }
+      ]
+    },
+    {
+      "ordinal": 182,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000182",
+      "prefixes": 397742,
+      "live_prefixes": 23914,
+      "archived_prefixes": 373828,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 233,
+      "member_rows": 332159,
+      "observations": 23228,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 183,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000183",
+      "prefixes": 398126,
+      "live_prefixes": 24298,
+      "archived_prefixes": 373828,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 233,
+      "member_rows": 332287,
+      "observations": 23356,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 184,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000184",
+      "prefixes": 398510,
+      "live_prefixes": 24682,
+      "archived_prefixes": 373828,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 233,
+      "member_rows": 332415,
+      "observations": 23484,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 185,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000185",
+      "prefixes": 422302,
+      "live_prefixes": 24036,
+      "archived_prefixes": 398266,
+      "prefix_increment": 23792,
+      "archive_increment": 24438,
+      "frontier": 227,
+      "member_rows": 355808,
+      "observations": 23612,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 178,
+          "predecessors": [
+            164,
+            165,
+            176
+          ],
+          "nodes": 23393,
+          "prefix_nodes": 23792
+        }
+      ]
+    },
+    {
+      "ordinal": 186,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000186",
+      "prefixes": 422686,
+      "live_prefixes": 24420,
+      "archived_prefixes": 398266,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 227,
+      "member_rows": 355936,
+      "observations": 23740,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 187,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000187",
+      "prefixes": 423070,
+      "live_prefixes": 24804,
+      "archived_prefixes": 398266,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 227,
+      "member_rows": 356064,
+      "observations": 23868,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 188,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000188",
+      "prefixes": 423454,
+      "live_prefixes": 25188,
+      "archived_prefixes": 398266,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 227,
+      "member_rows": 356192,
+      "observations": 23996,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 189,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000189",
+      "prefixes": 423853,
+      "live_prefixes": 25587,
+      "archived_prefixes": 398266,
+      "prefix_increment": 399,
+      "archive_increment": 0,
+      "frontier": 242,
+      "member_rows": 356320,
+      "observations": 24124,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 190,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000190",
+      "prefixes": 424237,
+      "live_prefixes": 25971,
+      "archived_prefixes": 398266,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 242,
+      "member_rows": 356448,
+      "observations": 24252,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 191,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000191",
+      "prefixes": 424621,
+      "live_prefixes": 26355,
+      "archived_prefixes": 398266,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 242,
+      "member_rows": 356576,
+      "observations": 24380,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 192,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000192",
+      "prefixes": 425005,
+      "live_prefixes": 26739,
+      "archived_prefixes": 398266,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 242,
+      "member_rows": 356704,
+      "observations": 24508,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 193,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000193",
+      "prefixes": 425389,
+      "live_prefixes": 27123,
+      "archived_prefixes": 398266,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 242,
+      "member_rows": 356832,
+      "observations": 24636,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 194,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000194",
+      "prefixes": 425791,
+      "live_prefixes": 27525,
+      "archived_prefixes": 398266,
+      "prefix_increment": 402,
+      "archive_increment": 0,
+      "frontier": 260,
+      "member_rows": 356960,
+      "observations": 24764,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 195,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000195",
+      "prefixes": 426195,
+      "live_prefixes": 27929,
+      "archived_prefixes": 398266,
+      "prefix_increment": 404,
+      "archive_increment": 0,
+      "frontier": 280,
+      "member_rows": 357088,
+      "observations": 24892,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 196,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000196",
+      "prefixes": 426579,
+      "live_prefixes": 28313,
+      "archived_prefixes": 398266,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 280,
+      "member_rows": 357216,
+      "observations": 25020,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 197,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000197",
+      "prefixes": 426980,
+      "live_prefixes": 28714,
+      "archived_prefixes": 398266,
+      "prefix_increment": 401,
+      "archive_increment": 0,
+      "frontier": 297,
+      "member_rows": 357344,
+      "observations": 25148,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 198,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000198",
+      "prefixes": 427364,
+      "live_prefixes": 29098,
+      "archived_prefixes": 398266,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 297,
+      "member_rows": 357472,
+      "observations": 25276,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 199,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000199",
+      "prefixes": 427767,
+      "live_prefixes": 29494,
+      "archived_prefixes": 398273,
+      "prefix_increment": 403,
+      "archive_increment": 7,
+      "frontier": 309,
+      "member_rows": 357604,
+      "observations": 25404,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 185,
+          "predecessors": [
+            182,
+            183,
+            184
+          ],
+          "nodes": 5,
+          "prefix_nodes": 6
+        }
+      ]
+    },
+    {
+      "ordinal": 200,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000200",
+      "prefixes": 428161,
+      "live_prefixes": 29888,
+      "archived_prefixes": 398273,
+      "prefix_increment": 394,
+      "archive_increment": 0,
+      "frontier": 319,
+      "member_rows": 357732,
+      "observations": 25532,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 201,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000201",
+      "prefixes": 428554,
+      "live_prefixes": 30277,
+      "archived_prefixes": 398277,
+      "prefix_increment": 393,
+      "archive_increment": 4,
+      "frontier": 324,
+      "member_rows": 357862,
+      "observations": 25660,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 188,
+          "predecessors": [
+            186,
+            187
+          ],
+          "nodes": 3,
+          "prefix_nodes": 4
+        }
+      ]
+    },
+    {
+      "ordinal": 202,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000202",
+      "prefixes": 454518,
+      "live_prefixes": 26224,
+      "archived_prefixes": 428294,
+      "prefix_increment": 25964,
+      "archive_increment": 30017,
+      "frontier": 239,
+      "member_rows": 383419,
+      "observations": 25788,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 189,
+          "predecessors": [
+            178,
+            188
+          ],
+          "nodes": 25555,
+          "prefix_nodes": 25960
+        }
+      ]
+    },
+    {
+      "ordinal": 203,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000203",
+      "prefixes": 454908,
+      "live_prefixes": 26614,
+      "archived_prefixes": 428294,
+      "prefix_increment": 390,
+      "archive_increment": 0,
+      "frontier": 245,
+      "member_rows": 383547,
+      "observations": 25916,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 204,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000204",
+      "prefixes": 455302,
+      "live_prefixes": 27008,
+      "archived_prefixes": 428294,
+      "prefix_increment": 394,
+      "archive_increment": 0,
+      "frontier": 255,
+      "member_rows": 383675,
+      "observations": 26044,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 205,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000205",
+      "prefixes": 455725,
+      "live_prefixes": 27423,
+      "archived_prefixes": 428302,
+      "prefix_increment": 423,
+      "archive_increment": 8,
+      "frontier": 286,
+      "member_rows": 383809,
+      "observations": 26172,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 192,
+          "predecessors": [
+            190,
+            191
+          ],
+          "nodes": 10,
+          "prefix_nodes": 11
+        }
+      ]
+    },
+    {
+      "ordinal": 206,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000206",
+      "prefixes": 456148,
+      "live_prefixes": 27846,
+      "archived_prefixes": 428302,
+      "prefix_increment": 423,
+      "archive_increment": 0,
+      "frontier": 325,
+      "member_rows": 383937,
+      "observations": 26300,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 207,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000207",
+      "prefixes": 456552,
+      "live_prefixes": 28250,
+      "archived_prefixes": 428302,
+      "prefix_increment": 404,
+      "archive_increment": 0,
+      "frontier": 345,
+      "member_rows": 384065,
+      "observations": 26428,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 208,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000208",
+      "prefixes": 483274,
+      "live_prefixes": 26998,
+      "archived_prefixes": 456276,
+      "prefix_increment": 26722,
+      "archive_increment": 27974,
+      "frontier": 245,
+      "member_rows": 410375,
+      "observations": 26556,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 194,
+          "predecessors": [
+            172,
+            189
+          ],
+          "nodes": 26305,
+          "prefix_nodes": 26716
+        }
+      ]
+    },
+    {
+      "ordinal": 209,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000209",
+      "prefixes": 510134,
+      "live_prefixes": 27118,
+      "archived_prefixes": 483016,
+      "prefix_increment": 26860,
+      "archive_increment": 26740,
+      "frontier": 237,
+      "member_rows": 436831,
+      "observations": 26684,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 196,
+          "predecessors": [
+            192,
+            194
+          ],
+          "nodes": 26455,
+          "prefix_nodes": 26858
+        }
+      ]
+    },
+    {
+      "ordinal": 210,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000210",
+      "prefixes": 537118,
+      "live_prefixes": 27240,
+      "archived_prefixes": 509878,
+      "prefix_increment": 26984,
+      "archive_increment": 26862,
+      "frontier": 231,
+      "member_rows": 463416,
+      "observations": 26812,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 198,
+          "predecessors": [
+            195,
+            196,
+            197
+          ],
+          "nodes": 26585,
+          "prefix_nodes": 26984
+        }
+      ]
+    },
+    {
+      "ordinal": 211,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000211",
+      "prefixes": 537502,
+      "live_prefixes": 27624,
+      "archived_prefixes": 509878,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 231,
+      "member_rows": 463544,
+      "observations": 26940,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 212,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000212",
+      "prefixes": 537886,
+      "live_prefixes": 28008,
+      "archived_prefixes": 509878,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 231,
+      "member_rows": 463672,
+      "observations": 27068,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 213,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000213",
+      "prefixes": 538270,
+      "live_prefixes": 28392,
+      "archived_prefixes": 509878,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 231,
+      "member_rows": 463800,
+      "observations": 27196,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 214,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000214",
+      "prefixes": 538654,
+      "live_prefixes": 28776,
+      "archived_prefixes": 509878,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 231,
+      "member_rows": 463928,
+      "observations": 27324,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 215,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000215",
+      "prefixes": 539038,
+      "live_prefixes": 29160,
+      "archived_prefixes": 509878,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 231,
+      "member_rows": 464056,
+      "observations": 27452,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 216,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000216",
+      "prefixes": 539422,
+      "live_prefixes": 29544,
+      "archived_prefixes": 509878,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 231,
+      "member_rows": 464184,
+      "observations": 27580,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 217,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000217",
+      "prefixes": 539806,
+      "live_prefixes": 29928,
+      "archived_prefixes": 509878,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 231,
+      "member_rows": 464312,
+      "observations": 27708,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 218,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000218",
+      "prefixes": 540205,
+      "live_prefixes": 30327,
+      "archived_prefixes": 509878,
+      "prefix_increment": 399,
+      "archive_increment": 0,
+      "frontier": 246,
+      "member_rows": 464440,
+      "observations": 27836,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 219,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000219",
+      "prefixes": 540600,
+      "live_prefixes": 30716,
+      "archived_prefixes": 509884,
+      "prefix_increment": 395,
+      "archive_increment": 6,
+      "frontier": 251,
+      "member_rows": 464571,
+      "observations": 27964,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 202,
+          "predecessors": [
+            199,
+            200,
+            201
+          ],
+          "nodes": 4,
+          "prefix_nodes": 5
+        }
+      ]
+    },
+    {
+      "ordinal": 220,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000220",
+      "prefixes": 541007,
+      "live_prefixes": 31123,
+      "archived_prefixes": 509884,
+      "prefix_increment": 407,
+      "archive_increment": 0,
+      "frontier": 274,
+      "member_rows": 464699,
+      "observations": 28092,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 221,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000221",
+      "prefixes": 541415,
+      "live_prefixes": 31531,
+      "archived_prefixes": 509884,
+      "prefix_increment": 408,
+      "archive_increment": 0,
+      "frontier": 298,
+      "member_rows": 464827,
+      "observations": 28220,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 222,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000222",
+      "prefixes": 569933,
+      "live_prefixes": 28786,
+      "archived_prefixes": 541147,
+      "prefix_increment": 28518,
+      "archive_increment": 31263,
+      "frontier": 241,
+      "member_rows": 492938,
+      "observations": 28348,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 205,
+          "predecessors": [
+            198,
+            204
+          ],
+          "nodes": 28108,
+          "prefix_nodes": 28514
+        }
+      ]
+    },
+    {
+      "ordinal": 223,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000223",
+      "prefixes": 570322,
+      "live_prefixes": 29175,
+      "archived_prefixes": 541147,
+      "prefix_increment": 389,
+      "archive_increment": 0,
+      "frontier": 246,
+      "member_rows": 493066,
+      "observations": 28476,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 224,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000224",
+      "prefixes": 570709,
+      "live_prefixes": 29562,
+      "archived_prefixes": 541147,
+      "prefix_increment": 387,
+      "archive_increment": 0,
+      "frontier": 249,
+      "member_rows": 493194,
+      "observations": 28604,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 225,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000225",
+      "prefixes": 571127,
+      "live_prefixes": 29980,
+      "archived_prefixes": 541147,
+      "prefix_increment": 418,
+      "archive_increment": 0,
+      "frontier": 283,
+      "member_rows": 493322,
+      "observations": 28732,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 226,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000226",
+      "prefixes": 571534,
+      "live_prefixes": 30387,
+      "archived_prefixes": 541147,
+      "prefix_increment": 407,
+      "archive_increment": 0,
+      "frontier": 306,
+      "member_rows": 493450,
+      "observations": 28860,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 227,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000227",
+      "prefixes": 571941,
+      "live_prefixes": 30794,
+      "archived_prefixes": 541147,
+      "prefix_increment": 407,
+      "archive_increment": 0,
+      "frontier": 329,
+      "member_rows": 493578,
+      "observations": 28988,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 228,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000228",
+      "prefixes": 572331,
+      "live_prefixes": 31184,
+      "archived_prefixes": 541147,
+      "prefix_increment": 390,
+      "archive_increment": 0,
+      "frontier": 335,
+      "member_rows": 493706,
+      "observations": 29116,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 229,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000229",
+      "prefixes": 601739,
+      "live_prefixes": 29676,
+      "archived_prefixes": 572063,
+      "prefix_increment": 29408,
+      "archive_increment": 30916,
+      "frontier": 235,
+      "member_rows": 522715,
+      "observations": 29244,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 209,
+          "predecessors": [
+            202,
+            205
+          ],
+          "nodes": 29009,
+          "prefix_nodes": 29408
+        }
+      ]
+    },
+    {
+      "ordinal": 230,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000230",
+      "prefixes": 602130,
+      "live_prefixes": 30067,
+      "archived_prefixes": 572063,
+      "prefix_increment": 391,
+      "archive_increment": 0,
+      "frontier": 242,
+      "member_rows": 522843,
+      "observations": 29372,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 231,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000231",
+      "prefixes": 631806,
+      "live_prefixes": 29942,
+      "archived_prefixes": 601864,
+      "prefix_increment": 29676,
+      "archive_increment": 29801,
+      "frontier": 245,
+      "member_rows": 552110,
+      "observations": 29500,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 211,
+          "predecessors": [
+            206,
+            209
+          ],
+          "nodes": 29263,
+          "prefix_nodes": 29669
+        }
+      ]
+    },
+    {
+      "ordinal": 232,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000232",
+      "prefixes": 632217,
+      "live_prefixes": 30349,
+      "archived_prefixes": 601868,
+      "prefix_increment": 411,
+      "archive_increment": 4,
+      "frontier": 268,
+      "member_rows": 552240,
+      "observations": 29628,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 216,
+          "predecessors": [
+            212,
+            213
+          ],
+          "nodes": 3,
+          "prefix_nodes": 4
+        }
+      ]
+    },
+    {
+      "ordinal": 233,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000233",
+      "prefixes": 632625,
+      "live_prefixes": 30757,
+      "archived_prefixes": 601868,
+      "prefix_increment": 408,
+      "archive_increment": 0,
+      "frontier": 292,
+      "member_rows": 552368,
+      "observations": 29756,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 234,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000234",
+      "prefixes": 633035,
+      "live_prefixes": 31167,
+      "archived_prefixes": 601868,
+      "prefix_increment": 410,
+      "archive_increment": 0,
+      "frontier": 318,
+      "member_rows": 552496,
+      "observations": 29884,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 235,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000235",
+      "prefixes": 633425,
+      "live_prefixes": 31557,
+      "archived_prefixes": 601868,
+      "prefix_increment": 390,
+      "archive_increment": 0,
+      "frontier": 324,
+      "member_rows": 552624,
+      "observations": 30012,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 236,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000236",
+      "prefixes": 633823,
+      "live_prefixes": 31955,
+      "archived_prefixes": 601868,
+      "prefix_increment": 398,
+      "archive_increment": 0,
+      "frontier": 338,
+      "member_rows": 552752,
+      "observations": 30140,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 237,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000237",
+      "prefixes": 664253,
+      "live_prefixes": 30711,
+      "archived_prefixes": 633542,
+      "prefix_increment": 30430,
+      "archive_increment": 31674,
+      "frontier": 246,
+      "member_rows": 582777,
+      "observations": 30268,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 220,
+          "predecessors": [
+            211,
+            214
+          ],
+          "nodes": 30023,
+          "prefix_nodes": 30428
+        }
+      ]
+    },
+    {
+      "ordinal": 238,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000238",
+      "prefixes": 664643,
+      "live_prefixes": 31101,
+      "archived_prefixes": 633542,
+      "prefix_increment": 390,
+      "archive_increment": 0,
+      "frontier": 252,
+      "member_rows": 582905,
+      "observations": 30396,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 239,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000239",
+      "prefixes": 695322,
+      "live_prefixes": 30960,
+      "archived_prefixes": 664362,
+      "prefix_increment": 30679,
+      "archive_increment": 30820,
+      "frontier": 239,
+      "member_rows": 613185,
+      "observations": 30524,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 221,
+          "predecessors": [
+            207,
+            220
+          ],
+          "nodes": 30280,
+          "prefix_nodes": 30679
+        }
+      ]
+    },
+    {
+      "ordinal": 240,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000240",
+      "prefixes": 695706,
+      "live_prefixes": 31344,
+      "archived_prefixes": 664362,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 239,
+      "member_rows": 613313,
+      "observations": 30652,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 241,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000241",
+      "prefixes": 696090,
+      "live_prefixes": 31728,
+      "archived_prefixes": 664362,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 239,
+      "member_rows": 613441,
+      "observations": 30780,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 242,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000242",
+      "prefixes": 696474,
+      "live_prefixes": 32112,
+      "archived_prefixes": 664362,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 239,
+      "member_rows": 613569,
+      "observations": 30908,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 243,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000243",
+      "prefixes": 696858,
+      "live_prefixes": 32496,
+      "archived_prefixes": 664362,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 239,
+      "member_rows": 613697,
+      "observations": 31036,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 244,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000244",
+      "prefixes": 697255,
+      "live_prefixes": 32893,
+      "archived_prefixes": 664362,
+      "prefix_increment": 397,
+      "archive_increment": 0,
+      "frontier": 252,
+      "member_rows": 613825,
+      "observations": 31164,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 245,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000245",
+      "prefixes": 697694,
+      "live_prefixes": 33320,
+      "archived_prefixes": 664374,
+      "prefix_increment": 439,
+      "archive_increment": 12,
+      "frontier": 295,
+      "member_rows": 613963,
+      "observations": 31292,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 223,
+          "predecessors": [
+            216,
+            219
+          ],
+          "nodes": 14,
+          "prefix_nodes": 15
+        }
+      ]
+    },
+    {
+      "ordinal": 246,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000246",
+      "prefixes": 729271,
+      "live_prefixes": 31867,
+      "archived_prefixes": 697404,
+      "prefix_increment": 31577,
+      "archive_increment": 33030,
+      "frontier": 250,
+      "member_rows": 645131,
+      "observations": 31420,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 226,
+          "predecessors": [
+            221,
+            225
+          ],
+          "nodes": 31164,
+          "prefix_nodes": 31570
+        }
+      ]
+    },
+    {
+      "ordinal": 247,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000247",
+      "prefixes": 760968,
+      "live_prefixes": 31991,
+      "archived_prefixes": 728977,
+      "prefix_increment": 31697,
+      "archive_increment": 31573,
+      "frontier": 246,
+      "member_rows": 676425,
+      "observations": 31548,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 230,
+          "predecessors": [
+            210,
+            226
+          ],
+          "nodes": 31293,
+          "prefix_nodes": 31696
+        }
+      ]
+    },
+    {
+      "ordinal": 248,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000248",
+      "prefixes": 792800,
+      "live_prefixes": 32121,
+      "archived_prefixes": 760679,
+      "prefix_increment": 31832,
+      "archive_increment": 31702,
+      "frontier": 248,
+      "member_rows": 707849,
+      "observations": 31676,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 231,
+          "predecessors": [
+            227,
+            228,
+            229,
+            230
+          ],
+          "nodes": 31421,
+          "prefix_nodes": 31827
+        }
+      ]
+    },
+    {
+      "ordinal": 249,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000249",
+      "prefixes": 793231,
+      "live_prefixes": 32532,
+      "archived_prefixes": 760699,
+      "prefix_increment": 431,
+      "archive_increment": 20,
+      "frontier": 275,
+      "member_rows": 707995,
+      "observations": 31804,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 234,
+          "predecessors": [
+            223,
+            224
+          ],
+          "nodes": 23,
+          "prefix_nodes": 24
+        }
+      ]
+    },
+    {
+      "ordinal": 250,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000250",
+      "prefixes": 793662,
+      "live_prefixes": 32959,
+      "archived_prefixes": 760703,
+      "prefix_increment": 431,
+      "archive_increment": 4,
+      "frontier": 318,
+      "member_rows": 708125,
+      "observations": 31932,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 236,
+          "predecessors": [
+            232,
+            233
+          ],
+          "nodes": 3,
+          "prefix_nodes": 4
+        }
+      ]
+    },
+    {
+      "ordinal": 251,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000251",
+      "prefixes": 794099,
+      "live_prefixes": 33396,
+      "archived_prefixes": 760703,
+      "prefix_increment": 437,
+      "archive_increment": 0,
+      "frontier": 371,
+      "member_rows": 708253,
+      "observations": 32060,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 252,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000252",
+      "prefixes": 794557,
+      "live_prefixes": 33850,
+      "archived_prefixes": 760707,
+      "prefix_increment": 458,
+      "archive_increment": 4,
+      "frontier": 441,
+      "member_rows": 708383,
+      "observations": 32188,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 239,
+          "predecessors": [
+            237,
+            238
+          ],
+          "nodes": 6,
+          "prefix_nodes": 7
+        }
+      ]
+    },
+    {
+      "ordinal": 253,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000253",
+      "prefixes": 827006,
+      "live_prefixes": 32773,
+      "archived_prefixes": 794233,
+      "prefix_increment": 32449,
+      "archive_increment": 33526,
+      "frontier": 260,
+      "member_rows": 740413,
+      "observations": 32316,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 242,
+          "predecessors": [
+            231,
+            235
+          ],
+          "nodes": 32020,
+          "prefix_nodes": 32438
+        },
+        {
+          "component": 243,
+          "predecessors": [
+            240,
+            241
+          ],
+          "nodes": 3,
+          "prefix_nodes": 4
+        }
+      ]
+    },
+    {
+      "ordinal": 254,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000254",
+      "prefixes": 827433,
+      "live_prefixes": 33200,
+      "archived_prefixes": 794233,
+      "prefix_increment": 427,
+      "archive_increment": 0,
+      "frontier": 303,
+      "member_rows": 740541,
+      "observations": 32444,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 255,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000255",
+      "prefixes": 827875,
+      "live_prefixes": 33634,
+      "archived_prefixes": 794241,
+      "prefix_increment": 442,
+      "archive_increment": 8,
+      "frontier": 353,
+      "member_rows": 740675,
+      "observations": 32572,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 245,
+          "predecessors": [
+            243,
+            244
+          ],
+          "nodes": 8,
+          "prefix_nodes": 9
+        }
+      ]
+    },
+    {
+      "ordinal": 256,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000256",
+      "prefixes": 860702,
+      "live_prefixes": 33168,
+      "archived_prefixes": 827534,
+      "prefix_increment": 32827,
+      "archive_increment": 33293,
+      "frontier": 271,
+      "member_rows": 773072,
+      "observations": 32700,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 246,
+          "predecessors": [
+            242,
+            245
+          ],
+          "nodes": 32386,
+          "prefix_nodes": 32814
+        }
+      ]
+    },
+    {
+      "ordinal": 257,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000257",
+      "prefixes": 861177,
+      "live_prefixes": 33629,
+      "archived_prefixes": 827548,
+      "prefix_increment": 475,
+      "archive_increment": 14,
+      "frontier": 348,
+      "member_rows": 773212,
+      "observations": 32828,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 249,
+          "predecessors": [
+            236,
+            248
+          ],
+          "nodes": 20,
+          "prefix_nodes": 21
+        }
+      ]
+    },
+    {
+      "ordinal": 258,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000258",
+      "prefixes": 861611,
+      "live_prefixes": 34063,
+      "archived_prefixes": 827548,
+      "prefix_increment": 434,
+      "archive_increment": 0,
+      "frontier": 398,
+      "member_rows": 773340,
+      "observations": 32956,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 259,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000259",
+      "prefixes": 862079,
+      "live_prefixes": 34531,
+      "archived_prefixes": 827548,
+      "prefix_increment": 468,
+      "archive_increment": 0,
+      "frontier": 482,
+      "member_rows": 773468,
+      "observations": 33084,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 260,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000260",
+      "prefixes": 862536,
+      "live_prefixes": 34988,
+      "archived_prefixes": 827548,
+      "prefix_increment": 457,
+      "archive_increment": 0,
+      "frontier": 555,
+      "member_rows": 773596,
+      "observations": 33212,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 261,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000261",
+      "prefixes": 863007,
+      "live_prefixes": 35459,
+      "archived_prefixes": 827548,
+      "prefix_increment": 471,
+      "archive_increment": 0,
+      "frontier": 642,
+      "member_rows": 773724,
+      "observations": 33340,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 262,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000262",
+      "prefixes": 863469,
+      "live_prefixes": 35921,
+      "archived_prefixes": 827548,
+      "prefix_increment": 462,
+      "archive_increment": 0,
+      "frontier": 720,
+      "member_rows": 773852,
+      "observations": 33468,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 263,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000263",
+      "prefixes": 863952,
+      "live_prefixes": 36404,
+      "archived_prefixes": 827548,
+      "prefix_increment": 483,
+      "archive_increment": 0,
+      "frontier": 819,
+      "member_rows": 773980,
+      "observations": 33596,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 264,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000264",
+      "prefixes": 897722,
+      "live_prefixes": 34234,
+      "archived_prefixes": 863488,
+      "prefix_increment": 33770,
+      "archive_increment": 35940,
+      "frontier": 313,
+      "member_rows": 807280,
+      "observations": 33724,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 253,
+          "predecessors": [
+            246,
+            251,
+            252
+          ],
+          "nodes": 33277,
+          "prefix_nodes": 33747
+        }
+      ]
+    },
+    {
+      "ordinal": 265,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000265",
+      "prefixes": 898220,
+      "live_prefixes": 34732,
+      "archived_prefixes": 863488,
+      "prefix_increment": 498,
+      "archive_increment": 0,
+      "frontier": 427,
+      "member_rows": 807408,
+      "observations": 33852,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 266,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000266",
+      "prefixes": 898730,
+      "live_prefixes": 35242,
+      "archived_prefixes": 863488,
+      "prefix_increment": 510,
+      "archive_increment": 0,
+      "frontier": 553,
+      "member_rows": 807536,
+      "observations": 33980,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 267,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000267",
+      "prefixes": 932967,
+      "live_prefixes": 34545,
+      "archived_prefixes": 898422,
+      "prefix_increment": 34237,
+      "archive_increment": 34934,
+      "frontier": 240,
+      "member_rows": 841374,
+      "observations": 34108,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 257,
+          "predecessors": [
+            234,
+            249,
+            253,
+            254,
+            255,
+            256
+          ],
+          "nodes": 33838,
+          "prefix_nodes": 34237
+        }
+      ]
+    },
+    {
+      "ordinal": 268,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000268",
+      "prefixes": 933351,
+      "live_prefixes": 34929,
+      "archived_prefixes": 898422,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 240,
+      "member_rows": 841502,
+      "observations": 34236,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 269,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000269",
+      "prefixes": 933742,
+      "live_prefixes": 35320,
+      "archived_prefixes": 898422,
+      "prefix_increment": 391,
+      "archive_increment": 0,
+      "frontier": 247,
+      "member_rows": 841630,
+      "observations": 34364,
+      "search_steps": 256,
+      "merges": []
+    },
+    {
+      "ordinal": 270,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000270",
+      "prefixes": 968369,
+      "live_prefixes": 34929,
+      "archived_prefixes": 933440,
+      "prefix_increment": 34627,
+      "archive_increment": 35018,
+      "frontier": 240,
+      "member_rows": 875858,
+      "observations": 34492,
+      "search_steps": 256,
+      "merges": [
+        {
+          "component": 259,
+          "predecessors": [
+            247,
+            257
+          ],
+          "nodes": 34228,
+          "prefix_nodes": 34627
+        }
+      ]
+    },
+    {
+      "ordinal": 271,
+      "event_id": "nominal-10hz:testoutput_CAV_data_2022-03-17-11-02-23_1:000271",
+      "prefixes": 968753,
+      "live_prefixes": 35313,
+      "archived_prefixes": 933440,
+      "prefix_increment": 384,
+      "archive_increment": 0,
+      "frontier": 240,
+      "member_rows": 875986,
+      "observations": 34620,
+      "search_steps": 256,
+      "merges": []
+    }
+  ],
+  "first_90_percent_ordinal": 267,
+  "scope": "Already committed production audit fields, not independent numeric validation or failed-transaction counters",
+  "failed_event_replayed": false,
+  "source_modified": false,
+  "numeric_acceptance": false,
+  "budget_semantics_changed": false
+}

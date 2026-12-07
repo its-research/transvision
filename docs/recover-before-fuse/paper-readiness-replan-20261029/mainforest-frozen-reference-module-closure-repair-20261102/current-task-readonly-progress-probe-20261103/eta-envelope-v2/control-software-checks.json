@@ -1,0 +1,36 @@
+{
+  "at": "2026-11-02T20:20:25.147687+00:00",
+  "checks": [
+    "exact grant accepted",
+    "grant rejects approved=False",
+    "grant rejects scope=old6291",
+    "grant rejects target_task=old",
+    "grant rejects source_SHA256=0000000000000000000000000000000000000000000000000000000000000000",
+    "grant rejects source_bytes=4889",
+    "grant rejects maximum_attempts=True",
+    "grant rejects maximum_attempts=2",
+    "grant rejects automatic_retry=True",
+    "grant rejects publish_script_API=http://wrong",
+    "grant rejects result_destination=http://wrong",
+    "grant rejects CPU_only_physical_overlap_exception=True",
+    "grant rejects GPU_calls_allowed=True",
+    "grant rejects host_PID_or_process_memory_read_allowed=True",
+    "grant rejects database_or_model_body_read_allowed=True",
+    "free nonoverlap four-card group accepted",
+    "routing rejects all_four_card_groups_busy",
+    "routing rejects eight_card_busy",
+    "routing rejects stale",
+    "routing rejects changed_queue",
+    "routing rejects unknown_A100_worker",
+    "routing rejects nonempty_queue",
+    "Linux HTTP/source/receipt program compiles with exact probe pin"
+  ],
+  "count": 23,
+  "source_SHA256": {
+    "probe.py": "9a2d7f57b2f4cfc0a9b773a90cd49093bc6fd9f42f607932a1df4c59d281ba97",
+    "dispatch_once.py": "c4ba7c161a73d8117baedd2a82b978f252cf12331b51e468d55789b139c47f82",
+    "collect_once.py": "9461cae9d4d9e6f0f8a9c9c4db67c244fd5b1a4ca8483dbdbab187bfd3944aeb"
+  },
+  "actual_authority_or_Task_or_HTTP_collection_executed": false,
+  "synthetic_guards_and_compilation_only": true
+}

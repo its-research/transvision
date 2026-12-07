@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-10-11T03:53:24.620934+00:00",
+  "producer_sha256": "362e98ae698e8898ac465b0f0b8d3fe883c898e29a400c0639e0605c8f3ce0d8",
+  "seed": 1337,
+  "splits": [
+    {
+      "split": "train",
+      "manifest_sha256": "e2223b7b47efe9e2e26d508cf4f0f8dc2d3a2a9386607d125bf00bfd1ddefa50",
+      "source_frames": 14210,
+      "paired_frames": 7105,
+      "sequences": 32,
+      "all_metadata_bytes_verified": true,
+      "nominal_10hz_contiguous": true,
+      "source_arrays_rehashed": false,
+      "paired_support_path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/train-seed1337-paired-support.jsonl",
+      "paired_support_sha256": "50eddc5739055169f3f8f4547c9ba20f75e351b40a2d0b27c3e2514a2ee35f13",
+      "zero_detection_source_frames": 0
+    },
+    {
+      "split": "official_test",
+      "manifest_sha256": "901ce50208291bfc3b5753484a775890e65e8fed02ee2d87bd30a5da8e3479ec",
+      "source_frames": 3986,
+      "paired_frames": 1993,
+      "sequences": 9,
+      "all_metadata_bytes_verified": true,
+      "nominal_10hz_contiguous": true,
+      "source_arrays_rehashed": false,
+      "paired_support_path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/official_test-seed1337-paired-support.jsonl",
+      "paired_support_sha256": "5acebba0d04a44653e50851a0ae401ba831cb33a846d4e243116b022a8e4069c",
+      "zero_detection_source_frames": 0
+    }
+  ],
+  "ground_truth_read": false,
+  "network_arrival_schedule_defined": false,
+  "formal_replay_configuration_bound": false,
+  "ready_to_launch": false,
+  "scientific_acceptance": false,
+  "remaining": [
+    "Bind original network-arrival and decision-time contract",
+    "Bind exclusive backend configuration and resource contract",
+    "Transport and verify complete cache arrays before execution"
+  ]
+}

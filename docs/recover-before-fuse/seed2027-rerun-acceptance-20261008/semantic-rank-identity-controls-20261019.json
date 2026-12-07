@@ -1,0 +1,50 @@
+{
+  "tests": [
+    {
+      "case": "success",
+      "all_five_called_before_release": true,
+      "semantic_results_in_durable_receipt": true
+    },
+    {
+      "case": "oracle_failure",
+      "failure_preserved_scratch": true
+    },
+    {
+      "case": "escape",
+      "failure_preserved_scratch": true
+    },
+    {
+      "case": "coverage",
+      "failure_preserved_scratch": true
+    },
+    {
+      "case": "wrong_world",
+      "failure_preserved_scratch": true
+    },
+    {
+      "case": "wrong_model",
+      "failure_preserved_scratch": true
+    }
+  ],
+  "real_transport_tests": [
+    {
+      "real_transport_case": "success",
+      "durable_semantics_before_release": true
+    },
+    {
+      "real_transport_case": "bad_factor",
+      "failed_scratch_preserved": true
+    },
+    {
+      "real_transport_case": "bad_semantic",
+      "failed_scratch_preserved": true
+    }
+  ],
+  "synthetic_oracles": true,
+  "scientific_acceptance": false,
+  "checked_at": "2026-10-19T09:06:15.724690+00:00",
+  "source_bindings": {
+    "verify_semantic_rank_candidate.py": "04efde9219ccfc76883441211332465983c2ce71889aed97ffa51d1c9f09be0d",
+    "test_semantic_rank_join_candidate.py": "a91a295641142b10fae4665d27d096fd3a4d60a79ad873c466043788d0021247"
+  }
+}

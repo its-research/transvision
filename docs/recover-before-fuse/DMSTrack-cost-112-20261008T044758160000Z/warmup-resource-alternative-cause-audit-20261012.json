@@ -1,0 +1,68 @@
+{
+  "source_sha256": "f7749e81a2e00449a8696de693df1bdbb04e61410474233023ac3a728e1bf67c",
+  "sample_count": 69,
+  "first_memory_max_event_sample": 68,
+  "minimum_GPU_reserve_headroom_bytes": 7207911424,
+  "other_GPU_processes_observed": false,
+  "selected_samples": [
+    {
+      "sample": 0,
+      "elapsed": 0.0,
+      "process": {
+        "process_RSS_bytes": 236883968,
+        "process_RSS_high_water_bytes": 236883968
+      },
+      "cgroup_current": 158666752,
+      "anon": 116875264,
+      "file": 38854656,
+      "GPU": {
+        "owned_GPU_processes": [],
+        "other_same_GPU_processes": [],
+        "GPU_process_resident_observation_is_sampled": true,
+        "CUDA_context_included_in_resident_counter": true
+      },
+      "GPU_free_reserve": {
+        "GPU_UUID": "GPU-68c03b8c-acc3-421c-0e7a-8da0bb9ad3fa",
+        "free_bytes": 12413042688,
+        "required_reserve_bytes": 2147483648
+      }
+    },
+    {
+      "sample": 68,
+      "elapsed": 71.60170149803162,
+      "process": {
+        "process_RSS_bytes": 5468880896,
+        "process_RSS_high_water_bytes": 5475692544
+      },
+      "cgroup_current": 6442192896,
+      "anon": 4409683968,
+      "file": 2004942848,
+      "GPU": {
+        "owned_GPU_processes": [
+          {
+            "PID": 92668,
+            "GPU_resident_bytes": 3049259008
+          }
+        ],
+        "other_same_GPU_processes": [],
+        "GPU_process_resident_observation_is_sampled": true,
+        "CUDA_context_included_in_resident_counter": true
+      },
+      "GPU_free_reserve": {
+        "GPU_UUID": "GPU-68c03b8c-acc3-421c-0e7a-8da0bb9ad3fa",
+        "free_bytes": 9355395072,
+        "required_reserve_bytes": 2147483648
+      }
+    }
+  ],
+  "static_grad_mode_evidence_sha256": "c47254e2e3babcc14ba557a3bc010b32eba6934b76fe91c4d4e5a5bc936bbede",
+  "inference": "Failure evidence points to CPU cgroup hard-limit guard. Sampled GPU reserve stayed above its contract; no other same-GPU process was observed. Static evaluation code is under no_grad; runtime tensor allocation cause remains unproved.",
+  "not_excluded": [
+    "Brief GPU events between samples",
+    "Retained CPU tensors or native states",
+    "Feature expansion allocation",
+    "File page accounting"
+  ],
+  "next_diagnostic_contract": "If authorized, retain6GiB cap and original inputs; observe owned per-frame CPU allocation and cgroup categories without altering model or evaluation algorithm. No retry issued.",
+  "formal_cost_accepted": false
+}

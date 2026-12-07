@@ -1,0 +1,382 @@
+{
+  "at": "2026-10-28T13:56:27.590483+00:00",
+  "task_id": "2f7044f03a3745089deee51659264c32",
+  "scope": "readonly_resource_inventory_no_numeric_execution",
+  "GPU_compute_performed": false,
+  "other_tasks_modified": false,
+  "source_data_deleted": false,
+  "spec": {
+    "devices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "host_prefix": "10.100.34.27-3090",
+    "model": "3090",
+    "queue": "f599c282a8a848d1a0c8d47519a679c3",
+    "queues": [
+      "f599c282a8a848d1a0c8d47519a679c3",
+      "a42b106a00ce4ac09a42454df7541e89"
+    ],
+    "requirements": {
+      "CPUs": 4,
+      "RAM_bytes": 34359738368,
+      "root_free_bytes": 0,
+      "work_free_bytes": 751619276800
+    },
+    "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7"
+  },
+  "checks": {
+    "linux_x86_64": true,
+    "exact_worker": true,
+    "exact_physical_UUID_set": true,
+    "GPU_model": true,
+    "no_selected_GPU_compute_processes": true,
+    "owns_selected_worker": true,
+    "no_active_physical_overlap": true,
+    "frozen_numpy_1_26_4": true,
+    "CUDA_disabled": true,
+    "CPU_count": true,
+    "RAM_available": true,
+    "work_disk": true,
+    "root_disk": true
+  },
+  "errors": [],
+  "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+  "visible_GPUs": [
+    {
+      "local_index": "0",
+      "uuid": "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda",
+      "name": "NVIDIA GeForce RTX 3090",
+      "memory_total_MiB": "24576",
+      "memory_used_MiB": "0",
+      "utilization_percent": "0",
+      "driver_version": "580.126.09"
+    },
+    {
+      "local_index": "1",
+      "uuid": "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+      "name": "NVIDIA GeForce RTX 3090",
+      "memory_total_MiB": "24576",
+      "memory_used_MiB": "0",
+      "utilization_percent": "0",
+      "driver_version": "580.126.09"
+    },
+    {
+      "local_index": "2",
+      "uuid": "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157",
+      "name": "NVIDIA GeForce RTX 3090",
+      "memory_total_MiB": "24576",
+      "memory_used_MiB": "0",
+      "utilization_percent": "0",
+      "driver_version": "580.126.09"
+    },
+    {
+      "local_index": "3",
+      "uuid": "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6",
+      "name": "NVIDIA GeForce RTX 3090",
+      "memory_total_MiB": "24576",
+      "memory_used_MiB": "0",
+      "utilization_percent": "0",
+      "driver_version": "580.126.09"
+    },
+    {
+      "local_index": "4",
+      "uuid": "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+      "name": "NVIDIA GeForce RTX 3090",
+      "memory_total_MiB": "24576",
+      "memory_used_MiB": "0",
+      "utilization_percent": "0",
+      "driver_version": "580.126.09"
+    },
+    {
+      "local_index": "5",
+      "uuid": "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+      "name": "NVIDIA GeForce RTX 3090",
+      "memory_total_MiB": "24576",
+      "memory_used_MiB": "0",
+      "utilization_percent": "0",
+      "driver_version": "580.126.09"
+    },
+    {
+      "local_index": "6",
+      "uuid": "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+      "name": "NVIDIA GeForce RTX 3090",
+      "memory_total_MiB": "24576",
+      "memory_used_MiB": "0",
+      "utilization_percent": "0",
+      "driver_version": "580.126.09"
+    },
+    {
+      "local_index": "7",
+      "uuid": "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2",
+      "name": "NVIDIA GeForce RTX 3090",
+      "memory_total_MiB": "24576",
+      "memory_used_MiB": "0",
+      "utilization_percent": "0",
+      "driver_version": "580.126.09"
+    }
+  ],
+  "physical_mapping_sources": [
+    {
+      "path": "/proc/driver/nvidia/gpus/0000:a4:00.0/information",
+      "sha256": "26c797059f24aea52ed11f22ef9504c01551e5b197a8bf6139c0edb68fa89fba",
+      "minor": 7,
+      "uuid": "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2"
+    },
+    {
+      "path": "/proc/driver/nvidia/gpus/0000:a0:00.0/information",
+      "sha256": "fecbd7140f1e7b494598496f5a3b33f73162598865b96e9ee621dfb004c296b5",
+      "minor": 6,
+      "uuid": "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df"
+    },
+    {
+      "path": "/proc/driver/nvidia/gpus/0000:9d:00.0/information",
+      "sha256": "108cd442bcd548a4f01ee661399ab7d24383c2021d73305aa50fea231e632e80",
+      "minor": 5,
+      "uuid": "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d"
+    },
+    {
+      "path": "/proc/driver/nvidia/gpus/0000:9c:00.0/information",
+      "sha256": "47e5c4e818405919164830b8f75635b4dc6b94cba52c7819e24e7959735db0ea",
+      "minor": 4,
+      "uuid": "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af"
+    },
+    {
+      "path": "/proc/driver/nvidia/gpus/0000:57:00.0/information",
+      "sha256": "aac2ad78e0fdea54442776c86c744cc5291feed3350b51568358615de918afb8",
+      "minor": 3,
+      "uuid": "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6"
+    },
+    {
+      "path": "/proc/driver/nvidia/gpus/0000:53:00.0/information",
+      "sha256": "668c562f47a7385c6cfe8edb881848e3849c378c322446e0d6a8f0ffd5b49bec",
+      "minor": 2,
+      "uuid": "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157"
+    },
+    {
+      "path": "/proc/driver/nvidia/gpus/0000:50:00.0/information",
+      "sha256": "342d5073df2a4676dd7ae0dde806e48a3526336e557506aca96363d83ecec89e",
+      "minor": 1,
+      "uuid": "GPU-6b558e17-09cb-e390-5995-b6843f2668a4"
+    },
+    {
+      "path": "/proc/driver/nvidia/gpus/0000:4f:00.0/information",
+      "sha256": "dd032b78ca6f4534b4353c25169cfbd7cc05606d2c674f9c9e82bae3432082f1",
+      "minor": 0,
+      "uuid": "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda"
+    }
+  ],
+  "visible_compute_process_rows": [],
+  "active_workers": [
+    {
+      "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "task": "2f7044f03a3745089deee51659264c32",
+      "physical_UUIDs": [
+        "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda",
+        "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+        "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157",
+        "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6",
+        "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+        "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+        "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+        "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2"
+      ]
+    },
+    {
+      "worker": "10.100.34.27-3090:gpu0,1,2,3",
+      "task": null,
+      "physical_UUIDs": [
+        "GPU-f45ecdda-7092-27cb-1351-9e0e1c73fcda",
+        "GPU-6b558e17-09cb-e390-5995-b6843f2668a4",
+        "GPU-fc2b369d-97cf-71ba-2e0d-f49fd8672157",
+        "GPU-8a6415fa-3b83-53bd-8b89-095f8699dee6"
+      ]
+    },
+    {
+      "worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "task": null,
+      "physical_UUIDs": [
+        "GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af",
+        "GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d",
+        "GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df",
+        "GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2"
+      ]
+    }
+  ],
+  "memory_bytes": {
+    "MemTotal": 270078054400,
+    "MemAvailable": 263753539584,
+    "SwapTotal": 42949664768,
+    "SwapFree": 40771506176
+  },
+  "CPU_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111
+  ],
+  "Python": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+  "filesystems": {
+    "/": {
+      "exists": true,
+      "device": 72,
+      "total_bytes": 19920463323136,
+      "used_bytes": 15466607263744,
+      "free_bytes": 3453782990848,
+      "writable": true,
+      "separate_from_root": false
+    },
+    "/home": {
+      "exists": true,
+      "device": 72,
+      "total_bytes": 19920463323136,
+      "used_bytes": 15466607263744,
+      "free_bytes": 3453782990848,
+      "writable": true,
+      "separate_from_root": false
+    },
+    "/clearml_agent_cache": {
+      "exists": true,
+      "device": 2064,
+      "total_bytes": 19920463323136,
+      "used_bytes": 15466607263744,
+      "free_bytes": 3453782990848,
+      "writable": true,
+      "separate_from_root": true
+    },
+    "/tmp": {
+      "exists": true,
+      "device": 72,
+      "total_bytes": 19920463323136,
+      "used_bytes": 15466607263744,
+      "free_bytes": 3453782990848,
+      "writable": true,
+      "separate_from_root": false
+    }
+  },
+  "mounts": "{\n   \"filesystems\": [\n      {\n         \"target\": \"/\",\n         \"source\": \"overlay\",\n         \"fstype\": \"overlay\",\n         \"options\": \"rw,relatime,lowerdir=/ssd/docker/overlay2/l/2YGBJX2UFET5QGWG7YZ6XWQGVQ:/ssd/docker/overlay2/l/7T77ONCGECSSVIGG52AXNUEJTP:/ssd/docker/overlay2/l/HHAK2JEQCO2HQPGFFQ5TNEWIKO:/ssd/docker/overlay2/l/F6IGTV33OEGIYR3G6RL6AFBJAB:/ssd/docker/overlay2/l/3D4JDEM5SRQPWW4YCRO6MBR7D4:/ssd/docker/overlay2/l/KPDFYF6MXLSAUIZQ7SOYU2QBQV:/ssd/docker/overlay2/l/BPUHTN2AI4VDXJYDBHTE5EWUAB:/ssd/docker/overlay2/l/JVLAEJ5IAT65JGSKGIOJHFBTQ7:/ssd/docker/overlay2/l/2MR53F34KXXOWN37AZYPIBXWG5:/ssd/docker/overlay2/l/X3O7QZZAE5UN4GZYTOKAYRFS22:/ssd/docker/overlay2/l/UU4CG7PG7I5LM5CYZHDXU4DI44:/ssd/docker/overlay2/l/R4MZWNYTIVHAEGTXUHH3E5WUE4:/ssd/docker/overlay2/l/XBFOR6MIJD237AF3EZ6SLVNX5E:/ssd/docker/overlay2/l/7THPCGVBUY55MZM7I3ZYCY3DLY:/ssd/docker/overlay2/l/PU6GVB3PTIPXMUE56SYACLP536:/ssd/docker/overlay2/l/LGK6I3GZQIM65U6V45MHIODQBN:/ssd/docker/overlay2/l/N3IZQITPAGN5BVNWJM56WKDFNA:/ssd/docker/overlay2/l/NOEOC7NH77ZRL6WZMVK2DLRVCR:/ssd/docker/overlay2/l/EAHZJMGPF24QURR5465UMLOH42:/ssd/docker/overlay2/l/UJ3IZF6YKNKGABWGZOF6DDORDZ:/ssd/docker/overlay2/l/6V2GJBADSVJ2TKZF4DNJJ7O3DV:/ssd/docker/overlay2/l/6JTWWGPWZQLZDO2UHJMXJK3ZUG:/ssd/docker/overlay2/l/45RLLKJO6BG4KHMWORQQX426N4:/ssd/docker/overlay2/l/I4MPXW6MSZTHJYHTXVXAMVOYA2:/ssd/docker/overlay2/l/WL5XRUV2KXAATQEAWOTCIJC523:/ssd/docker/overlay2/l/KLH2VQFXYLI2K5K2MKWPLX3WEW:/ssd/docker/overlay2/l/COU3Y3MR4FZUIGMDPPNKHT6NMD:/ssd/docker/overlay2/l/F42UVRAW4V6MVIYVI3TP4ICEQ7:/ssd/docker/overlay2/l/EA5VUGYP2PDPVQWU2RDU3HUXPN:/ssd/docker/overlay2/l/GQUSJMKUUP2ZGQKUIEJO5QHIVC:/ssd/docker/overlay2/l/JFEVWCWRFN3MPC6RQX3MLWLCL5:/ssd/docker/overlay2/l/AABCUKESV5XYULZXB4KYIYQAFE:/ssd/docker/overlay2/l/DYOA4OZVBYGOL74YGQLVSGKR7O:/ssd/docker/overlay2/l/DKGPE7M6TTLSTHZHUMVGII4ZGD:/ssd/docker/overlay2/l/LNPIFPYEUERPSVCX7XIAIQQVB4:/ssd/docker/overlay2/l/YUGM6W4DB6GWYXQZ3BTWZ6JRCE:/ssd/docker/overlay2/l/65EITNZRSTOUAXKDDA663KRP7Y:/ssd/docker/overlay2/l/FWF4QDUM4FD6SKSBJ6A7MVDUQG:/ssd/docker/overlay2/l/Z73BOWSLH6NJFJEAA2ICQZSO5I:/ssd/docker/overlay2/l/MTINV5LI46VTQXUGTSJPV7EOBI:/ssd/docker/overlay2/l/UZLLMEK6U3DDS6YIE2BLOVQAEM:/ssd/docker/overlay2/l/7TQFHK3QZT6LOSOSR2NZZKC64T:/ssd/docker/overlay2/l/FZS52OOATLQCD7MSSSRJLNWSRB:/ssd/docker/overlay2/l/WJMU3PKJ2MW274IQWLMQQGBUEL:/ssd/docker/overlay2/l/5BAZ62AKIEZ4XNEHPOJGCLDY3B:/ssd/docker/overlay2/l/QGA6CFJYBRDKSXIYJRLND2XZ5P:/ssd/docker/overlay2/l/MP5LWHUA5ULATMAQSASFRALSU6:/ssd/docker/overlay2/l/GKNEAQY5KIXLGGF3OUJUVNZR2E:/ssd/docker/overlay2/l/OW5FREFJIZBKTACKMZOBKZY5EH:/ssd/docker/overlay2/l/OBX22LQ6WRP6ZUT5R6URNQZG7O:/ssd/docker/overlay2/l/I3QDD6ULPQ7OGADUEBTSYE3UUY:/ssd/docker/overlay2/l/WR45MCQHZ6WSHMWRX4HWTH2EBU:/ssd/docker/overlay2/l/DAHE3QP5V2CQYOVQJLLG2HOB7O:/ssd/docker/overlay2/l/5LTMSJYOEZCTDY3NUSZM64CM4E:/ssd/docker/overlay2/l/QVR4XLWHQIB4ZEGAZRLXAMTSXW:/ssd/docker/overlay2/l/E6D6IVV7A4DZTBEP2XZXFJEFJ7:/ssd/docker/overlay2/l/PHVY23P26R5L4TV2BUS7XI4XZY:/ssd/docker/overlay2/l/IJ6TXQZ666FWJW35EOAJZ2QTNO:/ssd/docker/overlay2/l/7DWRLQQTR3B4DXTHMBOD4VVX5Z:/ssd/docker/overlay2/l/75CYBZ5OI3OAI7XIAGXXQ2BJE5:/ssd/docker/overlay2/l/6ID6VMPMF22Q534W6ZCPQSJX3J:/ssd/docker/overlay2/l/YJ7O43FT6N665JUTMN4IIPYGDY:/ssd/docker/overlay2/l/TCGKFMU7GFXTCKPCPAHMXHTD6V:/ssd/docker/overlay2/l/RE7WZHDYGB5T6EWERH44QXSEXV:/ssd/docker/overlay2/l/BECP432UUJ2ST3ZKYE6C7DXLA2:/ssd/docker/overlay2/l/ZYJYQ7K7GN3NLME2EXZT2GXUU3,upperdir=/ssd/docker/overlay2/085a687070f9da1cdeff2e825faa66a57022c73d2a52a42f051b8f6d49453159/diff,workdir=/ssd/docker/overlay2/085a687070f9da1cdeff2e825faa66a57022c73d2a52a42f051b8f6d49453159/work,xino=off\",\n         \"children\": [\n            {\n               \"target\": \"/proc\",\n               \"source\": \"proc\",\n               \"fstype\": \"proc\",\n               \"options\": \"rw,nosuid,nodev,noexec,relatime\",\n               \"children\": [\n                  {\n                     \"target\": \"/proc/bus\",\n                     \"source\": \"proc[/bus]\",\n                     \"fstype\": \"proc\",\n                     \"options\": \"ro,nosuid,nodev,noexec,relatime\"\n                  },{\n                     \"target\": \"/proc/fs\",\n                     \"source\": \"proc[/fs]\",\n                     \"fstype\": \"proc\",\n                     \"options\": \"ro,nosuid,nodev,noexec,relatime\"\n                  },{\n                     \"target\": \"/proc/irq\",\n                     \"source\": \"proc[/irq]\",\n                     \"fstype\": \"proc\",\n                     \"options\": \"ro,nosuid,nodev,noexec,relatime\"\n                  },{\n                     \"target\": \"/proc/sys\",\n                     \"source\": \"proc[/sys]\",\n                     \"fstype\": \"proc\",\n                     \"options\": \"ro,nosuid,nodev,noexec,relatime\"\n                  },{\n                     \"target\": \"/proc/sysrq-trigger\",\n                     \"source\": \"proc[/sysrq-trigger]\",\n                     \"fstype\": \"proc\",\n                     \"options\": \"ro,nosuid,nodev,noexec,relatime\"\n                  },{\n                     \"target\": \"/proc/asound\",\n                     \"source\": \"tmpfs\",\n                     \"fstype\": \"tmpfs\",\n                     \"options\": \"ro,relatime\"\n                  },{\n                     \"target\": \"/proc/acpi\",\n                     \"source\": \"tmpfs\",\n                     \"fstype\": \"tmpfs\",\n                     \"options\": \"ro,relatime\"\n                  },{\n                     \"target\": \"/proc/kcore\",\n                     \"source\": \"tmpfs[/null]\",\n                     \"fstype\": \"tmpfs\",\n                     \"options\": \"rw,nosuid,size=65536k,mode=755\"\n                  },{\n                     \"target\": \"/proc/keys\",\n                     \"source\": \"tmpfs[/null]\",\n                     \"fstype\": \"tmpfs\",\n                     \"options\": \"rw,nosuid,size=65536k,mode=755\"\n                  },{\n                     \"target\": \"/proc/timer_list\",\n                     \"source\": \"tmpfs[/null]\",\n                     \"fstype\": \"tmpfs\",\n                     \"options\": \"rw,nosuid,size=65536k,mode=755\"\n                  },{\n                     \"target\": \"/proc/sched_debug\",\n                     \"source\": \"tmpfs[/null]\",\n                     \"fstype\": \"tmpfs\",\n                     \"options\": \"rw,nosuid,size=65536k,mode=755\"\n                  },{\n                     \"target\": \"/proc/scsi\",\n                     \"source\": \"tmpfs\",\n                     \"fstype\": \"tmpfs\",\n                     \"options\": \"ro,relatime\"\n                  },{\n                     \"target\": \"/proc/driver/nvidia\",\n                     \"source\": \"tmpfs\",\n                     \"fstype\": \"tmpfs\",\n                     \"options\": \"rw,nosuid,nodev,noexec,relatime,mode=555\",\n                     \"children\": [\n                        {\n                           \"target\": \"/proc/driver/nvidia/gpus/0000:4f:00.0\",\n                           \"source\": \"proc[/driver/nvidia/gpus/0000:4f:00.0]\",\n                           \"fstype\": \"proc\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime\"\n                        },{\n                           \"target\": \"/proc/driver/nvidia/gpus/0000:50:00.0\",\n                           \"source\": \"proc[/driver/nvidia/gpus/0000:50:00.0]\",\n                           \"fstype\": \"proc\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime\"\n                        },{\n                           \"target\": \"/proc/driver/nvidia/gpus/0000:53:00.0\",\n                           \"source\": \"proc[/driver/nvidia/gpus/0000:53:00.0]\",\n                           \"fstype\": \"proc\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime\"\n                        },{\n                           \"target\": \"/proc/driver/nvidia/gpus/0000:57:00.0\",\n                           \"source\": \"proc[/driver/nvidia/gpus/0000:57:00.0]\",\n                           \"fstype\": \"proc\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime\"\n                        },{\n                           \"target\": \"/proc/driver/nvidia/gpus/0000:9c:00.0\",\n                           \"source\": \"proc[/driver/nvidia/gpus/0000:9c:00.0]\",\n                           \"fstype\": \"proc\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime\"\n                        },{\n                           \"target\": \"/proc/driver/nvidia/gpus/0000:9d:00.0\",\n                           \"source\": \"proc[/driver/nvidia/gpus/0000:9d:00.0]\",\n                           \"fstype\": \"proc\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime\"\n                        },{\n                           \"target\": \"/proc/driver/nvidia/gpus/0000:a0:00.0\",\n                           \"source\": \"proc[/driver/nvidia/gpus/0000:a0:00.0]\",\n                           \"fstype\": \"proc\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime\"\n                        },{\n                           \"target\": \"/proc/driver/nvidia/gpus/0000:a4:00.0\",\n                           \"source\": \"proc[/driver/nvidia/gpus/0000:a4:00.0]\",\n                           \"fstype\": \"proc\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime\"\n                        }\n                     ]\n                  }\n               ]\n            },{\n               \"target\": \"/dev\",\n               \"source\": \"tmpfs\",\n               \"fstype\": \"tmpfs\",\n               \"options\": \"rw,nosuid,size=65536k,mode=755\",\n               \"children\": [\n                  {\n                     \"target\": \"/dev/console\",\n                     \"source\": \"devpts[/0]\",\n                     \"fstype\": \"devpts\",\n                     \"options\": \"rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=666\"\n                  },{\n                     \"target\": \"/dev/pts\",\n                     \"source\": \"devpts\",\n                     \"fstype\": \"devpts\",\n                     \"options\": \"rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=666\"\n                  },{\n                     \"target\": \"/dev/mqueue\",\n                     \"source\": \"mqueue\",\n                     \"fstype\": \"mqueue\",\n                     \"options\": \"rw,nosuid,nodev,noexec,relatime\"\n                  },{\n                     \"target\": \"/dev/shm\",\n                     \"source\": \"shm\",\n                     \"fstype\": \"tmpfs\",\n                     \"options\": \"rw,nosuid,nodev,noexec,relatime,size=16777216k\"\n                  },{\n                     \"target\": \"/dev/nvidiactl\",\n                     \"source\": \"udev[/nvidiactl]\",\n                     \"fstype\": \"devtmpfs\",\n                     \"options\": \"ro,nosuid,noexec,relatime,size=131824764k,nr_inodes=32956191,mode=755\"\n                  },{\n                     \"target\": \"/dev/nvidia-uvm\",\n                     \"source\": \"udev[/nvidia-uvm]\",\n                     \"fstype\": \"devtmpfs\",\n                     \"options\": \"ro,nosuid,noexec,relatime,size=131824764k,nr_inodes=32956191,mode=755\"\n                  },{\n                     \"target\": \"/dev/nvidia-uvm-tools\",\n                     \"source\": \"udev[/nvidia-uvm-tools]\",\n                     \"fstype\": \"devtmpfs\",\n                     \"options\": \"ro,nosuid,noexec,relatime,size=131824764k,nr_inodes=32956191,mode=755\"\n                  },{\n                     \"target\": \"/dev/nvidia0\",\n                     \"source\": \"udev[/nvidia0]\",\n                     \"fstype\": \"devtmpfs\",\n                     \"options\": \"ro,nosuid,noexec,relatime,size=131824764k,nr_inodes=32956191,mode=755\"\n                  },{\n                     \"target\": \"/dev/nvidia1\",\n                     \"source\": \"udev[/nvidia1]\",\n                     \"fstype\": \"devtmpfs\",\n                     \"options\": \"ro,nosuid,noexec,relatime,size=131824764k,nr_inodes=32956191,mode=755\"\n                  },{\n                     \"target\": \"/dev/nvidia2\",\n                     \"source\": \"udev[/nvidia2]\",\n                     \"fstype\": \"devtmpfs\",\n                     \"options\": \"ro,nosuid,noexec,relatime,size=131824764k,nr_inodes=32956191,mode=755\"\n                  },{\n                     \"target\": \"/dev/nvidia3\",\n                     \"source\": \"udev[/nvidia3]\",\n                     \"fstype\": \"devtmpfs\",\n                     \"options\": \"ro,nosuid,noexec,relatime,size=131824764k,nr_inodes=32956191,mode=755\"\n                  },{\n                     \"target\": \"/dev/nvidia4\",\n                     \"source\": \"udev[/nvidia4]\",\n                     \"fstype\": \"devtmpfs\",\n                     \"options\": \"ro,nosuid,noexec,relatime,size=131824764k,nr_inodes=32956191,mode=755\"\n                  },{\n                     \"target\": \"/dev/nvidia5\",\n                     \"source\": \"udev[/nvidia5]\",\n                     \"fstype\": \"devtmpfs\",\n                     \"options\": \"ro,nosuid,noexec,relatime,size=131824764k,nr_inodes=32956191,mode=755\"\n                  },{\n                     \"target\": \"/dev/nvidia6\",\n                     \"source\": \"udev[/nvidia6]\",\n                     \"fstype\": \"devtmpfs\",\n                     \"options\": \"ro,nosuid,noexec,relatime,size=131824764k,nr_inodes=32956191,mode=755\"\n                  },{\n                     \"target\": \"/dev/nvidia7\",\n                     \"source\": \"udev[/nvidia7]\",\n                     \"fstype\": \"devtmpfs\",\n                     \"options\": \"ro,nosuid,noexec,relatime,size=131824764k,nr_inodes=32956191,mode=755\"\n                  }\n               ]\n            },{\n               \"target\": \"/sys\",\n               \"source\": \"sysfs\",\n               \"fstype\": \"sysfs\",\n               \"options\": \"ro,nosuid,nodev,noexec,relatime\",\n               \"children\": [\n                  {\n                     \"target\": \"/sys/firmware\",\n                     \"source\": \"tmpfs\",\n                     \"fstype\": \"tmpfs\",\n                     \"options\": \"ro,relatime\"\n                  },{\n                     \"target\": \"/sys/devices/virtual/powercap\",\n                     \"source\": \"tmpfs\",\n                     \"fstype\": \"tmpfs\",\n                     \"options\": \"ro,relatime\"\n                  },{\n                     \"target\": \"/sys/fs/cgroup\",\n                     \"source\": \"tmpfs\",\n                     \"fstype\": \"tmpfs\",\n                     \"options\": \"rw,nosuid,nodev,noexec,relatime,mode=755\",\n                     \"children\": [\n                        {\n                           \"target\": \"/sys/fs/cgroup/systemd\",\n                           \"source\": \"cgroup[/docker/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69]\",\n                           \"fstype\": \"cgroup\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime,xattr,name=systemd\"\n                        },{\n                           \"target\": \"/sys/fs/cgroup/devices\",\n                           \"source\": \"cgroup[/docker/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69]\",\n                           \"fstype\": \"cgroup\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime,devices\"\n                        },{\n                           \"target\": \"/sys/fs/cgroup/hugetlb\",\n                           \"source\": \"cgroup[/docker/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69]\",\n                           \"fstype\": \"cgroup\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime,hugetlb\"\n                        },{\n                           \"target\": \"/sys/fs/cgroup/cpu,cpuacct\",\n                           \"source\": \"cgroup[/docker/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69]\",\n                           \"fstype\": \"cgroup\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime,cpu,cpuacct\"\n                        },{\n                           \"target\": \"/sys/fs/cgroup/net_cls,net_prio\",\n                           \"source\": \"cgroup[/docker/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69]\",\n                           \"fstype\": \"cgroup\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime,net_cls,net_prio\"\n                        },{\n                           \"target\": \"/sys/fs/cgroup/pids\",\n                           \"source\": \"cgroup[/docker/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69]\",\n                           \"fstype\": \"cgroup\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime,pids\"\n                        },{\n                           \"target\": \"/sys/fs/cgroup/perf_event\",\n                           \"source\": \"cgroup[/docker/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69]\",\n                           \"fstype\": \"cgroup\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime,perf_event\"\n                        },{\n                           \"target\": \"/sys/fs/cgroup/cpuset\",\n                           \"source\": \"cgroup[/docker/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69]\",\n                           \"fstype\": \"cgroup\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime,cpuset\"\n                        },{\n                           \"target\": \"/sys/fs/cgroup/freezer\",\n                           \"source\": \"cgroup[/docker/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69]\",\n                           \"fstype\": \"cgroup\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime,freezer\"\n                        },{\n                           \"target\": \"/sys/fs/cgroup/memory\",\n                           \"source\": \"cgroup[/docker/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69]\",\n                           \"fstype\": \"cgroup\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime,memory\"\n                        },{\n                           \"target\": \"/sys/fs/cgroup/blkio\",\n                           \"source\": \"cgroup[/docker/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69]\",\n                           \"fstype\": \"cgroup\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime,blkio\"\n                        },{\n                           \"target\": \"/sys/fs/cgroup/rdma\",\n                           \"source\": \"cgroup[/docker/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69]\",\n                           \"fstype\": \"cgroup\",\n                           \"options\": \"ro,nosuid,nodev,noexec,relatime,rdma\"\n                        }\n                     ]\n                  }\n               ]\n            },{\n               \"target\": \"/.ssh\",\n               \"source\": \"/dev/sda4[/tmp/clearml_agent.ssh.09m31p33]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"rw,relatime,stripe=64\"\n            },{\n               \"target\": \"/clearml_agent_cache\",\n               \"source\": \"/dev/sdb[/.clearml/cache]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"rw,relatime,stripe=64\"\n            },{\n               \"target\": \"/etc/resolv.conf\",\n               \"source\": \"/dev/sdb[/docker/containers/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69/resolv.conf]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"rw,relatime,stripe=64\"\n            },{\n               \"target\": \"/root/.ssh\",\n               \"source\": \"/dev/sda4[/opt/clearml_ssh]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,relatime,stripe=64\"\n            },{\n               \"target\": \"/tmp/clearml.conf\",\n               \"source\": \"/dev/sda4[/tmp/.clearml_agent.ky6qk4ic.cfg]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"rw,relatime,stripe=64\"\n            },{\n               \"target\": \"/.ssh.git/.gitconfig\",\n               \"source\": \"/dev/sda4[/home/yangping/.gitconfig]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"rw,relatime,stripe=64\"\n            },{\n               \"target\": \"/etc/hosts\",\n               \"source\": \"/dev/sdb[/docker/containers/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69/hosts]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"rw,relatime,stripe=64\"\n            },{\n               \"target\": \"/etc/hostname\",\n               \"source\": \"/dev/sdb[/docker/containers/9f5c87689cb540721857a89d2b84e1d6ebd312a99c156963bef7122e342ebe69/hostname]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"rw,relatime,stripe=64\"\n            },{\n               \"target\": \"/root/.cache/pip\",\n               \"source\": \"/dev/sda4[/home/yangping/.clearml/pip-cache]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"rw,relatime,stripe=64\"\n            },{\n               \"target\": \"/root/.clearml/vcs-cache\",\n               \"source\": \"/dev/sda4[/home/yangping/.clearml/vcs-cache]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"rw,relatime,stripe=64\"\n            },{\n               \"target\": \"/root/.clearml/pip-download-cache\",\n               \"source\": \"/dev/sda4[/home/yangping/.clearml/pip-download-cache]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"rw,relatime,stripe=64\"\n            },{\n               \"target\": \"/root/.clearml/venvs-cache\",\n               \"source\": \"/dev/sda4[/home/yangping/.clearml/venvs-cache]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"rw,relatime,stripe=64\"\n            },{\n               \"target\": \"/var/cache/apt/archives\",\n               \"source\": \"/dev/sda4[/home/yangping/.clearml/apt-cache.1]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"rw,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/bin/nvidia-smi\",\n               \"source\": \"/dev/sda4[/usr/bin/nvidia-smi]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/bin/nvidia-debugdump\",\n               \"source\": \"/dev/sda4[/usr/bin/nvidia-debugdump]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/bin/nvidia-persistenced\",\n               \"source\": \"/dev/sda4[/usr/bin/nvidia-persistenced]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/bin/nvidia-cuda-mps-control\",\n               \"source\": \"/dev/sda4[/usr/bin/nvidia-cuda-mps-control]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/bin/nvidia-cuda-mps-server\",\n               \"source\": \"/dev/sda4[/usr/bin/nvidia-cuda-mps-server]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.580.126.09\",\n               \"source\": \"/dev/sda4[/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.580.126.09]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/lib/x86_64-linux-gnu/libnvidia-cfg.so.580.126.09\",\n               \"source\": \"/dev/sda4[/usr/lib/x86_64-linux-gnu/libnvidia-cfg.so.580.126.09]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/lib/x86_64-linux-gnu/libcuda.so.580.126.09\",\n               \"source\": \"/dev/sda4[/usr/lib/x86_64-linux-gnu/libcuda.so.580.126.09]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/lib/x86_64-linux-gnu/libcudadebugger.so.580.126.09\",\n               \"source\": \"/dev/sda4[/usr/lib/x86_64-linux-gnu/libcudadebugger.so.580.126.09]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/lib/x86_64-linux-gnu/libnvidia-opencl.so.580.126.09\",\n               \"source\": \"/dev/sda4[/usr/lib/x86_64-linux-gnu/libnvidia-opencl.so.580.126.09]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/lib/x86_64-linux-gnu/libnvidia-gpucomp.so.580.126.09\",\n               \"source\": \"/dev/sda4[/usr/lib/x86_64-linux-gnu/libnvidia-gpucomp.so.580.126.09]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/lib/x86_64-linux-gnu/libnvidia-ptxjitcompiler.so.580.126.09\",\n               \"source\": \"/dev/sda4[/usr/lib/x86_64-linux-gnu/libnvidia-ptxjitcompiler.so.580.126.09]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/lib/x86_64-linux-gnu/libnvidia-allocator.so.580.126.09\",\n               \"source\": \"/dev/sda4[/usr/lib/x86_64-linux-gnu/libnvidia-allocator.so.580.126.09]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/lib/x86_64-linux-gnu/libnvidia-pkcs11.so.580.126.09\",\n               \"source\": \"/dev/sda4[/usr/lib/x86_64-linux-gnu/libnvidia-pkcs11.so.580.126.09]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/lib/x86_64-linux-gnu/libnvidia-pkcs11-openssl3.so.580.126.09\",\n               \"source\": \"/dev/sda4[/usr/lib/x86_64-linux-gnu/libnvidia-pkcs11-openssl3.so.580.126.09]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/lib/x86_64-linux-gnu/libnvidia-nvvm.so.580.126.09\",\n               \"source\": \"/dev/sda4[/usr/lib/x86_64-linux-gnu/libnvidia-nvvm.so.580.126.09]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/lib/firmware/nvidia/580.126.09/gsp_ga10x.bin\",\n               \"source\": \"/dev/sda4[/usr/lib/firmware/nvidia/580.126.09/gsp_ga10x.bin]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            },{\n               \"target\": \"/usr/lib/firmware/nvidia/580.126.09/gsp_tu10x.bin\",\n               \"source\": \"/dev/sda4[/usr/lib/firmware/nvidia/580.126.09/gsp_tu10x.bin]\",\n               \"fstype\": \"ext4\",\n               \"options\": \"ro,nosuid,nodev,relatime,stripe=64\"\n            }\n         ]\n      }\n   ]\n}\n",
+  "cgroups": {},
+  "numpy": "1.26.4",
+  "torch": {
+    "version": "2.6.0+cu124",
+    "CUDA_build": "12.4",
+    "built_arch_list": []
+  },
+  "inventory_complete": true,
+  "all_requested_checks_passed": true,
+  "numerical_execution_started": false
+}

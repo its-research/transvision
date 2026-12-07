@@ -1,0 +1,42 @@
+{
+  "kind": "one_time_read_only_inspection_of_existing_other_task",
+  "observed_at_utc": "2026-11-25T06:22:37.785672+00:00",
+  "task_id": "a8a09f0261d24c4c8c62888adbe3c7c5",
+  "name": "V2V read-only 130 unit50-59-68 live logs and process counters 45fdddad4edf18",
+  "status": "in_progress",
+  "started_at_utc": "2026-11-25T06:20:03.019000+00:00",
+  "completed": null,
+  "worker": "10.100.34.130-5090:gpu0,1,2,3",
+  "artifact_count": 0,
+  "script_entry": "inspect_fresh_state_130.py",
+  "script_steps": [
+    "Verify pinned /inspection-cache is mounted read-only",
+    "Locate exact bindings for V2V units50/59/68",
+    "Four rounds of bounded tail-log and matching process counters",
+    "Shared20s read-only immutable SQLite B-tree state-count budget after first sample",
+    "Three30s sleeps between samples",
+    "Emit finished; no signals or numerical recomputation"
+  ],
+  "program_sleep_seconds": 90,
+  "program_metadata_budget_seconds": 20,
+  "current_observation": "No application marker in returned33logs; container bootstrap waiting on Ubuntu archive/security apt network connections with Ign entries",
+  "estimated_remaining_time": "unknown until environment bootstrap finishes; normal script adds about110s plus process/log overhead",
+  "reusable_evidence_now": {
+    "configured_host_source": "/home/ai-admin/.clearml/cache",
+    "configured_readonly_destination": "/inspection-cache",
+    "actual_application_readonly_check_completed": false,
+    "current_filesystem_type": false,
+    "current_df_or_free_capacity": false,
+    "current_teacher2027_input322_source_admission": false
+  },
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "--pid=host --cpus=0.5 --memory=1g --shm-size=64m --mount type=bind,src=/home/ai-admin/.clearml/cache,dst=/inspection-cache,readonly -e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e CUDA_VISIBLE_DEVICES= -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1",
+    "setup_shell_script": ""
+  },
+  "can_replace_teacher2027_capacity_or_XFS_probe": false,
+  "recommended_action": "Wait for normal task termination; do not stop/restart/duplicate. Separate authorized metadata-only teacher2027 admission still needed afterwards.",
+  "extra_live_queries_performed": false,
+  "task_modified": false,
+  "credential_related_log_entries_redacted": 0
+}

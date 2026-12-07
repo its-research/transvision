@@ -1,0 +1,86 @@
+{
+  "source_path": "/Users/lbin/transvision/docs/recover-before-fuse/stage1-observed-error-censoring-contract-bound-readback-v2-20261012.json",
+  "source_sha256": "b2b658becc2850669494d2c8964a1e6e2a09909d95adb855ae2b6ea6841c105c",
+  "groups": [
+    {
+      "method": "M0",
+      "runs": [
+        "M0-seed-1337",
+        "M0-seed-2027",
+        "M0-seed-3407"
+      ],
+      "run_count": 3,
+      "mean_seed_censoring_fraction": 0.9901704913258187,
+      "sample_standard_deviation": 0.004752411385476224,
+      "pooled_episode_censoring_fraction": 0.9901477832512315,
+      "pooled_censored_count": 603,
+      "pooled_episode_count": 609,
+      "all_runs_strict_replay_pass": true
+    },
+    {
+      "method": "M1",
+      "runs": [
+        "M1-all-unmatched"
+      ],
+      "run_count": 1,
+      "mean_seed_censoring_fraction": 0.9954337899543378,
+      "sample_standard_deviation": null,
+      "pooled_episode_censoring_fraction": 0.9954337899543378,
+      "pooled_censored_count": 218,
+      "pooled_episode_count": 219,
+      "all_runs_strict_replay_pass": true
+    },
+    {
+      "method": "M2",
+      "runs": [
+        "M2-seed-1337",
+        "M2-seed-2027",
+        "M2-seed-3407"
+      ],
+      "run_count": 3,
+      "mean_seed_censoring_fraction": 0.9919495374347127,
+      "sample_standard_deviation": 0.0025550189088714825,
+      "pooled_episode_censoring_fraction": 0.9918831168831169,
+      "pooled_censored_count": 611,
+      "pooled_episode_count": 616,
+      "all_runs_strict_replay_pass": true
+    },
+    {
+      "method": "M3",
+      "runs": [
+        "M3-seed-1337",
+        "M3-seed-2027",
+        "M3-seed-3407"
+      ],
+      "run_count": 3,
+      "mean_seed_censoring_fraction": 0.9797978504415796,
+      "sample_standard_deviation": 0.013989944432799604,
+      "pooled_episode_censoring_fraction": 0.9792993630573248,
+      "pooled_censored_count": 615,
+      "pooled_episode_count": 628,
+      "all_runs_strict_replay_pass": false
+    },
+    {
+      "method": "M4",
+      "runs": [
+        "M4-seed-1337",
+        "M4-seed-2027",
+        "M4-seed-3407"
+      ],
+      "run_count": 3,
+      "mean_seed_censoring_fraction": 0.9810242141733182,
+      "sample_standard_deviation": 0.0035185706703979368,
+      "pooled_episode_censoring_fraction": 0.9810996563573883,
+      "pooled_censored_count": 571,
+      "pooled_episode_count": 582,
+      "all_runs_strict_replay_pass": true
+    }
+  ],
+  "mean_definition": "Unweighted mean of seed-level ratios; M1 deterministic single run",
+  "standard_deviation_definition": "Sample SD with n-1 denominator; undefined for deterministic M1",
+  "pooled_ratio_definition": "Sum censored divided by sum episodes; distinct weighting from seed mean",
+  "statistical_scope": "Descriptive censoring diagnostics only; no duration distribution, causal recovery, performance ranking or bootstrap inference",
+  "M3_seed2027_failed_result_preserved": true,
+  "E_complete": false,
+  "K_complete": false
+}

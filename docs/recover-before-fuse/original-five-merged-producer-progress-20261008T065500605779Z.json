@@ -1,0 +1,523 @@
+{
+  "observed_at_UTC": "2026-10-08T06:55:00.605779+00:00",
+  "source_files": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-user-GPU-ETA-live-20261008T040125708072Z/assessment.json",
+      "SHA256": "0be4fc8f8b525c1417722b0517641717d34535e94a6238e807a0d6bbe0847d97"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/original-five-bounded-producer-progress-20261008T065500605779Z.json",
+      "SHA256": "7796c179faf4377c61a8c04808fd305ce3d241cbe7cc995b2cce50acf7415275"
+    }
+  ],
+  "scope": "historical rank evidence merged with latest bounded window; producer compute estimate excludes transport and independent acceptance",
+  "tasks": [
+    {
+      "name": "teacher1337",
+      "task_id": "b1122e3f236a4d498aaf4ffc2c7dd81e",
+      "current_metadata": {
+        "id": "b1122e3f236a4d498aaf4ffc2c7dd81e",
+        "status": "in_progress",
+        "execution": {
+          "artifacts": []
+        },
+        "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7"
+      },
+      "rank_reports": [
+        {
+          "server_timestamp": "2026-10-07T17:32:24.157Z",
+          "sender_timestamp_ms": 1791394437842,
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 1337,
+            "method": "rbf",
+            "rank": 7,
+            "sequence_id": "0048",
+            "completed_sequences": 3,
+            "total_sequences": 5,
+            "sequence_completed": true,
+            "committed_events": 485,
+            "ETA_seconds": 62115.20951539899,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          },
+          "source_rank_sequence_prefix_and_event_count_exact": true
+        },
+        {
+          "server_timestamp": "2026-10-07T18:33:29.618Z",
+          "sender_timestamp_ms": 1791398103264,
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 1337,
+            "method": "rbf",
+            "rank": 6,
+            "sequence_id": "0079",
+            "completed_sequences": 5,
+            "total_sequences": 5,
+            "sequence_completed": true,
+            "committed_events": 703,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          },
+          "source_rank_sequence_prefix_and_event_count_exact": true
+        },
+        {
+          "server_timestamp": "2026-10-08T04:49:02.223000+00:00",
+          "value": {
+            "rank": 0,
+            "sequence_id": "0049",
+            "completed_sequences": 4,
+            "total_sequences": 6,
+            "sequence_completed": true,
+            "committed_events": 681,
+            "ETA_seconds": 66835.98440466123
+          },
+          "source": "bounded_latest_producer_log"
+        },
+        {
+          "server_timestamp": "2026-10-07T20:41:04.119Z",
+          "sender_timestamp_ms": 1791405757686,
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 1337,
+            "method": "rbf",
+            "rank": 4,
+            "sequence_id": "0040",
+            "completed_sequences": 3,
+            "total_sequences": 6,
+            "sequence_completed": true,
+            "committed_events": 575,
+            "ETA_seconds": 104490.45761485305,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          },
+          "source_rank_sequence_prefix_and_event_count_exact": true
+        },
+        {
+          "server_timestamp": "2026-10-08T06:15:39.141000+00:00",
+          "value": {
+            "rank": 1,
+            "sequence_id": "0068",
+            "completed_sequences": 5,
+            "total_sequences": 6,
+            "sequence_completed": true,
+            "committed_events": 746,
+            "ETA_seconds": 27774.59516482614
+          },
+          "source": "bounded_latest_producer_log"
+        },
+        {
+          "server_timestamp": "2026-10-07T22:39:03.376Z",
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 1337,
+            "method": "rbf",
+            "rank": 3,
+            "sequence_id": "0055",
+            "completed_sequences": 4,
+            "total_sequences": 6,
+            "sequence_completed": true,
+            "committed_events": 691,
+            "ETA_seconds": 55785.83411088167,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          }
+        },
+        {
+          "server_timestamp": "2026-10-08T00:13:21.952Z",
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 1337,
+            "method": "rbf",
+            "rank": 5,
+            "sequence_id": "0078",
+            "completed_sequences": 5,
+            "total_sequences": 6,
+            "sequence_completed": true,
+            "committed_events": 736,
+            "ETA_seconds": 23445.86822823398,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          }
+        },
+        {
+          "server_timestamp": "2026-10-08T00:23:54.448Z",
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 1337,
+            "method": "rbf",
+            "rank": 2,
+            "sequence_id": "0023",
+            "completed_sequences": 2,
+            "total_sequences": 6,
+            "sequence_completed": true,
+            "committed_events": 612,
+            "ETA_seconds": 235722.76731959172,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          }
+        }
+      ],
+      "completed_sequence_prefix": 31,
+      "missing_rank_reports": [],
+      "bottleneck_rank": 2,
+      "conditional_compute_end_CST": "2026-10-11T01:52:37.215320+08:00",
+      "low_confidence_variable_sequence_cost": true,
+      "independent_acceptance_complete": false
+    },
+    {
+      "name": "teacher3407",
+      "task_id": "59d822eaf3d248afac762f3b5ddf2471",
+      "current_metadata": {
+        "id": "59d822eaf3d248afac762f3b5ddf2471",
+        "status": "in_progress",
+        "execution": {
+          "artifacts": []
+        },
+        "last_worker": "ubuntu26-2:gpu4,5,6,7"
+      },
+      "rank_reports": [
+        {
+          "server_timestamp": "2026-10-08T03:08:24.129000+00:00",
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 3407,
+            "method": "rbf",
+            "rank": 3,
+            "sequence_id": "0033",
+            "completed_sequences": 4,
+            "total_sequences": 11,
+            "sequence_completed": true,
+            "committed_events": 705,
+            "ETA_seconds": 222842.4312109414,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          }
+        },
+        {
+          "server_timestamp": "2026-10-08T05:15:22.449000+00:00",
+          "value": {
+            "rank": 0,
+            "sequence_id": "0029",
+            "completed_sequences": 4,
+            "total_sequences": 12,
+            "sequence_completed": true,
+            "committed_events": 726,
+            "ETA_seconds": 269913.7707810346
+          },
+          "source": "bounded_latest_producer_log"
+        },
+        {
+          "server_timestamp": "2026-10-08T05:48:19.818000+00:00",
+          "value": {
+            "rank": 1,
+            "sequence_id": "0030",
+            "completed_sequences": 4,
+            "total_sequences": 12,
+            "sequence_completed": true,
+            "committed_events": 652,
+            "ETA_seconds": 273864.58315515984
+          },
+          "source": "bounded_latest_producer_log"
+        },
+        {
+          "server_timestamp": "2026-10-08T06:53:40.699000+00:00",
+          "value": {
+            "rank": 2,
+            "sequence_id": "0023",
+            "completed_sequences": 3,
+            "total_sequences": 11,
+            "sequence_completed": true,
+            "committed_events": 736,
+            "ETA_seconds": 375607.2565554927
+          },
+          "source": "bounded_latest_producer_log"
+        }
+      ],
+      "completed_sequence_prefix": 15,
+      "missing_rank_reports": [],
+      "bottleneck_rank": 2,
+      "conditional_compute_end_CST": "2026-10-12T23:13:47.955555+08:00",
+      "low_confidence_variable_sequence_cost": true,
+      "independent_acceptance_complete": false
+    },
+    {
+      "name": "recovery_off2027",
+      "task_id": "dbbd57f63e824689afc9730a5953f09c",
+      "current_metadata": {
+        "id": "dbbd57f63e824689afc9730a5953f09c",
+        "status": "in_progress",
+        "execution": {
+          "artifacts": []
+        },
+        "last_worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7"
+      },
+      "rank_reports": [
+        {
+          "server_timestamp": "2026-10-05T07:13:07.166Z",
+          "sender_timestamp_ms": 1791184349462,
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 2027,
+            "method": "rbf",
+            "rank": 7,
+            "sequence_id": "0080",
+            "completed_sequences": 5,
+            "total_sequences": 5,
+            "sequence_completed": true,
+            "committed_events": 812,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          },
+          "source_rank_sequence_prefix_and_event_count_exact": true
+        },
+        {
+          "server_timestamp": "2026-10-05T09:21:54.680Z",
+          "sender_timestamp_ms": 1791192076887,
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 2027,
+            "method": "rbf",
+            "rank": 6,
+            "sequence_id": "0079",
+            "completed_sequences": 5,
+            "total_sequences": 5,
+            "sequence_completed": true,
+            "committed_events": 703,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          },
+          "source_rank_sequence_prefix_and_event_count_exact": true
+        },
+        {
+          "server_timestamp": "2026-10-05T09:34:58.305Z",
+          "sender_timestamp_ms": 1791192860499,
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 2027,
+            "method": "rbf",
+            "rank": 1,
+            "sequence_id": "0082",
+            "completed_sequences": 6,
+            "total_sequences": 6,
+            "sequence_completed": true,
+            "committed_events": 900,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          },
+          "source_rank_sequence_prefix_and_event_count_exact": true
+        },
+        {
+          "server_timestamp": "2026-10-05T11:12:01.805Z",
+          "sender_timestamp_ms": 1791198683932,
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 2027,
+            "method": "rbf",
+            "rank": 0,
+            "sequence_id": "0081",
+            "completed_sequences": 6,
+            "total_sequences": 6,
+            "sequence_completed": true,
+            "committed_events": 958,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          },
+          "source_rank_sequence_prefix_and_event_count_exact": true
+        },
+        {
+          "server_timestamp": "2026-10-05T20:38:14.440Z",
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 2027,
+            "method": "rbf",
+            "rank": 5,
+            "sequence_id": "0094",
+            "completed_sequences": 6,
+            "total_sequences": 6,
+            "sequence_completed": true,
+            "committed_events": 934,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          }
+        },
+        {
+          "server_timestamp": "2026-10-05T23:13:11.509Z",
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 2027,
+            "method": "rbf",
+            "rank": 3,
+            "sequence_id": "0087",
+            "completed_sequences": 6,
+            "total_sequences": 6,
+            "sequence_completed": true,
+            "committed_events": 854,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          }
+        },
+        {
+          "server_timestamp": "2026-10-06T08:30:56.308Z",
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 2027,
+            "method": "rbf",
+            "rank": 4,
+            "sequence_id": "0093",
+            "completed_sequences": 6,
+            "total_sequences": 6,
+            "sequence_completed": true,
+            "committed_events": 1032,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          }
+        }
+      ],
+      "completed_sequence_prefix": 40,
+      "missing_rank_reports": [
+        2
+      ],
+      "bottleneck_rank": null,
+      "conditional_compute_end_CST": null,
+      "low_confidence_variable_sequence_cost": true,
+      "independent_acceptance_complete": false
+    },
+    {
+      "name": "recovery_off1337",
+      "task_id": "2a57ddaf3ea64a65b832a7025f3b66ad",
+      "current_metadata": {
+        "id": "2a57ddaf3ea64a65b832a7025f3b66ad",
+        "status": "in_progress",
+        "execution": {
+          "artifacts": []
+        },
+        "last_worker": "10.100.34.18-A100:gpu4,5,6,7"
+      },
+      "rank_reports": [
+        {
+          "server_timestamp": "2026-10-06T11:55:23.021Z",
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 1337,
+            "method": "rbf",
+            "rank": 1,
+            "sequence_id": "0094",
+            "completed_sequences": 12,
+            "total_sequences": 12,
+            "sequence_completed": true,
+            "committed_events": 1834,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          }
+        },
+        {
+          "server_timestamp": "2026-10-06T12:00:34.367Z",
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 1337,
+            "method": "rbf",
+            "rank": 3,
+            "sequence_id": "0087",
+            "completed_sequences": 11,
+            "total_sequences": 11,
+            "sequence_completed": true,
+            "committed_events": 1666,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          }
+        },
+        {
+          "server_timestamp": "2026-10-06T19:16:01.094Z",
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 1337,
+            "method": "rbf",
+            "rank": 0,
+            "sequence_id": "0093",
+            "completed_sequences": 12,
+            "total_sequences": 12,
+            "sequence_completed": true,
+            "committed_events": 1990,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          }
+        }
+      ],
+      "completed_sequence_prefix": 35,
+      "missing_rank_reports": [
+        2
+      ],
+      "bottleneck_rank": null,
+      "conditional_compute_end_CST": null,
+      "low_confidence_variable_sequence_cost": true,
+      "independent_acceptance_complete": false
+    },
+    {
+      "name": "recovery_off3407",
+      "task_id": "178d14e808504f8cabff65223939c38a",
+      "current_metadata": {
+        "id": "178d14e808504f8cabff65223939c38a",
+        "status": "in_progress",
+        "execution": {
+          "artifacts": []
+        },
+        "last_worker": "10.100.34.18-A100:gpu0,1,2,3"
+      },
+      "rank_reports": [
+        {
+          "server_timestamp": "2026-10-06T00:52:35.921Z",
+          "sender_timestamp_ms": 1791247955943,
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 3407,
+            "method": "rbf",
+            "rank": 3,
+            "sequence_id": "0087",
+            "completed_sequences": 11,
+            "total_sequences": 11,
+            "sequence_completed": true,
+            "committed_events": 1666,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          },
+          "source_rank_sequence_prefix_and_event_count_exact": true
+        },
+        {
+          "server_timestamp": "2026-10-06T06:16:21.261Z",
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 3407,
+            "method": "rbf",
+            "rank": 1,
+            "sequence_id": "0094",
+            "completed_sequences": 12,
+            "total_sequences": 12,
+            "sequence_completed": true,
+            "committed_events": 1834,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          }
+        },
+        {
+          "server_timestamp": "2026-10-07T11:23:53.272Z",
+          "value": {
+            "phase": "coupled_forest_sequence_progress",
+            "seed": 3407,
+            "method": "rbf",
+            "rank": 0,
+            "sequence_id": "0093",
+            "completed_sequences": 12,
+            "total_sequences": 12,
+            "sequence_completed": true,
+            "committed_events": 1990,
+            "ETA_seconds": 0.0,
+            "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance"
+          }
+        }
+      ],
+      "completed_sequence_prefix": 35,
+      "missing_rank_reports": [
+        2
+      ],
+      "bottleneck_rank": null,
+      "conditional_compute_end_CST": null,
+      "low_confidence_variable_sequence_cost": true,
+      "independent_acceptance_complete": false
+    }
+  ]
+}

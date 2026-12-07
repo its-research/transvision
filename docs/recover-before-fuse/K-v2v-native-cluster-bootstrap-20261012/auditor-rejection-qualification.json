@@ -1,0 +1,25 @@
+{
+  "auditor_sha256": "00181677e9a711b6c71a5ead7ad3deb43080e89700a69b5830ab9fe31a11e874",
+  "cases": [
+    {
+      "case": "wrong_random_stream",
+      "rejected": true,
+      "reason": "frozen draws differ from declared random stream",
+      "acceptance_created": false
+    },
+    {
+      "case": "missing_prediction_acceptance",
+      "rejected": true,
+      "reason": "independent cohort and original metric qualification missing",
+      "acceptance_created": false
+    },
+    {
+      "case": "wrong_metric_binding",
+      "rejected": true,
+      "reason": "independent cohort and original metric qualification missing",
+      "acceptance_created": false
+    }
+  ],
+  "scope": "synthetic invalid-input rejection only",
+  "formal_statistics_accepted": false
+}

@@ -1,0 +1,62 @@
+{
+  "checked_at": "2026-10-20T04:31:16.385339+00:00",
+  "status": "prefix_qualified_positive_continuation_failed",
+  "case": {
+    "seed": 3407,
+    "sequence": "0000",
+    "fork_after_event": 5,
+    "intervention_first_event": 6,
+    "followup_through_event": 9
+  },
+  "reason": "Outputs diverged at event2 in original main/off runs. A paired intervention must start from one byte-identical state after event5.",
+  "inspected_current_sources": {
+    "transvision/models/event_track_v2x/persistent_component_tracking.py": "5d39ae1578d7331968a4bf3ed60062135946d8f89975f1651ff7528454e8b5b1",
+    "transvision/models/event_track_v2x/recovery_off_tracking.py": "064c06d70974b53ab72e62ac0b5426858b97618ce9d113e7755d1905f70b6279",
+    "transvision/models/event_track_v2x/exclusive_completion_tracking.py": "cbecce4fbdf3a17b0d042b60d7c0f64016236be95a6dad467f55816ea5696038"
+  },
+  "required_before_execution": [
+    "Pin original main runtime sources and original model/config/input rows; current source inspection is not original runtime admission.",
+    "Replay original events0..5 and require prediction and complete audit bytes to match original sealed main for every event.",
+    "Close and hash event5 database; make two identical independent copies and verify no journals/WAL.",
+    "Positive branch continues unchanged original main; require events6..9 prediction/audit parity with original main.",
+    "Negative branch applies the documented event-boundary restriction from the same pre-event state; explicitly record intervention source/schema rather than silently edit production metadata.",
+    "Preserve original budgets, factors, inputs, state numerics and tolerance; compare frozen GT evaluator on both branches and verify all past outputs/factors unchanged."
+  ],
+  "observed_interface_obstacle": {
+    "main_schema": "persistent_exclusive_completion_component_identity_v1",
+    "off_schema": "persistent_exclusive_event_boundary_recovery_off_v1",
+    "open_requires_exact_schema": true,
+    "normal_off_open_of_main_snapshot_supported": false,
+    "do_not_rewrite_final_database_as_historical_snapshot": true
+  },
+  "acceptance": {
+    "software_control_is_not_physical_witness": true,
+    "full_F_accepted": false,
+    "scientific_acceptance": false
+  },
+  "prefix_reconstruction": {
+    "status": "six_events_independently_read_back_exact",
+    "receipt": "docs/recover-before-fuse/F-real-same-state-prefix-linux-readback-20261020/independent-readback.json",
+    "sha256": "8fc1abe0a5eda8c85086379e8f2c1e4c3b78d9aac681e57b9235a4ba2c7f703f",
+    "database_sha256": "2dfcaf788377a67c1b2b81c5f4a3234a4dc938a1de0f082fd21b24815fb10df8",
+    "next_required": "Fork sealed event5 state and verify unchanged positive continuation events6..9 before controlled negative intervention."
+  },
+  "positive_continuation": {
+    "status": "failed_full_audit_parity_event6",
+    "prediction_exact": true,
+    "request_exact": true,
+    "only_json_difference": {
+      "path": "/shared_cache_entries",
+      "expected": 2163,
+      "actual": 1706
+    },
+    "evidence": "docs/recover-before-fuse/F-real-same-state-positive-continuation-readback-20261020/audit-differences.json",
+    "sha256": "c581e3fa5443ea24ab02bc0d07bac78b497404c1ec0f3b385b4fe01a6355dcdf",
+    "negative_intervention_allowed": false,
+    "next_required": "Investigate preservation of original runtime cache state across fork; do not omit audit fields or relax byte parity."
+  },
+  "cache_lifecycle_diagnosis": {
+    "path": "docs/recover-before-fuse/F-real-same-state-cache-lifecycle-diagnosis-20261020.json",
+    "sha256": "9c0ddaebe463a09aa8f640c28d3555c9eec7f3419c489f7eadd3252e9a185bd6"
+  }
+}

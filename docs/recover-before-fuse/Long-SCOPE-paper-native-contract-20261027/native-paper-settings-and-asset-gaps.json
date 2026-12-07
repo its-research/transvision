@@ -1,0 +1,75 @@
+{
+  "at": "2026-10-27T12:15:44.361404+08:00",
+  "source": {
+    "url": "https://arxiv.org/html/2604.09206v1",
+    "status": 200,
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/Long-SCOPE-paper-native-contract-20261027/arxiv-2604.09206v1.html",
+    "bytes": 230079,
+    "sha256": "3a987c7772704937f8f17f4e516c1cc525f5d8461c7a8291eb436106f042a622",
+    "paper_version": "2604.09206v1",
+    "sections": [
+      "4.1",
+      "4.2"
+    ]
+  },
+  "paper_native_configuration_only": {
+    "backbone": "ImageNet-pretrained ResNet50",
+    "static_queries": 900,
+    "maximum_additional_GQG_queries": 40,
+    "CAA_refinement_layers": 4,
+    "single_agent_training_epochs": 48,
+    "cooperative_finetuning_epochs": 24,
+    "optimizer": "AdamW",
+    "global_batch": 16,
+    "weight_decay": 0.01,
+    "initial_learning_rate": 0.0002,
+    "learning_rate_schedule": "cosine",
+    "V2X_Seq_resized_image_WH": [
+      960,
+      540
+    ],
+    "Griffin_resized_image_WH": [
+      800,
+      448
+    ],
+    "reported_training_hardware": "four NVIDIA RTX3090 GPUs",
+    "V2X_Seq_evaluation_range_m": 150,
+    "Griffin_evaluation_range_m": 100,
+    "class": "car"
+  },
+  "source_asset_status": {
+    "author_implementation_commit": null,
+    "checkpoint_URL_and_SHA": null,
+    "exact_runnable_config_and_environment": null,
+    "native_execution": false,
+    "independent_predictions_or_metrics": false
+  },
+  "bounded_observation": {
+    "pages": [
+      "https://arxiv.org/abs/2604.09206",
+      "https://arxiv.org/html/2604.09206v1"
+    ],
+    "search_queries": [
+      "\"Long-SCOPE\" github Jiahao Wang",
+      "\"Long-SCOPE\" \"checkpoint\"",
+      "\"wjh22\" \"SparseCoop\" github"
+    ],
+    "author_repository_or_checkpoint_verified_in_this_pass": false,
+    "global_absence_proven": false
+  },
+  "qualification_boundary": [
+    "Paper settings are not a runnable author artifact or qualification.",
+    "Do not substitute SparseCoop weights/configuration or copy literature metrics.",
+    "Retain original protocol alongside any separately declared uniform-input adaptation.",
+    "Confirm native split, category, frequency, preprocessing, source version and actual weights before execution."
+  ],
+  "unresolved": [
+    "Author implementation and actual checkpoint/config identities.",
+    "Runnable frozen environment and operator/checkpoint compatibility.",
+    "Native source/split/frequency and preprocessing binding to admitted data.",
+    "Real execution, predictions byte readback, independent metrics and cost."
+  ],
+  "new_experiment_submitted": false,
+  "teacher_modified": false,
+  "full_J_accepted": false
+}

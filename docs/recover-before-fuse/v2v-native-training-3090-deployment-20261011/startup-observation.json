@@ -1,0 +1,167 @@
+{
+  "checked_at": "2026-10-11T00:57:27.449245+00:00",
+  "tasks": [
+    {
+      "id": "377ddcce2d9948f4bbf2b0958e1e6a4c",
+      "name": "V2V native corrected-target joint identity seed2027 bcee857b8592b37c",
+      "status": "queued",
+      "last_update": "2026-10-11 00:57:08.188000+00:00"
+    },
+    {
+      "id": "954b1c068a144ff3aaf6cb88b31ba7e6",
+      "name": "V2V native corrected-target joint identity seed1337 2d181ceff727fafe",
+      "status": "in_progress",
+      "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "last_update": "2026-10-11 00:57:24.134000+00:00"
+    },
+    {
+      "id": "be9844827fb744429fe692e7750b979f",
+      "name": "V2V native corrected-target joint identity seed3407 0d0543c53649c205",
+      "status": "queued",
+      "last_update": "2026-10-11 00:57:09.755000+00:00"
+    }
+  ],
+  "workers": [
+    {
+      "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.27",
+      "register_time": "2026-08-06 10:32:43.088123+00:00",
+      "last_activity_time": "2026-10-11 00:57:17.634522+00:00",
+      "last_report_time": "2026-10-11 00:57:17.634522+00:00",
+      "task": {
+        "id": "954b1c068a144ff3aaf6cb88b31ba7e6",
+        "name": "V2V native corrected-target joint identity seed1337 2d181ceff727fafe",
+        "running_time": 15000,
+        "last_iteration": 0
+      },
+      "project": {
+        "id": "e30491b7c54a48aea056748ec079fd95",
+        "name": "Thesis/Recover-Before-Fuse/Training"
+      },
+      "queue": {
+        "id": "f599c282a8a848d1a0c8d47519a679c3",
+        "name": "GPU8-3090",
+        "next_task": {
+          "id": "377ddcce2d9948f4bbf2b0958e1e6a4c",
+          "name": "V2V native corrected-target joint identity seed2027 bcee857b8592b37c"
+        },
+        "num_tasks": 2
+      },
+      "queues": [
+        {
+          "id": "f599c282a8a848d1a0c8d47519a679c3",
+          "name": "GPU8-3090",
+          "next_task": {
+            "id": "377ddcce2d9948f4bbf2b0958e1e6a4c",
+            "name": "V2V native corrected-target joint identity seed2027 bcee857b8592b37c"
+          },
+          "num_tasks": 2
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3,4,5,6,7"
+    },
+    {
+      "id": "10.100.34.27-3090:gpu0,1,2,3",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.27",
+      "register_time": "2026-08-06 10:32:43.086463+00:00",
+      "last_activity_time": "2026-10-11 00:57:24.422298+00:00",
+      "last_report_time": "2026-10-11 00:57:24.422298+00:00",
+      "queues": [
+        {
+          "id": "a42b106a00ce4ac09a42454df7541e89",
+          "name": "GPU4-3090",
+          "num_tasks": 0
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu0,1,2,3"
+    },
+    {
+      "id": "10.100.34.27-3090:gpu4,5,6,7",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.27",
+      "register_time": "2026-08-06 10:32:43.070505+00:00",
+      "last_activity_time": "2026-10-11 00:57:09.133923+00:00",
+      "last_report_time": "2026-10-11 00:57:09.133923+00:00",
+      "queues": [
+        {
+          "id": "a42b106a00ce4ac09a42454df7541e89",
+          "name": "GPU4-3090",
+          "num_tasks": 0
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.27-3090:gpu4,5,6,7"
+    }
+  ],
+  "first_task_logs": {
+    "events": [
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "954b1c068a144ff3aaf6cb88b31ba7e6",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "cp: cannot remove '/root/.ssh/id_rsa_mabo': Read-only file system\ncp: cannot remove '/root/.ssh/id_rsa.pub': Read-only file system\ncp: cannot create regular file '/root/.ssh/authorized_keys': Read-only file system\ncp: cannot remove '/root/.ssh/known_hosts': Read-only file system\ncp: cannot remove '/root/.ssh/id_rsa_mabo.pub': Read-only file system\ncp: cannot remove '/root/.ssh/id_rsa_wx.pub': Read-only file system\ncp: cannot remove '/root/.ssh/id_rsa_wx': Read-only file system\ncp: cannot remove '/root/.ssh/config': Read-only file system\ncp: cannot remove '/root/.ssh/id_rsa': Read-only file system\n/usr/bin/python3.12\npip 24.3.1 from /usr/local/lib/python3.12/dist-packages/pip (python 3.12)\n\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/dill-0.3.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_utilities-0.11.9-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/igraph-0.11.8-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/opt_einsum-3.4.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/texttable-1.7.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/looseversion-1.3.0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/lightning_thunder-0.2.0.dev0-py3.12.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0m\u001b[33mDEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/nvfuser-0.2.13a0+0d33366-py3.12-linux-x86_64.egg is deprecated. pip 25.1 will enforce this behaviour change. A possible replacement is to use pip for package installation. Discussion can be found at https://github.com/pypa/pip/issues/12330\u001b[0m\u001b[33m\n\u001b[0mLooking in indexes: http://10.100.34.109:3141/root/pypi/+simple/\nCollecting pip==25.0.1\n  Using cached http://10.100.34.109:3141/root/pypi/%2Bf/c46/efd13b6aa8279/pip-25.0.1-py3-none-any.whl (1.8 MB)\nInstalling collected packages: pip\n  Attempting uninstall: pip\n    Found existing installation: pip 24.3.1\n    Uninstalling pip-24.3.1:\n      Successfully uninstalled pip-24.3.1\n",
+        "timestamp": 1791680334757,
+        "model_event": false,
+        "@timestamp": "2026-10-11T00:57:24.085Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "954b1c068a144ff3aaf6cb88b31ba7e6",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "\n=============\n== PyTorch ==\n=============\n\nNVIDIA Release 24.12 (build 126674149)\nPyTorch Version 2.6.0a0+df5bbc0\nContainer image Copyright (c) 2024, NVIDIA CORPORATION & AFFILIATES. All rights reserved.\nCopyright (c) 2014-2024 Facebook Inc.\nCopyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)\nCopyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)\nCopyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)\nCopyright (c) 2011-2013 NYU                      (Clement Farabet)\nCopyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)\nCopyright (c) 2006      Idiap Research Institute (Samy Bengio)\nCopyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)\nCopyright (c) 2015      Google Inc.\nCopyright (c) 2015      Yangqing Jia\nCopyright (c) 2013-2016 The Caffe contributors\nAll rights reserved.\n\nVarious files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.\n\nThis container image and its contents are governed by the NVIDIA Deep Learning Container License.\nBy pulling and using the container, you accept the terms and conditions of this license:\nhttps://developer.nvidia.com/ngc/nvidia-deep-learning-container-license\n\n",
+        "timestamp": 1791680329627,
+        "model_event": false,
+        "@timestamp": "2026-10-11T00:57:18.955Z",
+        "metric": "",
+        "variant": ""
+      },
+      {
+        "type": "log",
+        "level": "INFO",
+        "task": "954b1c068a144ff3aaf6cb88b31ba7e6",
+        "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+        "msg": "Executing: ['docker', 'run', '-t', '--gpus', '\"device=0,1,2,3,4,5,6,7\"', '--shm-size', '96g', '-v', '/opt/clearml_ssh:/root/.ssh:ro', '--add-host', 'gitcenter.aipark.com:10.100.34.111', '--add-host', 'minio.zhht.ai.com:10.100.34.118', '--network', 'host', '--shm-size', '16g', '-e', 'CLEARML_AGENT_FORCE_TASK_INIT=0', '-e', 'NCCL_P2P_DISABLE=1', '-e', 'NVIDIA_DRIVER_CAPABILITIES=compute,utility', '-e', 'NVIDIA_TF32_OVERRIDE=0', '-e', 'TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=0', '-e', 'OMP_NUM_THREADS=1', '-e', 'OPENBLAS_NUM_THREADS=1', '-l', 'clearml-worker-id=10.100.34.27-3090:gpu0,1,2,3,4,5,6,7', '-l', 'clearml-parent-worker-id=10.100.34.27-3090:gpu0,1,2,3,4,5,6,7', '-e', 'CLEARML_WORKER_ID=10.100.34.27-3090:gpu0,1,2,3,4,5,6,7', '-e', 'CLEARML_DOCKER_IMAGE=gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb', '-e', 'CLEARML_TASK_ID=954b1c068a144ff3aaf6cb88b31ba7e6', '-v', '/home/yangping/.gitconfig:/.ssh.git/.gitconfig', '-v', '/tmp/.clearml_agent.znw1xjgo.cfg:/tmp/clearml.conf', '-e', 'CLEARML_CONFIG_FILE=/tmp/clearml.conf', '-v', '/tmp/clearml_agent.ssh.41wa2s1h:/.ssh', '-v', '/home/yangping/.clearml/apt-cache.2:/var/cache/apt/archives', '-v', '/home/yangping/.clearml/pip-cache:/root/.cache/pip', '-v', '/home/yangping/.clearml/pip-download-cache:/root/.clearml/pip-download-cache', '-v', '/ssd/.clearml/cache:/clearml_agent_cache', '-v', '/home/yangping/.clearml/vcs-cache:/root/.clearml/vcs-cache', '-v', '/home/yangping/.clearml/venvs-cache:/root/.clearml/venvs-cache', '--rm', 'gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb', 'bash', '-c', 'echo \\'Binary::apt::APT::Keep-Downloaded-Packages \"true\";\\' > /etc/apt/apt.conf.d/docker-clean ; chown -R $(whoami) $HOME/.cache/pip ; export DEBIAN_FRONTEND=noninteractive ; export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL\" ; cp -Rf /.ssh -T ~/.ssh ; cp -Rf /.ssh.git -T ~/ ; [ ! -z $(which git 2> /dev/null || command -v git) ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL git\" ; declare LOCAL_PYTHON ; [ ! -z $LOCAL_PYTHON ] || for i in {20..5}; do (which python3.$i 2> /dev/null || command -v python3.$i) && python3.$i -m pip --version && export LOCAL_PYTHON=$(which python3.$i 2> /dev/null || command -v python3.$i) && break ; done ; [ ! -z $LOCAL_PYTHON ] || export CLEARML_APT_INSTALL=\"$CLEARML_APT_INSTALL python3-pip\" ; [ -z \"$CLEARML_APT_INSTALL\" ] || (apt-get update -y ; apt-get install -y $CLEARML_APT_INSTALL) || (dnf install -y $CLEARML_APT_INSTALL) ; rm -f /usr/lib/python3.*/EXTERNALLY-MANAGED ; [ ! -z $LOCAL_PYTHON ] || export LOCAL_PYTHON=python3 ; $LOCAL_PYTHON -m pip --version > /dev/null || export LOCAL_PYTHON=$(PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin command -v python3) ; $LOCAL_PYTHON -m pip install -U \"pip==25.0.1 ; python_version >= \\'3.12\\'\" ; $LOCAL_PYTHON -m pip install -U clearml-agent ; cp /tmp/clearml.conf ~/default_clearml.conf ; NVIDIA_VISIBLE_DEVICES=all $LOCAL_PYTHON -u -m clearml_agent execute --disable-monitoring  --id 954b1c068a144ff3aaf6cb88b31ba7e6']\n",
+        "timestamp": 1791680319481,
+        "model_event": false,
+        "@timestamp": "2026-10-11T00:57:08.838Z",
+        "metric": "",
+        "variant": ""
+      }
+    ],
+    "returned": 3,
+    "total": 5
+  },
+  "checkpoint_qualified": false
+}

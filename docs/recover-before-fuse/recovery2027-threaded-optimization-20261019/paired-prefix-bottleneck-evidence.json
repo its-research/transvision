@@ -1,0 +1,27 @@
+{
+  "observed_at": "2026-10-19T06:58:24.067009+00:00",
+  "source": "SSH112 paired-replay-v2/output/paired-events.jsonl complete lines only",
+  "completed_events": 64,
+  "resource_scope": "one CPU correctness run",
+  "nonzero_search": {
+    "events": 5,
+    "action_search_steps": 12456,
+    "baseline_seconds": 10.412268440239131,
+    "threaded_seconds": 4.088508908636868
+  },
+  "zero_search": {
+    "events": 59,
+    "baseline_seconds": 558.0025897361338,
+    "threaded_seconds": 557.439560951665
+  },
+  "slow_completed_event_indices": [
+    57,
+    55,
+    53
+  ],
+  "slow_completed_events_action_search_steps": 0,
+  "conclusion": "Current children optimization does not materially reduce observed slow zero-search event costs. Phase attribution is needed before claiming late-event slowdown resolved.",
+  "whole_run_speedup_qualified": false,
+  "multicore_scaling_qualified": false,
+  "next_action": "Profile unchanged paths separately after current correctness run; retain full scope and frozen scientific budgets."
+}

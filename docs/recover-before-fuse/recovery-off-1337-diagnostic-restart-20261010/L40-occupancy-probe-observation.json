@@ -1,0 +1,56 @@
+{
+  "tasks": [
+    {
+      "id": "fe8a9ae337154343adf77a611fd7c3a9",
+      "status": "in_progress",
+      "status_reason": ""
+    }
+  ],
+  "results": [
+    {
+      "phase": "resource_probe_result",
+      "report": {
+        "task_id": "fe8a9ae337154343adf77a611fd7c3a9",
+        "files": {
+          "/proc/self/cgroup": "12:rdma:/docker/af44a3a4a8446684da9ec3cd9329de5f533dd1c18bf6e874ba1a4d4df2f45b16\n11:devices:/docker/af44a3a4a8446684da9ec3cd9329de5f533dd1c18bf6e874ba1a4d4df2f45b16\n10:cpu,cpuacct:/docker/af44a3a4a8446684da9ec3cd9329de5f533dd1c18bf6e874ba1a4d4df2f45b16\n9:cpuset:/docker/af44a3a4a8446684da9ec3cd9329de5f533dd1c18bf6e874ba1a4d4df2f45b16\n8:hugetlb:/docker/af44a3a4a8446684da9ec3cd9329de5f533dd1c18bf6e874ba1a4d4df2f45b16\n7:pids:/docker/af44a3a4a8446684da9ec3cd9329de5f533dd1c18bf6e874ba1a4d4df2f45b16\n6:perf_event:/docker/af44a3a4a8446684da9ec3cd9329de5f533dd1c18bf6e874ba1a4d4df2f45b16\n5:memory:/docker/af44a3a4a8446684da9ec3cd9329de5f533dd1c18bf6e874ba1a4d4df2f45b16\n4:net_cls,net_prio:/docker/af44a3a4a8446684da9ec3cd9329de5f533dd1c18bf6e874ba1a4d4df2f45b16\n3:blkio:/docker/af44a3a4a8446684da9ec3cd9329de5f533dd1c18bf6e874ba1a4d4df2f45b16\n2:freezer:/docker/af44a3a4a8446684da9ec3cd9329de5f533dd1c18bf6e874ba1a4d4df2f45b16\n1:name=systemd:/docker/af44a3a4a8446684da9ec3cd9329de5f533dd1c18bf6e874ba1a4d4df2f45b16\n0::/docker/af44a3a4a8446684da9ec3cd9329de5f533dd1c18bf6e874ba1a4d4df2f45b16",
+          "/proc/swaps": "Filename\t\t\t\tType\t\tSize\tUsed\tPriority\n/swap.img                               file\t\t8388604\t1375488\t-2\n/dev/sda3                               partition\t33554428\t0\t-3",
+          "/proc/meminfo": "MemTotal:       1056477116 kB\nMemFree:        14625532 kB\nMemAvailable:   987418724 kB\nBuffers:        393495604 kB\nCached:         529173652 kB\nSwapCached:       106924 kB\nActive:         511929748 kB\nInactive:       464009976 kB\nActive(anon):   44700432 kB\nInactive(anon):  8943920 kB\nActive(file):   467229316 kB\nInactive(file): 455066056 kB\nUnevictable:       18536 kB\nMlocked:           18536 kB\nSwapTotal:      41943032 kB\nSwapFree:       40567544 kB\nDirty:                36 kB\nWriteback:             0 kB\nAnonPages:      53170840 kB\nMapped:          3072908 kB\nShmem:            365536 kB\nKReclaimable:   56585732 kB\nSlab:           62108704 kB\nSReclaimable:   56585732 kB\nSUnreclaim:      5522972 kB\nKernelStack:       90464 kB\nPageTables:       179592 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    570181588 kB\nCommitted_AS:   96704100 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:      740576 kB\nVmallocChunk:          0 kB\nPercpu:           345600 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:   1228800 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nCmaTotal:              0 kB\nCmaFree:               0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:    471280448 kB\nDirectMap2M:    585340928 kB\nDirectMap1G:    18874368 kB",
+          "/sys/fs/cgroup/memory.max": {
+            "unavailable": "FileNotFoundError"
+          },
+          "/sys/fs/cgroup/memory.swap.max": {
+            "unavailable": "FileNotFoundError"
+          },
+          "/sys/fs/cgroup/cpu.max": {
+            "unavailable": "FileNotFoundError"
+          },
+          "/sys/fs/cgroup/memory/memory.limit_in_bytes": "2147483648",
+          "/sys/fs/cgroup/memory/memory.memsw.limit_in_bytes": {
+            "unavailable": "FileNotFoundError"
+          },
+          "/sys/fs/cgroup/cpu/cpu.cfs_quota_us": "100000",
+          "/sys/fs/cgroup/cpu/cpu.cfs_period_us": "100000"
+        },
+        "scientific_replay_executed": false,
+        "GPU": {
+          "exit_code": 0,
+          "stdout": "0, NVIDIA L40S, GPU-159a3aad-0720-299f-ce7b-f3a5520f1929, 46068 MiB, 20557 MiB\n1, NVIDIA L40S, GPU-4911b083-b47e-2ddf-d467-1e2f2bf3d430, 46068 MiB, 7805 MiB\n2, NVIDIA L40S, GPU-abeb9bd7-aafd-ebf7-0870-598e2bf472fa, 46068 MiB, 2819 MiB\n",
+          "stderr": ""
+        },
+        "GPU_compute_processes": {
+          "exit_code": 0,
+          "stdout": "GPU-159a3aad-0720-299f-ce7b-f3a5520f1929, 10812, [Not Found], 424 MiB\nGPU-159a3aad-0720-299f-ce7b-f3a5520f1929, 11574, [Not Found], 424 MiB\nGPU-159a3aad-0720-299f-ce7b-f3a5520f1929, 1156068, [Not Found], 740 MiB\nGPU-159a3aad-0720-299f-ce7b-f3a5520f1929, 2361618, [Not Found], 12858 MiB\nGPU-159a3aad-0720-299f-ce7b-f3a5520f1929, 2911510, [Not Found], 740 MiB\nGPU-159a3aad-0720-299f-ce7b-f3a5520f1929, 951401, [Not Found], 552 MiB\nGPU-159a3aad-0720-299f-ce7b-f3a5520f1929, 2237385, [Not Found], 4776 MiB\nGPU-4911b083-b47e-2ddf-d467-1e2f2bf3d430, 45092, [Not Found], 7796 MiB\nGPU-abeb9bd7-aafd-ebf7-0870-598e2bf472fa, 11574, [Not Found], 2810 MiB\n",
+          "stderr": ""
+        },
+        "disk": {
+          "exit_code": 0,
+          "stdout": "Filesystem         1B-blocks          Used    Available Use% Mounted on\noverlay        1852099792896 1617532039168 140410769408  93% /\n",
+          "stderr": ""
+        }
+      }
+    }
+  ],
+  "latest": [
+    "4911b083-b47e-2ddf-d467-1e2f2bf3d430, 45092, [Not Found], 7796 MiB\\nGPU-abeb9bd7-aafd-ebf7-0870-598e2bf472fa, 11574, [Not Found], 2810 MiB\\n\", \"stderr\": \"\"}, \"disk\": {\"exit_code\": 0, \"stdout\": \"Filesystem         1B-blocks          Used    Available Use% Mounted on\\noverlay        1852099792896 1617532039168 140410769408  93% /\\n\", \"stderr\": \"\"}}}\n"
+  ]
+}

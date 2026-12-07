@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-10-15T03:17:51.762532+00:00",
+  "scope": "transport/inventory phase for six remaining teacher archives only; not numerical teacher or A-K completion ETA",
+  "container_pid": 941228,
+  "socket_local": "10.100.35.112:51448",
+  "peer": "10.100.34.118:8081",
+  "first_sample": {
+    "at_epoch_approx": 1792034145.0,
+    "received_bytes": 10997129108,
+    "time_precision_seconds": 1
+  },
+  "second_sample": {
+    "at_epoch": 1792034238.1748548,
+    "received_bytes": 21433264116
+  },
+  "observed_network_receive_bytes_per_second": 112005916.56833237,
+  "registered_six_archive_bytes": 371417201477,
+  "approx_remaining_transport_bytes": 349983937361,
+  "constant_rate_extrapolated_seconds": 3124.6915170546586,
+  "planning_range_remaining_seconds": [
+    3600,
+    5400
+  ],
+  "planning_range_is_conditional": true,
+  "assumptions": [
+    "same connection and rank1 still active at both samples",
+    "future archive throughput broadly similar; CPU decompression and network load can change",
+    "socket bytes include HTTP framing; these are transport activity, not accepted archive bytes",
+    "complete SHA and all member reads still required before rank inventory is accepted"
+  ],
+  "completed_new_rank_inventories": 0,
+  "numerical_teacher_ETA_seconds": null,
+  "whole_A_K_ETA_seconds": null,
+  "scientific_acceptance": false
+}

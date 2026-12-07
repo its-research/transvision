@@ -1,0 +1,52 @@
+{
+  "checked_at_utc": "2026-11-25T09:47:01.757342+00:00",
+  "remote_route": "ClearML only",
+  "observations": [
+    {
+      "id": "8e9c17edd50848d0b84a123ed41a7d79",
+      "status": "completed",
+      "last_worker": "10.100.34.27-3090:gpu4,5,6,7",
+      "last_update": "2026-11-25T09:44:35.277000+00:00",
+      "status_reason": "worker execution done",
+      "exit_lines": [
+        "Process completed successfully"
+      ]
+    },
+    {
+      "id": "6901396b16ca4365b8cc64dd1fbe3eaa",
+      "status": "in_progress",
+      "last_worker": "ubuntu26-2:gpu0,1,2,3",
+      "last_update": "2026-11-25T09:47:00.625000+00:00",
+      "status_reason": "",
+      "exit_lines": []
+    }
+  ],
+  "new_metadata_tasks": 2,
+  "new_numeric_tasks": 0,
+  "existing_tasks_restarted_or_stopped": 0,
+  "index_updated": false,
+  "production_and_oracle_registrations_unchanged": true,
+  "small_producer_receipt_and_source_manifest_full_readback": true,
+  "all322_original_files_currently_verified": false,
+  "complete46_numeric_acceptance_started": false,
+  "3090": {
+    "available_bytes": 2790352990208,
+    "filesystem": "ext4",
+    "original_directory_present": false,
+    "gpu_query_exit": 0,
+    "admitted": false,
+    "receipt_sha256": "a3ba5396e1b58c249bbdaded3edaad6e07937e39075cc2d7b319bcbfcee8e03a",
+    "receipt_bytes": 2711,
+    "worker_clock_ahead_of_clearml_observation": true
+  },
+  "2080ti": "in bootstrap; last observed Ubuntu archive/security endpoint connections pending; no space artifact yet",
+  "blockers": [
+    "A100 groups occupied by existing workloads",
+    "3090 visible cache ext4; no visible XFS or original production directory",
+    "2080ti observation still bootstrapping",
+    "Complete source322 inventory and source-bound peak capacity absent",
+    "External collector/numeric isolation adapter not connected",
+    "Known0010 numeric verifier exit139 remains unresolved"
+  ],
+  "next_action": "Read existing2080ti observation to terminal without restarting; admit an eligible four-card node only after original source/immutable isolation/storage/runtime gates pass. Preserve all existing jobs."
+}

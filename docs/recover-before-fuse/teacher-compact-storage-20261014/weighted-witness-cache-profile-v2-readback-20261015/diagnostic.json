@@ -1,0 +1,210 @@
+{
+  "status": "completed",
+  "kind": "size_weighted_retained_witness_query_cache_microbenchmark",
+  "database_sha256": "36a488223666ccdce415a3ff59e02a37d6a283d61b0871aaba80cf57ed6521d9",
+  "events_scanned": 124,
+  "audit_bytes": 688269248,
+  "candidate_records": 148075,
+  "selected_witnesses": [
+    {
+      "sha256": "219d8654e63c1b34b6574973771ddd96f205aeaee9042101e11e55106638a0a3",
+      "raw_bytes": 359197,
+      "recorded_references": 3666,
+      "size_weight": 1316816202
+    },
+    {
+      "sha256": "83d68c3dd504a2ea8834938cd3ef6c9b5d6cd24589a55418206bca6e10b0e82c",
+      "raw_bytes": 360708,
+      "recorded_references": 3249,
+      "size_weight": 1171940292
+    },
+    {
+      "sha256": "772380864544ed7a283f8307676c3b84e21349c64ec816e167a6849a369aef0f",
+      "raw_bytes": 358132,
+      "recorded_references": 928,
+      "size_weight": 332346496
+    }
+  ],
+  "request_order": "three size-weighted keys, same order repeated four times; synthetic request trace",
+  "request_count": 12,
+  "legacy_payloads_byte_equal": true,
+  "raw_SHA_and_canonical_bytes_equal": true,
+  "baseline_timings": [
+    {
+      "sha256": "219d8654e63c1b34b6574973771ddd96f205aeaee9042101e11e55106638a0a3",
+      "query_seconds": 0.010909524746239185,
+      "decompress_and_parse_seconds": 0.0022216448560357094,
+      "canonical_seconds": 0.0017433827742934227
+    },
+    {
+      "sha256": "83d68c3dd504a2ea8834938cd3ef6c9b5d6cd24589a55418206bca6e10b0e82c",
+      "query_seconds": 0.009095419198274612,
+      "decompress_and_parse_seconds": 0.002261875197291374,
+      "canonical_seconds": 0.0017703725025057793
+    },
+    {
+      "sha256": "772380864544ed7a283f8307676c3b84e21349c64ec816e167a6849a369aef0f",
+      "query_seconds": 0.008657459169626236,
+      "decompress_and_parse_seconds": 0.002226446755230427,
+      "canonical_seconds": 0.0017808591946959496
+    },
+    {
+      "sha256": "219d8654e63c1b34b6574973771ddd96f205aeaee9042101e11e55106638a0a3",
+      "query_seconds": 0.00869846437126398,
+      "decompress_and_parse_seconds": 0.0022882716730237007,
+      "canonical_seconds": 0.0017913328483700752
+    },
+    {
+      "sha256": "83d68c3dd504a2ea8834938cd3ef6c9b5d6cd24589a55418206bca6e10b0e82c",
+      "query_seconds": 0.008864135481417179,
+      "decompress_and_parse_seconds": 0.0022809114307165146,
+      "canonical_seconds": 0.001804521307349205
+    },
+    {
+      "sha256": "772380864544ed7a283f8307676c3b84e21349c64ec816e167a6849a369aef0f",
+      "query_seconds": 0.008940999396145344,
+      "decompress_and_parse_seconds": 0.002234864979982376,
+      "canonical_seconds": 0.0017755059525370598
+    },
+    {
+      "sha256": "219d8654e63c1b34b6574973771ddd96f205aeaee9042101e11e55106638a0a3",
+      "query_seconds": 0.008777288720011711,
+      "decompress_and_parse_seconds": 0.00224115327000618,
+      "canonical_seconds": 0.0017830757424235344
+    },
+    {
+      "sha256": "83d68c3dd504a2ea8834938cd3ef6c9b5d6cd24589a55418206bca6e10b0e82c",
+      "query_seconds": 0.008830124512314796,
+      "decompress_and_parse_seconds": 0.002266349270939827,
+      "canonical_seconds": 0.0017708512023091316
+    },
+    {
+      "sha256": "772380864544ed7a283f8307676c3b84e21349c64ec816e167a6849a369aef0f",
+      "query_seconds": 0.008639253675937653,
+      "decompress_and_parse_seconds": 0.002211734652519226,
+      "canonical_seconds": 0.0018026698380708694
+    },
+    {
+      "sha256": "219d8654e63c1b34b6574973771ddd96f205aeaee9042101e11e55106638a0a3",
+      "query_seconds": 0.008710358291864395,
+      "decompress_and_parse_seconds": 0.0022330954670906067,
+      "canonical_seconds": 0.0017604632303118706
+    },
+    {
+      "sha256": "83d68c3dd504a2ea8834938cd3ef6c9b5d6cd24589a55418206bca6e10b0e82c",
+      "query_seconds": 0.01212342455983162,
+      "decompress_and_parse_seconds": 0.0022978400811553,
+      "canonical_seconds": 0.0017682816833257675
+    },
+    {
+      "sha256": "772380864544ed7a283f8307676c3b84e21349c64ec816e167a6849a369aef0f",
+      "query_seconds": 0.008752509951591492,
+      "decompress_and_parse_seconds": 0.0022584330290555954,
+      "canonical_seconds": 0.0017629684880375862
+    }
+  ],
+  "cache_timings": [
+    {
+      "sha256": "219d8654e63c1b34b6574973771ddd96f205aeaee9042101e11e55106638a0a3",
+      "query_seconds": 0.010920421220362186,
+      "decompress_and_parse_seconds": 0.002275531180202961,
+      "canonical_seconds": 0.0017283735796809196
+    },
+    {
+      "sha256": "83d68c3dd504a2ea8834938cd3ef6c9b5d6cd24589a55418206bca6e10b0e82c",
+      "query_seconds": 0.008703410625457764,
+      "decompress_and_parse_seconds": 0.002237703651189804,
+      "canonical_seconds": 0.0017244881018996239
+    },
+    {
+      "sha256": "772380864544ed7a283f8307676c3b84e21349c64ec816e167a6849a369aef0f",
+      "query_seconds": 0.008621138520538807,
+      "decompress_and_parse_seconds": 0.0022378116846084595,
+      "canonical_seconds": 0.0017090113833546638
+    },
+    {
+      "sha256": "219d8654e63c1b34b6574973771ddd96f205aeaee9042101e11e55106638a0a3",
+      "query_seconds": 2.48076394200325e-05,
+      "decompress_and_parse_seconds": 0.002211727201938629,
+      "canonical_seconds": 0.0017336336895823479
+    },
+    {
+      "sha256": "83d68c3dd504a2ea8834938cd3ef6c9b5d6cd24589a55418206bca6e10b0e82c",
+      "query_seconds": 2.1457672119140625e-05,
+      "decompress_and_parse_seconds": 0.002235112711787224,
+      "canonical_seconds": 0.001745796762406826
+    },
+    {
+      "sha256": "772380864544ed7a283f8307676c3b84e21349c64ec816e167a6849a369aef0f",
+      "query_seconds": 2.2098422050476074e-05,
+      "decompress_and_parse_seconds": 0.0022000614553689957,
+      "canonical_seconds": 0.0017196452245116234
+    },
+    {
+      "sha256": "219d8654e63c1b34b6574973771ddd96f205aeaee9042101e11e55106638a0a3",
+      "query_seconds": 2.1647661924362183e-05,
+      "decompress_and_parse_seconds": 0.0022545550018548965,
+      "canonical_seconds": 0.0017370982095599174
+    },
+    {
+      "sha256": "83d68c3dd504a2ea8834938cd3ef6c9b5d6cd24589a55418206bca6e10b0e82c",
+      "query_seconds": 2.057477831840515e-05,
+      "decompress_and_parse_seconds": 0.002213679254055023,
+      "canonical_seconds": 0.0017529875040054321
+    },
+    {
+      "sha256": "772380864544ed7a283f8307676c3b84e21349c64ec816e167a6849a369aef0f",
+      "query_seconds": 2.015475183725357e-05,
+      "decompress_and_parse_seconds": 0.002201792784035206,
+      "canonical_seconds": 0.0017092265188694
+    },
+    {
+      "sha256": "219d8654e63c1b34b6574973771ddd96f205aeaee9042101e11e55106638a0a3",
+      "query_seconds": 1.953262835741043e-05,
+      "decompress_and_parse_seconds": 0.0022171596065163612,
+      "canonical_seconds": 0.001733735203742981
+    },
+    {
+      "sha256": "83d68c3dd504a2ea8834938cd3ef6c9b5d6cd24589a55418206bca6e10b0e82c",
+      "query_seconds": 1.9478611648082733e-05,
+      "decompress_and_parse_seconds": 0.00222853384912014,
+      "canonical_seconds": 0.0017271889373660088
+    },
+    {
+      "sha256": "772380864544ed7a283f8307676c3b84e21349c64ec816e167a6849a369aef0f",
+      "query_seconds": 1.9649043679237366e-05,
+      "decompress_and_parse_seconds": 0.002200830727815628,
+      "canonical_seconds": 0.0017355456948280334
+    }
+  ],
+  "cache_info": {
+    "hits": 9,
+    "misses": 3,
+    "payload_bytes": 539279,
+    "peak_payload_bytes": 539279,
+    "entries": 3,
+    "max_cache_bytes": 67108864,
+    "max_cache_entries": 1024
+  },
+  "Linux_synthetic_controls_passed": 6,
+  "whole_oracle_speedup_established": false,
+  "actual_oracle_access_trace_measured": false,
+  "full_teacher_target_acceptance": false,
+  "failed_numeric_attempt_retried": false,
+  "scientific_acceptance": false,
+  "memory_peak_bytes": 150765568,
+  "CPU_affinity": [
+    2
+  ],
+  "RAM_bytes": 2147483648,
+  "swap_bytes": 0,
+  "CUDA_disabled": true,
+  "network_disabled": true,
+  "source_pins": {
+    "tools/event_track_v2x/compact_teacher_reader.py": "56d315746ef08186622898e7bf19723951a87b73c89cfcb1c1f6719cbdf84b10",
+    "tools/event_track_v2x/compact_teacher_cached_reader_candidate.py": "cc3938b81c2468bf44d3e600c3b8fc083eb7f56aaa22a43d97247996817f3466",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/check_cached_teacher_reader_candidate.py": "3364830786edfe64faeeb8b1eda23b6adaaaa81202538f0a833fd52d9ec2d35d",
+    "job.py": "f58fefea818c867dabb6d4f4f8e6cac64b65ff646aaabcec7da78e330b470176",
+    "supervisor.py": "07f912803cd6fb2165ef24e63b2011da044b6609fe4b05ae501f42f73122b7d1"
+  }
+}

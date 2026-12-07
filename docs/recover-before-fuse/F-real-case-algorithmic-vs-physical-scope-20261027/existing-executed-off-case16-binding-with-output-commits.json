@@ -1,0 +1,311 @@
+{
+  "at": "2026-10-27T11:58:04.701958+08:00",
+  "seed": 3407,
+  "sequence": "0001",
+  "event": 16,
+  "component": 60,
+  "main_task": "daaefc04aa844cb3984f7b1237bc8c23",
+  "off_task": "7cd0fdee614e4c92965438a159280d61",
+  "off_task_historical_terminal": "failed_preserved",
+  "off_archive": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-3407-failed-output-readback-20261011/replay-rank1.tar.gz",
+    "bytes": 62322510,
+    "sha256": "e680b5b1517d28a3adb77614dfd86918011fdad51e7f7ea81e41748747b37a56",
+    "members": [
+      {
+        "member": "rank-1/0001/audit.jsonl",
+        "bytes": 14224423,
+        "sha256": "7421bf59d0ff9521d435f34bdf9a5985bb9cc9aacc20b5f84f92516d8b37ed32"
+      },
+      {
+        "member": "rank-1/0001/predictions.jsonl",
+        "bytes": 36032207,
+        "sha256": "94b19a1a2f913f4476a1af66fbace7738fcbd78173f6d3ca121b1d4909b2f042"
+      },
+      {
+        "member": "rank-1/0001/sequence-0.sqlite",
+        "bytes": 202440704,
+        "sha256": "7dd42a21607def3753f2d39df3de7a14e7fdf0062f48c86f0b24307858f335e7"
+      },
+      {
+        "member": "rank-1/0001/plan.json",
+        "bytes": 18659,
+        "sha256": "efbd7ea14dbf945b1fb335902a3a7fe58c944688afa50092236bde1cfcb21839"
+      }
+    ]
+  },
+  "existing_independent_prefix_checks_reused": {
+    "fresh-state-prefix-summary.json": {
+      "rank": 1,
+      "status": "passed",
+      "result": {
+        "sequence": "0001",
+        "database_sha256": "7dd42a21607def3753f2d39df3de7a14e7fdf0062f48c86f0b24307858f335e7",
+        "states": 26545,
+        "events": 114,
+        "predictions": 18047,
+        "max_abs_error": 1.2278178473934531e-11,
+        "atol": 1e-08,
+        "rtol": 1e-08,
+        "stored_states_and_chosen_outputs_checked": true,
+        "identity_search_and_partition_bound_acceptance": false,
+        "paper_performance_complete": false
+      },
+      "database_sha256": "7dd42a21607def3753f2d39df3de7a14e7fdf0062f48c86f0b24307858f335e7",
+      "oracle_sha256": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58"
+    },
+    "restricted-structure-prefix-summary.json": {
+      "rank": 1,
+      "status": "passed",
+      "result": {
+        "kind": "rbf_independent_recovery_off_history_restricted_structure_mass_v1",
+        "database_sha256": "7dd42a21607def3753f2d39df3de7a14e7fdf0062f48c86f0b24307858f335e7",
+        "sequence_id": "0001",
+        "events": 114,
+        "component_event_snapshots": 1033,
+        "predecessor_clauses": 1026,
+        "historical_restrictions_derived_from_immutable_commits": true,
+        "raw_edge_component_membership_and_merge_lineage_verified": true,
+        "all_live_handles_within_previous_active_union_output_root_classes": true,
+        "restricted_support_cut_coverage_verified": true,
+        "independent_restricted_support_coverage_verified": true,
+        "restricted_residual_mass_arithmetic_verified": true,
+        "original_risk_bounds_conservative_unit_bounds": true,
+        "max_abs_arithmetic_error": 2.2737367544323206e-13,
+        "atol": 1e-08,
+        "rtol": 1e-08,
+        "original_support_coverage_claimed": false,
+        "formal_interval_certificate": false,
+        "conditional_action_search_verified": false,
+        "fresh_branch_states_verified": false,
+        "complete_online_method_accepted": false,
+        "paper_performance_complete": false,
+        "elapsed_seconds": 4.846842333674431
+      },
+      "oracle_sha256": "b479a68567d2f497de819adf9e4d9e1c69742b540909b93f2cf942b91a756e67",
+      "scope": "failed first-sequence prefix only"
+    },
+    "restricted-action-prefix-summary.json": {
+      "rank": 1,
+      "status": "passed",
+      "result": {
+        "kind": "rbf_independent_recovery_off_restricted_action_search_v1",
+        "database_sha256": "7dd42a21607def3753f2d39df3de7a14e7fdf0062f48c86f0b24307858f335e7",
+        "events": 114,
+        "component_decisions": 1033,
+        "shared_action_search_steps": 0,
+        "restricted_action_search_or_capacity_fallback_verified": true,
+        "all_selected_actions_raw_support_and_historical_restriction_legal": true,
+        "capacity_undecided_component_decisions": 0,
+        "capacity_undecided_counted_as_optimal": false,
+        "complete_component_searches": 1033,
+        "incomplete_component_searches": 0,
+        "actions_outside_current_active_classes": 0,
+        "max_abs_arithmetic_error": 0.0,
+        "unrestricted_model_regret_accepted": false,
+        "fresh_selected_state_numeric_admission": false,
+        "complete_online_method_accepted": false,
+        "paper_performance_complete": false,
+        "atol": 1e-08,
+        "rtol": 1e-08,
+        "elapsed_seconds": 3.4671972920186818
+      },
+      "oracle_sha256": "0863e11472b5345ccc57c41cb9cb7a189c7e4e349b67c9c3460b720368778a02",
+      "scope": "failed first-sequence prefix only"
+    }
+  },
+  "provenance_sources": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-3407-failed-output-readback-20261011/registered-byte-readback.json",
+      "bytes": 1362,
+      "sha256": "4d98cf6b75bd36f8505abe411505d9f6d1ca3156ef860118b24dcf1a8bc2c23e"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-3407-failed-output-readback-20261011/fresh-state-prefix-summary.json",
+      "bytes": 3097,
+      "sha256": "4430d05b2058395c59361448177f8c2b6763dd01dca1fe1cfd8a6c1f1d3267ee"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-3407-failed-output-readback-20261011/restricted-structure-prefix-summary.json",
+      "bytes": 6053,
+      "sha256": "ce387836a8ca1f3bb79a2fede5f17ba50021df7b185f6daf3ee2b17d44aed6af"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-3407-failed-output-readback-20261011/restricted-action-prefix-summary.json",
+      "bytes": 5172,
+      "sha256": "d9fe8abfe4afdf8bb5806a5edc621e4678221948bf0f2493d6dbc74a3f07b28f"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-3407-failed-output-readback-20261011/main-off-plan-source-comparison.json",
+      "bytes": 5466,
+      "sha256": "aacc2198f6ef1cff13925c28aea8816474441104151e0666bd8ff5bed0945d96"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-3407-failed-output-readback-20261011/scorer-binding-digest-reconciliation.json",
+      "bytes": 2678,
+      "sha256": "969afc89b37dbdde421e7772164ce443790dae897ac0815e34dcad697681d9d8"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-3407-failed-output-readback-20261011/cache-binding-digest-reconciliation.json",
+      "bytes": 1637,
+      "sha256": "ae8e6df3d52d344d8ea9d7a269edc0edab3bf210dbe2cc2a4bb09ffb25423d6c"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-3407-failed-output-readback-20261011/archived-plan-and-schedule-binding.json",
+      "bytes": 1627,
+      "sha256": "a7e3b25fc4a3bd65ba041a5cdd00941ae67a6e9b228a2b7234ec421e273838e3"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-3407-failed-output-readback-20261011/sealed-event-audit-chains.json",
+      "bytes": 2854,
+      "sha256": "a14d643167fe5380945b439d6189c1b5afdcc35e4ffec5c54e85c8989cef38b4"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/recovery-off-3407-failed-output-readback-20261011/sealed-prefix-GT-geometric-comparison.json",
+      "bytes": 1486686,
+      "sha256": "2875608ca81c5244d3f84d6a253a295bbd88beb3e5dfd986c715b6aba8545050"
+    }
+  ],
+  "pairing_report": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/F-real-prefix-main-off-decision-pairing-20261020.json",
+    "sha256": "317e0d4162829fcb26871ca12c948fb190776c2a0ba734af5ccdbe8aa741dcd3"
+  },
+  "fixed_main_witness": {
+    "path": "/Volumes/Data/test/recover-before-fuse/seed3407-protocol-eligible-witness-0001-16-20261025/independent-frontier-to-output-witness.json",
+    "sha256": "14bfc97c6bbab52977ad9b50d3a5030154d86d3840727620faa905283c909022"
+  },
+  "actual_executed_prefix_pair_bound": true,
+  "actual_event_pair": {
+    "sequence": "0001",
+    "event_ordinal": 16,
+    "component": 60,
+    "event_id": "original-paired-train-v1:0001:000227",
+    "main_audit_sha256": "d22278142a17a75a17aa25a9e4d4200a8c8ecb92586da61e8c51e8e504b37453",
+    "off_audit_sha256": "0246c701c629b45f176f6a6c3630bba11953b376513be709b6ef6063b2104fdd",
+    "event_prediction_bytes_equal": false,
+    "component_output_class_equal": false,
+    "decision_indices_equal": true,
+    "active_class_hashes_equal": false,
+    "main_decision": {
+      "action_materialization_prefixes": 0,
+      "action_materialization_steps": 243,
+      "action_search_complete": true,
+      "action_search_steps": 0,
+      "action_space": "all_supported_legal_histories",
+      "conditional_risk": 0.022153854870829187,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": false,
+      "loss": "mean_identity_root_Hamming",
+      "numeric_certificate": false,
+      "optimization_gap": 0.0,
+      "relaxed_bayes_lower": 0.022153854870829187,
+      "risk_bound": 1.0,
+      "selected_outside_active": false
+    },
+    "off_decision": {
+      "action_materialization_prefixes": 0,
+      "action_materialization_steps": 243,
+      "action_search_complete": true,
+      "action_search_steps": 0,
+      "action_space": "legal_extensions_of_previous_retained_and_output_classes",
+      "conditional_risk": 1.0565172833759067e-06,
+      "decision_rule": "conditional_Hamming",
+      "empty_loss_scope": false,
+      "loss": "mean_identity_root_Hamming",
+      "numeric_certificate": false,
+      "optimization_gap": 0.0,
+      "original_model_regret_upper": 1.0,
+      "original_model_risk_certified": false,
+      "relaxed_bayes_lower": 1.0565172833759067e-06,
+      "risk_bound": 1.0,
+      "risk_scope": "conditional_on_irreversibly_pruned_support",
+      "selected_outside_active": false,
+      "support_sha256": "2e5bfc7c7b27ddb55da9626cfef5374c6dd7d36d49385a9807141f59e398fc29"
+    }
+  },
+  "off_event_raw_line_sha256": "64684b76c854cfa14bdbfe84201ed6d07f044f8d2e04fb5e51369b297ce43106",
+  "off_event_without_line_terminator_sha256": "0246c701c629b45f176f6a6c3630bba11953b376513be709b6ef6063b2104fdd",
+  "actual_prediction_commits": {
+    "main": "a02fdf138627f455331efdd4a6dcafdb9cd22a95785b22c978c5b6c00aba7217",
+    "off": "3bc95ab959401aed203e2a1f90fd790aa1a2b8d603896772224a899fa2e32f27",
+    "same_frame_and_decision_time": true,
+    "each_commit_bound_to_its_audit": true,
+    "outputs_differ": true,
+    "main_prediction_path": "/Volumes/Data/test/recover-before-fuse/seed3407-protocol-eligible-witness-0001-16-20261025/event16-prediction.json",
+    "main_prediction_file_sha256": "2349208fb9d5245b38d5af81406bdfa086b2269cf0b350dd9641ebd08736cdeb",
+    "off_prediction_raw_line_sha256": "ff0701326929b6c5cbab8af5e789a18f8ce6d2cdc9122f8335df726985b4365a"
+  },
+  "existing_actual_prefix_geometric_diagnostic": {
+    "event": 16,
+    "frame": "000227",
+    "members_sha256": {
+      "GT": "c2113b5a3d3c418dfc8272771cee78e9523fb5ff4e574fe3686155bb1e6faf85",
+      "lidar": "7363f133be1ae91a7e7c8fa24bad4f70243d4157f1e3a3120b289c69ca766a9a",
+      "world": "fb1e8ffc3764d973e7690e99c7faf67da1d878ba23e33d69c80382600d9aa04a"
+    },
+    "main": {
+      "matched": 3,
+      "unmatched_predictions": 16,
+      "unmatched_GT": 3,
+      "matches": [
+        {
+          "prediction_id": "0001:3bf6bd0971dd636c85fa5cd7",
+          "GT_id": "002876",
+          "distance_m": 1.3882081468761378
+        },
+        {
+          "prediction_id": "0001:df397321407c93007253f57b",
+          "GT_id": "002872",
+          "distance_m": 0.6735448551682488
+        },
+        {
+          "prediction_id": "0001:fac3e8afc5c340d017d017b2",
+          "GT_id": "002875",
+          "distance_m": 0.016010396131262337
+        }
+      ]
+    },
+    "off": {
+      "matched": 3,
+      "unmatched_predictions": 17,
+      "unmatched_GT": 3,
+      "matches": [
+        {
+          "prediction_id": "0001:018a4e30040d0ebef3fe5117",
+          "GT_id": "002872",
+          "distance_m": 0.6394546651706086
+        },
+        {
+          "prediction_id": "0001:3bf6bd0971dd636c85fa5cd7",
+          "GT_id": "002876",
+          "distance_m": 1.3663492329239004
+        },
+        {
+          "prediction_id": "0001:fac3e8afc5c340d017d017b2",
+          "GT_id": "002875",
+          "distance_m": 0.016010396131262337
+        }
+      ]
+    }
+  },
+  "separate_same_state_saved_fallback_control": {
+    "path": "/Volumes/Data/test/recover-before-fuse/seed3407-protocol-eligible-witness-0001-16-20261025/complete-limited-case-evidence-index.json",
+    "sha256": "a9730b6662438ac1b1bf30fbe221a28633306d7c4ecac303a26137a7a8b82102",
+    "actual_off_prefix_is_this_control": false
+  },
+  "scope": "Fixed supplied-train case bound to previously executed, independently checked 114-event recovery-off prefix; no new replay or numeric checking.",
+  "limitations": [
+    "Actual off uses a different historically restricted support; conditional risks are not same-support risk comparisons.",
+    "Actual main/off trajectories do not isolate the immediate saved-branch intervention.",
+    "Single-frame geometric matching is not official FP/FN or physical identity correctness.",
+    "Failed off cohort remains incomplete; this binding does not accept full recovery-off or full F."
+  ],
+  "new_numeric_oracle_executed": false,
+  "new_GT_matching": false,
+  "journal_recovered": false,
+  "same_resource_comparison_accepted": false,
+  "recovery_advantage_proven": false,
+  "full_F_accepted": false,
+  "full_A_K_accepted": false,
+  "teacher_modified": false
+}

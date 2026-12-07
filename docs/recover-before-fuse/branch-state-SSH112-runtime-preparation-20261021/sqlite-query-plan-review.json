@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-10-21T16:08:41.821929+00:00",
+  "host": "SSH112",
+  "sqlite_version": "3.45.1",
+  "database": "capacity-readonly/reference.sqlite",
+  "read_only_immutable": true,
+  "query_plans": {
+    "late_chain": "Primary-key chain traversal; USE TEMP B-TREE FOR ORDER BY",
+    "window_order": "observation_time index; USE TEMP B-TREE FOR ORDER BY",
+    "potential_order": "sqlite_autoindex_potentials_1; no temporary B-tree reported"
+  },
+  "scope": "EXPLAIN only, existing reference schema; does not prove candidate execution frequency, temp bytes, or peak memory",
+  "candidate_runtime_plan_requires_recheck": true,
+  "temporary_disk_bound_proven": false,
+  "scientific_recomputation_executed": false,
+  "workload_admitted": false
+}

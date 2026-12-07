@@ -1,0 +1,60 @@
+{
+  "kind": "current_execution_gate_readonly_audit",
+  "at": "2026-11-01T11:23:52.183006+08:00",
+  "teacher_task_id": "18abed2123c14d63ac411ec7ea6ba611",
+  "teacher_status": "in_progress",
+  "teacher_registered_complete_quartets": [
+    "0004",
+    "0010",
+    "0016",
+    "0018",
+    "0022",
+    "0023",
+    "0025",
+    "0030"
+  ],
+  "A100_workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "last_activity_time": "2026-11-01T03:23:25.645890+00:00",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 82,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 331994000
+      },
+      "queue": {
+        "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+        "name": "GPU8-A100",
+        "next_task": {
+          "id": "fdd46a65496440d592918546c23cd2c3",
+          "name": "ebike-fisheye-det-960-non-matmul-20261027"
+        },
+        "num_tasks": 1
+      }
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_activity_time": "2026-11-01T03:23:45.292705+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_activity_time": "2026-11-01T03:23:34.009139+00:00",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 90,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 420197000
+      },
+      "queue": {
+        "id": "9350f33af13a448da8339eb7bea52fdf",
+        "name": "GPU4-A100",
+        "num_tasks": 0
+      }
+    }
+  ],
+  "actual_retry_or_transfer_authority_received": false,
+  "automatic_retry_or_dispatch_performed": false,
+  "current_full_sequence_acceptance_changed": false,
+  "goal_complete": false
+}

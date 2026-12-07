@@ -1,0 +1,496 @@
+{
+  "jobs": [
+    {
+      "seed": 2027,
+      "task_id": "bb9fb313fca94978973795cb3fd327e0",
+      "semantic_forest_identity": "c0edf3b1ef61d376a778cac76c2a03b59e11610ffdfe890b0283a630b27ecb3c",
+      "recipe_sha256": "470f3b3c8aad30fd5363ceb87259b8d7c92e739d62aeb2c13bd79545af282f33",
+      "plan": {
+        "CPU_capacity_candidate_admission": {
+          "actual_prefix_action_admission_sha256": "85dbfe73b75956e29809aeb0c6d793bb80a8e12c1eeefac0328541ddb833686e",
+          "artifacts": {
+            "diagnostic-prefix-output": {
+              "bytes": 101640043,
+              "sha256": "ccb6f7f08028c81f801b77d58dc9e0cf3e16523d9fc7ce7e843690d4a9b367ab"
+            },
+            "diagnostic-result": {
+              "bytes": 8878,
+              "sha256": "bf6e868c63c7f10d54cbc4ce8d849fdc1717e9a8e8ab7106dffb260bf6227795"
+            },
+            "original-first86-events": {
+              "bytes": 38497,
+              "sha256": "71d51fe41992bfc93896ef031ebe7057a3134f21dab55dcb379c5c205702b91c"
+            }
+          },
+          "capacity_undecided_event_committed": true,
+          "first85_original_prediction_bytes_identical": true,
+          "full_cohort_admitted": false,
+          "independent_readback_sha256": "06b0353d78c84b4ee53ac548fdb5e14351b42325b66cd4063f26008a5e36bcf6",
+          "independent_receipt_sha256": "e7d0c6c7393cbbcea4ec0bc6a13c76210f4c7e14c82d61ec9fb9147fb76e8fc6",
+          "task_id": "f56a45ca2aad46bd90d6e8a1270c09d5"
+        },
+        "artifact_files_host": "http://10.100.34.118:8081",
+        "bootstrap_sha256": "e363579c19831420b9782eb7aef4d96e50f3ab303239942ed78923ee481929dd",
+        "cache_archive": {
+          "bytes": 2998909715,
+          "key": "cache-v2",
+          "sha256": "59793528a4db4b92f3b7f646596ea6253732717f4231374acd90c532c0a1d8f1",
+          "task": "0c939db517b24128b8b442c425bdb39e"
+        },
+        "cache_manifest": {
+          "bytes": 6580499,
+          "key": "manifest",
+          "sha256": "2c0616ca9c29f50a8936373aa42753c0f69add2d844198190af8d5e9b9a2b968",
+          "task": "0c939db517b24128b8b442c425bdb39e"
+        },
+        "causal_recovery_admission_sha256": "817c8abdfb13021dc9a8ceca494f592b4673c32252fcd0eea48db5f174fce62f",
+        "checkpoint": {
+          "task": "54aef710691044e092d4372366758665",
+          "key": "checkpoint",
+          "sha256": "d8e0232501883401c70e66b3742ea1a1630f1405ed6faa28e800afbdabe84a3c",
+          "bytes": 6391
+        },
+        "configuration": {
+          "allocation": "bound",
+          "backend": "exclusive_root_partition_regions_v1",
+          "history_features": true,
+          "limits": {
+            "coverage_admission_version": 1,
+            "frontier_completions_per_component": 1,
+            "max_components": 4096,
+            "max_decision_nodes": 4096,
+            "max_events": 100000,
+            "max_member_rows": 1000000,
+            "max_new_observations": 256,
+            "max_observations": 100000,
+            "max_prefix_nodes": 500000,
+            "max_total_cache_entries": 8192,
+            "max_total_frontier": 65536,
+            "max_total_prefix_nodes": 1000000,
+            "prefix_cache_entries": 4096,
+            "residual_partition_version": 1,
+            "sqlite_cache_kib": 8192
+          },
+          "method": "rbf",
+          "state": {
+            "action_budget": 256,
+            "action_frontier": 4096,
+            "active_limit": 4,
+            "birth_score": 0.3,
+            "candidate_protocol": "rbf-all-class-top64-v1",
+            "ci_weight": 0.5,
+            "component_mode": false,
+            "decision_mode": "all-legal-hamming",
+            "expansion_budget": 256,
+            "gate_distance_m": 8.0,
+            "max_age_us": 2000000,
+            "max_commits": 64,
+            "max_component_nodes": 128,
+            "max_components": 2048,
+            "max_discovered": 65536,
+            "max_frontier": 4096,
+            "max_model_regret": 1.0,
+            "max_nodes": 128,
+            "max_parent_gap_us": 2000000,
+            "max_replay_operations": 65536,
+            "max_total_discovered": 262144,
+            "max_total_frontier": 65536,
+            "paper_action_budget": 4096,
+            "paper_action_frontier": 8192,
+            "parent_limit": 8,
+            "potential_context": "auto",
+            "process_noise": 0.1,
+            "prune_score": 0.05,
+            "survival_per_second": 0.95,
+            "window_us": 2000000
+          }
+        },
+        "dispatcher_sha256": "0197c5e44396fc01e936576f53591fdccd764f6ef02d127837eba72cb7cc3f0c",
+        "events": {
+          "bytes": 3308460,
+          "key": "events-seed2027",
+          "sha256": "3440542d0fb6b7c52a6b97a886a888ab5acca73ab1b73a37139e1c49b37c6c25",
+          "task": "cd523627a8684f00b616ea789655f2e1"
+        },
+        "exclusive_patches": {
+          "transvision/models/event_track_v2x/exclusive_completion_tracking.py": "cbecce4fbdf3a17b0d042b60d7c0f64016236be95a6dad467f55816ea5696038",
+          "transvision/models/event_track_v2x/exclusive_paper_runtime.py": "a0512672665a726e059fe8d6b0cfce4505ec40b381184267b664a6f9110b463c",
+          "transvision/models/event_track_v2x/residual_frontier.py": "2889adf162f8b4ee98d336355fbebc578b9f755aba099418d2919de907c6279d"
+        },
+        "exclusive_source_freeze_sha256": "74240a795eb23d5eb292ab564d82a56cb90dfcc23a533dff23838b9eda4da8f6",
+        "formal_interval_certificate": false,
+        "forward_full_byte_and_coverage_admission_sha256": "8b148dadbd787b9e23635dde1ac6c8cb5620194a492c41ee3312d8015fdd123e",
+        "forward_outputs": [
+          {
+            "task": "bf3b8ec5d5d34e8991a1dc2719a95472",
+            "key": "predictions-rank0",
+            "bytes": 26415597,
+            "sha256": "3052479c7896e795ebe2782fa2ea0bdf85c55dd725a3994e495a7f418ba1167b"
+          },
+          {
+            "task": "bf3b8ec5d5d34e8991a1dc2719a95472",
+            "key": "predictions-rank1",
+            "bytes": 22698147,
+            "sha256": "65d54b9fd038d9a380163a44d7903aba9f21cbbcfdd53fb717170744f4c37b29"
+          },
+          {
+            "task": "bf3b8ec5d5d34e8991a1dc2719a95472",
+            "key": "predictions-rank2",
+            "bytes": 22502701,
+            "sha256": "cdf1acc96cb82b3382b57e5f7445a457a567d52d6a7cd4f0c3fb59e9d1a955b9"
+          },
+          {
+            "task": "bf3b8ec5d5d34e8991a1dc2719a95472",
+            "key": "predictions-rank3",
+            "bytes": 19908859,
+            "sha256": "4efc3eabafd2e92ed6c174e76a3cccc1dd20de4a925be4071d6ef1ed5896455c"
+          }
+        ],
+        "full_cache_numeric_causal_candidate_admission_sha256": "9334e364c50c72b62a5c26b2e5ea151faebc6780b8f427bbad8cda3ebd10faa4",
+        "method": "rbf",
+        "numeric_reference_admission_sha256": "93e7e3849dfdce2814c9a22510575dade16efd7a2fd5c6569f5074f0e3550816",
+        "paper_performance_complete": false,
+        "parent_bootstrap_sha256": "41343fb93948654b52f24a768d2e81642d2adcbd6b49871cbe52531c2c61d2fe",
+        "scope": "distinct final-refit weights, full original paired train, same exclusive kernel/configuration; raw candidate before full independent forest admission",
+        "scoring_atol": 0.0001,
+        "scoring_rtol": 0.0001,
+        "seed": 2027,
+        "source": {
+          "bytes": 445539,
+          "key": "source",
+          "sha256": "038fa8118c9540d91073fbb8bf594fb6abefe8347f13bb69dfb006d27fcfda03",
+          "task": "49176387d324412a9ce9aa7799334f50"
+        },
+        "source_and_events_cloud_admission_sha256": "065eec4d97eabf62c02e10c628dd826d0052b9dfb9c27976622719f91ae594f9",
+        "source_replacements": {
+          "transvision/models/event_track_v2x/paper_decision.py": {
+            "before_sha256": "fb3ff447b788d98443cf6774c3bc6fcf8905f440f4381632fa3a13802068e837",
+            "sha256": "3b9ceb5767b83adb385842f798bc0cbdb9dbf4d8b08e376b8c226d27aaa8707e"
+          },
+          "transvision/models/event_track_v2x/persistent_component_tracking.py": {
+            "before_sha256": "33b4e0f7ac1bf4f6a1ea43b9c907dcf90e57f9075edc849e74beb31542e6651a",
+            "sha256": "5d39ae1578d7331968a4bf3ed60062135946d8f89975f1651ff7528454e8b5b1"
+          },
+          "transvision/models/event_track_v2x/persistent_forest.py": {
+            "before_sha256": "9fb361e1748cc56cabf32f9673b967d737c41def5e0bc70619ee36d08fceba1a",
+            "sha256": "c18a7cc808af096869748df2e947d3f7cf6599743054b63d65610d12460c002d"
+          }
+        },
+        "strict_interface_admission_sha256": "9f1cf97e31ce54182e094c157d3e348b92d0df491b8610997c44f91427106b48",
+        "weights_archive": {
+          "task": "54aef710691044e092d4372366758665",
+          "key": "identity-training",
+          "sha256": "6b5b2a0dd7131a9e3ba71b822ac2854530b7a40cf784cf9e333b077db4d40d6b",
+          "bytes": 965863
+        },
+        "world_size": 8,
+        "final_refit_training_byte_admission_sha256": "077e7519cfa1464eff1f3b67d40c3835f7ac4a43b52011d5c6a84d6e030f1720",
+        "final_refit_NN_numeric_completion_sha256": "7848d6f477cbd805823a085eabfb3aec9ee288a970729ead7fbd483f60aa7e55",
+        "final_refit_model_sha256": "026e46047d8c92d2fccbbcc9017ba362f7047cbe40b88ec85b91a9ac15d113b6",
+        "original_nested_model_sha256": "1a904b316a0a3d8d16b22aab0463813b0df2396928b71646215a491dd625d35d",
+        "full_forest_independently_accepted": false,
+        "learned_Stage2_complete": false
+      },
+      "queue": "GPU8-V100",
+      "bindings": [
+        [
+          "10.100.34.26",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      ],
+      "eligible_workers": [
+        "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7"
+      ],
+      "fleet": {
+        "checked_at_utc": "2026-10-03T21:39:00.188496+00:00",
+        "physical_non_L40_GPUs": 40,
+        "physical_worker_task_bound_GPUs": 16,
+        "physical_unbound_GPUs": 24,
+        "worker_binding_is_not_utilization_measurement": true,
+        "pipeline_task_live_statuses": {},
+        "finished_task_reservations_released": true,
+        "assigned_worker_uses_actual_card_binding": true,
+        "workers": [
+          {
+            "id": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+            "ip": "10.100.34.27",
+            "task_id": null,
+            "queues": [
+              "f599c282a8a848d1a0c8d47519a679c3"
+            ],
+            "last_activity_time": "2026-10-03 21:38:54.814217+00:00"
+          },
+          {
+            "id": "10.100.34.27-3090:gpu0,1,2,3",
+            "ip": "10.100.34.27",
+            "task_id": null,
+            "queues": [
+              "a42b106a00ce4ac09a42454df7541e89"
+            ],
+            "last_activity_time": "2026-10-03 21:38:44.222008+00:00"
+          },
+          {
+            "id": "10.100.34.26-V100:gpu4,5,6,7",
+            "ip": "10.100.34.26",
+            "task_id": null,
+            "queues": [
+              "3925e906ce484620a941e6ccedc4bdbd"
+            ],
+            "last_activity_time": "2026-10-03 21:38:53.244897+00:00"
+          },
+          {
+            "id": "10.100.34.27-3090:gpu4,5,6,7",
+            "ip": "10.100.34.27",
+            "task_id": "8498ec7c6bdf40558e9d64c985a09c10",
+            "queues": [
+              "a42b106a00ce4ac09a42454df7541e89"
+            ],
+            "last_activity_time": "2026-10-03 21:38:59.872065+00:00"
+          },
+          {
+            "id": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+            "ip": "10.100.34.26",
+            "task_id": null,
+            "queues": [
+              "afc10238648c40808d68ea5b52c20c2a"
+            ],
+            "last_activity_time": "2026-10-03 21:38:36.379982+00:00"
+          },
+          {
+            "id": "10.100.35.121-L40S:gpu0,1,2",
+            "ip": "10.100.35.121",
+            "task_id": null,
+            "queues": [
+              "8d0f8b54037249eeb0f1cc70cbfe73ab"
+            ],
+            "last_activity_time": "2026-10-03 21:38:44.534666+00:00"
+          },
+          {
+            "id": "10.100.34.130-5090:gpu0,1,2,3",
+            "ip": "10.100.34.130",
+            "task_id": null,
+            "queues": [
+              "5a84454c072349069e7b61af38637c6d"
+            ],
+            "last_activity_time": "2026-10-03 21:38:47.137654+00:00"
+          },
+          {
+            "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+            "ip": "10.100.34.18",
+            "task_id": null,
+            "queues": [
+              "b4848a934ecc4aa6b48a80e6fc8ec602"
+            ],
+            "last_activity_time": "2026-10-03 21:38:36.741403+00:00"
+          },
+          {
+            "id": "ubuntu26-2:gpu0,1,2,3",
+            "ip": "10.100.34.212",
+            "task_id": "e7fb605d869b4362b558f35b40ff9c2b",
+            "queues": [
+              "fba9d89ec29e485a9f35df12dd7639ad"
+            ],
+            "last_activity_time": "2026-10-03 21:38:30.930424+00:00"
+          },
+          {
+            "id": "10.100.34.18-A100:gpu0,1,2,3",
+            "ip": "10.100.34.18",
+            "task_id": null,
+            "queues": [
+              "9350f33af13a448da8339eb7bea52fdf"
+            ],
+            "last_activity_time": "2026-10-03 21:38:30.372924+00:00"
+          },
+          {
+            "id": "clearml-services",
+            "ip": "172.18.0.9",
+            "task_id": null,
+            "queues": [
+              "85707f0acbd04a4d95b49202474866b3"
+            ],
+            "last_activity_time": "2026-10-03 21:38:56.453506+00:00"
+          },
+          {
+            "id": "10.100.34.130-5090:gpu4,5,6,7",
+            "ip": "10.100.34.130",
+            "task_id": null,
+            "queues": [
+              "5a84454c072349069e7b61af38637c6d"
+            ],
+            "last_activity_time": "2026-10-03 21:38:35.305008+00:00"
+          },
+          {
+            "id": "ubuntu26-2:gpu4,5,6,7",
+            "ip": "10.100.34.212",
+            "task_id": null,
+            "queues": [
+              "fba9d89ec29e485a9f35df12dd7639ad"
+            ],
+            "last_activity_time": "2026-10-03 21:38:36.778522+00:00"
+          },
+          {
+            "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+            "ip": "10.100.34.212",
+            "task_id": null,
+            "queues": [
+              "9f096a047a6c426fae3650186aebd8ff"
+            ],
+            "last_activity_time": "2026-10-03 21:38:32.871106+00:00"
+          },
+          {
+            "id": "10.100.34.26-V100:gpu0,1,2,3",
+            "ip": "10.100.34.26",
+            "task_id": null,
+            "queues": [
+              "3925e906ce484620a941e6ccedc4bdbd"
+            ],
+            "last_activity_time": "2026-10-03 21:38:53.574695+00:00"
+          },
+          {
+            "id": "10.100.35.121-L40S:gpu3,4,5",
+            "ip": "10.100.35.121",
+            "task_id": null,
+            "queues": [
+              "8d0f8b54037249eeb0f1cc70cbfe73ab"
+            ],
+            "last_activity_time": "2026-10-03 21:38:56.321683+00:00"
+          },
+          {
+            "id": "10.100.34.18-A100:gpu4,5,6,7",
+            "ip": "10.100.34.18",
+            "task_id": null,
+            "queues": [
+              "9350f33af13a448da8339eb7bea52fdf"
+            ],
+            "last_activity_time": "2026-10-03 21:38:41.379305+00:00"
+          },
+          {
+            "id": "10.100.34.130-5090:gpu0,1,2,3,4,5,6,7",
+            "ip": "10.100.34.130",
+            "task_id": "4aa5be4110d541febbaa553834de3a5b",
+            "queues": [
+              "e02ffdb014bd40469d9df9d24d5c0138"
+            ],
+            "last_activity_time": "2026-10-03 21:38:57.910806+00:00"
+          }
+        ],
+        "queues": [
+          {
+            "id": "d46542298d634e7d8c2ef395766ccd7d",
+            "name": "default",
+            "pending": []
+          },
+          {
+            "id": "85707f0acbd04a4d95b49202474866b3",
+            "name": "services",
+            "pending": []
+          },
+          {
+            "id": "5cc9dc7ea52b40ce92909aa155b292a9",
+            "name": "GPU-1",
+            "pending": []
+          },
+          {
+            "id": "9350f33af13a448da8339eb7bea52fdf",
+            "name": "GPU4-A100",
+            "pending": []
+          },
+          {
+            "id": "9bdcf6a04d6e4a03bc8f3d900451a8ab",
+            "name": "GPU4-T4",
+            "pending": []
+          },
+          {
+            "id": "a42b106a00ce4ac09a42454df7541e89",
+            "name": "GPU4-3090",
+            "pending": []
+          },
+          {
+            "id": "8d0f8b54037249eeb0f1cc70cbfe73ab",
+            "name": "GPU3-L40S",
+            "pending": []
+          },
+          {
+            "id": "3925e906ce484620a941e6ccedc4bdbd",
+            "name": "GPU4-V100",
+            "pending": []
+          },
+          {
+            "id": "4d5f22e2c90b4304b4e493a6e7f3f533",
+            "name": "GPU4-V100-1",
+            "pending": []
+          },
+          {
+            "id": "5a84454c072349069e7b61af38637c6d",
+            "name": "GPU4-5090",
+            "pending": []
+          },
+          {
+            "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+            "name": "GPU8-A100",
+            "pending": []
+          },
+          {
+            "id": "afc10238648c40808d68ea5b52c20c2a",
+            "name": "GPU8-V100",
+            "pending": []
+          },
+          {
+            "id": "f599c282a8a848d1a0c8d47519a679c3",
+            "name": "GPU8-3090",
+            "pending": []
+          },
+          {
+            "id": "e02ffdb014bd40469d9df9d24d5c0138",
+            "name": "GPU8-5090",
+            "pending": [
+              "f5e32dbb9b8148d99feecf214a00a599",
+              "8b2a2ed94cae4698a432b42eb55104d3",
+              "80956dc40882405aab9be912b95ef067",
+              "91e58cccc7e840f6b23e498dfef039bb",
+              "cd5d8be230cf4529b2febcfa4f6c3ff0"
+            ]
+          },
+          {
+            "id": "f3abe3d95cd443e4bf15fac45ef7a6f1",
+            "name": "GPU3-3090",
+            "pending": []
+          },
+          {
+            "id": "060b425c79d94c79b6550e4dc1526962",
+            "name": "GPU4-A6000",
+            "pending": []
+          },
+          {
+            "id": "fba9d89ec29e485a9f35df12dd7639ad",
+            "name": "GPU4-2080ti",
+            "pending": []
+          },
+          {
+            "id": "9f096a047a6c426fae3650186aebd8ff",
+            "name": "GPU8-2080ti",
+            "pending": []
+          },
+          {
+            "id": "105a793f0b9d42679f6c477755892b33",
+            "name": "GPU4-A100-0-3",
+            "pending": []
+          }
+        ]
+      },
+      "status": "queued",
+      "ETA": "unknown_until_actual_event_progress",
+      "rerun_of": "4e9019afec67453ba5a83e8401949991"
+    }
+  ],
+  "user_authorized_rerun": true
+}

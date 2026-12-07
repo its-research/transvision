@@ -1,0 +1,120 @@
+{
+  "observed_at": "2026-11-30T02:51:30.018241+08:00",
+  "task": "7f61b5c6558149a18bd6c196951f7542",
+  "groups": [
+    2,
+    3
+  ],
+  "status": "completed",
+  "worker": "10.100.34.130-5090:gpu4,5,6,7",
+  "program_sha256": "405c109926796cf7c713e8ab2ea29e1e625a35a039291422b0dcb1e4a596abe8",
+  "asset_sha256": "597a7a8d49cb72e4707f9e6eb09163a550dee7e2eede10ca02b664e8209a2b7c",
+  "references": {
+    "2": {
+      "task": "67c13a9147224aec9419b64d694beb71",
+      "formal_receipt_sha256": "0971dcc5fcc0319dc92844cd7b958ab77d9a5edf68402aa6a649ac57321449dd",
+      "formal_archive_sha256": "4f1d56b4cd9e5e5ea15d7283d5265a59b9827d978bd1b3b3a8c7168d9f6ce896",
+      "summary_sha256": "f7902caf55d793c27bb2bb636abd0fa429d2873ec4a9289465dbb0cf96f1b2bd",
+      "metrics": {
+        "AMOTA": 0.1483107355421879,
+        "AMOTP": 0.58072158255863,
+        "sAMOTA": 0.4867230170372704
+      },
+      "frames": 1993,
+      "sequences": 9,
+      "threshold_rows": 36
+    },
+    "3": {
+      "task": "67c13a9147224aec9419b64d694beb71",
+      "formal_receipt_sha256": "e1a211ee7180388232c1886029b769307771f793371d959723c4bbfa3f038bc7",
+      "formal_archive_sha256": "33016819153b424db8ac51def013f2010d452dc32527716944d8fee6e4d6a6f1",
+      "summary_sha256": "47a152f36b64649c084f956edca1d3306a72a270275aa17cbcc855348ef45d21",
+      "metrics": {
+        "AMOTA": 0.1701892167159999,
+        "AMOTP": 0.5708929119129125,
+        "sAMOTA": 0.5260523379111792
+      },
+      "frames": 1993,
+      "sequences": 9,
+      "threshold_rows": 36
+    }
+  },
+  "queue": "GPU4-5090",
+  "qualification": {
+    "accepted": true,
+    "receipts": {
+      "2": {
+        "artifact": "iou-reuse-qualification-2",
+        "sha256": "14fbd69ad54f5a2a93227a57f68ac0966fd39b4c6596ba81cf00fc490d078104",
+        "receipt": {
+          "group": 2,
+          "task": "7f61b5c6558149a18bd6c196951f7542",
+          "metrics": {
+            "AMOTA": 0.1483107355421879,
+            "AMOTP": 0.58072158255863,
+            "sAMOTA": 0.4867230170372704
+          },
+          "summary_sha256": "f7902caf55d793c27bb2bb636abd0fa429d2873ec4a9289465dbb0cf96f1b2bd",
+          "formal_reference": {
+            "task": "67c13a9147224aec9419b64d694beb71",
+            "formal_receipt_sha256": "0971dcc5fcc0319dc92844cd7b958ab77d9a5edf68402aa6a649ac57321449dd",
+            "formal_archive_sha256": "4f1d56b4cd9e5e5ea15d7283d5265a59b9827d978bd1b3b3a8c7168d9f6ce896",
+            "summary_sha256": "f7902caf55d793c27bb2bb636abd0fa429d2873ec4a9289465dbb0cf96f1b2bd",
+            "metrics": {
+              "AMOTA": 0.1483107355421879,
+              "AMOTP": 0.58072158255863,
+              "sAMOTA": 0.4867230170372704
+            },
+            "frames": 1993,
+            "sequences": 9,
+            "threshold_rows": 36
+          },
+          "overlap": {
+            "matrix_bytes": 48682314,
+            "original_calls": 5409146,
+            "hits": 69579734
+          },
+          "runtime_package_sha256": "597a7a8d49cb72e4707f9e6eb09163a550dee7e2eede10ca02b664e8209a2b7c",
+          "wrapper_sha256": "f387a4241ffe2b055cabfacbab6234aaf75ea3c9f867258027c1a80d8f1bd7fb",
+          "converted_manifest_sha256": "7807e1b1acad5024ff921e52fbad0af4dadd85edd3e85f5c98cd8b1110bb7a2b"
+        }
+      },
+      "3": {
+        "artifact": "iou-reuse-qualification-3",
+        "sha256": "ab572dcc6296060dc4985002a4656c80d54e64f937e1f34d89be567f45761b4d",
+        "receipt": {
+          "group": 3,
+          "task": "7f61b5c6558149a18bd6c196951f7542",
+          "metrics": {
+            "AMOTA": 0.1701892167159999,
+            "AMOTP": 0.5708929119129125,
+            "sAMOTA": 0.5260523379111792
+          },
+          "summary_sha256": "47a152f36b64649c084f956edca1d3306a72a270275aa17cbcc855348ef45d21",
+          "formal_reference": {
+            "task": "67c13a9147224aec9419b64d694beb71",
+            "formal_receipt_sha256": "e1a211ee7180388232c1886029b769307771f793371d959723c4bbfa3f038bc7",
+            "formal_archive_sha256": "33016819153b424db8ac51def013f2010d452dc32527716944d8fee6e4d6a6f1",
+            "summary_sha256": "47a152f36b64649c084f956edca1d3306a72a270275aa17cbcc855348ef45d21",
+            "metrics": {
+              "AMOTA": 0.1701892167159999,
+              "AMOTP": 0.5708929119129125,
+              "sAMOTA": 0.5260523379111792
+            },
+            "frames": 1993,
+            "sequences": 9,
+            "threshold_rows": 36
+          },
+          "overlap": {
+            "matrix_bytes": 44328816,
+            "original_calls": 4925424,
+            "hits": 64798137
+          },
+          "runtime_package_sha256": "597a7a8d49cb72e4707f9e6eb09163a550dee7e2eede10ca02b664e8209a2b7c",
+          "wrapper_sha256": "f387a4241ffe2b055cabfacbab6234aaf75ea3c9f867258027c1a80d8f1bd7fb",
+          "converted_manifest_sha256": "6af0b0854a33d5ec525960b284218c96aa692ce38cbb3e82efe905cd56294115"
+        }
+      }
+    }
+  }
+}

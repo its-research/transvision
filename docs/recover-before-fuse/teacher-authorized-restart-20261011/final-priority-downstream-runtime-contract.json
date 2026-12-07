@@ -1,0 +1,33 @@
+{
+  "entry": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-recovery-off-bound-candidate-v1-20261005/tools/event_track_v2x/run_final_refit_priority_after_targets.py",
+  "source_sha256": "bf0f183bc9ddd79e21ff55a0f49dba7f8df77417dc022a7213f65d2e231c79d9",
+  "scope": "Frozen final-refit priority bridge requirements inspected; no consumer deployment or execution",
+  "requires_complete_independent_teacher_target_admission": true,
+  "requires_separate_final_consumer_Linux_runtime_admission": true,
+  "CPU_threads": 1,
+  "CPU_only": true,
+  "torch_version": "2.6.0+cu124",
+  "numpy_version": "1.26.4",
+  "epochs": 10,
+  "SSH112_known_Torch2_4_1_matches_contract": false,
+  "A100_CPU_probe_Torch2_6_0_alone_qualifies_priority_runtime": false,
+  "Linux_priority_authorization_gate_preserved": true,
+  "priority_training_started": false,
+  "D_complete": false,
+  "SSH112_live_metadata_readback": {
+    "checked_at": "2026-10-12T02:16:18.202415+00:00",
+    "system_python": "/usr/bin/python3",
+    "system_package_metadata": {
+      "torch": null,
+      "numpy": null,
+      "clearml": null
+    },
+    "original_probe_explicit_site": "/home/lbin/rbf-independent-native-20261011/cuda312-torch241/site",
+    "probe_site_packages": {
+      "torch": "2.4.1",
+      "numpy": "1.26.4"
+    },
+    "torch_imported": false,
+    "contract_matches": false
+  }
+}

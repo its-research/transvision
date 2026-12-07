@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-10-09T01:34:00.148447+00:00",
+  "tasks": [
+    {
+      "id": "178d14e808504f8cabff65223939c38a",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": ""
+    },
+    {
+      "id": "2a57ddaf3ea64a65b832a7025f3b66ad",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": ""
+    },
+    {
+      "id": "59d822eaf3d248afac762f3b5ddf2471",
+      "status": "stopped",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": "task was stopped by tasks.stop"
+    },
+    {
+      "id": "b1122e3f236a4d498aaf4ffc2c7dd81e",
+      "status": "stopped",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": "task was stopped by tasks.stop"
+    },
+    {
+      "id": "bb9fb313fca94978973795cb3fd327e0",
+      "status": "queued",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": ""
+    },
+    {
+      "id": "dbbd57f63e824689afc9730a5953f09c",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      },
+      "status_reason": ""
+    }
+  ],
+  "live_workers": [
+    {
+      "task": "dbbd57f63e824689afc9730a5953f09c",
+      "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "heartbeat_age_seconds": 6.686676
+    },
+    {
+      "task": "178d14e808504f8cabff65223939c38a",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "heartbeat_age_seconds": 11.249926
+    },
+    {
+      "task": "2a57ddaf3ea64a65b832a7025f3b66ad",
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "heartbeat_age_seconds": 10.063329
+    }
+  ],
+  "teacher_1337_3407_completion": false,
+  "teacher_stop_basis": "Explicit user non-A100 utilization below 10 percent instruction",
+  "automatic_restart": false,
+  "A_K_full_completion": false
+}

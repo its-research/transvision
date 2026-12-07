@@ -1,0 +1,46 @@
+{
+  "observed_at": "2026-10-28T20:03:07.619959+08:00",
+  "scope": "Bounded primary-source Long-SCOPE HTML inspection, not global asset absence proof",
+  "source": "https://arxiv.org/html/2604.09206v1",
+  "paper_version": "2604.09206v1",
+  "evidence_sections": [
+    "4.1 Datasets and Metrics",
+    "4.2 Implementation Details"
+  ],
+  "observed_protocol": {
+    "backbone": "ImageNet pretrained ResNet50",
+    "queries": 900,
+    "GQG_additional_queries_max": 40,
+    "CAA_refinement_layers": 4,
+    "single_agent_epochs": 48,
+    "cooperative_epochs": 24,
+    "optimizer": "AdamW",
+    "total_batch_size": 16,
+    "weight_decay": 0.01,
+    "initial_learning_rate": 0.0002,
+    "schedule": "cosine annealing",
+    "V2X_Seq_image_size": [
+      960,
+      540
+    ],
+    "Griffin_image_size": [
+      800,
+      448
+    ],
+    "reported_hardware": "4 NVIDIA 3090 GPUs"
+  },
+  "asset_observation": "No author implementation or checkpoint URL identified in inspected HTML; GitHub links returned by page find concern arXiv rendering infrastructure, not author implementation.",
+  "remaining_requirements": [
+    "Author implementation and immutable revision",
+    "Qualified final checkpoints and SHA",
+    "Exact native environment, data split and preprocessing bindings",
+    "Independent forward verification and native evaluation before numerical comparison"
+  ],
+  "not_proven": [
+    "Global nonexistence of author assets",
+    "Native reproduction qualification",
+    "Equivalence of an independently written implementation"
+  ],
+  "existing_experiments_modified": false,
+  "training_started": false
+}

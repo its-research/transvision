@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "parity_checks": 10155,
+  "benchmark": {
+    "frozen": {
+      "seconds": [
+        0.27695691597182304,
+        0.2680601669708267,
+        0.27488841698504984
+      ],
+      "median_seconds": 0.27488841698504984,
+      "native_workers": 0
+    },
+    "1_threads": {
+      "seconds": [
+        0.0016719999839551747,
+        0.0017194579704664648,
+        0.0018226249958388507
+      ],
+      "median_seconds": 0.0017194579704664648,
+      "native_workers": 1
+    },
+    "2_threads": {
+      "seconds": [
+        0.0016944580129347742,
+        0.0017130420310422778,
+        0.0016109169810079038
+      ],
+      "median_seconds": 0.0016944580129347742,
+      "native_workers": 2
+    },
+    "4_threads": {
+      "seconds": [
+        0.001535832998342812,
+        0.0015290000010281801,
+        0.0015420830459333956
+      ],
+      "median_seconds": 0.001535832998342812,
+      "native_workers": 4
+    }
+  },
+  "source_sha256": {
+    "identity_forest.py": "a37b66a4de30dab9c4e5b14dc7b850eaf1615a9d48877d7c5406c9ee968950d8",
+    "paper_decision.py": "3b9ceb5767b83adb385842f798bc0cbdb9dbf4d8b08e376b8c226d27aaa8707e",
+    "recovery_off_tracking.py": "4525e65a2a85a37c19aa5618a8cd5993d271fa4650266fbe3dcc61c1b3d465b2"
+  },
+  "candidate_sha256": {
+    "restricted_children.cpp": "8ea57274e35c7874a9988830d4adde74ad78575f8c46249149f973dbee94f7e2",
+    "threaded_factors.py": "1fa3489bf51c591c43367eeb183a27bf9fb2b0ee05404e99d764ebb2b54fb2ed",
+    "validate_candidate.py": "305ecdd182708dbceb648896c0965d729ece2868af45bef8e82837dec76931b3"
+  },
+  "library_sha256": "26a69eb93e48451991f8193f8d1352bcc92b729bdbbd7e0446e344ea58848865",
+  "scope": "local synthetic ordered-child/root and exact search-result parity; isolated hot-path timings",
+  "full_replay_accepted": false,
+  "Linux_runtime_qualified": false
+}

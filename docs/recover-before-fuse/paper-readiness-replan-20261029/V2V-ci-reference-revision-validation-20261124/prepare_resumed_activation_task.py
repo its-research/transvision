@@ -88,11 +88,43 @@ def collect(client, task, units=UNITS):
     inputs = ROOT/'resumed-activation-inputs'
     width = 16
     quartet_workers = None
+    compact_control = None
+    is_trio = task['script']['entry_point'] == 'compact_charge_trio.py'
+    is_direct_trio = task['script']['entry_point'] == 'direct_charge_trio.py'
+    if is_trio:
+        from prepare_compact_charge_trio import WORKERS as quartet_workers, verify_controls
+        if any(a['key'] == 'trio-charge-control' for a in task['execution'].get('artifacts', [])):
+            width, compact_control = verify_controls(client, task, units, inputs)
+    elif is_direct_trio:
+        from prepare_direct_charge_trio import WORKERS as quartet_workers, verify_admission
+        if any(a['key'] == 'trio-direct-admission' for a in task['execution'].get('artifacts', [])):
+            width, compact_control = verify_admission(client, task, units, inputs)
     if tuple(units) == FOUR_UNIT_BATCH:
         if task['script']['entry_point'] == 'charge_quartet_eight.py':
             from prepare_charge_quartet import WIDTH, WORKERS as quartet_workers, build
             assert task['script']['diff'] == build()
             width = WIDTH
+        elif task['script']['entry_point'] == 'compact_charge_quartet.py':
+            from prepare_compact_charge_quartet import WORKERS as quartet_workers, verify
+            from collect_revised_coverage import document
+            verify(client,task)
+            if any(a['key']=='quartet-charge-control' for a in task['execution'].get('artifacts',[])):
+                profile,raw = document(client,task,'quartet-charge-control')
+                assert profile['task']==task['id'] and profile['worker']==task['last_worker'] in quartet_workers
+                assert profile['processes_per_unit']==width and profile['full_unit_acceptance'] is False
+                assert set(map(int,profile['units']))==set(units)
+                for n in units:
+                    sample = profile['units'][str(n)]
+                    manifest = (inputs/f'unit{n}.json').read_bytes()
+                    assert sample['manifest']==digest(manifest)
+                    assert sample['database_sha256']==json.loads(manifest)['database_sha256']
+                    assert all(sample['new'][key]==sample['old'][key] for key in ('proof','component','activations','charges'))
+                    assert len(bytes.fromhex(sample['new']['proof']))==32
+                    assert sample['new']['charges']>0 and sample['new']['activations']>=12
+                compact_control = digest(raw),profile
+                out = ROOT/'resumed-activation-readbacks'/task['id']
+                out.mkdir(parents=True,exist_ok=True)
+                save_once(out/'quartet-charge-control.json',raw)
     registered = {a['key']:a for a in task.get('execution',{}).get('artifacts',[])}
     received = []
     for unit in units:
@@ -103,6 +135,10 @@ def collect(client, task, units=UNITS):
         raw = client.read_artifact(record)
         assert digest(raw) == record['hash'] and len(raw) == record['content_size']
         receipt = json.loads(raw)
+        if task['script']['entry_point']=='compact_charge_quartet.py' or is_trio or is_direct_trio:
+            assert compact_control and receipt['control_sha256']==compact_control[0]
+            assert receipt['component_activations']==compact_control[1]['units'][str(unit)]['activations']
+            assert receipt['state_charges']==sum(row['state_charges'] for row in receipt['rank_processes'])
         manifest = (inputs/f'unit{unit}.json').read_bytes()
         spec = json.loads(manifest)
         permitted=WORKERS
@@ -115,7 +151,7 @@ def collect(client, task, units=UNITS):
         if tuple(units)==(5,23,32):
             from prepare_a100_5_23_32_35 import RECORD, WORKERS as A100_WORKERS
             mixed=RECORD.exists() and task['id']==json.loads(RECORD.read_bytes())['task']
-        if tuple(units)==FOUR_UNIT_BATCH or mixed:
+        if tuple(units)==FOUR_UNIT_BATCH or mixed or is_trio or is_direct_trio:
             from historical_worker_placement import POOL_WORKERS
             permitted=A100_WORKERS if mixed else WORKERS+POOL_WORKERS+L40S_WORKERS
             ranks=receipt['rank_processes']
@@ -147,7 +183,7 @@ def main():
     args = parser.parse_args()
     units = tuple(map(int,args.units.split(',')))
     if units == FOUR_UNIT_BATCH:
-        from prepare_charge_quartet import main as prepare_quartet
+        from prepare_compact_charge_quartet import main as prepare_quartet
         return prepare_quartet(args.dispatch)
     program = source(units)
     sha = digest(program.encode())

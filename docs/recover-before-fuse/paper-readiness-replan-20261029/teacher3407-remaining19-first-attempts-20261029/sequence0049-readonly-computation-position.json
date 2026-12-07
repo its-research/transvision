@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-30T00:11:36.905704+08:00",
+  "sequence": "0049",
+  "PID": 59689,
+  "sample": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0049-sample-20261030T0011.txt",
+    "bytes": 100762,
+    "sha256": "f8ce30a44c0d2c49498eab408a353ccd41c0eddd848ce5b969cdaf868395c57c"
+  },
+  "sample_duration_seconds": 1,
+  "sampling_interval_milliseconds": 10,
+  "observed_main_thread": [
+    "SQLite step/row iteration",
+    "NumPy solve and OpenBLAS dgesv/dgetrs",
+    "Python numerical execution"
+  ],
+  "observed_worker_threads": "Most sampled OpenBLAS worker stacks in blas_thread_server; CPU accumulation must not be equated with useful parallel work",
+  "inference": "At the sampled instant the main thread was executing expected SQL and linear solves. A one-second sample neither proves full correctness nor rules out later stalls. Prefix query cost and small BLAS calls remain optimization candidates.",
+  "numeric_results_added": 0,
+  "task_stop_restart_or_configuration_changes": 0,
+  "GPU_permitted_policy_unchanged": true
+}

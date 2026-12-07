@@ -1,0 +1,140 @@
+{
+  "observed_at": "2026-11-29T17:58:39.577847+08:00",
+  "historical_runtime_probe": {
+    "task": "267a477e0d2b41e6addc9d3ba42425fa",
+    "artifact_sha256": "3f6de58586a516f425129c183a27d09aa7bb79c7019a713a36d4ff36c588bf20",
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "receipt": {
+      "assignment_binary_name": "_lsap.cpython-312-x86_64-linux-gnu.so",
+      "assignment_binary_sha256": "bb5e2231cdf4381bc3e141e956e37e8ee74902f308f5dca5db458abdd06edb26",
+      "checked_at_utc": "2026-09-29T16:38:21.001443+00:00",
+      "checkpoint_read": false,
+      "dataset_read": false,
+      "device": "cpu",
+      "frozen_contract_changed": false,
+      "ground_truth_read": false,
+      "inference_started": false,
+      "kind": "spd_mht_l40s_linux_cpu_runtime_identity_probe_v1",
+      "machine": "x86_64",
+      "metrics_computed": false,
+      "numpy": "1.26.4",
+      "paper_eligible": false,
+      "platform": "Linux-5.4.0-216-generic-x86_64-with-glibc2.39",
+      "python": "3.12.3",
+      "scipy": "1.14.1",
+      "sqlite_version": "3.45.1",
+      "task_id": "267a477e0d2b41e6addc9d3ba42425fa",
+      "thread_environment": {
+        "BLIS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "torch": "2.6.0+cu124",
+      "torch_interop_threads": 1,
+      "torch_threads": 1,
+      "worker_id": "10.100.35.121-L40S:gpu3,4,5"
+    }
+  },
+  "existing_linux_contract_sha256": "3dba339fd3d6e67bc9162657544dc382d3745ceffe799cd9fd3d61f97b924fb9",
+  "required_runtime": {
+    "device": "cpu",
+    "numpy": "1.26.4",
+    "torch": "2.6.0+cu124",
+    "scipy": "1.14.1",
+    "sqlite_version": "3.45.1",
+    "assignment_binary_sha256": "bb5e2231cdf4381bc3e141e956e37e8ee74902f308f5dca5db458abdd06edb26",
+    "torch_threads": 1,
+    "torch_interop_threads": 1
+  },
+  "required_thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "identity_input_sha256": "95b574856bd6f32d3e8b8fffccac6bbb8f3cd4f7bb2c1e1c79b2184a7592753a",
+  "declared_widths": [
+    1,
+    4,
+    16,
+    64
+  ],
+  "native_cohorts": [
+    {
+      "seed": 1337,
+      "delay_us": 0,
+      "cache_sha256": "901ce50208291bfc3b5753484a775890e65e8fed02ee2d87bd30a5da8e3479ec",
+      "schedule_sha256": "05689615a6705aaca38f057de22cf99a4857261cda1927560fd5664b1695a586",
+      "checkpoint_sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b"
+    },
+    {
+      "seed": 1337,
+      "delay_us": 100000,
+      "cache_sha256": "901ce50208291bfc3b5753484a775890e65e8fed02ee2d87bd30a5da8e3479ec",
+      "schedule_sha256": "d693cfb93417169e9901c39874bd9f3c268175f14d232b53aaea72d32e3c0033",
+      "checkpoint_sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b"
+    },
+    {
+      "seed": 1337,
+      "delay_us": 200000,
+      "cache_sha256": "901ce50208291bfc3b5753484a775890e65e8fed02ee2d87bd30a5da8e3479ec",
+      "schedule_sha256": "d4a3f29220a6d6af1b4eed6115c43d38de720b0aa9c323ce8547ecb08c4925d8",
+      "checkpoint_sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b"
+    },
+    {
+      "seed": 2027,
+      "delay_us": 0,
+      "cache_sha256": "88c4d428083adf316e62634412a5e7b608b045f3f546f7584a92249e243eefd4",
+      "schedule_sha256": "3f9bd33204681ae7dc5801ae3563955c96d5f6c357c8ea20bbcbec36d997ac5d",
+      "checkpoint_sha256": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645"
+    },
+    {
+      "seed": 2027,
+      "delay_us": 100000,
+      "cache_sha256": "88c4d428083adf316e62634412a5e7b608b045f3f546f7584a92249e243eefd4",
+      "schedule_sha256": "48ff0cf7c3e45cb9638c342153972f07b3728ebcb6539d427a4d2a4952004a07",
+      "checkpoint_sha256": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645"
+    },
+    {
+      "seed": 2027,
+      "delay_us": 200000,
+      "cache_sha256": "88c4d428083adf316e62634412a5e7b608b045f3f546f7584a92249e243eefd4",
+      "schedule_sha256": "f6f0c5efdaa86bc655fd3f59f918a23ccc286865e3e60cba272631f46d25ec16",
+      "checkpoint_sha256": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645"
+    },
+    {
+      "seed": 3407,
+      "delay_us": 0,
+      "cache_sha256": "32c56e9abdad47a7bd699558ed40a574a73a8d957aa465a0aafa08494a249d80",
+      "schedule_sha256": "36ff3025db5c808fbd2598bab177e37125af129778d895f820564b9234611a6c",
+      "checkpoint_sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3"
+    },
+    {
+      "seed": 3407,
+      "delay_us": 100000,
+      "cache_sha256": "32c56e9abdad47a7bd699558ed40a574a73a8d957aa465a0aafa08494a249d80",
+      "schedule_sha256": "c6ace719b91c8ce74ce7dfb0a92ce3b2c07cd3d4ccb926b4b0645edf08b892f0",
+      "checkpoint_sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3"
+    },
+    {
+      "seed": 3407,
+      "delay_us": 200000,
+      "cache_sha256": "32c56e9abdad47a7bd699558ed40a574a73a8d957aa465a0aafa08494a249d80",
+      "schedule_sha256": "65657410769f0e0c4375b18028eab87cdf835a55b0ad04e002bbd4dc0b39af67",
+      "checkpoint_sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3"
+    }
+  ],
+  "native_configurations": 36,
+  "current_execution_runtime_verified": false,
+  "official_native_mht_replay_started": false,
+  "formal_scope": "V2V4Real official test vehicle"
+}

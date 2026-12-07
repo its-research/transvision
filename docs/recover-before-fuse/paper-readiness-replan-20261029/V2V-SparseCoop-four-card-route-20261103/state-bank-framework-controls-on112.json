@@ -1,0 +1,41 @@
+{
+  "torch_version": "1.9.1+cu111",
+  "numpy_version": "1.19.5",
+  "dtype": "float64",
+  "synthetic_ATOL_RTOL": [
+    1e-12,
+    1e-12
+  ],
+  "cases": [
+    {
+      "activation_checkpointing": false,
+      "optimizer_steps": 3,
+      "logical_streams": 8,
+      "physical_executors": 4,
+      "logical_forwards_per_side": 24,
+      "state_RNG_forward_gradient_optimizer_checks_passed": true
+    },
+    {
+      "activation_checkpointing": true,
+      "optimizer_steps": 3,
+      "logical_streams": 8,
+      "physical_executors": 4,
+      "logical_forwards_per_side": 24,
+      "state_RNG_forward_gradient_optimizer_checks_passed": true
+    }
+  ],
+  "protocol_rejections": [
+    "wrong first logical stream",
+    "switch before backward",
+    "finish before backward",
+    "early optimizer update",
+    "duplicate optimizer update",
+    "skipped optimizer step"
+  ],
+  "all_software_controls_passed": true,
+  "actual_SparseCoop_or_dataset_or_weights_executed": false,
+  "original_Py38_Torch113_runtime_qualified": false,
+  "real_four_GPU_execution_qualified": false,
+  "full_SparseCoop_four_card_qualified": false,
+  "CUDA_globally_disabled": false
+}

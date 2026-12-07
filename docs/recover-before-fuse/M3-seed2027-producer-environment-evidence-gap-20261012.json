@@ -1,0 +1,35 @@
+{
+  "records": [
+    {
+      "side": "first",
+      "plan_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/first/frozen-plan.json",
+      "plan_sha256": "8b8874d43e5a6901c2288bbee780f96862b35412b9573225a0f89adf1e01ef4a",
+      "torch_version": "2.9.1+cu128",
+      "cpu_threads": 1,
+      "recorded_environment_keys": []
+    },
+    {
+      "side": "replay",
+      "plan_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/streams/mechanism/replay/frozen-plan.json",
+      "plan_sha256": "8b8874d43e5a6901c2288bbee780f96862b35412b9573225a0f89adf1e01ef4a",
+      "torch_version": "2.9.1+cu128",
+      "cpu_threads": 1,
+      "recorded_environment_keys": []
+    }
+  ],
+  "verified_equal": {
+    "torch_version": "2.9.1+cu128",
+    "cpu_threads": 1
+  },
+  "missing_in_producer_plans": [
+    "Python and NumPy binary/version binding",
+    "BLAS and loaded dynamic-library binding",
+    "CPU model/SIMD dispatch and NumPy runtime information",
+    "floating point environment at source transformation"
+  ],
+  "evaluator_runtime_records_do_not_prove_producer_environment": true,
+  "environment_difference_proven": false,
+  "root_cause_proven": false,
+  "next_diagnostic": "Preserve exact source-frame arrays and record intermediate legacy yaw, sin/cos, rotated heading and arctan2 outputs in an explicitly authorized isolated diagnostic; no rounding or tolerance change",
+  "failure_retry_authorized_by_this_audit": false
+}

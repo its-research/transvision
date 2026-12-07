@@ -1,0 +1,653 @@
+{
+  "at": "2026-11-26T08:09:36+08:00",
+  "groups": [
+    {
+      "label": "pair",
+      "task": "9ff689b7ff834522b502f16eb06acee9",
+      "status": "completed",
+      "worker": "10.100.34.130-5090:gpu0,1,2,3",
+      "last_worker_report": "2026-11-26T00:02:40.187000+00:00",
+      "original_task": "28732877488d49f1826393189f893987",
+      "original_status": "stopped",
+      "original_status_message": "Changed by clearml-agent ubuntu26-2:gpu0,1,2,3",
+      "artifacts": [
+        "cpu4-batch-admission",
+        "unit14-causal-log",
+        "unit14-conditional_action_search-log",
+        "unit14-fresh_state-log",
+        "unit14-independent-causal",
+        "unit14-independent-conditional_action_search",
+        "unit14-independent-fresh_state",
+        "unit41-fresh_state-log",
+        "unit41-independent-fresh_state"
+      ],
+      "original_artifacts": [],
+      "units": {
+        "14": {
+          "0": {
+            "pid": 280,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 297,
+              "states": 22098,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.2580160791439994e-11
+            },
+            "cpu_seconds": 31866.428607498,
+            "wall_seconds": 31866.80332716182
+          },
+          "2": {
+            "pid": 283,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 297,
+              "states": 22069,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.815614491031738e-11
+            },
+            "cpu_seconds": 31808.638965362,
+            "wall_seconds": 31809.171985059977
+          },
+          "1": {
+            "pid": 284,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 297,
+              "states": 22172,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.799538461635166e-11
+            },
+            "cpu_seconds": 31940.186149223002,
+            "wall_seconds": 31940.698066344485
+          },
+          "3": {
+            "pid": 285,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 297,
+              "states": 22128,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.3788083442232164e-11
+            },
+            "cpu_seconds": 31781.625111826,
+            "wall_seconds": 31782.520955100656
+          }
+        },
+        "41": {
+          "0": {
+            "pid": 297,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 300,
+              "states": 20374,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.1946001399774104e-11
+            },
+            "cpu_seconds": 33762.358933211,
+            "wall_seconds": 33763.131856424734
+          },
+          "1": {
+            "pid": 302,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 300,
+              "states": 20276,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.305622442439926e-11
+            },
+            "cpu_seconds": 34030.597053379,
+            "wall_seconds": 34031.102378401905
+          },
+          "3": {
+            "pid": 301,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 300,
+              "states": 20452,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 5.207034803333954e-11
+            },
+            "cpu_seconds": 33631.072186601,
+            "wall_seconds": 33631.681375704706
+          },
+          "2": {
+            "pid": 300,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 300,
+              "states": 20327,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.036326745586848e-11
+            },
+            "cpu_seconds": 33801.904720952,
+            "wall_seconds": 33802.47282028571
+          }
+        }
+      },
+      "admission": {
+        "worker": "10.100.34.130-5090:gpu0,1,2,3",
+        "units": [
+          14,
+          41
+        ],
+        "available_cpu_slots": 128,
+        "requested_cpu_processes": 8,
+        "available_memory_bytes": 523121963008,
+        "required_memory_bytes": 73014444032,
+        "free_disk_bytes": 32694017630208,
+        "required_disk_bytes": 55050043942
+      },
+      "bootstrap_dns_errors": 8,
+      "partial_progress_records": 5,
+      "errors": []
+    },
+    {
+      "label": "5090",
+      "task": "b51bb4f6677c4b64834ceca25ed6d6b9",
+      "status": "in_progress",
+      "worker": "10.100.34.130-5090:gpu4,5,6,7",
+      "last_worker_report": "2026-11-26T00:09:30.718000+00:00",
+      "original_task": "663ee16c68c6493c8ba58ba3a5a986ac",
+      "original_status": "stopped",
+      "original_status_message": "Changed by clearml-agent 10.100.34.130-5090:gpu4,5,6,7",
+      "artifacts": [
+        "cpu4-batch-admission",
+        "unit50-fresh_state-log",
+        "unit50-independent-fresh_state"
+      ],
+      "original_artifacts": [
+        "unit53-fresh_state-log",
+        "unit53-independent-fresh_state"
+      ],
+      "units": {
+        "68": {
+          "0": {
+            "pid": 285,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 353,
+              "states": 21559,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.6980196682634414e-11
+            },
+            "cpu_seconds": 31984.18704983,
+            "wall_seconds": 31984.830869577825
+          },
+          "1": {
+            "pid": 286,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 353,
+              "states": 21363,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.4968694606618556e-11
+            },
+            "cpu_seconds": 31519.170980692,
+            "wall_seconds": 31520.168048620224
+          },
+          "2": {
+            "pid": 282,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 353,
+              "states": 21543,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.2024161100707715e-11
+            },
+            "cpu_seconds": 31849.350079148,
+            "wall_seconds": 31849.77190796286
+          },
+          "3": {
+            "pid": 287,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 353,
+              "states": 21448,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.519318170219776e-11
+            },
+            "cpu_seconds": 32055.459264671,
+            "wall_seconds": 32055.973722202703
+          }
+        },
+        "59": {
+          "0": {
+            "pid": 299,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 352,
+              "states": 21321,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.922995261973483e-11
+            },
+            "cpu_seconds": 31795.487561486,
+            "wall_seconds": 31796.036389879882
+          },
+          "1": {
+            "pid": 302,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 352,
+              "states": 21369,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.922995261973483e-11
+            },
+            "cpu_seconds": 31377.906403565,
+            "wall_seconds": 31378.331700388342
+          },
+          "3": {
+            "pid": 304,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 352,
+              "states": 21414,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.922995261973483e-11
+            },
+            "cpu_seconds": 31746.758194602,
+            "wall_seconds": 31747.10350078158
+          },
+          "2": {
+            "pid": 303,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 352,
+              "states": 21425,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.922995261973483e-11
+            },
+            "cpu_seconds": 31832.813947925,
+            "wall_seconds": 31833.30370642431
+          }
+        },
+        "50": {
+          "1": {
+            "pid": 320,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 345,
+              "states": 20299,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.914024659934512e-11
+            },
+            "cpu_seconds": 32433.484670667,
+            "wall_seconds": 32433.895637376234
+          },
+          "0": {
+            "pid": 319,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 345,
+              "states": 20372,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.305622442439926e-11
+            },
+            "cpu_seconds": 32925.198550945,
+            "wall_seconds": 32925.73863624595
+          },
+          "2": {
+            "pid": 316,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 345,
+              "states": 20192,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 2.9747759811016294e-11
+            },
+            "cpu_seconds": 32863.515935315,
+            "wall_seconds": 32864.40837860666
+          },
+          "3": {
+            "pid": 321,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 345,
+              "states": 20343,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.132782921966282e-11
+            },
+            "cpu_seconds": 32980.413354723,
+            "wall_seconds": 32980.944462932646
+          }
+        }
+      },
+      "admission": {
+        "worker": "10.100.34.130-5090:gpu4,5,6,7",
+        "units": [
+          50,
+          59,
+          68
+        ],
+        "available_cpu_slots": 128,
+        "requested_cpu_processes": 12,
+        "available_memory_bytes": 519747076096,
+        "required_memory_bytes": 107374182400,
+        "free_disk_bytes": 32690086162432,
+        "required_disk_bytes": 56944759590
+      },
+      "bootstrap_dns_errors": 8,
+      "partial_progress_records": 11,
+      "errors": []
+    },
+    {
+      "label": "a100",
+      "task": "b40ecd54ae024640a8c13eb451573ce0",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_worker_report": "2026-11-26T00:09:06.599000+00:00",
+      "original_task": "14924d7edee047239564758315bda397",
+      "original_status": "stopped",
+      "original_status_message": "Changed by clearml-agent 10.100.34.18-A100:gpu0,1,2,3",
+      "artifacts": [
+        "cpu4-batch-admission"
+      ],
+      "original_artifacts": [],
+      "units": {
+        "23": {
+          "0": {
+            "pid": 640,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 336,
+              "states": 22023,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.412203852803941e-11
+            },
+            "cpu_seconds": 42306.033077620006,
+            "wall_seconds": 42306.94843651727
+          },
+          "2": {
+            "pid": 645,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 336,
+              "states": 21967,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.526812175635996e-11
+            },
+            "cpu_seconds": 42276.083367239,
+            "wall_seconds": 42276.754722601734
+          },
+          "1": {
+            "pid": 643,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 336,
+              "states": 21983,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 2.6158630817008088e-11
+            },
+            "cpu_seconds": 42474.512347656,
+            "wall_seconds": 42475.58049492631
+          },
+          "3": {
+            "pid": 644,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 336,
+              "states": 21920,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 2.7499780230755277e-11
+            },
+            "cpu_seconds": 42156.64401178699,
+            "wall_seconds": 42157.69119879417
+          }
+        },
+        "77": {
+          "1": {
+            "pid": 657,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 394,
+              "states": 20840,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.6834535421803594e-11
+            },
+            "cpu_seconds": 44819.681195567,
+            "wall_seconds": 44820.6100513963
+          },
+          "0": {
+            "pid": 660,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 394,
+              "states": 20984,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.926947655941149e-11
+            },
+            "cpu_seconds": 44566.493379955005,
+            "wall_seconds": 44567.45306246914
+          },
+          "2": {
+            "pid": 661,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 394,
+              "states": 21015,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.6889602483825e-11
+            },
+            "cpu_seconds": 44692.69697128,
+            "wall_seconds": 44694.25157754496
+          },
+          "3": {
+            "pid": 662,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 394,
+              "states": 20914,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.8975933591700596e-11
+            },
+            "cpu_seconds": 44857.134085192,
+            "wall_seconds": 44858.04751845356
+          }
+        },
+        "5": {
+          "2": {
+            "pid": 677,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 296,
+              "states": 21678,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 2.8498092774498218e-11
+            },
+            "cpu_seconds": 41201.675897861,
+            "wall_seconds": 41202.8392318096
+          },
+          "1": {
+            "pid": 678,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 296,
+              "states": 21823,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.374367452124716e-11
+            },
+            "cpu_seconds": 41458.228579043,
+            "wall_seconds": 41459.40729060583
+          },
+          "0": {
+            "pid": 674,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 296,
+              "states": 21928,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 2.7719160300421208e-11
+            },
+            "cpu_seconds": 41398.848562451996,
+            "wall_seconds": 41400.01349523198
+          },
+          "3": {
+            "pid": 679,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 296,
+              "states": 22003,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.1247893161889806e-11
+            },
+            "cpu_seconds": 41398.817236013994,
+            "wall_seconds": 41399.72212895751
+          }
+        },
+        "32": {
+          "2": {
+            "pid": 695,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 298,
+              "states": 20328,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 3.781330804031313e-11
+            },
+            "cpu_seconds": 42952.826330888995,
+            "wall_seconds": 42954.13146295864
+          },
+          "0": {
+            "pid": 694,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 298,
+              "states": 20188,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 2.944311461305915e-11
+            },
+            "cpu_seconds": 42813.320389388995,
+            "wall_seconds": 42814.31627022568
+          },
+          "1": {
+            "pid": 691,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 298,
+              "states": 20161,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 2.62403432316205e-11
+            },
+            "cpu_seconds": 42847.180275689,
+            "wall_seconds": 42848.18100308906
+          },
+          "3": {
+            "pid": 696,
+            "kind": "fresh_state_shard_progress",
+            "progress": {
+              "sequence": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+              "component": 298,
+              "states": 20306,
+              "events": 0,
+              "predictions": 0,
+              "max_abs_error": 2.4931168240982515e-11
+            },
+            "cpu_seconds": 42649.838326484,
+            "wall_seconds": 42650.69613649696
+          }
+        }
+      },
+      "admission": {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "units": [
+          5,
+          23,
+          32,
+          77
+        ],
+        "available_cpu_slots": 104,
+        "requested_cpu_processes": 16,
+        "available_memory_bytes": 244317626368,
+        "required_memory_bytes": 141733920768,
+        "free_disk_bytes": 7765362384896,
+        "required_disk_bytes": 58619359595
+      },
+      "bootstrap_dns_errors": 0,
+      "partial_progress_records": 11,
+      "errors": []
+    }
+  ],
+  "workers": [
+    {
+      "id": "10.100.34.130-5090:gpu0,1,2,3",
+      "task": "a1c172d022044464869218bd51dd071a"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": "b40ecd54ae024640a8c13eb451573ce0"
+    },
+    {
+      "id": "10.100.34.130-5090:gpu4,5,6,7",
+      "task": "b51bb4f6677c4b64834ceca25ed6d6b9"
+    }
+  ]
+}

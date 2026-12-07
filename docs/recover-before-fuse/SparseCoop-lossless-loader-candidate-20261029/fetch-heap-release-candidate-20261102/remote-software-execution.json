@@ -1,0 +1,22 @@
+{
+  "exit": 0,
+  "stdout": "{\"checks\": [\"original args kwargs identity data and callback order retained\", \"no fetch-result cache or deduplication\", \"original exception identity with no later trim ValueError\", \"original exception identity with no later trim StopIteration\", \"reject invalid trim return False\", \"reject invalid trim return True\", \"reject invalid trim return -1\", \"reject invalid trim return 2\", \"reject invalid trim return None\", \"valid trim return 0\", \"valid trim return 1\", \"reject invalid worker or parent context without mutation\", \"reject invalid worker or parent context without mutation\", \"reject invalid worker or parent context without mutation\", \"reject invalid worker or parent context without mutation\", \"reject invalid worker or parent context without mutation\", \"reject invalid worker or parent context without mutation\", \"real fork child wraps factory; parent remains unchanged\", \"original factory and bound fetch forwarded exactly\", \"second child installation rejected\", \"actual glibc trim binds and preserves Python RNG and live payload\"], \"control_count\": 21, \"child_software_proof\": {\"kind\": \"child_original_fetch_then_glibc_trim_unqualified_v1\", \"pid\": 613754, \"parent_pid\": 613753, \"worker_id\": 0, \"workers\": 24, \"original_factory_called\": true, \"parent_patch\": false, \"model_or_full_pipeline_qualified\": false}, \"candidate_sha256\": \"ffee5b4297e0c7df298b8ad7f949d5dc23ef3e3f97735d4921d4ae1a12d039e0\", \"actual_SparseCoop_pipeline_executed\": false, \"original_PyTorch_worker_factory_not_yet_verified\": true, \"full_batch_layout_RNG_control_still_required\": true, \"memory_benefit_proven\": false, \"native_eight_rank_qualified\": false, \"model_executed\": false, \"Mac_computation\": false}\n",
+  "stderr": "",
+  "numerical_or_pipeline_attempt_consumed": false,
+  "report": {
+    "bytes": 1835,
+    "sha256": "fe8e99769ec51d7379966f0ce9d749f028ca73507c7bf3413120b8b16e0fb750"
+  },
+  "source_pins": [
+    {
+      "name": "fetch_heap_release.py",
+      "bytes": 3388,
+      "sha256": "ffee5b4297e0c7df298b8ad7f949d5dc23ef3e3f97735d4921d4ae1a12d039e0"
+    },
+    {
+      "name": "check_protocol.py",
+      "bytes": 5795,
+      "sha256": "38502e8e2de5386d2d01a5ce23bd08c52a54b2f14c82595cafcb0a1bd2b848a4"
+    }
+  ]
+}

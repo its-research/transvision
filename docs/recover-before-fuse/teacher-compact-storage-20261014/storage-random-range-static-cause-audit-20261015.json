@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-10-15T12:07:25.174739+00:00",
+  "scope": "static diagnosis of exact running candidate sources, interpreted with 20:04 live evidence; not a live stack trace",
+  "source_SHA256": {
+    "range_sqlite_candidate.py": "1080fc234313354f35b18f9e2491818ce69bbd167deaf258a10fc55373c618f0",
+    "indexed_archive_from_binding_candidate.py": "3e6bd386c7bd38cbe7e0412339187b3aa9331dc6e8c26a4ecfaca5a95df66763",
+    "unbuffered_indexed_archive_candidate.py": "9b5c87f7627f6efa3d41c4cb3da2362fdc238df076b333a249c9678fcb2c06f8",
+    "run_virtual_teacher_storage_unbuffered_candidate.py": "364ea109dca3f53e95940a224393f1ce6212ee8a4e12d6996c65da6f353c012f",
+    "compact_verified_pages_candidate.py": "87da8389c79aa5e14503abb63faa0dd3c6df698f9a4e49525f672541d6e7a3dd"
+  },
+  "actual_path": {
+    "compressed_block_LRU_bytes": 67108864,
+    "decoded_page_LRU_bytes": 67108864,
+    "decoded_window_bytes": 4194304,
+    "gzip_restart_spacing_bytes": 16777216,
+    "max_index_points": 8194,
+    "buffered_random_prefetch_bypassed": true,
+    "SQLite_cache_size_KiB": 128
+  },
+  "supported_mechanism": "Decoded-window or compressed-block cache misses may revisit gzip restart segments and refetch previously evicted verified compressed blocks. The cumulative byte counter includes every successful range fetch, not unique source bytes or disk writes.",
+  "unsupported_cause_rejected": "The running path does not lack a decoded-page cache: it already has a 64MiB LRU with 4MiB windows.",
+  "pre_first_output_path": [
+    "original full member SHA",
+    "read-only SQLite open",
+    "PRAGMA integrity_check",
+    "schema read and validation",
+    "first compact destination touch"
+  ],
+  "exact_current_subphase": "unknown; no fresh process stack or query-level telemetry",
+  "constraints": {
+    "do_not_skip_integrity_check": true,
+    "do_not_increase_cache_or_index_point_caps": true,
+    "do_not_extract_70GB_original_database": true,
+    "do_not_modify_live_job": true,
+    "do_not_auto_retry_if_terminal_failure": true
+  },
+  "latest_half_hour_evidence": "docs/recover-before-fuse/teacher-compact-storage-20261014/storage-half-hour-delta-20261015-2004.json",
+  "next_action": "retain the approved original runtime deadline; on terminal result verify all full storage gates or preserve the failure before proposing another execution",
+  "storage_qualified": false,
+  "scientific_acceptance": false
+}

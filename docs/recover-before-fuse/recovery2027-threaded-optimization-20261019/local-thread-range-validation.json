@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "parity_checks": 23695,
+  "benchmark": {
+    "frozen": {
+      "seconds": [
+        0.2700614579953253,
+        0.26998470904072747,
+        0.27104145899647847
+      ],
+      "median_seconds": 0.2700614579953253,
+      "native_workers": 0
+    },
+    "1_threads": {
+      "seconds": [
+        0.0016322909505106509,
+        0.001675790990702808,
+        0.0016560829826630652
+      ],
+      "median_seconds": 0.0016560829826630652,
+      "native_workers": 1
+    },
+    "2_threads": {
+      "seconds": [
+        0.0015922909951768816,
+        0.0016888329992070794,
+        0.0016189159941859543
+      ],
+      "median_seconds": 0.0016189159941859543,
+      "native_workers": 2
+    },
+    "4_threads": {
+      "seconds": [
+        0.0015636669704690576,
+        0.0015795829822309315,
+        0.0015222079819068313
+      ],
+      "median_seconds": 0.0015636669704690576,
+      "native_workers": 4
+    },
+    "8_threads": {
+      "seconds": [
+        0.0015636669704690576,
+        0.0015656669856980443,
+        0.0016151670133695006
+      ],
+      "median_seconds": 0.0015656669856980443,
+      "native_workers": 8
+    },
+    "16_threads": {
+      "seconds": [
+        0.0016243749996647239,
+        0.0016207089647650719,
+        0.0015952499816194177
+      ],
+      "median_seconds": 0.0016207089647650719,
+      "native_workers": 16
+    },
+    "32_threads": {
+      "seconds": [
+        0.001665084040723741,
+        0.0016514589660800993,
+        0.0017346660024486482
+      ],
+      "median_seconds": 0.001665084040723741,
+      "native_workers": 32
+    },
+    "64_threads": {
+      "seconds": [
+        0.0019304169691167772,
+        0.0018827079911716282,
+        0.0019714160007424653
+      ],
+      "median_seconds": 0.0019304169691167772,
+      "native_workers": 64
+    }
+  },
+  "source_sha256": {
+    "identity_forest.py": "a37b66a4de30dab9c4e5b14dc7b850eaf1615a9d48877d7c5406c9ee968950d8",
+    "paper_decision.py": "3b9ceb5767b83adb385842f798bc0cbdb9dbf4d8b08e376b8c226d27aaa8707e",
+    "recovery_off_tracking.py": "4525e65a2a85a37c19aa5618a8cd5993d271fa4650266fbe3dcc61c1b3d465b2"
+  },
+  "candidate_sha256": {
+    "restricted_children.cpp": "8ea57274e35c7874a9988830d4adde74ad78575f8c46249149f973dbee94f7e2",
+    "threaded_factors.py": "1fa3489bf51c591c43367eeb183a27bf9fb2b0ee05404e99d764ebb2b54fb2ed",
+    "validate_thread_range.py": "1bc7a7d3f88b10a1b705b0ff17ba0fb12c948868177d5aab00a0b3768e6d0cf7"
+  },
+  "library_sha256": "18456c760bfb3fa7a505d005e14d66cddfe278952f84310ba24e300858df753b",
+  "scope": "local synthetic ordered-child/root and exact search-result parity; isolated hot-path timings",
+  "full_replay_accepted": false,
+  "Linux_runtime_qualified": false
+}

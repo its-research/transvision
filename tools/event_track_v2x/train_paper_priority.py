@@ -2,9 +2,11 @@
 """Export actual train-side paper teacher traces and reuse the priority
 trainer."""
 import argparse
+from contextlib import ExitStack
 import json
 import sys
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
@@ -39,56 +41,66 @@ def export(replay, receipt_sha256, output):
     config = allocation_configuration(c)
     binding = training_binding(config, plan['scorer_signature'], producer)
     validate_backend_binding(binding, plan_sources=plan['source_sha256'])
-    groups = {}
-    frames = 0
-    for line in (root / 'audit.jsonl').read_bytes().splitlines():
-        audit = json.loads(line)
-        frames += 1
-        if audit.get('training_trace_only') is not True or audit.get('offline_counterfactual_probes') is not True:
-            raise ValueError('nonteacher audit')
-        scene = audit['sequence_id']
-        groups.setdefault(scene, [])
-        for event in audit['allocation_trace']:
-            record = event['allocation_training']
-            if record['feature_recipe'] != RECIPE or record['target_recipe'] != TARGET:
-                raise ValueError('teacher recipe differs')
-            options = record['candidates']
-            x = np.asarray([r['features'] for r in options])
-            y = np.asarray([r['target'] for r in options])
-            _validate_group(x, y)
-            for r, features, target in zip(options, x, y):
-                expected = features[0] * (r['model_bound_before'] - r['model_bound_after']) / max(1, r['charged_steps'])
-                if abs(expected - target) > 1e-12:
-                    raise ValueError('teacher target arithmetic differs')
-            groups[scene].append(dict(features=x.tolist(), targets=y.tolist()))
-    if frames != receipt['completed_events'] or sorted(groups) != receipt['completed_sequences']:
-        raise ValueError('incomplete teacher cohort')
     if output.exists():
         raise ValueError('create-once teacher data required')
-    output.mkdir()
-    shards = []
-    for index, (scene, rows) in enumerate(sorted(groups.items())):
-        path = output / f'sequence-{index:04d}.jsonl'
-        with path.open('xb') as f:
-            for row in rows:
-                f.write(canonical(row) + b'\n')
-        shards.append(dict(sequence_id=scene, path=path.name, sha256=sha_file(path), groups=len(rows), rows=sum(len(r['targets']) for r in rows)))
-    manifest = dict(
-        kind=DATA_KIND,
-        split='train',
-        feature_recipe=RECIPE,
-        feature_names=FEATURES,
-        target_recipe=TARGET,
-        shards=shards,
-        replay_receipt_sha256=receipt_sha256,
-        source_sha256=sources,
-        binding=binding,
-        full_official_train_trace=False,
-        labels_are_model_not_true_risk=True,
-        future_or_gt_inputs=False,
-        paper_eligible=False,
-        fixture=receipt['fixture'])
-    (output / 'manifest.json').write_bytes(canonical(manifest))
+    sequences = receipt['completed_sequences']
+    if sequences != sorted(set(sequences)):
+        raise ValueError('incomplete teacher cohort')
+    with TemporaryDirectory(dir=output.parent, prefix='.priority-export-') as scratch:
+        staged = Path(scratch) / 'export'
+        staged.mkdir()
+        paths = {scene: staged / f'sequence-{i:04d}.jsonl' for i, scene in enumerate(sequences)}
+        counts = {scene: dict(events=0, groups=0, rows=0) for scene in sequences}
+        frames = 0
+        with (root / 'audit.jsonl').open('rb') as trace, ExitStack() as streams:
+            shards = {scene: streams.enter_context(path.open('xb')) for scene, path in paths.items()}
+            for line in trace:
+                audit = json.loads(line)
+                scene = audit['sequence_id']
+                if scene not in paths:
+                    raise ValueError('teacher trace contains an unexpected sequence')
+                if audit.get('training_trace_only') is not True or audit.get('offline_counterfactual_probes') is not True:
+                    raise ValueError('nonteacher audit')
+                frames += 1
+                counts[scene]['events'] += 1
+                for event in audit['allocation_trace']:
+                    record = event['allocation_training']
+                    if record['feature_recipe'] != RECIPE or record['target_recipe'] != TARGET:
+                        raise ValueError('teacher recipe differs')
+                    options = record['candidates']
+                    x = np.asarray([r['features'] for r in options])
+                    y = np.asarray([r['target'] for r in options])
+                    _validate_group(x, y)
+                    for r, features, target in zip(options, x, y):
+                        expected = features[0] * (r['model_bound_before'] - r['model_bound_after']) / max(1, r['charged_steps'])
+                        if abs(expected - target) > 1e-12:
+                            raise ValueError('teacher target arithmetic differs')
+                    shards[scene].write(canonical(dict(features=x.tolist(), targets=y.tolist())) + b'\n')
+                    counts[scene]['groups'] += 1
+                    counts[scene]['rows'] += len(y)
+        if frames != receipt['completed_events'] or any(not c['events'] for c in counts.values()):
+            raise ValueError('incomplete teacher cohort')
+        if sha_file(root / 'audit.jsonl') != receipt['files']['audit.jsonl'] or allocation_sources() != sources:
+            raise ValueError('teacher trace or sources changed during export')
+        manifest = dict(
+            kind=DATA_KIND,
+            split='train',
+            feature_recipe=RECIPE,
+            feature_names=FEATURES,
+            target_recipe=TARGET,
+            shards=[dict(sequence_id=scene, path=path.name, sha256=sha_file(path),
+                         groups=counts[scene]['groups'], rows=counts[scene]['rows'])
+                    for scene, path in paths.items()],
+            replay_receipt_sha256=receipt_sha256,
+            source_sha256=sources,
+            binding=binding,
+            full_official_train_trace=False,
+            labels_are_model_not_true_risk=True,
+            future_or_gt_inputs=False,
+            paper_eligible=False,
+            fixture=receipt['fixture'])
+        (staged / 'manifest.json').write_bytes(canonical(manifest))
+        staged.rename(output)
     return manifest
 
 

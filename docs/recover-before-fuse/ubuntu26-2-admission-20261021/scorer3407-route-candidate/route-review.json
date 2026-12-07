@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-10-21T15:31:49.768985+00:00",
+  "seed": 3407,
+  "changes": [
+    {
+      "file": "score_complete_cache_CUDA.py",
+      "source_sha256": "14f6f3d68e3eda7aaf39b8a25c153a56584dd893361addc6ac87189663c3d621",
+      "candidate_sha256": "568ab63c2225e7ebee56f6e46ac53275cccb79f76280cebeca0ccbacb98ff7f8",
+      "reverse_AST_identical": true,
+      "allowed_changes": [
+        [
+          "torch.cuda.get_device_capability(rank)==(8,0)",
+          "torch.cuda.get_device_capability(rank)==tuple(plan['hardware_contract']['compute_capability'])"
+        ],
+        [
+          "assert 'sm_80' in torch.cuda.get_arch_list()",
+          "assert plan['hardware_contract']['native_architecture'] in torch.cuda.get_arch_list()"
+        ]
+      ]
+    },
+    {
+      "file": "verify_complete_cache_CUDA.py",
+      "source_sha256": "8ee1eed726067ef1521e42cc0e569723a9fe5784a447f62e7d6c0d39d96a02a6",
+      "candidate_sha256": "545f8eb372343b5953428f5715fcb236dfdde945da38a64549973eee277cdef7",
+      "reverse_AST_identical": true,
+      "allowed_changes": [
+        [
+          "'sm_80' in receipt['native_architectures']",
+          "plan['hardware_contract']['native_architecture'] in receipt['native_architectures']"
+        ]
+      ]
+    },
+    {
+      "file": "collect_complete_scorer.py",
+      "source_sha256": "53550b08cf618306f7ecf0ddfd15c3207d572c64a0335a63bf2860ca35e01325",
+      "candidate_sha256": "8251644330d7699c007172100cf554e3775cb248ec499fef0590fc59f7ac107a",
+      "reverse_AST_identical": true,
+      "allowed_changes": [
+        [
+          "'sm_80' in receipt['native_architectures']",
+          "plan['hardware_contract']['native_architecture'] in receipt['native_architectures']"
+        ],
+        [
+          "V2V-A100-complete-scorer-terminal-20261021",
+          "V2V-ubuntu26-2-complete-scorer-terminal-20261021"
+        ]
+      ]
+    }
+  ],
+  "original_numeric_and_storage_behavior_preserved": true,
+  "task_created": false,
+  "resource_admitted": false,
+  "requires_seed3407_bound_payload_and_plan": true
+}

@@ -1,0 +1,89 @@
+{
+  "at": "2026-10-27T02:47:38.464375+08:00",
+  "read_only": true,
+  "remote": {
+    "V2V_unit4": {
+      "id": "8e05134bd9fa4b3a88b6e0217b803be2",
+      "status": "in_progress",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "artifacts": [
+        "complete-unit-resource",
+        "nominal-original-path-readback",
+        "original-row-device-0",
+        "original-row-device-1",
+        "original-row-device-2",
+        "original-row-device-3",
+        "runtime-admission-result"
+      ],
+      "progress": [
+        {
+          "phase": "complete_original_sequence_running",
+          "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_1",
+          "wall_seconds": 3241.1525817019865,
+          "process_CPU_seconds": 3240.58,
+          "output_bytes": 236394795
+        }
+      ]
+    },
+    "teacher3407_numeric": {
+      "id": "cf529ba944c04448bb371e1b45a98a7c",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "artifacts": [
+        "resource-admission"
+      ],
+      "progress": [
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0002",
+          "wall_seconds": 16620.180599988904,
+          "CPU_seconds": 16618.56
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0000",
+          "wall_seconds": 16620.179237663746,
+          "CPU_seconds": 16619.109999999997
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0001",
+          "wall_seconds": 16620.329031459056,
+          "CPU_seconds": 16617.879999999997
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0004",
+          "wall_seconds": 16620.172511186916,
+          "CPU_seconds": 16617.48
+        }
+      ]
+    }
+  },
+  "local_unit3": {
+    "existing_session_id": 42915,
+    "state_process": [
+      {
+        "pid": "66103",
+        "ppid": "63479",
+        "elapsed": "01:04:25",
+        "CPU_time": "361:09.23",
+        "CPU_percent": "98.7"
+      }
+    ],
+    "last_state_progress": {
+      "kind": "fresh_state",
+      "progress": {
+        "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_0",
+        "component": 269,
+        "states": 114511,
+        "events": 0,
+        "predictions": 0,
+        "max_abs_error": 1.0545342377099587e-11
+      }
+    },
+    "state_report_exists": false,
+    "six_checks_summary_exists": false,
+    "log_only_is_not_liveness": true
+  }
+}

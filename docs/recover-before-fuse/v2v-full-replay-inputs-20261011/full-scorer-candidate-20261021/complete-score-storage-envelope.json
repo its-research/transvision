@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-10-21T01:18:30.592463+00:00",
+  "inventory_sha256": "e69fbc514ca4339293f1bab05c4ac0cbf0b213e82d7eb015a111b6920acdefc4",
+  "raw_detection_rows_upper_bound": 688578,
+  "score_JSON_bytes_per_row_envelope": 936,
+  "score_JSON_bytes_envelope": 644509008,
+  "numeric_array_bytes": 1696656192,
+  "uncompressed_numeric_and_score_bytes_envelope": 2341165200,
+  "archive_coexists_with_original_outputs": true,
+  "exclusions": [
+    "NPZ headers and compression overhead",
+    "tar gzip overhead",
+    "receipts and verification reports",
+    "inputs and installed environment",
+    "upload staging copies"
+  ],
+  "assumptions": [
+    "At most 9 context indices and 9 values per score vector",
+    "Finite float64 JSON tokens fit within 32 characters",
+    "Row and context indices fit signed int64"
+  ],
+  "resource_admitted": false,
+  "peak_RAM_bound": false
+}

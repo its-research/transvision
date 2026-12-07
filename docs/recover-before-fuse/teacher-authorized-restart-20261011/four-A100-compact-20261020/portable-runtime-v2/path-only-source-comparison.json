@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "oracle.py": {
+      "original_sha256": "9739a20b52db010187bdf7942664df792942e56484db5ff01db27b47683963c1",
+      "candidate_sha256": "686e72bf8180d90405da8070525a1bcb294871fb636fa6165d5fbc7d10ca8f78",
+      "only_allowed_assignments_changed": [
+        "ACTION_PATH",
+        "TREE_PATH"
+      ],
+      "remaining_AST_exact": true
+    },
+    "trajectory.py": {
+      "original_sha256": "c6d2e0ece285d7eaf160618bed3979bb9e849db97e337a3cdd30c7687d71de57",
+      "candidate_sha256": "6586c45b3256852774aa0929c885ead43ee6225904a4a388d356bbb97ba6711b",
+      "only_allowed_assignments_changed": [
+        "NUMERIC_SHA"
+      ],
+      "remaining_AST_exact": true
+    }
+  },
+  "numerical_logic_AST_unchanged": true,
+  "real_teacher_acceptance": false
+}

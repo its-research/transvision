@@ -1,0 +1,82 @@
+{
+  "kind": "F0080_fixed_output_joint_GT_geometry_original_inputs_v1",
+  "assets": {
+    "joint_archive": {
+      "path": "/Volumes/Data/test/recover-before-fuse/artifacts/spd-mht-k4-gt-source-recovery-20260929/V2X-Seq-SPD.zip",
+      "bytes": 234358463,
+      "sha256": "10bbf7130114e693cda8c99c6f3e0f88949b2224be9725a268cd5ee3825c97c1"
+    },
+    "qualified_selected_pair": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-selected9D-input-preparation-20261031T115018/complete-selected-state-pair-readback.json",
+      "bytes": 4262,
+      "sha256": "f4464c8a18c15eacdabda515dd2ac60fae45f1b6f13644bc400d9426da70310b"
+    },
+    "baseline_outputs": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-selected9D-input-preparation-20261031T115018/state-pair-once/baseline-selected-outputs.json",
+      "bytes": 77432,
+      "sha256": "114e8412c90507c2ba2c1dafab5de67b300e426bb004fc904e016ef9b688e781"
+    },
+    "control_outputs": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-selected9D-input-preparation-20261031T115018/state-pair-once/control-selected-outputs.json",
+      "bytes": 77425,
+      "sha256": "b23e402db44c9a147df9ad2286fba7b89d1079084b63f7beec6f9c25c138e22c"
+    },
+    "legacy_event10": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-fixed-output-GT-geometry-preparation-20261031/legacy-baseline-event10.json",
+      "bytes": 982,
+      "sha256": "8d3f16ed7c3e6834e579c6a07a92b3b6fa30c18eca10968aec4e323658f26dac"
+    },
+    "joint_source_receipt": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-joint-GT-asset-source-20261031T130521/joint-GT-source-readback.json",
+      "bytes": 7332,
+      "sha256": "d630fdeaa94f4d90fa4b88b6de068a8f9fc7283eb476491106e3badda7eae68c"
+    },
+    "posthoc_metadata_source": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-posthoc-source-routing-20261031T124919/source-routing-readback.json",
+      "bytes": 110016,
+      "sha256": "fd59ac55328aa7f45f5b58b12d6d45b42cdb36eb6a333ce036f39ff53fc1af33"
+    }
+  },
+  "GT_and_pose_members": {
+    "GT": {
+      "member": "V2X-Seq-SPD/cooperative/label/014589.json",
+      "bytes": 10451,
+      "sha256": "ba89eae2ae2766b2983fe1fd813947cc727c626f51e2597fad85bfe809ab4835"
+    },
+    "lidar": {
+      "member": "V2X-Seq-SPD/vehicle-side/calib/lidar_to_novatel/014589.json",
+      "bytes": 425,
+      "sha256": "7363f133be1ae91a7e7c8fa24bad4f70243d4157f1e3a3120b289c69ca766a9a"
+    },
+    "world": {
+      "member": "V2X-Seq-SPD/vehicle-side/calib/novatel_to_world/014589.json",
+      "bytes": 296,
+      "sha256": "e0d13dede145349b75f46801e4f6cb8ba8acdd92ed76a11863593063bfc6b7cd"
+    }
+  },
+  "sequence": "0080",
+  "event": 10,
+  "seed": 1337,
+  "reference_timestamp_us": 1626240187004518,
+  "decision_timestamp_us": 1626240187104518,
+  "original_prediction_commit": "5168b8fc3e5fcfc4a20c6b308c59e48df09db080e8592a2ed3e97ff6703b40c1",
+  "coordinate_frame": "world",
+  "state_layout": "gravity_xyz_length_width_height_yaw_vxy",
+  "legacy_car_family_mapping": [
+    "Car",
+    "Truck",
+    "Van",
+    "Bus"
+  ],
+  "original_strict_ROI_m": 50,
+  "original_strict_XY_match_m": 2,
+  "expected_original_ROI_counts": {
+    "predictions": 8,
+    "GT": 3
+  },
+  "original_semantic_ATOL_RTOL": [
+    1e-08,
+    1e-08
+  ],
+  "raw_GT_objects_not_parsed_during_preparation": true
+}

@@ -1,0 +1,277 @@
+{
+  "at": "2026-10-31T03:15:01.772975+08:00",
+  "kind": "four_original_premise_fixture_independent_rational_arithmetic_v1",
+  "source_pins": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/tests/event_track_v2x/test_hypothesis_bank.py",
+      "bytes": 18355,
+      "sha256": "09b21c3eb3961279e774d2110059d7e7cd0ed4855805aca5cc023c04791ee165"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/tools/event_track_v2x/verify_recoverable_pipeline.py",
+      "bytes": 16248,
+      "sha256": "a7fc6edf323839497f1c2254ca5d25ed13341e47cef7ddbe2ad2a96dd8d7bf37"
+    },
+    {
+      "path": "/Users/lbin/thesis/tracking/recover-before-fuse/theory.md",
+      "bytes": 16456,
+      "sha256": "c79bba38ad973310d519b6c7e655c4afa70332190dc3304da115ec6b63097e57"
+    }
+  ],
+  "entry": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F-original-four-premise-exact-arithmetic-20261031/check_original_four_once.py",
+    "bytes": 7280,
+    "sha256": "3be11fe4ff7528d99bb422bae3fb8708e2f7b37420abe9f9a3fa7f238b65da31"
+  },
+  "case_count": 4,
+  "cases": [
+    {
+      "id": "finite_likelihood_ratio",
+      "source_function": "test_bayes_omitted_mass_formula_and_likelihood_ratio_bound",
+      "inputs": {
+        "prior_omitted": {
+          "numerator": 1,
+          "denominator": 1000
+        },
+        "true_likelihood_ratio": {
+          "numerator": 1000000,
+          "denominator": 1
+        },
+        "unsupported_kappa": {
+          "numerator": 2,
+          "denominator": 1
+        }
+      },
+      "exact": {
+        "posterior_omitted": {
+          "numerator": 1000000,
+          "denominator": 1000999
+        },
+        "valid_kappa_upper": {
+          "numerator": 1000000,
+          "denominator": 1000999
+        },
+        "invalid_kappa_upper": {
+          "numerator": 2,
+          "denominator": 1001
+        }
+      },
+      "premise": "v/u <= claimed finite kappa",
+      "premise_holds": false,
+      "invalid_guarantee_rejected": true,
+      "valid_model_statement": "Actual kappa gives equality; unsupported smaller kappa is rejected"
+    },
+    {
+      "id": "common_action_space",
+      "source_function": "test_shared_action_space_and_calibration_are_necessary_not_automatically_true",
+      "inputs": {
+        "posterior": [
+          {
+            "numerator": 1,
+            "denominator": 1
+          }
+        ],
+        "loss_rows": [
+          [
+            {
+              "numerator": 0,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": 1,
+              "denominator": 1
+            }
+          ]
+        ],
+        "full_action_indices": [
+          0,
+          1
+        ],
+        "restricted_action_indices": [
+          1
+        ],
+        "omitted": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "exact": {
+        "restricted_regret": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "inapplicable_same_action_bound": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "premise": "Both decisions minimize over the same action space",
+      "premise_holds": false,
+      "invalid_guarantee_rejected": true,
+      "valid_model_statement": "Zero omitted probability does not restore a deleted action"
+    },
+    {
+      "id": "model_calibration",
+      "source_function": "test_shared_action_space_and_calibration_are_necessary_not_automatically_true",
+      "inputs": {
+        "model": [
+          {
+            "numerator": 999,
+            "denominator": 1000
+          },
+          {
+            "numerator": 1,
+            "denominator": 1000
+          }
+        ],
+        "truth": [
+          {
+            "numerator": 1,
+            "denominator": 1000
+          },
+          {
+            "numerator": 999,
+            "denominator": 1000
+          }
+        ],
+        "loss_rows": [
+          [
+            {
+              "numerator": 0,
+              "denominator": 1
+            },
+            {
+              "numerator": 1,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": 1,
+              "denominator": 1
+            },
+            {
+              "numerator": 0,
+              "denominator": 1
+            }
+          ]
+        ],
+        "model_omitted": {
+          "numerator": 1,
+          "denominator": 1000
+        }
+      },
+      "exact": {
+        "model_action": 0,
+        "true_optimal_action": 1,
+        "true_regret": {
+          "numerator": 499,
+          "denominator": 500
+        },
+        "model_truth_TV": {
+          "numerator": 499,
+          "denominator": 500
+        },
+        "invalid_zero_model_error_bound": {
+          "numerator": 1,
+          "denominator": 1000
+        },
+        "valid_TV_aware_but_trivial_bound": {
+          "numerator": 1,
+          "denominator": 1
+        }
+      },
+      "premise": "Model posterior cannot be assumed equal to truth",
+      "premise_holds": false,
+      "invalid_guarantee_rejected": true,
+      "valid_model_statement": "Known synthetic TV term restores only the trivial unit bound; real-data TV remains unknown"
+    },
+    {
+      "id": "conditional_component_independence",
+      "source_function": "independence_counterexample",
+      "inputs": {
+        "coupled_joint_weights": {
+          "unmatched_unmatched": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "unmatched_matched": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "matched_unmatched": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "matched_matched": {
+            "numerator": 100,
+            "denominator": 1
+          }
+        },
+        "independent_local_Z": [
+          {
+            "numerator": 2,
+            "denominator": 1
+          },
+          {
+            "numerator": 2,
+            "denominator": 1
+          }
+        ],
+        "local_omitted": [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          }
+        ],
+        "retained_joint_state": "unmatched_unmatched"
+      },
+      "exact": {
+        "true_joint_Z": {
+          "numerator": 103,
+          "denominator": 1
+        },
+        "invalid_factorized_Z": {
+          "numerator": 4,
+          "denominator": 1
+        },
+        "dependence_determinant": {
+          "numerator": 99,
+          "denominator": 1
+        },
+        "true_joint_omitted": {
+          "numerator": 102,
+          "denominator": 103
+        },
+        "inapplicable_product_omitted": {
+          "numerator": 3,
+          "denominator": 4
+        }
+      },
+      "premise": "All coupling factors recorded and conditional factorization valid",
+      "premise_holds": false,
+      "invalid_guarantee_rejected": true,
+      "valid_model_statement": "Uncoupled all-one model has Z4 and omitted3/4; these do not certify the coupled model"
+    }
+  ],
+  "original_fixtures_not_modified": true,
+  "original_software_tests_not_rerun": true,
+  "production_modules_imported": false,
+  "dataset_or_model_or_event_replay": false,
+  "source_publication_or_network": false,
+  "added_CPU_RAM_thread_affinity_or_GPU_limits": false,
+  "independent_exact_arithmetic_only": true,
+  "numerical_interval_certificate": false,
+  "real_data_calibration_or_recovery_gain_proven": false,
+  "new_teacher_qualified_sequences": 0,
+  "full_F_accepted": false,
+  "full_A_K_complete": false,
+  "wall_seconds": 0.00630537502001971,
+  "CPU_seconds": 0.006304999999999998
+}

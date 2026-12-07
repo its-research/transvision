@@ -1,0 +1,80 @@
+{
+  "at": "2026-10-27T04:46:48.453190+08:00",
+  "synthetic_cases": [
+    {
+      "case": "below_birth",
+      "outputs_byte_exact": true,
+      "output_count": 0,
+      "original_state_updates": 1,
+      "candidate_state_updates": 0
+    },
+    {
+      "case": "eligible",
+      "outputs_byte_exact": true,
+      "output_count": 1,
+      "original_state_updates": 1,
+      "candidate_state_updates": 1
+    },
+    {
+      "case": "expired",
+      "outputs_byte_exact": true,
+      "output_count": 0,
+      "original_state_updates": 1,
+      "candidate_state_updates": 0
+    },
+    {
+      "case": "decayed",
+      "outputs_byte_exact": true,
+      "output_count": 0,
+      "original_state_updates": 1,
+      "candidate_state_updates": 0
+    },
+    {
+      "case": "ordered_CI",
+      "outputs_byte_exact": true,
+      "output_count": 1,
+      "original_state_updates": 2,
+      "candidate_state_updates": 2
+    },
+    {
+      "case": "late_CI",
+      "outputs_byte_exact": true,
+      "output_count": 1,
+      "original_state_updates": 5,
+      "candidate_state_updates": 5
+    },
+    {
+      "case": "late_below_birth",
+      "outputs_byte_exact": true,
+      "output_count": 0,
+      "original_state_updates": 5,
+      "candidate_state_updates": 0
+    }
+  ],
+  "cap_65536_enforced_both": true,
+  "filtered_history_later_reconstruction_equal": true,
+  "all_non_predict_function_AST_equal": true,
+  "loader_global_dependencies_checked": [
+    "immutable_float64",
+    "_inputs",
+    "covariance_intersection",
+    "wrap_angle",
+    "propagate",
+    "ci",
+    "_state",
+    "digest",
+    "canonical",
+    "_raw",
+    "_prefix",
+    "_observation",
+    "_charge_state",
+    "_ensure_state",
+    "_predict"
+  ],
+  "entry_sha256": "07db78b2439d5ab7c1129a5e542d260821b7c6874eef370252ce326bffa44a2d",
+  "loader_sha256": "a5ba553f06e4319324ded2dcc31307d247819d20a1d9027bbcd33ea7109db2ad",
+  "real_input_or_database_used": false,
+  "failed_production_event_replayed": false,
+  "production_failure_resolved": false,
+  "real_committed_control_retry_authorized": false
+}

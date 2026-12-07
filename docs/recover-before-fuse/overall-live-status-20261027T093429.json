@@ -1,0 +1,138 @@
+{
+  "at": "2026-10-27T09:34:29.144477+08:00",
+  "tasks": {
+    "teacher3407_numeric": {
+      "task_id": "cf529ba944c04448bb371e1b45a98a7c",
+      "status": "in_progress",
+      "artifacts": [
+        "resource-admission"
+      ],
+      "complete_numeric_reports": []
+    },
+    "teacher1337_producer": {
+      "task_id": "da292c8e4a084b689f8b1daedbc42cbd",
+      "status": "completed",
+      "artifacts": [
+        "exclusive-source-manifest",
+        "receipt",
+        "replay-rank0",
+        "replay-rank1",
+        "replay-rank2",
+        "replay-rank3",
+        "replay-rank4",
+        "replay-rank5",
+        "replay-rank6",
+        "replay-rank7"
+      ]
+    },
+    "V2V_unit4": {
+      "task_id": "8e05134bd9fa4b3a88b6e0217b803be2",
+      "status": "failed",
+      "artifacts": [
+        "complete-unit-log",
+        "complete-unit-resource",
+        "failed-partial-unit",
+        "nominal-original-path-readback",
+        "original-row-device-0",
+        "original-row-device-1",
+        "original-row-device-2",
+        "original-row-device-3",
+        "runtime-admission-failure",
+        "runtime-admission-result"
+      ]
+    }
+  },
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-27T01:34:10.456924+00:00"
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3",
+      "task": null,
+      "last_activity_time": "2026-10-27T01:34:24.145164+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "cf529ba944c04448bb371e1b45a98a7c",
+        "last_iteration": 0,
+        "name": "teacher3407 full46 independent numeric A100 four CPU lanes 20261026",
+        "running_time": 41147000
+      },
+      "last_activity_time": "2026-10-27T01:34:08.633373+00:00"
+    },
+    {
+      "id": "ubuntu26-2:gpu4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-27T01:34:26.062488+00:00"
+    },
+    {
+      "id": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-27T01:34:19.767334+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "3485ee95b7bf4412b4cba8f957cf7629",
+        "last_iteration": 0,
+        "name": "sam3_infer_roadnet_zjk_fisheye2_20261026",
+        "running_time": 65750000
+      },
+      "last_activity_time": "2026-10-27T01:34:22.554337+00:00"
+    }
+  ],
+  "teacher_latest_events": [
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "cf529ba944c04448bb371e1b45a98a7c",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "msg": "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0000\", \"wall_seconds\": 41040.439080807846, \"CPU_seconds\": 41038.39, \"RSS_bytes\": 600485888}\n",
+      "timestamp": 1793064837030,
+      "model_event": false,
+      "@timestamp": "2026-10-27T01:33:57.062Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "cf529ba944c04448bb371e1b45a98a7c",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "msg": "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0001\", \"wall_seconds\": 41040.56934347609, \"CPU_seconds\": 41037.17, \"RSS_bytes\": 565747712}\n",
+      "timestamp": 1793064831978,
+      "model_event": false,
+      "@timestamp": "2026-10-27T01:33:52.010Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "cf529ba944c04448bb371e1b45a98a7c",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "msg": "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0004\", \"wall_seconds\": 41040.41206507571, \"CPU_seconds\": 41036.67, \"RSS_bytes\": 611368960}\n",
+      "timestamp": 1793064826912,
+      "model_event": false,
+      "@timestamp": "2026-10-27T01:33:46.943Z",
+      "metric": "",
+      "variant": ""
+    },
+    {
+      "type": "log",
+      "level": "DEBUG",
+      "task": "cf529ba944c04448bb371e1b45a98a7c",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "msg": "{\"phase\": \"sequence_independent_running\", \"sequence\": \"0002\", \"wall_seconds\": 40980.434828706086, \"CPU_seconds\": 40977.66, \"RSS_bytes\": 708063232}\n",
+      "timestamp": 1793064816765,
+      "model_event": false,
+      "@timestamp": "2026-10-27T01:33:36.796Z",
+      "metric": "",
+      "variant": ""
+    }
+  ],
+  "tasks_mutated": false
+}

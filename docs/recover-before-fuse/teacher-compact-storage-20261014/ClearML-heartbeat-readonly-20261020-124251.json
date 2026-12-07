@@ -1,0 +1,569 @@
+{
+  "checked_at": "2026-10-20T04:42:51.731520+00:00",
+  "objective_SHA256": "40efd1ef3d6399adbf3d92caaedd1100a57f79591dec6523e069fd1834538c57",
+  "routing": {
+    "CPU_execution": "A100 via ClearML with CUDA disabled, or explicitly admitted SSH112; observe actual CPU RAM disk without adding arbitrary hard caps",
+    "multi_GPU": [
+      "A100"
+    ],
+    "single_GPU": "10.100.35.112",
+    "subsequent_training_GPU_count": 4
+  },
+  "tasks": [
+    {
+      "completed": "2026-10-19T05:43:49.584000+00:00",
+      "id": "11359cd1a18c4083bb144ca3f6a6f352",
+      "last_worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "last_worker_report": "2026-10-19T05:43:44.401000+00:00",
+      "status": "stopped",
+      "label": "recovery2027",
+      "queue": "b4848a934ecc4aa6b48a80e6fc8ec602",
+      "artifacts": []
+    },
+    {
+      "completed": "2026-10-11T03:28:24.247000+00:00",
+      "id": "166327b707434299bc0b09e09cb93b6f",
+      "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "last_worker_report": "2026-10-11T03:28:18.937000+00:00",
+      "status": "completed",
+      "label": "native1337",
+      "queue": "f599c282a8a848d1a0c8d47519a679c3",
+      "artifacts": [
+        {
+          "key": "checkpoint",
+          "hash": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b",
+          "content_size": 9624
+        },
+        {
+          "key": "identity-training",
+          "hash": "214c138cb0c5c92873fb98d04ea4380a6f1c9bc712eb75d1bd76ef0f8f938b94",
+          "content_size": 126828206
+        },
+        {
+          "key": "plan",
+          "hash": "74f7265366fee0a85ba9b7caaa79ab70ab352585b02a6f0eff2cfe38286315f8",
+          "content_size": 13155
+        },
+        {
+          "key": "receipt",
+          "hash": "5f2db3850fb73b10e8400be367373abea29e694edaa10c7f91ac2a88d1ebe87b",
+          "content_size": 140786
+        },
+        {
+          "key": "recipe",
+          "hash": "964debd931484e9c88ebb7a7876956902d10d79f16d6577cc61e901794131621",
+          "content_size": 734
+        },
+        {
+          "key": "runtime-before-launch",
+          "hash": "a830fa168823dd956ec52e8112b738c47da62a81a67723a82f063db47b613d84",
+          "content_size": 1659
+        }
+      ]
+    },
+    {
+      "completed": "2026-10-10T02:04:42.680000+00:00",
+      "id": "1b7f24ea882d4534b573e281f4631281",
+      "last_worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_worker_report": "2026-10-10T02:04:23.973000+00:00",
+      "status": "failed",
+      "label": "recovery1337",
+      "queue": "9350f33af13a448da8339eb7bea52fdf",
+      "artifacts": [
+        {
+          "key": "exclusive-source-manifest",
+          "hash": "b31b33e036a244f7d28f174976628a2568e4371ee8b33702c78d857f3ba98942",
+          "content_size": 4168
+        },
+        {
+          "key": "receipt",
+          "hash": "4d79d5d6a3f3e24050663cd73ec5ac078d73d4406bb26957ed1a06a16542211d",
+          "content_size": 9175
+        },
+        {
+          "key": "replay-rank0",
+          "hash": "5f4447e955de7c46fb13fea746b9ee3bce7898ee019d256ac971a122aeaff0f4",
+          "content_size": 76211358
+        },
+        {
+          "key": "replay-rank1",
+          "hash": "20ca22f5fd16ab7ad8e1d0de46dddb8a4803d55ab67f617589cf0431d968ab86",
+          "content_size": 60100198
+        },
+        {
+          "key": "replay-rank2",
+          "hash": "b3b108d4af4712455a1ba970a0f06657a9546b62cbb766b3c8694277581b18c6",
+          "content_size": 68478407
+        },
+        {
+          "key": "replay-rank3",
+          "hash": "f1080d0ca96cdb49fc51c597b698cc754b084f4946705332e267202d29dd029b",
+          "content_size": 67385954
+        }
+      ]
+    },
+    {
+      "completed": "2026-10-11T04:58:04.854000+00:00",
+      "id": "2a656949ec7c4b799a934aa2d47df3d2",
+      "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "last_worker_report": "2026-10-11T04:57:42.923000+00:00",
+      "status": "completed",
+      "label": "native3407",
+      "queue": "f599c282a8a848d1a0c8d47519a679c3",
+      "artifacts": [
+        {
+          "key": "checkpoint",
+          "hash": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3",
+          "content_size": 9624
+        },
+        {
+          "key": "identity-training",
+          "hash": "4d1c491a622547f7c350ecf0e912e32348fbd4fd7ef2273df099ade5b7c687d8",
+          "content_size": 123224521
+        },
+        {
+          "key": "plan",
+          "hash": "3ac0b8d0e1ea70009bf3cf38bf093129c50052f94b2f145420cb0438751749a7",
+          "content_size": 13155
+        },
+        {
+          "key": "receipt",
+          "hash": "5f29664ee57d489f12f85936c92058449ab37c97ec9f056c7ccbd4d9100a503c",
+          "content_size": 140761
+        },
+        {
+          "key": "recipe",
+          "hash": "ac09c6bf6701b5bec16264a7008c52e9f6b683cf63275408cf4a61c291563b7c",
+          "content_size": 734
+        },
+        {
+          "key": "runtime-before-launch",
+          "hash": "a830fa168823dd956ec52e8112b738c47da62a81a67723a82f063db47b613d84",
+          "content_size": 1659
+        }
+      ]
+    },
+    {
+      "completed": "2026-10-10T01:50:13.825000+00:00",
+      "id": "7cd0fdee614e4c92965438a159280d61",
+      "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_worker_report": "2026-10-10T01:49:46.240000+00:00",
+      "status": "failed",
+      "label": "recovery3407",
+      "queue": "9350f33af13a448da8339eb7bea52fdf",
+      "artifacts": [
+        {
+          "key": "exclusive-source-manifest",
+          "hash": "b31b33e036a244f7d28f174976628a2568e4371ee8b33702c78d857f3ba98942",
+          "content_size": 4168
+        },
+        {
+          "key": "receipt",
+          "hash": "4be325079111c248e3a2b77d9c005901b1a9a52d15d688fc9a4a331fc3092efc",
+          "content_size": 9175
+        },
+        {
+          "key": "replay-rank0",
+          "hash": "420502e3f1d596cb815200fd4c740222a78413c0a50de6a800d2db6a72e6eb4f",
+          "content_size": 60028314
+        },
+        {
+          "key": "replay-rank1",
+          "hash": "e680b5b1517d28a3adb77614dfd86918011fdad51e7f7ea81e41748747b37a56",
+          "content_size": 62322510
+        },
+        {
+          "key": "replay-rank2",
+          "hash": "b9bf0f13279e9d01e6f57185df8bc42a91cdb95d4b6e1c24bb339f921d998bc4",
+          "content_size": 51932042
+        },
+        {
+          "key": "replay-rank3",
+          "hash": "b93be152f59682956b4d45ef1d77e923ba2fe12a7aae8fddad94dc6ac56ad5d3",
+          "content_size": 67472552
+        }
+      ]
+    },
+    {
+      "id": "7d91e6f76fbe42afaf9f5b940ec20eac",
+      "status": "created",
+      "label": "teacher3407",
+      "queue": null,
+      "artifacts": []
+    },
+    {
+      "completed": "2026-10-15T15:33:15.470000+00:00",
+      "id": "8e2b1aa405eb44388abb67e73f2431b7",
+      "last_worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_worker_report": "2026-10-15T15:33:02.877000+00:00",
+      "status": "completed",
+      "label": "readonly_PID_diagnostic",
+      "queue": "9350f33af13a448da8339eb7bea52fdf",
+      "artifacts": [
+        {
+          "key": "readonly-pid-observation",
+          "hash": "b7b68c91274db4f6e05ba63e63c6187af6937c31c109e46728c00f313e7841bc",
+          "content_size": 13111
+        }
+      ]
+    },
+    {
+      "completed": "2026-10-11T04:12:07.823000+00:00",
+      "id": "ab40ed422d2e485c9c638d83b20a11c5",
+      "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "last_worker_report": "2026-10-11T04:11:44.987000+00:00",
+      "status": "completed",
+      "label": "native2027",
+      "queue": "f599c282a8a848d1a0c8d47519a679c3",
+      "artifacts": [
+        {
+          "key": "checkpoint",
+          "hash": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645",
+          "content_size": 9624
+        },
+        {
+          "key": "identity-training",
+          "hash": "3e08f7ecc7cc790a976664074b3697f2c5c2a9b5ce94f920b3f138ca5192109a",
+          "content_size": 126692139
+        },
+        {
+          "key": "plan",
+          "hash": "ce368de96b4dc393d2887cb6196154e5ef768f82087a77b94382654ad06cbfcd",
+          "content_size": 13155
+        },
+        {
+          "key": "receipt",
+          "hash": "a7c256e62674a88fa702172ee0faf3ade3f84b7c535b9fcbcad2a676d0a9af51",
+          "content_size": 126656
+        },
+        {
+          "key": "recipe",
+          "hash": "4f1a42946530f6d19c66737b717ff27800abed5b49204238ced0a950ca117eeb",
+          "content_size": 734
+        },
+        {
+          "key": "runtime-before-launch",
+          "hash": "a830fa168823dd956ec52e8112b738c47da62a81a67723a82f063db47b613d84",
+          "content_size": 1659
+        }
+      ]
+    },
+    {
+      "completed": "2026-10-12T19:37:22.735000+00:00",
+      "id": "bb9fb313fca94978973795cb3fd327e0",
+      "last_worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "last_worker_report": "2026-10-12T19:37:22.219000+00:00",
+      "status": "completed",
+      "label": "forest2027",
+      "queue": "b4848a934ecc4aa6b48a80e6fc8ec602",
+      "artifacts": [
+        {
+          "key": "exclusive-source-manifest",
+          "hash": "b525c7df88523d76d71245457e2c13f4c2bc2101322832ac70076c56dcc7deb5",
+          "content_size": 3617
+        },
+        {
+          "key": "receipt",
+          "hash": "5f8e52b1ccaba2018cd990930186ca034965ef65fe0ae0551ae1500616f97f70",
+          "content_size": 34801
+        },
+        {
+          "key": "replay-rank0",
+          "hash": "b93fe1cb48f451cbe9551e483eff9d38fcd751a380c25b9f8e57d7bc81589ad4",
+          "content_size": 1730003255
+        },
+        {
+          "key": "replay-rank1",
+          "hash": "a7b869b0c9ed952d2f1b6a6d2751b188b1056aee42baf16f6ed7ff1fb8dd0d9f",
+          "content_size": 1514400418
+        },
+        {
+          "key": "replay-rank2",
+          "hash": "7795abbd672b0619cbc5cd804908276139cd610cdcf3f97c433bd553229dedfb",
+          "content_size": 2949340026
+        },
+        {
+          "key": "replay-rank3",
+          "hash": "9b2938c2cd6faba4ac7bf0e5d2e646b39767792d7bb1908533dcd00f679ca3c1",
+          "content_size": 1950572858
+        },
+        {
+          "key": "replay-rank4",
+          "hash": "37eecdb2ddfbe6319c713dc57661cd6e81c8c12bf98d94efbb3051f9b48bfa5c",
+          "content_size": 2320901844
+        },
+        {
+          "key": "replay-rank5",
+          "hash": "4f55ca4219a1606ac169b13887f199158c4189f6465d9ea6fba6ca1dbe98fa55",
+          "content_size": 1918300434
+        },
+        {
+          "key": "replay-rank6",
+          "hash": "2966256a40de7763cf1c245a0fef95510a6c4521a6ed9bb9bbb5e32bae902b50",
+          "content_size": 1403155809
+        },
+        {
+          "key": "replay-rank7",
+          "hash": "915b76e4b582b5768ac39684c6c1851db23ab8d911ddd41cf65b424ff4cc4298",
+          "content_size": 1800149433
+        }
+      ]
+    },
+    {
+      "completed": "2026-10-11T04:26:57.104000+00:00",
+      "id": "d362834feba74ed3956dfe22c821f56a",
+      "last_worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_worker_report": "2026-10-11T04:26:40.390000+00:00",
+      "status": "failed",
+      "label": "diagnostic3407",
+      "queue": "9350f33af13a448da8339eb7bea52fdf",
+      "artifacts": [
+        {
+          "key": "exclusive-source-manifest",
+          "hash": "c0c9ea1bf9303a8c0b2df622b77399a84f9fd5eeea70bdeb55b5854945bbd90b",
+          "content_size": 4168
+        },
+        {
+          "key": "receipt",
+          "hash": "b97b6c794dc4b8b6e303ae4bcb3e625d4a74e4e9d855270a8bdded183a312af0",
+          "content_size": 10205
+        },
+        {
+          "key": "replay-rank0",
+          "hash": "e3f6331ff76559edf09330b1a4b0e902841943b0f96451d595ff7e521149b86a",
+          "content_size": 60028982
+        },
+        {
+          "key": "replay-rank1",
+          "hash": "6a19427dbece4747f50058e83dfc736046a971fd38a8777182d71df4f3d64005",
+          "content_size": 59585145
+        },
+        {
+          "key": "replay-rank2",
+          "hash": "4a98135b7e970c5985d1344d79eefdff025009b24ecf2e25cc487e467d586a37",
+          "content_size": 51932289
+        },
+        {
+          "key": "replay-rank3",
+          "hash": "46568a1e4e4e290f2dac1ff5aadefe6ad34000fdd15280f4849cfca559e989cd",
+          "content_size": 67472711
+        }
+      ]
+    },
+    {
+      "completed": "2026-10-14T01:34:22.134000+00:00",
+      "id": "da292c8e4a084b689f8b1daedbc42cbd",
+      "last_worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+      "last_worker_report": "2026-10-14T01:34:08.638000+00:00",
+      "status": "completed",
+      "label": "teacher1337",
+      "queue": "f599c282a8a848d1a0c8d47519a679c3",
+      "artifacts": [
+        {
+          "key": "exclusive-source-manifest",
+          "hash": "38870bdf47acf20a593c00543343f19542186ac2222cb07ad3b8eec566e992eb",
+          "content_size": 3932
+        },
+        {
+          "key": "receipt",
+          "hash": "2ac9e4a4dbb5f1a7b2ed862f63904c915a7ba907d37f756987eb624567e04f98",
+          "content_size": 35503
+        },
+        {
+          "key": "replay-rank0",
+          "hash": "7531c8bc3a560f6f7fecf4afeff514d9eec88ba42362a68b74b08cd671535233",
+          "content_size": 61393088813
+        },
+        {
+          "key": "replay-rank1",
+          "hash": "49916c0eaaa163b8ae93eb98bbee3bcecdebb5bc519b61de593ab9dd55f3ef2f",
+          "content_size": 52923689372
+        },
+        {
+          "key": "replay-rank2",
+          "hash": "46e6606b26216a7629729c7b92ec096caca7fbeb4ee55d608e9e8c2d4768cf4e",
+          "content_size": 99845707167
+        },
+        {
+          "key": "replay-rank3",
+          "hash": "6b85ea0369aeb9b4fab95239870da9effb69a79110388c717e96e1fccad0b8dd",
+          "content_size": 50704915030
+        },
+        {
+          "key": "replay-rank4",
+          "hash": "85fd64d0463f114632ef6b72c934610e9cb23c2fbe2e0fcbe3ad515d91b254be",
+          "content_size": 67082228644
+        },
+        {
+          "key": "replay-rank5",
+          "hash": "8802e2cdd64f6f990c45160379511b155c60f41eb59760669b6ee2c53c9f5a4b",
+          "content_size": 50298166260
+        },
+        {
+          "key": "replay-rank6",
+          "hash": "129a4d691130fe0d07b5babc44c62e5a0101cbeccc4dcdd7c8499203322180bb",
+          "content_size": 34284235654
+        },
+        {
+          "key": "replay-rank7",
+          "hash": "763829a9bd1f2753665db0cc83b36f1831dfff904e0759b4f5eba1cd642c62c2",
+          "content_size": 50562495004
+        }
+      ]
+    },
+    {
+      "completed": "2026-10-17T19:04:30.791000+00:00",
+      "id": "e7fb605d869b4362b558f35b40ff9c2b",
+      "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_worker_report": "2026-10-17T19:04:07.468000+00:00",
+      "status": "completed",
+      "label": "SAM3",
+      "queue": "9350f33af13a448da8339eb7bea52fdf",
+      "artifacts": []
+    }
+  ],
+  "A100_workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "4bc3d58ae3774776932fdd6a6b1b84e8",
+        "last_iteration": 0,
+        "name": "train_6cls_yolo26s-seg_roadsidev3_20261016",
+        "running_time": 5801000
+      },
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-20T04:42:41.501694+00:00",
+      "last_report_time": "2026-10-20T04:42:41.501694+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": null,
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-20T04:42:25.475052+00:00",
+      "last_report_time": "2026-10-20T04:42:25.475052+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": null,
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "last_activity_time": "2026-10-20T04:42:43.969007+00:00",
+      "last_report_time": "2026-10-20T04:42:43.969007+00:00"
+    }
+  ],
+  "GPU_worker_averages_5min": [
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "latest": 33.55587577819824,
+      "min": 0.0,
+      "max": 34.799999475479126,
+      "last_timestamp_ms": 1792471320000
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "latest": 66.91374969482422,
+      "min": 0.0,
+      "max": 69.08649969100952,
+      "last_timestamp_ms": 1792471320000
+    },
+    {
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "latest": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "last_timestamp_ms": 1792471320000
+    }
+  ],
+  "GPU_attribution_per_PID": false,
+  "production_logs": {
+    "recovery2027": {
+      "latest_any_console_timestamp_ms": 1792388629442,
+      "latest_progress": [
+        {
+          "timestamp": 1792311416888,
+          "stage": "paper_replay_events",
+          "completed": 408,
+          "total": 452,
+          "progress_id": "659:1791834125623014151",
+          "context": {
+            "events_sha256": "737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070",
+            "output_directory": "/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002",
+            "sequence_ids": [
+              "0002"
+            ]
+          },
+          "eta_scope": "this replay schedule only; excludes remaining schedules and independent acceptance"
+        },
+        {
+          "timestamp": 1792311457033,
+          "stage": "paper_replay_events",
+          "completed": 409,
+          "total": 452,
+          "progress_id": "659:1791834125623014151",
+          "context": {
+            "events_sha256": "737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070",
+            "output_directory": "/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002",
+            "sequence_ids": [
+              "0002"
+            ]
+          },
+          "eta_scope": "this replay schedule only; excludes remaining schedules and independent acceptance"
+        },
+        {
+          "timestamp": 1792311497163,
+          "stage": "paper_replay_events",
+          "completed": 410,
+          "total": 452,
+          "progress_id": "659:1791834125623014151",
+          "context": {
+            "events_sha256": "737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070",
+            "output_directory": "/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002",
+            "sequence_ids": [
+              "0002"
+            ]
+          },
+          "eta_scope": "this replay schedule only; excludes remaining schedules and independent acceptance"
+        }
+      ]
+    },
+    "SAM3": {
+      "latest_any_console_timestamp_ms": 1792263870723,
+      "latest_progress": [
+        {
+          "timestamp": 1792263850520,
+          "message": "SAM3 infer: 100% 136200/136202 [135:48:18<00:17,  8.70s/it]"
+        },
+        {
+          "timestamp": 1792263855577,
+          "message": "SAM3 infer: 100% 136201/136202 [135:48:23<00:07,  7.79s/it]"
+        },
+        {
+          "timestamp": 1792263860623,
+          "message": "SAM3 infer: 100% 136202/136202 [135:48:31<00:00,  3.59s/it]"
+        }
+      ]
+    }
+  },
+  "current_storage_status": "failed_at_original_four_hour_deadline",
+  "new_selected_page_retry_authorization_exists": true,
+  "existing_native_qualified_rows": 2364754,
+  "new_scientific_acceptance": false,
+  "no_task_or_resource_mutation": true
+}

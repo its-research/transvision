@@ -1,0 +1,391 @@
+{
+  "checked_at": "2026-10-10T01:59:06.041220+00:00",
+  "routing": {
+    "effective_at": "2026-10-10T01:05:45.853953+00:00",
+    "authority": "User: A100\u4e0d\u9700\u8981\u72ec\u7acbCPU Worker\uff0c\u590d\u7528GPUworker",
+    "L40_dispatch_allowed": false,
+    "CPU_allowed_host": "A100",
+    "multi_GPU": "A100",
+    "single_GPU": "10.100.35.112",
+    "CPU_must_not_claim_GPU": true,
+    "shared_CPU_RAM_disk_contract_required": true,
+    "existing_GPU_tasks_preserved": true,
+    "new_CPU_task_started": false,
+    "updated_at": "2026-10-10T01:20:27.301223+00:00",
+    "CPU_execution": "reuse existing A100 ClearML GPU worker",
+    "independent_CPU_worker_required": false,
+    "SSH_deployment_required": false,
+    "CPU_payload_must_disable_CUDA": true,
+    "GPU_worker_overlap_must_not_be_forced": true
+  },
+  "tasks": [
+    {
+      "id": "1b7f24ea882d4534b573e281f4631281",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      },
+      "last_worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_update": "2026-10-10 01:59:01.763000+00:00",
+      "progress": {
+        "0001": {
+          "time": "2026-10-10T01:58:10.980Z",
+          "completed": 126,
+          "total": 183,
+          "schedule_eta_seconds": 5275.8016899642535
+        },
+        "0004": {
+          "time": "2026-10-10T01:54:25.287Z",
+          "completed": 83,
+          "total": 201,
+          "schedule_eta_seconds": 14265.269415616058
+        },
+        "0002": {
+          "time": "2026-10-10T01:53:50.079Z",
+          "completed": 93,
+          "total": 452,
+          "schedule_eta_seconds": 54363.29575565355
+        },
+        "0000": {
+          "time": "2026-10-10T01:46:33.453Z",
+          "completed": 110,
+          "total": 195,
+          "schedule_eta_seconds": 3884.1381245677526
+        }
+      },
+      "diagnostics": [
+        {
+          "time": "2026-10-10T01:56:50.762Z",
+          "line": "Timeout (0:10:00)!"
+        },
+        {
+          "time": "2026-10-10T01:52:19.736Z",
+          "line": "Timeout (0:10:00)!"
+        }
+      ]
+    },
+    {
+      "id": "5cad8b74387e4fe0ac021b3685a54200",
+      "status": "completed",
+      "execution": {
+        "artifacts": []
+      },
+      "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_update": "2026-10-10 01:51:04.797000+00:00",
+      "progress": {},
+      "diagnostics": []
+    },
+    {
+      "id": "7cd0fdee614e4c92965438a159280d61",
+      "status": "failed",
+      "execution": {
+        "artifacts": [
+          {
+            "key": "exclusive-source-manifest",
+            "type": "custom",
+            "mode": "output",
+            "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/RBF%20recovery-off%20seed3407%20diagnostic%20restart%204xA100%2020261010.7cd0fdee614e4c92965438a159280d61/artifacts/exclusive-source-manifest/exclusive-source-manifest.json",
+            "content_size": 4168,
+            "hash": "b31b33e036a244f7d28f174976628a2568e4371ee8b33702c78d857f3ba98942",
+            "timestamp": 1791596997,
+            "type_data": {
+              "preview": "exclusive-source-manifest.json - 4.17 KB\n",
+              "content_type": "application/json"
+            },
+            "display_data": []
+          },
+          {
+            "key": "receipt",
+            "type": "custom",
+            "mode": "output",
+            "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/RBF%20recovery-off%20seed3407%20diagnostic%20restart%204xA100%2020261010.7cd0fdee614e4c92965438a159280d61/artifacts/receipt/receipt.json",
+            "content_size": 9175,
+            "hash": "4be325079111c248e3a2b77d9c005901b1a9a52d15d688fc9a4a331fc3092efc",
+            "timestamp": 1791596997,
+            "type_data": {
+              "preview": "receipt.json - 9.18 KB\n",
+              "content_type": "application/json"
+            },
+            "display_data": []
+          },
+          {
+            "key": "replay-rank0",
+            "type": "custom",
+            "mode": "output",
+            "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/RBF%20recovery-off%20seed3407%20diagnostic%20restart%204xA100%2020261010.7cd0fdee614e4c92965438a159280d61/artifacts/replay-rank0/replay-rank0.tar.gz",
+            "content_size": 60028314,
+            "hash": "420502e3f1d596cb815200fd4c740222a78413c0a50de6a800d2db6a72e6eb4f",
+            "timestamp": 1791596987,
+            "type_data": {
+              "preview": "replay-rank0.tar.gz - 60.03 MB\n",
+              "content_type": "application/x-tar"
+            },
+            "display_data": []
+          },
+          {
+            "key": "replay-rank1",
+            "type": "custom",
+            "mode": "output",
+            "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/RBF%20recovery-off%20seed3407%20diagnostic%20restart%204xA100%2020261010.7cd0fdee614e4c92965438a159280d61/artifacts/replay-rank1/replay-rank1.tar.gz",
+            "content_size": 62322510,
+            "hash": "e680b5b1517d28a3adb77614dfd86918011fdad51e7f7ea81e41748747b37a56",
+            "timestamp": 1791596990,
+            "type_data": {
+              "preview": "replay-rank1.tar.gz - 62.32 MB\n",
+              "content_type": "application/x-tar"
+            },
+            "display_data": []
+          },
+          {
+            "key": "replay-rank2",
+            "type": "custom",
+            "mode": "output",
+            "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/RBF%20recovery-off%20seed3407%20diagnostic%20restart%204xA100%2020261010.7cd0fdee614e4c92965438a159280d61/artifacts/replay-rank2/replay-rank2.tar.gz",
+            "content_size": 51932042,
+            "hash": "b9bf0f13279e9d01e6f57185df8bc42a91cdb95d4b6e1c24bb339f921d998bc4",
+            "timestamp": 1791596993,
+            "type_data": {
+              "preview": "replay-rank2.tar.gz - 51.93 MB\n",
+              "content_type": "application/x-tar"
+            },
+            "display_data": []
+          },
+          {
+            "key": "replay-rank3",
+            "type": "custom",
+            "mode": "output",
+            "uri": "http://10.100.34.118:8081/Thesis/Recover-Before-Fuse/Inference/RBF%20recovery-off%20seed3407%20diagnostic%20restart%204xA100%2020261010.7cd0fdee614e4c92965438a159280d61/artifacts/replay-rank3/replay-rank3.tar.gz",
+            "content_size": 67472552,
+            "hash": "b93be152f59682956b4d45ef1d77e923ba2fe12a7aae8fddad94dc6ac56ad5d3",
+            "timestamp": 1791596997,
+            "type_data": {
+              "preview": "replay-rank3.tar.gz - 67.47 MB\n",
+              "content_type": "application/x-tar"
+            },
+            "display_data": []
+          }
+        ]
+      },
+      "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_update": "2026-10-10 01:50:13.828000+00:00",
+      "progress": {
+        "0001": {
+          "time": "2026-10-10T01:49:43.496Z",
+          "completed": 114,
+          "total": 183,
+          "schedule_eta_seconds": 5724.031602334697
+        },
+        "0004": {
+          "time": "2026-10-10T01:49:08.368Z",
+          "completed": 85,
+          "total": 201,
+          "schedule_eta_seconds": 10719.776028340682
+        },
+        "0002": {
+          "time": "2026-10-10T01:40:26.364Z",
+          "completed": 89,
+          "total": 452,
+          "schedule_eta_seconds": 18882.172125132554
+        },
+        "0000": {
+          "time": "2026-10-10T01:39:20.964Z",
+          "completed": 102,
+          "total": 195,
+          "schedule_eta_seconds": 4156.940832190517
+        }
+      },
+      "diagnostics": [
+        {
+          "time": "2026-10-10T01:49:58.662Z",
+          "line": "Traceback (most recent call last):"
+        },
+        {
+          "time": "2026-10-10T01:49:43.496Z",
+          "line": "Timeout (0:10:00)!"
+        }
+      ]
+    },
+    {
+      "id": "bb9fb313fca94978973795cb3fd327e0",
+      "status": "queued",
+      "execution": {
+        "artifacts": []
+      },
+      "last_update": "2026-10-08 04:09:36.384000+00:00",
+      "progress": {},
+      "diagnostics": []
+    },
+    {
+      "id": "dbbd57f63e824689afc9730a5953f09c",
+      "status": "in_progress",
+      "execution": {
+        "artifacts": []
+      },
+      "last_worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "last_update": "2026-10-10 01:59:04.612000+00:00",
+      "progress": {
+        "0002": {
+          "time": "2026-10-10T00:22:20.197Z",
+          "completed": 394,
+          "total": 452,
+          "schedule_eta_seconds": 63264.23956487587
+        }
+      },
+      "diagnostics": []
+    }
+  ],
+  "stats": {
+    "workers": [
+      {
+        "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  18.226812720298767,
+                  15.072375059127808,
+                  15.248499989509583,
+                  15.532749891281128,
+                  15.628000259399414
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  96.58050155639648,
+                  96.7959976196289,
+                  97.05149841308594,
+                  96.53950119018555,
+                  97.03399658203125
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  26666.50390625,
+                  26666.26171875,
+                  26680.7763671875,
+                  26670.0029296875,
+                  26659.244140625
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  4.309499979019165,
+                  4.110499858856201,
+                  4.290499925613403,
+                  4.125499963760376,
+                  4.302500009536743
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  25597.5966796875,
+                  25545.1279296875,
+                  25553.8447265625,
+                  25554.7138671875,
+                  25572.8359375
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  0.024125000461935997,
+                  0.0898750014603138,
+                  0.0022499999031424522,
+                  0.0,
+                  0.015625
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  4.30649995803833,
+                  4.110499858856201,
+                  4.291000127792358,
+                  4.125499963760376,
+                  4.301000118255615
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  25597.658203125,
+                  25545.599609375,
+                  25553.5361328125,
+                  25554.88671875,
+                  25572.5615234375
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "candidate": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/semantic-runtime-input-observed-resources-package-20261019",
+  "changed_files": {
+    "harness.py": "e61a0c0c65b5aae9eb4b1eb726e9fa3ca79874413692f4c9781ed900f13d09ea",
+    "job.py": "cd23c25543a23571ba9164dbced854bc2cbcfa3c766e262cb3641d81d99b0334",
+    "conditional_container_supervisor_candidate.py": "d125c05272d49798eafb70e62ee6ccf5a0a640e83dce4f03e678a626781ae2a0",
+    "conditional_container_wall_guard_candidate.py": "c3a3e2f321a8822f4ec53e0faa7bdf256bf20e63f6dd0cdfb6eda367b147d78a",
+    "qualification-contract.json": "536d06d8d0fe1c930513de2380d208a60b421a652ee65c5498f876df36fe9f84",
+    "shared_storage_supervisor_candidate.py": "04fbcc9b9c1106350e10836a735f927fd8160943751e5c4db2714d5363925bf7"
+  },
+  "unchanged_files": 57,
+  "frozen_oracles_unchanged": true,
+  "old_package_preserved": true,
+  "live_jobs_modified": false,
+  "deployed": false,
+  "Linux_qualified": false,
+  "resource_limits_removed": [
+    "docker CPU affinity/quota",
+    "docker memory/swap/PID flags",
+    "process address-space cap",
+    "forced OMP/OpenBLAS thread count"
+  ],
+  "resource_observation_added": true,
+  "ETA_extension_and_identity_guards_retained": true,
+  "remaining": "Validate guard negative controls and Linux runtime before use; existing SSH112 shared storage job must finish first.",
+  "shared_supervisor_implicit_CPU_key_dependency_fixed": true
+}

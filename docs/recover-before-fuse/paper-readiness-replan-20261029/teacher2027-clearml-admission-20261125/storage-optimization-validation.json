@@ -1,0 +1,105 @@
+{
+  "recorded_at": "2026-11-25T06:47:56.777637+00:00",
+  "scope": "Synthetic software controls and small source metadata only; no experiment numerical computation",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -v -p 'test_*.py'",
+  "working_directory": "/Volumes/Data/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher2027-clearml-admission-20261125/prepared",
+  "tests": 43,
+  "failures": 0,
+  "errors": 0,
+  "exit_code": 0,
+  "test_groups": {
+    "storage_capacity_and_cleanup": 15,
+    "metadata_gate_integration": 3,
+    "supervisor_controls": 13,
+    "complete_streamed_archive": 12
+  },
+  "initial_sandbox_attempt": "34 tests passed; 9 cleanup controls could not run ps under the desktop sandbox. Complete rerun with authorized local process-list access passed43/43.",
+  "verification_execution": "Local temporary synthetic files and synthetic subprocesses only. ClearML requests in software tests mocked; no remote traffic or task mutation.",
+  "clearml_runtime_admission": false,
+  "formal_acceptance_started": false,
+  "remote_tasks_created": 0,
+  "remote_tasks_restarted": 0,
+  "experiment_payload_bytes_deleted": 0,
+  "qualified_index_updated": false,
+  "frozen_sources": [
+    {
+      "path": "recovered-sources/run_final_native_sequence_acceptance_prepared.py",
+      "sha256": "f0820b81675f7b029bd98f5cc42e393eebb0b6a717839281a25bd1819679752b",
+      "unchanged": true
+    },
+    {
+      "path": "recovered-sources/verify_native_against_final_readback.py",
+      "sha256": "d7cb833bd0c031f93aeb1aa147dbe69315cec90ca03124de5923b8339bd3aea0",
+      "unchanged": true
+    },
+    {
+      "path": "recovered-sources/single_sequence_stage_helper_reused_oracle.py",
+      "sha256": "da3dfc4b9426a0fb052ded76b8f05e067df21066975330d211d997f16b2c18dd",
+      "unchanged": true
+    },
+    {
+      "path": "recovered-sources/check_native_readonly_admission.py",
+      "sha256": "82af6a39bf5ee058494d879119e46d9dcb77f04dc3be522ac880ffedd7423dbd",
+      "unchanged": true
+    },
+    {
+      "path": "recovered-sources/verify_completed_acceptance.py",
+      "sha256": "61f5cd19f71a225c6c8e54ca51874f41b3354d1fc1c07285d8a25f237045c047",
+      "unchanged": true
+    },
+    {
+      "path": "recovered-sources/receive_final_oracle_package_prepared.py",
+      "sha256": "d58194c781d28a4343cf0056e3e4c08ac51418742621005860d8ea65500a7307",
+      "unchanged": true
+    }
+  ],
+  "candidate_sources": [
+    {
+      "path": "prepared/admit_teacher2027_metadata_once.py",
+      "bytes": 20625,
+      "sha256": "bb60f886d16dd889f3db8aba21c1a2e3dfb54f03dbbda087756a41e4fdff791f"
+    },
+    {
+      "path": "prepared/low_disk_storage.py",
+      "bytes": 34979,
+      "sha256": "80a0db4605a19d5a2684b5c6569972097834e4f7073dc8debd06568f0e7a272d"
+    },
+    {
+      "path": "prepared/run_teacher2027_low_disk.py",
+      "bytes": 30213,
+      "sha256": "b145d2096ac237fe313f4de2e47b9d09fa5b27af35d328d859e6ab80f7431ae9"
+    },
+    {
+      "path": "prepared/stream_registered_archive.py",
+      "bytes": 7298,
+      "sha256": "e8c30ee1133eba26abff95a8d9c18c6c3bd3508d84b0588f0140dfd8a7379e83"
+    },
+    {
+      "path": "prepared/test_low_disk_storage.py",
+      "bytes": 14968,
+      "sha256": "74f48d6a188b10782fcdab34d75065d75262a480bfba5a51ff898c2c4815f62e"
+    },
+    {
+      "path": "prepared/test_metadata_storage_plan.py",
+      "bytes": 2484,
+      "sha256": "99bb13e0e94da4061417622db48af79501aa90924e9a9546b9a3d3e6336896d0"
+    },
+    {
+      "path": "prepared/test_run_teacher2027_low_disk.py",
+      "bytes": 7333,
+      "sha256": "483d5b0fcb6ec78b06841badfe1a733e2479be5956a2c30bfa9659260e046264"
+    },
+    {
+      "path": "prepared/test_stream_registered_archive.py",
+      "bytes": 5680,
+      "sha256": "37664c7a85b37587a2a8dac0deb05eee4eca57280bdd1ac9d2191216884e7e78"
+    }
+  ],
+  "deployment_blockers": [
+    "External controlled collector/numeric isolation adapter and per-sequence registered reader mapping not yet connected",
+    "Complete322-member source-bound size/SHA inventory and real resource/filesystem/current-space admission missing",
+    "Known0010 verifier exit139 not closed; no automatic numeric retry"
+  ],
+  "current_numeric_cli_behavior": "Fails before numeric context loading when collector adapter is absent",
+  "source_control_action": "No commit or push requested for this change; unrelated working tree preserved"
+}

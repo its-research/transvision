@@ -1,0 +1,32 @@
+{
+  "config": {
+    "bindings_sha256": "9907bd7c74227644f1e5e3435321a6afa706f786dc295a99770115c41e62ffdb",
+    "evidence_limit_bytes": 268435456,
+    "mode": "reader",
+    "producer": {
+      "entry_sha256": "ba753de92046257b9066563d6c73386217bc1e7c8f3fa53a7d421428adaaecc5",
+      "receipt_sha256": "1d11f80f4468af1b1cbf93a50ce1a53499844629c78b0776ff7b80efde8ad2db",
+      "task_id": "beefe24c9c724414966e0df10e65d8bb"
+    },
+    "reserve_bytes": 1073741824,
+    "sid": "0010"
+  },
+  "definition": {
+    "arguments": "-e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility --mount type=bind,src=/home/ai-admin/.clearml/cache/rbf-teacher2027-production-ee2b5167a542488e91292b7c68c47b8c,dst=/teacher2027-original,readonly --mount type=bind,src=/home/ai-admin/.clearml/cache/rbf-teacher2027-production-ee2b5167a542488e91292b7c68c47b8c,dst=/clearml_agent_cache/rbf-teacher2027-production-ee2b5167a542488e91292b7c68c47b8c,readonly --mount type=bind,src=/home/ai-admin/.clearml/cache/rbf-teacher2027-production-ee2b5167a542488e91292b7c68c47b8c/rank-2/0010/sequence-0.sqlite,dst=/sealed.sqlite,readonly --mount type=bind,src=/home/ai-admin/.clearml/cache/teacher2027-oracle-for-isolated-numeric-00c2ff1dbc6b4c74aa738ca48498f71a/expanded/oracle-namespace,dst=/Volumes/Data/test/recover-before-fuse,readonly --mount type=bind,src=/home/ai-admin/.clearml/cache/teacher2027-oracle-for-isolated-numeric-00c2ff1dbc6b4c74aa738ca48498f71a/expanded/inputs,dst=/inputs,readonly --mount type=bind,src=/home/ai-admin/.clearml/cache/teacher2027-oracle-for-isolated-numeric-00c2ff1dbc6b4c74aa738ca48498f71a/expanded,dst=/clearml_agent_cache/teacher2027-oracle-for-isolated-numeric-00c2ff1dbc6b4c74aa738ca48498f71a/expanded,readonly --mount type=bind,src=/home/ai-admin/.clearml/cache/teacher2027-full-oracle-binding-5d2133a250ea4ec68294527c88db9d49/code,dst=/teacher2027-code,readonly --mount type=bind,src=/home/ai-admin/.clearml/cache/teacher2027-full-oracle-binding-5d2133a250ea4ec68294527c88db9d49/evidence,dst=/teacher2027-evidence,readonly --mount type=bind,src=/home/ai-admin/.clearml/cache/teacher2027-full-oracle-binding-5d2133a250ea4ec68294527c88db9d49,dst=/clearml_agent_cache/teacher2027-full-oracle-binding-5d2133a250ea4ec68294527c88db9d49,readonly --mount type=bind,src=/home/ai-admin/.clearml/cache/teacher2027-full-numeric-producer-0010,dst=/clearml_agent_cache/teacher2027-full-numeric-producer-0010,readonly",
+    "automatic_retry": false,
+    "entry_point": "sequence_workflow.py",
+    "entry_sha256": "a5b2ee93917f9547d3484f3026cd54884382df39128cb316ce71be42bbfd83c9",
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "name": "teacher2027 A100 frozen full numerical reader 0010 once",
+    "queue": "9350f33af13a448da8339eb7bea52fdf"
+  },
+  "stage": "completed",
+  "task_id": "6d61c698c85b41e4a954d18ef05867af",
+  "requested_at": "2026-11-28T09:15:07.277640+00:00",
+  "verified": {
+    "task_id": "6d61c698c85b41e4a954d18ef05867af",
+    "entry_sha256": "a5b2ee93917f9547d3484f3026cd54884382df39128cb316ce71be42bbfd83c9",
+    "receipt_sha256": "f548100b297b90acdd9225d89c83069b0b83d67d2d25136c2565e002592e44e0",
+    "linux_readback_task": "b69312b2a7494c2dad8ef35fd74be037"
+  }
+}

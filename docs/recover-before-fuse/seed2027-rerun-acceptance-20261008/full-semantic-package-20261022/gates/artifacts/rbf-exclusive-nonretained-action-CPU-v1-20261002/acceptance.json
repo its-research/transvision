@@ -1,0 +1,58 @@
+{
+  "kind": "rbf_exclusive_nonretained_conditional_Bayes_action_and_own_state_CPU_independent_acceptance_v1",
+  "task_id": "e1604717999c41018436055baf602042",
+  "registered_artifacts": {
+    "case-databases": {
+      "bytes": 129914,
+      "sha256": "416a8c66b0203df55771d268f4e4a330da29590864a07fdb5b3580f91a4c464a"
+    },
+    "interface-matrix": {
+      "bytes": 223045,
+      "sha256": "423f9e6dd4dedc728bbf8595f02dab514a1baf105930ee0a835b0196377caf91"
+    }
+  },
+  "bootstrap_sha256": "34421f9b4e381d8734fb075f976630fd3796e451f0b5c9f3dbd5479defd9d5f1",
+  "patches": {
+    "tools/event_track_v2x/verify_exclusive_nonretained_action.py": "eb1d9dce6f1838c7adff42118b601b845e77d60dee8567ceba77e36050fb3d08",
+    "transvision/models/event_track_v2x/exclusive_completion_tracking.py": "cbecce4fbdf3a17b0d042b60d7c0f64016236be95a6dad467f55816ea5696038",
+    "transvision/models/event_track_v2x/residual_frontier.py": "2889adf162f8b4ee98d336355fbebc578b9f755aba099418d2919de907c6279d"
+  },
+  "database_sha256": "ad201677488aa04423197a313e21a1c70aded05196b93e9836ecf5c430661326",
+  "acceptor_sha256": "38dc5a4009a4f3fbfeb5aae8c448528c40712d0894075aff9bb28f85c268c7fb",
+  "decoder_sha256": "671b4e5f38d28efca254888ab47305a8b81bb2b17cb294902cfc2f0cc8b7487a",
+  "completed_cases": 1,
+  "completed_events": 2,
+  "actions_outside_retained_classes": 2,
+  "finite_model_root_classes": 203,
+  "finite_raw_parent_paths": 720,
+  "chosen_action_strictly_better_than_all_retained_actions": true,
+  "all_selected_states_freshly_reconstructed_from_raw_history": true,
+  "fresh_state": {
+    "sequence": "fixture",
+    "database_sha256": "ad201677488aa04423197a313e21a1c70aded05196b93e9836ecf5c430661326",
+    "states": 15,
+    "events": 2,
+    "predictions": 4,
+    "max_abs_error": 3.3306690738754696e-16,
+    "atol": 1e-08,
+    "rtol": 1e-08,
+    "stored_states_and_chosen_outputs_checked": true,
+    "identity_search_and_partition_bound_acceptance": false,
+    "paper_performance_complete": false
+  },
+  "strict_disjoint_partition_causality_and_full_model_regret_finite_checks": true,
+  "device": "cpu",
+  "worker_id": "10.100.35.121-L40S:gpu3,4,5",
+  "torch": "2.6.0+cu124",
+  "python": "3.12.3",
+  "offline_target_not_passed_to_online_tracker": true,
+  "trained_priority_policy": false,
+  "full_stage_two_complete": false,
+  "complete_online_method_accepted": false,
+  "real_cohort_admitted": false,
+  "same_resource_performance_comparison": false,
+  "formal_interval_certificate": false,
+  "true_posterior_guarantee": false,
+  "paper_performance_complete": false,
+  "checked_at_utc": "2026-10-01T17:44:20.015851+00:00"
+}

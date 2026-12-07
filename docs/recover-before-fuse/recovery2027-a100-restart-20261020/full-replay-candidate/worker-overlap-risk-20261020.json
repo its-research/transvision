@@ -1,0 +1,55 @@
+{
+  "checked_at": "2026-10-20T08:58:17.493180+00:00",
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "last_activity_time": "2026-10-20T08:58:11.534031+00:00",
+      "task": {
+        "id": "553adf3449a147cabe62d928342382ca",
+        "last_iteration": 0,
+        "name": "sam3_infer_roadnet_yizhuang_20261020",
+        "running_time": 1377000
+      }
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_activity_time": "2026-10-20T08:58:11.150434+00:00",
+      "task": {
+        "id": "4bc3d58ae3774776932fdd6a6b1b84e8",
+        "last_iteration": 0,
+        "name": "train_6cls_yolo26s-seg_roadsidev3_20261016",
+        "running_time": 1401000
+      }
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_activity_time": "2026-10-20T08:58:12.119025+00:00",
+      "task": {
+        "id": "03225babc6c34e45b56f202190ddfcb0",
+        "last_iteration": 0,
+        "name": "RBF seed2027 full46 recovery-off bound four-A100 verified112 threads8 20261020",
+        "running_time": 9311000
+      }
+    }
+  ],
+  "risk": "GPU8 worker binding overlaps both live GPU4 worker bindings; exact per-process GPU UUID allocation remains unverified",
+  "external_task": "553adf3449a147cabe62d928342382ca",
+  "external_task_actual_progress_observed": "SAM3 infer 256/1619",
+  "rbf_task": "03225babc6c34e45b56f202190ddfcb0",
+  "tasks_modified": false,
+  "isolated_performance_evidence": false,
+  "next_step": "Coordinate GPU4-7 ownership with user/administrator; preserve all live tasks until authorized intervention.",
+  "device_followup": {
+    "checked_at": "2026-10-20T08:58:51.690971+00:00",
+    "source": "ClearML task parameters, runtime metadata and console logs",
+    "sam3_task_status": "in_progress",
+    "sam3_parameter_device": "4,5,6,7",
+    "sam3_container_visible_devices": "0,1,2,3,4,5,6,7",
+    "sam3_device_log": "devices=['cuda:4', 'cuda:5', 'cuda:6', 'cuda:7']; workers load SAM3 on cuda:4 through cuda:7",
+    "rbf_worker_devices": "4,5,6,7",
+    "rbf_runtime_gpu_count": 4,
+    "conclusion": "SAM3 declared and logged compute devices overlap RBF worker allocation; no independent process-to-GPU UUID snapshot available",
+    "tasks_modified": false,
+    "isolated_performance_evidence": false
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-10-15T03:51:02.787361+00:00",
+  "tasks": {
+    "tasks": [
+      {
+        "id": "11359cd1a18c4083bb144ca3f6a6f352",
+        "last_update": "2026-10-15T03:50:42.684000+00:00",
+        "last_worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "last_worker_report": "2026-10-15T03:50:42.684000+00:00",
+        "status": "in_progress",
+        "status_reason": ""
+      },
+      {
+        "id": "e7fb605d869b4362b558f35b40ff9c2b",
+        "last_update": "2026-10-15T03:51:01.332000+00:00",
+        "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "last_worker_report": "2026-10-15T03:50:46.580000+00:00",
+        "status": "in_progress",
+        "status_reason": ""
+      }
+    ]
+  },
+  "logs": {
+    "11359cd1a18c4083bb144ca3f6a6f352": [
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "11359cd1a18c4083bb144ca3f6a6f352",
+        "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "msg": "{\"completed\": 358, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 195146.5869771922, \"estimated_finish_utc\": \"2026-10-15T16:08:31.816664+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 51239.606636469456, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"659:1791834125623014151\", \"progress_percent\": 79.20353982300885, \"recent_units_per_second\": 0.02231207708799002, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0018345183769052612, \"whole_experiment_eta_seconds\": null}\n",
+        "timestamp": 1792029273582,
+        "model_event": false,
+        "@timestamp": "2026-10-15T01:54:33.579Z",
+        "metric": "",
+        "variant": ""
+      }
+    ],
+    "e7fb605d869b4362b558f35b40ff9c2b": [
+      {
+        "type": "log",
+        "level": "DEBUG",
+        "task": "e7fb605d869b4362b558f35b40ff9c2b",
+        "worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "msg": "SAM3 infer:  59% 79852/136202 [72:35:12<57:55:55,  3.70s/it]\n",
+        "timestamp": 1792036261328,
+        "model_event": false,
+        "@timestamp": "2026-10-15T03:51:01.301Z",
+        "metric": "",
+        "variant": ""
+      }
+    ]
+  }
+}

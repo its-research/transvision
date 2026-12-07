@@ -1,0 +1,37 @@
+{
+  "integration_software_checks_passed": 14,
+  "checks": [
+    "original connection and compressed-input guard code retained; base globals untouched",
+    "real SQLite Connection and context-manager protocol retained",
+    "full raw-row/order parity on first query and cached repeat: SELECT global_i FROM component_members WHERE component=? ORDER BY local_i",
+    "full raw-row/order parity on first query and cached repeat: SELECT source,frame FROM pc60_observations WHERE i<? ORDER BY i",
+    "full raw-row/order parity on first query and cached repeat: SELECT i,p,w FROM pc60_potentials WHERE i<? ORDER BY i,p",
+    "actual SQL connection exposes 3 misses and 3 cache hits",
+    "original compact witness reconstruction/payload cache preserved byte for byte",
+    "sealed source SQLite rejects writes",
+    "Connection context manager preserved",
+    "full physical source SHA unchanged after reader closes",
+    "incorrect physical database SHA rejected",
+    "WAL-marked source rejected without attempting recovery",
+    "symlink source rejected",
+    "incorrect reader dependency SHA rejected before import"
+  ],
+  "synthetic_input_path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-witness-payload-cache-candidate-20261027/prefix-row-cache-software-prototype/sealed-synthetic-fixtures/synthetic.sqlite",
+  "synthetic_input_SHA_before_and_after": "b78f78a63d638de628e24aabbd0bb5a9dcc58f172addd333e15a7e83f8cd31a0",
+  "candidate_reader_sha256": "631be3a624309765e9fe9f70cea48e5a9d305441f32e5686bf44606b83f0b8cc",
+  "raw_rows_sha256": "c36cd1d8b8224beff88d03dd93b106b865e803aea1b49164c7170ac76fc43def",
+  "base_reader_sha256": "42353d158b1a2f50c6023c93dfa0961ed519a0ac7cdb375d2ea57bc12dacb720",
+  "frozen_guard_code_objects_retained": true,
+  "new_candidate_factory_bound_explicitly": true,
+  "numeric_functions_changed_or_executed": false,
+  "real_teacher_input_opened": false,
+  "real_end_to_end_comparison_complete": false,
+  "production_entry_replaced": false,
+  "published_or_dispatched": false,
+  "scientific_qualification": false,
+  "limits": [
+    "Synthetic integration is not full real-input equivalence or a performance result.",
+    "New reader has distinct source/dependency identities and requires a separately bound verification entry.",
+    "Existing 1687784-byte overlay and its approved Linux load remain separate."
+  ]
+}

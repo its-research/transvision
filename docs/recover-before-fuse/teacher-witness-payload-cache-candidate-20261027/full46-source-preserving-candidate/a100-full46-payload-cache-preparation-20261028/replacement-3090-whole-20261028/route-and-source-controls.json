@@ -1,0 +1,33 @@
+{
+  "at": "2026-10-28T21:59:47.259378+08:00",
+  "human_route_authority": "使用3090整机",
+  "bootstrap_sha256": "5d5d7a0805dcaddd8dbb78107fb4d980bcc1fc606fdc3bcbc59555b0444d4da2",
+  "source_overlay_sha256": "6b852d9db25b374d600fdb95f6db9bd03c5eedb253dd248683e9d4bf3eefd229",
+  "probe_task": "2f7044f03a3745089deee51659264c32",
+  "probe_SHA": "b141b4a6414f86d3232b479bb6ff91a2a1f45523e40dba342a0f98831b498fbe",
+  "checks": [
+    "sha_unchanged",
+    "emit_unchanged",
+    "write_unchanged",
+    "fetch_unchanged",
+    "ProgressRelay_unchanged",
+    "one_unchanged",
+    "lane_unchanged",
+    "MINIMUM_FREE=700*1024**3",
+    "RESERVE=454501766510",
+    "max_workers=4",
+    "rows[i::4]",
+    "assert len(rows)==45",
+    "0087"
+  ],
+  "new_route_only_frozen_numeric_sources_unchanged": true,
+  "parallel_sequences": 4,
+  "CUDA_disabled": true,
+  "worker": "10.100.34.27-3090:gpu0,1,2,3,4,5,6,7",
+  "source_family_name_a100_payload_cache_is_verifier_identity_not_execution_host": true,
+  "all_file_pins": {
+    "collect_3090_remaining45_and_join_full46.py": "e0b66277709589ec8cef7564dff6b68cb007b118e23f65b7178d232b670b76df",
+    "join_3090_source_bound_reports.py": "b55256b79e85a85c526fa16bcfd08970a26f8d7b6672fa81f65a5db920acf52f",
+    "teacher3090_remaining45_bootstrap.py": "5d5d7a0805dcaddd8dbb78107fb4d980bcc1fc606fdc3bcbc59555b0444d4da2"
+  }
+}

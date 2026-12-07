@@ -1,0 +1,73 @@
+{
+  "checked_at": "2026-10-19T09:13:01.230418+00:00",
+  "scope": "Static author-source audit of four physical GPU adaptation; no training or probe launched",
+  "configs": [
+    {
+      "source_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-SparseCoop-complete-native-source-20261006T230625589928Z/SparseCoop/author-source/projects/configs/V2X-Seq-SPD-2hz/vehicle-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py",
+      "source_sha256": "78b087a67297cb2ecffdfc95f21082d476a44a7250af150f49f34a798903ccc5",
+      "author_values": {
+        "train_sample_num": 1434,
+        "lr": 0.0002,
+        "total_batch_size": 48,
+        "num_gpus": 8,
+        "num_epochs": 800
+      },
+      "author_samples_per_gpu": 6,
+      "four_GPU_samples_per_gpu": 12,
+      "iterations_per_epoch": 29,
+      "total_iterations": 23200,
+      "same_global_batch_arithmetic": true,
+      "training_equivalence_qualified": false
+    },
+    {
+      "source_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-SparseCoop-complete-native-source-20261006T230625589928Z/SparseCoop/author-source/projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py",
+      "source_sha256": "b3809e14ba4e51c18157e1ee582d4c4737c790f6c3ebd6547616f03481dc5301",
+      "author_values": {
+        "train_sample_num": 1521,
+        "lr": 0.0002,
+        "total_batch_size": 48,
+        "num_gpus": 8,
+        "num_epochs": 800
+      },
+      "author_samples_per_gpu": 6,
+      "four_GPU_samples_per_gpu": 12,
+      "iterations_per_epoch": 31,
+      "total_iterations": 24800,
+      "same_global_batch_arithmetic": true,
+      "training_equivalence_qualified": false
+    },
+    {
+      "source_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-SparseCoop-complete-native-source-20261006T230625589928Z/SparseCoop/author-source/projects/configs/V2X-Seq-SPD-2hz/cooperative/sparsecoop_v1-4_r50_544x960_bs4x8_48e_no_aug_co153CT.py",
+      "source_sha256": "9bc74b1187541a9aedc0888e84de2e33943b3f9bea44e50c308d7bb8562191ab",
+      "author_values": {
+        "train_sample_num": 1495,
+        "lr": 0.0001,
+        "total_batch_size": 32,
+        "num_gpus": 8,
+        "num_epochs": 48
+      },
+      "author_samples_per_gpu": 4,
+      "four_GPU_samples_per_gpu": 8,
+      "iterations_per_epoch": 46,
+      "total_iterations": 2208,
+      "same_global_batch_arithmetic": true,
+      "training_equivalence_qualified": false
+    }
+  ],
+  "sampler_path": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-CoopTrack-SparseCoop-complete-native-source-20261006T230625589928Z/SparseCoop/author-source/projects/mmdet3d_plugin/datasets/samplers/group_in_batch_sampler.py",
+  "sampler_sha256": "876dbff61e373e0f3a410361349359de9dd6d49edf762af7554aafa25f02f5fd",
+  "findings": [
+    "Global batch and fixed optimizer-step count can be retained by doubling per-GPU samples",
+    "Author vehicle/cooperative backbones have frozen_stages=-1, norm_eval=False and trainable BN; larger local batch changes normalization groups",
+    "GroupInBatchSampler preserves global slot arithmetic but skip/flip/augmentation use process-global NumPy RNG; rank regrouping does not prove identical sample trajectories",
+    "Gradient accumulation alone does not prove BatchNorm or temporal state equivalence"
+  ],
+  "required_next_evidence": [
+    "Full native camera forward/backward/optimizer qualification on A100",
+    "Explicit four-GPU training adaptation with batch normalization, temporal state, RNG and optimizer semantics accounted for",
+    "Keep adapted execution distinguished from exact author eight-rank execution unless equivalence proven"
+  ],
+  "trained_checkpoints_acquired": false,
+  "new_resource_caps": false,
+  "scientific_acceptance": false
+}

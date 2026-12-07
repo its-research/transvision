@@ -1,0 +1,97 @@
+{
+  "kind": "full0087_fresh_SQL_pair_explicit_Linux_preparation_v1",
+  "sources": {
+    "database": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/SQL0087-Linux-port-candidate-20261101/inputs/original0087.sqlite",
+      "bytes": 104509440,
+      "sha256": "6fa8f386718155f26b7f5e1605633bd9f62cd7cd851285bbdc90830921ec04f9"
+    },
+    "oracle": {
+      "path": "/Volumes/Data/test/recover-before-fuse/source-freezes/rbf-independent-fresh-branch-state-v3-normalized-admission-20261001/oracle.py",
+      "bytes": 9628,
+      "sha256": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58"
+    },
+    "scoped_cache": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/SQL0087-Linux-port-candidate-20261101/scoped_row_cache.py",
+      "bytes": 3255,
+      "sha256": "2cfbe3abf3e87a687792a6ecdec92262ab041a077294cfdb05405c084f08d405"
+    },
+    "reused_cache_source": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/independent-fresh-state-optimization-20261021/a100-replacement/optimized_fresh.py",
+      "bytes": 4184,
+      "sha256": "c1c332bc7a7c0d9b1e136a9c57a4045eff7de9048a5c4915c5b16251bb30e9f4"
+    },
+    "original_five_scope_receipt": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/SQL0087-Linux-port-candidate-20261101/inputs/original_five_scope_receipt.json",
+      "bytes": 11481,
+      "sha256": "59fc318143ac415df6d9320236cb833334974faabbe8d66802dc64de26f2614e"
+    },
+    "historical_report": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/SQL0087-Linux-port-candidate-20261101/inputs/historical_report.json",
+      "bytes": 397,
+      "sha256": "f9e5dbababab0df1bfcb1d86290eb5302aebf275b0f1dbf2710652449c979c65"
+    },
+    "pair_entry": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/SQL0087-Linux-port-candidate-20261101/full0087_pair_once.py",
+      "bytes": 7752,
+      "sha256": "3a48a1b881228dcb0cfabae38bcff845ba647af1b8edb7a014cc2462a4c03e7a"
+    },
+    "reader": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/SQL0087-Linux-port-candidate-20261101/read_full0087_pair.py",
+      "bytes": 3144,
+      "sha256": "0b68c4dfc0ecce4dcb8c9dd917abb386e1a31ec3af2f90076e4e8cf12a956571"
+    },
+    "original_pair_entry": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/SQL0087-Linux-port-candidate-20261101/original-pair-entry.py",
+      "bytes": 7648,
+      "sha256": "ee9f71ba89f566f198291c4a0b964cf5c162301e2cfc921eae3a747947ac6801"
+    },
+    "runtime_observer": {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/SQL0087-Linux-port-candidate-20261101/runtime_readonly.py",
+      "bytes": 1201,
+      "sha256": "ae6c868b916acdee0c64ce2a41bbc8323bad1214cff182c267790914f4c3492a"
+    },
+    "numpy_BLAS": {
+      "path": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+      "bytes": 35123345,
+      "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5"
+    }
+  },
+  "runtime": {
+    "executable": "/usr/bin/python",
+    "version": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+    "numpy_version": "1.26.4",
+    "NumPy_BLAS_getter": "openblas_get_num_threads64_",
+    "inherited_selected_environment": {
+      "OPENBLAS_NUM_THREADS": null,
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null,
+      "OPENBLAS_THREAD_TIMEOUT": null,
+      "CUDA_VISIBLE_DEVICES": null,
+      "NVIDIA_VISIBLE_DEVICES": "all"
+    }
+  },
+  "expected": {
+    "sequence": "0087",
+    "states": 2773,
+    "events": 20,
+    "predictions": 1261
+  },
+  "ATOL_RTOL": [
+    1e-08,
+    1e-08
+  ],
+  "all_source_and_input_bytes_SHA_read_back": true,
+  "original_numeric_or_real_control_executed": false,
+  "existing_jobs_modified": false,
+  "new_resource_limits_or_GPU_masks": false,
+  "scope": "one original and one raw-row-cache original verify_database call; all states and chosen outputs",
+  "no_target_or_trajectory_rerun": true,
+  "historical_max_error_not_added_gate": true,
+  "scientific_acceptance": false,
+  "automatic_retry": false,
+  "original_Mac_preparation_retained": true,
+  "original_pair_entry_SHA256": "ee9f71ba89f566f198291c4a0b964cf5c162301e2cfc921eae3a747947ac6801",
+  "runtime_route_explicitly_changed_not_claimed_as_Mac": true
+}

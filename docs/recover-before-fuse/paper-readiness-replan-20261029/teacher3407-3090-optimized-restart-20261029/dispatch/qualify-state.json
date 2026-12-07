@@ -1,0 +1,51 @@
+{
+  "kind": "teacher3407_optimized_once_dispatch_state_v1",
+  "at": "2026-10-29T12:57:15.987120+00:00",
+  "release_sha256": "8f97111814bfb4f1306e7506af8f8407fe61bbac8592182e339778de1d47c482",
+  "mode": "linux_full0087_qualification",
+  "task_name": "teacher3407-teacher3407-jumps-once-20261029-qualify",
+  "task_id": "7e68c2d8dffe44dea5e14537a0c9f391",
+  "stage": "submitted",
+  "automatic_retry": false,
+  "source_sha256": "711b05277b6b5f48e8a1358176a71678f89740a79ceecb34160cd1f7b9020262",
+  "overlay_sha256": "b951174d097f987d870bff55a8cc6f5938a9ea5052477b7a2b6fd6c29e7d0014",
+  "manifest_sha256": "235690ce3e619606add1c7ebd8a09f8d2e107e321f53e9d0e0829943891d0120",
+  "original_input_sha256": "b39feb297d004c178077d46e67f3d3622f9b418c4969c345de71f9caf24a28be",
+  "source_family": "3090_jumps_once",
+  "predecessor": "8c007e2ab4a84fc0985ddbf0cfedf94b",
+  "parallel_sequences": 1,
+  "CUDA_disabled": true,
+  "pre_create_resources": {
+    "at": "2026-10-29T12:57:15.989132+00:00",
+    "idle_workers": [
+      "ubuntu26-2:gpu0,1,2,3",
+      "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "ubuntu26-2:gpu4,5,6,7"
+    ],
+    "queue_consumers": [
+      "ubuntu26-2:gpu0,1,2,3",
+      "ubuntu26-2:gpu4,5,6,7"
+    ],
+    "queue": "fba9d89ec29e485a9f35df12dd7639ad",
+    "whole_host_physical_intersection_checked": true
+  },
+  "create_requested_at": "2026-10-29T12:57:16.356958+00:00",
+  "configured": true,
+  "parameters_sha256": "b515508bb6bd7d20a239d437f8ef5b2173a605c06e96ef59dd16cc0aa8af616c",
+  "pre_enqueue_resources": {
+    "at": "2026-10-29T12:57:17.288198+00:00",
+    "idle_workers": [
+      "ubuntu26-2:gpu0,1,2,3",
+      "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "ubuntu26-2:gpu4,5,6,7"
+    ],
+    "queue_consumers": [
+      "ubuntu26-2:gpu0,1,2,3",
+      "ubuntu26-2:gpu4,5,6,7"
+    ],
+    "queue": "fba9d89ec29e485a9f35df12dd7639ad",
+    "whole_host_physical_intersection_checked": true
+  },
+  "enqueue_requested_at": "2026-10-29T12:57:17.503979+00:00",
+  "status": "queued"
+}

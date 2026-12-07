@@ -1,0 +1,556 @@
+{
+  "at": "2026-11-03T23:05:01.120785+08:00",
+  "kind": "SparseCoop_four_card_author_source_static_state_audit",
+  "input_kind": "nine existing public-author source copies; no model/data/weights",
+  "source_files": [
+    {
+      "path": "projects/configs/V2X-Seq-SPD-2hz/vehicle-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py",
+      "bytes": 13007,
+      "sha256": "78b087a67297cb2ecffdfc95f21082d476a44a7250af150f49f34a798903ccc5",
+      "syntax_parsed": true,
+      "mutable_attribute_writes_outside_constructor": [],
+      "mutable_container_calls": [],
+      "distribution_or_reduction_calls": []
+    },
+    {
+      "path": "projects/configs/V2X-Seq-SPD-2hz/infrastructure-side/sparsecoop_v1-1_r50_544x960_bs6x8_800e.py",
+      "bytes": 13014,
+      "sha256": "b3809e14ba4e51c18157e1ee582d4c4737c790f6c3ebd6547616f03481dc5301",
+      "syntax_parsed": true,
+      "mutable_attribute_writes_outside_constructor": [],
+      "mutable_container_calls": [],
+      "distribution_or_reduction_calls": []
+    },
+    {
+      "path": "projects/mmdet3d_plugin/models/instance_bank.py",
+      "bytes": 60346,
+      "sha256": "052a90ccf30957cd5d521074cabf2ead5203b902dc38ec45945d1229a1f65694",
+      "syntax_parsed": true,
+      "mutable_attribute_writes_outside_constructor": [
+        {
+          "cls": "InstanceBank",
+          "method": "init_weight",
+          "attribute": "anchor",
+          "line": 149
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset",
+          "attribute": "cached_feature",
+          "line": 156
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset",
+          "attribute": "cached_anchor",
+          "line": 157
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset",
+          "attribute": "metas",
+          "line": 158
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset",
+          "attribute": "mask",
+          "line": 159
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset",
+          "attribute": "confidence",
+          "line": 160
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset",
+          "attribute": "temp_confidence",
+          "line": 161
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset",
+          "attribute": "instance_id",
+          "line": 162
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset",
+          "attribute": "prev_id",
+          "line": 163
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset_coop",
+          "attribute": "coop_instance_feature",
+          "line": 174
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset_coop",
+          "attribute": "coop_anchor",
+          "line": 175
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset_coop",
+          "attribute": "coop_confidence",
+          "line": 176
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset_coop",
+          "attribute": "coop_valid_mask",
+          "line": 177
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset_coop",
+          "attribute": "coop_dn_id_target",
+          "line": 178
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset_coop",
+          "attribute": "coop_dn_cls_target",
+          "line": 179
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "reset_coop",
+          "attribute": "coop_dn_valid_mask",
+          "line": 180
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "mask",
+          "line": 633
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_anchor_unfiltered",
+          "line": 683
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "inf_direct_masks",
+          "line": 689
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_inf2veh_rt",
+          "line": 705
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_anchor",
+          "line": 931
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_confidence",
+          "line": 932
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_instance_id",
+          "line": 933
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_valid_mask",
+          "line": 934
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "cached_anchor",
+          "line": 648
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_dn_id_target",
+          "line": 958
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_dn_cls_target",
+          "line": 967
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_dn_valid_mask",
+          "line": 987
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_anchor",
+          "line": 993
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_dn_id_target",
+          "line": 995
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_dn_cls_target",
+          "line": 996
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_dn_valid_mask",
+          "line": 997
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_instance_feature",
+          "line": 1011
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_instance_feature",
+          "line": 1026
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "attribute": "coop_dn_group_num",
+          "line": 748
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "update",
+          "attribute": "instance_id",
+          "line": 1101
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "cache",
+          "attribute": "metas",
+          "line": 1267
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "cache",
+          "attribute": "temp_confidence",
+          "line": 1281
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "cache",
+          "attribute": "confidence",
+          "line": 1284
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "cache",
+          "attribute": "cached_feature",
+          "line": 1284
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "cache",
+          "attribute": "cached_anchor",
+          "line": 1284
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "cache",
+          "attribute": "num_temp_instances",
+          "line": 1276
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get_instance_id",
+          "attribute": "prev_id",
+          "line": 1328
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get_instance_id",
+          "attribute": "instance_id",
+          "line": 1313
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "update_instance_id",
+          "attribute": "instance_id",
+          "line": 1359
+        }
+      ],
+      "mutable_container_calls": [
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "call": "self.coop_anchor_unfiltered.append",
+          "line": 721
+        },
+        {
+          "cls": "InstanceBank",
+          "method": "get",
+          "call": "self.inf_direct_masks.append",
+          "line": 745
+        }
+      ],
+      "distribution_or_reduction_calls": []
+    },
+    {
+      "path": "projects/mmdet3d_plugin/models/sparsecoop_head.py",
+      "bytes": 60850,
+      "sha256": "504cc5cefafd292febce6575b997b045cea1aa58cab8397d1fb686ebd66e2991",
+      "syntax_parsed": true,
+      "mutable_attribute_writes_outside_constructor": [
+        {
+          "cls": "SparseCoopHead",
+          "method": "forward",
+          "attribute": "sampler",
+          "line": 283
+        },
+        {
+          "cls": "SparseCoopHead",
+          "method": "post_process",
+          "attribute": "instance_bank",
+          "line": 1188
+        }
+      ],
+      "mutable_container_calls": [
+        {
+          "cls": "SparseCoopHead",
+          "method": "forward",
+          "call": "self.instance_bank.update",
+          "line": 611
+        }
+      ],
+      "distribution_or_reduction_calls": [
+        {
+          "call": "reduce_mean",
+          "line": 1106,
+          "expression": "reduce_mean(torch.sum(dn_valid_mask).to(dtype=reg_weights.dtype))"
+        },
+        {
+          "call": "reduce_mean",
+          "line": 886,
+          "expression": "reduce_mean(torch.sum(mask).to(dtype=reg.dtype))"
+        }
+      ]
+    },
+    {
+      "path": "projects/mmdet3d_plugin/models/sparsecoop.py",
+      "bytes": 9911,
+      "sha256": "0ab13fd7eeee5f5126cbee5b899471accd61f24e1f40ada92e9f419c27731e77",
+      "syntax_parsed": true,
+      "mutable_attribute_writes_outside_constructor": [],
+      "mutable_container_calls": [],
+      "distribution_or_reduction_calls": []
+    },
+    {
+      "path": "projects/mmdet3d_plugin/models/cross_agent_interaction.py",
+      "bytes": 38719,
+      "sha256": "66d951bea628c338fd33e825a181454cfacac64f06db3abe4f5c1c17d427ec02",
+      "syntax_parsed": true,
+      "mutable_attribute_writes_outside_constructor": [
+        {
+          "cls": "CrossAgentIDMappingManager",
+          "method": "add_mapping",
+          "attribute": "update_counter",
+          "line": 128
+        },
+        {
+          "cls": "CrossAgentIDMappingManager",
+          "method": "add_mapping",
+          "attribute": "inf2veh_mappings",
+          "line": 121
+        },
+        {
+          "cls": "CrossAgentIDMappingManager",
+          "method": "add_mapping",
+          "attribute": "stats",
+          "line": 122
+        },
+        {
+          "cls": "CrossAgentIDMappingManager",
+          "method": "add_mapping",
+          "attribute": "stats",
+          "line": 99
+        },
+        {
+          "cls": "CrossAgentIDMappingManager",
+          "method": "add_mapping",
+          "attribute": "conflict_count",
+          "line": 94
+        },
+        {
+          "cls": "CrossAgentIDMappingManager",
+          "method": "reset_mappings",
+          "attribute": "update_counter",
+          "line": 218
+        },
+        {
+          "cls": "CrossAgentIDMappingManager",
+          "method": "reset_mappings",
+          "attribute": "conflict_count",
+          "line": 219
+        },
+        {
+          "cls": "CrossAgentIDMappingManager",
+          "method": "_cleanup_mappings",
+          "attribute": "stats",
+          "line": 360
+        }
+      ],
+      "mutable_container_calls": [
+        {
+          "cls": "CrossAgentIDMappingManager",
+          "method": "add_mapping",
+          "call": "self.veh2inf_mappings[veh_id].add",
+          "line": 125
+        },
+        {
+          "cls": "CrossAgentIDMappingManager",
+          "method": "reset_mappings",
+          "call": "self.inf2veh_mappings.clear",
+          "line": 216
+        },
+        {
+          "cls": "CrossAgentIDMappingManager",
+          "method": "reset_mappings",
+          "call": "self.veh2inf_mappings.clear",
+          "line": 217
+        }
+      ],
+      "distribution_or_reduction_calls": []
+    },
+    {
+      "path": "projects/mmdet3d_plugin/models/detection3d/target.py",
+      "bytes": 42535,
+      "sha256": "b1bfd876fc1232d194c33dc9d4c2b74cbb1ce271be5e1d67e13379c9a466712b",
+      "syntax_parsed": true,
+      "mutable_attribute_writes_outside_constructor": [
+        {
+          "cls": "SparseBox3DTarget",
+          "method": "update_dn",
+          "attribute": "dn_metas",
+          "line": 649
+        },
+        {
+          "cls": "SparseBox3DTarget",
+          "method": "cache_dn",
+          "attribute": "dn_metas",
+          "line": 861
+        }
+      ],
+      "mutable_container_calls": [],
+      "distribution_or_reduction_calls": []
+    },
+    {
+      "path": "projects/mmdet3d_plugin/datasets/builder.py",
+      "bytes": 6021,
+      "sha256": "34bc29c469370eb88c8ae4ae9fb6f857a26bc014de92664bb6def26005ddaecc",
+      "syntax_parsed": true,
+      "mutable_attribute_writes_outside_constructor": [],
+      "mutable_container_calls": [],
+      "distribution_or_reduction_calls": [
+        {
+          "call": "get_dist_info",
+          "line": 51,
+          "expression": "get_dist_info()"
+        }
+      ]
+    },
+    {
+      "path": "projects/mmdet3d_plugin/datasets/samplers/group_in_batch_sampler.py",
+      "bytes": 6356,
+      "sha256": "876dbff61e373e0f3a410361349359de9dd6d49edf762af7554aafa25f02f5fd",
+      "syntax_parsed": true,
+      "mutable_attribute_writes_outside_constructor": [
+        {
+          "cls": "GroupInBatchSampler",
+          "method": "__iter__",
+          "attribute": "buffer_per_local_sample",
+          "line": 137
+        },
+        {
+          "cls": "GroupInBatchSampler",
+          "method": "__iter__",
+          "attribute": "aug_per_local_sample",
+          "line": 150
+        },
+        {
+          "cls": "GroupInBatchSampler",
+          "method": "__iter__",
+          "attribute": "buffer_per_local_sample",
+          "line": 141
+        },
+        {
+          "cls": "GroupInBatchSampler",
+          "method": "__iter__",
+          "attribute": "aug_per_local_sample",
+          "line": 145
+        },
+        {
+          "cls": "GroupInBatchSampler",
+          "method": "set_epoch",
+          "attribute": "epoch",
+          "line": 170
+        }
+      ],
+      "mutable_container_calls": [
+        {
+          "cls": "GroupInBatchSampler",
+          "method": "__iter__",
+          "call": "self.buffer_per_local_sample[local_sample_idx].pop",
+          "line": 155
+        },
+        {
+          "cls": "GroupInBatchSampler",
+          "method": "__iter__",
+          "call": "self.buffer_per_local_sample[local_sample_idx].pop",
+          "line": 158
+        }
+      ],
+      "distribution_or_reduction_calls": [
+        {
+          "call": "get_dist_info",
+          "line": 35,
+          "expression": "get_dist_info()"
+        },
+        {
+          "call": "dist.broadcast",
+          "line": 44,
+          "expression": "dist.broadcast(random_num, src=0)"
+        },
+        {
+          "call": "get_dist_info",
+          "line": 67,
+          "expression": "get_dist_info()"
+        }
+      ]
+    }
+  ],
+  "source_code_executed": false,
+  "AST_and_SHA_executed_on": "112",
+  "source_payload_persisted_on112": false,
+  "original_full_archive_reverified_in_this_control": false,
+  "indirect_framework_and_native_extension_state_not_exhaustively_enumerated": true,
+  "actual_four_card_model_or_training_qualified": false
+}

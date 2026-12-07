@@ -1,0 +1,67 @@
+{
+  "checked_at": "2026-10-21T05:44:07.400220+00:00",
+  "scope": "rank2 sequence0002; components81 and86 each256 real states",
+  "database_sha256": "f096621a8aa3808f134b9dadafa61f2ae6db474b793ea6583586e20bcccda831",
+  "original_oracle_sha256": "46d5f6b474202961077e43f9c572f6ecfb0a98e992e9f4b19fcd37cccfce1c58",
+  "candidate_sha256": "055d492895b1bb6b8c239c454b1e0d4cab30a906109f7b3c6839db68090aa570",
+  "A100_modified": false,
+  "atol": 1e-08,
+  "rtol": 1e-08,
+  "full_sequence_acceptance": false,
+  "results": {
+    "81": {
+      "original-1": {
+        "wall_seconds": 42.68512632418424,
+        "work_cpu_seconds": 41.88919475,
+        "effective_cores": 0.9813534211392674,
+        "SQL_queries": 5364268
+      },
+      "cached-1": {
+        "wall_seconds": 10.19577491376549,
+        "work_cpu_seconds": 9.904001931999996,
+        "effective_cores": 0.9713829518370825,
+        "SQL_queries": 56054
+      },
+      "cached-8": {
+        "wall_seconds": 4.882210218347609,
+        "work_cpu_seconds": 28.019476252999997,
+        "effective_cores": 5.739096638588256,
+        "SQL_queries": 232381
+      },
+      "speedup8": 8.742992295532714,
+      "max_abs_error": 4.5425885275562905e-12
+    },
+    "86": {
+      "original-1": {
+        "wall_seconds": 35.707966044545174,
+        "work_cpu_seconds": 34.93942055100001,
+        "effective_cores": 0.9784769176551134,
+        "SQL_queries": 4092944
+      },
+      "cached-1": {
+        "wall_seconds": 7.530625481158495,
+        "work_cpu_seconds": 7.2781983619999995,
+        "effective_cores": 0.9664799265625327,
+        "SQL_queries": 31384
+      },
+      "cached-8": {
+        "wall_seconds": 3.9659168515354395,
+        "work_cpu_seconds": 22.441330467,
+        "effective_cores": 5.658547898782004,
+        "SQL_queries": 196012
+      },
+      "speedup8": 9.00371020908331,
+      "max_abs_error": 2.2999380178134743e-12
+    }
+  },
+  "full_comparison": {
+    "host": "10.100.35.112",
+    "directory": "/home/lbin/rbf-rank2-fresh-optimization-20261021",
+    "phase": "stopped_by_user_request",
+    "completion_not_yet_proven": true,
+    "stopped_pid": 1686969,
+    "stop_verified": true,
+    "reason": "Compare existing samples only; do not repeat full sequence0002",
+    "stop_record": "/home/lbin/rbf-rank2-fresh-optimization-20261021/full-comparison-stopped-by-user.json"
+  }
+}

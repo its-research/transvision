@@ -1,0 +1,129 @@
+{
+  "kind": "V2V_CPU4_nine_unit_cutover_completed_v1",
+  "observed_at": "2026-11-25T15:15:04+08:00",
+  "goal_remains_paused": true,
+  "cpu_processes_per_unit": 4,
+  "actual_cpu_processes": 36,
+  "units": [
+    {
+      "unit": 5,
+      "task": "b40ecd54ae024640a8c13eb451573ce0",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "pids": [
+        674,
+        677,
+        678,
+        679
+      ],
+      "states_observed": 20560
+    },
+    {
+      "unit": 14,
+      "task": "9ff689b7ff834522b502f16eb06acee9",
+      "worker": "10.100.34.130-5090:gpu0,1,2,3",
+      "pids": [
+        280,
+        283,
+        284,
+        285
+      ],
+      "states_observed": 17374
+    },
+    {
+      "unit": 23,
+      "task": "b40ecd54ae024640a8c13eb451573ce0",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "pids": [
+        640,
+        643,
+        644,
+        645
+      ],
+      "states_observed": 21554
+    },
+    {
+      "unit": 32,
+      "task": "b40ecd54ae024640a8c13eb451573ce0",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "pids": [
+        691,
+        694,
+        695,
+        696
+      ],
+      "states_observed": 20259
+    },
+    {
+      "unit": 41,
+      "task": "9ff689b7ff834522b502f16eb06acee9",
+      "worker": "10.100.34.130-5090:gpu0,1,2,3",
+      "pids": [
+        297,
+        300,
+        301,
+        302
+      ],
+      "states_observed": 20405
+    },
+    {
+      "unit": 50,
+      "task": "b51bb4f6677c4b64834ceca25ed6d6b9",
+      "worker": "10.100.34.130-5090:gpu4,5,6,7",
+      "pids": [
+        316,
+        319,
+        320,
+        321
+      ],
+      "states_observed": 11356
+    },
+    {
+      "unit": 59,
+      "task": "b51bb4f6677c4b64834ceca25ed6d6b9",
+      "worker": "10.100.34.130-5090:gpu4,5,6,7",
+      "pids": [
+        299,
+        302,
+        303,
+        304
+      ],
+      "states_observed": 8391
+    },
+    {
+      "unit": 68,
+      "task": "b51bb4f6677c4b64834ceca25ed6d6b9",
+      "worker": "10.100.34.130-5090:gpu4,5,6,7",
+      "pids": [
+        282,
+        285,
+        286,
+        287
+      ],
+      "states_observed": 8545
+    },
+    {
+      "unit": 77,
+      "task": "b40ecd54ae024640a8c13eb451573ce0",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "pids": [
+        657,
+        660,
+        661,
+        662
+      ],
+      "states_observed": 20725
+    }
+  ],
+  "control_qualification": {
+    "task": "f7a17ab3dc4847189c1829f815079da3",
+    "key": "cpu4-full-unit0-qualification",
+    "bytes": 12350,
+    "sha256": "559df318a1feb747c86483e3d1bff970ce11c4ce40e0004e188b3bf5d71dbb98"
+  },
+  "all_three_original_serial_batches_stopped": true,
+  "unit53_receipt_retained": true,
+  "receipt_routes_verified": true,
+  "acceptance_results_pending": true,
+  "coverage_increase_claimed": false,
+  "status_snapshot_sha256": "e64b4d37b2ec1947a3585bc4ce542d9be3d54a045ca500d7bbfaf02825c8b2d9"
+}

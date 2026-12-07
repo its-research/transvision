@@ -1,0 +1,61 @@
+{
+  "task_id": "8e9c17edd50848d0b84a123ed41a7d79",
+  "observed_at": "2026-11-25T09:51:08.039610+00:00",
+  "hostname": "160253e0752b",
+  "platform": "Linux-5.4.0-216-generic-x86_64-with-glibc2.39",
+  "worker": "10.100.34.27-3090:gpu4,5,6,7",
+  "entry_sha256": "fa9f3cd4ad7f75ebdf124b6105ce4bab41e80195f4bb31ae013dc1692ee9232c",
+  "observation_only": true,
+  "numerical_acceptance_started": false,
+  "full_readback_started": false,
+  "original_payload_opened": false,
+  "source_modified": false,
+  "automatic_retry": false,
+  "launch_admitted": false,
+  "producer": "ee2b5167a542488e91292b7c68c47b8c",
+  "oracle": "98b1b028defb433a947781c9b0b0c59f",
+  "storage_policy": "teacher2027-sequence-release-v1",
+  "capacity_admission_passed": false,
+  "required_additional_bytes": null,
+  "capacity_plan_pending": "Complete pinned 322-member coverage, actual concurrency and low-retention lifecycle admission",
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "-e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility",
+    "setup_shell_script": ""
+  },
+  "gpu_query": {
+    "exit": 0,
+    "stdout": "0, GPU-84d80f6f-4695-cab6-ed30-d49d58b6d2af, NVIDIA GeForce RTX 3090, 24576, 0, 0\n1, GPU-e89446be-bd2f-592b-c78b-6f640b0aa68d, NVIDIA GeForce RTX 3090, 24576, 0, 0\n2, GPU-a5667d94-e6fd-033a-9c32-91f5e832c1df, NVIDIA GeForce RTX 3090, 24576, 0, 0\n3, GPU-5d86834e-73a4-ba8c-acbf-55ba103f83e2, NVIDIA GeForce RTX 3090, 24576, 0, 0\n",
+    "stderr": ""
+  },
+  "cache_mount": {
+    "device": "8:16",
+    "root": "/.clearml/cache",
+    "point": "/clearml_agent_cache",
+    "flags": [
+      "rw",
+      "relatime"
+    ],
+    "filesystem": "ext4"
+  },
+  "cache_space": {
+    "available_bytes": 2790352990208,
+    "total_bytes": 19920463323136,
+    "available_inodes": 167143899
+  },
+  "visible_xfs_mounts": [],
+  "canonical_source_directory_present": false,
+  "output_is_xfs": false,
+  "observed_capacity_sufficient_for_candidate_route": null,
+  "capacity_formula": "additional free = unstaged required inputs + peak of unpruned sequences + explicit bounded evidence/log/scratch allowance; count each filesystem separately",
+  "cpu_affinity_count": 112,
+  "memory_available": "MemAvailable:   238557304 kB",
+  "still_unproven": [
+    "322 original file identities and full readback",
+    "manifest-bound peak capacity and sequence-release lifecycle",
+    "actual immutable input isolation",
+    "frozen numerical runtime including known 0010 failure",
+    "all 46 independent six-stage reports"
+  ],
+  "observation_errors": []
+}

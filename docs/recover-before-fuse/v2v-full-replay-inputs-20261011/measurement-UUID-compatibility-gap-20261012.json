@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-10-12T01:05:55.868510+00:00",
+  "measurement_source": "/Users/lbin/transvision/tools/event_track_v2x/rbf_gpu_replay_measurement.py",
+  "measurement_source_sha256": "0b1f20ecd02382ce45888f6daad739c32a6fef095273fcf8f77b3c71746c42eb",
+  "configure_probe_result_sha256": "bebefc449fa4cb3791bf50d6ee4e70f3e449ab135f6a8e13a53ac694f662ecbd",
+  "finding": "Torch2.4.1 configure path admits system-verified UUID fallback, but measure_replay still requires props.uuid. Full measurement path would reject older Torch before replay; configure-only success does not remove this gate.",
+  "next_candidate_requirement": "Use the same physical UUID verification in measurement entry; bind contract UUID and reject mismatched or ambiguous visible devices. Preserve batching, budgets, allocations and measured scope. Test both native UUID and older-Torch branches before any authorized remote measurement.",
+  "full_replay_admitted": false,
+  "source_modified": false,
+  "remote_replay_started": false
+}

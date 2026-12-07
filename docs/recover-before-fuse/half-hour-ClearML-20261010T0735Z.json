@@ -1,0 +1,571 @@
+{
+  "time": 1791617773.469491,
+  "tasks": [
+    {
+      "id": "1b7f24ea882d4534b573e281f4631281",
+      "status": "failed",
+      "last_worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_update": "2026-10-10 02:04:42.682000+00:00",
+      "artifact_count": 6,
+      "progress_logs": [
+        {
+          "timestamp": 1791597867539,
+          "msg": "2026-10-10 02:04:24,753 - clearml.storage - INFO - Uploading: 64.26MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank3.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 64.26/64.26 MB [00:00<00:00, 95.40MB/s]: \nTraceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/bootstrap.py\", line 134, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/root/.clearml/venvs-builds/code/bootstrap.py\", line 132, in main\n    if not complete:raise RuntimeError('Coupled replay incomplete; immutable partial outputs and failure receipts preserved; no cap increase or automatic retry')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Coupled replay incomplete; immutable partial outputs and failure receipts preserved; no cap increase or automatic retry\n"
+        },
+        {
+          "timestamp": 1791597862472,
+          "msg": "2026-10-10 02:04:17,572 - clearml.storage - INFO - Uploading: 57.32MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank1.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 57.32/57.32 MB [00:00<00:00, 95.53MB/s]: \n2026-10-10 02:04:21,149 - clearml.storage - INFO - Uploading: 65.31MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank2.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 65.31/65.31 MB [00:00<00:00, 93.86MB/s]: \n"
+        },
+        {
+          "timestamp": 1791597857390,
+          "msg": "2026-10-10 02:04:14,082 - clearml.storage - INFO - Uploading: 72.68MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank0.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 72.68/72.68 MB [00:00<00:00, 82.25MB/s]: \n"
+        }
+      ],
+      "latest_logs": [
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "Process failed, exit code 1",
+          "timestamp": 1791597882603,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:04:42.586Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "1b7f24ea882d4534b573e281f4631281",
+          "worker": "10.100.34.18-A100:gpu4,5,6,7",
+          "msg": "2026-10-10 02:04:24,753 - clearml.storage - INFO - Uploading: 64.26MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank3.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 64.26/64.26 MB [00:00<00:00, 95.40MB/s]: \nTraceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/bootstrap.py\", line 134, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/root/.clearml/venvs-builds/code/bootstrap.py\", line 132, in main\n    if not complete:raise RuntimeError('Coupled replay incomplete; immutable partial outputs and failure receipts preserved; no cap increase or automatic retry')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Coupled replay incomplete; immutable partial outputs and failure receipts preserved; no cap increase or automatic retry\n",
+          "timestamp": 1791597867539,
+          "model_event": false,
+          "@timestamp": "2026-10-10T02:04:27.513Z",
+          "metric": "",
+          "variant": ""
+        }
+      ]
+    },
+    {
+      "id": "7cd0fdee614e4c92965438a159280d61",
+      "status": "failed",
+      "last_worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_update": "2026-10-10 01:50:13.828000+00:00",
+      "artifact_count": 6,
+      "progress_logs": [
+        {
+          "timestamp": 1791596998684,
+          "msg": "2026-10-10 01:49:56,510 - clearml.storage - INFO - Uploading: 64.35MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank3.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 64.35/64.35 MB [00:00<00:00, 94.59MB/s]: \nTraceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/bootstrap.py\", line 134, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/root/.clearml/venvs-builds/code/bootstrap.py\", line 132, in main\n    if not complete:raise RuntimeError('Coupled replay incomplete; immutable partial outputs and failure receipts preserved; no cap increase or automatic retry')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Coupled replay incomplete; immutable partial outputs and failure receipts preserved; no cap increase or automatic retry\n"
+        },
+        {
+          "timestamp": 1791596993628,
+          "msg": "2026-10-10 01:49:49,967 - clearml.storage - INFO - Uploading: 59.44MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank1.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 59.44/59.44 MB [00:00<00:00, 82.44MB/s]: \n2026-10-10 01:49:52,968 - clearml.storage - INFO - Uploading: 49.53MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank2.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 49.53/49.53 MB [00:00<00:00, 80.32MB/s]: \n"
+        },
+        {
+          "timestamp": 1791596988579,
+          "msg": "{\"phase\": \"coupled_failure_before_receipt_upload\", \"exception_type\": \"ProcessExitedException\", \"file_host\": \"http://10.100.34.118:8081\", \"receipt_local_path\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/receipt.json\", \"experiment_accepted\": false}\n2026-10-10 01:49:46,607 - clearml.storage - INFO - Uploading: 57.25MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank0.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 57.25/57.25 MB [00:00<00:00, 85.81MB/s]: \n"
+        }
+      ],
+      "latest_logs": [
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "Process failed, exit code 1",
+          "timestamp": 1791597013795,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:50:13.783Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "7cd0fdee614e4c92965438a159280d61",
+          "worker": "10.100.34.18-A100:gpu0,1,2,3",
+          "msg": "2026-10-10 01:49:56,510 - clearml.storage - INFO - Uploading: 64.35MB from /root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/replay-rank3.tar.gz\n\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 100% | 64.35/64.35 MB [00:00<00:00, 94.59MB/s]: \nTraceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/bootstrap.py\", line 134, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/root/.clearml/venvs-builds/code/bootstrap.py\", line 132, in main\n    if not complete:raise RuntimeError('Coupled replay incomplete; immutable partial outputs and failure receipts preserved; no cap increase or automatic retry')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Coupled replay incomplete; immutable partial outputs and failure receipts preserved; no cap increase or automatic retry\n",
+          "timestamp": 1791596998684,
+          "model_event": false,
+          "@timestamp": "2026-10-10T01:49:58.662Z",
+          "metric": "",
+          "variant": ""
+        }
+      ]
+    },
+    {
+      "id": "bb9fb313fca94978973795cb3fd327e0",
+      "status": "queued",
+      "last_worker": null,
+      "last_update": "2026-10-08 04:09:36.384000+00:00",
+      "artifact_count": 0,
+      "progress_logs": [],
+      "latest_logs": []
+    },
+    {
+      "id": "dbbd57f63e824689afc9730a5953f09c",
+      "status": "in_progress",
+      "last_worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+      "last_update": "2026-10-10 07:36:12.673000+00:00",
+      "artifact_count": 0,
+      "progress_logs": [
+        {
+          "timestamp": 1791591698521,
+          "msg": "{\"completed\": 394, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429760.5239407085, \"estimated_finish_utc\": \"2026-10-10T17:56:02.607324+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 63264.23956487587, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 87.16814159292035, \"recent_units_per_second\": 0.015240142826837222, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0009167896492381368, \"whole_experiment_eta_seconds\": null}\n"
+        },
+        {
+          "timestamp": 1791591633250,
+          "msg": "{\"completed\": 393, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429695.16055858135, \"estimated_finish_utc\": \"2026-10-10T18:15:41.947087+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 64508.942679278116, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 86.94690265486726, \"recent_units_per_second\": 0.01546059028121254, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0009146018761047261, \"whole_experiment_eta_seconds\": null}\n"
+        },
+        {
+          "timestamp": 1791591577994,
+          "msg": "{\"completed\": 392, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429635.5708073443, \"estimated_finish_utc\": \"2026-10-10T18:35:33.961204+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 65760.54655214453, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 86.72566371681415, \"recent_units_per_second\": 0.014810669262520006, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0009124011758695355, \"whole_experiment_eta_seconds\": null}\n"
+        }
+      ],
+      "latest_logs": [
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 394, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429760.5239407085, \"estimated_finish_utc\": \"2026-10-10T17:56:02.607324+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 63264.23956487587, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 87.16814159292035, \"recent_units_per_second\": 0.015240142826837222, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0009167896492381368, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791591698521,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:22:20.197Z",
+          "metric": "",
+          "variant": ""
+        },
+        {
+          "type": "log",
+          "level": "DEBUG",
+          "task": "dbbd57f63e824689afc9730a5953f09c",
+          "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+          "msg": "{\"completed\": 393, \"context\": {\"events_sha256\": \"737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070\", \"output_directory\": \"/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002\", \"sequence_ids\": [\"0002\"]}, \"elapsed_seconds\": 429695.16055858135, \"estimated_finish_utc\": \"2026-10-10T18:15:41.947087+00:00\", \"eta_method\": \"conservative_cumulative_recent_window_rate\", \"eta_scope\": \"this replay schedule only; excludes remaining schedules and independent acceptance\", \"eta_seconds\": 64508.942679278116, \"eta_status\": \"estimated\", \"experiment_acceptance_proven\": false, \"kind\": \"rbf_experiment_progress_v1\", \"progress_id\": \"200:1791161937843788067\", \"progress_percent\": 86.94690265486726, \"recent_units_per_second\": 0.01546059028121254, \"stage\": \"paper_replay_events\", \"total\": 452, \"units_per_second\": 0.0009146018761047261, \"whole_experiment_eta_seconds\": null}\n",
+          "timestamp": 1791591633250,
+          "model_event": false,
+          "@timestamp": "2026-10-10T00:21:14.925Z",
+          "metric": "",
+          "variant": ""
+        }
+      ]
+    }
+  ],
+  "active_teacher_name_filter": [],
+  "A100_workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.18",
+      "register_time": "2026-09-24 03:57:29.635830+00:00",
+      "last_activity_time": "2026-10-10 07:36:04.454786+00:00",
+      "last_report_time": "2026-10-10 07:36:04.454786+00:00",
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "next_task": {
+            "id": "bb9fb313fca94978973795cb3fd327e0",
+            "name": "RBF seed2027 authorized exact-original 8xA100 rerun 20261008"
+          },
+          "num_tasks": 1
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu0,1,2,3,4,5,6,7"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.18",
+      "register_time": "2026-09-24 03:56:43.802346+00:00",
+      "last_activity_time": "2026-10-10 07:36:12.105977+00:00",
+      "last_report_time": "2026-10-10 07:36:12.105977+00:00",
+      "task": {
+        "id": "b7032738f7ad4a2398d3ac27e44a6b10",
+        "name": "GTR-vehiclekptdet-640-20261010-12kpt-alldata",
+        "running_time": 18581000,
+        "last_iteration": 0
+      },
+      "project": {
+        "id": "4da31558a23c4e3e919928a1c7e9fb89",
+        "name": "VehicleKeypointDet"
+      },
+      "queue": {
+        "id": "9350f33af13a448da8339eb7bea52fdf",
+        "name": "GPU4-A100",
+        "num_tasks": 0
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu0,1,2,3"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "user": {
+        "id": "98084d9e341946bbd6445bf2d44819d2",
+        "name": "Administrator"
+      },
+      "company": {
+        "id": "d1bd92a3b039400cbafc60a7a5b1e52b",
+        "name": "clearml"
+      },
+      "ip": "10.100.34.18",
+      "register_time": "2026-09-24 03:57:17.616761+00:00",
+      "last_activity_time": "2026-10-10 07:35:52.109203+00:00",
+      "last_report_time": "2026-10-10 07:35:52.109203+00:00",
+      "task": {
+        "id": "89e373577c9341ad8d5a6fcb16560931",
+        "name": "GTR-vehiclekptdet-640-20261009-8kpt-alldata-v1-loss-0.5-smalldata",
+        "running_time": 18792000,
+        "last_iteration": 0
+      },
+      "project": {
+        "id": "4da31558a23c4e3e919928a1c7e9fb89",
+        "name": "VehicleKeypointDet"
+      },
+      "queue": {
+        "id": "9350f33af13a448da8339eb7bea52fdf",
+        "name": "GPU4-A100",
+        "num_tasks": 0
+      },
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "tags": [],
+      "system_tags": [],
+      "key": "worker_d1bd92a3b039400cbafc60a7a5b1e52b_98084d9e341946bbd6445bf2d44819d2_10.100.34.18-A100:gpu4,5,6,7"
+    }
+  ],
+  "stats": {
+    "workers": [
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  6.3414998054504395,
+                  6.492249965667725,
+                  5.7477500438690186,
+                  6.6540000438690186,
+                  6.437312602996826
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  8.697999954223633,
+                  8.721499919891357,
+                  8.456999778747559,
+                  8.678999900817871,
+                  8.804500102996826
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  43093.234375,
+                  42960.103515625,
+                  42769.892578125,
+                  43073.1328125,
+                  43053.62109375
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.26-V100:gpu0,1,2,3,4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  13.706500053405762,
+                  14.277374863624573,
+                  14.537687540054321,
+                  14.56068754196167,
+                  14.636749744415283
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  98.39900207519531,
+                  98.08699798583984,
+                  98.14749908447266,
+                  97.33399963378906,
+                  96.53500366210938
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  26895.064453125,
+                  26905.2998046875,
+                  26900.67578125,
+                  26890.71484375,
+                  26881.4921875
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu0,1,2,3",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  6.1875,
+                  6.011250019073486,
+                  5.323750019073486,
+                  5.776749849319458,
+                  6.6363749504089355
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  8.685999870300293,
+                  8.691999912261963,
+                  8.344499588012695,
+                  8.815999984741211,
+                  8.870999813079834
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  43019.09765625,
+                  42864.62109375,
+                  42830.3203125,
+                  43124.26171875,
+                  43002.373046875
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.18-A100:gpu4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  6.738875150680542,
+                  6.288000106811523,
+                  7.03125,
+                  6.144999980926514,
+                  7.104499816894531
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  8.770999908447266,
+                  8.651999950408936,
+                  8.38700008392334,
+                  8.794000148773193,
+                  8.897500038146973
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  43190.26953125,
+                  42707.93359375,
+                  42935.291015625,
+                  43134.1640625,
+                  43021.337890625
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.26-V100:gpu0,1,2,3",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  4.727250099182129,
+                  5.597875118255615,
+                  5.072249889373779,
+                  3.949000120162964,
+                  5.197750091552734
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  98.31800079345703,
+                  97.99250030517578,
+                  97.88999938964844,
+                  96.8745002746582,
+                  98.21299743652344
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  26892.3310546875,
+                  26904.484375,
+                  26907.55859375,
+                  26887.951171875,
+                  26873.9296875
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "worker": "10.100.34.26-V100:gpu4,5,6,7",
+        "metrics": [
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  20.5652494430542,
+                  24.096625328063965,
+                  25.398625135421753,
+                  25.33750009536743,
+                  20.871999740600586
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  98.3740005493164,
+                  97.93149948120117,
+                  98.11599731445312,
+                  97.27450180053711,
+                  97.06400299072266
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "values": [
+                  26897.345703125,
+                  26903.3427734375,
+                  26905.220703125,
+                  26883.58984375,
+                  26880.59765625
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

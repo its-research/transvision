@@ -1,0 +1,352 @@
+{
+  "at": "2026-11-10T10:16:09.217876+08:00",
+  "scope": "metadata_inventory_only_not_acceptance",
+  "containers": [
+    {
+      "id": "ac541a4137ee76f3cb00b13b63eba1d72710690a3c79feca52987a0f154f6aa4",
+      "name": "/rbf0008-four-gpu-lifecycle-controls-20261110",
+      "sequences": [
+        "0008"
+      ],
+      "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 1,
+        "Error": "",
+        "StartedAt": "2026-11-10T02:15:22.060159069Z",
+        "FinishedAt": "2026-11-10T02:15:22.159198613Z"
+      },
+      "restart_count": 0,
+      "args": [
+        "-B",
+        "/controls/check_0008_four_gpu_lifecycle.py"
+      ]
+    },
+    {
+      "id": "aa1d1762c31fb1b10873a87510e2cbee54fe379cd839988094a125e06b86c171",
+      "name": "/rbf-original1337-first0022-cache-numeric-20261031-numeric",
+      "sequences": [
+        "0022"
+      ],
+      "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 139,
+        "Error": "",
+        "StartedAt": "2026-11-02T15:04:06.498290072Z",
+        "FinishedAt": "2026-11-02T15:43:48.696327674Z"
+      },
+      "restart_count": 0,
+      "args": [
+        "-B",
+        "/job/run_first0022_complete_cache_candidate.py",
+        "--contract",
+        "/job/first0022-complete-cache-candidate-contract.json",
+        "--contract-sha256",
+        "daec72983aa3f344a3beb367ebd4133ecd762e28f35ab044801a627848af3323",
+        "--output",
+        "/output/verification"
+      ]
+    },
+    {
+      "id": "a58988bf77f1cdcb7d50cffcdba572a1df2ba592011979c9235dec8cadd88fd7",
+      "name": "/rbf-original1337-first0022-cache-numeric-20261031-preflight",
+      "sequences": [
+        "0022"
+      ],
+      "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-11-02T15:02:06.128480811Z",
+        "FinishedAt": "2026-11-02T15:02:12.565108655Z"
+      },
+      "restart_count": 0,
+      "args": [
+        "-B",
+        "/job/preflight_first0022_complete_cache_candidate.py",
+        "daec72983aa3f344a3beb367ebd4133ecd762e28f35ab044801a627848af3323"
+      ]
+    },
+    {
+      "id": "93cd14a083eeb5b1e56d6527254bb9d5b0e482e2b5583bac54467c11dc180b90",
+      "name": "/rbf-original1337-0010-factor-origin-repair-once-20261101",
+      "sequences": [
+        "0010"
+      ],
+      "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-11-01T12:46:36.757350157Z",
+        "FinishedAt": "2026-11-01T12:46:39.363528953Z"
+      },
+      "restart_count": 0,
+      "args": [
+        "-B",
+        "/repair/factor_only.py",
+        "--old",
+        "/old",
+        "--schedule",
+        "/schedule.json",
+        "--accept-source",
+        "/accept.py",
+        "--authorization",
+        "/repair/authorization.json",
+        "--authorization-sha256",
+        "63c32ab783e7600084d2001c26a7746f6cfb9a868c1f91134d7153664a4ba116",
+        "--output",
+        "/output/verification"
+      ]
+    },
+    {
+      "id": "6df35b02d4e69abc70eda246f400688ca1ab4e1a46490eb0455661fdef55bac1",
+      "name": "/rbf-original1337-retry0010-jumps-once-20261029-numeric",
+      "sequences": [
+        "0010"
+      ],
+      "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 1,
+        "Error": "",
+        "StartedAt": "2026-10-31T17:27:37.328963459Z",
+        "FinishedAt": "2026-10-31T21:11:01.970633007Z"
+      },
+      "restart_count": 0,
+      "args": [
+        "-B",
+        "/job/run_sequence0010_payload_cache_retry.py",
+        "--contract",
+        "/job/sequence0010-payload-cache-retry-contract.json",
+        "--contract-sha256",
+        "a9691827cc196a87e92b68f0adf7437727bee2b0763ced2632828335555ae469",
+        "--output",
+        "/output/verification"
+      ]
+    },
+    {
+      "id": "7ceb9dcbb3e9b9d2f12dcba998beaf2ea44fa374738e347409e403d9531fbeb5",
+      "name": "/rbf-original1337-retry0010-jumps-once-20261029-preflight",
+      "sequences": [
+        "0010"
+      ],
+      "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-31T17:25:00.495456641Z",
+        "FinishedAt": "2026-10-31T17:25:07.591452604Z"
+      },
+      "restart_count": 0,
+      "args": [
+        "-B",
+        "/job/preflight_retry0010.py",
+        "a9691827cc196a87e92b68f0adf7437727bee2b0763ced2632828335555ae469"
+      ]
+    },
+    {
+      "id": "d53431ffb8229e7fbbb9c5c7daf8b4ef26b59ccd8e97a580285bfbf80ffc0791",
+      "name": "/rbf-original1337-retry0010-cache-numeric-20261028-numeric",
+      "sequences": [
+        "0010"
+      ],
+      "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 1,
+        "Error": "",
+        "StartedAt": "2026-10-28T23:33:41.065061069Z",
+        "FinishedAt": "2026-10-29T03:33:41.458398878Z"
+      },
+      "restart_count": 0,
+      "args": [
+        "-B",
+        "/job/run_sequence0010_payload_cache_retry.py",
+        "--contract",
+        "/job/sequence0010-payload-cache-retry-contract.json",
+        "--contract-sha256",
+        "82894d642f9e10a935488b298c99478075789262b1fb93236873f54e35ba90de",
+        "--output",
+        "/output/verification"
+      ]
+    },
+    {
+      "id": "6ed5bb9937950cd89554df92e5dc394fd6c1450b417378868f431be54675ce13",
+      "name": "/rbf-original1337-retry0010-cache-numeric-20261028-preflight",
+      "sequences": [
+        "0010"
+      ],
+      "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+      "state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-10-28T23:32:27.482931582Z",
+        "FinishedAt": "2026-10-28T23:32:33.941123933Z"
+      },
+      "restart_count": 0,
+      "args": [
+        "-B",
+        "/job/preflight_retry0010.py",
+        "82894d642f9e10a935488b298c99478075789262b1fb93236873f54e35ba90de"
+      ]
+    }
+  ],
+  "roots": [
+    {
+      "path": "/home/lbin/rbf-original1337-0010-factor-origin-repair-once-20261101",
+      "sequences": [
+        "0010"
+      ],
+      "reports": [
+        {
+          "path": "/home/lbin/rbf-original1337-0010-factor-origin-repair-once-20261101/output/verification/terminal.json",
+          "bytes": 436,
+          "status": "completed",
+          "sequence": null,
+          "error_type": null,
+          "error": null
+        },
+        {
+          "path": "/home/lbin/rbf-original1337-0010-factor-origin-repair-once-20261101/output/verification/original-factors.json",
+          "bytes": 502,
+          "status": null,
+          "sequence": "0010",
+          "error_type": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "/home/lbin/rbf-original1337-first0022-cache-numeric-20261031",
+      "sequences": [
+        "0022"
+      ],
+      "reports": []
+    },
+    {
+      "path": "/home/lbin/rbf-original1337-retry0010-cache-numeric-20261028",
+      "sequences": [
+        "0010"
+      ],
+      "reports": [
+        {
+          "path": "/home/lbin/rbf-original1337-retry0010-cache-numeric-20261028/output/verification/failure.json",
+          "bytes": 1113,
+          "status": "failed",
+          "sequence": "0010",
+          "error_type": "TimeoutError",
+          "error": "original 14400-second admission bound reached"
+        }
+      ]
+    },
+    {
+      "path": "/home/lbin/rbf-original1337-retry0010-jumps-once-20261029",
+      "sequences": [
+        "0010"
+      ],
+      "reports": [
+        {
+          "path": "/home/lbin/rbf-original1337-retry0010-jumps-once-20261029/output/verification/failure.json",
+          "bytes": 1069,
+          "status": "failed",
+          "sequence": "0010",
+          "error_type": "AssertionError",
+          "error": ""
+        },
+        {
+          "path": "/home/lbin/rbf-original1337-retry0010-jumps-once-20261029/output/verification/sequence-numeric-result.json",
+          "bytes": 19075,
+          "status": "numeric_checks_passed_pending_final_seal",
+          "sequence": "0010",
+          "error_type": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "/home/lbin/rbf-sequence0010-wall-budget-guard-20261015",
+      "sequences": [
+        "0010"
+      ],
+      "reports": []
+    },
+    {
+      "path": "/home/lbin/rbf-teacher-sequence0010-cached-numeric-20261015",
+      "sequences": [
+        "0010"
+      ],
+      "reports": []
+    },
+    {
+      "path": "/home/lbin/rbf-teacher-sequence0010-numeric-20261015",
+      "sequences": [
+        "0010"
+      ],
+      "reports": [
+        {
+          "path": "/home/lbin/rbf-teacher-sequence0010-numeric-20261015/output/verification/failure.json",
+          "bytes": 656,
+          "status": "failed",
+          "sequence": "0010",
+          "error_type": "TimeoutError",
+          "error": "original 4-hour CPU admission wall bound reached"
+        }
+      ]
+    }
+  ],
+  "existing_tasks_modified": false,
+  "numerical_execution": false
+}

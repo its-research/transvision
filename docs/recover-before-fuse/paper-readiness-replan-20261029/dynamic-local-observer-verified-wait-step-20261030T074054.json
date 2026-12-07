@@ -1,0 +1,36 @@
+{
+  "kind": "bounded_goal_step_evidence_v1",
+  "at": "2026-10-30T07:40:54.221588+08:00",
+  "classification": "verified_wait_with_dynamic_command_identity_guarded_local_observer",
+  "reason": "Replaced hardcoded-PID observation snippets with reusable oneboundedread-only observer that discovers actual current sequencePID,requires command identity,and neverrestarts missinghandles. Firstrealobservation confirms0004component157/111400states and same rank2 source19.520421915GB;neithercomplete.",
+  "new_numeric_acceptance": false,
+  "new_numeric_run_started": false,
+  "new_source_transfer_started": false,
+  "new_qualified_sequences": 0,
+  "goal_complete": false,
+  "existing_remote_task_start_stop_restart_calls": 0,
+  "new_local_numerical_work": false,
+  "new_remote_numerical_work": false,
+  "completed_actions": [
+    "Prepared and actually exercised dynamic current-PID monitoring",
+    "Verified live command identities and sourcebyteincrement",
+    "Updated exact current progress evidence withouttaskcontrols"
+  ],
+  "new_evidence": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/current-local-critical-observation-20261030T074007509293.json",
+      "bytes": 4090,
+      "sha256": "515167077b7b87d53dc42f8e4953073f29fcf81e45e0cc5018b30a677fe7351a"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/observe_current_local_critical_once.py",
+      "bytes": 6023,
+      "sha256": "0e653cd48e893236b6f08b1c33b71c86b16e45c43041634397bc3b9e38a1c4b6"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/operating-plan-before-current-local-observer-20261030T074054.json",
+      "bytes": 111086,
+      "sha256": "332431be1e0609af96f40d7eeae9fd7314521c2cbdad03683573c26403fd2737"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "checked_at": "2026-10-11T11:33:23.471487+00:00",
+  "frozen_manifest": "/Volumes/Data/test/recover-before-fuse/artifacts/rbf-stage1-all-thirteen-full-stream-provenance-20261006T170240089706Z/evaluator-only-ground-truth/manifest.json",
+  "frozen_manifest_sha256": "94675ac8585d893195b7e801b754f62ca4ee3524cf852e05e53121fe2cc4084a",
+  "protocol": {
+    "box_state": "world gravity xyz physical length width height yaw vx vy; upright heading projection",
+    "expected_frames": 3316,
+    "expected_sequences": 21,
+    "kind": "spd_native_tracking_evaluation_protocol_v2",
+    "nuscenes": {
+      "engine": "nuscenes.eval.tracking.evaluate.TrackingEval.evaluate",
+      "excluded_headline_metrics": {
+        "lgd": "engine hardcodes 0.5s frame period",
+        "tid": "engine hardcodes 0.5s frame period"
+      },
+      "matching": "global XY center distance strictly less than 2m",
+      "min_recall": 0.1,
+      "mota_threshold": "standard engine maximum MOTA across recall thresholds; not model selection",
+      "recall_thresholds": 40,
+      "scores": "mean score per sequence/track computed only in evaluator",
+      "version": "1.2.0"
+    },
+    "primary_class": "car",
+    "qualification": "official metric engines with source-pinned SPD adapter; not OOF or leaderboard parity",
+    "roi": {
+      "bike_rack_filter": "not_applicable; no bike-rack category in SPD labels",
+      "class_range_m": {
+        "bicycle": 40.0,
+        "car": 50.0,
+        "pedestrian": 40.0
+      },
+      "point_count_filter": "not_available_in_raw_spd_labels; no synthetic point counts or point filtering",
+      "source": "CoopTrack 29f1c52 projects/configs_spd_coop/cooptrack/tiny_track_r50_stream_bs8_48epoch_3cls.py",
+      "type": "strict_global_xy_distance_from_vehicle_ego_origin"
+    },
+    "split": "official_validation",
+    "split_sha256": "4453e56e371b9787f9847845b43ed81e2fcfd18eb6a7f49492ca152c4df054d3",
+    "supplementary_classes": [
+      "bicycle",
+      "pedestrian"
+    ],
+    "temporal_policy": "native timestamp ordering; no resampling, absent-frame insertion, or box interpolation",
+    "trackeval": {
+      "hota_alphas": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+      ],
+      "identity_iou_threshold": 0.5,
+      "prediction_score_threshold": "none beyond frozen tracker output",
+      "sequence_aggregation": "official metric combine_sequences; not arithmetic sequence mean",
+      "similarity": "upright oriented BEV rectangle IoU in world XY",
+      "version": "1.0.0"
+    }
+  },
+  "case_split": "train",
+  "frozen_protocol_split": "official_validation",
+  "formal_protocol_applicable_to_train_case_without_new_binding": false,
+  "raw_detection_distances_are_not_emitted_prediction_metrics": true,
+  "nuscenes_distance_diagnostic_only": "strict XY <2m",
+  "HOTA_requires_oriented_BEV_IoU_and_full_frame_assignment": true,
+  "ROI_requires_vehicle_ego_pose_at_evaluation_timestamp": true,
+  "identity_recovery_advantage_requires_qualified_recovery_off_counterfactual": true,
+  "next_required": [
+    "Bind exact producer/evaluator class-map source hash",
+    "Bind complete event emitted predictions to original cooperative GT and vehicle ego pose",
+    "Evaluate full-frame assignment under appropriate declared diagnostic split",
+    "Compare qualified recovery-off output for same event"
+  ],
+  "formal_case_accepted": false
+}

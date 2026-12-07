@@ -1,0 +1,343 @@
+{
+  "task_id": "deec6447f7cb4009b7ab458f228f61c0",
+  "one_container": true,
+  "one_ClearML_task": true,
+  "docker_socket_used": false,
+  "synthetic_only": true,
+  "passed": true,
+  "ranks": [
+    {
+      "rank": 1,
+      "gpu": {
+        "rank": 1,
+        "visible": "1",
+        "uuid": "61cda1ee-cb79-9c9c-16fe-8e77bc60c51f",
+        "synthetic_sum": 496.0
+      },
+      "restrictions": {
+        "landlock_abi": 8,
+        "uid": 65534,
+        "gid": 65534,
+        "before": {
+          "Uid": "0\t0\t0\t0",
+          "Gid": "0\t0\t0\t0",
+          "CapInh": "0000000000000000",
+          "CapPrm": "00000000a80425fb",
+          "CapEff": "00000000a80425fb",
+          "CapAmb": "0000000000000000",
+          "NoNewPrivs": "0",
+          "Seccomp": "2",
+          "Seccomp_filters": "1"
+        },
+        "after": {
+          "Uid": "65534\t65534\t65534\t65534",
+          "Gid": "65534\t65534\t65534\t65534",
+          "CapInh": "0000000000000000",
+          "CapPrm": "0000000000000000",
+          "CapEff": "0000000000000000",
+          "CapAmb": "0000000000000000",
+          "NoNewPrivs": "1",
+          "Seccomp": "2",
+          "Seccomp_filters": "2"
+        },
+        "writable_paths": [
+          "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/rank-1",
+          "/dev/shm"
+        ],
+        "non_UNIX_socket_creation_denied": true,
+        "host_security_policy_modified": false,
+        "privileges_added": false,
+        "actual_input_namespace_qualified": false,
+        "numerical_execution": false
+      },
+      "namespace_proof": {
+        "mapping": {
+          "/job": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-1/job",
+          "/sample": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-1/sample",
+          "/output": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-1/output",
+          "/runtime": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-1/runtime",
+          "/inputs": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-1/inputs",
+          "/factor-source": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-1/factor-source",
+          "/reference": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-1/reference"
+        },
+        "source_roots": [
+          "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-1/job"
+        ],
+        "compiled_sources": [
+          {
+            "filename": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-1/job/smoke.py",
+            "mapped_literals": [
+              [
+                "/sample/fixture",
+                "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-1/sample/fixture"
+              ],
+              [
+                "/output/result",
+                "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-1/output/result"
+              ]
+            ],
+            "original_AST_SHA256": "d351649461c7d8343295c46013d703b6e09617ba7c84d4267edf8e789c389930",
+            "reverse_AST_equal": true
+          }
+        ],
+        "source_files_rewritten": false
+      },
+      "verification": {
+        "sum": 496,
+        "inputs_readonly": true,
+        "network_denied": true
+      },
+      "external_result_SHA256": "cfcae60499a43c29cbff8516dfe94f41fb952a5196c3276619010bdcc831a7ba"
+    },
+    {
+      "rank": 3,
+      "gpu": {
+        "rank": 3,
+        "visible": "3",
+        "uuid": "1127a71f-f719-b690-0ba8-964a5aae51a1",
+        "synthetic_sum": 496.0
+      },
+      "restrictions": {
+        "landlock_abi": 8,
+        "uid": 65534,
+        "gid": 65534,
+        "before": {
+          "Uid": "0\t0\t0\t0",
+          "Gid": "0\t0\t0\t0",
+          "CapInh": "0000000000000000",
+          "CapPrm": "00000000a80425fb",
+          "CapEff": "00000000a80425fb",
+          "CapAmb": "0000000000000000",
+          "NoNewPrivs": "0",
+          "Seccomp": "2",
+          "Seccomp_filters": "1"
+        },
+        "after": {
+          "Uid": "65534\t65534\t65534\t65534",
+          "Gid": "65534\t65534\t65534\t65534",
+          "CapInh": "0000000000000000",
+          "CapPrm": "0000000000000000",
+          "CapEff": "0000000000000000",
+          "CapAmb": "0000000000000000",
+          "NoNewPrivs": "1",
+          "Seccomp": "2",
+          "Seccomp_filters": "2"
+        },
+        "writable_paths": [
+          "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/rank-3",
+          "/dev/shm"
+        ],
+        "non_UNIX_socket_creation_denied": true,
+        "host_security_policy_modified": false,
+        "privileges_added": false,
+        "actual_input_namespace_qualified": false,
+        "numerical_execution": false
+      },
+      "namespace_proof": {
+        "mapping": {
+          "/job": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-3/job",
+          "/sample": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-3/sample",
+          "/output": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-3/output",
+          "/runtime": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-3/runtime",
+          "/inputs": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-3/inputs",
+          "/factor-source": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-3/factor-source",
+          "/reference": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-3/reference"
+        },
+        "source_roots": [
+          "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-3/job"
+        ],
+        "compiled_sources": [
+          {
+            "filename": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-3/job/smoke.py",
+            "mapped_literals": [
+              [
+                "/sample/fixture",
+                "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-3/sample/fixture"
+              ],
+              [
+                "/output/result",
+                "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-3/output/result"
+              ]
+            ],
+            "original_AST_SHA256": "d351649461c7d8343295c46013d703b6e09617ba7c84d4267edf8e789c389930",
+            "reverse_AST_equal": true
+          }
+        ],
+        "source_files_rewritten": false
+      },
+      "verification": {
+        "sum": 496,
+        "inputs_readonly": true,
+        "network_denied": true
+      },
+      "external_result_SHA256": "cfcae60499a43c29cbff8516dfe94f41fb952a5196c3276619010bdcc831a7ba"
+    },
+    {
+      "rank": 2,
+      "gpu": {
+        "rank": 2,
+        "visible": "2",
+        "uuid": "805b5ff4-452d-24ef-5ceb-cf0531a9e6dc",
+        "synthetic_sum": 496.0
+      },
+      "restrictions": {
+        "landlock_abi": 8,
+        "uid": 65534,
+        "gid": 65534,
+        "before": {
+          "Uid": "0\t0\t0\t0",
+          "Gid": "0\t0\t0\t0",
+          "CapInh": "0000000000000000",
+          "CapPrm": "00000000a80425fb",
+          "CapEff": "00000000a80425fb",
+          "CapAmb": "0000000000000000",
+          "NoNewPrivs": "0",
+          "Seccomp": "2",
+          "Seccomp_filters": "1"
+        },
+        "after": {
+          "Uid": "65534\t65534\t65534\t65534",
+          "Gid": "65534\t65534\t65534\t65534",
+          "CapInh": "0000000000000000",
+          "CapPrm": "0000000000000000",
+          "CapEff": "0000000000000000",
+          "CapAmb": "0000000000000000",
+          "NoNewPrivs": "1",
+          "Seccomp": "2",
+          "Seccomp_filters": "2"
+        },
+        "writable_paths": [
+          "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/rank-2",
+          "/dev/shm"
+        ],
+        "non_UNIX_socket_creation_denied": true,
+        "host_security_policy_modified": false,
+        "privileges_added": false,
+        "actual_input_namespace_qualified": false,
+        "numerical_execution": false
+      },
+      "namespace_proof": {
+        "mapping": {
+          "/job": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-2/job",
+          "/sample": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-2/sample",
+          "/output": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-2/output",
+          "/runtime": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-2/runtime",
+          "/inputs": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-2/inputs",
+          "/factor-source": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-2/factor-source",
+          "/reference": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-2/reference"
+        },
+        "source_roots": [
+          "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-2/job"
+        ],
+        "compiled_sources": [
+          {
+            "filename": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-2/job/smoke.py",
+            "mapped_literals": [
+              [
+                "/sample/fixture",
+                "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-2/sample/fixture"
+              ],
+              [
+                "/output/result",
+                "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-2/output/result"
+              ]
+            ],
+            "original_AST_SHA256": "d351649461c7d8343295c46013d703b6e09617ba7c84d4267edf8e789c389930",
+            "reverse_AST_equal": true
+          }
+        ],
+        "source_files_rewritten": false
+      },
+      "verification": {
+        "sum": 496,
+        "inputs_readonly": true,
+        "network_denied": true
+      },
+      "external_result_SHA256": "cfcae60499a43c29cbff8516dfe94f41fb952a5196c3276619010bdcc831a7ba"
+    },
+    {
+      "rank": 0,
+      "gpu": {
+        "rank": 0,
+        "visible": "0",
+        "uuid": "34b2e1f1-f1e9-9b47-b959-25a229ad3f8c",
+        "synthetic_sum": 496.0
+      },
+      "restrictions": {
+        "landlock_abi": 8,
+        "uid": 65534,
+        "gid": 65534,
+        "before": {
+          "Uid": "0\t0\t0\t0",
+          "Gid": "0\t0\t0\t0",
+          "CapInh": "0000000000000000",
+          "CapPrm": "00000000a80425fb",
+          "CapEff": "00000000a80425fb",
+          "CapAmb": "0000000000000000",
+          "NoNewPrivs": "0",
+          "Seccomp": "2",
+          "Seccomp_filters": "1"
+        },
+        "after": {
+          "Uid": "65534\t65534\t65534\t65534",
+          "Gid": "65534\t65534\t65534\t65534",
+          "CapInh": "0000000000000000",
+          "CapPrm": "0000000000000000",
+          "CapEff": "0000000000000000",
+          "CapAmb": "0000000000000000",
+          "NoNewPrivs": "1",
+          "Seccomp": "2",
+          "Seccomp_filters": "2"
+        },
+        "writable_paths": [
+          "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/rank-0",
+          "/dev/shm"
+        ],
+        "non_UNIX_socket_creation_denied": true,
+        "host_security_policy_modified": false,
+        "privileges_added": false,
+        "actual_input_namespace_qualified": false,
+        "numerical_execution": false
+      },
+      "namespace_proof": {
+        "mapping": {
+          "/job": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-0/job",
+          "/sample": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-0/sample",
+          "/output": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-0/output",
+          "/runtime": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-0/runtime",
+          "/inputs": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-0/inputs",
+          "/factor-source": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-0/factor-source",
+          "/reference": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-0/reference"
+        },
+        "source_roots": [
+          "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-0/job"
+        ],
+        "compiled_sources": [
+          {
+            "filename": "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-0/job/smoke.py",
+            "mapped_literals": [
+              [
+                "/sample/fixture",
+                "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-0/sample/fixture"
+              ],
+              [
+                "/output/result",
+                "/clearml_agent_cache/rbf1337-four-rank-deec6447f7cb4009b7ab458f228f61c0/namespace-0/output/result"
+              ]
+            ],
+            "original_AST_SHA256": "d351649461c7d8343295c46013d703b6e09617ba7c84d4267edf8e789c389930",
+            "reverse_AST_equal": true
+          }
+        ],
+        "source_files_rewritten": false
+      },
+      "verification": {
+        "sum": 496,
+        "inputs_readonly": true,
+        "network_denied": true
+      },
+      "external_result_SHA256": "cfcae60499a43c29cbff8516dfe94f41fb952a5196c3276619010bdcc831a7ba"
+    }
+  ],
+  "errors": []
+}

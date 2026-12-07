@@ -1,0 +1,18 @@
+{
+  "checks": [
+    "all actual StageETA fields survive original DurableETALog envelope",
+    "heartbeat leaves completed unchanged",
+    "age of last actual progress retained",
+    "unit and stage total retained",
+    "tail observation explicitly not full chain acceptance",
+    "nested non-whitelist payload excluded"
+  ],
+  "count": 6,
+  "original_producer_sources": {
+    "storage_stage_eta_candidate.py": "6592c4e0f787a6ba000b11dc20436062accb587bd355e9f923c3105f2f8b43a1",
+    "durable_eta_log_candidate.py": "4e4ba4932a76d08975fcc3f2b3b13c3cb486e84759f09be0ef1d9e0fadf6b4f3"
+  },
+  "probe_SHA256": "9a2d7f57b2f4cfc0a9b773a90cd49093bc6fd9f42f607932a1df4c59d281ba97",
+  "actual_probe_or_Task_or_database_or_model_executed": false,
+  "synthetic_original_producer_classes_only": true
+}

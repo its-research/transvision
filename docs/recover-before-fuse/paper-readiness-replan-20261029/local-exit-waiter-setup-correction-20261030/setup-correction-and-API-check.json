@@ -1,0 +1,12 @@
+{
+  "at": "2026-10-30T13:11:20.917363+08:00",
+  "setup_error": "kqueue has close but no context-manager protocol; failed before registration",
+  "before_SHA": "9984fc423cfa0fa1405e682a237dc58cb77b74883be7e3a731447e3ac365ef1c",
+  "fixed_SHA": "0249070f11371b053a8d69c0b41464a4f74aec257715fc33ff29ea3a8fa4cdf0",
+  "benign_test_child_exit_observed": true,
+  "existing_experiment_process_signals": 0,
+  "experiment_start_stop_restart_calls": 0,
+  "source_transfer_restart_calls": 0,
+  "empty_setup_records_preserved": true,
+  "kqueue_control_documentation": "Calls the kernel kevent function.\n\n  changelist\n    Must be an iterable of kevent objects describing the changes to be made\n    to the kernel's watch list or None.\n  maxevents\n    The maximum number of events that the kernel will return.\n  timeout\n    The maximum time to wait in seconds, or else None to wait forever.\n    This accepts floats for smaller timeouts, too."
+}

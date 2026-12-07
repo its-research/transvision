@@ -1,0 +1,1393 @@
+{
+  "auditor_sha256": "42de0382aefbf1378865085464d2588d881d19d294703bbd7cff38f630767d52",
+  "old_rows_before": [
+    [
+      [
+        [
+          -1,
+          0.0
+        ]
+      ],
+      [
+        [
+          -1,
+          0.0
+        ]
+      ],
+      [
+        [
+          -1,
+          -30.0
+        ],
+        [
+          0,
+          0.0
+        ],
+        [
+          1,
+          -10.0
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          -1,
+          0.0
+        ]
+      ],
+      [
+        [
+          -1,
+          0.0
+        ]
+      ],
+      [
+        [
+          -1,
+          -30.0
+        ],
+        [
+          0,
+          0.0
+        ],
+        [
+          1,
+          -10.0
+        ]
+      ]
+    ]
+  ],
+  "old_rows_after": [
+    [
+      [
+        [
+          -1,
+          0.0
+        ]
+      ],
+      [
+        [
+          -1,
+          0.0
+        ]
+      ],
+      [
+        [
+          -1,
+          -30.0
+        ],
+        [
+          0,
+          0.0
+        ],
+        [
+          1,
+          -10.0
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          -1,
+          0.0
+        ]
+      ],
+      [
+        [
+          -1,
+          0.0
+        ]
+      ],
+      [
+        [
+          -1,
+          -30.0
+        ],
+        [
+          0,
+          0.0
+        ],
+        [
+          1,
+          -10.0
+        ]
+      ]
+    ]
+  ],
+  "old_rows_unchanged": true,
+  "scope": "Synthetic causal witness only; not real-data or full F acceptance",
+  "initial_audits": [
+    {
+      "allocation_policy": "fixed_width_no_adaptive_search",
+      "appended_rows": [
+        [
+          [
+            -1,
+            0.0
+          ]
+        ],
+        [
+          [
+            -1,
+            0.0
+          ]
+        ],
+        [
+          [
+            -1,
+            -30.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            1,
+            -10.0
+          ]
+        ]
+      ],
+      "archived_prefixes_used_for_recovery": false,
+      "beam_expansions": 3,
+      "beam_width": 1,
+      "cache_ingestion": null,
+      "candidate_evaluations": 5,
+      "component_allocation_integrated": false,
+      "components": [
+        {
+          "active": [
+            {
+              "handle": 3,
+              "log_weight": 0.0,
+              "sha256": "aba42684879090a6f3f12e90d8bce3dc0ea3415867d44d311be870b3891d26ea"
+            }
+          ],
+          "branches": [
+            {
+              "handle": 3,
+              "state_sha256": "bf931c87f5cce13a62ac8f539ec70ade2ad714b2746a0279b30c0e7e479422dd"
+            }
+          ],
+          "complete_raw_support_retained": true,
+          "component": 1,
+          "decision": {
+            "conditional_bayes_lower_kind": "independent_root_relaxation",
+            "conditional_risk": 0.0,
+            "empty_loss_scope": false,
+            "optimization_gap": 0.0,
+            "relaxed_bayes_lower": 0.0,
+            "risk_bound": 4.5397868852753415e-05
+          },
+          "decision_indices": [
+            0,
+            1,
+            2
+          ],
+          "eta_upper": 4.5397868852753415e-05,
+          "expired_output_only": false,
+          "frontier": [],
+          "full_model_support_still_in_beam": false,
+          "indices_count": 3,
+          "log_partition_upper": 4.539889936719049e-05,
+          "log_retained": 0.0,
+          "merge_pruning_stages": [],
+          "merge_restart": false,
+          "merge_retained_beams_only": false,
+          "nodes": 3,
+          "output_handle": 3,
+          "output_sha256": "aba42684879090a6f3f12e90d8bce3dc0ea3415867d44d311be870b3891d26ea",
+          "predecessors": [],
+          "prefix_nodes": 4,
+          "pruning": [
+            {
+              "depth": 1,
+              "dropped_classes": 0,
+              "generated_classes": 1,
+              "generated_prefix_discarded_mass": 0.0,
+              "mass_scope": "current_generated_prefixes_not_full_posterior",
+              "retained_classes": 1
+            },
+            {
+              "depth": 2,
+              "dropped_classes": 0,
+              "generated_classes": 1,
+              "generated_prefix_discarded_mass": 0.0,
+              "mass_scope": "current_generated_prefixes_not_full_posterior",
+              "retained_classes": 1
+            },
+            {
+              "depth": 3,
+              "dropped_classes": 2,
+              "generated_classes": 3,
+              "generated_prefix_discarded_mass": 4.539786879591682e-05,
+              "mass_scope": "current_generated_prefixes_not_full_posterior",
+              "retained_classes": 1
+            }
+          ],
+          "recovery_events": [],
+          "state_updates": 3,
+          "weight": 1.0
+        }
+      ],
+      "configuration_sha256": "db1eb44d445f2a621d6572ad5137b053540eac3bb2eb62ac8057a7dcd7834743",
+      "decision_indices": [
+        0,
+        1,
+        2
+      ],
+      "event_id": "first",
+      "exact_equivalent_parent_paths_summed": true,
+      "factor_rows_sha256": "f94feb5d7f3f02195dcda7140657fa4b3462ed0e224d098d0f693d0d87d7ad3f",
+      "formal_numeric_certificate": false,
+      "global_fallback_used": false,
+      "historical_identity_map_compressed": false,
+      "kind": "persistent_irreversible_identity_beam_v1",
+      "learned_allocation_policy": false,
+      "log_partition_upper": 4.539889936719049e-05,
+      "member_rows": 3,
+      "merge_prefix_steps": 0,
+      "merge_score_evaluations": 0,
+      "merge_state_cache_IO_included_in_latency": true,
+      "merge_state_cache_copies": 0,
+      "merge_state_cache_queries": 0,
+      "merge_state_cache_queries_bounded_by_merge_prefix_steps": true,
+      "model_regret_upper": 4.5397868852753415e-05,
+      "new_observations": 3,
+      "observation_count": 3,
+      "output_policy": "conditional_bayes_over_retained_classes_no_regret_fallback",
+      "prediction_sha256": "fd74956e927503ba0b6f1896a7870f5c5bd6141eeca7d1084d46836772d17cbe",
+      "previous_audit_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "product_omitted_mass_upper": 4.5397868852753415e-05,
+      "pruning_policy": "fixed_top_k_root_classes_after_each_arrival_ordered_node",
+      "raw_history_retained_on_disk": true,
+      "recovery_enabled": false,
+      "reproduced_classical_mht": false,
+      "rescored_rows": [],
+      "scorer_binding": null,
+      "selected_predecessor_branch_state_cache_reused": true,
+      "sequence_id": "0003",
+      "shared_cache_entries": 7,
+      "state_updates": 3,
+      "total_frontier": 0,
+      "total_prefix_nodes": 4,
+      "true_posterior_or_metric_bound": false,
+      "weighted_truncation_risk_upper": 4.5397868852753415e-05,
+      "work_caps": {
+        "beam_expansions": 100000,
+        "candidate_evaluations": 1000000,
+        "merge_prefix_steps": 1000000
+      },
+      "work_counters_are_latency_equivalence": false
+    },
+    {
+      "action_materialization_steps": 0,
+      "action_search_budget": 4096,
+      "action_search_steps": 0,
+      "allocation_policy": "weighted_omitted_mass_deterministic_not_learned",
+      "allocation_trace": [
+        {
+          "charged_search_steps": 3,
+          "component": 1,
+          "eta_after": 4.539786885985852e-05,
+          "weighted_eta_before": 0.9999999999999064,
+          "work_kind": "greedy_suffix_proposal"
+        }
+      ],
+      "appended_rows": [
+        [
+          [
+            -1,
+            0.0
+          ]
+        ],
+        [
+          [
+            -1,
+            0.0
+          ]
+        ],
+        [
+          [
+            -1,
+            -30.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            1,
+            -10.0
+          ]
+        ]
+      ],
+      "cache_ingestion": null,
+      "component_allocation_integrated": true,
+      "components": [
+        {
+          "active": [
+            {
+              "handle": 4,
+              "log_weight": 0.0,
+              "sha256": "aba42684879090a6f3f12e90d8bce3dc0ea3415867d44d311be870b3891d26ea"
+            }
+          ],
+          "branches": [
+            {
+              "handle": 4,
+              "sha256": "aba42684879090a6f3f12e90d8bce3dc0ea3415867d44d311be870b3891d26ea",
+              "state_sha256": "bf931c87f5cce13a62ac8f539ec70ade2ad714b2746a0279b30c0e7e479422dd"
+            }
+          ],
+          "complete_raw_support_retained": true,
+          "component": 1,
+          "decision": {
+            "conditional_bayes_lower_kind": "independent_root_relaxation",
+            "conditional_risk": 0.0,
+            "empty_loss_scope": false,
+            "optimization_gap": 0.0,
+            "relaxed_bayes_lower": 0.0,
+            "risk_bound": 4.539786885985852e-05
+          },
+          "decision_indices": [
+            0,
+            1,
+            2
+          ],
+          "eta_upper": 4.539786885985852e-05,
+          "expansions": 0,
+          "expired_output_only": false,
+          "fallback_handle": 3,
+          "frontier": [
+            {
+              "depth": 0,
+              "handle": 0,
+              "log_upper": 4.539889936719049e-05,
+              "sha256": "3717ab0964ee93b4a3f8bedc1e544ca176c72c4c3f69791cc280a4e17ad4e88d"
+            }
+          ],
+          "indices_count": 3,
+          "log_partition_upper": 4.539889937429592e-05,
+          "log_retained": 0.0,
+          "merge_restart": false,
+          "nodes": 3,
+          "output_handle": 4,
+          "output_sha256": "aba42684879090a6f3f12e90d8bce3dc0ea3415867d44d311be870b3891d26ea",
+          "predecessors": [],
+          "prefix_nodes": 5,
+          "proposal_steps": 3,
+          "recovery_events": [],
+          "representation": "exact_root_partition_classes_with_seeded_lower_mass_v1",
+          "resource_limited": false,
+          "state_updates": 3,
+          "weight": 1.0
+        }
+      ],
+      "configuration_sha256": "5f20094b0a595e590b7a453c0282701fed7f1bd02f0bdac52ba9f016d83b3585",
+      "decision_indices": [
+        0,
+        1,
+        2
+      ],
+      "event_id": "first",
+      "exact_equivalent_parent_paths_summed": true,
+      "expansion_budget": 3,
+      "expansions": 0,
+      "factor_rows_sha256": "f94feb5d7f3f02195dcda7140657fa4b3462ed0e224d098d0f693d0d87d7ad3f",
+      "formal_numeric_certificate": false,
+      "global_fallback_used": false,
+      "historical_identity_map_compressed": false,
+      "kind": "persistent_component_recoverable_forest_v1",
+      "learned_allocation_policy": false,
+      "live_row_bound_metadata_bytes": 64,
+      "log_partition_upper": 4.539889937429592e-05,
+      "member_rows": 3,
+      "model_regret_upper": 4.539786885985852e-05,
+      "new_observations": 3,
+      "observation_count": 3,
+      "prediction_sha256": "fd74956e927503ba0b6f1896a7870f5c5bd6141eeca7d1084d46836772d17cbe",
+      "previous_audit_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "product_omitted_mass_upper": 4.539786885985852e-05,
+      "proposal_steps": 3,
+      "proposed_model_regret_upper": 4.539786885985852e-05,
+      "raw_history_retained_on_disk": true,
+      "rescored_rows": [],
+      "scorer_binding": null,
+      "search_budget": 3,
+      "search_steps": 3,
+      "sequence_id": "0003",
+      "shared_cache_entries": 8,
+      "state_updates": 3,
+      "total_frontier": 1,
+      "total_prefix_nodes": 5,
+      "true_posterior_or_metric_bound": false,
+      "weighted_truncation_risk_upper": 4.539786885985852e-05
+    }
+  ],
+  "target_old_history": [
+    -1,
+    -1,
+    1
+  ],
+  "initial_active": [
+    [
+      -1,
+      -1,
+      0
+    ]
+  ],
+  "initial_frontier": [
+    []
+  ],
+  "independent_prefix_cover_count": 1,
+  "covering_prefix": [
+    []
+  ],
+  "old_prediction_replay_unchanged": [
+    true,
+    true
+  ],
+  "trace": [
+    {
+      "iteration": 0,
+      "beam_action": [
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "recoverable_action": [
+        -1,
+        -1,
+        0,
+        -1,
+        -1
+      ],
+      "audits": [
+        {
+          "allocation_policy": "fixed_width_no_adaptive_search",
+          "appended_rows": [
+            [
+              [
+                -1,
+                -30.0
+              ],
+              [
+                0,
+                0.0
+              ]
+            ],
+            [
+              [
+                -1,
+                -30.0
+              ],
+              [
+                2,
+                0.0
+              ]
+            ]
+          ],
+          "archived_prefixes_used_for_recovery": false,
+          "beam_expansions": 2,
+          "beam_width": 1,
+          "cache_ingestion": null,
+          "candidate_evaluations": 3,
+          "component_allocation_integrated": false,
+          "components": [
+            {
+              "active": [
+                {
+                  "handle": 5,
+                  "log_weight": -30.0,
+                  "sha256": "b030394797ae5714f4ac83351c541310b698507f3c3c233465af202e70f6b9c0"
+                }
+              ],
+              "branches": [
+                {
+                  "handle": 5,
+                  "state_sha256": "d045e628fd009afc10d7004b953d63bdefbcc775b13f48aa4721750bf8c0610f"
+                }
+              ],
+              "complete_raw_support_retained": true,
+              "component": 1,
+              "decision": {
+                "conditional_bayes_lower_kind": "independent_root_relaxation",
+                "conditional_risk": 0.0,
+                "empty_loss_scope": false,
+                "optimization_gap": 0.0,
+                "relaxed_bayes_lower": 0.0,
+                "risk_bound": 0.9999999999999064
+              },
+              "decision_indices": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "eta_upper": 0.9999999999999064,
+              "expired_output_only": false,
+              "frontier": [],
+              "full_model_support_still_in_beam": false,
+              "indices_count": 5,
+              "log_partition_upper": 4.539889958257376e-05,
+              "log_retained": -30.0,
+              "merge_pruning_stages": [],
+              "merge_restart": false,
+              "merge_retained_beams_only": false,
+              "nodes": 5,
+              "output_handle": 5,
+              "output_sha256": "b030394797ae5714f4ac83351c541310b698507f3c3c233465af202e70f6b9c0",
+              "predecessors": [
+                1
+              ],
+              "prefix_nodes": 6,
+              "pruning": [
+                {
+                  "depth": 4,
+                  "dropped_classes": 1,
+                  "generated_classes": 2,
+                  "generated_prefix_discarded_mass": 9.348077867342945e-14,
+                  "mass_scope": "current_generated_prefixes_not_full_posterior",
+                  "retained_classes": 1
+                },
+                {
+                  "depth": 5,
+                  "dropped_classes": 0,
+                  "generated_classes": 1,
+                  "generated_prefix_discarded_mass": 0.0,
+                  "mass_scope": "current_generated_prefixes_not_full_posterior",
+                  "retained_classes": 1
+                }
+              ],
+              "recovery_events": [],
+              "state_updates": 2,
+              "weight": 1.0
+            }
+          ],
+          "configuration_sha256": "db1eb44d445f2a621d6572ad5137b053540eac3bb2eb62ac8057a7dcd7834743",
+          "decision_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event_id": "new",
+          "exact_equivalent_parent_paths_summed": true,
+          "factor_rows_sha256": "8ae1f22c5dc634e960ab2c3ef3fa939cbec61144c16e66d5f36260ebb324fce9",
+          "formal_numeric_certificate": false,
+          "global_fallback_used": false,
+          "historical_identity_map_compressed": false,
+          "kind": "persistent_irreversible_identity_beam_v1",
+          "learned_allocation_policy": false,
+          "log_partition_upper": 4.539889958257376e-05,
+          "member_rows": 5,
+          "merge_prefix_steps": 0,
+          "merge_score_evaluations": 0,
+          "merge_state_cache_IO_included_in_latency": true,
+          "merge_state_cache_copies": 0,
+          "merge_state_cache_queries": 0,
+          "merge_state_cache_queries_bounded_by_merge_prefix_steps": true,
+          "model_regret_upper": 0.9999999999999064,
+          "new_observations": 2,
+          "observation_count": 5,
+          "output_policy": "conditional_bayes_over_retained_classes_no_regret_fallback",
+          "prediction_sha256": "d45754642d7ae3684d41f2a7b71488e56adbd8e713949e811758f33ab31c597f",
+          "previous_audit_sha256": "1fd86d668d2ea92f1159de95bee638b9ff41c64864db74fe7832bd84bb4e605a",
+          "product_omitted_mass_upper": 0.9999999999999064,
+          "pruning_policy": "fixed_top_k_root_classes_after_each_arrival_ordered_node",
+          "raw_history_retained_on_disk": true,
+          "recovery_enabled": false,
+          "reproduced_classical_mht": false,
+          "rescored_rows": [],
+          "scorer_binding": null,
+          "selected_predecessor_branch_state_cache_reused": true,
+          "sequence_id": "0003",
+          "shared_cache_entries": 11,
+          "state_updates": 2,
+          "total_frontier": 0,
+          "total_prefix_nodes": 6,
+          "true_posterior_or_metric_bound": false,
+          "weighted_truncation_risk_upper": 0.9999999999999064,
+          "work_caps": {
+            "beam_expansions": 100000,
+            "candidate_evaluations": 1000000,
+            "merge_prefix_steps": 1000000
+          },
+          "work_counters_are_latency_equivalence": false
+        },
+        {
+          "action_materialization_steps": 0,
+          "action_search_budget": 4096,
+          "action_search_steps": 0,
+          "allocation_policy": "weighted_omitted_mass_deterministic_not_learned",
+          "allocation_trace": [
+            {
+              "charged_search_steps": 2,
+              "component": 1,
+              "eta_after": 0.9999999999999064,
+              "weighted_eta_before": 1.0,
+              "work_kind": "greedy_suffix_proposal"
+            },
+            {
+              "charged_search_steps": 1,
+              "component": 1,
+              "eta_after": 0.9999999999999064,
+              "weighted_eta_before": 0.9999999999999064,
+              "work_kind": "recoverable_prefix_refinement"
+            }
+          ],
+          "appended_rows": [
+            [
+              [
+                -1,
+                -30.0
+              ],
+              [
+                0,
+                0.0
+              ]
+            ],
+            [
+              [
+                -1,
+                -30.0
+              ],
+              [
+                2,
+                0.0
+              ]
+            ]
+          ],
+          "cache_ingestion": null,
+          "component_allocation_integrated": true,
+          "components": [
+            {
+              "active": [
+                {
+                  "handle": 8,
+                  "log_weight": -30.0,
+                  "sha256": "b030394797ae5714f4ac83351c541310b698507f3c3c233465af202e70f6b9c0"
+                }
+              ],
+              "branches": [
+                {
+                  "handle": 6,
+                  "sha256": "8fa11d47fbefa4a4b7603de62e6fbf142d00b774a0dfd5161231f50261f022d9",
+                  "state_sha256": "629b7262083289918b9532d034024c14aff82d769c7b410b23d013fc99bf6f30"
+                },
+                {
+                  "handle": 8,
+                  "sha256": "b030394797ae5714f4ac83351c541310b698507f3c3c233465af202e70f6b9c0",
+                  "state_sha256": "d045e628fd009afc10d7004b953d63bdefbcc775b13f48aa4721750bf8c0610f"
+                }
+              ],
+              "complete_raw_support_retained": true,
+              "component": 1,
+              "decision": {
+                "conditional_bayes_lower_kind": "independent_root_relaxation",
+                "conditional_risk": 0.2,
+                "empty_loss_scope": false,
+                "optimization_gap": 0.2,
+                "relaxed_bayes_lower": 0.0,
+                "risk_bound": 1.0
+              },
+              "decision_indices": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "eta_upper": 0.9999999999999064,
+              "expansions": 1,
+              "expired_output_only": false,
+              "fallback_handle": 6,
+              "frontier": [
+                {
+                  "depth": 1,
+                  "handle": 1,
+                  "log_upper": 4.53988995683629e-05,
+                  "sha256": "0c247e16c905c469928826494ec9b8d11cf4d07e9178a80068dfbae8fff35057"
+                }
+              ],
+              "indices_count": 5,
+              "log_partition_upper": 4.539889957546833e-05,
+              "log_retained": -30.0,
+              "merge_restart": false,
+              "nodes": 5,
+              "output_handle": 6,
+              "output_sha256": "8fa11d47fbefa4a4b7603de62e6fbf142d00b774a0dfd5161231f50261f022d9",
+              "predecessors": [
+                1
+              ],
+              "prefix_nodes": 9,
+              "proposal_steps": 2,
+              "recovery_events": [],
+              "representation": "exact_root_partition_classes_with_seeded_lower_mass_v1",
+              "resource_limited": false,
+              "state_updates": 4,
+              "weight": 1.0
+            }
+          ],
+          "configuration_sha256": "5f20094b0a595e590b7a453c0282701fed7f1bd02f0bdac52ba9f016d83b3585",
+          "decision_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event_id": "new",
+          "exact_equivalent_parent_paths_summed": true,
+          "expansion_budget": 3,
+          "expansions": 1,
+          "factor_rows_sha256": "8ae1f22c5dc634e960ab2c3ef3fa939cbec61144c16e66d5f36260ebb324fce9",
+          "formal_numeric_certificate": false,
+          "global_fallback_used": true,
+          "historical_identity_map_compressed": false,
+          "kind": "persistent_component_recoverable_forest_v1",
+          "learned_allocation_policy": false,
+          "live_row_bound_metadata_bytes": 96,
+          "log_partition_upper": 4.539889957546833e-05,
+          "member_rows": 5,
+          "model_regret_upper": 1.0,
+          "new_observations": 2,
+          "observation_count": 5,
+          "prediction_sha256": "8192e2647e0a81749ec9a9b09a67e7c5e18921a498a5c5e38284091fe6bd7db2",
+          "previous_audit_sha256": "ae611841014fa6fe81704903c599f994645d32505aa02231c911965603b6e811",
+          "product_omitted_mass_upper": 0.9999999999999064,
+          "proposal_steps": 2,
+          "proposed_model_regret_upper": 0.9999999999999064,
+          "raw_history_retained_on_disk": true,
+          "rescored_rows": [],
+          "scorer_binding": null,
+          "search_budget": 3,
+          "search_steps": 3,
+          "sequence_id": "0003",
+          "shared_cache_entries": 14,
+          "state_updates": 4,
+          "total_frontier": 1,
+          "total_prefix_nodes": 9,
+          "true_posterior_or_metric_bound": false,
+          "weighted_truncation_risk_upper": 0.9999999999999064
+        }
+      ]
+    },
+    {
+      "iteration": 1,
+      "beam_action": [
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "recoverable_action": [
+        -1,
+        -1,
+        0,
+        -1,
+        -1
+      ],
+      "audits": [
+        {
+          "allocation_policy": "fixed_width_no_adaptive_search",
+          "appended_rows": [],
+          "archived_prefixes_used_for_recovery": false,
+          "beam_expansions": 0,
+          "beam_width": 1,
+          "cache_ingestion": null,
+          "candidate_evaluations": 0,
+          "component_allocation_integrated": false,
+          "components": [
+            {
+              "active": [
+                {
+                  "handle": 5,
+                  "log_weight": -30.0,
+                  "sha256": "b030394797ae5714f4ac83351c541310b698507f3c3c233465af202e70f6b9c0"
+                }
+              ],
+              "branches": [
+                {
+                  "handle": 5,
+                  "state_sha256": "b75377853730194b57dc9d218c5b7577f0109428074d6e8a41f10458e47624c3"
+                }
+              ],
+              "complete_raw_support_retained": true,
+              "component": 1,
+              "decision": {
+                "conditional_bayes_lower_kind": "independent_root_relaxation",
+                "conditional_risk": 0.0,
+                "empty_loss_scope": false,
+                "optimization_gap": 0.0,
+                "relaxed_bayes_lower": 0.0,
+                "risk_bound": 0.9999999999999064
+              },
+              "decision_indices": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "eta_upper": 0.9999999999999064,
+              "expired_output_only": false,
+              "frontier": [],
+              "full_model_support_still_in_beam": false,
+              "indices_count": 5,
+              "log_partition_upper": 4.539889958257376e-05,
+              "log_retained": -30.0,
+              "merge_pruning_stages": [],
+              "merge_restart": false,
+              "merge_retained_beams_only": false,
+              "nodes": 5,
+              "output_handle": 5,
+              "output_sha256": "b030394797ae5714f4ac83351c541310b698507f3c3c233465af202e70f6b9c0",
+              "predecessors": [
+                1
+              ],
+              "prefix_nodes": 6,
+              "pruning": [],
+              "recovery_events": [],
+              "state_updates": 0,
+              "weight": 1.0
+            }
+          ],
+          "configuration_sha256": "db1eb44d445f2a621d6572ad5137b053540eac3bb2eb62ac8057a7dcd7834743",
+          "decision_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event_id": "compute0",
+          "exact_equivalent_parent_paths_summed": true,
+          "factor_rows_sha256": "8ae1f22c5dc634e960ab2c3ef3fa939cbec61144c16e66d5f36260ebb324fce9",
+          "formal_numeric_certificate": false,
+          "global_fallback_used": false,
+          "historical_identity_map_compressed": false,
+          "kind": "persistent_irreversible_identity_beam_v1",
+          "learned_allocation_policy": false,
+          "log_partition_upper": 4.539889958257376e-05,
+          "member_rows": 5,
+          "merge_prefix_steps": 0,
+          "merge_score_evaluations": 0,
+          "merge_state_cache_IO_included_in_latency": true,
+          "merge_state_cache_copies": 0,
+          "merge_state_cache_queries": 0,
+          "merge_state_cache_queries_bounded_by_merge_prefix_steps": true,
+          "model_regret_upper": 0.9999999999999064,
+          "new_observations": 0,
+          "observation_count": 5,
+          "output_policy": "conditional_bayes_over_retained_classes_no_regret_fallback",
+          "prediction_sha256": "9e00a9e1223573757fb323dc6582a79ad8e4ee7d05611b8663d4e56caf8d1e40",
+          "previous_audit_sha256": "4b06210344efbc2ca656055919e7ed8afa903825d8e341fe7b8607859fb9cffe",
+          "product_omitted_mass_upper": 0.9999999999999064,
+          "pruning_policy": "fixed_top_k_root_classes_after_each_arrival_ordered_node",
+          "raw_history_retained_on_disk": true,
+          "recovery_enabled": false,
+          "reproduced_classical_mht": false,
+          "rescored_rows": [],
+          "scorer_binding": null,
+          "selected_predecessor_branch_state_cache_reused": true,
+          "sequence_id": "0003",
+          "shared_cache_entries": 11,
+          "state_updates": 0,
+          "total_frontier": 0,
+          "total_prefix_nodes": 6,
+          "true_posterior_or_metric_bound": false,
+          "weighted_truncation_risk_upper": 0.9999999999999064,
+          "work_caps": {
+            "beam_expansions": 100000,
+            "candidate_evaluations": 1000000,
+            "merge_prefix_steps": 1000000
+          },
+          "work_counters_are_latency_equivalence": false
+        },
+        {
+          "action_materialization_steps": 0,
+          "action_search_budget": 4096,
+          "action_search_steps": 0,
+          "allocation_policy": "weighted_omitted_mass_deterministic_not_learned",
+          "allocation_trace": [
+            {
+              "charged_search_steps": 1,
+              "component": 1,
+              "eta_after": 0.9999999999999064,
+              "weighted_eta_before": 0.9999999999999064,
+              "work_kind": "recoverable_prefix_refinement"
+            },
+            {
+              "charged_search_steps": 1,
+              "component": 1,
+              "eta_after": 0.9999999999999064,
+              "weighted_eta_before": 0.9999999999999064,
+              "work_kind": "recoverable_prefix_refinement"
+            },
+            {
+              "charged_search_steps": 1,
+              "component": 1,
+              "eta_after": 0.9999999999999064,
+              "weighted_eta_before": 0.9999999999999064,
+              "work_kind": "recoverable_prefix_refinement"
+            }
+          ],
+          "appended_rows": [],
+          "cache_ingestion": null,
+          "component_allocation_integrated": true,
+          "components": [
+            {
+              "active": [
+                {
+                  "handle": 8,
+                  "log_weight": -30.0,
+                  "sha256": "b030394797ae5714f4ac83351c541310b698507f3c3c233465af202e70f6b9c0"
+                }
+              ],
+              "branches": [
+                {
+                  "handle": 6,
+                  "sha256": "8fa11d47fbefa4a4b7603de62e6fbf142d00b774a0dfd5161231f50261f022d9",
+                  "state_sha256": "4b2a4ba4b0cfef5864f3fdb74dd7ce4cff0291d78e879e9acc7eb3acd84c0355"
+                },
+                {
+                  "handle": 8,
+                  "sha256": "b030394797ae5714f4ac83351c541310b698507f3c3c233465af202e70f6b9c0",
+                  "state_sha256": "b75377853730194b57dc9d218c5b7577f0109428074d6e8a41f10458e47624c3"
+                }
+              ],
+              "complete_raw_support_retained": true,
+              "component": 1,
+              "decision": {
+                "conditional_bayes_lower_kind": "independent_root_relaxation",
+                "conditional_risk": 0.2,
+                "empty_loss_scope": false,
+                "optimization_gap": 0.2,
+                "relaxed_bayes_lower": 0.0,
+                "risk_bound": 1.0
+              },
+              "decision_indices": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "eta_upper": 0.9999999999999064,
+              "expansions": 3,
+              "expired_output_only": false,
+              "fallback_handle": 6,
+              "frontier": [
+                {
+                  "depth": 3,
+                  "handle": 3,
+                  "log_upper": -29.999999999998533,
+                  "sha256": "068e1b7b283ba6e70bcbd0c59a3ab747adef963be57dbcea0b96f84565a80eb0"
+                },
+                {
+                  "depth": 4,
+                  "handle": 5,
+                  "log_upper": -29.999999999999055,
+                  "sha256": "479bffd4436f0e641c8e974c9d9e7549cd41b5d20a76f4857c173353bfd1f61e"
+                },
+                {
+                  "depth": 4,
+                  "handle": 7,
+                  "log_upper": 1.2190248810383782e-13,
+                  "sha256": "4e74e933895419095fb562fd1816142a9a356c04a82edef974b9673950aa2bc5"
+                },
+                {
+                  "depth": 3,
+                  "handle": 9,
+                  "log_upper": -9.999999999999387,
+                  "sha256": "1d236e59383b4158379e149487695e8950e53ae48cb90976d1609ed51c752bae"
+                }
+              ],
+              "indices_count": 5,
+              "log_partition_upper": 4.539889955436984e-05,
+              "log_retained": -30.0,
+              "merge_restart": false,
+              "nodes": 5,
+              "output_handle": 6,
+              "output_sha256": "8fa11d47fbefa4a4b7603de62e6fbf142d00b774a0dfd5161231f50261f022d9",
+              "predecessors": [
+                1
+              ],
+              "prefix_nodes": 10,
+              "proposal_steps": 0,
+              "recovery_events": [],
+              "representation": "exact_root_partition_classes_with_seeded_lower_mass_v1",
+              "resource_limited": false,
+              "state_updates": 0,
+              "weight": 1.0
+            }
+          ],
+          "configuration_sha256": "5f20094b0a595e590b7a453c0282701fed7f1bd02f0bdac52ba9f016d83b3585",
+          "decision_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event_id": "compute0",
+          "exact_equivalent_parent_paths_summed": true,
+          "expansion_budget": 3,
+          "expansions": 3,
+          "factor_rows_sha256": "8ae1f22c5dc634e960ab2c3ef3fa939cbec61144c16e66d5f36260ebb324fce9",
+          "formal_numeric_certificate": false,
+          "global_fallback_used": true,
+          "historical_identity_map_compressed": false,
+          "kind": "persistent_component_recoverable_forest_v1",
+          "learned_allocation_policy": false,
+          "live_row_bound_metadata_bytes": 96,
+          "log_partition_upper": 4.539889955436984e-05,
+          "member_rows": 5,
+          "model_regret_upper": 1.0,
+          "new_observations": 0,
+          "observation_count": 5,
+          "prediction_sha256": "e1d5c342eef6b3e4c7587a0bd8fda55978cf1b5fb686f6cfd89185b875f89e68",
+          "previous_audit_sha256": "e2a0da17ba7b953bb6e25b197f34a47f421da7025d552e03e7edd888744a721b",
+          "product_omitted_mass_upper": 0.9999999999999064,
+          "proposal_steps": 0,
+          "proposed_model_regret_upper": 0.9999999999999064,
+          "raw_history_retained_on_disk": true,
+          "rescored_rows": [],
+          "scorer_binding": null,
+          "search_budget": 3,
+          "search_steps": 3,
+          "sequence_id": "0003",
+          "shared_cache_entries": 15,
+          "state_updates": 0,
+          "total_frontier": 4,
+          "total_prefix_nodes": 10,
+          "true_posterior_or_metric_bound": false,
+          "weighted_truncation_risk_upper": 0.9999999999999064
+        }
+      ]
+    },
+    {
+      "iteration": 2,
+      "beam_action": [
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "recoverable_action": [
+        -1,
+        -1,
+        1,
+        0,
+        2
+      ],
+      "audits": [
+        {
+          "allocation_policy": "fixed_width_no_adaptive_search",
+          "appended_rows": [],
+          "archived_prefixes_used_for_recovery": false,
+          "beam_expansions": 0,
+          "beam_width": 1,
+          "cache_ingestion": null,
+          "candidate_evaluations": 0,
+          "component_allocation_integrated": false,
+          "components": [
+            {
+              "active": [
+                {
+                  "handle": 5,
+                  "log_weight": -30.0,
+                  "sha256": "b030394797ae5714f4ac83351c541310b698507f3c3c233465af202e70f6b9c0"
+                }
+              ],
+              "branches": [
+                {
+                  "handle": 5,
+                  "state_sha256": "eae176c5e3caa9c3d22ccf0592ec637949c568435d244ad14189579d8a180781"
+                }
+              ],
+              "complete_raw_support_retained": true,
+              "component": 1,
+              "decision": {
+                "conditional_bayes_lower_kind": "independent_root_relaxation",
+                "conditional_risk": 0.0,
+                "empty_loss_scope": false,
+                "optimization_gap": 0.0,
+                "relaxed_bayes_lower": 0.0,
+                "risk_bound": 0.9999999999999064
+              },
+              "decision_indices": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "eta_upper": 0.9999999999999064,
+              "expired_output_only": false,
+              "frontier": [],
+              "full_model_support_still_in_beam": false,
+              "indices_count": 5,
+              "log_partition_upper": 4.539889958257376e-05,
+              "log_retained": -30.0,
+              "merge_pruning_stages": [],
+              "merge_restart": false,
+              "merge_retained_beams_only": false,
+              "nodes": 5,
+              "output_handle": 5,
+              "output_sha256": "b030394797ae5714f4ac83351c541310b698507f3c3c233465af202e70f6b9c0",
+              "predecessors": [
+                1
+              ],
+              "prefix_nodes": 6,
+              "pruning": [],
+              "recovery_events": [],
+              "state_updates": 0,
+              "weight": 1.0
+            }
+          ],
+          "configuration_sha256": "db1eb44d445f2a621d6572ad5137b053540eac3bb2eb62ac8057a7dcd7834743",
+          "decision_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event_id": "compute1",
+          "exact_equivalent_parent_paths_summed": true,
+          "factor_rows_sha256": "8ae1f22c5dc634e960ab2c3ef3fa939cbec61144c16e66d5f36260ebb324fce9",
+          "formal_numeric_certificate": false,
+          "global_fallback_used": false,
+          "historical_identity_map_compressed": false,
+          "kind": "persistent_irreversible_identity_beam_v1",
+          "learned_allocation_policy": false,
+          "log_partition_upper": 4.539889958257376e-05,
+          "member_rows": 5,
+          "merge_prefix_steps": 0,
+          "merge_score_evaluations": 0,
+          "merge_state_cache_IO_included_in_latency": true,
+          "merge_state_cache_copies": 0,
+          "merge_state_cache_queries": 0,
+          "merge_state_cache_queries_bounded_by_merge_prefix_steps": true,
+          "model_regret_upper": 0.9999999999999064,
+          "new_observations": 0,
+          "observation_count": 5,
+          "output_policy": "conditional_bayes_over_retained_classes_no_regret_fallback",
+          "prediction_sha256": "87a199b03069a632dc18b6dc27cd6c71788b3ff6c5ed5497930001ea0fb1c447",
+          "previous_audit_sha256": "313205d64a3b6ae7d389a84edef61ad7b4c9d6768a705acdecb7c3920cc1c36e",
+          "product_omitted_mass_upper": 0.9999999999999064,
+          "pruning_policy": "fixed_top_k_root_classes_after_each_arrival_ordered_node",
+          "raw_history_retained_on_disk": true,
+          "recovery_enabled": false,
+          "reproduced_classical_mht": false,
+          "rescored_rows": [],
+          "scorer_binding": null,
+          "selected_predecessor_branch_state_cache_reused": true,
+          "sequence_id": "0003",
+          "shared_cache_entries": 11,
+          "state_updates": 0,
+          "total_frontier": 0,
+          "total_prefix_nodes": 6,
+          "true_posterior_or_metric_bound": false,
+          "weighted_truncation_risk_upper": 0.9999999999999064,
+          "work_caps": {
+            "beam_expansions": 100000,
+            "candidate_evaluations": 1000000,
+            "merge_prefix_steps": 1000000
+          },
+          "work_counters_are_latency_equivalence": false
+        },
+        {
+          "action_materialization_steps": 0,
+          "action_search_budget": 4096,
+          "action_search_steps": 0,
+          "allocation_policy": "weighted_omitted_mass_deterministic_not_learned",
+          "allocation_trace": [
+            {
+              "charged_search_steps": 1,
+              "component": 1,
+              "eta_after": 0.9999999979388464,
+              "weighted_eta_before": 0.9999999999999064,
+              "work_kind": "recoverable_prefix_refinement"
+            },
+            {
+              "charged_search_steps": 1,
+              "component": 1,
+              "eta_after": 0.9999999979388464,
+              "weighted_eta_before": 0.9999999979388464,
+              "work_kind": "recoverable_prefix_refinement"
+            },
+            {
+              "charged_search_steps": 1,
+              "component": 1,
+              "eta_after": 6.18371840708117e-09,
+              "weighted_eta_before": 0.9999999979388464,
+              "work_kind": "recoverable_prefix_refinement"
+            }
+          ],
+          "appended_rows": [],
+          "cache_ingestion": null,
+          "component_allocation_integrated": true,
+          "components": [
+            {
+              "active": [
+                {
+                  "handle": 13,
+                  "log_weight": -10.0,
+                  "sha256": "005d48d0ead8b5cb2485928d43508d341dd44be03cea1b8f63a3c5b28e332ea6"
+                }
+              ],
+              "branches": [
+                {
+                  "handle": 13,
+                  "sha256": "005d48d0ead8b5cb2485928d43508d341dd44be03cea1b8f63a3c5b28e332ea6",
+                  "state_sha256": "6db6ed1c4b73302830edd28bf4469a76dcfd748d1960e5941dba9599c7b50a52"
+                }
+              ],
+              "complete_raw_support_retained": true,
+              "component": 1,
+              "decision": {
+                "conditional_bayes_lower_kind": "independent_root_relaxation",
+                "conditional_risk": 0.0,
+                "empty_loss_scope": false,
+                "optimization_gap": 0.0,
+                "relaxed_bayes_lower": 0.0,
+                "risk_bound": 6.18371840708117e-09
+              },
+              "decision_indices": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "eta_upper": 6.18371840708117e-09,
+              "expansions": 3,
+              "expired_output_only": false,
+              "fallback_handle": 6,
+              "frontier": [
+                {
+                  "depth": 3,
+                  "handle": 3,
+                  "log_upper": -29.999999999998533,
+                  "sha256": "068e1b7b283ba6e70bcbd0c59a3ab747adef963be57dbcea0b96f84565a80eb0"
+                },
+                {
+                  "depth": 4,
+                  "handle": 5,
+                  "log_upper": -29.999999999999055,
+                  "sha256": "479bffd4436f0e641c8e974c9d9e7549cd41b5d20a76f4857c173353bfd1f61e"
+                },
+                {
+                  "depth": 5,
+                  "handle": 8,
+                  "log_upper": -29.999999999999574,
+                  "sha256": "b030394797ae5714f4ac83351c541310b698507f3c3c233465af202e70f6b9c0"
+                },
+                {
+                  "depth": 4,
+                  "handle": 10,
+                  "log_upper": -39.99999999999877,
+                  "sha256": "abb03900d556ad993242845c64542837be77b18685aa0f311287ca72d54e53df"
+                },
+                {
+                  "depth": 5,
+                  "handle": 12,
+                  "log_upper": -39.99999999999943,
+                  "sha256": "33b590aa6bbbb57748a0b687c02b854ae0c707477c9a2cc031ab607711dc89d3"
+                }
+              ],
+              "indices_count": 5,
+              "log_partition_upper": -9.999999993816282,
+              "log_retained": -10.0,
+              "merge_restart": false,
+              "nodes": 5,
+              "output_handle": 13,
+              "output_sha256": "005d48d0ead8b5cb2485928d43508d341dd44be03cea1b8f63a3c5b28e332ea6",
+              "predecessors": [
+                1
+              ],
+              "prefix_nodes": 14,
+              "proposal_steps": 0,
+              "recovery_events": [
+                {
+                  "current_component": 1,
+                  "output_handle": 13,
+                  "predecessor_handle": 13,
+                  "previous_component": 1,
+                  "previously_discovered": false,
+                  "previously_unexpanded": true,
+                  "projection_nodes": 5,
+                  "projection_recipe": "restrict_current_class_to_predecessor_member_map",
+                  "projection_sha256": "005d48d0ead8b5cb2485928d43508d341dd44be03cea1b8f63a3c5b28e332ea6",
+                  "scope": "actual_output_class_outside_previous_active_and_output"
+                }
+              ],
+              "representation": "exact_root_partition_classes_with_seeded_lower_mass_v1",
+              "resource_limited": false,
+              "state_updates": 3,
+              "weight": 1.0
+            }
+          ],
+          "configuration_sha256": "5f20094b0a595e590b7a453c0282701fed7f1bd02f0bdac52ba9f016d83b3585",
+          "decision_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event_id": "compute1",
+          "exact_equivalent_parent_paths_summed": true,
+          "expansion_budget": 3,
+          "expansions": 3,
+          "factor_rows_sha256": "8ae1f22c5dc634e960ab2c3ef3fa939cbec61144c16e66d5f36260ebb324fce9",
+          "formal_numeric_certificate": false,
+          "global_fallback_used": false,
+          "historical_identity_map_compressed": false,
+          "kind": "persistent_component_recoverable_forest_v1",
+          "learned_allocation_policy": false,
+          "live_row_bound_metadata_bytes": 96,
+          "log_partition_upper": -9.999999993816282,
+          "member_rows": 5,
+          "model_regret_upper": 6.18371840708117e-09,
+          "new_observations": 0,
+          "observation_count": 5,
+          "prediction_sha256": "d167d80babb03236c36975b11512eac1c2ad9f3dc56af873193a7caf803b5753",
+          "previous_audit_sha256": "ecba793b8aa987a88cda678d7f519e496cea522005cd5c66dc8aab5785ecac95",
+          "product_omitted_mass_upper": 6.18371840708117e-09,
+          "proposal_steps": 0,
+          "proposed_model_regret_upper": 6.18371840708117e-09,
+          "raw_history_retained_on_disk": true,
+          "rescored_rows": [],
+          "scorer_binding": null,
+          "search_budget": 3,
+          "search_steps": 3,
+          "sequence_id": "0003",
+          "shared_cache_entries": 19,
+          "state_updates": 3,
+          "total_frontier": 5,
+          "total_prefix_nodes": 14,
+          "true_posterior_or_metric_bound": false,
+          "weighted_truncation_risk_upper": 6.18371840708117e-09
+        }
+      ]
+    }
+  ],
+  "source_sha256": {
+    "tests/event_track_v2x/test_persistent_beam_tracking.py": "cfd96d3e139a5f48477a8057d400a881263cdf5fe576030e7ea9a803838f3acc",
+    "tests/event_track_v2x/test_persistent_component_tracking.py": "e31038d876140aabb064497e5d9adf78d46a78c4bbe6d49c5f2d04fedccecb52",
+    "transvision/models/event_track_v2x/persistent_component_tracking.py": "5d39ae1578d7331968a4bf3ed60062135946d8f89975f1651ff7528454e8b5b1",
+    "transvision/models/event_track_v2x/persistent_component_store.py": "72a5a0cbd46eabddd07be4b8187f79ec21a96aecfb0065bfc3bd1b5062ea9745"
+  }
+}

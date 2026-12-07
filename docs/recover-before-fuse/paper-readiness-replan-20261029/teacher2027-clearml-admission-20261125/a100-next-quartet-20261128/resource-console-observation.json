@@ -1,0 +1,511 @@
+{
+  "task_id": "278efab8b85a40e39f3be18585f549f2",
+  "observed_at": "2026-11-28T09:10:54.559416+00:00",
+  "hostname": "c91488ebd328",
+  "platform": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+  "worker": "10.100.34.18-A100:gpu4,5,6,7",
+  "entry_sha256": "33b9f06c3ed683b603ee31842c44b4404d4fb3b4091449a6907368510f0361c6",
+  "observation_only": true,
+  "numerical_acceptance_started": false,
+  "full_readback_started": false,
+  "original_payload_opened": false,
+  "source_modified": false,
+  "automatic_retry": false,
+  "launch_admitted": false,
+  "producer": "ee2b5167a542488e91292b7c68c47b8c",
+  "oracle": "98b1b028defb433a947781c9b0b0c59f",
+  "storage_policy": "teacher2027-sequence-release-v1",
+  "capacity_admission_passed": false,
+  "required_additional_bytes": null,
+  "capacity_plan_pending": "Complete pinned 322-member coverage, actual concurrency and low-retention lifecycle admission",
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "-e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility",
+    "setup_shell_script": ""
+  },
+  "gpu_query": {
+    "exit": 0,
+    "stdout": "0, GPU-4c2f5864-985f-a768-63f4-8e018a8722fb, NVIDIA A100-PCIE-40GB, 40960, 0, 0\n1, GPU-decfb0b5-3433-6a46-d51f-e3e295928133, NVIDIA A100-PCIE-40GB, 40960, 0, 0\n2, GPU-fb345e2e-e231-9037-fbd3-ba0218db9997, NVIDIA A100-PCIE-40GB, 40960, 0, 0\n3, GPU-fca4bf43-c561-4454-5a83-74680cf58784, NVIDIA A100-PCIE-40GB, 40960, 0, 0\n",
+    "stderr": ""
+  },
+  "cache_mount": {
+    "device": "8:16",
+    "root": "/.clearml/cache_bk",
+    "point": "/clearml_agent_cache",
+    "flags": [
+      "rw",
+      "relatime"
+    ],
+    "filesystem": "xfs"
+  },
+  "cache_space": {
+    "available_bytes": 7671699447808,
+    "total_bytes": 11998538498048,
+    "available_inodes": 1153796064
+  },
+  "visible_xfs_mounts": [
+    {
+      "device": "8:16",
+      "root": "/.clearml/cache_bk",
+      "point": "/clearml_agent_cache",
+      "flags": [
+        "rw",
+        "relatime"
+      ],
+      "filesystem": "xfs",
+      "space": {
+        "available_bytes": 7671699447808,
+        "total_bytes": 11998538498048,
+        "available_inodes": 1153796064
+      }
+    }
+  ],
+  "canonical_source_directory_present": true,
+  "native_sizes": {
+    "0000": {
+      "audit.jsonl": 1149133638,
+      "plan.json": 18646,
+      "predictions.jsonl": 113594401,
+      "receipt.json": 843,
+      "resources.json": 37654,
+      "sequence-0.sqlite": 29381529600,
+      "timings.json": 8162
+    },
+    "0005": {
+      "audit.jsonl": 1208117818,
+      "plan.json": 18646,
+      "predictions.jsonl": 176564304,
+      "receipt.json": 843,
+      "resources.json": 57052,
+      "sequence-0.sqlite": 15937351680,
+      "timings.json": 8508
+    },
+    "0018": {
+      "audit.jsonl": 674848548,
+      "plan.json": 18646,
+      "predictions.jsonl": 13841002,
+      "receipt.json": 843,
+      "resources.json": 40627,
+      "sequence-0.sqlite": 13519953920,
+      "timings.json": 6201
+    },
+    "0029": {
+      "audit.jsonl": 1126550578,
+      "plan.json": 18646,
+      "predictions.jsonl": 27157980,
+      "receipt.json": 843,
+      "resources.json": 23765,
+      "sequence-0.sqlite": 8661618688,
+      "timings.json": 7432
+    },
+    "0034": {
+      "audit.jsonl": 798734569,
+      "plan.json": 18646,
+      "predictions.jsonl": 11597731,
+      "receipt.json": 843,
+      "resources.json": 19352,
+      "sequence-0.sqlite": 6560288768,
+      "timings.json": 6200
+    },
+    "0040": {
+      "audit.jsonl": 1716197340,
+      "plan.json": 18646,
+      "predictions.jsonl": 16200844,
+      "receipt.json": 843,
+      "resources.json": 33671,
+      "sequence-0.sqlite": 11318607872,
+      "timings.json": 8060
+    },
+    "0049": {
+      "audit.jsonl": 1372391255,
+      "plan.json": 18646,
+      "predictions.jsonl": 31283597,
+      "receipt.json": 843,
+      "resources.json": 31452,
+      "sequence-0.sqlite": 9498910720,
+      "timings.json": 7873
+    },
+    "0056": {
+      "audit.jsonl": 999200973,
+      "plan.json": 18646,
+      "predictions.jsonl": 24155705,
+      "receipt.json": 843,
+      "resources.json": 45554,
+      "sequence-0.sqlite": 7584415744,
+      "timings.json": 7832
+    },
+    "0066": {
+      "audit.jsonl": 836377949,
+      "plan.json": 18646,
+      "predictions.jsonl": 183321223,
+      "receipt.json": 843,
+      "resources.json": 47319,
+      "sequence-0.sqlite": 8590598144,
+      "timings.json": 8230
+    },
+    "0077": {
+      "audit.jsonl": 402407176,
+      "plan.json": 18645,
+      "predictions.jsonl": 12204098,
+      "receipt.json": 842,
+      "resources.json": 17890,
+      "sequence-0.sqlite": 5442924544,
+      "timings.json": 3713
+    },
+    "0081": {
+      "audit.jsonl": 312777807,
+      "plan.json": 18645,
+      "predictions.jsonl": 9956509,
+      "receipt.json": 842,
+      "resources.json": 30703,
+      "sequence-0.sqlite": 3945701376,
+      "timings.json": 3299
+    },
+    "0093": {
+      "audit.jsonl": 959735982,
+      "plan.json": 18646,
+      "predictions.jsonl": 90188514,
+      "receipt.json": 843,
+      "resources.json": 53453,
+      "sequence-0.sqlite": 19772260352,
+      "timings.json": 7466
+    },
+    "0001": {
+      "audit.jsonl": 1064644990,
+      "plan.json": 18646,
+      "predictions.jsonl": 53973573,
+      "receipt.json": 843,
+      "resources.json": 58150,
+      "sequence-0.sqlite": 28110520320,
+      "timings.json": 7639
+    },
+    "0008": {
+      "audit.jsonl": 1051785436,
+      "plan.json": 18646,
+      "predictions.jsonl": 126719234,
+      "receipt.json": 843,
+      "resources.json": 39901,
+      "sequence-0.sqlite": 15207088128,
+      "timings.json": 8218
+    },
+    "0022": {
+      "audit.jsonl": 568260739,
+      "plan.json": 18646,
+      "predictions.jsonl": 10086470,
+      "receipt.json": 843,
+      "resources.json": 22665,
+      "sequence-0.sqlite": 6498271232,
+      "timings.json": 5187
+    },
+    "0030": {
+      "audit.jsonl": 928978472,
+      "plan.json": 18646,
+      "predictions.jsonl": 10632036,
+      "receipt.json": 843,
+      "resources.json": 30035,
+      "sequence-0.sqlite": 8093364224,
+      "timings.json": 6153
+    },
+    "0035": {
+      "audit.jsonl": 666098599,
+      "plan.json": 18646,
+      "predictions.jsonl": 13480753,
+      "receipt.json": 843,
+      "resources.json": 14954,
+      "sequence-0.sqlite": 6834839552,
+      "timings.json": 4845
+    },
+    "0041": {
+      "audit.jsonl": 920960390,
+      "plan.json": 18646,
+      "predictions.jsonl": 13189219,
+      "receipt.json": 843,
+      "resources.json": 30352,
+      "sequence-0.sqlite": 8270348288,
+      "timings.json": 7059
+    },
+    "0050": {
+      "audit.jsonl": 826079625,
+      "plan.json": 18646,
+      "predictions.jsonl": 17085788,
+      "receipt.json": 843,
+      "resources.json": 32184,
+      "sequence-0.sqlite": 8667160576,
+      "timings.json": 7041
+    },
+    "0057": {
+      "audit.jsonl": 1460462869,
+      "plan.json": 18646,
+      "predictions.jsonl": 33848464,
+      "receipt.json": 843,
+      "resources.json": 40299,
+      "sequence-0.sqlite": 8816373760,
+      "timings.json": 7657
+    },
+    "0068": {
+      "audit.jsonl": 750513720,
+      "plan.json": 18646,
+      "predictions.jsonl": 75605417,
+      "receipt.json": 843,
+      "resources.json": 28204,
+      "sequence-0.sqlite": 11342483456,
+      "timings.json": 6331
+    },
+    "0078": {
+      "audit.jsonl": 117860665,
+      "plan.json": 18645,
+      "predictions.jsonl": 4830878,
+      "receipt.json": 842,
+      "resources.json": 12318,
+      "sequence-0.sqlite": 1220747264,
+      "timings.json": 1640
+    },
+    "0082": {
+      "audit.jsonl": 880802923,
+      "plan.json": 18646,
+      "predictions.jsonl": 11583979,
+      "receipt.json": 843,
+      "resources.json": 26349,
+      "sequence-0.sqlite": 6049624064,
+      "timings.json": 6422
+    },
+    "0094": {
+      "audit.jsonl": 1159842804,
+      "plan.json": 18646,
+      "predictions.jsonl": 148052589,
+      "receipt.json": 843,
+      "resources.json": 70092,
+      "sequence-0.sqlite": 18411069440,
+      "timings.json": 8260
+    },
+    "0002": {
+      "audit.jsonl": 4297346314,
+      "plan.json": 18646,
+      "predictions.jsonl": 400325700,
+      "receipt.json": 843,
+      "resources.json": 52008,
+      "sequence-0.sqlite": 110880931840,
+      "timings.json": 19028
+    },
+    "0010": {
+      "audit.jsonl": 539993840,
+      "plan.json": 18646,
+      "predictions.jsonl": 5249501,
+      "receipt.json": 843,
+      "resources.json": 21936,
+      "sequence-0.sqlite": 6011363328,
+      "timings.json": 5159
+    },
+    "0023": {
+      "audit.jsonl": 1207968638,
+      "plan.json": 18646,
+      "predictions.jsonl": 12833441,
+      "receipt.json": 843,
+      "resources.json": 22688,
+      "sequence-0.sqlite": 8282091520,
+      "timings.json": 6677
+    },
+    "0032": {
+      "audit.jsonl": 895751683,
+      "plan.json": 18646,
+      "predictions.jsonl": 24500696,
+      "receipt.json": 843,
+      "resources.json": 34371,
+      "sequence-0.sqlite": 5528817664,
+      "timings.json": 5719
+    },
+    "0036": {
+      "audit.jsonl": 1546870929,
+      "plan.json": 18646,
+      "predictions.jsonl": 10580239,
+      "receipt.json": 843,
+      "resources.json": 20074,
+      "sequence-0.sqlite": 7320137728,
+      "timings.json": 7365
+    },
+    "0047": {
+      "audit.jsonl": 870841923,
+      "plan.json": 18646,
+      "predictions.jsonl": 19755792,
+      "receipt.json": 843,
+      "resources.json": 31776,
+      "sequence-0.sqlite": 7606198272,
+      "timings.json": 5771
+    },
+    "0054": {
+      "audit.jsonl": 1434904992,
+      "plan.json": 18646,
+      "predictions.jsonl": 24918642,
+      "receipt.json": 843,
+      "resources.json": 32646,
+      "sequence-0.sqlite": 13002903552,
+      "timings.json": 8634
+    },
+    "0060": {
+      "audit.jsonl": 1036585861,
+      "plan.json": 18646,
+      "predictions.jsonl": 128663218,
+      "receipt.json": 843,
+      "resources.json": 53003,
+      "sequence-0.sqlite": 17070342144,
+      "timings.json": 8486
+    },
+    "0070": {
+      "audit.jsonl": 1081611822,
+      "plan.json": 18646,
+      "predictions.jsonl": 41572433,
+      "receipt.json": 843,
+      "resources.json": 34679,
+      "sequence-0.sqlite": 29664174080,
+      "timings.json": 8266
+    },
+    "0079": {
+      "audit.jsonl": 586239410,
+      "plan.json": 18645,
+      "predictions.jsonl": 9211664,
+      "receipt.json": 842,
+      "resources.json": 32099,
+      "sequence-0.sqlite": 3690360832,
+      "timings.json": 4088
+    },
+    "0084": {
+      "audit.jsonl": 310794316,
+      "plan.json": 18645,
+      "predictions.jsonl": 8821765,
+      "receipt.json": 842,
+      "resources.json": 25872,
+      "sequence-0.sqlite": 3235098624,
+      "timings.json": 2436
+    },
+    "0004": {
+      "audit.jsonl": 1014599662,
+      "plan.json": 18646,
+      "predictions.jsonl": 120368822,
+      "receipt.json": 843,
+      "resources.json": 47480,
+      "sequence-0.sqlite": 25767813120,
+      "timings.json": 8417
+    },
+    "0016": {
+      "audit.jsonl": 1176484027,
+      "plan.json": 18646,
+      "predictions.jsonl": 30976150,
+      "receipt.json": 843,
+      "resources.json": 26003,
+      "sequence-0.sqlite": 9559879680,
+      "timings.json": 5964
+    },
+    "0025": {
+      "audit.jsonl": 1547385216,
+      "plan.json": 18646,
+      "predictions.jsonl": 32969512,
+      "receipt.json": 843,
+      "resources.json": 30402,
+      "sequence-0.sqlite": 8267362304,
+      "timings.json": 7169
+    },
+    "0033": {
+      "audit.jsonl": 1825137963,
+      "plan.json": 18646,
+      "predictions.jsonl": 22576072,
+      "receipt.json": 843,
+      "resources.json": 23052,
+      "sequence-0.sqlite": 8573648896,
+      "timings.json": 7903
+    },
+    "0037": {
+      "audit.jsonl": 669324436,
+      "plan.json": 18646,
+      "predictions.jsonl": 19446569,
+      "receipt.json": 843,
+      "resources.json": 34005,
+      "sequence-0.sqlite": 8152592384,
+      "timings.json": 4928
+    },
+    "0048": {
+      "audit.jsonl": 847206402,
+      "plan.json": 18646,
+      "predictions.jsonl": 14489891,
+      "receipt.json": 843,
+      "resources.json": 39193,
+      "sequence-0.sqlite": 9173766144,
+      "timings.json": 6367
+    },
+    "0055": {
+      "audit.jsonl": 1799428850,
+      "plan.json": 18646,
+      "predictions.jsonl": 11837553,
+      "receipt.json": 843,
+      "resources.json": 30335,
+      "sequence-0.sqlite": 9765289984,
+      "timings.json": 8333
+    },
+    "0062": {
+      "audit.jsonl": 852682424,
+      "plan.json": 18646,
+      "predictions.jsonl": 60129021,
+      "receipt.json": 843,
+      "resources.json": 25970,
+      "sequence-0.sqlite": 21524295680,
+      "timings.json": 7588
+    },
+    "0072": {
+      "audit.jsonl": 670431958,
+      "plan.json": 18646,
+      "predictions.jsonl": 49665853,
+      "receipt.json": 843,
+      "resources.json": 34006,
+      "sequence-0.sqlite": 12787339264,
+      "timings.json": 5949
+    },
+    "0080": {
+      "audit.jsonl": 748725069,
+      "plan.json": 18646,
+      "predictions.jsonl": 10969678,
+      "receipt.json": 843,
+      "resources.json": 35531,
+      "sequence-0.sqlite": 8207929344,
+      "timings.json": 6025
+    },
+    "0087": {
+      "audit.jsonl": 71757471,
+      "plan.json": 18645,
+      "predictions.jsonl": 2407490,
+      "receipt.json": 842,
+      "resources.json": 21419,
+      "sequence-0.sqlite": 366288896,
+      "timings.json": 819
+    }
+  },
+  "candidate_sequences": [
+    "0008",
+    "0005",
+    "0004",
+    "0001"
+  ],
+  "excluded_existing": [
+    "0010",
+    "0025",
+    "0033",
+    "0016",
+    "0018"
+  ],
+  "cpu_max": "max 100000\n",
+  "memory_max": "max\n",
+  "candidate_additional_bytes": 196859590000,
+  "candidate_capacity_available": true,
+  "missing_or_unexpected": [],
+  "output_is_xfs": true,
+  "observed_capacity_sufficient_for_candidate_route": null,
+  "capacity_formula": "additional free = unstaged required inputs + peak of unpruned sequences + explicit bounded evidence/log/scratch allowance; count each filesystem separately",
+  "cpu_affinity_count": 104,
+  "memory_available": "MemAvailable:   230850476 kB",
+  "still_unproven": [
+    "322 original file identities and full readback",
+    "manifest-bound peak capacity and sequence-release lifecycle",
+    "actual immutable input isolation",
+    "frozen numerical runtime including known 0010 failure",
+    "all 46 independent six-stage reports"
+  ],
+  "observation_errors": []
+}

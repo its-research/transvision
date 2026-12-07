@@ -1,0 +1,103 @@
+{
+  "checked_at": "2026-10-21T16:52:35.214423+08:00",
+  "task_id": "dd343428c89e4f80acf68b3c501043ff",
+  "production_task": "03225babc6c34e45b56f202190ddfcb0",
+  "terminal_receipt": {
+    "path": "/Users/lbin/transvision/docs/recover-before-fuse/independent-fresh-state-optimization-20261021/a100-replacement/full-CPU-output-terminal-readback-20261021.json",
+    "sha256": "92492758f2c72c65da89b8783b9555ef452d228735b95b0d355a6555edea8099"
+  },
+  "sequences": 46,
+  "events": 7445,
+  "factor_rows": 225177,
+  "fresh_states": 1650174,
+  "predictions": 1333159,
+  "fresh_state_max_abs_error": 2.4101609596982598e-11,
+  "structure_max_abs_error": 4.547473508864641e-13,
+  "action_max_abs_error": 0.0,
+  "factor_original_atol": 0.0001,
+  "factor_original_rtol": 0.0001,
+  "semantic_original_atol": 1e-08,
+  "semantic_original_rtol": 1e-08,
+  "all_five_checks_report_values_verified": true,
+  "report_coverage_and_provenance_readback_passed": true,
+  "scope": "seed2027 recovery-off supplied complete train schedule; report numeric results and provenance, not full scientific acceptance",
+  "full_scientific_acceptance": false,
+  "remaining_sequences": [],
+  "teacher_modified": false,
+  "selected_sequences": {
+    "0002": {
+      "fresh_state": {
+        "sequence": "0002",
+        "database_sha256": "f096621a8aa3808f134b9dadafa61f2ae6db474b793ea6583586e20bcccda831",
+        "states": 282530,
+        "events": 452,
+        "predictions": 203386,
+        "max_abs_error": 7.275957614183426e-12,
+        "atol": 1e-08,
+        "rtol": 1e-08,
+        "stored_states_and_chosen_outputs_checked": true,
+        "identity_search_and_partition_bound_acceptance": false,
+        "paper_performance_complete": false
+      },
+      "conditional_action_search": {
+        "kind": "rbf_independent_recovery_off_restricted_action_search_v1",
+        "database_sha256": "f096621a8aa3808f134b9dadafa61f2ae6db474b793ea6583586e20bcccda831",
+        "events": 452,
+        "component_decisions": 5742,
+        "shared_action_search_steps": 12456,
+        "restricted_action_search_or_capacity_fallback_verified": true,
+        "all_selected_actions_raw_support_and_historical_restriction_legal": true,
+        "capacity_undecided_component_decisions": 362,
+        "capacity_undecided_counted_as_optimal": false,
+        "complete_component_searches": 5351,
+        "incomplete_component_searches": 391,
+        "actions_outside_current_active_classes": 246,
+        "max_abs_arithmetic_error": 0.0,
+        "unrestricted_model_regret_accepted": false,
+        "fresh_selected_state_numeric_admission": false,
+        "complete_online_method_accepted": false,
+        "paper_performance_complete": false,
+        "atol": 1e-08,
+        "rtol": 1e-08,
+        "elapsed_seconds": 202.16340669617057
+      }
+    },
+    "0060": {
+      "fresh_state": {
+        "sequence": "0060",
+        "database_sha256": "b207408e9964ad94e21bb29dd677b9b024d74302e4b7a546d94d83d53d007242",
+        "states": 88354,
+        "events": 203,
+        "predictions": 66273,
+        "max_abs_error": 8.185452315956354e-12,
+        "atol": 1e-08,
+        "rtol": 1e-08,
+        "stored_states_and_chosen_outputs_checked": true,
+        "identity_search_and_partition_bound_acceptance": false,
+        "paper_performance_complete": false
+      },
+      "conditional_action_search": {
+        "kind": "rbf_independent_recovery_off_restricted_action_search_v1",
+        "database_sha256": "b207408e9964ad94e21bb29dd677b9b024d74302e4b7a546d94d83d53d007242",
+        "events": 203,
+        "component_decisions": 1585,
+        "shared_action_search_steps": 0,
+        "restricted_action_search_or_capacity_fallback_verified": true,
+        "all_selected_actions_raw_support_and_historical_restriction_legal": true,
+        "capacity_undecided_component_decisions": 130,
+        "capacity_undecided_counted_as_optimal": false,
+        "complete_component_searches": 1455,
+        "incomplete_component_searches": 130,
+        "actions_outside_current_active_classes": 104,
+        "max_abs_arithmetic_error": 0.0,
+        "unrestricted_model_regret_accepted": false,
+        "fresh_selected_state_numeric_admission": false,
+        "complete_online_method_accepted": false,
+        "paper_performance_complete": false,
+        "atol": 1e-08,
+        "rtol": 1e-08,
+        "elapsed_seconds": 49.67213627463207
+      }
+    }
+  }
+}

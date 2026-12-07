@@ -1,0 +1,52 @@
+{
+  "at": "2026-10-27T11:06:37.748320+08:00",
+  "task": "cf529ba944c04448bb371e1b45a98a7c",
+  "status": "in_progress",
+  "worker": "10.100.34.18-A100:gpu0,1,2,3",
+  "artifacts": [
+    "resource-admission"
+  ],
+  "phases": [
+    {
+      "phase": "sequence_independent_running",
+      "sequence": "0002",
+      "wall_seconds": 46560.49293673504,
+      "CPU_seconds": 46557.28999999999,
+      "RSS_bytes": 742105088
+    },
+    {
+      "phase": "sequence_independent_running",
+      "sequence": "0000",
+      "wall_seconds": 46560.49797827378,
+      "CPU_seconds": 46558.22,
+      "RSS_bytes": 617996288
+    },
+    {
+      "phase": "sequence_independent_running",
+      "sequence": "0001",
+      "wall_seconds": 46560.623677470256,
+      "CPU_seconds": 46557.05,
+      "RSS_bytes": 573448192
+    },
+    {
+      "phase": "sequence_independent_running",
+      "sequence": "0004",
+      "wall_seconds": 46560.46798606077,
+      "CPU_seconds": 46556.38,
+      "RSS_bytes": 642605056
+    }
+  ],
+  "complete_numeric_report_count": 0,
+  "required_sequences": 46,
+  "latest_actual_CPU_log_age_seconds": 5.478320121765137,
+  "production_CPU_log_fresh": true,
+  "internal_math_progress_not_inferred_from_CPU": true,
+  "previous_snapshot_preserved": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher-a100-numeric-migration-20261026/latest-live-progress-preserved-20261026T221104.json",
+    "sha256": "8ee45a95c2eabca352b68485d891321fd9d216e7424d53d361515469d88156ea",
+    "at": "2026-10-26T22:11:04.142013+08:00"
+  },
+  "observation_source": "ClearML task status registered artifact names and actual child CPU samples",
+  "teacher_modified": false,
+  "full46_numeric_accepted": false
+}

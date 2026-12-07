@@ -1,0 +1,173 @@
+{
+  "checked_at": "2026-10-11T06:42:53.368180+00:00",
+  "cohorts": [
+    {
+      "seed": 1337,
+      "split": "train",
+      "receipt": "docs/recover-before-fuse/v2v-full-replay-inputs-20261011/SSH112-actual-nominal-admission-result.json",
+      "receipt_sha256": "f48692bde6e9ba8f62bcc8e8ee791f01bddbdd5e103d59c29f8df6bfd424d51b",
+      "stdout_stderr_digest_verified": true,
+      "original_motion_scope_counts_match": true,
+      "source_frames": 14210,
+      "detections": 801957,
+      "sequences": 32,
+      "cache_manifest_sha256": "e2223b7b47efe9e2e26d508cf4f0f8dc2d3a2a9386607d125bf00bfd1ddefa50",
+      "schedule_delays_us": [
+        0,
+        100000,
+        200000
+      ],
+      "schedule_event_counts": [
+        7105,
+        7105,
+        7105
+      ]
+    },
+    {
+      "seed": 1337,
+      "split": "official_test",
+      "receipt": "docs/recover-before-fuse/v2v-full-replay-inputs-20261011/SSH112-actual-nominal-admission-result.json",
+      "receipt_sha256": "f48692bde6e9ba8f62bcc8e8ee791f01bddbdd5e103d59c29f8df6bfd424d51b",
+      "stdout_stderr_digest_verified": true,
+      "original_motion_scope_counts_match": true,
+      "source_frames": 3986,
+      "detections": 235801,
+      "sequences": 9,
+      "cache_manifest_sha256": "901ce50208291bfc3b5753484a775890e65e8fed02ee2d87bd30a5da8e3479ec",
+      "schedule_delays_us": [
+        0,
+        100000,
+        200000
+      ],
+      "schedule_event_counts": [
+        1993,
+        1993,
+        1993
+      ]
+    },
+    {
+      "seed": 2027,
+      "split": "train",
+      "receipt": "docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed2027-nominal/SSH112-actual-nominal-admission-result.json",
+      "receipt_sha256": "5955d400a37b9162cd2f92051705d224a849140c90204bb0f90c5612a2d4da44",
+      "stdout_stderr_digest_verified": true,
+      "original_motion_scope_counts_match": true,
+      "source_frames": 14210,
+      "detections": 789401,
+      "sequences": 32,
+      "cache_manifest_sha256": "0f2766512168afeade5371684c30b478022f7212d317f926490b016ffa19c7db",
+      "schedule_delays_us": [
+        0,
+        100000,
+        200000
+      ],
+      "schedule_event_counts": [
+        7105,
+        7105,
+        7105
+      ]
+    },
+    {
+      "seed": 2027,
+      "split": "official_test",
+      "receipt": "docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed2027-nominal/SSH112-actual-nominal-admission-result.json",
+      "receipt_sha256": "5955d400a37b9162cd2f92051705d224a849140c90204bb0f90c5612a2d4da44",
+      "stdout_stderr_digest_verified": true,
+      "original_motion_scope_counts_match": true,
+      "source_frames": 3986,
+      "detections": 229686,
+      "sequences": 9,
+      "cache_manifest_sha256": "88c4d428083adf316e62634412a5e7b608b045f3f546f7584a92249e243eefd4",
+      "schedule_delays_us": [
+        0,
+        100000,
+        200000
+      ],
+      "schedule_event_counts": [
+        1993,
+        1993,
+        1993
+      ]
+    },
+    {
+      "seed": 3407,
+      "split": "train",
+      "receipt": "docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/SSH112-actual-nominal-admission-result.json",
+      "receipt_sha256": "036ad96adfe69013741eef8706f6572667f87b6bccc6e0d5d830709357500f90",
+      "stdout_stderr_digest_verified": true,
+      "original_motion_scope_counts_match": true,
+      "source_frames": 14210,
+      "detections": 773396,
+      "sequences": 32,
+      "cache_manifest_sha256": "deb967373507cf579f6c03c9a98023d7dcfd1ca424d5a37322b65a923721b4d8",
+      "schedule_delays_us": [
+        0,
+        100000,
+        200000
+      ],
+      "schedule_event_counts": [
+        7105,
+        7105,
+        7105
+      ]
+    },
+    {
+      "seed": 3407,
+      "split": "official_test",
+      "receipt": "docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/SSH112-actual-nominal-admission-result.json",
+      "receipt_sha256": "036ad96adfe69013741eef8706f6572667f87b6bccc6e0d5d830709357500f90",
+      "stdout_stderr_digest_verified": true,
+      "original_motion_scope_counts_match": true,
+      "source_frames": 3986,
+      "detections": 229832,
+      "sequences": 9,
+      "cache_manifest_sha256": "32c56e9abdad47a7bd699558ed40a574a73a8d957aa465a0aafa08494a249d80",
+      "schedule_delays_us": [
+        0,
+        100000,
+        200000
+      ],
+      "schedule_event_counts": [
+        1993,
+        1993,
+        1993
+      ]
+    }
+  ],
+  "qualified_claim": "Recorded actual native cache loading and nominal schedule admission match all six earlier motion scope counts; preserved stdout/stderr hashes independently rechecked",
+  "motion_payload_numeric_recomputed_this_turn": false,
+  "full_payload_SHA_chain_binding_proven_by_this_audit": false,
+  "tracking_replay_accepted": false,
+  "B_complete_proven": false,
+  "next_gate": "Admitted complete tracking replay and independent branch/action/output acceptance; preserve runtime/source authorization gates",
+  "prior_scope_record_sha256": "36e08cb106c336cb7b65dd383fb5a34ce153d97b1ce980df2780f29a208ae986",
+  "updated_at_utc": "2026-10-12T01:14:17.070806+00:00",
+  "superseding_input_evidence": [
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/B-motion-evidence-chain-revalidation-20261012.json",
+      "sha256": "d4091614c06afd8359b010b9257710c1a8005fe61ac35e0f87d2cfc9d6edf003"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/raw-seven-state-full-byte-readback-20261012.json",
+      "sha256": "40027d0e7cff7f34f4020e87e124b4e8b283b5b26a40387e683a86e64b9cb6b9"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/world-state-audit-source-bindings-20261012.json",
+      "sha256": "ee751f5932b0f3aa60a55afe5a0462be823a944812c01240ef867c32f987fa5c"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/world-state-full-numeric-readback-20261012.json",
+      "sha256": "79e621d5aa6d9228a4477779c35b5b2dfe7fc032103e9c2e24492729d7aece56"
+    },
+    {
+      "path": "/Users/lbin/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/world-state-full-numeric-terminal-binding-20261012.json",
+      "sha256": "17aeb32dbf1999448b1a3fd4cea6c5b0d29effda8eb37c7af187c016358f06c1"
+    }
+  ],
+  "historical_manifest_motion_hash_gap_superseded": true,
+  "subsequent_independent_world_state_numeric_readback": {
+    "frames": 54588,
+    "detections": 3060073,
+    "scope": "all six train/test seed cohorts; state and covariance numeric readback, not tracking"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "at": "2026-10-31T14:10:20.666083+08:00",
+  "sequence": "0022",
+  "PID": 36786,
+  "actual_started": "2026-10-31T14:05:25.302654+08:00",
+  "actual_wall_seconds": 295.363429,
+  "owned_processes": [
+    "36786     1    04:55   0:02.31 Ss  ",
+    "36928 36786    04:25   2:33.60 R   "
+  ],
+  "stage_files": [
+    {
+      "name": "original7-source-full-SHA-readback.json",
+      "bytes": 3012,
+      "sha256": "33774fc0e5c284908a49cacf0cc527bb746a3c158888f1676d325a8263089c9e",
+      "summary": {
+        "at": "2026-10-31T14:05:55.529546+08:00",
+        "all7_SHA_equal": true
+      }
+    },
+    {
+      "name": "lossless-compaction-start.json",
+      "bytes": 895,
+      "sha256": "c603a82573c323573136a779999d117472cb8d66db372da63d74e5b0b2d4b219",
+      "summary": {
+        "at": "2026-10-31T14:05:55.529951+08:00"
+      }
+    }
+  ],
+  "production": [
+    {
+      "name": "lossless-compaction.stdout.log",
+      "mtime": "2026-10-31T14:10:16.653982+08:00",
+      "last_callback": {
+        "stage": "compact_witnesses",
+        "rows": 9200,
+        "output_bytes": 963215360
+      }
+    }
+  ],
+  "read_only": true,
+  "signals_sent": 0,
+  "source_or_task_changes": 0,
+  "complete_storage_qualification": false
+}

@@ -1,0 +1,72 @@
+{
+  "scope": "bounded primary-author-asset recheck; not worldwide proof of nonexistence",
+  "primary_pages": [
+    "https://arxiv.org/abs/2604.09206",
+    "https://arxiv.org/html/2604.09206v1"
+  ],
+  "observations": {
+    "arxiv_abstract_and_html_accessible": true,
+    "author_implementation_link_observed": false,
+    "author_checkpoint_link_observed": false,
+    "html_github_links_identified_as_arxiv_rendering_help": true
+  },
+  "github_checks": [
+    {
+      "query": "\"Long-SCOPE\" perception",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "archive_filter_applied": null,
+            "repositories": []
+          },
+          "isError": false
+        }
+      }
+    },
+    {
+      "query": "\"2604.09206\" in:readme",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "archive_filter_applied": null,
+            "repositories": []
+          },
+          "isError": false
+        }
+      }
+    }
+  ],
+  "web_queries": [
+    "\"Long-SCOPE\" \"2604.09206\" code github",
+    "\"Long-SCOPE\" code Jiahao Wang",
+    "\"Long-SCOPE\" checkpoint",
+    "\"Long-SCOPE: Fully Sparse\" github code",
+    "\"Long-SCOPE\" \"Jiahao\" repository"
+  ],
+  "conclusion": "No author-verifiable implementation/checkpoint was found in the checked sources. Native reproduction remains incomplete.",
+  "next_gate": [
+    "author-verifiable repository and version",
+    "actual pretrained weights and hashes",
+    "native split/features/frequency/ROI/environment binding",
+    "native predictions and independent metrics"
+  ],
+  "author_contact_sent": false,
+  "model_executed": false,
+  "benchmark_numbers_copied": false,
+  "prior_record": "docs/recover-before-fuse/Long-SCOPE-public-author-asset-observation-20261027.json",
+  "observed_at_UTC": "2026-10-29 02:23:13 UTC"
+}

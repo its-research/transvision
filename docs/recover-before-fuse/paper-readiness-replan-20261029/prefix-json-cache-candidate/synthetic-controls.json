@@ -1,0 +1,243 @@
+{
+  "at": "2026-10-29T11:53:58.462936+08:00",
+  "kind": "synthetic_prefix_JSON_parser_cache_controls",
+  "candidate_sha256": "f07a46fb93b6aea0169a789472b29690a7f5739d514cb8ca6690681bcacef77f",
+  "control_entry_sha256": "b6225550adfb776cb05b8c844df6dfcb1bbc79c9bc415f50022750cf1e0a5ad9",
+  "binding_helper_sha256": "ac4eada813a4c53484531db8321af9abfcfa72ac688a7b6d3628be5e4f49e84e",
+  "synthetic_builder_sha256": "f2a9748172de9f174bd25b373d0016ad05f987a9d2a435c305455aa8435f0b53",
+  "frozen_trajectory_sha256": "37ddf0a7437064d41f6df36a0879eb67b19a430e306c2fb1c8d6e48827c894a9",
+  "frozen_numeric_sha256": "2aecc66e8c6667b8cf3dc1b6b70eda596049d9eab5cfc2a63ab29e9d5298eef5",
+  "frozen_tree_sha256": "24be6bf660cbecadc3102320e18e5b12ff06063b050e4dfc44307d4defeea8a8",
+  "cases": [
+    {
+      "key": "initial-late",
+      "events": 6,
+      "labels": 11,
+      "all_results_exact_except_elapsed": true,
+      "parser_stats": {
+        "hits": 1612,
+        "misses": 9,
+        "bypasses": 0,
+        "evictions": 0,
+        "entries": 9,
+        "key_chars": 48,
+        "max_entries": 8192,
+        "max_key_chars": 1048576,
+        "max_item_chars": 4096
+      }
+    },
+    {
+      "key": "initial-disconnected",
+      "events": 6,
+      "labels": 16,
+      "all_results_exact_except_elapsed": true,
+      "parser_stats": {
+        "hits": 799,
+        "misses": 5,
+        "bypasses": 0,
+        "evictions": 0,
+        "entries": 5,
+        "key_chars": 20,
+        "max_entries": 8192,
+        "max_key_chars": 1048576,
+        "max_item_chars": 4096
+      }
+    },
+    {
+      "key": "initial-merge-archived",
+      "events": 6,
+      "labels": 21,
+      "all_results_exact_except_elapsed": true,
+      "parser_stats": {
+        "hits": 1590,
+        "misses": 7,
+        "bypasses": 0,
+        "evictions": 0,
+        "entries": 7,
+        "key_chars": 36,
+        "max_entries": 8192,
+        "max_key_chars": 1048576,
+        "max_item_chars": 4096
+      }
+    }
+  ],
+  "negative_trajectory_cases": [
+    "archived_prefix_count",
+    "global_cap_count",
+    "missing_candidate",
+    "causal_loss_window",
+    "initial_state_discontinuity"
+  ],
+  "extra_controls": [
+    "flat integer list cached with a fresh mutable result per call",
+    "noninteger and nested values bypass without semantic changes",
+    "invalid JSON exception details exactly preserved",
+    "bytes input and custom decoder hooks bypass",
+    "LRU entry/key/oversize bounds respected",
+    "invalid cache bounds rejected",
+    "changed tree tolerance rejected",
+    "changed frozen tree code rejected",
+    "restoration after exception and original snapshot identity retained",
+    "nested global hook rejected",
+    "cached decoding does not skip repeated tree or digest rejection"
+  ],
+  "large_synthetic_2000_nodes_10_calls": [
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_seconds": 0.39631770900450647,
+        "CPU_seconds": 0.39627799999999996,
+        "digest": "74a47650057846e492891120a00d58dd25194884c5d15e8e7e63ccba649471c4",
+        "mass": [
+          [
+            2000
+          ],
+          [
+            0.0
+          ],
+          0.0,
+          7.105427357601002e-15,
+          0.0
+        ],
+        "parser_stats": null
+      },
+      "candidate": {
+        "wall_seconds": 0.23691933398367837,
+        "CPU_seconds": 0.2369119999999999,
+        "digest": "74a47650057846e492891120a00d58dd25194884c5d15e8e7e63ccba649471c4",
+        "mass": [
+          [
+            2000
+          ],
+          [
+            0.0
+          ],
+          0.0,
+          7.105427357601002e-15,
+          0.0
+        ],
+        "parser_stats": {
+          "hits": 397289,
+          "misses": 2001,
+          "bypasses": 0,
+          "evictions": 0,
+          "entries": 2001,
+          "key_chars": 89635,
+          "max_entries": 8192,
+          "max_key_chars": 1048576,
+          "max_item_chars": 4096
+        }
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_seconds": 0.23803624999709427,
+        "CPU_seconds": 0.23796700000000004,
+        "digest": "74a47650057846e492891120a00d58dd25194884c5d15e8e7e63ccba649471c4",
+        "mass": [
+          [
+            2000
+          ],
+          [
+            0.0
+          ],
+          0.0,
+          7.105427357601002e-15,
+          0.0
+        ],
+        "parser_stats": {
+          "hits": 397289,
+          "misses": 2001,
+          "bypasses": 0,
+          "evictions": 0,
+          "entries": 2001,
+          "key_chars": 89635,
+          "max_entries": 8192,
+          "max_key_chars": 1048576,
+          "max_item_chars": 4096
+        }
+      },
+      "baseline": {
+        "wall_seconds": 0.4091696669929661,
+        "CPU_seconds": 0.4091610000000001,
+        "digest": "74a47650057846e492891120a00d58dd25194884c5d15e8e7e63ccba649471c4",
+        "mass": [
+          [
+            2000
+          ],
+          [
+            0.0
+          ],
+          0.0,
+          7.105427357601002e-15,
+          0.0
+        ],
+        "parser_stats": null
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_seconds": 0.3991661670152098,
+        "CPU_seconds": 0.3991589999999998,
+        "digest": "74a47650057846e492891120a00d58dd25194884c5d15e8e7e63ccba649471c4",
+        "mass": [
+          [
+            2000
+          ],
+          [
+            0.0
+          ],
+          0.0,
+          7.105427357601002e-15,
+          0.0
+        ],
+        "parser_stats": null
+      },
+      "candidate": {
+        "wall_seconds": 0.23078208399238065,
+        "CPU_seconds": 0.2307760000000001,
+        "digest": "74a47650057846e492891120a00d58dd25194884c5d15e8e7e63ccba649471c4",
+        "mass": [
+          [
+            2000
+          ],
+          [
+            0.0
+          ],
+          0.0,
+          7.105427357601002e-15,
+          0.0
+        ],
+        "parser_stats": {
+          "hits": 397289,
+          "misses": 2001,
+          "bypasses": 0,
+          "evictions": 0,
+          "entries": 2001,
+          "key_chars": 89635,
+          "max_entries": 8192,
+          "max_key_chars": 1048576,
+          "max_item_chars": 4096
+        }
+      }
+    }
+  ],
+  "all_full_synthetic_trajectory_results_equal": true,
+  "arithmetic_or_tree_check_skipped": false,
+  "real0010_or_other_real_sequence_run": false,
+  "remote_jobs_modified": false,
+  "full0010_repair_or_wall_limit_pass": false,
+  "formal_resource_benchmark": false,
+  "numerical_scientific_acceptance": false
+}

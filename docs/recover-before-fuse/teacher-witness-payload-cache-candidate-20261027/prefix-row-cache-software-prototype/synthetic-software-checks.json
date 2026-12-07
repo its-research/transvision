@@ -1,0 +1,30 @@
+{
+  "software_checks_passed": 12,
+  "checks": [
+    "exact rows/order preserved on miss and hit: SELECT global_i FROM component_members WHERE component=? ORDER BY local_i",
+    "exact rows/order preserved on miss and hit: SELECT source,frame FROM pc60_observations WHERE i<? ORDER BY i",
+    "exact rows/order preserved on miss and hit: SELECT i,p,w FROM pc60_potentials WHERE i<? ORDER BY i,p",
+    "independent cursor positions and mixed fetch protocol",
+    "closed cursor rejected",
+    "prefix length and component are distinct cache keys",
+    "nondefault row/text factories bypass cache",
+    "unrecognized SQL spelling bypasses cache",
+    "LRU entry and accounted byte bounds",
+    "oversize queries preserve full streamed rows and cursor protocol without caching",
+    "zero bound disables caching",
+    "close clears cache and prohibits further access"
+  ],
+  "prototype_sha256": "c36cd1d8b8224beff88d03dd93b106b865e803aea1b49164c7170ac76fc43def",
+  "only_synthetic_in_memory_SQLite": true,
+  "teacher_oracle_invoked": false,
+  "real_database_or_model_opened": false,
+  "numeric_result_cache": false,
+  "end_to_end_speedup_measured": false,
+  "production_integration_or_execution_authorized": false,
+  "approved_1687784_byte_overlay_changed": false,
+  "remaining": [
+    "Frozen-query source binding and separately SHA-bound entry integration.",
+    "Full real input/output equality and end-to-end timing under separate execution admission.",
+    "Actual repeated-query counts and memory peak; static query repetition alone is not profiling."
+  ]
+}

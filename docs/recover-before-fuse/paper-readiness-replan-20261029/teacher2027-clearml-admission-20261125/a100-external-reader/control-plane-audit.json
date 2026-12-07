@@ -1,0 +1,43 @@
+{
+  "retrieved_utc": "2026-11-25T13:25:24.110986+00:00",
+  "witness": {
+    "reader": "a44f12dfe13f41bfb08f078dcc0279f4",
+    "producer": "286ef5b5691a4d62b845ae459b057375",
+    "bytes": 1024,
+    "sha256": "f1e37f38b8da59eadf23bca3a52a7cdee95438710080fa4ac9a6db4a6eb907e8"
+  },
+  "a100_workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "queues": [
+        "GPU8-A100"
+      ],
+      "tags": [],
+      "task": null
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "queues": [
+        "GPU4-A100"
+      ],
+      "tags": [],
+      "task": "b40ecd54ae024640a8c13eb451573ce0"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "queues": [
+        "GPU4-A100"
+      ],
+      "tags": [],
+      "task": null
+    }
+  ],
+  "a100_or_offline_queue_names": [
+    "GPU4-A100",
+    "GPU8-A100",
+    "GPU4-A100-0-3"
+  ],
+  "recent_a100_network_none_tasks": [],
+  "matched_worker_tasks_examined": 12,
+  "active_teacher": []
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "Failure traceback only; agent configuration excluded",
+  "traceback": [
+    "Traceback (most recent call last):",
+    "  File \"/root/.clearml/venvs-builds/code/preflight_CPU_runtime.py\", line 211, in <module>",
+    "    if __name__=='__main__':main()",
+    "                            ^^^^^^",
+    "  File \"/root/.clearml/venvs-builds/code/preflight_CPU_runtime.py\", line 169, in main",
+    "    manifest=json.loads(small_asset(task.id,'source-manifest',specs['source-manifest']))",
+    "                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/root/.clearml/venvs-builds/code/preflight_CPU_runtime.py\", line 131, in small_asset",
+    "    assert len(value)==expected['bytes'] and digest(value)==expected['sha256']",
+    "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "AssertionError",
+    "Process failed, exit code 1"
+  ]
+}

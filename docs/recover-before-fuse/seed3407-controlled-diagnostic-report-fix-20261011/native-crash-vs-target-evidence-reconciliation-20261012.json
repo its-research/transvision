@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-10-12T01:03:14.894745+00:00",
+  "task_id": "d362834feba74ed3956dfe22c821f56a",
+  "receipt_failure": {
+    "message": "process 2 terminated with signal SIGSEGV",
+    "traceback": "Traceback (most recent call last):\n  File \"/root/.clearml/venvs-builds/code/bootstrap.py\", line 120, in main\n    torch.multiprocessing.spawn(work,args=(str(base),plan),nprocs=plan['world_size'],join=True)\n  File \"/usr/local/lib/python3.12/dist-packages/torch/multiprocessing/spawn.py\", line 340, in spawn\n    return start_processes(fn, args, nprocs, join, daemon, start_method=\"spawn\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/torch/multiprocessing/spawn.py\", line 296, in start_processes\n    while not context.join():\n              ^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/torch/multiprocessing/spawn.py\", line 196, in join\n    raise ProcessExitedException(\ntorch.multiprocessing.spawn.ProcessExitedException: process 2 terminated with signal SIGSEGV\n",
+    "type": "ProcessExitedException"
+  },
+  "last_logged_event": {
+    "kind": "rbf_event_diagnostic_v1",
+    "phase": "event_begin",
+    "pid": 624,
+    "sequence_id": "0002",
+    "event_index": 90,
+    "event_id": "original-paired-train-v1:0002:000506",
+    "frame_id": "000506",
+    "deliveries": 2
+  },
+  "rank0_original_target_finished": false,
+  "complete_rank_prefixes": [
+    {
+      "rank": 1,
+      "events": 104
+    }
+  ],
+  "evidence_sha256": {
+    "failed-receipt-verified.json": "b97b6c794dc4b8b6e303ae4bcb3e625d4a74e4e9d855270a8bdded183a312af0",
+    "failed-receipt-readback.json": "8747fe8a96d4655badbf1b9921ca8beb7ccf36bc13decddea42c933370b12b0c",
+    "live-target-observation-20261011T0430.json": "74f2079c94c4472713665f2aef76abb26b2dca5a2cd27e211fc96bb2cb0359e2",
+    "failed-terminal-log.json": "50aa74a1190f974b41489999374200543593dc70dda82fa4f428bfb7b785013e",
+    "failed-rank2-archive-inspection.json": "ac4c8be8771572f0c21a2512837fdf590d1c0459bad4e1b21754c5c899b88185"
+  },
+  "interpretation": [
+    "Report assertion repair did not eliminate native SIGSEGV in this run.",
+    "Crashing rank2 last begin event90 frame000506 is different from original3407 rank0 event103 frame000116 and original1337 rank2 event94 frame000510. Do not identify these as the same failing event.",
+    "Rank1 completed104 events; that does not imply four-rank diagnostic completion.",
+    "Truncated stack lacks line number; no root cause, OOM or faulthandler defect proven."
+  ],
+  "full_scientific_acceptance": false,
+  "automatic_retry_allowed": false
+}

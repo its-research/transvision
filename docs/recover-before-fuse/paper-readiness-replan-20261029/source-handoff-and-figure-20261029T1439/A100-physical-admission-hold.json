@@ -1,0 +1,76 @@
+{
+  "at": "2026-10-29T14:35:07.808454+08:00",
+  "live_evidence": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/live-20261029T143507.json",
+    "bytes": 321757,
+    "sha256": "af0ecb6a017fee1b69b4423413a400ecf01274bc0042923e55462b88036300a0"
+  },
+  "workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": {
+        "id": "f445ea5c48594506ad227cc34ed8e37d",
+        "last_iteration": 26,
+        "name": "train_13cls_yolo26n-pose-4kpts_roadnetv8_pano960_20261028-ip",
+        "running_time": 84320000
+      },
+      "last_activity_time": "2026-10-29T06:35:52.218282+00:00",
+      "queues": [
+        {
+          "id": "b4848a934ecc4aa6b48a80e6fc8ec602",
+          "name": "GPU8-A100",
+          "next_task": {
+            "id": "fdd46a65496440d592918546c23cd2c3",
+            "name": "ebike-fisheye-det-960-non-matmul-20261027"
+          },
+          "num_tasks": 1
+        }
+      ],
+      "register_time": "2026-10-20T02:07:46.009282+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": null,
+      "last_activity_time": "2026-10-29T06:35:52.965929+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "register_time": "2026-10-20T05:05:07.042822+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "92a82e0782c1499987fb9e9fcbbea248",
+        "last_iteration": 42,
+        "name": "vehiclekptdet-640-20261027-4kpt-alldata-v5-L",
+        "running_time": 172532000
+      },
+      "last_activity_time": "2026-10-29T06:35:50.559404+00:00",
+      "queues": [
+        {
+          "id": "9350f33af13a448da8339eb7bea52fdf",
+          "name": "GPU4-A100",
+          "num_tasks": 0
+        }
+      ],
+      "register_time": "2026-10-20T05:05:17.940674+00:00"
+    }
+  ],
+  "occupied_physical_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "mainforest_dispatch_performed": false,
+  "empty_worker_does_not_override_eight_gpu_intersection": true,
+  "next": "Wait for disjoint A100 four physical GPUs; then repeat original input, CPU/RAM/disk/CUDA admission."
+}

@@ -1,0 +1,34 @@
+{
+  "actual_child_returncode": 1,
+  "command": [
+    "/usr/bin/python3.12",
+    "/clearml_agent_cache/rbf1337-four-card-synthetic-b2d6cd00dfb34e879e806105220d8f69/controls/restrict_numerical_child.py",
+    "--writable",
+    "/clearml_agent_cache/rbf1337-four-card-synthetic-b2d6cd00dfb34e879e806105220d8f69/attempt-once/output",
+    "--writable",
+    "/dev/shm",
+    "--",
+    "/usr/bin/python3.12",
+    "/clearml_agent_cache/rbf1337-four-card-synthetic-b2d6cd00dfb34e879e806105220d8f69/controls/probe_child_restrictions.py",
+    "child",
+    "--root",
+    "/clearml_agent_cache/rbf1337-four-card-synthetic-b2d6cd00dfb34e879e806105220d8f69/attempt-once"
+  ],
+  "helper_SHA256": "52ca1b43018141e084d56a2f9508f7e9ef23c7b0c9947492c5a3539aa349edd1",
+  "probe_SHA256": "32be8a51e368b662c20449915a1a1fe353139feff66f585919ba3ae73f668107",
+  "input_SHA_before": {
+    "/clearml_agent_cache/rbf1337-four-card-synthetic-b2d6cd00dfb34e879e806105220d8f69/attempt-once/inputs/root-owned.txt": "320202218f7c843c6e9f9559f7232be20f84853dc0503b6ac1469fc7ae5d1a6f",
+    "/clearml_agent_cache/rbf1337-four-card-synthetic-b2d6cd00dfb34e879e806105220d8f69/attempt-once/inputs/permissive.txt": "baf5f0634d0e183de92c8b691c9a174d6c16d03367c9b19f7157087215f4a803"
+  },
+  "input_SHA_after": {
+    "/clearml_agent_cache/rbf1337-four-card-synthetic-b2d6cd00dfb34e879e806105220d8f69/attempt-once/inputs/root-owned.txt": "320202218f7c843c6e9f9559f7232be20f84853dc0503b6ac1469fc7ae5d1a6f",
+    "/clearml_agent_cache/rbf1337-four-card-synthetic-b2d6cd00dfb34e879e806105220d8f69/attempt-once/inputs/permissive.txt": "baf5f0634d0e183de92c8b691c9a174d6c16d03367c9b19f7157087215f4a803"
+  },
+  "baseline_IPv4_IPv6_socket_creation_passed": true,
+  "synthetic_fixtures_only": true,
+  "no_teacher_data_opened": true,
+  "no_extra_container_privileges": true,
+  "numerical_oracle_called": false,
+  "actual_teacher_namespace_qualified": false,
+  "real_sequence_admitted": false
+}

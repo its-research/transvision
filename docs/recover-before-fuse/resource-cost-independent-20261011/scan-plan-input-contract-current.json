@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-10-11T07:21:15.467883+00:00",
+  "source": "/Users/lbin/transvision/tools/event_track_v2x/scan_paper_resources.py",
+  "source_sha256": "9298db0dc73d6e91c8b2386329b6b6465e059d58ef194e80d2fb5b8ef6b6fe68",
+  "declared_grid_sha256": "c81a22812f9feaf3bbb125d23970f84054941825e6f35cf6ffcb9bc1c7e7391e",
+  "actual_plan_requirements": {
+    "selection_split": "train",
+    "fixture": false,
+    "seeds": [
+      1337,
+      2027,
+      3407
+    ],
+    "sha_bound_assets": [
+      "cache_manifest",
+      "schedule",
+      "gt_manifest",
+      "environment_lock"
+    ],
+    "objective_allowed": [
+      "HOTA",
+      "IDF1",
+      "AMOTA",
+      "AMOTP"
+    ],
+    "positive_predeclared_constraints_required": true,
+    "non_geometry_identity_checkpoints": "matching checkpoint.json for each of three seeds",
+    "learned_priority_checkpoints": "matching per-configuration and seed checkpoint.json"
+  },
+  "declared_grid_missing_executable_bindings": [
+    "protocol",
+    "cache_manifest",
+    "schedule",
+    "gt_manifest",
+    "environment_lock",
+    "objective",
+    "constraints",
+    "per-seed checkpoints"
+  ],
+  "next_required_action": "Bind qualified full train inputs and applicable checkpoints, explicitly use contractual HOTA objective, and resolve positive resource ceilings before executable scan planning.",
+  "repeats_required_per_configuration": 3,
+  "experiments_started": false,
+  "formal_I_accepted": false,
+  "objective_contract": {
+    "primary_metric": "HOTA",
+    "source": "/Users/lbin/thesis/tracking/recover-before-fuse/experiments.md",
+    "sha256": "16236bc58ef4008668f89e9930d1789d22f4c7ce3afdc863e59588cd2707abcd",
+    "lines": [
+      182,
+      183,
+      184
+    ],
+    "scope": "SPD car and V2V merged-vehicle primary metric; train scan objective binding must be explicit before execution"
+  },
+  "resource_ceiling_search": {
+    "scope": [
+      "configs",
+      "docs",
+      "tools JSON objective fields",
+      "experiments.md",
+      "paper-resource-scan.md"
+    ],
+    "qualified_numeric_constraint_binding_found": false,
+    "not_global_absence_proof": true,
+    "interface_document_sha256": "c06b0aa4c2847086648eb9e1046400268e188f3fc60899214267540e1231b2ee",
+    "no_observed_result_used_to_choose_ceiling": true
+  },
+  "resource_ceiling_user_reply": {
+    "received_at": "2026-10-11T07:28:13.321869+00:00",
+    "reply": "我也不清楚",
+    "numeric_ceiling_authorized": false
+  },
+  "execution_strategy": "Measure all predeclared fixed configurations under qualified isolated resource contracts and retain full cost curves; do not freeze a constrained optimum until deployment constraints are explicitly justified. No arbitrary latency limit or unlimited-resource authorization inferred."
+}

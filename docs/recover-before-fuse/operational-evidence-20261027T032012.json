@@ -1,0 +1,118 @@
+{
+  "at": "2026-10-27T03:20:10.483384+08:00",
+  "read_only": true,
+  "remote": {
+    "V2V_unit4": {
+      "id": "8e05134bd9fa4b3a88b6e0217b803be2",
+      "status": "in_progress",
+      "worker": "ubuntu26-2:gpu0,1,2,3,4,5,6,7",
+      "artifacts": [
+        "complete-unit-resource",
+        "nominal-original-path-readback",
+        "original-row-device-0",
+        "original-row-device-1",
+        "original-row-device-2",
+        "original-row-device-3",
+        "runtime-admission-result"
+      ],
+      "progress": [
+        {
+          "phase": "complete_original_sequence_running",
+          "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_1",
+          "wall_seconds": 5191.22803302668,
+          "process_CPU_seconds": 5191.15,
+          "output_bytes": 376146423
+        }
+      ]
+    },
+    "teacher3407_numeric": {
+      "id": "cf529ba944c04448bb371e1b45a98a7c",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "artifacts": [
+        "resource-admission"
+      ],
+      "progress": [
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0000",
+          "wall_seconds": 18600.200053898152,
+          "CPU_seconds": 18599.09
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0001",
+          "wall_seconds": 18600.347430252936,
+          "CPU_seconds": 18597.809999999998
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0004",
+          "wall_seconds": 18600.192858933005,
+          "CPU_seconds": 18597.43
+        },
+        {
+          "phase": "sequence_independent_running",
+          "sequence": "0002",
+          "wall_seconds": 18540.201255511958,
+          "CPU_seconds": 18538.48
+        }
+      ]
+    }
+  },
+  "local_unit3": {
+    "existing_session_id": 42915,
+    "state_process": [
+      {
+        "pid": "66103",
+        "ppid": "63479",
+        "elapsed": "01:36:57",
+        "CPU_time": "475:04.74",
+        "CPU_percent": "99.0"
+      }
+    ],
+    "last_state_progress": {
+      "kind": "fresh_state",
+      "progress": {
+        "sequence": "testoutput_CAV_data_2022-03-17-10-50-46_0",
+        "component": 278,
+        "states": 143527,
+        "events": 0,
+        "predictions": 0,
+        "max_abs_error": 1.0545342377099587e-11
+      }
+    },
+    "state_report_exists": false,
+    "six_checks_summary_exists": false,
+    "log_only_is_not_liveness": true
+  },
+  "query_cache_full_unit0_control": {
+    "existing_session_id": 83508,
+    "process": [
+      {
+        "pid": "13219",
+        "ppid": "13211",
+        "elapsed": "27:17",
+        "CPU_time": "26:35.36",
+        "CPU_percent": "99.1",
+        "RSS_KiB": "909632"
+      }
+    ],
+    "last_log_record": {
+      "phase": "full_candidate_state_control",
+      "progress": {
+        "sequence": "testoutput_CAV_data_2022-03-15-09-54-40_0",
+        "component": 441,
+        "states": 270457,
+        "events": 0,
+        "predictions": 0,
+        "max_abs_error": 6.6631145045903395e-12
+      }
+    },
+    "result_exists": false,
+    "original_checker_replaced": false,
+    "scope": "full340873-state147-event control, not full81 acceptance"
+  },
+  "memory_pressure": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 57%",
+  "swap_usage": "vm.swapusage: total = 2048.00M  used = 886.69M  free = 1161.31M  (encrypted)"
+}

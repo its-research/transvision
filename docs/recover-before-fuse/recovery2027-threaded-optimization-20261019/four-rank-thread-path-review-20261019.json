@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-10-19T09:09:28.457726+00:00",
+  "bootstrap_sha256": "2970c568fe6528c2981c1fbb65e438c75cc5403c141069730a39735dabf6528d",
+  "source_sha256": {
+    "threaded_action_adapter.py": "7af2355210d3152a0dd7c787015739a45a26939ef5282a98ebd8f9df4befed1b",
+    "threaded_factors.py": "1fa3489bf51c591c43367eeb183a27bf9fb2b0ee05404e99d764ebb2b54fb2ed",
+    "restricted_children.cpp": "8ea57274e35c7874a9988830d4adde74ad78575f8c46249149f973dbee94f7e2"
+  },
+  "configured_thread_path": [
+    "plan.threaded_optimization.threads_per_rank[rank]",
+    "RBF_THREADED_ACTION_THREADS",
+    "wrap_action_factors",
+    "ThreadedRestrictedFactors.threads",
+    "restricted_children threads argument",
+    "min(threads, candidate_parent_count) native workers"
+  ],
+  "frozen_torch_numerical_threads": 1,
+  "machine_CPU_or_RAM_cap_added": false,
+  "production_threads_selected": false,
+  "findings": [
+    "Each rank receives its own explicit count; no automatic os.cpu_count fanout",
+    "Native worker count includes caller; workers-1 additional threads are created and joined per children call",
+    "Python prefix/root setup and search heap remain serial; enabling native threads cannot parallelize all replay work",
+    "Configured thread counts alone do not prove actual worker utilization or absence of host contention",
+    "max_native_workers is tracked on each wrapper but not propagated into the formal bootstrap rank receipt"
+  ],
+  "required_before_thread_selection": [
+    "Completed full paired output verification",
+    "Real terminal hotspot timing with setup and total wall/CPU included, not inner native call alone",
+    "Fresh ClearML physical GPU and CPU/resource observation before four-rank launch",
+    "Compare total configured concurrent rank workers with observed CPU availability and other active jobs; no arbitrary hard cap"
+  ],
+  "consequence": "Keep production thread counts unset until evidence is available. Existing validation tasks and source identities unchanged.",
+  "full_replay_speedup_qualified": false,
+  "formal_restart_submitted": false
+}

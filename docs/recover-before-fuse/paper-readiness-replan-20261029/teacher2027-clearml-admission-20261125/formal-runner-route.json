@@ -1,0 +1,203 @@
+{
+  "audit_at_utc": "2026-11-25T04:14:53.933141+00:00",
+  "scope": "Read-only local source/history analysis; no host network, SSH, dispatch, numerical execution or retry. Historical source identities recovered byte-exactly, not proof of present remote filesystem state.",
+  "formal_runner": {
+    "remote_preparation_root": "/home/lbin/rbf-teacher2027-early-seal-shard-preparation-20261111",
+    "path": "/home/lbin/rbf-teacher2027-early-seal-shard-preparation-20261111/run_final_native_sequence_acceptance_prepared.py",
+    "bytes": 6550,
+    "sha256": "f0820b81675f7b029bd98f5cc42e393eebb0b6a717839281a25bd1819679752b",
+    "registered_package_member": "runner/run_final_native_sequence_acceptance_prepared.py",
+    "sequence_scheduling": "Serial sorted(groups); 4 is source rank ownership via sorted sequence index modulo4, not four parallel numerical processes.",
+    "schema": "Actual teacher2027 native receipts and original frozen collector/acceptor; no teacher1337 substitution.",
+    "scope_counts": {
+      "sequences": 46,
+      "events": 7445,
+      "factor_rows": 225177
+    },
+    "tolerances": {
+      "semantic_ATOL_RTOL": 1e-08,
+      "factor_ATOL_RTOL": 0.0001
+    },
+    "recipe_sha256": "c0fa98c8f4ddeaf9581cbc5404ad6422335136331999ee0e856b3ec8621e77d9",
+    "collector_sha256": "6186a90746ee0439a7a4815fa0747fc7b322b607b8bc9bd990045fb542f0ec98",
+    "acceptor_sha256": "12157ddf3ee7abb5d6f2f66843cbc431a5eabb267dbc276fd28ef76cab95bb67"
+  },
+  "registered_inputs": {
+    "task": "98b1b028defb433a947781c9b0b0c59f",
+    "artifact": "teacher2027-final-oracle-inputs",
+    "bytes": 3053823815,
+    "sha256": "3d4cbe7700a13f18767ec7f7964d1d3bb1fdc46c15872a4c042d6bfa1fd6ee48",
+    "payload_members": 32748,
+    "total_members": 32749,
+    "member_manifest_sha256": "cb598a9f7c6216063ca4173fe778e8967bd7d2156ca3a77fe609e2d4b61d6c6a",
+    "paths": [
+      "oracle-namespace/",
+      "runner/",
+      "inputs/"
+    ],
+    "contains_formal_runner_and_two_helpers": true,
+    "later_admission_and_completed_report_checker_in_package": false,
+    "note": "Package frozen 2026-11-14; admission/checker prepared 2026-11-15. Receiver verifies exact entire archive, safe regular member paths, all member sizes/hashes and archive again."
+  },
+  "native_input_contract": {
+    "producer_task": "ee2b5167a542488e91292b7c68c47b8c",
+    "worker_native_root": "/clearml_agent_cache/rbf-teacher2027-production-ee2b5167a542488e91292b7c68c47b8c",
+    "members": 322,
+    "sequences": 46,
+    "members_per_sequence": [
+      "audit.jsonl",
+      "plan.json",
+      "predictions.jsonl",
+      "receipt.json",
+      "resources.json",
+      "sequence-0.sqlite",
+      "timings.json"
+    ],
+    "rank_counts": [
+      12,
+      12,
+      11,
+      11
+    ],
+    "readonly_admission_inventory": "/home/lbin/rbf-teacher2027-early-seal-shard-preparation-20261111/final-acceptance-reference-inputs-once/native-readonly-admission-preparation-20261115/inventory.json",
+    "inventory_bytes": 8129,
+    "inventory_sha256": "32bfc6b1b8774204a687501b0a82a2e6a9ff2c6252f465de5688b36d15fd1797",
+    "readonly_admission": "Dedicated ro XFS mount, source and canonical native tree same device/inodes, no symlinks, exact7-member directories, 322 O_RDONLY/O_NOFOLLOW/O_NONBLOCK opens, exact sizes; cache separate writable XFS. Does not SHA large payload in this resource gate.",
+    "formal_runtime_source_check": "Before each sequence read full7-file SHA and compare pre/post dev,ino,size,mtime_ns,ctime_ns; assert complete final readback and all46 coverage.",
+    "readback_root": "/home/lbin/rbf-teacher2027-early-seal-shard-preparation-20261111/final-rank-readback-ee2b5167a542488e91292b7c68c47b8c",
+    "readback_files_sha256": {
+      "summary.json": "27011e0ba9404485d2c8d99a5a0b7945a0be4c5d0a83275997c3b17d21b96e61",
+      "receipt.json": "9c33cb5c4127e1a9a949c90696c4d456df3c360708528a3b28500f001157e046",
+      "exclusive-source-manifest.json": "ed8154589c23498ec4b40a7084444c80d7330f0f3e080db93f4906b93cb0a337",
+      "registered.json": "a44f5d33889a0443eddc155fdefc5976e318123ca5b1f22678840a40afeb65cb",
+      "replay-rank0.json": "0fe7d3d3bb73fe77c2fb5a73ef19d08f4800a83921d8a1049630996dceef485c",
+      "replay-rank1.json": "f6d7e68c2de2a4c5cfeed50a35512702e0f6dfc96311fe7eb5b9b21965c659d8",
+      "replay-rank2.json": "85b5459f4d158081abf89fac9b4d64aa9bbc46ba4bcac3e705ce85837d133e3b",
+      "replay-rank3.json": "c4460943177693ef4409a9f9531349ca916f643a286b5ee2eeb7b8255a210f28"
+    },
+    "current_small_readback_manifests_locally_available": false
+  },
+  "capacity": {
+    "native_source_bytes_already_on_A100": 651453698617,
+    "assembled_database_bytes": 602174676992,
+    "assembled_audit_prediction_bytes": 49276262081,
+    "required_assembly_output_bytes": 651450939073,
+    "package_bytes": 3053823815,
+    "expanded_input_bytes": 3199895655,
+    "same_host_additional_floor_bytes": 657704658543,
+    "reserve_bytes": "positive explicit bound required; no fixed historical reserve was committed in recovered checker",
+    "formula": "651450939073 + 3053823815 + 3199895655 + reserve_bytes",
+    "separate_host_unpacked_native_plus_assembly_bytes": 1302904637690,
+    "compressed_rank_archives_bytes": 557903663324,
+    "notes": [
+      "Same-host route requires retained native input tree already present.",
+      "Separate-host route additionally needs native source and compressed archives if retained; cannot reuse657.70GB figure.",
+      "Frozen output retains every assembled database and both streams; metadata/report/inode/failure allowances belong in reserve.",
+      "Current free space/resource admission not established by historical bytes."
+    ]
+  },
+  "known_failed_probe": {
+    "sequence": "0010",
+    "time": "2026-11-14T20:17:11+08:00",
+    "exit_code": 139,
+    "signal": "SIGSEGV (11)",
+    "image_sha256": "e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "python_build_id": "947293c63a6947244e5917909de136125fe62b01",
+    "last_action_log": "independent_full_legal_action_search completed_events100 total_events124",
+    "last_fresh_state_log": {
+      "states": 9857,
+      "component": 52,
+      "max_abs_error": 8.079453772680267e-12
+    },
+    "native_symbol": "_PyDict_GetItemStringWithError at0x576906",
+    "root_cause_proven": false,
+    "successful_replacement_evidence_found_in_bounded_history": false,
+    "failure_root": "/home/lbin/rbf-teacher2027-early-seal-shard-preparation-20261111/final-acceptance-reference-inputs-once/0010-frozen-semantic-attempt",
+    "prepared_diagnostic": {
+      "path": "/home/lbin/rbf-teacher2027-early-seal-shard-preparation-20261111/run_0010_action_crash_diagnostic_prepared.py",
+      "bytes": 6937,
+      "sha256": "0f1b99cd43b86778833dde01c795091245b569e9979298ce06cf8ad505aafc12",
+      "launched_in_recovered_record": false
+    },
+    "boundary": "Do not treat metadata/import/schema controls or100/124 as successful numeric admission; preserve failure and do not automatically retry."
+  },
+  "post_run_contract": {
+    "checker": "verify_completed_acceptance.py",
+    "source_sha256": "61f5cd19f71a225c6c8e54ca51874f41b3354d1fc1c07285d8a25f237045c047",
+    "requirements": [
+      "exact46 report filenames and summary membership",
+      "all report hashes",
+      "producer/task/recipe/manifest/readback bindings",
+      "46x all6 original independent stages:structure,causal,fresh_state,action,runtime_raw_cache203_context,targets",
+      "all6 target reconstruction flags true",
+      "capacity-undecided never counted optimal",
+      "7445 events,225177 factors and matching positive labels",
+      "main prerequisite acceptance/byte-evidence/publication bindings"
+    ]
+  },
+  "comparison_preparation_boundary": "2026-11-10 concurrency-preparation/frozen-integration is a separate4-vs8 performance comparator. launch_admitted=false there is not itself the formal46 runner contract. No1337/0087 schema proxy, rank%4 performance-adapter qualification or speedup can be inferred.",
+  "recovered_sources": [
+    {
+      "name": "run_final_native_sequence_acceptance_prepared.py",
+      "bytes": 6550,
+      "sha256": "f0820b81675f7b029bd98f5cc42e393eebb0b6a717839281a25bd1819679752b",
+      "matches_recorded_source": true,
+      "history_timestamp": "2026-11-15T03:10:17.342Z",
+      "history_excerpt_index": 68,
+      "executed": false
+    },
+    {
+      "name": "verify_native_against_final_readback.py",
+      "bytes": 2604,
+      "sha256": "d7cb833bd0c031f93aeb1aa147dbe69315cec90ca03124de5923b8339bd3aea0",
+      "matches_recorded_source": true,
+      "history_timestamp": "2026-11-15T03:10:36.574Z",
+      "history_excerpt_index": 73,
+      "executed": false
+    },
+    {
+      "name": "single_sequence_stage_helper_reused_oracle.py",
+      "bytes": 2768,
+      "sha256": "da3dfc4b9426a0fb052ded76b8f05e067df21066975330d211d997f16b2c18dd",
+      "matches_recorded_source": true,
+      "history_timestamp": "2026-11-15T03:10:50.137Z",
+      "history_excerpt_index": 74,
+      "executed": false
+    },
+    {
+      "name": "check_native_readonly_admission.py",
+      "bytes": 4232,
+      "sha256": "82af6a39bf5ee058494d879119e46d9dcb77f04dc3be522ac880ffedd7423dbd",
+      "matches_recorded_source": true,
+      "history_timestamp": "2026-11-15T08:00:45.221Z",
+      "history_excerpt_index": 80,
+      "executed": false
+    },
+    {
+      "name": "verify_completed_acceptance.py",
+      "bytes": 5829,
+      "sha256": "61f5cd19f71a225c6c8e54ca51874f41b3354d1fc1c07285d8a25f237045c047",
+      "matches_recorded_source": true,
+      "history_timestamp": "2026-11-15T08:04:54.054Z",
+      "history_excerpt_index": 87,
+      "executed": false
+    },
+    {
+      "name": "receive_final_oracle_package_prepared.py",
+      "bytes": 3164,
+      "sha256": "d58194c781d28a4343cf0056e3e4c08ac51418742621005860d8ea65500a7307",
+      "matches_recorded_source": true,
+      "history_timestamp": "2026-11-14T12:13:03.977Z",
+      "history_excerpt_index": 32,
+      "executed": false
+    }
+  ],
+  "next_execution_route": [
+    "Refresh ClearML idle4-card worker and physical-overlap/queue conditions.",
+    "Via ClearML only, fetch pinned registered oracle package and exact current source manifests/hand-off; verify receiver and current package identity.",
+    "Run bounded native readonly/XFS/capacity/CPU/GPU admission with original322-file inventory, preserving original tree.",
+    "Resolve and evidence the known0010 SIGSEGV boundary before representing readiness; preserve original numerical contract, no automatic retry.",
+    "Execute original formal runner with pinned plan/readback/source+all46 scope after gates; collect external exit status and reports.",
+    "Run complete report verifier and independent full report readback before full teacher acceptance/priority admission."
+  ]
+}

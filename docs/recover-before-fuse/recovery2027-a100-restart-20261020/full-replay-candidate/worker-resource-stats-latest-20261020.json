@@ -1,0 +1,160 @@
+{
+  "checked_at": "2026-10-20T13:43:42.731862+00:00",
+  "request": {
+    "worker_ids": [
+      "10.100.34.18-A100:gpu4,5,6,7"
+    ],
+    "from_date": 1792503522.442177,
+    "to_date": 1792503822.442177,
+    "interval": 60,
+    "items": [
+      {
+        "key": "cpu_usage",
+        "category": "avg"
+      },
+      {
+        "key": "gpu_usage",
+        "category": "avg"
+      },
+      {
+        "key": "gpu_memory_used",
+        "category": "avg"
+      },
+      {
+        "key": "memory_free",
+        "category": "avg"
+      },
+      {
+        "key": "disk_free_home",
+        "category": "avg"
+      }
+    ],
+    "split_by_variant": true
+  },
+  "data": {
+    "workers": [
+      {
+        "metrics": [
+          {
+            "metric": "cpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "dates": [
+                  1792503480000,
+                  1792503540000,
+                  1792503600000,
+                  1792503660000,
+                  1792503720000
+                ],
+                "resource_series": [],
+                "values": [
+                  3.3940000534057617,
+                  3.1334999799728394,
+                  3.2644999027252197,
+                  3.162999987602234,
+                  3.2554999589920044
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "gpu_usage",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "dates": [
+                  1792503480000,
+                  1792503540000,
+                  1792503600000,
+                  1792503660000,
+                  1792503720000
+                ],
+                "resource_series": [],
+                "values": [
+                  0.19750000163912773,
+                  0.08337500039488077,
+                  0.1366250030696392,
+                  0.16687500290572643,
+                  0.13812500145286322
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "gpu_memory_used",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "dates": [
+                  1792503480000,
+                  1792503540000,
+                  1792503600000,
+                  1792503660000,
+                  1792503720000
+                ],
+                "resource_series": [],
+                "values": [
+                  918.5,
+                  918.5,
+                  918.5,
+                  918.5,
+                  918.5
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "memory_free",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "dates": [
+                  1792503480000,
+                  1792503540000,
+                  1792503600000,
+                  1792503660000,
+                  1792503720000
+                ],
+                "resource_series": [],
+                "values": [
+                  232707.21875,
+                  232714.8203125,
+                  232716.765625,
+                  232714.28125,
+                  232692.3359375
+                ]
+              }
+            ]
+          },
+          {
+            "metric": "disk_free_home",
+            "stats": [
+              {
+                "aggregation": "avg",
+                "dates": [
+                  1792503480000,
+                  1792503540000,
+                  1792503600000,
+                  1792503660000,
+                  1792503720000
+                ],
+                "resource_series": [],
+                "values": [
+                  72.5,
+                  72.5,
+                  72.5,
+                  72.40550231933594,
+                  72.4000015258789
+                ]
+              }
+            ]
+          }
+        ],
+        "worker": "10.100.34.18-A100:gpu4,5,6,7"
+      }
+    ]
+  },
+  "scope": "agent-reported worker aggregates; not per-task thread CPU, GPU compute-process UUID evidence or isolated performance",
+  "remote_tasks_modified": false
+}

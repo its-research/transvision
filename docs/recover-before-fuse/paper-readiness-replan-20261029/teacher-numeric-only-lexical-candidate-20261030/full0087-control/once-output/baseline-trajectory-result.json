@@ -1,0 +1,129 @@
+{
+  "at": "2026-10-30T10:42:15.994839+08:00",
+  "started_at": "2026-10-30T10:34:03.825215+08:00",
+  "mode": "baseline",
+  "phase": "trajectory",
+  "wall_seconds": 492.0650603750255,
+  "CPU_seconds": 356.33305700000005,
+  "events": 20,
+  "labels": 17307,
+  "frozen_result": {
+    "kind": "rbf_independent_exclusive_teacher_search_trajectory_checks_v1_compact_storage_v2",
+    "database_sha256": "6fa8f386718155f26b7f5e1605633bd9f62cd7cd851285bbdc90830921ec04f9",
+    "events": 20,
+    "observations": 442,
+    "labels": 17307,
+    "actual_selected_operations": 2247,
+    "actual_selected_charged_steps": 4821,
+    "merge_events": 6,
+    "maximum_archived_components": 40,
+    "zero_loss_scope_component_events": 0,
+    "max_abs_error": 1.7763568394002505e-15,
+    "all_initial_live_states_and_archived_prefix_counts_reconstructed": true,
+    "all_raw_parent_component_partitions_and_causal_loss_windows_reconstructed": true,
+    "all_candidate_sets_proposal_orders_and_selected_state_transitions_reconstructed": true,
+    "all_raw_probe_root_support_and_exclusive_mass_verified": true,
+    "all_18_features_and_signed_targets_independently_recomputed": true,
+    "all_probe_operations_and_charged_steps_reconstructed": true,
+    "actual_dataset_and_full_causal_trajectory_accepted": false,
+    "full_real_teacher_target_admission": false,
+    "learned_Stage2_complete": false,
+    "paper_performance_complete": false,
+    "formal_interval_certificate": false,
+    "atol": 1e-08,
+    "rtol": 1e-08,
+    "elapsed_seconds": 491.94717891700566
+  },
+  "structural": {
+    "proof": {
+      "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+      "generated_method_source_sha256": "de37abc05b889d1564c18d4f3a1dcfa8125059271604cf382b992bccb33e3c2b",
+      "repeated_ancestor_parse_sites": 2,
+      "current_parse_sites": 1,
+      "added_per_tree_parse_map": 1,
+      "reverse_transform_full_AST_equals_original": true,
+      "original_assert_count": 12,
+      "candidate_assert_count": 12,
+      "all_numeric_expressions_and_traversal_statements_unchanged": true
+    },
+    "lexical_proof": {
+      "original_method_source_sha256": "63c0e5e9dfe899634d9076b2515ecb7587e55e497e6b3c43c1373f453df473f8",
+      "reverse_transform_full_AST_equals_original": true,
+      "original_assert_count": 12,
+      "candidate_assert_count": 12,
+      "original_globals_mutated": false,
+      "per_tree_checks_skipped": false,
+      "numeric_results_cached": false
+    },
+    "trees": {
+      "tree_verifications_started": 37499,
+      "tree_verifications_completed": 37499,
+      "prefix_rows": 16368436
+    },
+    "lexical_cache_enabled": false,
+    "phase": "trajectory",
+    "lexical_cache_stats": null
+  },
+  "timings": {
+    "canonical": {
+      "calls": 69969,
+      "inclusive_wall_seconds": 19.678446293924935,
+      "inclusive_CPU_seconds": 18.036678999991352
+    },
+    "legacy_payload": {
+      "calls": 69527,
+      "inclusive_wall_seconds": 115.62525148398709,
+      "inclusive_CPU_seconds": 15.19445299999586
+    },
+    "root_verify": {
+      "calls": 37499,
+      "inclusive_wall_seconds": 132.25774124113377,
+      "inclusive_CPU_seconds": 120.79772000000207
+    },
+    "snapshot": {
+      "calls": 37499,
+      "inclusive_wall_seconds": 156.76791765086818,
+      "inclusive_CPU_seconds": 143.20735199999964
+    },
+    "decision": {
+      "calls": 34614,
+      "inclusive_wall_seconds": 49.43740174558479,
+      "inclusive_CPU_seconds": 45.15174999999445
+    },
+    "operation_result": {
+      "calls": 17307,
+      "inclusive_wall_seconds": 25.440636889310554,
+      "inclusive_CPU_seconds": 23.149199000000948
+    }
+  },
+  "timing_rows_are_inclusive_and_must_not_be_added": true,
+  "per_label_digest_bytes": 553824,
+  "per_label_digest_sha256": "5a262244ab15777837f906d803b0d5e0c3f7b402a4c2c170f0eac01c12693a96",
+  "historical_summary_comparison": {
+    "differing_fields": {
+      "elapsed_seconds": {
+        "actual": 491.94717891700566,
+        "historical": 568.7136185999989
+      },
+      "max_abs_error": {
+        "actual": 1.7763568394002505e-15,
+        "historical": 2.0816681711721685e-16
+      }
+    },
+    "exact_non_diagnostic_summary_equal": true,
+    "diagnostic_fields_not_extra_acceptance_thresholds": [
+      "elapsed_seconds",
+      "max_abs_error"
+    ],
+    "per_value_ATOL_RTOL": [
+      1e-08,
+      1e-08
+    ],
+    "frozen_verifier_must_return_before_this_check": true,
+    "same_host_candidate_must_still_match_all_baseline_fields_except_elapsed": true
+  },
+  "complete_frozen_nondiagnostic_summary_matches_qualified_reference": true,
+  "all_label_results_byte_equal_to_paired_baseline": false,
+  "full46_qualified": false,
+  "running_tasks_modified": false
+}

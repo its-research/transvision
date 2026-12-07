@@ -1,0 +1,25 @@
+{
+  "at": "2026-10-26T23:01:39.814953+08:00",
+  "scope": "read-only pre-dispatch compatibility audit",
+  "sources": {
+    "dispatch_split_once_after_approval.py": "0504e10f85a03ccca12bb04d01196a9a4a14811ce46d956e725e281849045b0a",
+    "split-bootstrap.py": "55a5c62a570eaac5b11d02539b6e6bb9d00702bed2f8f99000ef70740a03b7c3"
+  },
+  "existing_entry_ready_for_current_A100_state": false,
+  "reasons": [
+    "Dispatcher requires completed producer832a23d1 to still be in_progress onGPU0-3",
+    "Runtime disallows current independent teacher audit cf529ba944c04448bb371e1b45a98a7c onGPU0-3",
+    "GPU4-7 currently occupied by unrelated task3485ee95b7bf4412b4cba8f957cf7629; preserve it",
+    "Both four-card workers share queue; exactGPU4-7 dispatch requires competingGPU0-3 worker busy or a separately verified directed queue"
+  ],
+  "next_conditions": [
+    "Preserve current teacher audit and V2V",
+    "Do not dispatch stale candidate",
+    "Reconcile both dispatcher and container runtime resource gates together before publication",
+    "Verify physical UUID sets remain disjoint and no8-card overlapping occupancy",
+    "Keep separate failed-run retry and publication authorization gate"
+  ],
+  "numerical_logic_changed": false,
+  "candidate_published": false,
+  "task_submitted": false
+}

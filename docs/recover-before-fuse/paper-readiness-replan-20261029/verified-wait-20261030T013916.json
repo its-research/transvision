@@ -1,0 +1,39 @@
+{
+  "at": "2026-10-30T01:39:16.079045+08:00",
+  "classification": "verified_wait",
+  "live_processes": "80833 34:00 225:39.23 100.0 Rs   /Volumes/Data/test/recover-before-fuse/V2V-independent-raw-context-inputs-20261023/native-loader-macos-venv/bin/python -B -u /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/priority-source-aware-transition/run_remaining_five_scope_sequence_once.py --sequence 0008 --output /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/teacher3407-remaining19-first-attempts-20261029/sequence0008\n87409 16:40   0:44.31   0.3 S    /Users/lbin/.local/share/clearml/venv/bin/python -B -u /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/read_batch_once.py --rank 4 --authorization /Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/teacher1337-bounded-sequence-stage-20261027/remaining23-batch-source-preparation-20261028T1916/direct-human-five-batch-source-read-once-authorization.json --authorization-sha256 d74011bae5a55c17cec71b1536bec6fff30402e473b3f58ed389427b86f93adf\n87451 16:36   0:03.78   0.0 S    ssh -o BatchMode=yes -o ConnectTimeout=10 lbin@10.100.35.112 python3 -c '\\012from pathlib import Path\\012import sys,json,hashlib,types,shutil,subprocess,time,os\\012assert not sys.flags.optimize\\012p=json.load(sys.stdin);c=p['\"'\"'contract'\"'\"'];root=Path(p['\"'\"'root'\"'\"'])\\012assert str(root)=='\"'\"'/home/lbin/rbf-teacher1337-remaining23-rank%d-source-once-20261028'\"'\"'%c['\"'\"'rank'\"'\"']\\012assert c['\"'\"'rank'\"'\"'] in (2,3,4,5,7) and sys.version_info[:2]==(3,12)\\012assert not root.exists() and not any(q.is_symlink() for q in (root,*root.parents))\\012active=set(subprocess.check_output(['\"'\"'docker'\"'\"','\"'\"'ps'\"'\"','\"'\"'--format'\"'\"','\"'\"'{{.Names}}'\"'\"'],text=True).splitlines())\\012assert active <= {'\"'\"'rbf-teacher1337-seq0060-original-numeric-20261028'\"'\"'}, '\"'\"'preserve active jobs; reassess resource admission'\"'\"'\\012mem={r.split('\"'\"':'\"'\"')[0]:int(r.split()[1])*1024 for r in Path('\"'\"'/proc/meminfo'\"'\"').read_text().splitlines()}\\012free=shutil.disk_usage(root.parent).free\\012assert mem['\"'\"'MemAvailable'\"'\"']>8*1024**3 and free>8*1024**3+2*1024**2\\012assert p['\"'\"'inventory'\"'\"']['\"'\"'archive_bytes'\"'\"']==c['\"'\"'registered_archive_bytes'\"'\"']\\012assert p['\"'\"'inventory'\"'\"']['\"'\"'archive_sha256'\"'\"']==c['\"'\"'registered_archive_sha256'\"'\"']\\012for name in p['\"'\"'order'\"'\"']:\\012 entry=p['\"'\"'sources'\"'\"'][name]\\012 assert hashlib.sha256(entry['\"'\"'text'\"'\"'].encode()).hexdigest()==entry['\"'\"'sha256'\"'\"']\\012 m=types.ModuleType(name);sys.modules[name]=m;exec(compile(entry['\"'\"'text'\"'\"'],name+'\"'\"'.py'\"'\"','\"'\"'exec'\"'\"'),m.__dict__)\\012engine=sys.modules['\"'\"'stream_original_archive_selected_batch_wire'\"'\"']\\012_,_,selected=engine.inventory_contract(p['\"'\"'inventory'\"'\"'],c['\"'\"'sequences'\"'\"'])\\012assert selected==c['\"'\"'selected_members'\"'\"']\\012admission={'\"'\"'at'\"'\"':time.time(),'\"'\"'MemAvailable'\"'\"':mem['\"'\"'MemAvailable'\"'\"'],'\"'\"'disk_free_bytes'\"'\"':free,\\012 '\"'\"'active_containers'\"'\"':sorted(active),'\"'\"'CPU_affinity_observed'\"'\"':sorted(os.sched_getaffinity(0)),\\012 '\"'\"'no_new_resource_caps'\"'\"':True,'\"'\"'sender_payload_files_created'\"'\"':False,'\"'\"'numeric_execution'\"'\"':False}\\012if p['\"'\"'preflight_only'\"'\"']:\\012 print(json.dumps(admission));raise SystemExit(0)\\012root.mkdir()\\012(root/'\"'\"'resource-admission.json'\"'\"').write_text(json.dumps(admission,indent=2)+'\"'\"'\\n'\"'\"')\\012for name,entry in p['\"'\"'sources'\"'\"'].items():(root/(name+'\"'\"'.py'\"'\"')).write_text(entry['\"'\"'text'\"'\"'])\\012(root/'\"'\"'source-contract.json'\"'\"').write_text(json.dumps(c,indent=2)+'\"'\"'\\n'\"'\"')\\012code=1\\012try:\\012 def progress(v):print(json.dumps(dict(v,observed_at=time.time())),file=sys.stderr,flush=True)\\012 encoder=sys.modules['\"'\"'single_xz_original_wire_stream'\"'\"'].SingleXZWriter(sys.stdout.buffer)\\012 result=engine.read_original_http_archive_batch_to_wire(p['\"'\"'url'\"'\"'],p['\"'\"'headers_in_memory'\"'\"'],p['\"'\"'inventory'\"'\"'],c['\"'\"'sequences'\"'\"'],encoder,progress)\\012 progress({'\"'\"'phase'\"'\"':'\"'\"'single_XZ_finalized'\"'\"','\"'\"'proof'\"'\"':encoder.proof()})\\012 for name,entry in p['\"'\"'sources'\"'\"'].items():\\012  assert hashlib.sha256((root/(name+'\"'\"'.py'\"'\"')).read_bytes()).hexdigest()==entry['\"'\"'sha256'\"'\"']\\012 code=0\\012except BaseException as e:\\012 print(json.dumps({'\"'\"'phase'\"'\"':'\"'\"'failure_preserved'\"'\"','\"'\"'error_type'\"'\"':type(e).__name__,'\"'\"'automatic_retry'\"'\"':False}),file=sys.stderr,flush=True)\\012finally:\\012 (root/'\"'\"'source-terminal.json'\"'\"').write_text(json.dumps({'\"'\"'at'\"'\"':time.time(),'\"'\"'exit_code'\"'\"':code,\\012  '\"'\"'credentials_persisted'\"'\"':False,'\"'\"'sender_payload_files_created'\"'\"':False,'\"'\"'numeric_execution'\"'\"':False,'\"'\"'automatic_retry'\"'\"':False})+'\"'\"'\\n'\"'\"')\\012raise SystemExit(code)\\012'",
+  "same_attempts_only": true,
+  "rank4_latest_samples": [
+    {
+      "phase": "original_archive_stream",
+      "compressed_bytes": 4361289755,
+      "expected_archive_bytes": 67082228644,
+      "verified_file_members": 5,
+      "wall_seconds": 942.6382484319911,
+      "numeric_use_admitted": false,
+      "observed_at": 1793295506.2908566
+    },
+    {
+      "phase": "original_archive_stream",
+      "compressed_bytes": 4420534299,
+      "expected_archive_bytes": 67082228644,
+      "verified_file_members": 5,
+      "wall_seconds": 972.950509962975,
+      "numeric_use_admitted": false,
+      "observed_at": 1793295536.6031175
+    }
+  ],
+  "rank4_complete": false,
+  "rank4_failed": false,
+  "A100_fresh_observation": {
+    "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/interruption-resolution-20261029T2046/A100-availability-20261030T013648.json",
+    "bytes": 1541,
+    "sha256": "3d7632e99835256911fc9245b663a6a31502c9abb091200561cc099a87048908"
+  },
+  "A100_safe_four_card_group": false,
+  "blocked_reason": "Empty front-four worker overlaps occupied whole-eight binding; rear-four worker occupied. No probe or dispatch while busy.",
+  "local_control_specific_human_approval_received": false,
+  "new_numeric_acceptance": false,
+  "task_mutations": 0,
+  "no_automatic_retry": true
+}

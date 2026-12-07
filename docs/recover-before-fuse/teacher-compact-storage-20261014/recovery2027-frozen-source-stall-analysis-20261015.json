@@ -1,0 +1,91 @@
+{
+  "checked_at": "2026-10-15T15:40:08.952851+00:00",
+  "scope": "registered frozen source and original production console context; no live Python stack or scientific replay qualification",
+  "target_task_id": "11359cd1a18c4083bb144ca3f6a6f352",
+  "registered_bootstrap_SHA256": "e8614dafd2a918a8c447f45572fababc00ed3ab3c0d1a6afe2643dac6d0e736b",
+  "source_asset_full_SHA_verified": true,
+  "source_asset_bytes": 445539,
+  "sources": {
+    "recovery_off_paper_runtime.py": {
+      "path": "docs/recover-before-fuse/teacher-compact-storage-20261014/recovery2027-frozen-source-inspection-20261015/transvision/models/event_track_v2x/recovery_off_paper_runtime.py",
+      "SHA256": "fc1b7d23c7040228ec77e2906ab9c5538b88c9e91bb5f041f7382f55c5798408"
+    },
+    "experiment_progress.py": {
+      "path": "docs/recover-before-fuse/teacher-compact-storage-20261014/recovery2027-frozen-source-inspection-20261015/transvision/models/event_track_v2x/experiment_progress.py",
+      "SHA256": "3a1c83fce56e224bae151a30dca032325ab1119c5be520ef3a4ca5e0dafa2477"
+    },
+    "recovery_off_tracking.py": {
+      "path": "docs/recover-before-fuse/teacher-compact-storage-20261014/recovery2027-frozen-source-inspection-20261015/transvision/models/event_track_v2x/recovery_off_tracking.py",
+      "SHA256": "4525e65a2a85a37c19aa5618a8cd5993d271fa4650266fbe3dcc61c1b3d465b2"
+    },
+    "paper_decision.py": {
+      "path": "docs/recover-before-fuse/teacher-compact-storage-20261014/recovery2027-frozen-source-inspection-20261015/transvision/models/event_track_v2x/paper_decision.py",
+      "SHA256": "3b9ceb5767b83adb385842f798bc0cbdb9dbf4d8b08e376b8c226d27aaa8707e"
+    },
+    "identity_forest.py": {
+      "path": "docs/recover-before-fuse/teacher-compact-storage-20261014/recovery2027-frozen-source-inspection-20261015/transvision/models/event_track_v2x/identity_forest.py",
+      "SHA256": "a37b66a4de30dab9c4e5b14dc7b850eaf1615a9d48877d7c5406c9ee968950d8"
+    }
+  },
+  "production_context": {
+    "stage": "paper_replay_events",
+    "progress_id": "659:1791834125623014151",
+    "completed": 358,
+    "total": 452,
+    "context": {
+      "events_sha256": "737dca2f1067d43aacf235051ec948c18e5441a696bee15a141f8592635cb070",
+      "output_directory": "/root/.clearml/venvs-builds/code/rbf-original-joint-exclusive-replay/rank-2/0002",
+      "sequence_ids": [
+        "0002"
+      ]
+    },
+    "eta_scope": "this replay schedule only; excludes remaining schedules and independent acceptance",
+    "timestamp": 1792029273582
+  },
+  "production_context_evidence": {
+    "path": "docs/recover-before-fuse/teacher-compact-storage-20261014/recovery2027-production-context-readonly-20261015.json",
+    "sha256": "ddac66375d52e2c174205965a5665e4d6bd7b2c1c500d6253af979e3179816a1"
+  },
+  "findings": [
+    {
+      "status": "proven_in_registered_source",
+      "fact": "ExperimentProgress.update is called only after streams[sequence].step returns and prediction/audit write calls return. The30-second interval check runs only inside update; it is not an independent per-event watchdog.",
+      "locations": [
+        "recovery_off_paper_runtime.py:129",
+        "recovery_off_paper_runtime.py:133",
+        "experiment_progress.py:25"
+      ]
+    },
+    {
+      "status": "proven_in_registered_source",
+      "fact": "RecoveryOffKernel._decode calls conditional_action over RestrictedFactors for eligible components. conditional_action children/lower repeatedly call full-prefix roots; RestrictedFactors adds historical support validation. Frozen budget4096 counts expanded prefixes, not elapsed seconds or primitive operations.",
+      "locations": [
+        "recovery_off_tracking.py:146",
+        "paper_decision.py:10",
+        "identity_forest.py:71"
+      ]
+    },
+    {
+      "status": "hypothesis_only",
+      "fact": "CPU-heavy conditional decoding is consistent with PID659 user CPU growth and unchanged I/O, but the current instruction/code path is not proven. Do not diagnose an infinite loop, OOM or SIGSEGV from these data."
+    }
+  ],
+  "frozen_limits": {
+    "max_decision_nodes": 4096,
+    "paper_action_budget": 4096,
+    "paper_action_frontier": 8192,
+    "expansion_budget": 256,
+    "active_limit": 4
+  },
+  "inference_boundary": {
+    "at_least358_events_completed_at_last_console_emit": true,
+    "current_event_index_proven": false,
+    "current_decoding_phase_proven": false,
+    "old_ETA_applicable": false,
+    "new_ETA_seconds": null
+  },
+  "original_task_modified": false,
+  "new_experiment_retry": false,
+  "scientific_acceptance": false,
+  "next_action": "Use the existing read-only diagnostic route for a separately bounded targeted observation when due; do not inject signals or change the frozen budgets. Storage retry remains independently gated."
+}

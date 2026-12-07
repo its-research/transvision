@@ -1,0 +1,79 @@
+{
+  "at": "2026-10-29T07:55:26.210907+08:00",
+  "user_request": "主森林2027 在A100进行",
+  "route": "ClearML A100 four GPUs",
+  "live_worker_observation_at": "2026-10-29T07:54:39.364447+08:00",
+  "live_active_tasks": [
+    {
+      "task": "f445ea5c48594506ad227cc34ed8e37d",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "iteration": 18
+    },
+    {
+      "task": "92a82e0782c1499987fb9e9fcbbea248",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "iteration": 37
+    }
+  ],
+  "front_four_task_null_but_physically_overlapped": true,
+  "eligible_to_submit": false,
+  "reason": "Active eight-GPU worker overlaps both four-GPU groups; rear four additionally occupied",
+  "shared_queue_route_gate": "Both four-GPU workers listen to GPU4-A100; the existing entry only admits rear four. Ensure actual claim routing before any submission; do not consume the one-shot attempt on a wrong worker. Do not change worker queues or existing tasks.",
+  "local_entry_SHA_checks": [
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/split-bootstrap-current-reservation-20261028.py",
+      "sha256": "1fdf468df268f00c6233b83bfad63b95e44e00e627d41e295eadbb13f2587d5d",
+      "matches": true
+    },
+    {
+      "file": "/Volumes/Data/test/recover-before-fuse/forest2027-a100-gpu0-3-20261023/gpu-candidate/prefix-hybrid-112-unrestricted-20261024/full46-integration-preparation/per-filesystem-storage-optimization-20261026/dispatch_split_current_reservation_once_20261028.py",
+      "sha256": "fac29a8c2740464720a0d2d2e5676a9cf85b5512536091d7a9381ecdc976a76e",
+      "matches": true
+    }
+  ],
+  "registered_packages": [
+    {
+      "task_id": "10c53b56a66745ca83d2194ee5675e2c",
+      "artifact": "paired-runtime-job",
+      "bytes": 1791255,
+      "sha256": "a50686900955d7ebf3a202c830257a96b8d4b7639692e4295d1b09d682da0b14",
+      "registration_matches": true,
+      "new_full_payload_readback_performed": false
+    },
+    {
+      "task_id": "11dd8b2e6c9848ed8f7b883fd623590f",
+      "artifact": "full-original-namespace",
+      "bytes": 3249817600,
+      "sha256": "9828a7f1f42dce2453097058550948eaa9d116fa8523902bbeb3f8bdfdff6268",
+      "registration_matches": true,
+      "new_full_payload_readback_performed": false
+    }
+  ],
+  "approved_once_attempt_used": false,
+  "task_created": false,
+  "task_enqueued": false,
+  "qualified_sequences": 6,
+  "remaining_sequences": 40,
+  "full_scope": {
+    "sequences": 46,
+    "events": 7445,
+    "factor_rows": 225177,
+    "semantic_ATOL": 1e-08,
+    "semantic_RTOL": 1e-08,
+    "factor_ATOL": 0.0001,
+    "factor_RTOL": 0.0001
+  },
+  "runtime_admission_pending": [
+    "physical UUID and worker overlap",
+    "frozen CUDA runtime",
+    "CPU affinity >=32",
+    "MemAvailable >=64GiB",
+    "separate writable storage filesystem",
+    "root free >=474870010671 bytes",
+    "work free >=112335929331 bytes"
+  ],
+  "existing_experiments_modified": false,
+  "teacher_modified": false
+}

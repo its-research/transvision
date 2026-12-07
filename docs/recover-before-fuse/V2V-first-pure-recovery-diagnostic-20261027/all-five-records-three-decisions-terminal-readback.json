@@ -1,0 +1,110 @@
+{
+  "at": "2026-10-27T04:23:28.499671+08:00",
+  "observed_merge_diagnostic_session91596_exit_code": 0,
+  "scope": "all5 structural recovery predecessor records in unit3, grouped into3 distinct event/component decisions; original data and budgets; post-hoc model mechanism only",
+  "cases": [
+    {
+      "event_ordinal": 2,
+      "component": 83,
+      "recovery_predecessor_records": 1,
+      "merge_projection": false,
+      "actual_outputs": 2,
+      "counterfactual_outputs": 2,
+      "internal_roots_changed": 13,
+      "current_emitted_output_changed": false,
+      "actual_and_counterfactual_recomputed_outputs_byte_exact": true,
+      "actual_output_max_abs_error": 1.3511969321200468e-12,
+      "eta_upper": 1.0
+    },
+    {
+      "event_ordinal": 3,
+      "component": 107,
+      "merge_projection": true,
+      "actual_outputs": 0,
+      "counterfactual_outputs": 0,
+      "current_emitted_output_changed": false,
+      "actual_output_max_abs_error": 0.0,
+      "eta_upper": 1.0,
+      "removed_track_ids": [],
+      "added_track_ids": [],
+      "shared_ids_with_values_changed_above_original_tolerance": [],
+      "actual_risk_same_conditional_posterior": 0.0,
+      "counter_action_risk_same_conditional_posterior": 0.6504854368932039,
+      "recovery_predecessor_records": 2,
+      "internal_roots_changed": 67
+    },
+    {
+      "event_ordinal": 4,
+      "component": 113,
+      "merge_projection": true,
+      "actual_outputs": 2,
+      "counterfactual_outputs": 4,
+      "current_emitted_output_changed": true,
+      "actual_output_max_abs_error": 6.488143355909415e-13,
+      "eta_upper": 1.0,
+      "removed_track_ids": [],
+      "added_track_ids": [
+        "testoutput_CAV_data_2022-03-17-10-50-46_0:0ffa51efc6417d5cd1a7ed22",
+        "testoutput_CAV_data_2022-03-17-10-50-46_0:12c7b2dfb6ce1500b6d1b257"
+      ],
+      "shared_ids_with_values_changed_above_original_tolerance": [
+        "testoutput_CAV_data_2022-03-17-10-50-46_0:436376333cc1f09961793ac2",
+        "testoutput_CAV_data_2022-03-17-10-50-46_0:fe94db5ea713c008ee93d0ee"
+      ],
+      "actual_risk_same_conditional_posterior": 0.0,
+      "counter_action_risk_same_conditional_posterior": 0.7142857142857143,
+      "recovery_predecessor_records": 2,
+      "internal_roots_changed": 105
+    }
+  ],
+  "all_recorded_recovery_records_in_this_unit_diagnosed": true,
+  "total_predecessor_records": 5,
+  "distinct_current_decisions": 3,
+  "current_output_effects": 1,
+  "pure_nonmerge_visible_output_effects": 0,
+  "merge_component_visible_output_effects": 1,
+  "terminal_files_full_SHA_readback": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-first-pure-recovery-diagnostic-20261027/check_remaining_merge_decisions_once.py",
+      "bytes": 12333,
+      "sha256": "5f19944b3469888fbf7c3a5dab029e61adf8bf80b7f98cf0154c766707d892e2"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-first-pure-recovery-diagnostic-20261027/remaining-merge-decisions-once/binding.json",
+      "bytes": 732,
+      "sha256": "80fe1dddce5345f54f5d143027c18b1d59a3b0db5a11b1f9321e384568c726c4"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-first-pure-recovery-diagnostic-20261027/remaining-merge-decisions-once/result.json",
+      "bytes": 45299,
+      "sha256": "0e0661a2f22c70de344a891089271a24be336fb5b94d59530c37a63250492bb3"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-first-pure-recovery-diagnostic-20261027/terminal-diagnostic-readback.json",
+      "bytes": 3817,
+      "sha256": "2fe2b87aac78908c16a1cadd49ff5f0c424a33ecfb95aa20999162ac60560a74"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-first-pure-recovery-diagnostic-20261027/same-state-action-once/result.json",
+      "bytes": 5164,
+      "sha256": "16fedb8d46b863a179d44ae19cd24b96d6841391317c80a3b56b55694c0c0490"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/V2V-first-pure-recovery-diagnostic-20261027/same-state-outputs-once/result.json",
+      "bytes": 2109,
+      "sha256": "b12ee7ef2ee2e7be5ac3eeb3ce7b0e17d60ed1be1d07465f265e32b72ef5d219"
+    }
+  ],
+  "database_identity_checked_before_after_each_entry": true,
+  "negative_cases_preserved": true,
+  "GT_read": false,
+  "real_identity_accuracy_or_quality_advantage_proven": false,
+  "same_resource_whole_pipeline_ablation_complete": false,
+  "full_posterior_risk_advantage_proven": false,
+  "all_eta_upper_equal_trivial_ceiling": true,
+  "whole_unit_fresh_state_pending": true,
+  "full81_accepted": false,
+  "full_F_complete": false,
+  "A_K_complete": false,
+  "training_or_production_changed": false
+}

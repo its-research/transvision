@@ -1,0 +1,175 @@
+{
+  "checked_at": "2026-10-21T15:26:14.134334+08:00",
+  "task": "dd343428c89e4f80acf68b3c501043ff",
+  "status": "in_progress",
+  "artifacts": {
+    "full-output-input-admission": {
+      "size": 5127,
+      "sha256": "14fa982977f43574bbaef1843dedefd220d03ef26d1a041fc0cc60f5d43ec49d"
+    },
+    "full-output-job": {
+      "size": 170355,
+      "sha256": "822b4515897d5b3e8e9a678d1a94c852c5f7169162bbf8123348f6e13aaabae2"
+    },
+    "optimized-bundle": {
+      "size": 5955,
+      "sha256": "b75e200cafc0a9eca78890732292ecd0e6aac2cb37bdc060545a5968bcf709ca"
+    }
+  },
+  "0002_stages": {
+    "runtime_raw_cache203_context:0002:events": {
+      "first": {
+        "stage": "runtime_raw_cache203_context:0002:events",
+        "completed": 0,
+        "unit": "verified_events",
+        "rank": 2,
+        "_time": 1792562435860
+      },
+      "last": {
+        "stage": "runtime_raw_cache203_context:0002:events",
+        "completed": 452,
+        "unit": "verified_events",
+        "outcome": "completed",
+        "rank": 2,
+        "_time": 1792562717813
+      }
+    },
+    "structure:0002:events": {
+      "first": {
+        "stage": "structure:0002:events",
+        "completed": 0,
+        "unit": "verified_events",
+        "rank": 2,
+        "_time": 1792562717813
+      },
+      "last": {
+        "stage": "structure:0002:events",
+        "completed": 452,
+        "unit": "verified_events",
+        "outcome": "completed",
+        "rank": 2,
+        "_time": 1792562934190
+      }
+    },
+    "causal:0002:events": {
+      "first": {
+        "stage": "causal:0002:events",
+        "completed": 0,
+        "unit": "verified_events",
+        "rank": 2,
+        "_time": 1792562934190
+      },
+      "last": {
+        "stage": "causal:0002:events",
+        "completed": 452,
+        "unit": "verified_events",
+        "outcome": "completed",
+        "rank": 2,
+        "_time": 1792563014411
+      }
+    },
+    "fresh_state:0002:events": {
+      "first": {
+        "stage": "fresh_state:0002:events",
+        "completed": 0,
+        "unit": "verified_events",
+        "rank": 2,
+        "_time": 1792563014411
+      },
+      "last": {
+        "stage": "fresh_state:0002:events",
+        "completed": 452,
+        "unit": "verified_events",
+        "outcome": "completed",
+        "rank": 2,
+        "_time": 1792567340781
+      }
+    },
+    "fresh_state:0002:states": {
+      "first": {
+        "stage": "fresh_state:0002:states",
+        "completed": 0,
+        "unit": "verified_states",
+        "rank": 2,
+        "_time": 1792563019622
+      },
+      "last": {
+        "stage": "fresh_state:0002:states",
+        "completed": 282530,
+        "unit": "verified_states",
+        "outcome": "completed",
+        "rank": 2,
+        "_time": 1792567340781
+      }
+    },
+    "conditional_action_search:0002:events": {
+      "first": {
+        "stage": "conditional_action_search:0002:events",
+        "completed": 0,
+        "unit": "verified_events",
+        "rank": 2,
+        "_time": 1792567340781
+      },
+      "last": {
+        "stage": "conditional_action_search:0002:events",
+        "completed": 452,
+        "unit": "verified_events",
+        "outcome": "completed",
+        "rank": 2,
+        "_time": 1792567547156
+      }
+    }
+  },
+  "0002_chunks_last": [
+    {
+      "stage": "optimized_fresh_chunk",
+      "states": 282529,
+      "total_states": 282530,
+      "workers": 8,
+      "wall_seconds": 3787.6986955259927,
+      "cpu_seconds": 29719.336485435007,
+      "_time": 1792566809445,
+      "sequence_inferred_from_stage": "0002"
+    },
+    {
+      "stage": "optimized_fresh_chunk",
+      "states": 282530,
+      "total_states": 282530,
+      "workers": 8,
+      "wall_seconds": 3787.7001252477057,
+      "cpu_seconds": 29719.33729882501,
+      "_time": 1792566809445,
+      "sequence_inferred_from_stage": "0002"
+    }
+  ],
+  "latest_chunks": [
+    {
+      "stage": "optimized_fresh_chunk",
+      "states": 282529,
+      "total_states": 282530,
+      "workers": 8,
+      "wall_seconds": 3787.6986955259927,
+      "cpu_seconds": 29719.336485435007,
+      "_time": 1792566809445,
+      "sequence_inferred_from_stage": "0002"
+    },
+    {
+      "stage": "optimized_fresh_chunk",
+      "states": 282530,
+      "total_states": 282530,
+      "workers": 8,
+      "wall_seconds": 3787.7001252477057,
+      "cpu_seconds": 29719.33729882501,
+      "_time": 1792566809445,
+      "sequence_inferred_from_stage": "0002"
+    }
+  ],
+  "reuse": [],
+  "errors": [],
+  "tail": [
+    "{\"stage\": \"conditional_action_search:0002:events\", \"completed\": 452, \"unit\": \"verified_events\", \"rank\": 2}\n{\"stage\": \"conditional_action_search:0002:events\", \"completed\": 452, \"unit\": \"verified_events\", \"outcome\": \"completed\", \"rank\": 2}\n",
+    "{\"stage\": \"conditional_action_search:0002:events\", \"completed\": 450, \"unit\": \"verified_events\", \"rank\": 2}\n",
+    "{\"stage\": \"conditional_action_search:0002:events\", \"completed\": 425, \"unit\": \"verified_events\", \"rank\": 2}\n",
+    "{\"stage\": \"conditional_action_search:0002:events\", \"completed\": 400, \"unit\": \"verified_events\", \"rank\": 2}\n"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "at": "2026-10-28T10:53:33.010978+08:00",
+  "actual_whole_storage_comparison_tool_session": 79016,
+  "actual_whole_tool_exit_code": 0,
+  "actual_Linux_generated_control_tool_session": 18964,
+  "actual_Linux_control_whole_tool_exit_code": 0,
+  "actual_Linux_container_exit_code": 0,
+  "scope": "0030 full original-versus-candidate SQL witness transport byte comparison; generated Linux compatibility only",
+  "all21239_witness_payloads_exact_bytes_equal": true,
+  "all_raw_witness_SHA_passed": true,
+  "compressed_SQL_payload_bytes_compared": 5140079929,
+  "decoded_raw_bytes": 10594514285,
+  "input_compact_SHA": "67a398d76e5838690269cc5515badf759228925ccec6cc26f425c25dd6a67ccf",
+  "original_source_SQLite_SHA": "d5d49792c01326e54bb2b5306e6bc7574a82f86e12ab239ff09394a6ea946617",
+  "hot_query_control": {
+    "SQL_calls": 256,
+    "distinct_keys": 32,
+    "repeats": 8,
+    "original_wall_seconds": 2.2170399999595247,
+    "candidate_wall_seconds": 0.019938165962230414,
+    "controlled_query_wall_ratio": 111.19578421402166,
+    "same_output_digest": "12a238d7b9c5d252d2e5504fc59f59ebf9f71f20e055290d49cb39285c79c66c",
+    "not_end_to_end_teacher_timing": true
+  },
+  "files": {
+    "full0030-storage-byte-comparison/generated-controls.json": {
+      "bytes": 232,
+      "sha256": "56daa272fbbc42b20afa3ac68922f98a9c7b516ae4fa8c232aa8cc6aae3a79a6"
+    },
+    "full0030-storage-byte-comparison/result.json": {
+      "bytes": 1815,
+      "sha256": "8cc34f028a4f37a772397e03f0abf1eff5b2d0dcbb266df60fd31cf3c481f93d"
+    },
+    "full0030-storage-byte-comparison/terminal.json": {
+      "bytes": 183,
+      "sha256": "f6e328b28b0a555d3dc70064a6d855bc448ae567c595d3fd9d9ce1cc9e482ec1"
+    },
+    "qualified-linux-generated-control-readback/qualified-linux-control-complete.json": {
+      "bytes": 974,
+      "sha256": "2677fcb3f5cf6d75a985789361cfd567817d7f4f530b9a6cfe86d12811e50459"
+    },
+    "source-preparation.json": {
+      "bytes": 650,
+      "sha256": "9b249a83e77eaeae56068ad01f2b641b36266d0b1659a083c0c217b3065ff89d"
+    },
+    "qualified-linux-control-preparation.json": {
+      "bytes": 398,
+      "sha256": "09fdd5fa9964af34b29c53c89760f9e9800d85002e7ea415d49b5eb178aa97f9"
+    },
+    "original_reader.py": {
+      "bytes": 6723,
+      "sha256": "56d315746ef08186622898e7bf19723951a87b73c89cfcb1c1f6719cbdf84b10"
+    },
+    "candidate_reader.py": {
+      "bytes": 8030,
+      "sha256": "99e985781b8b3edaafe45ac2d310684ba5a28d057ac3d89496912796b07b23cd"
+    },
+    "compare_transport_bytes_once.py": {
+      "bytes": 7015,
+      "sha256": "806fc355c2df930be16a2132a7ca23a003a5f769a618e60f1ce25e57da199829"
+    },
+    "qualified_linux_generated_controls.py": {
+      "bytes": 4368,
+      "sha256": "1bdc514b3bbc3397aa291a211dc662bd656406300738e7fd9f5fbe767ec9c458"
+    }
+  },
+  "all_proof_and_source_SHA_reread": true,
+  "teacher_numeric_acceptance": false,
+  "teacher_targets_recomputed": false,
+  "end_to_end_teacher_speedup_proven": false,
+  "formal_resource_comparison": false,
+  "real_Linux_witness_byte_control_still_required": true,
+  "original0060_and_A100_unmodified": true,
+  "numeric_oracles_source_changed": false
+}

@@ -1,0 +1,189 @@
+{
+  "task_id": "5c26a913590b41f88e5088804de59f3e",
+  "worker": "ubuntu26-2:gpu0,1,2,3",
+  "entry_SHA256": "6da98c6ee900d5a4cd5db874b3bf0eceb675bc2ba936c2cab92a7177b2eaf185",
+  "plan_SHA256": "03dca801f46cba15c240cf067fb2e57253414bd5a51fc442edc69cbb51f79aae",
+  "sequence": "0008",
+  "seed": 1337,
+  "original_six_predicates_and_factor_tolerances_unchanged": true,
+  "numerical_execution_started": false,
+  "automatic_retry": false,
+  "full46_accepted": false,
+  "started_worker_clock": "2026-11-10T03:51:47.687253+00:00",
+  "resources": {
+    "gpus": [
+      {
+        "uuid": "GPU-cb25f779-7739-80fd-839f-518b96d9fdce",
+        "minor": 0,
+        "name": "NVIDIA GeForce RTX 2080 Ti"
+      },
+      {
+        "uuid": "GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de",
+        "minor": 1,
+        "name": "NVIDIA GeForce RTX 2080 Ti"
+      },
+      {
+        "uuid": "GPU-1642eeac-6fb2-2254-4570-96e99452c91c",
+        "minor": 2,
+        "name": "NVIDIA GeForce RTX 2080 Ti"
+      },
+      {
+        "uuid": "GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550",
+        "minor": 3,
+        "name": "NVIDIA GeForce RTX 2080 Ti"
+      }
+    ],
+    "versions": {
+      "numpy": "1.26.4",
+      "scipy": "1.14.1",
+      "torch": "2.6.0",
+      "clearml": "2.1.5"
+    },
+    "kernel": "7.0.0-30-generic",
+    "native_mount": {
+      "mountpoint": "/clearml_agent_cache",
+      "root": "/.clearml/cache",
+      "filesystem": "ext4",
+      "device": "252:1",
+      "options": "rw,relatime"
+    },
+    "output_mount": {
+      "mountpoint": "/output",
+      "root": "/.clearml/cache/rbf1337-0008-output-5c26a913590b41f88e5088804de59f3e",
+      "filesystem": "ext4",
+      "device": "252:1",
+      "options": "rw,relatime"
+    },
+    "native_free_bytes": 5540517044224,
+    "root_free_bytes": 5540517044224,
+    "required_free_bytes_by_device": {
+      "64513": 27296100170,
+      "64": 12765959399
+    },
+    "MemAvailable_observed": 57405816832,
+    "affinity_observed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "cpu_max_observed": "max 100000",
+    "memory_max_observed": "max",
+    "ancestor_cgroup_limits_not_proven": true,
+    "new_CPU_RAM_BLAS_affinity_or_CUDA_limits": false,
+    "physical_four_card_group_idle": true,
+    "output_is_task_owned_native_persistent_directory": true
+  },
+  "source7": {
+    "archive_bytes": 50298166260,
+    "archive_sha256": "8802e2cdd64f6f990c45160379511b155c60f41eb59760669b6ee2c53c9f5a4b",
+    "full_archive_SHA_and_exact_EOF_passed": true,
+    "all_original_seven_SHA_passed": true,
+    "original_seven": {
+      "rank-5/0008/audit.jsonl": {
+        "bytes": 919558569,
+        "sha256": "c8c9d9d4c25831e9ebb53f4999e6b26971027778fb3e3f5bff89233a8c98616a"
+      },
+      "rank-5/0008/plan.json": {
+        "bytes": 18646,
+        "sha256": "72178048c2df92207c747a3e9c1ba213167d5c7f2b43a3b1b78290e9ab8e5537"
+      },
+      "rank-5/0008/predictions.jsonl": {
+        "bytes": 132967458,
+        "sha256": "7d196e2b6ab734b2f90acfbefe13f8d2bb27aa34b9ef0928ad7bddd4f79bc4ea"
+      },
+      "rank-5/0008/receipt.json": {
+        "bytes": 843,
+        "sha256": "425f9deedb26061a9c99ac632f99f42a4d2b29ada918b164b80ac1f48c8159b9"
+      },
+      "rank-5/0008/resources.json": {
+        "bytes": 44027,
+        "sha256": "e2e98bb2915c563aec105b2f9341b42fd379cdcabbb2df0738349a8061e93eef"
+      },
+      "rank-5/0008/sequence-0.sqlite": {
+        "bytes": 16872001536,
+        "sha256": "d73cec89ad4ac6998cc3fd105394501d7b11be6c4ed3d1816293be1da35201c2"
+      },
+      "rank-5/0008/timings.json": {
+        "bytes": 8190,
+        "sha256": "435c671746095ac49ba1d3b3268a37cbaf18414735772f92379a90e07cbc3f09"
+      }
+    },
+    "archive_file_members": 42,
+    "archive_directory_members": 7,
+    "payload_saved": false,
+    "model_or_numeric_execution": false,
+    "sequence": "0008",
+    "source_task": "da292c8e4a084b689f8b1daedbc42cbd",
+    "artifact_key": "replay-rank5",
+    "source_location": "current_registered_original_ClearML_archive",
+    "source_payload_locality_not_inherited": true,
+    "Mac_current_files_SHA_checked": false,
+    "Mac_SHA_or_numeric_computation": false
+  },
+  "status": "failed_preserve_no_retry",
+  "error_type": "ConnectTimeout",
+  "error": "HTTPConnectionPool(host='10.100.35.118', port=8081): Max retries exceeded with url: /Thesis/Recover-Before-Fuse/Training/SPD%20nested%20seed1337%20calibrated%20V2%20all46%20attempt1%2020260918.5a76cc027970456f8e3b025dbc6d0e9b/artifacts/cache-v2/cache-v2.tar.gz (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7a0187fe0080>, 'Connection to 10.100.35.118 timed out. (connect timeout=15)'))",
+  "monotonic_wall_seconds": 749.4770245729014,
+  "finished_worker_clock": "2026-11-10T04:04:17.163488+00:00"
+}

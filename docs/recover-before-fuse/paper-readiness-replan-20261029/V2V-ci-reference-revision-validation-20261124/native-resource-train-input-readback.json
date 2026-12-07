@@ -1,0 +1,452 @@
+{
+  "official_train_only": true,
+  "protocol": {
+    "dataset": "v2v4real",
+    "split": "train",
+    "candidates": "rbf-all-class-top64-v1",
+    "minimum_raw_score": 0.05,
+    "maximum_detections": 64,
+    "evaluation_class": "vehicle"
+  },
+  "events_per_group": 7105,
+  "sequences": 32,
+  "gt_objects": 92218,
+  "gt_payload_sha256": "7157e2feccab5530211cc4809427824737a1ad7e080dea0545a440f1c6b55e91",
+  "gt_native_oracle_parent_sha256": "fc977e2be6f07def026fdc5d8b9ee3291e2ed94c749c0239f9af799d253763c1",
+  "gt_projection_sha256": "db03624f5c67ac4a747d0af9866842fa01fd2634f8bd004ef81643a329a3a1e8",
+  "gt_prior_metric_adapter_qualified": false,
+  "original_composition_sha256": "3286b1914d20eb6f0d17d8720b13a0b50f9a720d05850b803b1a9d4042dc2b24",
+  "seed_frozen_identities": {
+    "1337": {
+      "feature_method": "rbf-pointpillar-bev128-bilinear-l2-v1",
+      "feature_checkpoint_sha256": "c6982b189ff2852f62d583ecbc271b688aeb4d4ada3822ecf02ed6bd01488907",
+      "calibration_sha256": "946b4543a39f5edba953863ff854d69bc123c2418947350695533387d7f24697",
+      "detector_checkpoint_sha256": {
+        "infrastructure-side": "c6982b189ff2852f62d583ecbc271b688aeb4d4ada3822ecf02ed6bd01488907",
+        "vehicle-side": "c6982b189ff2852f62d583ecbc271b688aeb4d4ada3822ecf02ed6bd01488907"
+      }
+    },
+    "2027": {
+      "feature_method": "rbf-pointpillar-bev128-bilinear-l2-v1",
+      "feature_checkpoint_sha256": "2b00c50b9759ccefd72dc60fb6b81c0115b49fb5ade9c48678280373eb0d9ed6",
+      "calibration_sha256": "01fe89d672534aea6a99e6e1ef03ccd1263ba874a440387019d25f8e29166d43",
+      "detector_checkpoint_sha256": {
+        "infrastructure-side": "2b00c50b9759ccefd72dc60fb6b81c0115b49fb5ade9c48678280373eb0d9ed6",
+        "vehicle-side": "2b00c50b9759ccefd72dc60fb6b81c0115b49fb5ade9c48678280373eb0d9ed6"
+      }
+    },
+    "3407": {
+      "feature_method": "rbf-pointpillar-bev128-bilinear-l2-v1",
+      "feature_checkpoint_sha256": "0882c4d76db9cca3fd17f833c62b97cba6560b2c7bf75ac01e093ab8404c7e4e",
+      "calibration_sha256": "4d983bda63c9122f3b221ae8799c15095610bb0b53f4931601df6fa3ccdd0bb4",
+      "detector_checkpoint_sha256": {
+        "infrastructure-side": "0882c4d76db9cca3fd17f833c62b97cba6560b2c7bf75ac01e093ab8404c7e4e",
+        "vehicle-side": "0882c4d76db9cca3fd17f833c62b97cba6560b2c7bf75ac01e093ab8404c7e4e"
+      }
+    }
+  },
+  "groups_by_delay_us": {
+    "0": {
+      "1337": {
+        "cache_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed1337/cache/manifest.json",
+          "sha256": "e2223b7b47efe9e2e26d508cf4f0f8dc2d3a2a9386607d125bf00bfd1ddefa50"
+        },
+        "schedule": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/train-seed1337-delay0us-candidate.jsonl",
+          "sha256": "d1836f8702ab54d70765a6cb0a14ee4055f7545ad70bf9a459f5ee232fd04b2d"
+        },
+        "gt_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-full-train-world-BEV-evaluation-GT-20261011/manifest.json",
+          "sha256": "54ca7e8a23c32b09c92acf3f039c46f60e389f591a0b3a9d14e4e50fc466b8b6"
+        },
+        "original_nominal_admission": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/train-seed1337-nominal-admission.json",
+          "sha256": "430fa35be5467b2e8263b4d47b8fbc76fb7e00f03381f5f1b70b3a4f23a27396"
+        },
+        "resolved_nominal_admission": {
+          "formal_config": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-formal-variant-config-recovery-20260929/v2v4real-nominal-10hz-formal-v1.json",
+            "sha256": "40479859c407db27cc7e609c889a447057319905f94e887769ef919d57004334"
+          },
+          "source_clock": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed1337/contract/clock.json",
+            "sha256": "d50ff03e46e0122bcebe2ef4e234b4140921c630c25dff1daea7e51e8c79d912"
+          },
+          "mapping": {
+            "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/train-seed1337-clock-adapter.json",
+            "sha256": "4b920539977b1ed6781cb2bfe983ff6dc6b81341a209459d0802ffd0eae9f41c"
+          },
+          "projection": {
+            "path": "/Volumes/Data/test/recover-before-fuse/historical/live-audit-20260926/72599160425d47ca9b7e8916bbb77b42/frames.jsonl",
+            "sha256": "db03624f5c67ac4a747d0af9866842fa01fd2634f8bd004ef81643a329a3a1e8"
+          }
+        },
+        "original_configuration": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/train-seed1337-delay0us-bound-configuration.json",
+          "sha256": "b6a1cfe232d731bcd4fdbcfdc600134f02c9e5de88b52c8d391a67295434f675"
+        },
+        "checkpoint": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/checkpoint-seed1337.json",
+          "sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b"
+        }
+      },
+      "2027": {
+        "cache_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed2027/cache/manifest.json",
+          "sha256": "0f2766512168afeade5371684c30b478022f7212d317f926490b016ffa19c7db"
+        },
+        "schedule": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed2027-nominal/train-seed2027-delay0us-candidate.jsonl",
+          "sha256": "39db085c08b766a0ada2c81535306a3ce29f9cdd721a6cce5f1d22f82d3ab51b"
+        },
+        "gt_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-full-train-world-BEV-evaluation-GT-20261011/manifest.json",
+          "sha256": "54ca7e8a23c32b09c92acf3f039c46f60e389f591a0b3a9d14e4e50fc466b8b6"
+        },
+        "original_nominal_admission": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed2027-nominal/train-seed2027-nominal-admission.json",
+          "sha256": "fddfdf372569d442737c29ee9323a225394e6114009268775b4ed872ab89c9f0"
+        },
+        "resolved_nominal_admission": {
+          "formal_config": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-formal-variant-config-recovery-20260929/v2v4real-nominal-10hz-formal-v1.json",
+            "sha256": "40479859c407db27cc7e609c889a447057319905f94e887769ef919d57004334"
+          },
+          "source_clock": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed2027/contract/clock.json",
+            "sha256": "d50ff03e46e0122bcebe2ef4e234b4140921c630c25dff1daea7e51e8c79d912"
+          },
+          "mapping": {
+            "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed2027-nominal/train-seed2027-clock-adapter.json",
+            "sha256": "4b920539977b1ed6781cb2bfe983ff6dc6b81341a209459d0802ffd0eae9f41c"
+          },
+          "projection": {
+            "path": "/Volumes/Data/test/recover-before-fuse/historical/live-audit-20260926/72599160425d47ca9b7e8916bbb77b42/frames.jsonl",
+            "sha256": "db03624f5c67ac4a747d0af9866842fa01fd2634f8bd004ef81643a329a3a1e8"
+          }
+        },
+        "original_configuration": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/train-seed2027-delay0us-bound-configuration.json",
+          "sha256": "b6a1cfe232d731bcd4fdbcfdc600134f02c9e5de88b52c8d391a67295434f675"
+        },
+        "checkpoint": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/checkpoint-seed2027.json",
+          "sha256": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645"
+        }
+      },
+      "3407": {
+        "cache_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed3407/cache/manifest.json",
+          "sha256": "deb967373507cf579f6c03c9a98023d7dcfd1ca424d5a37322b65a923721b4d8"
+        },
+        "schedule": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/train-seed3407-delay0us-candidate.jsonl",
+          "sha256": "362587723be072e1190483610355f7abfa7b458f419e4157370fb6b4635757d7"
+        },
+        "gt_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-full-train-world-BEV-evaluation-GT-20261011/manifest.json",
+          "sha256": "54ca7e8a23c32b09c92acf3f039c46f60e389f591a0b3a9d14e4e50fc466b8b6"
+        },
+        "original_nominal_admission": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/train-seed3407-nominal-admission.json",
+          "sha256": "2dc944c42015973328d287b2b46c5731aee33e7e5ab8491837c4f52ee8200ce7"
+        },
+        "resolved_nominal_admission": {
+          "formal_config": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-formal-variant-config-recovery-20260929/v2v4real-nominal-10hz-formal-v1.json",
+            "sha256": "40479859c407db27cc7e609c889a447057319905f94e887769ef919d57004334"
+          },
+          "source_clock": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed3407/contract/clock.json",
+            "sha256": "d50ff03e46e0122bcebe2ef4e234b4140921c630c25dff1daea7e51e8c79d912"
+          },
+          "mapping": {
+            "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/train-seed3407-clock-adapter.json",
+            "sha256": "4b920539977b1ed6781cb2bfe983ff6dc6b81341a209459d0802ffd0eae9f41c"
+          },
+          "projection": {
+            "path": "/Volumes/Data/test/recover-before-fuse/historical/live-audit-20260926/72599160425d47ca9b7e8916bbb77b42/frames.jsonl",
+            "sha256": "db03624f5c67ac4a747d0af9866842fa01fd2634f8bd004ef81643a329a3a1e8"
+          }
+        },
+        "original_configuration": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/train-seed3407-delay0us-bound-configuration.json",
+          "sha256": "b6a1cfe232d731bcd4fdbcfdc600134f02c9e5de88b52c8d391a67295434f675"
+        },
+        "checkpoint": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/checkpoint-seed3407.json",
+          "sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3"
+        }
+      }
+    },
+    "100000": {
+      "1337": {
+        "cache_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed1337/cache/manifest.json",
+          "sha256": "e2223b7b47efe9e2e26d508cf4f0f8dc2d3a2a9386607d125bf00bfd1ddefa50"
+        },
+        "schedule": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/train-seed1337-delay100000us-candidate.jsonl",
+          "sha256": "fd974646b3f114887e1a44fbb67022063440895f219f10ca4100d1088a5aff61"
+        },
+        "gt_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-full-train-world-BEV-evaluation-GT-20261011/manifest.json",
+          "sha256": "54ca7e8a23c32b09c92acf3f039c46f60e389f591a0b3a9d14e4e50fc466b8b6"
+        },
+        "original_nominal_admission": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/train-seed1337-nominal-admission.json",
+          "sha256": "430fa35be5467b2e8263b4d47b8fbc76fb7e00f03381f5f1b70b3a4f23a27396"
+        },
+        "resolved_nominal_admission": {
+          "formal_config": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-formal-variant-config-recovery-20260929/v2v4real-nominal-10hz-formal-v1.json",
+            "sha256": "40479859c407db27cc7e609c889a447057319905f94e887769ef919d57004334"
+          },
+          "source_clock": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed1337/contract/clock.json",
+            "sha256": "d50ff03e46e0122bcebe2ef4e234b4140921c630c25dff1daea7e51e8c79d912"
+          },
+          "mapping": {
+            "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/train-seed1337-clock-adapter.json",
+            "sha256": "4b920539977b1ed6781cb2bfe983ff6dc6b81341a209459d0802ffd0eae9f41c"
+          },
+          "projection": {
+            "path": "/Volumes/Data/test/recover-before-fuse/historical/live-audit-20260926/72599160425d47ca9b7e8916bbb77b42/frames.jsonl",
+            "sha256": "db03624f5c67ac4a747d0af9866842fa01fd2634f8bd004ef81643a329a3a1e8"
+          }
+        },
+        "original_configuration": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/train-seed1337-delay100000us-bound-configuration.json",
+          "sha256": "673c6413530b6580171c5cbd32afaf2da3c0d7b1424f57da0b3cf66d8ccad64e"
+        },
+        "checkpoint": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/checkpoint-seed1337.json",
+          "sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b"
+        }
+      },
+      "2027": {
+        "cache_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed2027/cache/manifest.json",
+          "sha256": "0f2766512168afeade5371684c30b478022f7212d317f926490b016ffa19c7db"
+        },
+        "schedule": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed2027-nominal/train-seed2027-delay100000us-candidate.jsonl",
+          "sha256": "d8317ba0309d82c33f6ef1efec95aafb3aa4d3f673ae4923b23d2991d5dd77fe"
+        },
+        "gt_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-full-train-world-BEV-evaluation-GT-20261011/manifest.json",
+          "sha256": "54ca7e8a23c32b09c92acf3f039c46f60e389f591a0b3a9d14e4e50fc466b8b6"
+        },
+        "original_nominal_admission": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed2027-nominal/train-seed2027-nominal-admission.json",
+          "sha256": "fddfdf372569d442737c29ee9323a225394e6114009268775b4ed872ab89c9f0"
+        },
+        "resolved_nominal_admission": {
+          "formal_config": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-formal-variant-config-recovery-20260929/v2v4real-nominal-10hz-formal-v1.json",
+            "sha256": "40479859c407db27cc7e609c889a447057319905f94e887769ef919d57004334"
+          },
+          "source_clock": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed2027/contract/clock.json",
+            "sha256": "d50ff03e46e0122bcebe2ef4e234b4140921c630c25dff1daea7e51e8c79d912"
+          },
+          "mapping": {
+            "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed2027-nominal/train-seed2027-clock-adapter.json",
+            "sha256": "4b920539977b1ed6781cb2bfe983ff6dc6b81341a209459d0802ffd0eae9f41c"
+          },
+          "projection": {
+            "path": "/Volumes/Data/test/recover-before-fuse/historical/live-audit-20260926/72599160425d47ca9b7e8916bbb77b42/frames.jsonl",
+            "sha256": "db03624f5c67ac4a747d0af9866842fa01fd2634f8bd004ef81643a329a3a1e8"
+          }
+        },
+        "original_configuration": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/train-seed2027-delay100000us-bound-configuration.json",
+          "sha256": "673c6413530b6580171c5cbd32afaf2da3c0d7b1424f57da0b3cf66d8ccad64e"
+        },
+        "checkpoint": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/checkpoint-seed2027.json",
+          "sha256": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645"
+        }
+      },
+      "3407": {
+        "cache_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed3407/cache/manifest.json",
+          "sha256": "deb967373507cf579f6c03c9a98023d7dcfd1ca424d5a37322b65a923721b4d8"
+        },
+        "schedule": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/train-seed3407-delay100000us-candidate.jsonl",
+          "sha256": "79ed02e375d8c1678a18f3e44ab9115c32cefcf9ff36b60c90a3c6ca50963ff1"
+        },
+        "gt_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-full-train-world-BEV-evaluation-GT-20261011/manifest.json",
+          "sha256": "54ca7e8a23c32b09c92acf3f039c46f60e389f591a0b3a9d14e4e50fc466b8b6"
+        },
+        "original_nominal_admission": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/train-seed3407-nominal-admission.json",
+          "sha256": "2dc944c42015973328d287b2b46c5731aee33e7e5ab8491837c4f52ee8200ce7"
+        },
+        "resolved_nominal_admission": {
+          "formal_config": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-formal-variant-config-recovery-20260929/v2v4real-nominal-10hz-formal-v1.json",
+            "sha256": "40479859c407db27cc7e609c889a447057319905f94e887769ef919d57004334"
+          },
+          "source_clock": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed3407/contract/clock.json",
+            "sha256": "d50ff03e46e0122bcebe2ef4e234b4140921c630c25dff1daea7e51e8c79d912"
+          },
+          "mapping": {
+            "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/train-seed3407-clock-adapter.json",
+            "sha256": "4b920539977b1ed6781cb2bfe983ff6dc6b81341a209459d0802ffd0eae9f41c"
+          },
+          "projection": {
+            "path": "/Volumes/Data/test/recover-before-fuse/historical/live-audit-20260926/72599160425d47ca9b7e8916bbb77b42/frames.jsonl",
+            "sha256": "db03624f5c67ac4a747d0af9866842fa01fd2634f8bd004ef81643a329a3a1e8"
+          }
+        },
+        "original_configuration": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/train-seed3407-delay100000us-bound-configuration.json",
+          "sha256": "673c6413530b6580171c5cbd32afaf2da3c0d7b1424f57da0b3cf66d8ccad64e"
+        },
+        "checkpoint": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/checkpoint-seed3407.json",
+          "sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3"
+        }
+      }
+    },
+    "200000": {
+      "1337": {
+        "cache_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed1337/cache/manifest.json",
+          "sha256": "e2223b7b47efe9e2e26d508cf4f0f8dc2d3a2a9386607d125bf00bfd1ddefa50"
+        },
+        "schedule": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/train-seed1337-delay200000us-candidate.jsonl",
+          "sha256": "96a40331504376efb2e0dee9118305241dda8ca4fd7a4972356d78f1bf7e2dde"
+        },
+        "gt_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-full-train-world-BEV-evaluation-GT-20261011/manifest.json",
+          "sha256": "54ca7e8a23c32b09c92acf3f039c46f60e389f591a0b3a9d14e4e50fc466b8b6"
+        },
+        "original_nominal_admission": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/train-seed1337-nominal-admission.json",
+          "sha256": "430fa35be5467b2e8263b4d47b8fbc76fb7e00f03381f5f1b70b3a4f23a27396"
+        },
+        "resolved_nominal_admission": {
+          "formal_config": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-formal-variant-config-recovery-20260929/v2v4real-nominal-10hz-formal-v1.json",
+            "sha256": "40479859c407db27cc7e609c889a447057319905f94e887769ef919d57004334"
+          },
+          "source_clock": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed1337/contract/clock.json",
+            "sha256": "d50ff03e46e0122bcebe2ef4e234b4140921c630c25dff1daea7e51e8c79d912"
+          },
+          "mapping": {
+            "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/train-seed1337-clock-adapter.json",
+            "sha256": "4b920539977b1ed6781cb2bfe983ff6dc6b81341a209459d0802ffd0eae9f41c"
+          },
+          "projection": {
+            "path": "/Volumes/Data/test/recover-before-fuse/historical/live-audit-20260926/72599160425d47ca9b7e8916bbb77b42/frames.jsonl",
+            "sha256": "db03624f5c67ac4a747d0af9866842fa01fd2634f8bd004ef81643a329a3a1e8"
+          }
+        },
+        "original_configuration": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/train-seed1337-delay200000us-bound-configuration.json",
+          "sha256": "13284195c955b9a216a82cbb62faa4cc8a41023d2a5dc8fd4377561eec7a58dc"
+        },
+        "checkpoint": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/checkpoint-seed1337.json",
+          "sha256": "555933fe561286b8cfeeda138f55aa49cdd19f718ea1783c2ed7700497f8c18b"
+        }
+      },
+      "2027": {
+        "cache_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed2027/cache/manifest.json",
+          "sha256": "0f2766512168afeade5371684c30b478022f7212d317f926490b016ffa19c7db"
+        },
+        "schedule": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed2027-nominal/train-seed2027-delay200000us-candidate.jsonl",
+          "sha256": "f5cf66d550372543c909298fd649a6990f393bea2163c66ce0d5f5afa3815b04"
+        },
+        "gt_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-full-train-world-BEV-evaluation-GT-20261011/manifest.json",
+          "sha256": "54ca7e8a23c32b09c92acf3f039c46f60e389f591a0b3a9d14e4e50fc466b8b6"
+        },
+        "original_nominal_admission": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed2027-nominal/train-seed2027-nominal-admission.json",
+          "sha256": "fddfdf372569d442737c29ee9323a225394e6114009268775b4ed872ab89c9f0"
+        },
+        "resolved_nominal_admission": {
+          "formal_config": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-formal-variant-config-recovery-20260929/v2v4real-nominal-10hz-formal-v1.json",
+            "sha256": "40479859c407db27cc7e609c889a447057319905f94e887769ef919d57004334"
+          },
+          "source_clock": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed2027/contract/clock.json",
+            "sha256": "d50ff03e46e0122bcebe2ef4e234b4140921c630c25dff1daea7e51e8c79d912"
+          },
+          "mapping": {
+            "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed2027-nominal/train-seed2027-clock-adapter.json",
+            "sha256": "4b920539977b1ed6781cb2bfe983ff6dc6b81341a209459d0802ffd0eae9f41c"
+          },
+          "projection": {
+            "path": "/Volumes/Data/test/recover-before-fuse/historical/live-audit-20260926/72599160425d47ca9b7e8916bbb77b42/frames.jsonl",
+            "sha256": "db03624f5c67ac4a747d0af9866842fa01fd2634f8bd004ef81643a329a3a1e8"
+          }
+        },
+        "original_configuration": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/train-seed2027-delay200000us-bound-configuration.json",
+          "sha256": "13284195c955b9a216a82cbb62faa4cc8a41023d2a5dc8fd4377561eec7a58dc"
+        },
+        "checkpoint": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/checkpoint-seed2027.json",
+          "sha256": "82b182de9a7791184bd1f751f2c86142918db9a83a75c891c9d0898fe4d93645"
+        }
+      },
+      "3407": {
+        "cache_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed3407/cache/manifest.json",
+          "sha256": "deb967373507cf579f6c03c9a98023d7dcfd1ca424d5a37322b65a923721b4d8"
+        },
+        "schedule": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/train-seed3407-delay200000us-candidate.jsonl",
+          "sha256": "685b438427969b457f31c3ff21b34b6bf836bfcc70f8cb5f0785b72eff59ab55"
+        },
+        "gt_manifest": {
+          "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-full-train-world-BEV-evaluation-GT-20261011/manifest.json",
+          "sha256": "54ca7e8a23c32b09c92acf3f039c46f60e389f591a0b3a9d14e4e50fc466b8b6"
+        },
+        "original_nominal_admission": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/train-seed3407-nominal-admission.json",
+          "sha256": "2dc944c42015973328d287b2b46c5731aee33e7e5ab8491837c4f52ee8200ce7"
+        },
+        "resolved_nominal_admission": {
+          "formal_config": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-formal-variant-config-recovery-20260929/v2v4real-nominal-10hz-formal-v1.json",
+            "sha256": "40479859c407db27cc7e609c889a447057319905f94e887769ef919d57004334"
+          },
+          "source_clock": {
+            "path": "/Volumes/Data/test/recover-before-fuse/artifacts/v2v4real-motion-contract-and-9d-bridge-20261006T155046228454Z/train-seed3407/contract/clock.json",
+            "sha256": "d50ff03e46e0122bcebe2ef4e234b4140921c630c25dff1daea7e51e8c79d912"
+          },
+          "mapping": {
+            "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/seed3407-nominal/train-seed3407-clock-adapter.json",
+            "sha256": "4b920539977b1ed6781cb2bfe983ff6dc6b81341a209459d0802ffd0eae9f41c"
+          },
+          "projection": {
+            "path": "/Volumes/Data/test/recover-before-fuse/historical/live-audit-20260926/72599160425d47ca9b7e8916bbb77b42/frames.jsonl",
+            "sha256": "db03624f5c67ac4a747d0af9866842fa01fd2634f8bd004ef81643a329a3a1e8"
+          }
+        },
+        "original_configuration": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/train-seed3407-delay200000us-bound-configuration.json",
+          "sha256": "13284195c955b9a216a82cbb62faa4cc8a41023d2a5dc8fd4377561eec7a58dc"
+        },
+        "checkpoint": {
+          "path": "/Volumes/Data/transvision/docs/recover-before-fuse/v2v-full-replay-inputs-20261011/bound-run-composition-20261021/checkpoint-seed3407.json",
+          "sha256": "39b350311929cbf9cb6f924af88894d69a37233e14284e0d76222975cb7a92c3"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+
+\onecolumn
+\section{Frozen Candidate-Existence Calibration Diagnostics}
+\label{sec:existing-candidate-calibration}
+\noindent\textbf{Scope.} These are existing binary candidate-existence diagnostics, not calibration of a joint identity posterior, a TV/recovery certificate, or native tracking metrics. Parameters are fitted on frozen train inputs and unchanged here. SPD val is seen and exploratory. V2V4Real official test has known train/test content overlap; these diagnostics do not establish independent generalization. The separate rigid-pose and native-metric admission gates remain unresolved and are not bypassed.
+
+\noindent\textbf{Protocol.} Three seeds (1337, 2027, 3407); ten fixed equal-width probability bins. The reported mean and sample standard deviation $s$ are across seeds, not pooled candidates. Intervals are for calibrated minus raw scores using 10,000 paired sequence-cluster resamples with seed 1337 and the same sequence draws across seeds, sides and score types. Matching preserves frozen raw-score order, same class and strict XY distance below 2\,m with one-to-one matches per source frame. SPD retains original converted-GT order. Candidates follow the original raw-score threshold 0.05 and all-class top-64 policy. NLL uses natural logarithms. All subgroup rows and intervals crossing zero are retained; aggregate improvement is not claimed for every subgroup.
+
+\noindent\textbf{Coverage and source.} SPD has 21 sequences and 7,189 source frames per seed, with 162,526 / 162,663 / 161,220 selected candidates. V2V4Real has all nine official-test sequences, 1,993 paired frames (3,986 source frames) per seed, and 695,319 candidates across three seeds. Original scalar/vector matching, probability checks and independent statistical aggregation audits are preserved. Current calibration-parameter bytes match the six current frontend registrations. This manuscript update copies the audited result scalars without refitting, rematching or rerunning bootstrap. Full-precision tables, original reports and SHA receipts are included in the review package; raw detector/GT corpora and offline arrays remain separately pinned external assets.
+
+\small
+\begin{center}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.06}
+\begin{tabular}{llrrr}
+\toprule
+Side / class & Metric & Raw mean $\pm s$ & Calibrated mean $\pm s$ & Paired $\Delta$ 95\% CI\\
+\midrule
+Both / all-classes & BRIER & $0.134062\pm0.003525$ & $0.119628\pm0.001661$ & $[-0.020019,-0.009291]$\\
+Both / car & BRIER & $0.139181\pm0.004341$ & $0.127394\pm0.002322$ & $[-0.015007,-0.008172]$\\
+Both / bicycle & BRIER & $0.133975\pm0.003581$ & $0.120393\pm0.002548$ & $[-0.025404,-0.003091]$\\
+Both / pedestrian & BRIER & $0.083695\pm0.009248$ & $0.040264\pm0.007601$ & $[-0.061375,-0.023942]$\\
+Vehicle / all-classes & BRIER & $0.120094\pm0.004939$ & $0.103167\pm0.002503$ & $[-0.021439,-0.012243]$\\
+Vehicle / car & BRIER & $0.137365\pm0.005135$ & $0.120978\pm0.002853$ & $[-0.022187,-0.010417]$\\
+Vehicle / bicycle & BRIER & $0.101500\pm0.007421$ & $0.085633\pm0.004926$ & $[-0.021787,-0.010121]$\\
+Vehicle / pedestrian & BRIER & $0.046842\pm0.003838$ & $0.021084\pm0.000414$ & $[-0.031947,-0.017930]$\\
+Infrastructure / all-classes & BRIER & $0.148333\pm0.001528$ & $0.136414\pm0.000241$ & $[-0.021549,-0.003359]$\\
+Infrastructure / car & BRIER & $0.140865\pm0.003571$ & $0.133306\pm0.001928$ & $[-0.011887,-0.003082]$\\
+Infrastructure / bicycle & BRIER & $0.174684\pm0.009348$ & $0.163728\pm0.005629$ & $[-0.032796,0.012479]$\\
+Infrastructure / pedestrian & BRIER & $0.135308\pm0.020558$ & $0.065891\pm0.015432$ & $[-0.112605,-0.024302]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent\textbf{Table C1.} SPD seen-val exploratory diagnostics; all sides and three original classes are retained. Lower values are better. Six decimal places are shown; the machine-readable table preserves original precision.
+\par\medskip
+\begin{center}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.06}
+\begin{tabular}{llrrr}
+\toprule
+Side / class & Metric & Raw mean $\pm s$ & Calibrated mean $\pm s$ & Paired $\Delta$ 95\% CI\\
+\midrule
+Both / all-classes & NLL & $0.430023\pm0.009713$ & $0.387660\pm0.004808$ & $[-0.057832,-0.028094]$\\
+Both / car & NLL & $0.445258\pm0.012668$ & $0.410417\pm0.006881$ & $[-0.045541,-0.023434]$\\
+Both / bicycle & NLL & $0.426739\pm0.008948$ & $0.388073\pm0.008448$ & $[-0.070884,-0.010414]$\\
+Both / pedestrian & NLL & $0.291349\pm0.023785$ & $0.162095\pm0.021015$ & $[-0.172297,-0.081042]$\\
+Vehicle / all-classes & NLL & $0.393059\pm0.013394$ & $0.343741\pm0.006868$ & $[-0.060838,-0.037543]$\\
+Vehicle / car & NLL & $0.438870\pm0.014090$ & $0.393329\pm0.007715$ & $[-0.060753,-0.030345]$\\
+Vehicle / bicycle & NLL & $0.342850\pm0.019503$ & $0.298809\pm0.014598$ & $[-0.058415,-0.030031]$\\
+Vehicle / pedestrian & NLL & $0.201758\pm0.010421$ & $0.101499\pm0.001971$ & $[-0.121517,-0.073423]$\\
+Infrastructure / all-classes & NLL & $0.467787\pm0.004573$ & $0.432452\pm0.001763$ & $[-0.062931,-0.009653]$\\
+Infrastructure / car & NLL & $0.451157\pm0.011176$ & $0.426166\pm0.006669$ & $[-0.041521,-0.007633]$\\
+Infrastructure / bicycle & NLL & $0.532051\pm0.027000$ & $0.499369\pm0.012848$ & $[-0.092908,0.030357]$\\
+Infrastructure / pedestrian & NLL & $0.416504\pm0.048597$ & $0.242875\pm0.037675$ & $[-0.281725,-0.059438]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent\textbf{Table C2.} SPD seen-val exploratory diagnostics; all sides and three original classes are retained. Lower values are better. Six decimal places are shown; the machine-readable table preserves original precision.
+\par\medskip
+\clearpage
+\begin{center}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.06}
+\begin{tabular}{llrrr}
+\toprule
+Side / class & Metric & Raw mean $\pm s$ & Calibrated mean $\pm s$ & Paired $\Delta$ 95\% CI\\
+\midrule
+Both / all-classes & ECE & $0.093794\pm0.005200$ & $0.016690\pm0.003316$ & $[-0.084290,-0.055728]$\\
+Both / car & ECE & $0.088364\pm0.007453$ & $0.021585\pm0.002087$ & $[-0.071120,-0.048875]$\\
+Both / bicycle & ECE & $0.091078\pm0.005626$ & $0.028434\pm0.008224$ & $[-0.092217,-0.015425]$\\
+Both / pedestrian & ECE & $0.156456\pm0.013123$ & $0.031171\pm0.009503$ & $[-0.136806,-0.096383]$\\
+Vehicle / all-classes & ECE & $0.100079\pm0.004864$ & $0.014391\pm0.006162$ & $[-0.088492,-0.070679]$\\
+Vehicle / car & ECE & $0.098255\pm0.004367$ & $0.017199\pm0.003188$ & $[-0.084549,-0.062983]$\\
+Vehicle / bicycle & ECE & $0.097250\pm0.005248$ & $0.020410\pm0.007075$ & $[-0.084324,-0.062197]$\\
+Vehicle / pedestrian & ECE & $0.125853\pm0.009051$ & $0.010157\pm0.001556$ & $[-0.125875,-0.100710]$\\
+Infrastructure / all-classes & ECE & $0.087373\pm0.007356$ & $0.022983\pm0.002523$ & $[-0.079040,-0.024415]$\\
+Infrastructure / car & ECE & $0.079227\pm0.011034$ & $0.034280\pm0.009940$ & $[-0.054514,-0.011824]$\\
+Infrastructure / bicycle & ECE & $0.088140\pm0.018566$ & $0.057544\pm0.010723$ & $[-0.095680,0.050509]$\\
+Infrastructure / pedestrian & ECE & $0.201960\pm0.036331$ & $0.072019\pm0.027150$ & $[-0.161609,-0.067424]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent\textbf{Table C3.} SPD seen-val exploratory expected calibration error. These values describe candidate existence, not identity-posterior correctness.
+\par\medskip
+\begin{center}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.06}
+\begin{tabular}{llrrr}
+\toprule
+Side / class & Metric & Raw mean $\pm s$ & Calibrated mean $\pm s$ & Paired $\Delta$ 95\% CI\\
+\midrule
+Both / vehicle & BRIER & $0.086001\pm0.001465$ & $0.076676\pm0.001708$ & $[-0.010729,-0.007465]$\\
+Both / vehicle & NLL & $0.304974\pm0.004048$ & $0.259789\pm0.005765$ & $[-0.054109,-0.036034]$\\
+Both / vehicle & ECE & $0.091511\pm0.000675$ & $0.012595\pm0.003126$ & $[-0.084913,-0.060992]$\\
+Vehicle / vehicle & BRIER & $0.083470\pm0.001261$ & $0.074556\pm0.002039$ & $[-0.009959,-0.007408]$\\
+Vehicle / vehicle & NLL & $0.298396\pm0.003409$ & $0.258619\pm0.006459$ & $[-0.048316,-0.032961]$\\
+Vehicle / vehicle & ECE & $0.088828\pm0.004167$ & $0.030573\pm0.003733$ & $[-0.073646,-0.043457]$\\
+Infrastructure / vehicle & BRIER & $0.088456\pm0.002204$ & $0.078734\pm0.003225$ & $[-0.011709,-0.007416]$\\
+Infrastructure / vehicle & NLL & $0.311355\pm0.005663$ & $0.260929\pm0.009102$ & $[-0.063164,-0.037789]$\\
+Infrastructure / vehicle & ECE & $0.095060\pm0.002832$ & $0.018220\pm0.004987$ & $[-0.082652,-0.060530]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent\textbf{Table C4.} V2V4Real official-test merged-vehicle diagnostics. Known train/test content overlap precludes an independent generalization claim. Lower values are better; the separate native evaluation gates are unchanged.
+\par\medskip
+\noindent\textbf{Claim boundary.} These rows can support a limited statement about the frozen binary-existence diagnostic. They do not close the A--K campaign, validate learned-priority training, identify a causal recovery gain, establish a joint-posterior quality bound, or substitute for the required complete-method, same-resource and native tracking comparisons. Calibration candidate/label definitions and subgroup coverage must stay attached whenever a row is reused.
+\normalsize

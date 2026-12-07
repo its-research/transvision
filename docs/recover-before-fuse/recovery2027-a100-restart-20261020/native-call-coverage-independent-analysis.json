@@ -1,0 +1,79 @@
+{
+  "at": "2026-10-20T04:40:34.938806+00:00",
+  "tasks": {
+    "projection": {
+      "progress_sha256": "9ab0bee52c85956a95fbefc018978c83e6b852548c67716a561740c446e03d1f",
+      "call_increases": [
+        {
+          "event": 2,
+          "delta_calls": 18,
+          "cumulative_calls": 18
+        },
+        {
+          "event": 3,
+          "delta_calls": 150,
+          "cumulative_calls": 168
+        },
+        {
+          "event": 6,
+          "delta_calls": 4096,
+          "cumulative_calls": 4264
+        },
+        {
+          "event": 7,
+          "delta_calls": 4096,
+          "cumulative_calls": 8360
+        },
+        {
+          "event": 8,
+          "delta_calls": 4096,
+          "cumulative_calls": 12456
+        }
+      ],
+      "events9_through451_native_call_delta": 0,
+      "event313_native_call_delta": 0,
+      "wrapper_count_event8": 123,
+      "wrapper_count_event451": 5380
+    },
+    "combined": {
+      "progress_sha256": "48c72867a1520a3d24131213774a3bf483f2040138ebc2020f10ff6ee8c97036",
+      "call_increases": [
+        {
+          "event": 2,
+          "delta_calls": 18,
+          "cumulative_calls": 18
+        },
+        {
+          "event": 3,
+          "delta_calls": 150,
+          "cumulative_calls": 168
+        },
+        {
+          "event": 6,
+          "delta_calls": 4096,
+          "cumulative_calls": 4264
+        },
+        {
+          "event": 7,
+          "delta_calls": 4096,
+          "cumulative_calls": 8360
+        },
+        {
+          "event": 8,
+          "delta_calls": 4096,
+          "cumulative_calls": 12456
+        }
+      ],
+      "events9_through451_native_call_delta": 0,
+      "event313_native_call_delta": 0,
+      "wrapper_count_event8": 123,
+      "wrapper_count_event451": 5380
+    }
+  },
+  "interpretation": "Instrumented native children calls stop increasing after event8. This path did not execute during event313; max_native_workers=8 is a cumulative maximum, not event-local utilization. Other uninstrumented work requires profiling before optimization.",
+  "scientific_acceptance": false,
+  "metric_source": {
+    "docs/recover-before-fuse/recovery2027-threaded-optimization-20261019/prepared_threaded_factors_candidate.py": "76eccc981db7450395fe01529b49dbf9e4ff2f848cbc72779804bf2e014f466a",
+    "docs/recover-before-fuse/recovery2027-threaded-optimization-20261019/prepared_threaded_factors_v2_candidate.py": "ed453db6fc90f18368202ece3799404f05fbbd3663239c59542741079e9b7aa6"
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "checked_at": "2026-10-21T20:41:34.666719+08:00",
+  "mode": "existing_byte_source_coverage_and_recorded_value_join",
+  "run_id": "9bd5ab6dde264728ab4b4195c63c8c21",
+  "original_members_read_back": 94,
+  "report_references_read_back": 13,
+  "auditor_source_bindings": {
+    "independent-full-event-byte-factor-admission.json": "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_full_event_bytes.py",
+    "independent-continuous-state-admission.json": "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_continuous_states.py",
+    "independent-continuous-linux-state-admission.json": "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_continuous_states.py",
+    "independent-frontier-mass-admission.json": "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_frontier_mass.py",
+    "independent-full-partition-dp-admission.json": "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_partition_dp.py",
+    "independent-full-partition-decimal-admission.json": "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_partition_decimal.py",
+    "independent-retained-decision-admission.json": "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_retained_decisions.py",
+    "independent-global-output-risk-admission.json": "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_global_output_risk.py",
+    "independent-global-root-marginal-admission.json": "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_global_root_marginals.py",
+    "independent-all-events-global-root-marginal-admission.json": "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_all_events_global_root_marginals.py"
+  },
+  "files": {
+    "/Users/lbin/transvision/docs/recover-before-fuse/revalidate_stage2_physical_evidence_20261021.py": {
+      "sha256": "da6954c5f865a0a01f7ddd4310e19fdf823a87d61734ea8de8dd0de9849ca1a0",
+      "bytes": 8523
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/complete-replay-qualification-current.json": {
+      "sha256": "b451e567a5323941b504aaf671ac12923e73d7666e663c2ce13f417088e44041",
+      "bytes": 7850
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/independent-byte-readback.json": {
+      "sha256": "45ce2a36042b4d456acc867374c08cd8e65961636d3b70dbf5d3aad33dc9b465",
+      "bytes": 18041
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/independent-full-event-byte-factor-admission.json": {
+      "sha256": "880b165919f89a1331c18dfcda552b3ff25c2e920a3a5d6ebd82f741b30858f1",
+      "bytes": 1023
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/receipt.json": {
+      "sha256": "e2242e8b9a9b3e642ef1d7a51c4d191c27724d1ecc9a9d1cf3c01861b480bf6a",
+      "bytes": 640
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/independent-continuous-state-admission.json": {
+      "sha256": "88ba34f3cc4d78ea541ea0f1de2eaefd2f60cab4b86f8bd2f15e2a7626a89269",
+      "bytes": 52064
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/independent-continuous-linux-state-admission.json": {
+      "sha256": "b06409c5dc148048852a6c236ba275470d691278abbc00fbacc681dc3ad9a9e4",
+      "bytes": 1434
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/independent-frontier-mass-admission.json": {
+      "sha256": "6cd12c7e82313fa18c78c01ac51018e87417bdcd76c4fc0a076978e3d86b1980",
+      "bytes": 1283
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/independent-full-partition-dp-admission.json": {
+      "sha256": "2951809d167355f9b21374e7000bb41e52cbf8f92ae8128351ddacf114e1ce14",
+      "bytes": 16576
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/independent-full-partition-decimal-admission.json": {
+      "sha256": "667b3b20b1e6c21a0d1f2c9f6c53b2d9ccaf504262687f6e3c615151f4de9c9e",
+      "bytes": 19425
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/independent-retained-decision-admission.json": {
+      "sha256": "c33eba55ffc5c954614b6b54cdfb7e7b241caf798606cb5003c2459c3962c45f",
+      "bytes": 19970
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/independent-global-output-risk-admission.json": {
+      "sha256": "8de06267b2b4ad2787aa14515afcb99de900c6fb550fd9ff68320706084dc949",
+      "bytes": 36756
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/independent-global-root-marginal-admission.json": {
+      "sha256": "239128b60e4cb6af3d1d99f654948b5c65ae236b2f185a6fdf66c2b3f9b2ade4",
+      "bytes": 510695
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/independent-all-events-global-root-marginal-admission.json": {
+      "sha256": "a90dcbe470ffbed3530130037a281a64686b3a58bebadd75c87a45fdc8db4a10",
+      "bytes": 3184856
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/independent-all-events-global-regret-bound-admission.json": {
+      "sha256": "425333e4cfcbe92d58da9e58a0585c12ed5d9581ad66c449e579cbda99522ee8",
+      "bytes": 7302
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/execution-contract.json": {
+      "sha256": "5b3432ec62e1c6176f57000f2263c0fe3fc160675a60b1fb7c4223caf8f047da",
+      "bytes": 12584
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/100000-audit.json": {
+      "sha256": "f94fb032668f84887425020a8dc4e2c4c38a184b0ad853025cad00163d14a3e0",
+      "bytes": 375405
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/400000-audit.json": {
+      "sha256": "85a84305f9ec68490483230d3fb3dcf851b95f19b201a77fc6c9808363b4072d",
+      "bytes": 1044506
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/2000000-audit.json": {
+      "sha256": "fe166de31827ed499f5443320bded44052fe3694460d2e27a625a93eaf9b3c8e",
+      "bytes": 1579043
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1700000-audit.json": {
+      "sha256": "c09ab202c12a816b95b6278f9e023473c25e0fd30e57bd553f1f6e8558f20f7c",
+      "bytes": 1171610
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/200000-prediction.json": {
+      "sha256": "102b1292d2913b600c05fda927e8598cb3dcd24de6b4063d9f4f15ee90a2de44",
+      "bytes": 6752
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1800000-audit.json": {
+      "sha256": "3166800b4d4041a5a0e10b6cb9da30249e43f6676c8a17a864fdbdef42329534",
+      "bytes": 1300776
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/800000-prediction.json": {
+      "sha256": "61c57dd2e9fd2d63f1ccdd278d8f47ed72b9ac02f4dcd955e9c4137f006cdde9",
+      "bytes": 21105
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1400000-prediction.json": {
+      "sha256": "97b2f886b3e7334fc6e5d2c17ddf7fc0819b33631afc0f1ff4e48d239b141fe8",
+      "bytes": 36591
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/0-prediction.json": {
+      "sha256": "810e27f5694440402a88a83e8ed8d1198454f5dc4423e6d40c0295f44de5bfaa",
+      "bytes": 1407
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/500000-audit.json": {
+      "sha256": "0f625280ee6765507552c296a0ffed26693535899f9419a62f3b017367a1ef7c",
+      "bytes": 1232737
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/2000000-prediction.json": {
+      "sha256": "980df576fa27665fb0ee59b243f7da3d4990cb65a1b52ef80af49166ee44c741",
+      "bytes": 50807
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/300000-audit.json": {
+      "sha256": "8086da6a724cfb1fcae61fbf32998f8e199e120cb1e9c4e46bb60b3fcb3111e7",
+      "bytes": 845472
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1100000-audit.json": {
+      "sha256": "24d0f1009c78640b3d5af5857560f76f4ecc82e2e35c902eddb5d8abd464fbae",
+      "bytes": 203617
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/factors.json": {
+      "sha256": "f47cb441aae41541e41300936cc07390766d3aabda3730e36030e3cfd989fd26",
+      "bytes": 66372
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/400000-prediction.json": {
+      "sha256": "7b46b71957cbc74d7fa2c6c24bb21845bd4200d7cf32db8f8224dce738fec5a8",
+      "bytes": 11830
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1600000-prediction.json": {
+      "sha256": "3dc62f6d81c23154e1e46db8d29d0e93c989d60f29777cac65996f84782cf777",
+      "bytes": 42178
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1300000-audit.json": {
+      "sha256": "95399b28258d673aaa0bde3e4235895ffb98cd7995458cd1f5b734bdd6515f9e",
+      "bytes": 552567
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/300000-prediction.json": {
+      "sha256": "254bbd88bc77cc7bc637de21d07334cb0d72ded6bef82bf2cbb245e02f19557d",
+      "bytes": 9236
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/input.json": {
+      "sha256": "61a427e3b51ffef1a33bc10f2c71a7cd65c90c337c942e01254d9af8938a8f65",
+      "bytes": 48221
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1500000-prediction.json": {
+      "sha256": "9b6f28e86b0a9ed2d2c08f3a6979094c89c371ed136ce3dabbf4285068f5f433",
+      "bytes": 38807
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1800000-prediction.json": {
+      "sha256": "c72fa03b4ff052056fdc4c1386a4a69ed6e3632fc0d47289f28e5f3076416e39",
+      "bytes": 46822
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/500000-prediction.json": {
+      "sha256": "2522088b885d5d45f4b4d8bfd5076aef6ec15807b8587d366e8fe47b761f6b4a",
+      "bytes": 14274
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/700000-prediction.json": {
+      "sha256": "b8afa691e1e0c28702efd98388d0971c673d0f29e5d28216f22046e51080ed0d",
+      "bytes": 18721
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/0-audit.json": {
+      "sha256": "d74f477cc7bfeb845de8cf0300f6879b9301128b24afc5bce4007d720edd4d15",
+      "bytes": 7234
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1900000-audit.json": {
+      "sha256": "6b7bf156c97d174c33c1fdcd5a3bb9c9d87213496a8d47e1ed5e4a77ad8810ea",
+      "bytes": 1424638
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/100000-prediction.json": {
+      "sha256": "2385af69ea75609b2312c873891b3aa8497cb7f52141a1b97efa82d526d4fd7c",
+      "bytes": 3884
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1000000-audit.json": {
+      "sha256": "461fd9d6a0595628775625ad00584bfbff04443601473b28eecd9d308fdcd7ad",
+      "bytes": 1926280
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/200000-audit.json": {
+      "sha256": "d05c2fcfa69ac71cbb4c5621a59fc53966c0ed77db2da2427a0359155d760613",
+      "bytes": 628185
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/900000-audit.json": {
+      "sha256": "eacd881f8bae4f2612101aed1bec1db42a6a0c962ceea2b432fdd705fd4052a1",
+      "bytes": 1944250
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1600000-audit.json": {
+      "sha256": "bbd9e3ce8bf3859f578323337d5fa16d78e1932bd41b3ce51dbb853ace04892a",
+      "bytes": 1030374
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1300000-prediction.json": {
+      "sha256": "4b94129f6c924118eddf52c17c56b4bd3d404a4e21c9092c26adaf3a1de27c45",
+      "bytes": 34170
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1400000-audit.json": {
+      "sha256": "89a09e65dd023a0eee0257c09f8470266c80f25cf4a0233ea847e8004e2eb807",
+      "bytes": 710697
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/700000-audit.json": {
+      "sha256": "5ff464cc86d5406a2be8a0505700ea662b45deec2d50b19f582ba7d8148d9f8f",
+      "bytes": 1593611
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1900000-prediction.json": {
+      "sha256": "481cf1c0a797a77b6981ac11a6c5f0e5e2eb2ef4f1e7fd729b5b76f15ead2279",
+      "bytes": 49039
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/600000-audit.json": {
+      "sha256": "0e92680a0e6739c6284bc1dbb896626c04756fe13011f121faeea5991c8886e5",
+      "bytes": 1412224
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1200000-prediction.json": {
+      "sha256": "5676a969c44b23bcf7205dd6786891b7486f300cf157da750bafaed79166e9a3",
+      "bytes": 31792
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1700000-prediction.json": {
+      "sha256": "fd26767995b09591efb5f5e4af0cb9cc5ab05d5135681640c9907dd042b18748",
+      "bytes": 44526
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/event-log.jsonl": {
+      "sha256": "1079352dd8bfd94687a3e0f4dc1bccfa4fffcb3108e321d8985b9d98fe668e51",
+      "bytes": 5596
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1200000-audit.json": {
+      "sha256": "2c239d4a11b89ad3884d8c77dd0e83f1723c9199fcfb7ab88c24de7d088291d3",
+      "bytes": 393763
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/800000-audit.json": {
+      "sha256": "83bbb89a09b80cfc18de6a518ef2a4e44aabe294968bf54e7338bf6366ad039c",
+      "bytes": 1782059
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1100000-prediction.json": {
+      "sha256": "f83b73cb356c271cd6234c26a7266e5f4ff81991787f3c7c8ed357043e2137a7",
+      "bytes": 29181
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/900000-prediction.json": {
+      "sha256": "92d45092ec3b629ea52a3e3a1b0f16d28ca1690b23a6319723923e530968aa75",
+      "bytes": 23847
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1000000-prediction.json": {
+      "sha256": "300d906a6c2a925da87dce3851ede7d05f7765a96b26f5c1dd4f0c649875ec1c",
+      "bytes": 26168
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/1500000-audit.json": {
+      "sha256": "9fe1fcd06bdd3fa10acb5908c7a6006f0ddb8a9b770f6bc91a113c32ea06bf87",
+      "bytes": 853781
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/600000-prediction.json": {
+      "sha256": "e7aea97150ce143b4df44eed454af46be5d02657fcf7fce82c0f110a2216d0b4",
+      "bytes": 16520
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/physical_path_crossing/tracker.sqlite": {
+      "sha256": "e00bf904214f3adea35d2cad0fbf788c6bb2e287dd7e98f46d22305656046f74",
+      "bytes": 27656192
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/100000-audit.json": {
+      "sha256": "3d74c36da6c422926fa18487d83a867e144efdfa5976c84401ec0caf49c7c824",
+      "bytes": 375417
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/400000-audit.json": {
+      "sha256": "a7bc3f8310e119b9f3515d2be16e6c13edc5eecb49ac6d943bd6b7fbe962035d",
+      "bytes": 1044506
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/2000000-audit.json": {
+      "sha256": "45824ab16070765d91f19aae26525d7183c4a6fc214e89a0a57cfc44508281ae",
+      "bytes": 1934669
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1700000-audit.json": {
+      "sha256": "591785c022422f831b72d719d0fd6101735e975126044dea83e25fc3695ed934",
+      "bytes": 1529947
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/200000-prediction.json": {
+      "sha256": "7b26e91c13f0971f11cace2904d204e89d4ab2032df84ee576cdd16410223804",
+      "bytes": 6862
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1800000-audit.json": {
+      "sha256": "90e088e791470e0ea40004bcab908aefead6e45e6029878e113600452843324b",
+      "bytes": 1720249
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/800000-prediction.json": {
+      "sha256": "69ccf102f81800774d8cb77daa901cfbe7cf11cd71e5067527ee3ff0954c0c41",
+      "bytes": 21455
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1400000-prediction.json": {
+      "sha256": "0f33ab45f6cdf8ed57a7b3f5bb3bf87680c2f1a3afcf7e30553be515cc1a0544",
+      "bytes": 30824
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/0-prediction.json": {
+      "sha256": "ef5dc8f60b3a0369f56a2c23823975dcc21d27c4ee189cc543bc5be28cbf6224",
+      "bytes": 1437
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/500000-audit.json": {
+      "sha256": "c63809f42edde5b7f704acac1e9cd3bec1e3e52522aa601eba3f4cc0d2255057",
+      "bytes": 1232738
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/2000000-prediction.json": {
+      "sha256": "a571bed28f844ad260622f80ef73a35f77f06cce9dc4974e26b10856bcb01807",
+      "bytes": 42140
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/300000-audit.json": {
+      "sha256": "e69292350e50bc2d9cd0dad143ea4278dc33fd941d880f99e53bfcffd6ecfac7",
+      "bytes": 845517
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1100000-audit.json": {
+      "sha256": "de9fd7f1e5197b888c433ac656fafe0edf13523cef7e2f82d57dd2541c182abb",
+      "bytes": 420409
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/factors.json": {
+      "sha256": "0e03fe7a64e450dfe3071deb42c2e7ad28f8cc5a09527a1dab4f239a75473b8d",
+      "bytes": 48732
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/400000-prediction.json": {
+      "sha256": "c5b31d0e7b3a80fe0232652fbffc45caec7de11238b2b75458297d99d4c447af",
+      "bytes": 12020
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1600000-prediction.json": {
+      "sha256": "a82b8c6c334750135a2a631fea4c1992025cf1465eeaada7d3a432e40cdcf833",
+      "bytes": 35337
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1300000-audit.json": {
+      "sha256": "cd38da4703d9950cbbdbf6c3a66369819b4ce70af175594453276ab60289c587",
+      "bytes": 811790
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/300000-prediction.json": {
+      "sha256": "43731200a71b137a981530c375ec7d1ed8ee06216b37ea3f61ce06e69e4d57b9",
+      "bytes": 9386
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/input.json": {
+      "sha256": "0c499edd8c1b3918e42e7c28da6682c39d360afeaf30a42a78f5e2350a7356cb",
+      "bytes": 39965
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1500000-prediction.json": {
+      "sha256": "25686f1b802b5ad31f055051977f3071f604ab115ca2889c1d6f415901a2fd55",
+      "bytes": 32408
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1800000-prediction.json": {
+      "sha256": "cd8dbbc2a4b47085ea9f54c086036008194901209b500ab590ea3dd310937fd9",
+      "bytes": 38913
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/500000-prediction.json": {
+      "sha256": "13eb283396c7405e0be272c298b799642378a81dc48e42060684bd9dea904987",
+      "bytes": 14504
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/700000-prediction.json": {
+      "sha256": "2aececd7a5e347fe821bb9df693a4d42a95b9be09e59ffe969ed7a4dd0ccdccd",
+      "bytes": 19031
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/0-audit.json": {
+      "sha256": "92e7c287ed345628034dbc844dc9ab88d91cb695a651fbd584c3d1bebb4449d5",
+      "bytes": 7244
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1900000-audit.json": {
+      "sha256": "37236310fe82774f1a6e47a60af6ddb3212e643263c6b8438f82f9a7edbc416d",
+      "bytes": 1912331
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/100000-prediction.json": {
+      "sha256": "8d3ba67b63298751ba93d5ff79c2353711360b88ec12145efe84daf536e5788d",
+      "bytes": 3954
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1000000-audit.json": {
+      "sha256": "9f13d60699c433f620dd03528f06f3cc513a6c0f27b19e0372295cb081959d9b",
+      "bytes": 215649
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/200000-audit.json": {
+      "sha256": "2c3ec6f89d6fc9f9fe4f385be111c9bf2c221b8e2791cbea6cd5f33b741ac127",
+      "bytes": 628182
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/900000-audit.json": {
+      "sha256": "f4cfe3ab8c17586ade9cadb4e293fe05a657036462d32629d7f5cbcc65fb8a11",
+      "bytes": 1959130
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1600000-audit.json": {
+      "sha256": "ab76427b97db164439f0b69fed76b19515b4a59c4f7d848335da5f6b1d80a882",
+      "bytes": 1358093
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1300000-prediction.json": {
+      "sha256": "caaae8f9267cdd711429378d6fd9c2d5fc47222b28c7265d65087015ba8865ee",
+      "bytes": 29475
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1400000-audit.json": {
+      "sha256": "e36e4825f7d36b964cc8024757b8881952597f0a9762448e2a7c803c05ba5a6a",
+      "bytes": 1001201
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/700000-audit.json": {
+      "sha256": "a861df30dce6939433b22d69adf7d3e442a4d681da3859f75a47ef25ccf4839b",
+      "bytes": 1592672
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1900000-prediction.json": {
+      "sha256": "85b6b9813119518691906b11055429c2bd164332832d0858d9d5da5bd118aba0",
+      "bytes": 40630
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/600000-audit.json": {
+      "sha256": "93db5a8a618d12f9c267789065ca62ca1adf2f0ab932e8775f95a58f6dcd2740",
+      "bytes": 1411308
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1200000-prediction.json": {
+      "sha256": "a323d117263d6c56838b90082f8f180c64e11c2bb9883e45ad82ac1747328f45",
+      "bytes": 28522
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1700000-prediction.json": {
+      "sha256": "0421adfed27174f931ccafe127413fa702951706ad33b1d6347ff73e547b7adf",
+      "bytes": 37309
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/event-log.jsonl": {
+      "sha256": "e971ca2e3053b14a591db48f26f5514859a30d21f0b69fc7f625603cfa7e7639",
+      "bytes": 6016
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1200000-audit.json": {
+      "sha256": "7b309da8b6b7d58adad4647ead84a5a563bf2c82f9fba4d4fc8fef430ed28f35",
+      "bytes": 620456
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/800000-audit.json": {
+      "sha256": "5c8a87160bd2ff2a3eaa1f8a4c51b5e9e8acfcf0e417e2e034560ae6ff29aa38",
+      "bytes": 1781134
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1100000-prediction.json": {
+      "sha256": "3390dde9227eaf3a5b2f28456116339beb9ed2856b19c9556f2212ec073b1ed2",
+      "bytes": 27161
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/900000-prediction.json": {
+      "sha256": "de7620cd5efe64058b1dba341ddd22ec0a9bb27f1b54d03a3597c3446aef23d6",
+      "bytes": 23719
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1000000-prediction.json": {
+      "sha256": "447125d9e22a5e5dc3e4291a82b9a920d47c9a2308e05c33bb4b1018106bb4f3",
+      "bytes": 25345
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/1500000-audit.json": {
+      "sha256": "c363fb87e88ae50163b89ace8f6145a36bb7419429f53b1542ce1d4ab4dc0ab5",
+      "bytes": 1169082
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/600000-prediction.json": {
+      "sha256": "14940f66abe9f53e757a937206d920e20c0cd296debcac283c9c4de8677bbc2c",
+      "bytes": 16790
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/full-readback-9bd5ab6dde264728ab4b4195c63c8c21/geometric_occlusion_reappearance/tracker.sqlite": {
+      "sha256": "d40c9951ad0a7ad99afe46be1e674266b9fcd5aa509143c05309dd528c00b9cc",
+      "bytes": 29868032
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_full_event_bytes.py": {
+      "sha256": "cc19435d5ae73fec28dab0e8cdebcd0898b74fe9bf2387851ebcabdf82d034f9",
+      "bytes": 5778
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_continuous_states.py": {
+      "sha256": "ec8bf6761711e6bc54c541d49d0617f756889d7730e004388801ed5a35a84d9c",
+      "bytes": 7277
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_frontier_mass.py": {
+      "sha256": "1b55a9656b4505895503aad7959a11aa9e8291213438ffa1193b47a5d52f9503",
+      "bytes": 6656
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_partition_dp.py": {
+      "sha256": "afaa7796cd53e603feb0f904a07ba5c4057155927c3a87afd676007cad6728fe",
+      "bytes": 3498
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_partition_decimal.py": {
+      "sha256": "62f006771a151c22f584491e328963f74631c60ede8f239eea622a91a0e19f2f",
+      "bytes": 3662
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_retained_decisions.py": {
+      "sha256": "c100b98f958f13994e21595954e47e909219c1d6474b19322c4f26319f917e30",
+      "bytes": 3176
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_global_output_risk.py": {
+      "sha256": "75caf9394c7fb9f93687e16c450c1561aaa0d55bfe6c0c09fbfe89db1f8a962c",
+      "bytes": 3967
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_global_root_marginals.py": {
+      "sha256": "d05a29b8808603112265bdda9833781e967de2f5587672d3f4c471b80d479b1e",
+      "bytes": 5111
+    },
+    "/Users/lbin/transvision/docs/recover-before-fuse/stage2-physical-event-inputs-20261011/audit_all_events_global_root_marginals.py": {
+      "sha256": "27f5ce519a442d70b528f9d8123ca7bd6104de2d9143230128421135b187a5f5",
+      "bytes": 7191
+    }
+  },
+  "outcomes": [
+    {
+      "case": "physical_path_crossing",
+      "events": 21,
+      "observations": 84,
+      "prediction_rows": 882,
+      "recorded_model_regret_max": 0.7602912330630113,
+      "recorded_bound_equal_one_events": 18,
+      "recorded_bound_below_one_events": 3,
+      "output_recovery_records": 0
+    },
+    {
+      "case": "geometric_occlusion_reappearance",
+      "events": 21,
+      "observations": 69,
+      "prediction_rows": 771,
+      "recorded_model_regret_max": 0.7601362715023635,
+      "recorded_bound_equal_one_events": 17,
+      "recorded_bound_below_one_events": 4,
+      "output_recovery_records": 0
+    }
+  ],
+  "full_event_coverage": 42,
+  "stored_branch_hash_checks": 208,
+  "stored_root_state_checks": 2113,
+  "continuous_original_atol_rtol": [
+    0.0001,
+    0.0001
+  ],
+  "all_file_and_event_joins_passed": true,
+  "numerical_engines_rerun": false,
+  "original_transport_archive_read_back_this_run": false,
+  "new_scientific_acceptance": false,
+  "full_F_acceptance": false,
+  "limitations": [
+    "Two fixed synthetic factor streams only; neither learned models nor real-data recovery.",
+    "Float64 and Decimal80 historical sums are not rigorous interval certificates.",
+    "Model root-Hamming risk and regret do not measure physical truth identity risk.",
+    "Both complete streams recorded zero recovery events; no recovery advantage is established.",
+    "Bound equal to one is the trivial normalized-loss ceiling; validity alone does not establish informative tightness.",
+    "Historical Linux numerical recomputation is source-bound and byte-preserved, not repeated by this reader."
+  ]
+}

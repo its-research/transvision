@@ -1,0 +1,52 @@
+{
+  "sources": {
+    "preserve_failed_SparseCoop_software_reports_once.py": {
+      "bytes": 5312,
+      "sha256": "3458ba03ef8a5fb307f5f208f679a2c83d0fd014efc23b30a7fd3f5bb43fa5aa"
+    },
+    "dispatch_SparseCoop_failure_preservation_once.py": {
+      "bytes": 4720,
+      "sha256": "5bc06245da44951ea5fb7a10492315cefe42fb2f7a28141edfb0ade370e28b1a"
+    }
+  },
+  "all_actual_SDK_upload_signatures_bound": true,
+  "upload_calls": [
+    {
+      "source": "preserve_failed_SparseCoop_software_reports_once.py",
+      "line": 75,
+      "keywords": [
+        "artifact_object",
+        "delete_after_upload",
+        "retries",
+        "wait_on_upload"
+      ]
+    },
+    {
+      "source": "preserve_failed_SparseCoop_software_reports_once.py",
+      "line": 72,
+      "keywords": [
+        "artifact_object",
+        "delete_after_upload",
+        "retries",
+        "wait_on_upload"
+      ]
+    }
+  ],
+  "small_file_positive": 1,
+  "rejected": [
+    "../outside",
+    "/absolute",
+    "alias.json",
+    "grant:approved",
+    "grant:scope",
+    "grant:API",
+    "grant:FILES",
+    "grant:source_task",
+    "grant:entry_sha256",
+    "grant:human_approval_text"
+  ],
+  "actual_API_publication": false,
+  "actual_Task_created": false,
+  "original_reports_read": false,
+  "software_matrix_retried": false
+}

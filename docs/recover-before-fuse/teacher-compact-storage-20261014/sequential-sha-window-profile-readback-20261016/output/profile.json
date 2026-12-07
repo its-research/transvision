@@ -1,0 +1,602 @@
+{
+  "scope": "synthetic 32 indexed tables 12288 rows of 8KiB random blobs, numeric creation and lexical read order; sequential SHA window only4/16MiB; SQLite remains4MiB; no network inference",
+  "database_bytes": 107753472,
+  "database_sha256": "4de4f2487a99f4a8f326e16d51715168fad669d52afd727bcc69ca5e69ba29cd",
+  "archive_bytes": 102103984,
+  "results": [
+    {
+      "sha_window_mib": 4,
+      "SHA_seconds": 1.1096055647358298,
+      "SHA_range_bytes": 102103984,
+      "SHA_trace": {
+        "read_calls": 103,
+        "requested_bytes": 107753472,
+        "window_hits": 77,
+        "window_misses": 26,
+        "window_miss_seconds": 0.9993593282997608,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      "SQLite_phase_window_MiB": 4,
+      "cache_kib": 128,
+      "integrity_seconds": 2.3556010592728853,
+      "integrity_range_bytes": 606861152,
+      "complete_seconds": 3.4624379705637693,
+      "complete_range_bytes": 708965136,
+      "range_fetches": 45,
+      "complete_row_digest": "d158b2c31d25d6b2f64a5149b9e8675c1d8c701bb27797306816b816fc1c05b6",
+      "tables": 32,
+      "rows": 12288,
+      "integrity_trace": {
+        "read_calls": 28040,
+        "requested_bytes": 114847844,
+        "window_hits": 27984,
+        "window_misses": 56,
+        "window_miss_seconds": 2.313961953856051,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            23,
+            2
+          ]
+        ]
+      },
+      "complete_trace": {
+        "read_calls": 80298,
+        "requested_bytes": 328896612,
+        "window_hits": 80220,
+        "window_misses": 78,
+        "window_miss_seconds": 3.1436164984479547,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            5
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            13,
+            3
+          ]
+        ]
+      },
+      "source_write_rejected": true,
+      "decoded_cache_peak_bytes": 67108864,
+      "compressed_cache_peak_bytes": 67108864
+    },
+    {
+      "sha_window_mib": 16,
+      "SHA_seconds": 0.7118529500439763,
+      "SHA_range_bytes": 102103984,
+      "SHA_trace": {
+        "read_calls": 103,
+        "requested_bytes": 107753472,
+        "window_hits": 96,
+        "window_misses": 7,
+        "window_miss_seconds": 0.599372454918921,
+        "distinct_missed_windows": 7,
+        "top_missed_windows": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      "SQLite_phase_window_MiB": 4,
+      "cache_kib": 128,
+      "integrity_seconds": 2.34635260514915,
+      "integrity_range_bytes": 606861152,
+      "complete_seconds": 3.44442490208894,
+      "complete_range_bytes": 708965136,
+      "range_fetches": 45,
+      "complete_row_digest": "d158b2c31d25d6b2f64a5149b9e8675c1d8c701bb27797306816b816fc1c05b6",
+      "tables": 32,
+      "rows": 12288,
+      "integrity_trace": {
+        "read_calls": 28040,
+        "requested_bytes": 114847844,
+        "window_hits": 27984,
+        "window_misses": 56,
+        "window_miss_seconds": 2.3055356862023473,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            23,
+            2
+          ]
+        ]
+      },
+      "complete_trace": {
+        "read_calls": 80298,
+        "requested_bytes": 328896612,
+        "window_hits": 80220,
+        "window_misses": 78,
+        "window_miss_seconds": 3.128644844517112,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            5
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            13,
+            3
+          ]
+        ]
+      },
+      "source_write_rejected": true,
+      "decoded_cache_peak_bytes": 67108864,
+      "compressed_cache_peak_bytes": 67108864
+    },
+    {
+      "sha_window_mib": 16,
+      "SHA_seconds": 0.7109721982851624,
+      "SHA_range_bytes": 102103984,
+      "SHA_trace": {
+        "read_calls": 103,
+        "requested_bytes": 107753472,
+        "window_hits": 96,
+        "window_misses": 7,
+        "window_miss_seconds": 0.5986527409404516,
+        "distinct_missed_windows": 7,
+        "top_missed_windows": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      "SQLite_phase_window_MiB": 4,
+      "cache_kib": 128,
+      "integrity_seconds": 2.3483174592256546,
+      "integrity_range_bytes": 606861152,
+      "complete_seconds": 3.44726309645921,
+      "complete_range_bytes": 708965136,
+      "range_fetches": 45,
+      "complete_row_digest": "d158b2c31d25d6b2f64a5149b9e8675c1d8c701bb27797306816b816fc1c05b6",
+      "tables": 32,
+      "rows": 12288,
+      "integrity_trace": {
+        "read_calls": 28040,
+        "requested_bytes": 114847844,
+        "window_hits": 27984,
+        "window_misses": 56,
+        "window_miss_seconds": 2.3075660159811378,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            23,
+            2
+          ]
+        ]
+      },
+      "complete_trace": {
+        "read_calls": 80298,
+        "requested_bytes": 328896612,
+        "window_hits": 80220,
+        "window_misses": 78,
+        "window_miss_seconds": 3.131141002289951,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            5
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            13,
+            3
+          ]
+        ]
+      },
+      "source_write_rejected": true,
+      "decoded_cache_peak_bytes": 67108864,
+      "compressed_cache_peak_bytes": 67108864
+    },
+    {
+      "sha_window_mib": 4,
+      "SHA_seconds": 1.1042736899107695,
+      "SHA_range_bytes": 102103984,
+      "SHA_trace": {
+        "read_calls": 103,
+        "requested_bytes": 107753472,
+        "window_hits": 77,
+        "window_misses": 26,
+        "window_miss_seconds": 0.9937973767518997,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      "SQLite_phase_window_MiB": 4,
+      "cache_kib": 128,
+      "integrity_seconds": 2.343200203962624,
+      "integrity_range_bytes": 606861152,
+      "complete_seconds": 3.4409784208983183,
+      "complete_range_bytes": 708965136,
+      "range_fetches": 45,
+      "complete_row_digest": "d158b2c31d25d6b2f64a5149b9e8675c1d8c701bb27797306816b816fc1c05b6",
+      "tables": 32,
+      "rows": 12288,
+      "integrity_trace": {
+        "read_calls": 28040,
+        "requested_bytes": 114847844,
+        "window_hits": 27984,
+        "window_misses": 56,
+        "window_miss_seconds": 2.302323509939015,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            23,
+            2
+          ]
+        ]
+      },
+      "complete_trace": {
+        "read_calls": 80298,
+        "requested_bytes": 328896612,
+        "window_hits": 80220,
+        "window_misses": 78,
+        "window_miss_seconds": 3.1247110664844513,
+        "distinct_missed_windows": 26,
+        "top_missed_windows": [
+          [
+            1,
+            5
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            13,
+            3
+          ]
+        ]
+      },
+      "source_write_rejected": true,
+      "decoded_cache_peak_bytes": 67108864,
+      "compressed_cache_peak_bytes": 67108864
+    }
+  ],
+  "cold_cache_each_run": true,
+  "ABBA_order": true,
+  "all_rows_read_twice_and_match_fixture": true,
+  "full_integrity_retained": true,
+  "original_member_retried": false,
+  "scientific_acceptance": false,
+  "real_large_database_qualified": false,
+  "status": "completed",
+  "CPU_affinity": [
+    2
+  ],
+  "RAM_bytes": 2147483648,
+  "swap_bytes": 0,
+  "CUDA_disabled": true,
+  "network_disabled": true,
+  "memory_peak_bytes": 895750144,
+  "source_pins": {
+    "job.py": "ea8ac74d00cc73aa06a6494f084eac59414feeb3b87cf936d58dd071f9bd518c",
+    "harness.py": "57326ffea6d91d84805c6b121b8fe9714f80205a210922a6ffe724746a15a67a",
+    "profile_sequential_sha_window_candidate.py": "c1d88fac94cfcfd74019775c24a62e060741dd21a02d2404e2d9779348b20c1a",
+    "unbuffered_indexed_archive_candidate.py": "9b5c87f7627f6efa3d41c4cb3da2362fdc238df076b333a249c9678fcb2c06f8",
+    "indexed_archive_from_binding_candidate.py": "3e6bd386c7bd38cbe7e0412339187b3aa9331dc6e8c26a4ecfaca5a95df66763",
+    "guard_first_container_supervisor_candidate.py": "71c52a289ca9b504c10c4189a995ec500e6c0e69742d754d823d4167ac82b866",
+    "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+    "qualification-contract.json": "051f0805379056ee7844ec572f867a3a2c62b61419b7a26d4e3584b5ce9b1929"
+  }
+}

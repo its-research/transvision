@@ -1,0 +1,48 @@
+{
+  "at": "2026-10-31T12:51:54.712269+08:00",
+  "kind": "bounded_goal_step_evidence_v1",
+  "classification": "progress",
+  "previous_goal_turn_classification": "progress:exact approved selected9D pair executed once;baseline24 predictions within original1e8 and6outputs fullSHA passed",
+  "reason": "只读准备后续GT来源，不读标签/标定矩阵：原完整train清单及两端data_info全SHA匹配，261观测按端/序列/点云整数时刻唯一汇合，全部信息时刻符合原冻结max(image,lidar)。输出0080/014589对应车端参考时刻，同号基础设施帧属于0082/另时刻，禁止凭frame_id混用。原image-only检查假设失败已留证，未修改时间/容差或执行GT/新状态。0004见证数22100仍整理，3090八路实际标签均增长且无新增完整产物，A100仍占用。",
+  "new_numeric_acceptance": false,
+  "new_numeric_run_started": false,
+  "new_source_transfer_started": false,
+  "new_qualified_sequences": 0,
+  "new_local_numerical_work": false,
+  "new_remote_numerical_work": false,
+  "new_local_source_input_preparation": true,
+  "existing_remote_task_start_stop_restart_calls": 0,
+  "new_evidence": [
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-posthoc-source-routing-20261031T124919/source-routing-readback.json",
+      "bytes": 110016,
+      "sha256": "fd59ac55328aa7f45f5b58b12d6d45b42cdb36eb6a333ce036f39ff53fc1af33"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-posthoc-source-routing-20261031T124919/current0004-owned-source-progress.json",
+      "bytes": 1507,
+      "sha256": "4d1a847f02f8e872479cc41c3180a28b06dea7c9ef5e53417b6d61f7cc2e1037"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/mainforest2027-current-source-and-release-gate-20261030/release-current-20261031T125112.json",
+      "bytes": 4243,
+      "sha256": "d847e318e296fdaea674ff71ef58a2eae64558e7aade07b770056cd93fbe8dac"
+    },
+    {
+      "path": "/Volumes/Data/test/recover-before-fuse/local-workspace/transvision/docs/recover-before-fuse/paper-readiness-replan-20261029/F0080-posthoc-source-routing-20261031T124919/current3090-eight-lane-phase-growth.json",
+      "bytes": 1498,
+      "sha256": "1aec1b5fe544c32ccb919a352bfce9d57d11746de9ca6bd2fc1b9fd82afda14d"
+    }
+  ],
+  "verified_wait_handles": [
+    {
+      "session_id": 1205,
+      "confirmed_live_this_turn": true
+    },
+    {
+      "session_id": 84260,
+      "confirmed_live_this_turn": true
+    }
+  ],
+  "goal_complete": false
+}

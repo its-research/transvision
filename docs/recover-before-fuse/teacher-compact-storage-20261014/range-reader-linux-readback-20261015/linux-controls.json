@@ -1,0 +1,76 @@
+{
+  "checked_at": "2026-10-15T03:57:00.654885+00:00",
+  "tests_run": 13,
+  "failures": 0,
+  "errors": 0,
+  "measurements": [
+    {
+      "decoded_archive_bytes": 201326592,
+      "index_points": 4,
+      "index_spacing_bytes": 67108864,
+      "decoder_buffer_bytes": 1048576,
+      "whole_process_memory_qualified": false,
+      "synthetic_extent_only": true,
+      "compressed_file_bytes": 781324,
+      "full_decoded_file_created": false
+    },
+    {
+      "original_SQLite_bytes": 222208,
+      "compressed_archive_bytes": 215163,
+      "verified_compressed_cache_peak_bytes": 8192,
+      "decoded_member_cache_peak_bytes": 32768,
+      "range_fetches": 159,
+      "typed_rows": 128,
+      "index": {
+        "decoded_archive_bytes": 225280,
+        "index_points": 0,
+        "index_spacing_bytes": 67108864,
+        "decoder_buffer_bytes": 1048576,
+        "whole_process_memory_qualified": false
+      },
+      "WITHOUT_ROWID_rows": 128,
+      "uncompressed_SQLite_files_remaining": 0
+    }
+  ],
+  "dependencies": {
+    "apsw": "3.50.4.0",
+    "indexed-gzip": "1.10.3"
+  },
+  "APSW_SQLite_version": "3.50.4",
+  "stdlib_SQLite_version": "3.45.1",
+  "source_sha256": {
+    "check_range_sqlite_candidate.py": "9bdb8675dba4aab868c4eb912bc00a5355a3c45acb0c199b99776d053ec0a6b9",
+    "range_sqlite_candidate.py": "8dcf37caad2dfe600e33f255f16a6a9ccb425286a1b2fdad1413fd7fb44c7096"
+  },
+  "scope": "Linux bounded synthetic software controls only; not real teacher SQLite, compaction, frozen numerical or scientific qualification",
+  "typed_digest_verifier_sha256": "ed4df7fc528e46406cbcb3f25a1fe744de336a6a21bcfbfd75240071acdc7aa4",
+  "real_large_database_qualified": false,
+  "old_16GiB_materialized_source_cap_changed": false,
+  "deployed": false,
+  "scientific_acceptance": false,
+  "original_test_scope": "small local synthetic software controls including HTTP response rejection and existing typed-table digest parity; no real teacher SQLite, Linux resource or frozen numeric qualification",
+  "environment_contract": {
+    "CPU_affinity": [
+      2
+    ],
+    "RAM_bytes": 2147483648,
+    "swap_bytes": 0,
+    "CUDA_disabled": true,
+    "network_disabled": true,
+    "image": "sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "python": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+    "disk_contract_bytes": 67108864
+  },
+  "cgroup_memory_peak_bytes": 268648448,
+  "output_tree_bytes": 26448643,
+  "source_pins": {
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/range_sqlite_candidate.py": "8dcf37caad2dfe600e33f255f16a6a9ccb425286a1b2fdad1413fd7fb44c7096",
+    "docs/recover-before-fuse/teacher-compact-storage-20261014/check_range_sqlite_candidate.py": "9bdb8675dba4aab868c4eb912bc00a5355a3c45acb0c199b99776d053ec0a6b9",
+    "tools/event_track_v2x/verify_compact_teacher_collection.py": "ed4df7fc528e46406cbcb3f25a1fe744de336a6a21bcfbfd75240071acdc7aa4",
+    "tools/event_track_v2x/compact_teacher_reader.py": "56d315746ef08186622898e7bf19723951a87b73c89cfcb1c1f6719cbdf84b10",
+    "wheels/indexed_gzip-1.10.3-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl": "38b6bf3f336d9ed6ef8c8533bd10a228dfc8a940e58015d71671584e0204a2a2",
+    "wheels/apsw-3.50.4.0-cp312-cp312-manylinux_2_28_x86_64.whl": "5cc2890bdd299804f410e193431cf32f01e7f22fa0cc91f0b4f8ec51260604b5",
+    "job.py": "8666eb6b90a2509b483bf8bb11bf993a11e9d9e0c9e3a49e43841a4e55858708"
+  },
+  "status": "completed"
+}

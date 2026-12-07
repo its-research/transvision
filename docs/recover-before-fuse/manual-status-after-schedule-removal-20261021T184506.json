@@ -1,0 +1,251 @@
+{
+  "checked_at": "2026-10-21T18:45:06.542836+08:00",
+  "automation_deleted": "automation-5",
+  "tasks": {
+    "scorer": {
+      "id": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_update": "2026-10-21 10:45:06.545000+00:00",
+      "artifacts": [
+        "cache-archive",
+        "dependency-admission",
+        "qualification-plan",
+        "resource-admission",
+        "runtime-dependencies",
+        "sealed-source-import-admission",
+        "source-metadata"
+      ],
+      "cases": [
+        {
+          "stage": "native_cache_CUDA_scorer_qualification",
+          "rank": 1,
+          "sequence_id": "testoutput_CAV_data_2022-03-15-10-29-43_3",
+          "delay_us": 100000,
+          "events": 114,
+          "rows": 7901,
+          "timestamp": 1792579369225
+        },
+        {
+          "stage": "native_cache_CUDA_scorer_qualification",
+          "rank": 2,
+          "sequence_id": "testoutput_CAV_data_2022-03-15-10-29-43_4",
+          "delay_us": 100000,
+          "events": 144,
+          "rows": 8589,
+          "timestamp": 1792579309020
+        },
+        {
+          "stage": "native_cache_CUDA_scorer_qualification",
+          "rank": 1,
+          "sequence_id": "testoutput_CAV_data_2022-03-17-11-02-23_1",
+          "delay_us": 0,
+          "events": 310,
+          "rows": 39651,
+          "timestamp": 1792578953110
+        },
+        {
+          "stage": "native_cache_CUDA_scorer_qualification",
+          "rank": 2,
+          "sequence_id": "testoutput_CAV_data_2022-03-17-11-02-23_2",
+          "delay_us": 0,
+          "events": 304,
+          "rows": 38739,
+          "timestamp": 1792578882906
+        },
+        {
+          "stage": "native_cache_CUDA_scorer_qualification",
+          "rank": 0,
+          "sequence_id": "testoutput_CAV_data_2022-03-17-10-50-46_1",
+          "delay_us": 0,
+          "events": 180,
+          "rows": 23040,
+          "timestamp": 1792577509573
+        },
+        {
+          "stage": "native_cache_CUDA_scorer_qualification",
+          "rank": 3,
+          "sequence_id": "testoutput_CAV_data_2022-03-17-10-50-46_0",
+          "delay_us": 0,
+          "events": 198,
+          "rows": 25276,
+          "timestamp": 1792577133623
+        },
+        {
+          "stage": "native_cache_CUDA_scorer_qualification",
+          "rank": 0,
+          "sequence_id": "testoutput_CAV_data_2022-03-15-09-54-40_0",
+          "delay_us": 0,
+          "events": 147,
+          "rows": 10202,
+          "timestamp": 1792575379361
+        },
+        {
+          "stage": "native_cache_CUDA_scorer_qualification",
+          "rank": 2,
+          "sequence_id": "testoutput_CAV_data_2022-03-15-10-29-43_4",
+          "delay_us": 0,
+          "events": 144,
+          "rows": 8589,
+          "timestamp": 1792575253940
+        },
+        {
+          "stage": "native_cache_CUDA_scorer_qualification",
+          "rank": 1,
+          "sequence_id": "testoutput_CAV_data_2022-03-15-10-29-43_3",
+          "delay_us": 0,
+          "events": 114,
+          "rows": 7901,
+          "timestamp": 1792575233859
+        }
+      ],
+      "completed_cases": 9,
+      "completed_events": 1655,
+      "completed_rows": 169888
+    },
+    "teacher": {
+      "id": "2642a57055da45d19d817b131d84fac1",
+      "status": "in_progress",
+      "worker": "10.100.34.18-A100:gpu0,1,2,3",
+      "last_update": "2026-10-21 10:44:53.680000+00:00",
+      "artifacts": [
+        "replay-rank0-sequence0000",
+        "replay-rank0-sequence0000-byte-readback",
+        "replay-rank0-sequence0000-storage",
+        "replay-rank3-sequence0004",
+        "replay-rank3-sequence0004-byte-readback",
+        "replay-rank3-sequence0004-storage",
+        "resource-before-inputs",
+        "resource-inputs-verified"
+      ],
+      "progress": [
+        {
+          "completed": 80,
+          "total": 143,
+          "timestamp": 1792579493628,
+          "message_line_index": 0,
+          "context": {},
+          "identity_established": false,
+          "scope": "latest counter for this schedule length; no rank/sequence assignment"
+        },
+        {
+          "completed": 337,
+          "total": 452,
+          "timestamp": 1792579258027,
+          "message_line_index": 0,
+          "context": {},
+          "identity_established": false,
+          "scope": "latest counter for this schedule length; no rank/sequence assignment"
+        },
+        {
+          "completed": 140,
+          "total": 183,
+          "timestamp": 1792579007304,
+          "message_line_index": 0,
+          "context": {},
+          "identity_established": false,
+          "scope": "latest counter for this schedule length; no rank/sequence assignment"
+        },
+        {
+          "completed": 53,
+          "total": 204,
+          "timestamp": 1792578922061,
+          "message_line_index": 0,
+          "context": {},
+          "identity_established": false,
+          "scope": "latest counter for this schedule length; no rank/sequence assignment"
+        },
+        {
+          "completed": 195,
+          "total": 195,
+          "timestamp": 1792567155738,
+          "message_line_index": 0,
+          "context": {},
+          "identity_established": false,
+          "scope": "latest counter for this schedule length; no rank/sequence assignment"
+        },
+        {
+          "completed": 201,
+          "total": 201,
+          "timestamp": 1792564040001,
+          "message_line_index": 0,
+          "context": {},
+          "identity_established": false,
+          "scope": "latest counter for this schedule length; no rank/sequence assignment"
+        }
+      ],
+      "sequence_completions": [
+        {
+          "phase": "coupled_forest_sequence_progress",
+          "seed": 3407,
+          "method": "rbf",
+          "rank": 0,
+          "sequence_id": "0000",
+          "completed_sequences": 1,
+          "total_sequences": 12,
+          "sequence_completed": true,
+          "committed_events": 195,
+          "ETA_seconds": 631562.230536941,
+          "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance",
+          "timestamp": 1792567205941
+        },
+        {
+          "phase": "coupled_forest_sequence_progress",
+          "seed": 3407,
+          "method": "rbf",
+          "rank": 3,
+          "sequence_id": "0004",
+          "completed_sequences": 1,
+          "total_sequences": 11,
+          "sequence_completed": true,
+          "committed_events": 201,
+          "ETA_seconds": 542974.2713313876,
+          "ETA_scope": "sequence-rate estimate; variable sequence length, not acceptance",
+          "timestamp": 1792564085189
+        }
+      ]
+    },
+    "independent_audit": {
+      "id": "dd343428c89e4f80acf68b3c501043ff",
+      "status": "completed",
+      "worker": "10.100.34.18-A100:gpu4,5,6,7",
+      "last_update": "2026-10-21 08:45:28.991000+00:00",
+      "artifacts": [
+        "full-factor-report",
+        "full-output-entry-report",
+        "full-output-input-admission",
+        "full-output-job",
+        "full-semantic-coverage",
+        "optimized-bundle",
+        "verification-reports"
+      ]
+    }
+  },
+  "a100_workers": [
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3,4,5,6,7",
+      "task": null,
+      "last_activity_time": "2026-10-21T10:44:40.484624+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu0,1,2,3",
+      "task": {
+        "id": "2642a57055da45d19d817b131d84fac1",
+        "last_iteration": 0,
+        "name": "teacher3407 four-A100 compact witnesses sequence-verified storage 20261020",
+        "running_time": 69987000
+      },
+      "last_activity_time": "2026-10-21T10:44:44.811683+00:00"
+    },
+    {
+      "id": "10.100.34.18-A100:gpu4,5,6,7",
+      "task": {
+        "id": "7d4d3d5a5b3d4c24a8d45a10345a5a5d",
+        "last_iteration": 0,
+        "name": "V2V2027 full5979 official-test CUDA scorer four-A100 20261021",
+        "running_time": 4759000
+      },
+      "last_activity_time": "2026-10-21T10:44:54.577567+00:00"
+    }
+  ]
+}

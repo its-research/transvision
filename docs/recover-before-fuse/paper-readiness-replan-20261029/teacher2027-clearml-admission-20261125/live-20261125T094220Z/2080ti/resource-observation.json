@@ -1,0 +1,61 @@
+{
+  "task_id": "6901396b16ca4365b8cc64dd1fbe3eaa",
+  "observed_at": "2026-11-25T09:51:18.044154+00:00",
+  "hostname": "3ca473037543",
+  "platform": "Linux-7.0.0-30-generic-x86_64-with-glibc2.39",
+  "worker": "ubuntu26-2:gpu0,1,2,3",
+  "entry_sha256": "5052193f4dc4cf9204010e3e50b7574471c4b7d0e3302007e847740adc0294c6",
+  "observation_only": true,
+  "numerical_acceptance_started": false,
+  "full_readback_started": false,
+  "original_payload_opened": false,
+  "source_modified": false,
+  "automatic_retry": false,
+  "launch_admitted": false,
+  "producer": "ee2b5167a542488e91292b7c68c47b8c",
+  "oracle": "98b1b028defb433a947781c9b0b0c59f",
+  "storage_policy": "teacher2027-sequence-release-v1",
+  "capacity_admission_passed": false,
+  "required_additional_bytes": null,
+  "capacity_plan_pending": "Complete pinned 322-member coverage, actual concurrency and low-retention lifecycle admission",
+  "container": {
+    "image": "gitlab.zhht.ai.com:5000/aitech/ultralytics_rfdetr@sha256:e5b249d993f9675971b328152aab4e1023930f3480a80dd9cfd6e9620b208bfb",
+    "arguments": "-e CLEARML_AGENT_FORCE_TASK_INIT=0 -e CLEARML_FILES_HOST=http://10.100.34.118:8081 -e NVIDIA_DRIVER_CAPABILITIES=compute,utility",
+    "setup_shell_script": ""
+  },
+  "gpu_query": {
+    "exit": 0,
+    "stdout": "0, GPU-cb25f779-7739-80fd-839f-518b96d9fdce, NVIDIA GeForce RTX 2080 Ti, 11264, 1, 0\n1, GPU-9223f2c3-17fd-8061-278c-abafe4c8a1de, NVIDIA GeForce RTX 2080 Ti, 11264, 1, 0\n2, GPU-1642eeac-6fb2-2254-4570-96e99452c91c, NVIDIA GeForce RTX 2080 Ti, 11264, 1, 0\n3, GPU-d19154bd-5c8e-8bbb-f9e3-4692c8fbe550, NVIDIA GeForce RTX 2080 Ti, 11264, 1, 0\n",
+    "stderr": ""
+  },
+  "cache_mount": {
+    "device": "252:1",
+    "root": "/.clearml/cache",
+    "point": "/clearml_agent_cache",
+    "flags": [
+      "rw",
+      "relatime"
+    ],
+    "filesystem": "ext4"
+  },
+  "cache_space": {
+    "available_bytes": 5486288560128,
+    "total_bytes": 5841283637248,
+    "available_inodes": 177071691
+  },
+  "visible_xfs_mounts": [],
+  "canonical_source_directory_present": false,
+  "output_is_xfs": false,
+  "observed_capacity_sufficient_for_candidate_route": null,
+  "capacity_formula": "additional free = unstaged required inputs + peak of unpruned sequences + explicit bounded evidence/log/scratch allowance; count each filesystem separately",
+  "cpu_affinity_count": 64,
+  "memory_available": "MemAvailable:   45936564 kB",
+  "still_unproven": [
+    "322 original file identities and full readback",
+    "manifest-bound peak capacity and sequence-release lifecycle",
+    "actual immutable input isolation",
+    "frozen numerical runtime including known 0010 failure",
+    "all 46 independent six-stage reports"
+  ],
+  "observation_errors": []
+}

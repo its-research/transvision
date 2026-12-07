@@ -1,0 +1,122 @@
+{
+  "checks": [
+    {
+      "kind": "signed_extents",
+      "signs": [
+        -1,
+        -1,
+        -1
+      ],
+      "ID_ROI_match": true,
+      "error": 0.0,
+      "raw_preserved": true
+    },
+    {
+      "kind": "signed_extents",
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "ID_ROI_match": true,
+      "error": 0.0,
+      "raw_preserved": true
+    },
+    {
+      "kind": "signed_extents",
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "ID_ROI_match": true,
+      "error": 0.0,
+      "raw_preserved": true
+    },
+    {
+      "kind": "signed_extents",
+      "signs": [
+        -1,
+        1,
+        1
+      ],
+      "ID_ROI_match": true,
+      "error": 0.0,
+      "raw_preserved": true
+    },
+    {
+      "kind": "signed_extents",
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "ID_ROI_match": true,
+      "error": 0.0,
+      "raw_preserved": true
+    },
+    {
+      "kind": "signed_extents",
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "ID_ROI_match": true,
+      "error": 0.0,
+      "raw_preserved": true
+    },
+    {
+      "kind": "signed_extents",
+      "signs": [
+        1,
+        1,
+        -1
+      ],
+      "ID_ROI_match": true,
+      "error": 0.0,
+      "raw_preserved": true
+    },
+    {
+      "kind": "signed_extents",
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "ID_ROI_match": true,
+      "error": 0.0,
+      "raw_preserved": true
+    },
+    {
+      "kind": "NaN",
+      "rejected": true,
+      "error": "extent must contain 3 finite numbers"
+    },
+    {
+      "kind": "Inf",
+      "rejected": true,
+      "error": "extent must contain 3 finite numbers"
+    },
+    {
+      "kind": "missing_extent",
+      "rejected": true,
+      "error": "extent must contain 3 finite numbers"
+    },
+    {
+      "kind": "zero_all",
+      "rejected": true,
+      "error": "degenerate native upright box"
+    },
+    {
+      "kind": "zero_width",
+      "rejected": true,
+      "error": "degenerate native upright box"
+    }
+  ],
+  "signed_cases": 8,
+  "invalid_cases_rejected": 5,
+  "production_source_changed": false,
+  "full_export_retried": false,
+  "whole_train_accepted": false
+}

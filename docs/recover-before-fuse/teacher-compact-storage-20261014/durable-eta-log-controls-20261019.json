@@ -1,0 +1,28 @@
+{
+  "observed_at": "2026-10-19T01:27:30.049407+00:00",
+  "kind": "attempt_bound_durable_ETA_log_controls",
+  "unit_tests_passed": 6,
+  "full_synthetic_entry_tests_passed": 7,
+  "source_sha256": {
+    "durable_eta_log_candidate.py": "4e4ba4932a76d08975fcc3f2b3b13c3cb486e84759f09be0ef1d9e0fadf6b4f3",
+    "test_durable_eta_log_candidate.py": "ad8c99eeb6c73b378ee0d7a3204099e6478676ecc09ef1c4fc993133bfde9105",
+    "check_eta_storage_entry_candidate.py": "f98481e6a1ca9380bf882912c8b14b24c40c875097bb6d655329fb31e772ea5c"
+  },
+  "verified": [
+    "Concurrent append serialization",
+    "Attempt and hash chain binding",
+    "Fsync failure latch",
+    "Partial record rejection",
+    "Rollback detection against independently retained reader head",
+    "Complete synthetic archive/VFS flow with durable ETA stream readback"
+  ],
+  "limitations": [
+    "Cannot detect removal of valid suffix before first external observation",
+    "Production reader head persistence and supervisor integration remain",
+    "Byte cap and log freshness values in tests are not production policy",
+    "Updated seven-test entry has local validation only; earlier six-test Linux receipt remains historical"
+  ],
+  "remote_mutation": false,
+  "deployment_ready": false,
+  "scientific_acceptance": false
+}

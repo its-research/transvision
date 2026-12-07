@@ -1,0 +1,102 @@
+{
+  "status": "completed",
+  "controls": {
+    "tests": 5,
+    "failures": 0,
+    "errors": 0
+  },
+  "negative_namespace_controls": 2,
+  "actual_synthetic_observation": {
+    "kind": "bounded_readonly_task_PID_namespace_observation_candidate_v1",
+    "target_task_id": "11111111111111111111111111111111",
+    "reported_container_hostname": "aaaaaaaaaaaa",
+    "namespace_hostname_equal": true,
+    "environment_values_exported": false,
+    "command_lines_exported": false,
+    "samples": [
+      {
+        "observed_at_unix": 1792077792.9850106,
+        "processes": [
+          {
+            "PID": 1,
+            "PPID": 0,
+            "state": "S",
+            "utime_ticks": 3,
+            "stime_ticks": 1,
+            "start_time_ticks": 651999266,
+            "threads": 1,
+            "RSS_pages": 3673,
+            "comm": "python3",
+            "rank_selector_labels": {},
+            "wchan": "hrtimer_nanosleep",
+            "io": {
+              "rchar": 1554397,
+              "wchar": 10002,
+              "read_bytes": 0,
+              "write_bytes": 0
+            },
+            "thread_wait_samples": [
+              {
+                "TID": 1,
+                "wchan": "hrtimer_nanosleep"
+              }
+            ],
+            "thread_sample_truncated": false
+          }
+        ],
+        "matching_process_count": 1,
+        "process_sample_truncated": false,
+        "process_scan_truncated": false,
+        "inaccessible_or_raced_entries": 0
+      },
+      {
+        "observed_at_unix": 1792077797.9871798,
+        "processes": [
+          {
+            "PID": 1,
+            "PPID": 0,
+            "state": "S",
+            "utime_ticks": 3,
+            "stime_ticks": 1,
+            "start_time_ticks": 651999266,
+            "threads": 1,
+            "RSS_pages": 3673,
+            "comm": "python3",
+            "rank_selector_labels": {},
+            "wchan": "hrtimer_nanosleep",
+            "io": {
+              "rchar": 1554397,
+              "wchar": 10002,
+              "read_bytes": 0,
+              "write_bytes": 0
+            },
+            "thread_wait_samples": [
+              {
+                "TID": 1,
+                "wchan": "hrtimer_nanosleep"
+              }
+            ],
+            "thread_sample_truncated": false
+          }
+        ],
+        "matching_process_count": 1,
+        "process_sample_truncated": false,
+        "process_scan_truncated": false,
+        "inaccessible_or_raced_entries": 0
+      }
+    ],
+    "original_task_signalled": false,
+    "original_task_files_written": false,
+    "ptrace_used": false,
+    "scientific_acceptance": false,
+    "diagnostic_CPU_quota": 1,
+    "diagnostic_RAM_bytes": 2147483648,
+    "diagnostic_swap_bytes": 0,
+    "diagnostic_CUDA_disabled": true,
+    "diagnostic_child_deadline_seconds": 30,
+    "diagnostic_parent_deadline_seconds": 40
+  },
+  "real_target_or_experiment_accessed": false,
+  "scientific_acceptance": false,
+  "memory_peak_bytes": 22519808
+}

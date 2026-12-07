@@ -1,0 +1,285 @@
+{
+  "prepared_at": "2026-10-19T01:55:51.631092+00:00",
+  "task_id": "bb9fb313fca94978973795cb3fd327e0",
+  "recipe_sha256": "470f3b3c8aad30fd5363ceb87259b8d7c92e739d62aeb2c13bd79545af282f33",
+  "seed": 2027,
+  "world_size": 8,
+  "input_model": "026e46047d8c92d2fccbbcc9017ba362f7047cbe40b88ec85b91a9ac15d113b6",
+  "evidence_pins": {
+    "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/all-rank-archive-capacity-admission-20261015.json": "9597617fb7e0d30e28f024308209e3c434797575d592b59956c1037e3ef8526c",
+    "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/live-producer-identity-admission-20261015.json": "f45ca9c3716fde95fe76c6d01549c34fa5887723060c0556e187769a80ed24bf",
+    "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/forest2027-all-rank-input-byte-preflight-20261015.json": "b7fadf3dc47058be569eb4d9544a05dc059a8838b8fe3489d56ca2d19b13ea7d",
+    "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/rank-v2-linux-verified-20261019.json": "d5653aeec3d9332d51404c398784313cdff3c9c375ae473413f4e060886765eb",
+    "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/original-input-bundle-manifest-20261019.json": "5706ac401b26d395e645423e96d90c398f15164d63e20bb037ae41e3981e169d",
+    "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/original-input-namespace-112-readonly-20261019.json": "22b57ea03661591376c2398c111ea23add018d4938b9be6cd97a870c8972aadf",
+    "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/original-input-namespace-linux-verified-20261019.json": "217dc75f791502aa014a5db515131480a4df67debe5763b5d1e28b2a21d43fb6"
+  },
+  "source_pins": {
+    "forest_rank_inputs_candidate.py": "f96f6bfb24152b7930a4f1dbad40ce79043198c9e8b79956beea620b80ebe38b",
+    "bounded_rank_transport_progress_candidate.py": "bdb9dd05401da97acb94d44e3524a8022abfc58a572752a1c3764fb720aedfa1",
+    "verify_original_forest_rank_progress_candidate.py": "0e080e3463ff20b74d20da80529e5ec08dfacd01c4b44fd7b2435a791f9d167b",
+    "rank_durable_eta_observer_candidate.py": "eb6c58f5f86d441ad284f21eee5351d62b0a474e47202eed946fa8a836036cb1",
+    "shared_storage_supervisor_candidate.py": "92d76d34d1ed7ee4d01c269cc658cbf32c55bcfddd8f1dfa201ff6bfbe31cc5b",
+    "shared_storage_lease_candidate.py": "f1d73b05d8ed569626ba2d4c46a196878cb19f7039ffc813d113c373baa07851",
+    "job.py": "2f232bab7a4637fa66339e1e6c7e54ae6a49fce7b7922397f3040c739afd8c4b",
+    "harness.py": "2c8425267198c56f564db722c806dbe07cbe0ce90bf18f7dbfcd30957d85c665",
+    "dispatch-binding.json": "ee9702a18a7944928af40a87da8f02dcd3226d4c8afe65672d17ddb38dff2d46",
+    "stream_archive.py": "baba19b7695588f12ea6ab6c6cf8a66c923fd2228ccbf0481e9e3ba39f0feff9",
+    "conditional_container_supervisor_candidate.py": "05d190bf5d43dae7540d171f71ff063628543adc3c2431a271ed104a295d6f4a",
+    "conditional_container_wall_guard_candidate.py": "27402b9fd4e3acb9c9b8354526f9343b6d860b3f3b45fec0c5507b19a4b24693",
+    "exact_container_wall_guard.py": "ac792e1ecd061fc17e950742f0750dfc45a3b5405d306d94ae5fd0c15e8ea11b",
+    "eta_guard_observation_candidate.py": "ce7fe6a9e8b6a0c263d551f753ffcd4afa33e6f9ab0f4586571ed26472fd69cf",
+    "durable_eta_log_candidate.py": "4e4ba4932a76d08975fcc3f2b3b13c3cb486e84759f09be0ef1d9e0fadf6b4f3",
+    "conditional_eta_extension_candidate.py": "3377dd18c16136b615077c3f5c752b141759ad439fbbffcb20b114fdd7de4721",
+    "storage_stage_eta_candidate.py": "6592c4e0f787a6ba000b11dc20436062accb587bd355e9f923c3105f2f8b43a1"
+  },
+  "ranks": [
+    {
+      "rank": 0,
+      "artifact": {
+        "sha256": "b93fe1cb48f451cbe9551e483eff9d38fcd751a380c25b9f8e57d7bc81589ad4",
+        "bytes": 1730003255
+      },
+      "expected_files": 42,
+      "expected_unpacked_bytes": 6924657712,
+      "max_unpacked_bytes": 17179869184,
+      "max_members": 1000,
+      "expected_sequences": [
+        "0000",
+        "0018",
+        "0034",
+        "0049",
+        "0066",
+        "0081"
+      ],
+      "expected_events": 958,
+      "expected_reference_rows": 30799,
+      "on_failure": "preserve current rank extraction and stop; no next rank or retry",
+      "on_success": "durable verification receipt and SHA-linked release receipt before own scratch deletion"
+    },
+    {
+      "rank": 1,
+      "artifact": {
+        "sha256": "a7b869b0c9ed952d2f1b6a6d2751b188b1056aee42baf16f6ed7ff1fb8dd0d9f",
+        "bytes": 1514400418
+      },
+      "expected_files": 42,
+      "expected_unpacked_bytes": 6101789573,
+      "max_unpacked_bytes": 17179869184,
+      "max_members": 1000,
+      "expected_sequences": [
+        "0001",
+        "0022",
+        "0035",
+        "0050",
+        "0068",
+        "0082"
+      ],
+      "expected_events": 900,
+      "expected_reference_rows": 23565,
+      "on_failure": "preserve current rank extraction and stop; no next rank or retry",
+      "on_success": "durable verification receipt and SHA-linked release receipt before own scratch deletion"
+    },
+    {
+      "rank": 2,
+      "artifact": {
+        "sha256": "7795abbd672b0619cbc5cd804908276139cd610cdcf3f97c433bd553229dedfb",
+        "bytes": 2949340026
+      },
+      "expected_files": 42,
+      "expected_unpacked_bytes": 12199401702,
+      "max_unpacked_bytes": 17179869184,
+      "max_members": 1000,
+      "expected_sequences": [
+        "0002",
+        "0023",
+        "0036",
+        "0054",
+        "0070",
+        "0084"
+      ],
+      "expected_events": 1252,
+      "expected_reference_rows": 36715,
+      "on_failure": "preserve current rank extraction and stop; no next rank or retry",
+      "on_success": "durable verification receipt and SHA-linked release receipt before own scratch deletion"
+    },
+    {
+      "rank": 3,
+      "artifact": {
+        "sha256": "9b2938c2cd6faba4ac7bf0e5d2e646b39767792d7bb1908533dcd00f679ca3c1",
+        "bytes": 1950572858
+      },
+      "expected_files": 42,
+      "expected_unpacked_bytes": 7966427133,
+      "max_unpacked_bytes": 17179869184,
+      "max_members": 1000,
+      "expected_sequences": [
+        "0004",
+        "0025",
+        "0037",
+        "0055",
+        "0072",
+        "0087"
+      ],
+      "expected_events": 854,
+      "expected_reference_rows": 28748,
+      "on_failure": "preserve current rank extraction and stop; no next rank or retry",
+      "on_success": "durable verification receipt and SHA-linked release receipt before own scratch deletion"
+    },
+    {
+      "rank": 4,
+      "artifact": {
+        "sha256": "37eecdb2ddfbe6319c713dc57661cd6e81c8c12bf98d94efbb3051f9b48bfa5c",
+        "bytes": 2320901844
+      },
+      "expected_files": 42,
+      "expected_unpacked_bytes": 9459498292,
+      "max_unpacked_bytes": 17179869184,
+      "max_members": 1000,
+      "expected_sequences": [
+        "0005",
+        "0029",
+        "0040",
+        "0056",
+        "0077",
+        "0093"
+      ],
+      "expected_events": 1032,
+      "expected_reference_rows": 34152,
+      "on_failure": "preserve current rank extraction and stop; no next rank or retry",
+      "on_success": "durable verification receipt and SHA-linked release receipt before own scratch deletion"
+    },
+    {
+      "rank": 5,
+      "artifact": {
+        "sha256": "4f55ca4219a1606ac169b13887f199158c4189f6465d9ea6fba6ca1dbe98fa55",
+        "bytes": 1918300434
+      },
+      "expected_files": 42,
+      "expected_unpacked_bytes": 7728479677,
+      "max_unpacked_bytes": 17179869184,
+      "max_members": 1000,
+      "expected_sequences": [
+        "0008",
+        "0030",
+        "0041",
+        "0057",
+        "0078",
+        "0094"
+      ],
+      "expected_events": 934,
+      "expected_reference_rows": 32436,
+      "on_failure": "preserve current rank extraction and stop; no next rank or retry",
+      "on_success": "durable verification receipt and SHA-linked release receipt before own scratch deletion"
+    },
+    {
+      "rank": 6,
+      "artifact": {
+        "sha256": "2966256a40de7763cf1c245a0fef95510a6c4521a6ed9bb9bbb5e32bae902b50",
+        "bytes": 1403155809
+      },
+      "expected_files": 35,
+      "expected_unpacked_bytes": 5686492356,
+      "max_unpacked_bytes": 17179869184,
+      "max_members": 1000,
+      "expected_sequences": [
+        "0010",
+        "0032",
+        "0047",
+        "0060",
+        "0079"
+      ],
+      "expected_events": 703,
+      "expected_reference_rows": 18449,
+      "on_failure": "preserve current rank extraction and stop; no next rank or retry",
+      "on_success": "durable verification receipt and SHA-linked release receipt before own scratch deletion"
+    },
+    {
+      "rank": 7,
+      "artifact": {
+        "sha256": "915b76e4b582b5768ac39684c6c1851db23ab8d911ddd41cf65b424ff4cc4298",
+        "bytes": 1800149433
+      },
+      "expected_files": 35,
+      "expected_unpacked_bytes": 7290248698,
+      "max_unpacked_bytes": 17179869184,
+      "max_members": 1000,
+      "expected_sequences": [
+        "0016",
+        "0033",
+        "0048",
+        "0062",
+        "0080"
+      ],
+      "expected_events": 812,
+      "expected_reference_rows": 20313,
+      "on_failure": "preserve current rank extraction and stop; no next rank or retry",
+      "on_success": "durable verification receipt and SHA-linked release receipt before own scratch deletion"
+    }
+  ],
+  "CPU_route": "SSH lbin@10.100.35.112 after fresh admission; CPU0 only after inventory supervisor terminal and PID absent",
+  "resources": {
+    "CPUs": 1,
+    "RAM_bytes": 2147483648,
+    "swap_bytes": 0,
+    "CUDA_disabled": true,
+    "one_rank_scratch_bytes": 17179869184,
+    "free_reserve_bytes": 8589934592,
+    "other_existing_reservations_must_be_added": true
+  },
+  "reference_forward_bytes": 91525304,
+  "reference_transport_verified_on_execution_host": true,
+  "execution_host_original_input_namespace_verified": true,
+  "rank_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "concurrent_ranks": 1,
+  "persistent_compressed_archive_bytes": 0,
+  "whole_cohort_unpacked_bytes_forbidden": 63356995143,
+  "whole_forest_semantics_and_paper_metrics_admitted": false,
+  "actual_rank_factor_verification_completed": 0,
+  "launch_ready": false,
+  "scientific_acceptance": false,
+  "full_forest_accepted": false,
+  "remaining_gates": [
+    "Bind complete actual entry and runtime, refresh shared CPU/RAM/disk admission before real execution; V2 synthetic Linux controls alone do not admit real workload",
+    "fresh live task identity and artifact pins before stream opening",
+    "full original state/recovery semantics and all paper metrics remain separate from factor/rank coverage"
+  ],
+  "supersedes_contract_sha256": "cd8b7570d309dd162cea294d105616555ad47efb87029bb545ca2c938d46260b",
+  "baseline_verifier_preserved_sha256": "75aaf30214ca8c8f62acf18b041533484dd8162dad4f8dcbaf1c9b424bbac112",
+  "input_bundle": {
+    "manifest_path": "/Users/lbin/transvision/docs/recover-before-fuse/seed2027-rerun-acceptance-20261008/original-input-bundle-manifest-20261019.json",
+    "files": 10,
+    "bytes": 94866519,
+    "container_mount_target": "/Volumes/Data/test/recover-before-fuse",
+    "read_only": true,
+    "export_performed": true,
+    "execution_host_full_byte_readback_required": true,
+    "remote_root": "/home/lbin/rbf-forest2027-original-inputs-20261019/output/bundle"
+  },
+  "coverage_controls": {
+    "Linux_synthetic_passed": true,
+    "extra_factor_rows_rejected": true,
+    "event_ordinal_gaps_rejected": true,
+    "numeric_tolerance_unchanged": true,
+    "real_archive_acceptance": false
+  },
+  "eta_extension": {
+    "authority": "112\u53ef\u4ee5\u8d85\u8fc7\u56db\u5c0f\u65f6\uff0c\u53ea\u8981eta\u65e5\u5fd7\u9f50\u5168",
+    "attempt_id": "rbf-forest2027-rank2-acceptance-20261019",
+    "poll_seconds": 30,
+    "max_log_age_seconds": 180,
+    "max_log_bytes": 67108864,
+    "allow_unknown_eta": true
+  },
+  "attempt_id": "rbf-forest2027-rank2-acceptance-20261019",
+  "rank_to_execute": 2
+}
